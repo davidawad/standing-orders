@@ -1,0 +1,80 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vib",
+  "robots": {
+    "url": "https://www.vid.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vid.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/honorable-(robert-molloy|evan-rikhye|emile-henderson-iii|alan-teague|ruth-miller)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-molloy",
+      "url": "https://www.vid.uscourts.gov/content/honorable-robert-molloy",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-evan-rikhye",
+      "url": "https://www.vid.uscourts.gov/content/honorable-evan-rikhye",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-emile-henderson",
+      "url": "https://www.vid.uscourts.gov/content/honorable-emile-henderson-iii",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alan-teague",
+      "url": "https://www.vid.uscourts.gov/content/honorable-alan-teague",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ruth-miller",
+      "url": "https://www.vid.uscourts.gov/content/honorable-ruth-miller",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vid.uscourts.gov/bankruptcy-division-0",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vid.uscourts.gov/sites/vid/files/local_rules/DVI%20Local%20Bankruptcy%20Revised%20Rules-Docketed.pdf",
+          "https://www.vid.uscourts.gov/sites/vid/files/local_rules/BankruptcyGeneralCourtProcedures-Part1.pdf",
+          "https://www.vid.uscourts.gov/sites/vid/files/local_rules/BankruptcyGeneralElectronicCaseFilingProcedures-Part2.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vid.uscourts.gov/sites/vid/files/general-orders/Docketed-Order%20on%20Sealed%20Access.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.vid.uscourts.gov/visiting-judges",
+      "reason": "Visiting judges are not sitting members of the court's roster; their procedures are linked from outside courts."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The bankruptcy division shares its website with the District Court of the Virgin Islands. The judges page links active district and magistrate judges plus recalled Magistrate Judge Ruth Miller. Individual judge pages listed no judge-specific standing orders; the Bankruptcy Division page links the bankruptcy rules and two general procedures PDFs. The district General Orders index has a current sealed-document access order that applies to bankruptcy filings. robots.txt requests a 10-second crawl delay; set FETCH_DELAY=10 for downloads."
+}
