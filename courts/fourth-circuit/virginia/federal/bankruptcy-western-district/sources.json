@@ -1,0 +1,162 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vawb",
+  "robots": {
+    "url": "https://www.vawb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vawb.uscourts.gov/judges-info-0",
+      "read": {
+        "kind": "links",
+        "match": "^/content/judge-(paul-black|rebecca-connelly)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8992-rebecca-buehler-connelly",
+      "url": "https://www.vawb.uscourts.gov/content/judge-rebecca-connelly",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vawb.uscourts.gov/content/judge-rebecca-connelly"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8992-rebecca-buehler-connelly",
+      "url": "https://www.vawb.uscourts.gov/?q=zoom-video-conference-participation-judge-connelly",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vawb.uscourts.gov/?q=zoom-video-conference-participation-judge-connelly"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8991-paul-markham-black",
+      "url": "https://www.vawb.uscourts.gov/content/judge-paul-black",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8991-paul-markham-black",
+      "url": "https://www.vawb.uscourts.gov/?q=news/courtroom-reopening-procedures-judge-black-roanoke-location-only",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vawb.uscourts.gov/sites/vawb/files/JPB%20Standing%20Order%2021-2.PDF"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vawb.uscourts.gov/motion-relief-dates",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/vawb/files/(2026%20Motions%20Chart-(ROA|ABG|DAN)|Judge%20Connelly%20Hearing%20Dates%202026)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vawb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/vawb/files/.*\\.[pP][dD][fF]$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vawb.uscourts.gov/code-pretrial-and-trial-conduct",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/vawb/files/Pretrial_and_Trial_Conduct\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://vawb-admin.jdc.ao.dcn/guidelines-remote-evidentiary-hearings",
+      "reason": "The court homepage links to this page on an internal JDC host that fails DNS resolution from the pod; the official page could not be fetched. PM live check needed."
+    },
+    {
+      "url": "https://vawb-admin.jdc.ao.dcn/coronavirus-covid-19-related-court-orders-and-procedures",
+      "reason": "The court homepage links to this page on an internal JDC host that fails DNS resolution from the pod; its temporary COVID-era orders could not be checked. PM live check needed."
+    },
+    {
+      "url": "https://vawb-admin.jdc.ao.dcn/virtual-meetings-creditors-all-chapter-7-12-and-13-cases",
+      "reason": "This is a U.S. Trustee Program announcement about section 341 meetings, not a judge or court practice order; its internal-host page also fails DNS resolution from the pod."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Local%20Rules%20-%202026.pdf",
+      "reason": "Current compilation of local rules, not a separate standing or general order; consulted for the judges’ chambers room numbers."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Local%20Rules%20-%202025.pdf",
+      "reason": "Archived compilation of local rules, not a separate standing or general order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Local%20Rules%20-%202023.pdf",
+      "reason": "Archived compilation of local rules, not a separate standing or general order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Local%20Rules%20-%202021.pdf",
+      "reason": "Archived compilation of local rules, not a separate standing or general order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Local%20Rules%20-%202019.pdf",
+      "reason": "Archived compilation of local rules, not a separate standing or general order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/AdministrativeOrder2i.pdf",
+      "reason": "Administrative case reassignment from Judge Stone to Judge Black, not a standing practice rule."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Admin%20Order%202J.pdf",
+      "reason": "Administrative judicial assignment of cases, not a standing practice rule."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Admin%20Order%202K.pdf",
+      "reason": "Administrative judicial assignment of cases, not a standing practice rule."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Administrative%20Order%2023.pdf",
+      "reason": "Administrative appointment of an acting clerk, not a standing practice rule."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Admin%20Order%2024.pdf",
+      "reason": "Administrative appointment of the clerk, not a standing practice rule."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/adminorder25.PDF",
+      "reason": "Administrative designation of the Big Stone Gap docket, not a standing practice rule."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/natinterimrules.pdf",
+      "reason": "Interim rules compilation, not a separately issued standing or general order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Emergency%20Order%20of%20Reference%201982.pdf",
+      "reason": "Historical order of reference, not a judge’s chambers procedure or current standing practice order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Order%20of%20Reference%201984.pdf",
+      "reason": "Historical order of reference, not a judge’s chambers procedure or current standing practice order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Order%20of%20Reference%201994-Jury%20Trials.pdf",
+      "reason": "Order of reference governing jury trial authority, not a judge’s chambers procedure or current standing practice order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal 7. Judges’ Info lists the two sitting bankruptcy judges. The 2026 Local Rules list chambers as Room 210 (Black) and Room 319 (Connelly); no judge-specific case-number initials appear in the pages or orders reviewed. Judge Black’s Standing Order 21-2 is linked from the 2021 reopening announcement; that page’s lowercase .pdf link returns 404, while the uppercase .PDF URL serves the file. The current Zoom participation page confirms 21-2 still controls for Judge Black and updates the deputy contact. Three links on the homepage point to vawb-admin.jdc.ao.dcn, which fails DNS resolution from this pod; see ignored entries and PM live checks."
+}
