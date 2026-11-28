@@ -17,13 +17,274 @@
 :REVISED: 2026-10-27
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These General Orders govern the Ninth Circuit's internal appellate processes and selected procedures for litigants. They prescribe consequences and cure procedures for missed briefing deadlines, set deadlines for certain en banc and emergency motions, and establish procedures for stays of removal in petitions for review. They also authorize mediation orders requiring participation and describe the response process for sanctions orders.
 
 * Rules
+** Civil appellant's opening brief overdue
+:PROPERTIES:
+:RULE_ID: civil-opening-brief-default
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:VALUE: 14
+:UNIT: days
+:CONDITION: civil appeal, pro se appellant or retained or pro bono counsel
+:LOCATOR: § 2.3(a), p. 5
+:END:
+#+begin_quote
+If appellant pro se or appellant's retained or pro bono counsel fails to timely file the opening brief, the Clerk shall dismiss the appeal for failure to prosecute no sooner than 14 days after the brief's due date has passed.
+#+end_quote
+An untimely opening brief in a civil appeal with a pro se, retained, or pro bono appellant results in dismissal no sooner than 14 days after its due date.
+
+** Appointed criminal counsel's opening-brief default order
+:PROPERTIES:
+:RULE_ID: appointed-opening-brief-default-order
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: opening-brief
+:VALUE: 14
+:UNIT: days
+:CONDITION: direct criminal appeal or appointed-counsel habeas or criminal post-judgment appeal
+:LOCATOR: § 2.3(b), p. 6
+:END:
+#+begin_quote
+If any appellant in a direct criminal appeal or an appellant represented by appointed counsel in a habeas corpus or criminal post-judgment appeal fails to timely file the opening brief, the Clerk shall issue a default order directing appellant to correct the deficiency within 14 days.
+#+end_quote
+After an overdue opening brief in the specified appointed-counsel cases, the Clerk's default order gives the appellant 14 days to cure.
+
+** Response to appointed-counsel default order
+:PROPERTIES:
+:RULE_ID: appointed-default-order-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opening-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: United States Attorney or State Attorney General receiving an opening-brief default order
+:LOCATOR: § 2.3(b), pp. 6–7
+:END:
+#+begin_quote
+The default order will further require the United States Attorney or the State Attorney General, within 14 days, to serve the order on appellant individually and to provide proof of service, including appellant’s registration number and address, to the Court.
+#+end_quote
+The United States Attorney or State Attorney General must serve the default order on the appellant individually and provide the specified proof of service within 14 days.
+
+** Extension motion after an appointed-counsel default order
+:PROPERTIES:
+:RULE_ID: appointed-default-extension-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion to extend opening-brief time filed in response to the default order
+:LOCATOR: § 2.3(b), p. 7
+:END:
+#+begin_quote
+If a motion for extension of time to file the opening brief is filed in response to the default order, the motion will be referred to an Appellate Commissioner for resolution.
+#+end_quote
+A motion extending the opening-brief deadline in response to the default order is referred to an Appellate Commissioner.
+
+** Overdue answering brief
+:PROPERTIES:
+:RULE_ID: answering-brief-default
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 14
+:UNIT: days
+:LOCATOR: § 2.3(e), p. 7
+:END:
+#+begin_quote
+In all cases, if no answering brief is filed, the Clerk shall, no sooner than 14 days after the brief’s due date, issue an order that directs appellee either to inform the Clerk by letter that no brief will be filed or to submit the brief along with a motion within 14 days of the date of the order.
+#+end_quote
+If the answering brief is overdue, an order issued no sooner than 14 days after its due date directs the appellee to notify the Clerk that no brief will be filed or submit the brief with a motion within 14 days of the order.
+
+** Motion to reinstate dismissed appeal
+:PROPERTIES:
+:RULE_ID: reinstatement-explain-cure
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.4, p. 7
+:END:
+#+begin_quote
+Any motion to reinstate an appeal dismissed for want of prosecution shall indicate how the deficiency has been corrected or explain why correction is impossible.
+#+end_quote
+A reinstatement motion must state how the failure was cured or why it cannot be cured.
+
+** Petition to hear appeal initially en banc
+:PROPERTIES:
+:RULE_ID: initial-en-banc-petition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-rehearing
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: request for initial en banc hearing
+:LOCATOR: § 5.2, p. 37
+:END:
+#+begin_quote
+a petition requesting that an appeal be heard initially en banc must be filed by the date when the party’s principal brief is due.
+#+end_quote
+File a petition for initial en banc consideration no later than the due date of the party's principal brief.
+
+** Response to emergency motion
+:PROPERTIES:
+:RULE_ID: emergency-motion-response-time
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:CONDITION: emergency motion, unless a shorter or longer response time is set
+:LOCATOR: § 6.4(a), p. 60
+:END:
+#+begin_quote
+The default deadline for filing a response to a motion is 10 days. See FRAP 27(a)(3).
+#+end_quote
+Unless a different response period is set, a response to an emergency motion is due within 10 days.
+
+** Motion to extend emergency-motion response time
+:PROPERTIES:
+:RULE_ID: emergency-response-extension
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion to extend time to respond to an emergency motion
+:LOCATOR: § 6.4(a), p. 60
+:END:
+#+begin_quote
+Motions to extend time to file a response are not favored and must be approved by the motions panel.
+#+end_quote
+An extension to respond to an emergency motion is disfavored and requires motions-panel approval.
+
+** Supplemental motion for stay of removal
+:PROPERTIES:
+:RULE_ID: removal-stay-supplemental-motion
+:TOPIC: ex-parte-and-emergency
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: petition-for-review
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: initial stay motion omits merits of the petition or potential removal hardships
+:LOCATOR: § 6.4(c)(2), p. 61
+:END:
+#+begin_quote
+If the initial motion for stay of removal or deportation fails to discuss the merits of the petition for review or to identify the potential hardships faced by the petitioner due to deportation or removal during the pendency of the petition, petitioner may, within 14 days from the filing of the initial motion, file a supplemental motion for stay.
+#+end_quote
+When the initial stay motion omits either the petition's merits or the petitioner's potential hardships, the petitioner may supplement within 14 days of filing the initial motion.
+
+** Respondent's response to stay motion in removal petition
+:PROPERTIES:
+:RULE_ID: removal-stay-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: petition-for-review
+:VALUE: 21
+:UNIT: days
+:LOCATOR: § 6.4(c)(3), p. 61
+:END:
+#+begin_quote
+The respondent shall file its response to the motion for stay within 21 days from the due date of the administrative record.
+#+end_quote
+The respondent's stay-motion response is due 21 days after the administrative record is due.
+
+** Dispositive motions with stay response
+:PROPERTIES:
+:RULE_ID: removal-stay-dispositive-motions
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:CONDITION: dispositive motion in a petition for review where a stay motion is pending
+:LOCATOR: § 6.4(c)(3), p. 61
+:END:
+#+begin_quote
+Any dispositive motions respondent seeks to file should be filed at the same time the response is due.
+#+end_quote
+The respondent should file any dispositive motions when its stay response is due.
+
+** Petitioner's reply to removal-stay response
+:PROPERTIES:
+:RULE_ID: removal-stay-reply
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:VALUE: 7
+:UNIT: days
+:LOCATOR: § 6.4(c)(4), p. 62
+:END:
+#+begin_quote
+The petitioner may file a reply to the response within 7 days from service of the response.
+#+end_quote
+The petitioner may reply to the stay response within seven days after service.
+
+** Response to motion to lift temporary removal stay
+:PROPERTIES:
+:RULE_ID: removal-stay-lift-response
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:CONDITION: petitioner responding to respondent's motion to lift temporary stay
+:LOCATOR: § 6.4(c)(5), p. 62
+:END:
+#+begin_quote
+Any such motion to lift the stay, along with any response filed by petitioner within 10 days after service of the motion, will be presented to the next available motions panel for disposition.
+#+end_quote
+The petitioner may respond to a motion to lift the temporary stay within 10 days after service.
+
+** Participation in court-ordered settlement discussions
+:PROPERTIES:
+:RULE_ID: mediation-participation-orders
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 7.2, p. 72
+:END:
+#+begin_quote
+They may also issue other procedural orders that facilitate the goals of the program, including orders that require parties (or party representatives with settlement authority), counsel and any other person subject to the jurisdiction of the Court to participate in settlement discussions.
+#+end_quote
+The mediation office may order parties, settlement-authorized representatives, and counsel to participate in settlement discussions.
+
+** Response to sanctions order
+:PROPERTIES:
+:RULE_ID: sanctions-show-cause-reply
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:CONDITION: reply to response to an order to show cause about sanctions
+:LOCATOR: § 12.9(a), pp. 90–91
+:END:
+#+begin_quote
+Any reply to a response shall be filed within 10 days from service of the response.
+#+end_quote
+A reply to a response to a sanctions show-cause order is due within 10 days after service of the response.
 
 * Verification
