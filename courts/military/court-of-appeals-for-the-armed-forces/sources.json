@@ -1,0 +1,80 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "armfor",
+  "robots": {
+    "url": "https://www.armfor.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.armfor.uscourts.gov/judges.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.armfor.uscourts.gov/rules.htm",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.armfor.uscourts.gov/efile.htm",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.armfor.uscourts.gov/home.htm",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Rules/JointAppendix--UsersGuide.pdf",
+      "reason": "Filing guide, informational attachment rather than a court order."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Rules/JointAppendixSample.pdf",
+      "reason": "Sample joint appendix form, not a practice order."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Rules/EfilingOrderAndGuidelines2009July15EffDt2009Sep1.pdf",
+      "reason": "Expressly rescinded by the 2010 electronic-filing order."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Notices/ClosureOrder2026NovThanksgiving.pdf",
+      "reason": "One-time court closure."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Notices/RulesAdvisoryCommMembersNotice2026Sep30.pdf",
+      "reason": "Administrative notice naming committee members."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Notices/ChiefJudgeChangeNotice2026.pdf",
+      "reason": "Administrative notice announcing rotation of chief judge."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Notices/Covid192022TermOfCourtHearingProcedureNoticeOrder.pdf",
+      "reason": "Its terms applied only during the remainder of the 2022 Term of Court; retained in the repository as withdrawn historical material."
+    },
+    {
+      "url": "https://www.armfor.uscourts.gov/library/Rules/NoticeRegardingCaseInformation.pdf",
+      "reason": "Duplicate of the same notice linked from the Home page; the Home page URL is the canonical recipe URL."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The static site uses menu.js for navigation; the Judges page lists five current judges and eight current senior judges, with no individual chambers links. Current practice documents are linked from Rules, E-Filing, and Home pages; the Home page also contains old and administrative notices, which are listed under ignored. Case numbers and judge-specific procedures are not published for individual judges."
+}
