@@ -1,0 +1,383 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "okd",
+  "robots": {
+    "url": "https://www.oknd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.oknd.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": ".*/(judge-heil|judge-hill|judge-russell|tck|cve|gkf|jfj|cdl|magistrate-judge-susan-e-huntsman|mts|pjc)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-f-heil",
+      "url": "https://www.oknd.uscourts.gov/judge-heil",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sara-e-hill",
+      "url": "https://www.oknd.uscourts.gov/judge-hill",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-d-russell",
+      "url": "https://www.oknd.uscourts.gov/judge-russell",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-terence-c-kern",
+      "url": "https://www.oknd.uscourts.gov/tck",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-claire-v-eagan",
+      "url": "https://www.oknd.uscourts.gov/cve",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gregory-k-frizzell",
+      "url": "https://www.oknd.uscourts.gov/gkf",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jodi-f-jayne",
+      "url": "https://www.oknd.uscourts.gov/jfj",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christine-d-little",
+      "url": "https://www.oknd.uscourts.gov/cdl",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-e-huntsman",
+      "url": "https://www.oknd.uscourts.gov/magistrate-judge-susan-e-huntsman",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-t-steele",
+      "url": "https://www.oknd.uscourts.gov/mts",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-j-cleary",
+      "url": "https://www.oknd.uscourts.gov/pjc",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/.*"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.oknd.uscourts.gov/filing-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oknd.uscourts.gov/court-info/local-rules-and-orders/oknd-general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/general-orders/.*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go06_0.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 26-06, In Re: Designation of the Acting Clerk of the United States District Court for the Northern District of Oklahoma)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go04.pdf",
+      "reason": "court operations or closure notice (General Orders index: 26-04, In Re: Holiday-Related Court Closings)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go03.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 26-03, In Re: Collateral Forfeiture Schedules)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go02.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 26-02, In Re: Appointment for Committee on Admissions)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go16.pdf",
+      "reason": "court operations or closure notice (General Orders index: 25-16, In the Matter of Closing of Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go15.pdf",
+      "reason": "administrative or case-specific order outside the practice order scope (General Orders index: 25-15, In re: Bankruptcy Appeals)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go14.pdf",
+      "reason": "court operations or closure notice (General Orders index: 25-14, In the Matter of Closing of Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go13.pdf",
+      "reason": "court operations or closure notice (General Orders index: 25-13, In Re: Continuation of Court Operations During a Lapse in Appropriations)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go12.pdf",
+      "reason": "case-specific filing restriction (General Orders index: 25-12, In the Matter of Demond Travelle Boone Filing Restrictions)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go10.pdf",
+      "reason": "court operations or closure notice (General Orders index: 25-10, In the Matter of Closing of the Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go09.pdf",
+      "reason": "case-specific filing restriction (General Orders index: 25-09, In the Matter of August Wakat Filing Restrictions)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go08.pdf",
+      "reason": "court operations or closure notice (General Orders index: 25-08, In the Matter of In Re: Court Security)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go07.pdf",
+      "reason": "fee or CJA administration (General Orders index: 25-07, In Re: Submission of CJA Vouchers for the Remainder of Calendar Year 2025)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go06.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 25-06, In the Matter of the Reappointment of Full Time United States Magistrate Judge, Tulsa, Oklahoma)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go05.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 25-05, In Re: Appointment for Committee on Admissions and Grievances)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go03.pdf",
+      "reason": "case-specific filing restriction (General Orders index: 25-03, In the Matter of Kevin London Filing Restrictions)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go02.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 25-02, In Re: Appointment of Merit Selection Panel for Reappointment of Incumbent United States Magistrate Judge)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go01.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 25-01, In the Matter of Special Conditions of Probation and Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2024go08.pdf",
+      "reason": "court operations or closure notice (General Orders index: 24-08, In the Matter of Closing of Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2024go07.pdf",
+      "reason": "court operations or closure notice (General Orders index: 24-07, In the Matter of Closing of Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2024go06.pdf",
+      "reason": "court operations or closure notice (General Orders index: 24-06, In the Matter of Closing of Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2024go05.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 24-05, In Re: Appointment for Committee on Admissions and Grievances)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2024go4.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 24-04, In Re: Appointment of Coordinators for Employment Dispute Resolution Plan)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go13.pdf",
+      "reason": "fee or CJA administration (General Orders index: 23-13, In the Matter of Attorney Admission Fees)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go12.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 23-12, In the Matter of Special Conditions of Probation and Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go11.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 23-11, In Re: Appointment for Committee on Admissions and Grievances)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go10.pdf",
+      "reason": "court operations or closure notice (General Orders index: 23-10, In Re: Closing of Court)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go09.pdf",
+      "reason": "case-specific filing restriction (General Orders index: 23-09, In the Matter of Ronald Gene Wade, Jr. Filing Restrictions)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go08.pdf",
+      "reason": "fee or CJA administration (General Orders index: 23-08, In the Matter of Schedule of Transcript Fees)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go04.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 23-04, In the Matter of the Appointment of the Full Time United States Magistrate Judge at Tulsa, OK)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2023go02.pdf",
+      "reason": "fee or CJA administration (General Orders index: 23-02, In Re: Interim CJA Vouchers)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go27.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 22-27, In the Matter of Special Conditions of Probation and Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go20.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 22-20, In the Matter of Designation of Magistrate Judge Beth M. Deere for Service in the Northern District)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go19.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 22-19, In the Matter of Designation of Magistrate Judge Donald Bush for Service in the Northern District)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go15.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 22-15, In Re: Appointment of Committee on Local Rules and Internal Operating Procedures)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go08.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 22-08, In the Matter of Designation of Magistrate Judge James P. O'Hara for Service in the Northern District of Oklahoma)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go06.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 22-06, In Re: Appointment for Committee on Admissions and Grievances)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2022go01.pdf",
+      "reason": "administrative or case-specific order outside the practice order scope (General Orders index: 22-01, In re: Jennifer Leann McCormick and Paul Leroy Wickham)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2021go35.pdf",
+      "reason": "fee or CJA administration (General Orders index: 21-35, In the Matter of the CJA Plan and the Federal Public Defender's Office for Northern District of Oklahoma)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2021go13_0.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 21-13, In the Matter of the Appointment of Full Time US Magistrate Judge Susan Huntsman)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2021go06.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 21-06, In Re: Appointment for Committee on Admissions and Grievances)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2020go36.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 20-36, In the Matter of the Appointment of Full Time US Magistrate Judge Christine D. Little)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2020go32.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 20-32, In Re: Appointment of Coordinators for Employment Dispute Resolution Plan)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2020go12.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 20-12, In Re: Matter of Certain Pending Administrative Forfeiture Proceedings)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2020go02.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 20-02, Extending Terms of Admissions Committee Members)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2019go02.pdf",
+      "reason": "administrative or case-specific order outside the practice order scope (General Orders index: 19-02, Appointing Federal Public Defender to Represent Defendants Pursuant to First Step Act of 2018)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2017go12.pdf",
+      "reason": "administrative appointment or designation (General Orders index: 17-12, In the Matter of the Appointment of US Magistrate Judge Jodi F. Jayne)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2016go19.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 16-19, Ordering Special Mental Health Condition Apply to Persons on Probation or Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2016go18.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 16-18, Ordering Special Immigration and Customs Enforcement Condition to Apply to Illegal Aliens on Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2016go17.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 16-17, Ordering Standard Conditions of Probation and Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2015go09.pdf",
+      "reason": "administrative or case-specific order outside the practice order scope (General Orders index: 15-09, Appointing Federal Public Defenders to Represent Defendants in Light of Johnson Decision)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2014go04.pdf",
+      "reason": "administrative or case-specific order outside the practice order scope (General Orders index: 14-04, Establishing Review Process for Possible Sentence Reductions Per Amendment 782 to Federal Sentencing Guidelines)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2013go04.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 13-04, Ordering Special Workforce Development Condition to Apply to Persons on Probation or Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2008go10.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 08-10, Ordering Defendants on Home Detention or Curfew to Abide by Home Confinement Program Agreement)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2008go08.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 08-08, Ordering Special Substance Abuse and Testing Condition to Apply to all Persons on Probation or Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2008go06.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 08-06, Ordering Special Computer Restriction and Monitoring Conditions to Apply to all Persons on Probation or Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2008go05.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 08-05, Ordering Special Financial Conditions to Apply to all Persons on Probation or Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2008go04.pdf",
+      "reason": "substantive criminal or jury plan outside the practice order scope (General Orders index: 08-04, Ordering Special Search and Seizure Condition to Apply to all Persons on Probation or Supervised Release)"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/judges-information/Bio_JFJ.pdf",
+      "reason": "biography, not an order"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/judges-information/Bio_CDL.pdf",
+      "reason": "biography, not an order"
+    },
+    {
+      "url": "https://www.oknd.uscourts.gov/sites/default/files/judges-information/Bio_SH.pdf",
+      "reason": "biography, not an order"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal 7. Judges’ Information links to eleven stable individual judge pages; each page links directly to PDF/DOCX orders under /sites/default/files. Magistrate Judge Cleary’s page has no order links. The General Orders index says its displayed entries are active; selected court orders address local rules, filing, sealing, case assignment, sensitive documents, jury-trial practice and criminal-case disposition. Other index entries are recorded in ignored by subject. robots.txt sets Crawl-delay: 10; downloads use FETCH_DELAY=10."
+}
