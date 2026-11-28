@@ -1,0 +1,135 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "rid",
+  "robots": {
+    "url": "https://www.rid.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.rid.uscourts.gov/our-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/[^/]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.rid.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2115-john-james-mcconnell-jr",
+      "url": "https://www.rid.uscourts.gov/judges/john-j-mcconnell-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14420-mary-susan-mcelroy",
+      "url": "https://www.rid.uscourts.gov/judges/mary-s-mcelroy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-melissa-r-dubose",
+      "url": "https://www.rid.uscourts.gov/judges/melissa-r-dubose",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amy-e-moses",
+      "url": "https://www.rid.uscourts.gov/judges/amy-e-moses",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rebecca-l-aitchison",
+      "url": "https://www.rid.uscourts.gov/judges/rebecca-l-aitchison",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9529-patricia-a-sullivan",
+      "url": "https://www.rid.uscourts.gov/judges/patricia-sullivan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.rid.uscourts.gov/local-rules-and-procedures",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/General%20Order%20Re%20Bar%20Renewal%20Fee.pdf",
+      "reason": "Fee payment and registration administration, not a practice requirement."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/General%20Order%20-%202026%20District%20Court%20Conference%20Planning%20Committee.pdf",
+      "reason": "Appoints an administrative conference planning committee."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/General%20Order%20-%20Appointment%20of%20Judicial%20Officers%20to%20Racial%20Justice%20Committee%202025.pdf",
+      "reason": "Appoints committee members; administrative."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/CJA%20Order%20Re%20Interim%20Payment%20Vouchers_0.pdf",
+      "reason": "CJA voucher payment administration."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/Amended%20General%20Order%20-%20Appointment%20of%20Advisory%20Council.pdf",
+      "reason": "Appoints an administrative advisory council."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/General%20Order%20Establishment%20of%20Court%20Advisory%20Council.pdf",
+      "reason": "Establishes an administrative advisory council."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/General%20Order%20-%20Olin%20Thompson%20Award.pdf",
+      "reason": "Establishes an award, not a practice procedure."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/generalorders/GeneralOrder-ReForfeitureofCollateralSchedule_020717.pdf",
+      "reason": "Forfeiture collateral schedule is a fee schedule, not a practice rule."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/Letter%20requesting%20suggestions%202024%20linked.pdf",
+      "reason": "Request for comments on proposed local rules, not an order."
+    },
+    {
+      "url": "https://www.rid.uscourts.gov/sites/rid/files/documents/Approved%20Dec%202024%20Rules.pdf",
+      "reason": "The current local rules are court rules, not a standing or general order; this unit collects orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site is Drupal 7. /our-judges lists all current district and magistrate judges; linked judge pages are biographies and publish no chambers procedures or order links. Court-wide General Orders are listed at /general-orders; direct PDF hrefs make the listing mechanical. Local Rules and Procedures links the current local rules and a forfeiture fee schedule, both excluded as non-orders. robots.txt sets Crawl-delay: 10; plain curl with its default User-Agent works. The general-orders page also lists administrative orders and schedules, excluded below."
+}
