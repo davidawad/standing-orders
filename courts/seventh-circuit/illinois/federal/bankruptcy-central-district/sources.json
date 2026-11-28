@@ -1,0 +1,83 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ilcb",
+  "robots": {
+    "url": "https://www.ilcb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ilcb.uscourts.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-peter-w-henderson",
+      "url": "https://www.ilcb.uscourts.gov/content/hon-peter-w-henderson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8784-mary-patricia-gorman",
+      "url": "https://www.ilcb.uscourts.gov/content/hon-mary-p-gorman",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ilcb.uscourts.gov/content/hon-mary-p-gorman"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilcb.uscourts.gov/local-rules-procedures-and-standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ilcb.uscourts.gov/sites/ilcb/files/Bankr%20Practice%20Guide%2012.1.25%20rule%20restyling.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ilcb.uscourts.gov/local-rules-procedures-and-standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ilcb.uscourts.gov/sites/ilcb/files/Bankruptcy%20Noticing%20Center%20Service%20Disruption%20and%20Bankruptcy%20Rules%20Emergency.pdf",
+          "https://www.ilcb.uscourts.gov/sites/ilcb/files/order%20adopting%20local%20rules%20%5BILCD%20order%20attached%5D.pdf",
+          "https://www.ilcb.uscourts.gov/sites/ilcb/files/no%20look%20fee%20order%202024%20%5Bpwh%20mpg%20signed%5D.pdf",
+          "https://www.ilcb.uscourts.gov/sites/ilcb/files/2ndrevCCorder.pdf.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ilcb.uscourts.gov/sites/ilcb/files/Administrative%20Order%20for%20Emergency%20Filings_signed.pdf",
+      "reason": "Administrative order limited to the February 22-23, 2025 outage window; its stated period has passed."
+    },
+    {
+      "url": "https://www.ilcb.uscourts.gov/standing-orders-archive",
+      "reason": "The court identifies this as the archive of standing orders no longer in effect."
+    },
+    {
+      "url": "https://www.ilcb.uscourts.gov/sites/ilcb/files/ILCB%20Local%20Rules%2010.1.2024.pdf",
+      "reason": "Local rules are the baseline rules, not an order; the court page separately links its practice guide and standing orders."
+    },
+    {
+      "url": "https://www.ilcb.uscourts.gov/sites/ilcb/files/AdministrativeProcedures.pdf",
+      "reason": "Administrative procedures for CM/ECF system administration, not chambers or courtroom practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and its Judges' Info menu on the home page lists the two current judges; Judge Gorman's additional procedures are embedded as current HTML on her page. The Local Rules, Procedures & Standing Orders page labels its listed standing orders as the only active ones and separately links an archive. robots.txt requests a 10-second crawl delay; set FETCH_DELAY=10 for downloads. The practice guide and court order links are not organized by issuer, so the recipe lists their URLs manually."
+}
