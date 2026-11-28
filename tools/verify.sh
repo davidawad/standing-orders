@@ -8,6 +8,8 @@ set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
 unit=${1:-}; [ -n "$unit" ] || { echo "usage: tools/standing-orders verify <unit>" >&2; exit 2; }
 kind=${unit%%:*}; id=${unit#*:}
+tmp=$(mktemp -d) || { echo "verify: cannot make a temp dir" >&2; exit 2; }
+trap 'rm -rf "$tmp"' EXIT
 n=0
 f() { echo "$1"; n=$((n + 1)); }
 sha() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
@@ -34,8 +36,8 @@ base=$(git merge-base HEAD "${SO_BASE:-origin/master}")
     esac
   fi
   [ $ok = 1 ] || echo "SO-E001 $file: $unit may not write this file -- fix: revert it (generated files such as judge.org, README.md, STATUS.md, data/* are made on master)"
-done > .cache/verify-writeset.txt 2>/dev/null || true
-mkdir -p .cache; while read -r l; do f "$l"; done < .cache/verify-writeset.txt
+done > "$tmp/writeset"
+while read -r l; do f "$l"; done < "$tmp/writeset"
 
 # 2. roster.json
 roster="$path/roster.json"
@@ -62,8 +64,8 @@ else
        else
          (if ((.provenance.confirmed | isdate) and (.provenance.confirmed_url | url)) | not then "SO-E211 \($file): \($w): not confirmed on the court'"'"'s site -- fix: set provenance.confirmed (today) and provenance.confirmed_url, or status left with left_evidence" else empty end),
          (if (($issuers | index($j.id)) == null) and .chambers.none_published == null then "SO-E212 \($file): \($w): no orders and no none_published -- fix: fetch the judge'"'"'s orders, or set chambers.none_published with every page you checked" else empty end)
-       end))' "$roster" | while read -r l; do echo "$l"; done > .cache/verify-roster.txt
-  while read -r l; do f "$l"; done < .cache/verify-roster.txt
+       end))' "$roster" | while read -r l; do echo "$l"; done > "$tmp/roster" || f "SO-E200 $roster: the roster checks could not run -- fix: check jq and the file"
+  while read -r l; do f "$l"; done < "$tmp/roster"
   ids=$(jq -r '.judges[].id' "$roster")
   if [ -d "$path/judges" ]; then
     for jd in "$path"/judges/*/; do
@@ -85,8 +87,8 @@ else
     (if ((.pages // []) | length) == 0 then "SO-E305 \($file): no pages -- fix: the judges page and where the orders are listed" else empty end),
     ((.pages // []) | to_entries[] | select((.value.role | IN("judges", "orders-index", "court-orders-index", "judge-page")) and (.value.url | type == "string" and test("^https?://"))
         and ((.value.read.kind == "links" and (.value.read.match | type == "string" and length > 0)) or .value.read.kind == "manual") | not)
-      | "SO-E306 \($file): pages[\(.key)] needs role, url and read.kind links (with match) or manual")' "$src" > .cache/verify-sources.txt
-  while read -r l; do f "$l"; done < .cache/verify-sources.txt
+      | "SO-E306 \($file): pages[\(.key)] needs role, url and read.kind links (with match) or manual")' "$src" > "$tmp/sources" || f "SO-E300 $src: the sources checks could not run"
+  while read -r l; do f "$l"; done < "$tmp/sources"
 fi
 
 # 4. every order folder
