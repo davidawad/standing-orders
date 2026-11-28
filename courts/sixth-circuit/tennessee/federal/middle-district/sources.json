@@ -1,0 +1,109 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "tnmd",
+  "robots": {
+    "url": "https://www.tnmd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tnmd.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-district-judge-campbell|districtjudgetrauger|district-judge-crenshaw|district-judge-richardson|magistrate-judge-frensley|magistrate-judge-evans|magistrate-judge-hill)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8560-william-lynn-campbell-jr",
+      "url": "https://www.tnmd.uscourts.gov/content/chief-district-judge-campbell",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3253-aleta-arthur-trauger",
+      "url": "https://www.tnmd.uscourts.gov/content/districtjudgetrauger",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8567-waverly-david-crenshaw-jr",
+      "url": "https://www.tnmd.uscourts.gov/content/district-judge-crenshaw",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8628-eli-jeremy-richardson",
+      "url": "https://www.tnmd.uscourts.gov/content/district-judge-richardson",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9551-jeffery-s-frensley",
+      "url": "https://www.tnmd.uscourts.gov/content/magistrate-judge-frensley",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-luke-a-evans",
+      "url": "https://www.tnmd.uscourts.gov/content/magistrate-judge-evans",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lynda-m-hill",
+      "url": "https://www.tnmd.uscourts.gov/content/magistrate-judge-hill",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tnmd/files/.+\\.(?:pdf|docx)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tnmd.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.tnmd.uscourts.gov/content/policies-and-procedures-concerning-emergency-motions-temporary-restraining-orders",
+          "https://www.tnmd.uscourts.gov/content/administrative-practices-and-procedures-electronic-case-filing",
+          "https://www.tnmd.uscourts.gov/content/release-sealed-documents",
+          "https://www.tnmd.uscourts.gov/content/default-standard-discovery-electronically-stored-information-e-discovery",
+          "https://www.tnmd.uscourts.gov/content/guidelines-filing-audio-and-video-files",
+          "https://www.tnmd.uscourts.gov/content/highly-sensitive-documents-first-amended",
+          "https://www.tnmd.uscourts.gov/content/reassignment-related-civil-cases",
+          "https://www.tnmd.uscourts.gov/content/consent-and-referrals-magistrate-judge-social-security-cases",
+          "https://www.tnmd.uscourts.gov/content/policies-and-procedures-capital-habeas-corpus-petitions-and-related-cases"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tnmd.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "reason": "Local rules index, not a standing or general orders page; not a page of individual standing orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages expose judge and order documents as ordinary direct links. The host robots.txt specifies Crawl-delay: 10; set FETCH_DELAY=10 for fetches. The Administrative Orders index links to HTML detail pages, which then link to the order PDFs. Judge Evans publishes a DOCX ICMO template. Judge Hill publishes paired DOCX/PDF templates; PDFs are used here."
+}
