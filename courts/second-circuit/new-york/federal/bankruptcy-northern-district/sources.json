@@ -1,0 +1,79 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nynb",
+  "robots": {
+    "url": "https://www.nynb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nynb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14474-wendy-a-kinsella",
+      "url": "https://www.nynb.uscourts.gov/judge/chief-judge-wendy-kinsella",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nynb.uscourts.gov/procedures-appearanceshearings-chief-judge-kinsella"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patrick-g-radel",
+      "url": "https://www.nynb.uscourts.gov/judge/judge-patrick-g-radel",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nynb.uscourts.gov/procedures-appearanceshearings-judge-radel"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nynb.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nynb.uscourts.gov/sites/nynb/files/AdminOrders/GO26_5.pdf",
+          "https://www.nynb.uscourts.gov/sites/nynb/files/AdminOrders/Admin_Order_21-01.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nynb.uscourts.gov/administrative-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nynb.uscourts.gov/sites/nynb/files/CMECF/AdminProc010112.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.nynb.uscourts.gov/local-rules-general-orders",
+      "reason": "Reviewed current local rules and historical amendments; current local rules are a comprehensive rule set, while historical/adoption orders are not separate current standing orders."
+    },
+    {
+      "url": "https://www.nynb.uscourts.gov/administrative-orders",
+      "reason": "Reviewed index; skipped closures, fees, appointments, retirement/reassignment, superseded COVID notices and historical adoption orders. The current ECF and courthouse/security orders are collected."
+    },
+    {
+      "url": "https://www.nynb.uscourts.gov/procedures-and-guides",
+      "reason": "Reviewed appearance and hearing instructions; the judge-specific operative procedures are captured from each judge page."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages. The home page judge menu links only the current Kinsella and Radel pages; older Court Info prose still names retired Littlefield. Robots asks for 10 seconds between requests. Judge procedures are HTML pages linked from the individual judge pages; judge initials are not stated on the pages reviewed, so case_initials stay empty."
+}
