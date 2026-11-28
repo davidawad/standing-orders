@@ -1,0 +1,103 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wva",
+  "robots": {
+    "url": "https://www.courtswv.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bunn",
+      "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-bunn",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-wooton",
+      "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-wooton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-trump",
+      "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-trump",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kirkpatrick",
+      "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-kirkpatrick",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-flanigan",
+      "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-flanigan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courtswv.gov/legal-community/court-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courtswv.gov/sites/default/pubfilesmnt/2026-02/RE_%20Filings%20That%20do%20not%20Comply%20with%20the%20Rules%20of%20Appellate%20Procedure.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courtswv.gov/legal-community/court-rules/recent-rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courtswv.gov/legal-community/court-rules/archived-rules-order",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courtswv.gov/legal-community/court-rules/recent-rules-orders",
+      "reason": "This index lists orders promulgating amendments to generally applicable rules; the consolidated rules are maintained separately, and these rulemaking orders are not standing or general orders."
+    },
+    {
+      "url": "https://www.courtswv.gov/legal-community/court-rules/archived-rules-order",
+      "reason": "This index lists archived rulemaking orders, not current standing or general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The justices page is a static table linking to one biography per justice; the biographies have no chambers-rules links. The court rules page publishes a scan-only filing-compliance notice as a PDF; fetch it as served. Recent and archived rules-order indexes are rulemaking history, not standing-order collections. Case initials are not published on the justices page or their biographies."
+}
