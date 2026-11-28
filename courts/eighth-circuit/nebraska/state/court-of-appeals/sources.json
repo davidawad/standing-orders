@@ -1,0 +1,98 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nebctapp",
+  "robots": {
+    "url": "https://nebraskajudicial.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://nebraskajudicial.gov/courts/court-appeals/court-appeals-judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-riko-bishop",
+      "url": "https://nebraskajudicial.gov/courts/hon-riko-bishop",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-w-pirtle",
+      "url": "https://nebraskajudicial.gov/courts/hon-michael-w-pirtle",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-francie-c-riedmann",
+      "url": "https://nebraskajudicial.gov/courts/hon-francie-c-riedmann-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patricia-freeman",
+      "url": "https://nebraskajudicial.gov/courts/hon-patricia-freeman",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lawrence-e-welch-jr",
+      "url": "https://nebraskajudicial.gov/courts/hon-lawrence-e-welch-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-e-piccolo",
+      "url": "https://nebraskajudicial.gov/courts/hon-michael-e-piccolo",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://nebraskajudicial.gov/courts/appellate-courts-offices/clerk-supreme-court-and-court-appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://nebraskajudicial.gov/sites/default/files/content-files/Supreme-Court-Administrative-Order_Hope-Npimnee.pdf",
+      "reason": "Supreme Court administrative order, not issued by or generally applicable to the Court of Appeals."
+    },
+    {
+      "url": "https://nebraskajudicial.gov/sites/default/files/content-files/Supreme-Court-Administrative-Order-Rescinding-COVID-19-Court-Protocols%2C-S-20-0247%2C-June-26%2C-2025.pdf",
+      "reason": "Supreme Court administrative order, not issued by or generally applicable to the Court of Appeals."
+    },
+    {
+      "url": "https://nebraskajudicial.gov/supreme-court-rules",
+      "reason": "General Nebraska appellate court rules are published here; no Court of Appeals standing or general order index is listed."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site now redirects from supremecourt.nebraska.gov to nebraskajudicial.gov. The Court of Appeals judges directory links six profiles; profiles provide contact details but no chambers procedures or standing orders. The appellate clerk page lists Supreme Court administrative orders and daily case minutes, not Court of Appeals practice orders. Appellate practice rules are general rules, not standing orders. No Court of Appeals initials are published on the checked official pages; leave case_initials empty."
+}
