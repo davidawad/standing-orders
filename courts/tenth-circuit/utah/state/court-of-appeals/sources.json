@@ -1,0 +1,93 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "utahctapp",
+  "robots": {
+    "url": "https://www.utcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals.html",
+      "read": {
+        "kind": "links",
+        "match": "/court-of-appeals/[^/]+\\.html$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8399-michele-m-christiansen",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/christiansen-forster.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8403-gregory-k-orme",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/gregory-k-orme.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ryan-m-harris",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/ryan-m-harris.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amy-j-oliver",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/amy-j-oliver.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ryan-d-tenney",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/ryan-d-tenney.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-n-mortensen",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/david-n-mortensen.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-d-luthy",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/court-of-appeals/john-d-luthy.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.utcourts.gov/en/courts/court-types/appellate-courts/coa.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court publishes a current Court of Appeals judges gallery with a biography page per sitting judge. The gallery and checked biographies linked no judge-specific standing orders or chambers rules; the Court of Appeals page linked no court-level standing orders. General appellate procedure is governed by Utah Rules of Appellate Procedure. The site returns 406 to default curl User-Agent; standing-orders/1.0 receives 200. Robots.txt has no crawl-delay directive."
+}
