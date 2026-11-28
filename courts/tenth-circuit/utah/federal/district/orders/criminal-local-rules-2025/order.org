@@ -17,13 +17,135 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The criminal local rules govern plea agreements, motion practice, discovery, transcript redaction, and filing procedures. The selected rules set briefing deadlines, Speedy Trial Act continuance requirements, and discovery-conferral duties.
 
 * Rules
+** Written felony plea agreement and factual stipulation signed by parties
+:PROPERTIES:
+:RULE_ID: criminal-plea-agreement
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: DUCrimR 11-1(a)
+:END:
+#+begin_quote
+a plea agreement in a felony case must be in writing and signed by the government, defense counsel, and the defendant.
+#+end_quote
+Include a signed written factual stipulation relevant to the guilty plea.
+
+** File motion response within 14 days
+:PROPERTIES:
+:RULE_ID: criminal-motion-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-filing
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: DUCrimR 12-1(b)
+:END:
+#+begin_quote
+A response memorandum must be filed within 14 days after service of the motion.
+#+end_quote
+The response is due within 14 days.
+
+** File any reply within 7 days and limit it to rebuttal
+:PROPERTIES:
+:RULE_ID: criminal-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: DUCrimR 12-1(c)
+:END:
+#+begin_quote
+A reply memorandum may be filed at the discretion of the movant within 7 days after service of the memorandum opposing the motion.
+#+end_quote
+A reply is optional and may address only matters raised in opposition.
+
+** File motion separately, not within response or reply
+:PROPERTIES:
+:RULE_ID: criminal-motion-separate
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:LOCATOR: DUCrimR 12-1(d)
+:END:
+#+begin_quote
+A party may not make a motion in a response or reply.
+#+end_quote
+Any motion must be separately filed.
+
+** Support continuance with facts and statutory findings
+:PROPERTIES:
+:RULE_ID: speedy-trial-continuance-content
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:LOCATOR: DUCrimR 12-1(m)(1)
+:END:
+#+begin_quote
+A motion to continue under the Speedy Trial Act must state:
+#+end_quote
+Include triggering event/date, trial date, prior motions, exclusion basis, fact-supported reasons and duration, defendant notice, opposition position, and schedule impact.
+
+** Attach proposed order with required dates and findings
+:PROPERTIES:
+:RULE_ID: criminal-continuance-proposed-order
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:LOCATOR: DUCrimR 12-1(m)(2)
+:END:
+#+begin_quote
+The motion must be accompanied by a proposed order.
+#+end_quote
+The order must identify the deadline, proposed new deadline, and required Speedy Trial Act findings.
+
+** Make reasonable efforts to agree on discovery before seeking court help
+:PROPERTIES:
+:RULE_ID: criminal-discovery-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: DUCrimR 16-1(a)
+:END:
+#+begin_quote
+The parties must make reasonable efforts to agree to a pretrial exchange of discovery before seeking court assistance.
+#+end_quote
+Confer about discovery before asking for court assistance.
+
+** Review transcript for personal identifiers within 14 days
+:PROPERTIES:
+:RULE_ID: criminal-redact-transcript-review
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:LOCATOR: DUCrimR 49.1-1(b)(1)
+:END:
+#+begin_quote
+Within 14 days after receiving notice that a court reporter has filed an original transcript, each party must review the entire transcript for personal identifiers
+#+end_quote
+Review the specified portions for identifiers.
 
 * Verification

@@ -17,13 +17,271 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local patent rules establish staged disclosures and contentions, claim-construction procedures, expert disclosures, and dispositive-motion timing. The selected rules summarize key deadlines, limits, and required joint work.
 
 * Rules
+** Hold attorney planning meeting within 35 days of first answer
+:PROPERTIES:
+:RULE_ID: patent-planning-meeting
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 35
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:LOCATOR: LPR 1.2(a)
+:END:
+#+begin_quote
+No later than 35 days after the filing of the first answer, the parties must hold an Attorney Planning Meeting
+#+end_quote
+Discuss matters in the court’s patent scheduling form.
+
+** Submit proposed scheduling order within 7 days after planning meeting
+:PROPERTIES:
+:RULE_ID: patent-proposed-schedule
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: LPR 1.2(b)(1)
+:END:
+#+begin_quote
+the parties must present to the court a proposed scheduling order no later than 7 days after the Attorney Planning Meeting.
+#+end_quote
+Submit the proposed order unless the court directs otherwise.
+
+** Serve infringement contentions 35 days after defendant initial disclosures
+:PROPERTIES:
+:RULE_ID: patent-initial-contentions
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-filing
+:VALUE: 35
+:UNIT: days
+:LOCATOR: LPR 2.3(a)
+:END:
+#+begin_quote
+No later than 35 days after the defendant’s Initial Disclosures, a party claiming patent infringement must serve on all parties Initial Infringement Contentions
+#+end_quote
+Contentions identify claims, accused products, claim charts, infringement theory, priority, and willfulness basis.
+
+** Limit infringement contentions to 10 claims per patent
+:PROPERTIES:
+:RULE_ID: patent-infringement-claim-cap
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-filing
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: LPR 2.3(b)(1)
+:END:
+#+begin_quote
+A party may claim no more than 10 infringement claims per asserted patent without leave of court.
+#+end_quote
+Additional claims require leave.
+
+** Serve non-infringement and invalidity contentions within 14 days
+:PROPERTIES:
+:RULE_ID: patent-defenses-contentions
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-filing
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: LPR 2.4(a)
+:END:
+#+begin_quote
+No later than 14 days after service of the Initial Infringement Contentions, each
+#+end_quote
+Serve the specified contentions by that deadline.
+
+** Limit invalidity references to 12 per asserted patent
+:PROPERTIES:
+:RULE_ID: patent-invalidity-reference-cap
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-filing
+:VALUE: 12
+:UNIT: pages
+:LOCATOR: LPR 2.4(d)(2)
+:END:
+#+begin_quote
+A party asserting invalidity must limit prior art references to 12 per asserted patent without leave of court.
+#+end_quote
+A larger number requires leave.
+
+** Produce prior art with final invalidity contentions
+:PROPERTIES:
+:RULE_ID: patent-final-contention-documents
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-filing
+:LOCATOR: LPR 3.3(a)
+:END:
+#+begin_quote
+When serving its Final Contentions, a party asserting invalidity must produce or make available for inspection and copying a copy or sample of all prior art identified under LPR 3.1
+#+end_quote
+The requirement does not apply to previously produced art or patent file history.
+
+** Move to amend contentions within 14 days of discovering basis
+:PROPERTIES:
+:RULE_ID: patent-amendment-motion
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:VALUE: 14
+:UNIT: days
+:LOCATOR: LPR 3.4(a)
+:END:
+#+begin_quote
+No later than 14 days after the discovery of the basis for the amendment, a party must move to amend its contentions.
+#+end_quote
+Leave requires good cause and no unfair prejudice.
+
+** Exchange claim terms within 14 days of final noninfringement contentions
+:PROPERTIES:
+:RULE_ID: patent-claim-terms
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: LPR 4.2(a)
+:END:
+#+begin_quote
+No later than 14 days after service of the Final Non-Infringement Contentions, each party must serve on all other parties a list identifying or providing:
+#+end_quote
+List terms, proposed constructions, and any means-plus-function element details.
+
+** Confer within 7 days and select no more than 10 terms
+:PROPERTIES:
+:RULE_ID: patent-claim-construction-meet-confer
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: LPR 4.2(b)
+:END:
+#+begin_quote
+No later than 7 days after the exchange of claim terms and phrases, the parties must meet and confer and agree on no more than 10 terms or phrases for the court to construe.
+#+end_quote
+The rule allocates five terms to each side if they cannot agree.
+
+** File claim-construction cross-briefs within 35 days, max 25 pages
+:PROPERTIES:
+:RULE_ID: patent-cross-briefs
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:VALUE: 35
+:UNIT: days
+:LOCATOR: LPR 4.3(a)(1)
+:END:
+#+begin_quote
+No later than 35 days after the exchange of terms and phrases in LPR 4.2, the parties must simultaneously file cross-briefs for claim construction, which must not exceed 25 pages without leave of court.
+#+end_quote
+Simultaneous cross-briefs are limited to 25 pages absent leave.
+
+** Do not file claim-construction reply absent court request
+:PROPERTIES:
+:RULE_ID: patent-no-claim-construction-reply
+:TOPIC: patent-cases
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:LOCATOR: LPR 4.3(d)
+:END:
+#+begin_quote
+A party must not file a reply or surreply unless the court requests it.
+#+end_quote
+Replies and surreplies require court request.
+
+** File and cite joint patent and prosecution-history appendix
+:PROPERTIES:
+:RULE_ID: patent-joint-appendix
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:LOCATOR: LPR 4.3(c)(1)
+:END:
+#+begin_quote
+the parties must file and cite to a joint appendix containing the patents in dispute and the prosecution history for each patent.
+#+end_quote
+The appendix must be indexed, paginated, searchable, and bookmarked.
+
+** Serve expert disclosures 28 days after claim ruling or prior reports
+:PROPERTIES:
+:RULE_ID: patent-expert-disclosures
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:VALUE: 28
+:UNIT: days
+:LOCATOR: LPR 5.1(a)
+:END:
+#+begin_quote
+No later than 28 days after entry of the claim construction ruling, each party must make its initial expert witness disclosures required under Fed. R. Civ. P. 26 on issues for which the party bears the burden of proof.
+#+end_quote
+The rule separately sets disclosures for parties not bearing the burden and rebuttal experts.
+
+** Complete expert depositions within 35 days after rebuttal reports deadline
+:PROPERTIES:
+:RULE_ID: patent-expert-depositions
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 35
+:UNIT: days
+:LOCATOR: LPR 5.2
+:END:
+#+begin_quote
+Expert witness depositions must be completed no later than 35 days after the deadline to exchange expert rebuttal reports.
+#+end_quote
+Complete expert depositions by the deadline.
+
+** File dispositive motion within 28 days after expert depositions deadline
+:PROPERTIES:
+:RULE_ID: patent-dispositive-motion-deadline
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:VALUE: 28
+:UNIT: days
+:LOCATOR: LPR 6.1
+:END:
+#+begin_quote
+A dispositive motion must be filed no later than 28 days after the deadline for completing expert witness depositions.
+#+end_quote
+Dispositive motions are due 28 days after that deadline.
 
 * Verification
