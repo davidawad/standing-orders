@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-lassen",
+  "robots": {
+    "url": "https://www.lassen.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lassen.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.lassen.courts.ca.gov/divisions/appellatedivision",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lassen.courts.ca.gov/general-information/general-standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Appellate Division page says its judges are annually designated from Lassen, Plumas, Sierra and Modoc counties; it does not identify the current assignment. Current assignments are available from the Judicial Council or appellate clerk by inquiry. The general standing-orders index covers the trial court; no division-specific orders are linked."
+}
