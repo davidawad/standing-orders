@@ -17,13 +17,231 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
+
 * Summary
+These instructions establish filing and exchange deadlines for civil trial materials and require written motions for extensions. The parties must exchange and file witness and exhibit information, briefs, jury instructions, and other pretrial submissions on the stated schedule.
 
 * Rules
+** Seek leave to extend any pretrial deadline by written motion
+:PROPERTIES:
+:RULE_ID: deadline-extension
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Please Note 1, p. 1
+:END:
+#+begin_quote
+Counsel must seek leave of Court in the form of a written motion to extend any pretrial deadlines.
+#+end_quote
+Move in writing for leave to extend a pretrial deadline.
+
+** Weekend and federal-holiday deadlines roll to next working day
+:PROPERTIES:
+:RULE_ID: holiday-deadline
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: submission deadline falls on a weekend or federal holiday
+:LOCATOR: Please Note 2, p. 1
+:END:
+#+begin_quote
+Where a submission deadline falls on a weekend or a federal holiday, the deadline will be the next working day after the weekend or holiday.
+#+end_quote
+A deadline falling on a weekend or federal holiday moves to the next working day.
+
+** Exchange witness identification and exhibits thirty days before trial
+:PROPERTIES:
+:RULE_ID: initial-witness-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, p. 1
+:END:
+#+begin_quote
+The parties shall exchange exhibits no later than thirty (30) days before trial.
+#+end_quote
+Exchange exhibits and identify witnesses to the other parties no later than 30 days before trial.
+
+** File exhibit objections twenty-five days before trial with supporting material and authority
+:PROPERTIES:
+:RULE_ID: exhibit-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Objections to Exhibits, p. 1
+:END:
+#+begin_quote
+The parties shall file objections to before trial exhibits as follows: 1) identify the exhibit by number or letter; 2) attach a copy of the exhibit, or alternatively, if the exhibit is physical, attach a photograph and/or complete description of the exhibit; and 3) specify the Rule of Evidence or other legal authority upon which the objection is based.
+#+end_quote
+Identify each objected-to exhibit, attach it or a photo and description, and state the legal grounds for objection.
+
+** Jointly file consolidated witness and exhibit lists twenty-one days before trial
+:PROPERTIES:
+:RULE_ID: consolidated-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, p. 2
+:END:
+#+begin_quote
+The parties shall jointly file a before trial consolidated list of witnesses to be called at trial, which includes: 1) the name of the witness; 2) his or her title and relevance to the case; 3) a brief summary of the witness’s anticipated testimony; and 4) an estimate of the time necessary for counsel for all parties to examine the witness.
+#+end_quote
+Jointly file a consolidated witness list with identifying and testimony details; known witnesses omitted from it may not testify. Jointly file consolidated exhibit lists that distinguish stipulated and contested exhibits.
+
+** Email consolidated exhibit list in Word-compatible format
+:PROPERTIES:
+:RULE_ID: exhibit-list-email
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:LOCATOR: Pretrial Deadlines, p. 2
+:END:
+#+begin_quote
+Additionally, the parties shall email a copy of the Consolidated Exhibit List to: vazquezchambers@nmd.uscourts.gov in a format compatible with Microsoft Word.
+#+end_quote
+Email the consolidated exhibit list to chambers in a Word-compatible format.
+
+** File motions in limine thirty days before trial; responses due twenty-five days and replies twenty-one days before trial
+:PROPERTIES:
+:RULE_ID: limine-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, p. 2
+:END:
+#+begin_quote
+These deadlines do not include Daubert motions. Challenges pursuant to Responses to Motions in Twenty-five (25) days Daubert shall be made by the dispositive Limine before trial motions deadline as set forth in the scheduling order.
+#+end_quote
+File motions in limine 30 days before trial, responses 25 days before, and replies 21 days before; Daubert challenges follow the scheduling order.
+
+** Give notice and mark partial deposition designations
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Depositions, p. 3
+:END:
+#+begin_quote
+Counsel shall notify opposing counsel
+#+end_quote
+Give notice of intended deposition use 21 days before trial; highlight excerpts and use yellow for plaintiff and blue for defendant, except on cross-examination or rebuttal.
+
+** File trial briefs thirty days before trial
+:PROPERTIES:
+:RULE_ID: trial-briefs
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Memoranda of Law, p. 3
+:END:
+#+begin_quote
+The parties shall file trial briefs outlining the basic legal theories, anticipated evidence in support of such theories, and the legal basis of any anticipated evidentiary disputes.
+#+end_quote
+File trial briefs explaining legal theories, anticipated supporting evidence, and anticipated evidentiary disputes.
+
+** Confer and file an agreed statement of the case thirty days before trial
+:PROPERTIES:
+:RULE_ID: joint-case-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Joint Statement of the Case, p. 3
+:END:
+#+begin_quote
+The parties must confer and file an agreed upon statement of the case that will be read to the jury panel during jury selection.
+#+end_quote
+Confer and file an agreed statement that clearly explains the factual and legal issues.
+
+** Exchange voir dire five working days before trial and raise objections three working days before trial
+:PROPERTIES:
+:RULE_ID: voir-dire-exchange-objections
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Voir Dire, p. 4
+:END:
+#+begin_quote
+Requested voir dire shall be exchanged between counsel and filed with the Court by the deadline contained herein.
+#+end_quote
+Exchange and file requested voir dire five working days before trial; objections to opponent voir dire must be filed at least three working days before trial.
+
+** Submit two complete numbered or lettered exhibit courtesy copies twenty-five days before trial
+:PROPERTIES:
+:RULE_ID: exhibit-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: copies
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, p. 4
+:END:
+#+begin_quote
+complete, numbered or lettered courtesy copies of exhibits, in notebooks, to the Court at the pre-trial conference
+#+end_quote
+Submit two complete exhibit notebooks at the pretrial conference, 25 days before trial.
 
 * Verification
