@@ -17,13 +17,595 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The parties may use these expedited procedures in a civil case by agreement, subject to the Court’s approval; they operate as default rules and replace inconsistent federal and local rules. The procedures set accelerated pretrial and trial dates, short discovery and motion limits, and a mandatory judicial settlement conference. They also limit expert testimony and post-trial motions and set jury, trial-time, and new-trial rules.
 
 * Rules
+** Modifying the expedited procedures requires Judge McCormick’s approval
+:PROPERTIES:
+:RULE_ID: modify-with-court-approval
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Optional Expedited Trial Procedure, opening paragraph, p. 1
+:END:
+#+begin_quote
+Subject to the approval of Judge McCormick, the parties may agree to modify these procedures.
+#+end_quote
+The parties may agree to change these default procedures only with Judge McCormick’s approval.
+
+** Expedited procedures control conflicts with federal and local rules
+:PROPERTIES:
+:RULE_ID: expedited-procedures-control-conflicts
+:TOPIC: other
+:PROPOSED_TOPIC: expedited-trial-procedure
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Applicable Rules, p. 1
+:END:
+#+begin_quote
+The provisions of this procedure, as approved by the Court, shall supersede and govern over any inconsistencies or conflicts that arise between it and the Federal Rules of Civil Procedure or the Local Rules of this Court.
+#+end_quote
+Once approved, these procedures govern over inconsistent federal or local rules.
+
+** Other federal, evidence, and local rules continue to apply
+:PROPERTIES:
+:RULE_ID: other-rules-continue
+:TOPIC: other
+:PROPOSED_TOPIC: expedited-trial-procedure
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Applicable Rules, p. 1
+:END:
+#+begin_quote
+Otherwise, all Federal Rules of Civil Procedure, Rules of Evidence, and Local Rules shall apply.
+#+end_quote
+Rules not inconsistent with the approved expedited procedure remain applicable.
+
+** Pretrial conference no later than 150 days after approval
+:PROPERTIES:
+:RULE_ID: pretrial-conference-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 150
+:UNIT: days
+:LOCATOR: Scheduling and Trial Date, p. 1
+:END:
+#+begin_quote
+The pretrial conference shall be held no later than 150 days
+#+end_quote
+The pretrial conference must occur within 150 days after the expedited agreement is approved by the Court.
+
+** Trial no later than 180 days after approval
+:PROPERTIES:
+:RULE_ID: trial-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 180
+:UNIT: days
+:LOCATOR: Scheduling and Trial Date, p. 1
+:END:
+#+begin_quote
+trial no later than 180 days after this agreement is approved by the Court.
+#+end_quote
+Trial must occur within 180 days after the expedited agreement is approved by the Court.
+
+** Extensions are strongly discouraged
+:PROPERTIES:
+:RULE_ID: extensions-discouraged
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Scheduling and Trial Date, p. 1
+:END:
+#+begin_quote
+Extensions are strongly discouraged.
+#+end_quote
+The procedures discourage extending the accelerated schedule.
+
+** Each side may receive at most one extension of up to 14 days absent compelling circumstances
+:PROPERTIES:
+:RULE_ID: extension-limit
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:CONDITION: absent compelling circumstances supporting a longer extension
+:LOCATOR: Scheduling and Trial Date, p. 1
+:END:
+#+begin_quote
+Each side will be limited to one extension not to exceed 14 days, absent a showing of compelling circumstances in favor of a longer extension.
+#+end_quote
+Each side is limited to one extension of no more than 14 days unless compelling circumstances support a longer extension.
+
+** Discovery is limited to 120 days
+:PROPERTIES:
+:RULE_ID: discovery-period
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 120
+:UNIT: days
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+Up to 120 days will be allowed for discovery.
+#+end_quote
+The procedure allows up to 120 days for discovery.
+
+** Each side may serve no more than 10 interrogatories
+:PROPERTIES:
+:RULE_ID: interrogatory-limit
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: copies
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+Discovery shall be limited to 10 interrogatories,
+#+end_quote
+Each side is limited to 10 interrogatories.
+
+** Each side may serve no more than 10 document requests
+:PROPERTIES:
+:RULE_ID: document-request-limit
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: copies
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+10 document requests,
+#+end_quote
+Each side is limited to 10 document requests.
+
+** Each side may serve no more than 10 requests for admission
+:PROPERTIES:
+:RULE_ID: admission-request-limit
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: copies
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+10 requests for admission,
+#+end_quote
+Each side is limited to 10 requests for admission.
+
+** Each side has a total of 10 hours for depositions
+:PROPERTIES:
+:RULE_ID: deposition-time-limit
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: hours
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+and 10 hours total of depositions, per side.
+#+end_quote
+Each side has 10 hours total for depositions.
+
+** Deposition time includes fact and expert witnesses
+:PROPERTIES:
+:RULE_ID: deposition-time-includes-experts
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+The deposition time limit encompasses fact witnesses and expert witnesses.
+#+end_quote
+The 10-hour deposition allowance covers both fact and expert witnesses.
+
+** Discovery motions due at least 30 days before discovery ends
+:PROPERTIES:
+:RULE_ID: discovery-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+Discovery motions shall be filed no later than 30 days before the end of the discovery period.
+#+end_quote
+File discovery motions no later than 30 days before the discovery period ends.
+
+** Parties are encouraged to use the Court’s informal discovery procedure
+:PROPERTIES:
+:RULE_ID: informal-discovery-encouraged
+:TOPIC: discovery-disputes
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+The parties are strongly encouraged to use the Court’s informal discovery procedure, available at
+#+end_quote
+The Court strongly encourages parties to use its informal discovery process.
+
+** Motions to dismiss and oppositions are limited to 15 pages
+:PROPERTIES:
+:RULE_ID: dismissal-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: pages
+:LOCATOR: Restrictions on Motion Practice, p. 1
+:END:
+#+begin_quote
+Motions to dismiss and oppositions are limited to 15 pages.
+#+end_quote
+Motions to dismiss and their oppositions may not exceed 15 pages.
+
+** Summary judgment and Daubert motions and oppositions are limited to 25 pages
+:PROPERTIES:
+:RULE_ID: summary-judgment-daubert-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: Restrictions on Motion Practice, p. 1
+:END:
+#+begin_quote
+Motions for summary judgment, Daubert motions, and their respective oppositions are limited to 25 pages.
+#+end_quote
+Summary judgment and Daubert motions, along with their oppositions, may not exceed 25 pages.
+
+** Evidentiary attachments must be strictly necessary to decide the motion
+:PROPERTIES:
+:RULE_ID: evidentiary-attachments-necessary
+:TOPIC: other
+:PROPOSED_TOPIC: evidentiary-attachments
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Restrictions on Motion Practice, p. 1
+:END:
+#+begin_quote
+Evidentiary attachments are limited to material strictly
+necessary to the determination of the motion.
+#+end_quote
+Attach only evidence strictly necessary for the Court to decide the motion.
+
+** Reply briefs require leave of Court
+:PROPERTIES:
+:RULE_ID: reply-requires-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: Restrictions on Motion Practice, p. 1
+:END:
+#+begin_quote
+Reply briefs will not be allowed
+#+end_quote
+A reply brief may not be filed without leave of Court.
+
+** Replies allowed by leave are limited to 5 pages
+:PROPERTIES:
+:RULE_ID: reply-page-limit
+:TOPIC: page-limit
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:CONDITION: when allowed by leave of Court
+:LOCATOR: Restrictions on Motion Practice, p. 1
+:END:
+#+begin_quote
+and when allowed will be limited to 5 pages.
+#+end_quote
+A reply permitted by the Court may not exceed five pages.
+
+** A judicial settlement conference is required in every covered case
+:PROPERTIES:
+:RULE_ID: mandatory-judicial-settlement-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Settlement Conference, p. 2
+:END:
+#+begin_quote
+A judicial settlement conference will be required for all cases which are
+subject to this procedure.
+#+end_quote
+Every case using the expedited procedure must have a judicial settlement conference.
+
+** Parties may pursue other forms of ADR
+:PROPERTIES:
+:RULE_ID: other-adr-permitted
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Settlement Conference, p. 2
+:END:
+#+begin_quote
+The parties may engage in other forms of ADR as in any other case.
+#+end_quote
+The procedure does not restrict parties from using other forms of alternative dispute resolution.
+
+** Each party may call no more than one expert witness absent permission or agreement
+:PROPERTIES:
+:RULE_ID: expert-witness-limit
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 1
+:UNIT: copies
+:CONDITION: unless permitted by the Court or agreed by the parties
+:LOCATOR: Expert Witnesses, p. 2
+:END:
+#+begin_quote
+No party shall call more than one expert witness to testify, unless
+permitted by the Court or by agreement of the parties.
+#+end_quote
+A party may call one expert witness unless the Court permits or the parties agree to more.
+
+** Jury trials use six jurors, or may proceed with five if a juror cannot serve through deliberations
+:PROPERTIES:
+:RULE_ID: jury-size
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 6
+:UNIT: copies
+:CONDITION: trial may proceed before 5 jurors if a juror cannot serve through conclusion of trial and deliberations
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+Jury trial will be before 6 jurors and may proceed before 5 jurors if a
+juror is unable to serve through conclusion of trial and deliberations.
+#+end_quote
+A jury trial has six jurors, but may continue with five if a juror becomes unable to serve through the end of trial and deliberations.
+
+** The Court conducts voir dire
+:PROPERTIES:
+:RULE_ID: court-conducts-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: voir-dire
+:CASE_TYPES: civil
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+The court shall conduct all voir dire
+#+end_quote
+The Court conducts all voir dire.
+
+** The Court sets time limits for opening statements and closing argument
+:PROPERTIES:
+:RULE_ID: court-sets-argument-time
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+and shall determine time limits for opening
+statements and closing argument.
+#+end_quote
+The Court determines the time allowed for opening statements and closing argument.
+
+** Each side has three hours to present evidence
+:PROPERTIES:
+:RULE_ID: evidence-presentation-time
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 3
+:UNIT: hours
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+Each side shall have 3 hours to present
+ evidence, not including time for opening statement and time for closing
+argument.
+#+end_quote
+Each side has three hours for evidence; opening statements and closing argument do not count against that time.
+
+** Bench trials have no findings of fact or conclusions of law
+:PROPERTIES:
+:RULE_ID: no-findings-bench-trial
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: non-jury trials
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+There shall be no findings of fact or conclusions of law in non-jury
+trials.
+#+end_quote
+The Court makes no findings of fact or conclusions of law in a non-jury trial.
+
+** Parties may stipulate to maximum and minimum awards, including attorney fees
+:PROPERTIES:
+:RULE_ID: award-limits-by-stipulation
+:TOPIC: trial-procedures
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+The parties may stipulate to a maximum and minimum award for all
+claims, including attorneys’ fees.
+#+end_quote
+Parties may stipulate to both a maximum and minimum award covering all claims and attorney fees.
+
+** Parties may stipulate to waive appeal from the final judgment
+:PROPERTIES:
+:RULE_ID: appeal-waiver-stipulation
+:TOPIC: trial-procedures
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+The parties may also stipulate that there will be no appeal from the final judgment.
+#+end_quote
+Parties may agree that neither will appeal the final judgment.
+
+** Parties are highly encouraged to stipulate to facts
+:PROPERTIES:
+:RULE_ID: fact-stipulations-encouraged
+:TOPIC: trial-procedures
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Trial, p. 2
+:END:
+#+begin_quote
+The parties are highly encouraged to stipulate to facts, thereby streamlining the presentation of evidence.
+#+end_quote
+The Court strongly encourages fact stipulations to streamline the evidence presentation.
+
+** Post-trial motions are limited to the listed categories
+:PROPERTIES:
+:RULE_ID: posttrial-motion-categories
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Post-trial Motions, p. 2
+:END:
+#+begin_quote
+Post-trial motions shall be limited to determination of costs and
+attorneys’ fees, correcting a judgment for clerical error, conforming the verdict
+ to the agreement, enforcement of judgment, and motions for a new trial.
+#+end_quote
+Only motions addressing costs and attorney fees, clerical correction, conformity of verdict to agreement, judgment enforcement, or a new trial are allowed after trial.
+
+** New-trial motions due within 10 days after notice of verdict entry
+:PROPERTIES:
+:RULE_ID: new-trial-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Post-trial Motions, p. 2
+:END:
+#+begin_quote
+Motions for a new trial shall be filed within 10 days after notice of entry of a verdict
+#+end_quote
+File a new-trial motion within 10 days after notice that the verdict has been entered.
+
+** New-trial motions are limited to the specified forms of misconduct or undue means
+:PROPERTIES:
+:RULE_ID: new-trial-motion-grounds
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Post-trial Motions, p. 2
+:END:
+#+begin_quote
+and are limited to judicial misconduct that materially affected the substantial rights of a party, jury misconduct, or corruption, fraud, or other undue means employed in the proceedings of the Court or jury.
+#+end_quote
+A new-trial motion is limited to the listed grounds: material judicial misconduct, jury misconduct, or corruption, fraud, or other undue means.
+
+** A party may seek leave to withdraw for good cause
+:PROPERTIES:
+:RULE_ID: withdrawal-for-good-cause
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: good cause
+:LOCATOR: Termination, p. 2
+:END:
+#+begin_quote
+A party may seek leave of Court to withdraw from this expedited
+procedure. Such motions will be granted only upon a showing of good cause.
+#+end_quote
+A party may move to leave the procedure, but must show good cause for the Court to grant the request.
 
 * Verification
