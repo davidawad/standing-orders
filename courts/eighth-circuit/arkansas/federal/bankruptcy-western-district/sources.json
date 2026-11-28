@@ -1,0 +1,55 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "arwb",
+  "robots": {
+    "url": "https://www.arwb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.arwb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/judge-bianca-m-rucker$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bianca-m-rucker",
+      "url": "https://www.arwb.uscourts.gov/content/judge-bianca-m-rucker",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.arwb.uscourts.gov/content/judge-bianca-m-rucker"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.arwb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/arb/files/(GeneralOrder16|GeneralOrder20|GeneralOrder22|GeneralOrder24|Amendment%20General%20Order%20No.%2024|GeneralOrder29|GeneralOrder31|GeneralOrder35|GeneralOrder37|General%20Order%2042|Telephonic%20Hearings%20on%20Reaffirmation%20Agreements)\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.arwb.uscourts.gov/court-info/local-rules-and-orders",
+      "reason": "Navigation page to the separately reviewed local rules, general orders, and administrative orders indexes."
+    },
+    {
+      "url": "https://www.arwb.uscourts.gov/local-rules",
+      "reason": "Current local rules are comprehensive rules, not separate standing orders or practice standards."
+    },
+    {
+      "url": "https://www.are.uscourts.gov/sites/are/files/general-ordes/GO44.pdf",
+      "reason": "Eastern District of Arkansas order; not issued for the Western District."
+    }
+  ],
+  "quirks": "The site is shared by the Eastern and Western Districts. /judges-information lists all judges; Judge Rucker is the Western District judge (her chambers page uses arwb.uscourts.gov; Jones and Taylor use areb.uscourts.gov). The site uses Drupal 7 and plain curl works with its default User-Agent. robots.txt requests a 10-second crawl delay; set FETCH_DELAY=10. The General Orders index mixes current and revoked/administrative matters; the recipe selects current practice-facing orders. The judge page itself contains telephonic hearing participation instructions. The judge list is shared across both Arkansas bankruptcy districts: Jones and Taylor use Eastern-district chambers contacts, while Rucker uses Western-district contacts. No case initials or courtroom are published on Rucker\u2019s chamber page."
+}
