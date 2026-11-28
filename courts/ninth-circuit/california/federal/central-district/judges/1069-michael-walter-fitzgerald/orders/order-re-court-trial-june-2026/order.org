@@ -17,13 +17,410 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets deadlines and procedures for court trials, including discovery, motions, settlement, pretrial submissions, exhibits, and courtroom conduct. It requires parties to meet and confer on disputed evidence and sets trial preparation schedules. It also governs witness examination, depositions, exhibit handling, and advance notice of difficult legal issues.
 
 * Rules
+** Notice motions to amend or add parties by the cut-off
+:PROPERTIES:
+:RULE_ID: amendment-motion-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.A, p. 3
+:END:
+#+begin_quote
+All motions to add parties or to amend the pleadings must be noticed to be heard on or before the cut-off date.
+#+end_quote
+Have amendment and joinder motions heard by the set cut-off.
+
+** Complete discovery and related motion hearings by the discovery cut-off
+:PROPERTIES:
+:RULE_ID: discovery-cutoff-completion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:LOCATOR: § I.B.1, p. 3
+:END:
+#+begin_quote
+This is not the date by which discovery requests must be served; it is the date by which all discovery, including all hearings on any related motions, is to be completed.
+#+end_quote
+Complete discovery and related motion hearings by the cut-off.
+
+** Confer on discovery motions early enough to complete discovery before cut-off
+:PROPERTIES:
+:RULE_ID: discovery-motion-advance
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § I.B.3-4, p. 3
+:END:
+#+begin_quote
+Any motion challenging the adequacy of discovery responses must be filed, served, and calendared sufficiently in advance of the discovery cut-off date to permit the responses to be obtained before that date if the motion is granted.
+#+end_quote
+Schedule discovery motions early enough to obtain the ordered responses before the cut-off.
+
+** Serve written discovery early enough to challenge deficient responses
+:PROPERTIES:
+:RULE_ID: written-discovery-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § I.B.5, p. 4
+:END:
+#+begin_quote
+All interrogatories, requests for production of documents and requests for admissions must be served sufficiently in advance of the discovery cut-off date to permit the discovering party enough time to challenge (via motion practice) responses deemed to be deficient.
+#+end_quote
+Serve written discovery with enough time to bring any necessary motion before the cut-off.
+
+** Make expert disclosures in writing and begin expert discovery promptly
+:PROPERTIES:
+:RULE_ID: expert-discovery-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § I.B.6, p. 4
+:END:
+#+begin_quote
+All disclosures must be made in writing. The parties should begin expert discovery shortly after the initial designation of experts.
+#+end_quote
+Make expert disclosures in writing and start expert discovery soon after designation.
+
+** Have motions heard by the motion cut-off
+:PROPERTIES:
+:RULE_ID: motion-hearing-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.C.1, p. 4
+:END:
+#+begin_quote
+All motions must be noticed so that the hearing takes place on or before the motion cut-off date.
+#+end_quote
+Notice all motions for hearing by the motion cut-off.
+
+** Provide mandatory chambers copies without envelopes
+:PROPERTIES:
+:RULE_ID: chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § I.C.2, p. 4
+:END:
+#+begin_quote
+Counsel must provide Chambers with mandatory Chambers copies of all documents. Chambers copies should not be put in envelopes.
+#+end_quote
+Provide chambers copies of all documents and do not put them in envelopes.
+
+** Complete the Court-Directed ADR settlement conference by the Court's date
+:PROPERTIES:
+:RULE_ID: adr-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: § I.D, p. 4
+:END:
+#+begin_quote
+Counsel must complete a settlement conference under the Court-Directed ADR Program no later than the date set by the Court.
+#+end_quote
+Complete the required settlement conference by the deadline set by the Court.
+
+** All parties and corporate principals must personally attend settlement before trial
+:PROPERTIES:
+:RULE_ID: settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: § I.D, p. 5
+:END:
+#+begin_quote
+No case will proceed to trial unless all parties, including the principals of all corporate parties, have appeared personally at a settlement conference.
+#+end_quote
+Trial requires personal attendance at a settlement conference by all parties and corporate principals.
+
+** Submit pretrial filings by the court's 21-day, 14-day, and 7-day deadlines
+:PROPERTIES:
+:RULE_ID: pretrial-filing-schedule
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: § II.A.3, p. 6
+:END:
+#+begin_quote
+At least 21 days before final pretrial conference:
+#+end_quote
+File memoranda, witness lists, joint exhibit list, and motions in limine 21 days before the conference; the proposed pretrial order, case statement, and limine oppositions 14 days before; findings and direct-testimony summaries 21 days before trial; and any trial briefs and marked opposing findings seven days before trial.
+
+** Witness lists must describe testimony and estimate direct and cross time
+:PROPERTIES:
+:RULE_ID: witness-list-detail
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:CASE_TYPES: civil
+:LOCATOR: § II.A.4, p. 6
+:END:
+#+begin_quote
+the witness lists must include a brief description (one or two paragraphs) of the testimony and a time estimate for both direct and cross-examination (separately stated).
+#+end_quote
+Give a one- or two-paragraph testimony description and separate direct and cross examination estimates for each witness.
+
+** Limit motions in limine to five per party and ten pages
+:PROPERTIES:
+:RULE_ID: limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: copies
+:LOCATOR: § II.B, p. 7
+:END:
+#+begin_quote
+Each party is limited to five (5) motions in limine, unless the Court grants leave to file additional motions. All motions and oppositions are limited to ten (10) pages in length.
+#+end_quote
+Each party may file up to five motions in limine; each motion and opposition is limited to ten pages absent leave.
+
+** Meet and confer about disputed evidence before filing limine motions
+:PROPERTIES:
+:RULE_ID: limine-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:LOCATOR: § II.B, p. 7
+:END:
+#+begin_quote
+Counsel are to meet and confer with opposing counsel to determine whether opposing counsel intend to introduce the disputed evidence and to attempt to reach an agreement that would obviate the motion.
+#+end_quote
+Check whether the opponent plans to offer the evidence and attempt to resolve the dispute.
+
+** No reply briefs on motions in limine
+:PROPERTIES:
+:RULE_ID: limine-no-replies
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:CONDITION: motion in limine
+:LOCATOR: § II.B, p. 7
+:END:
+#+begin_quote
+reply briefs will not be accepted.
+#+end_quote
+The Court will not accept replies on motions in limine.
+
+** File proposed findings and conclusions 21 days before trial when required
+:PROPERTIES:
+:RULE_ID: findings-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: findings of fact and conclusions of law are required
+:LOCATOR: § II.C.1, p. 7
+:END:
+#+begin_quote
+counsel for each party shall, no later than 21 days before trial, file with the Court and serve on opposing counsel that party’s proposed findings of fact and conclusions of law in the format specified in Local Rule 52-3.
+#+end_quote
+File and serve proposed findings and conclusions in the specified format 21 days before trial.
+
+** Mark the opponent's proposed findings seven days before trial
+:PROPERTIES:
+:RULE_ID: opposing-findings-markup
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § II.C.2, p. 7
+:END:
+#+begin_quote
+Seven days before the trial date, each counsel shall file with the Court and serve on opposing counsel a copy of the opposing party’s proposed findings of fact and conclusions of law, marked as follows:
+#+end_quote
+File and serve the opponent's proposed findings marked to show disputed, admitted, and irrelevant portions.
+
+** Submit exhibits in indexed binders and provide the required trial copies
+:PROPERTIES:
+:RULE_ID: exhibit-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § II.D.1-2, pp. 8-9
+:END:
+#+begin_quote
+Exhibits must be placed in three-ring binders indexed by exhibit number with tabs or dividers on the right side.
+#+end_quote
+Submit the original and two copies in binders with right-side tabs and indexed spines; provide the CRD the specified original and copy binders, exhibit lists, and witness lists on the first trial day.
+
+** Confer at least ten days before trial about exhibit foundation and admissibility
+:PROPERTIES:
+:RULE_ID: exhibit-stipulation
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § II.D.3, p. 9
+:END:
+#+begin_quote
+All counsel are to meet not later than ten days before trial and to stipulate, so far as is possible, to foundation, to waiver of the best evidence rule and to those exhibits that may be received into evidence at the start of the trial.
+#+end_quote
+Meet by ten days before trial and stipulate where possible on foundation, best evidence waiver, and exhibits admissible at the outset.
+
+** Use the lectern and obtain permission before approaching the CRD or witness box
+:PROPERTIES:
+:RULE_ID: lectern-and-approach
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.A.1, III.C.2, p. 9-10
+:END:
+#+begin_quote
+Counsel must use the lectern.
+#+end_quote
+Use the lectern and seek permission before approaching the CRD or witness box.
+
+** State only the legal ground when objecting
+:PROPERTIES:
+:RULE_ID: concise-objections
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.B.2, p. 10
+:END:
+#+begin_quote
+When objecting, counsel must rise to state the objection and state only that counsel objects and the legal ground of objection.
+#+end_quote
+Stand and state only the objection and its legal ground unless granted permission to argue further.
+
+** Address courtroom remarks to the Court
+:PROPERTIES:
+:RULE_ID: address-court
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.C.3, p. 10
+:END:
+#+begin_quote
+Counsel should address all remarks to the Court.
+#+end_quote
+Direct courtroom remarks to the Court.
+
+** Keep witnesses available and notify the CRD about accommodations
+:PROPERTIES:
+:RULE_ID: witness-availability-accommodation
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.D.2-4, p. 11
+:END:
+#+begin_quote
+If a witness was on the stand at a recess or adjournment, counsel who called the witness shall ensure the witness is back on the stand and ready to proceed when trial resumes.
+#+end_quote
+Have witnesses ready to resume and notify the CRD in advance of accommodation needs; a party may be deemed rested if witnesses are unavailable.
+
+** Show new exhibits to opposing counsel before the court session
+:PROPERTIES:
+:RULE_ID: show-new-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.E.3, p. 11
+:END:
+#+begin_quote
+Counsel must show a new exhibit to opposing counsel before the court session in which it is mentioned.
+#+end_quote
+Show a new exhibit to opposing counsel before mentioning it in court.
+
+** Lodge trial depositions with the CRD by the first trial day
+:PROPERTIES:
+:RULE_ID: lodge-trial-depositions
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § III.F.1, p. 12
+:END:
+#+begin_quote
+All depositions to be used at trial, either as evidence or for impeachment, must be lodged with the CRD on the first day of trial or such earlier date as the Court may order.
+#+end_quote
+Lodge each deposition intended for trial use by the first trial day or earlier if ordered.
+
+** Give advance notice of anticipated difficult legal or evidentiary issues
+:PROPERTIES:
+:RULE_ID: advance-issue-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.H, p. 13
+:END:
+#+begin_quote
+If any counsel have reason to anticipate that a difficult question of law or evidence will necessitate legal argument requiring research or briefing, counsel must give the Court advance notice.
+#+end_quote
+Give the Court advance notice when a difficult issue will require researched or briefed argument.
 
 * Verification

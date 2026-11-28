@@ -17,13 +17,401 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets criminal motion, discovery, trial preparation, and courtroom procedures. It requires counsel to confer before motions, meet deadlines tied to hearings and trial, and provide specified materials for trial and jury deliberations. It also addresses filings in multi-defendant cases and conduct during trial.
 
 * Rules
+** Pleadings identify the defendants they concern
+:PROPERTIES:
+:RULE_ID: pleading-defendant-identification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § A.1, p. 1
+:END:
+#+begin_quote
+The captioned title of every pleading shall contain the name of the first-listed defendant as well as the name(s) and number(s) (in the order listed in the Indictment) of the particular defendant(s) to whom the pleading applies, unless the document applies to all defendants.
+#+end_quote
+Identify the first-listed defendant and each defendant to whom a filing applies, except when it covers all defendants.
+
+** Custody-status documents should include the known registration number
+:PROPERTIES:
+:RULE_ID: custody-registration-number
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: registration number is known
+:LOCATOR: § A.1, p. 1
+:END:
+#+begin_quote
+The individual defendant’s registration number (if known) should be provided on any document pertaining to defendant’s custody status (e.g., requests for transfer, medical requests).
+#+end_quote
+Include the known registration number on custody-status documents.
+
+** Docket each item only to the defendants it concerns
+:PROPERTIES:
+:RULE_ID: docket-by-defendant
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § A.1, p. 1
+:END:
+#+begin_quote
+All parties shall docket items only as to the particular defendant(s) the item pertains to, not as to all defendants, unless the item pertains to all.
+#+end_quote
+Docket an item only to affected defendants unless it applies to all.
+
+** Provide mandatory paper chambers copies by the next court day
+:PROPERTIES:
+:RULE_ID: mandatory-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § A.2, p. 1
+:END:
+#+begin_quote
+Mandatory paper Chambers copies of all e-filed documents must be delivered to Judge Fitzgerald’s mailbox outside the Clerk's Office on the Fourth Floor of the First Street Courthouse, no later than 5:00 p.m. on the first court day after the filing date, or on the same day if priority processing is requested.
+#+end_quote
+Deliver paper chambers copies by 5 p.m. on the next court day, or the same day if priority processing is requested.
+
+** Meet and confer before filing motions
+:PROPERTIES:
+:RULE_ID: motion-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § B.3, p. 2
+:END:
+#+begin_quote
+Counsel must meet and confer with opposing counsel and attempt to resolve the issue before filing a motion.
+#+end_quote
+Try to resolve an issue with opposing counsel before moving.
+
+** State a time estimate for motions expected to take over thirty minutes
+:PROPERTIES:
+:RULE_ID: motion-time-estimate
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 30
+:UNIT: minutes
+:LOCATOR: § B.3, p. 2
+:END:
+#+begin_quote
+Motions expected to take more than one-half hour of court time must include a time estimate beneath the hearing date on the face page of the motion.
+#+end_quote
+Put the estimate beneath the hearing date on the first page.
+
+** Schedule motions and status conferences on Monday at 1:30 p.m.
+:PROPERTIES:
+:RULE_ID: monday-motion-hearings
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief case-management-conference
+:CASE_TYPES: criminal
+:LOCATOR: § B.4, p. 2
+:END:
+#+begin_quote
+Hearings on motions and Status Conferences are held on Mondays, at 1:30 p.m.
+#+end_quote
+Motion hearings and status conferences are set for Monday at 1:30 p.m.
+
+** File pretrial motions three weeks before hearing
+:PROPERTIES:
+:RULE_ID: pretrial-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § B.5, p. 2
+:END:
+#+begin_quote
+Motions shall be filed three weeks prior to the hearing;
+#+end_quote
+File pretrial motions three weeks before the hearing.
+
+** File oppositions or notices of non-opposition two weeks before hearing
+:PROPERTIES:
+:RULE_ID: pretrial-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § B.5, p. 2
+:END:
+#+begin_quote
+oppositions, or notice of non-opposition, shall be filed two weeks prior to the hearing;
+#+end_quote
+File opposition or notice of non-opposition two weeks before the hearing.
+
+** File any reply one week before hearing
+:PROPERTIES:
+:RULE_ID: pretrial-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § B.5, p. 2
+:END:
+#+begin_quote
+and replies, if any, shall be filed one week prior to the hearing.
+#+end_quote
+A reply may be filed one week before hearing.
+
+** Meet and confer to resolve informal discovery disputes before a motion
+:PROPERTIES:
+:RULE_ID: discovery-motion-conferral
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § B.7, p. 2
+:END:
+#+begin_quote
+Counsel shall meet and confer with opposing counsel to resolve informal discovery disputes prior to filing a motion for discovery.
+#+end_quote
+Try to resolve informal discovery disputes before filing a motion.
+
+** Discovery motions must detail the request, basis, and prior response
+:PROPERTIES:
+:RULE_ID: discovery-motion-content
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § B.7, p. 2
+:END:
+#+begin_quote
+All discovery motions shall state with particularity what is requested, the basis for the request, whether discovery has been requested and opposing counsel’s response to such request.
+#+end_quote
+Specify the requested discovery, its basis, prior requests, and opposing counsel's response.
+
+** Government must produce discovered Brady evidence forthwith
+:PROPERTIES:
+:RULE_ID: brady-disclosure
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § C, p. 3
+:END:
+#+begin_quote
+On government counsel’s discovery of any evidence within the scope of Brady v.Maryland, 373 U.S. 83 (1963), and related cases, such evidence shall be produced forthwith to counsel for the defendant.
+#+end_quote
+Government counsel must promptly produce discovered Brady material to defense counsel.
+
+** Government must disclose whether surveillance evidence and informant testimony exist
+:PROPERTIES:
+:RULE_ID: surveillance-informant-disclosure
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § C, p. 3
+:END:
+#+begin_quote
+Counsel for the government also shall disclose to counsel for defendant the existence or non-existence of (1) evidence obtained by electronic surveillance, and (2) testimony by a government informant.
+#+end_quote
+Government counsel must disclose the existence or non-existence of both categories.
+
+** Government must file trial memorandum one week before trial
+:PROPERTIES:
+:RULE_ID: government-trial-memorandum
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § E.1, p. 4
+:END:
+#+begin_quote
+No later than one week before trial, counsel for the government shall file with the Court a trial memorandum setting forth a factual summary of the government’s case, a statement of the charges and the elements of each charge, an estimate of the length of the government’s case in chief, including anticipated cross-examination, the names of witnesses the government intends to call and a discussion of relevant legal and evidentiary issues as applied to the facts of the particular case.
+#+end_quote
+The memorandum must state the case facts, charges and elements, time estimate, witnesses, and relevant legal and evidentiary issues.
+
+** Provide case-specific glossary one week before trial
+:PROPERTIES:
+:RULE_ID: trial-glossary
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § E.9, p. 6
+:END:
+#+begin_quote
+At least one week before trial, the parties must provide a case-specific glossary for the court reporter that includes applicable medical, scientific or technical terms, gang terms, slang, the names and spellings of case names likely to be cited, street/city/country names, all parties/agents/departments/entities involved in the case, names of people interviewed/deposed, names of family members, friends, or others who might be mentioned, and other case-specific terminology.
+#+end_quote
+Provide the court reporter a glossary of pertinent technical terms, names, and other case-specific terminology.
+
+** Submit joint jury instructions and a joint verdict form
+:PROPERTIES:
+:RULE_ID: joint-instructions-verdict
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:CASE_TYPES: criminal
+:LOCATOR: § F.2, p. 7
+:END:
+#+begin_quote
+The parties must submit JOINT jury instructions and a JOINT proposed verdict form.
+#+end_quote
+Submit joint instructions and a joint proposed verdict form.
+
+** Do not use disputed charts or exhibit enlargements without agreement or a court ruling
+:PROPERTIES:
+:RULE_ID: disputed-demonstratives
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § E.12, p. 6
+:END:
+#+begin_quote
+Counsel shall not attempt to display or use any charts or enlargements of exhibits unless all counsel have agreed to their use or objections have been heard and a ruling has been made by the Court.
+#+end_quote
+Use disputed demonstratives only by agreement or after the Court rules on objections.
+
+** Do not argue law or the case in opening statements
+:PROPERTIES:
+:RULE_ID: no-legal-argument-opening
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § G.4, p. 9
+:END:
+#+begin_quote
+Counsel shall not discuss the law or argue the case in opening statements.
+#+end_quote
+Opening statements may not argue the law or the case.
+
+** Do not use speaking objections
+:PROPERTIES:
+:RULE_ID: concise-objections
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § G.6, p. 9
+:END:
+#+begin_quote
+No “speaking objections” are allowed. When objecting, counsel shall stand, state only the legal ground of the objection, e.g., hearsay, irrelevant, etc.
+#+end_quote
+Stand and state only the legal ground without arguing before the jury.
+
+** Address remarks to the Court and question witnesses from the lectern
+:PROPERTIES:
+:RULE_ID: trial-address-and-lectern
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § G.3, G.9, pp. 9-10
+:END:
+#+begin_quote
+In trial, all remarks shall be addressed to the Court.
+#+end_quote
+Address remarks to the Court and conduct witness questioning from the lectern.
+
+** Do not use first names for witnesses over fourteen
+:PROPERTIES:
+:RULE_ID: witness-first-names
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:CONDITION: witness is over 14 years old
+:LOCATOR: § G.5, p. 9
+:END:
+#+begin_quote
+Counsel shall not refer to any witness -- including a client -- over 14 years of age by his/her first name during trial.
+#+end_quote
+Do not refer to a witness older than fourteen by first name alone.
+
+** Provide copies to the Court and opponent before showing a document to a witness
+:PROPERTIES:
+:RULE_ID: witness-document-copies
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § G.10, p. 10
+:END:
+#+begin_quote
+No document shall be placed before a witness unless a copy has been provided to the Court and opposing counsel.
+#+end_quote
+Provide the Court and opposing counsel copies before placing a document before a witness.
+
+** Do not offer a stipulation without conferring and reaching agreement
+:PROPERTIES:
+:RULE_ID: stipulation-agreement
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § G.11, p. 10
+:END:
+#+begin_quote
+Counsel should not offer a stipulation without having conferred with opposing counsel and having reached an agreement.
+#+end_quote
+Confer and reach agreement before offering a stipulation.
 
 * Verification

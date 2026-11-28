@@ -17,13 +17,303 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets the initial scheduling conference and requires service, Rule 26 disclosures, a joint discovery report, and early discovery. It specifies the report's required contents, deadlines, and date worksheet, and governs attendance and continuances. Counsel must also provide the order to later-appearing parties and give clients copies of the relevant orders.
 
 * Rules
+** Serve the operative complaint and file proof of service within three days
+:PROPERTIES:
+:RULE_ID: plaintiff-service-proof
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:VALUE: 3
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: plaintiff has not already served the operative complaint on all defendants
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+If plaintiff has not already served the operative complaint on all defendants, plaintiff shall promptly do so and shall file proofs of service within three days thereafter.
+#+end_quote
+Promptly serve all defendants and file proof within three days if service has not occurred.
+
+** Defendants must serve and file responsive pleadings and proof of service
+:PROPERTIES:
+:RULE_ID: defendant-response-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: answer
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Defendants also shall timely serve and file their responsive pleadings and file proofs of service within three days thereafter.
+#+end_quote
+Defendants must timely serve and file responses and file proof of service within three days after service.
+
+** Confer on discovery at least 21 days before the scheduling conference
+:PROPERTIES:
+:RULE_ID: rule26-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+under Rule 26(f) to confer on a discovery plan not later than 21 days before the scheduling conference
+#+end_quote
+Confer on the discovery plan by 21 days before the scheduling conference.
+
+** E-file the joint Rule 26(f) report 14 days before the conference
+:PROPERTIES:
+:RULE_ID: joint-rule26-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+and to e-file a “Joint Rule 26(f) Report” with the Court not later than 14 days before the conference.
+#+end_quote
+E-file the joint Rule 26(f) report at least 14 days before the conference.
+
+** Deliver a paper chambers copy by noon on the next court day
+:PROPERTIES:
+:RULE_ID: rule26-report-chambers-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Mandatory paper chambers copies of the Joint Rule 26(f) Report must be delivered to Judge Fitzgerald’s drop box located outside of the Clerk's office on the fourth floor of the courthouse, 350 West First Street, by 12:00 p.m. on the first court day after the e-filing.
+#+end_quote
+Deliver a paper chambers copy by noon on the first court day after e-filing.
+
+** Begin discovery before the scheduling conference where possible
+:PROPERTIES:
+:RULE_ID: early-discovery
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The Court encourages counsel to agree to begin to conduct discovery actively before the Scheduling Conference.
+#+end_quote
+The Court encourages active discovery before the conference and expects early Rule 26(a) disclosures and production.
+
+** Plaintiff drafts the joint report unless the parties agree otherwise
+:PROPERTIES:
+:RULE_ID: report-drafter
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1, p. 2
+:END:
+#+begin_quote
+The Joint Rule 26(f) Report, which shall be filed not later than 14 days before the scheduling conference, shall be drafted by plaintiff (unless the parties agree otherwise), but shall be submitted and signed jointly.
+#+end_quote
+Plaintiff drafts the single jointly submitted and signed report unless the parties agree on another drafter.
+
+** Limit the report's case synopsis to two pages
+:PROPERTIES:
+:RULE_ID: case-synopsis-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: pages
+:LOCATOR: § 1(a), p. 3
+:END:
+#+begin_quote
+Statement of the Case: A short synopsis (not to exceed two pages) of the main claims, counterclaims and affirmative defenses.
+#+end_quote
+Keep the case synopsis to two pages or fewer.
+
+** Provide specific jurisdictional basis and key legal issues in the joint report
+:PROPERTIES:
+:RULE_ID: report-jurisdiction-issues
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1(b)-(c), p. 3
+:END:
+#+begin_quote
+Subject Matter Jurisdiction: A statement of the specific basis of federal jurisdiction, including supplemental jurisdiction.
+#+end_quote
+State the specific jurisdictional basis, including supplemental jurisdiction, and briefly identify key legal issues.
+
+** Include parties, witnesses, documents, damages, insurance, and motion prospects in the report
+:PROPERTIES:
+:RULE_ID: report-case-information
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1(d)-(g), p. 3
+:END:
+#+begin_quote
+Parties, Evidence, etc.: A list of parties, percipient witnesses and key documents on the main issues in the case.
+#+end_quote
+The report must include the specified parties and evidence, realistic damages range, insurance status, and likelihood of case-amending or transfer motions.
+
+** Provide a detailed discovery plan rather than a generic statement
+:PROPERTIES:
+:RULE_ID: report-discovery-plan
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1(i)-(j), pp. 3-4
+:END:
+#+begin_quote
+A statement that discovery will be conducted as to all claims and defenses, or other vague description, is not acceptable.
+#+end_quote
+Describe completed discovery and a detailed plan covering subjects, phases, limits, and requested orders.
+
+** Include proposed discovery and expert cut-off dates in the report
+:PROPERTIES:
+:RULE_ID: report-discovery-dates
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1(k)-(l), p. 4
+:END:
+#+begin_quote
+A proposed discovery cut-off date.
+#+end_quote
+Propose a final discovery completion date and initial, rebuttal, and expert-discovery cut-off dates.
+
+** Report settlement discussions and ensure parties personally attend ADR before trial
+:PROPERTIES:
+:RULE_ID: report-adr-and-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1(n), p. 4
+:END:
+#+begin_quote
+No case will proceed to trial unless all parties, including an officer (with full authority to settle the case) of all corporate parties, have appeared personally at an ADR proceeding.
+#+end_quote
+Report settlement activity without stating settlement terms, and ensure all parties and authorized corporate officers attend ADR personally before trial.
+
+** Submit a completed schedule worksheet and use the specified weekday dates
+:PROPERTIES:
+:RULE_ID: schedule-worksheet-dates
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: § 1(r), pp. 5-6
+:END:
+#+begin_quote
+Each entry proposing Court dates shall fall on a Wednesday, except the trial date, which is a Tuesday.
+#+end_quote
+Attach the completed date worksheet; proposed Court dates must be Wednesdays except the Tuesday trial date, and must avoid holidays.
+
+** Complete depositions, written responses, and discovery hearings by the discovery cut-off
+:PROPERTIES:
+:RULE_ID: discovery-cutoff-definition
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:LOCATOR: § 1(r), p. 5
+:END:
+#+begin_quote
+The discovery cut-off date is the last day by which all depositions must be completed, responses to previously-served written discovery must be provided, and motions concerning discovery disputes must be heard.
+#+end_quote
+Complete depositions, outstanding written discovery responses, and discovery motion hearings by the cut-off.
+
+** Scheduling conference continuances require good cause
+:PROPERTIES:
+:RULE_ID: conference-continuance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:CONDITION: seeking continuance
+:LOCATOR: § 2(b), p. 6
+:END:
+#+begin_quote
+A continuance of the scheduling conference will be granted only for good cause.
+#+end_quote
+Show good cause to obtain a continuance.
+
+** Provide this order to later-appearing and known nonappearing parties
+:PROPERTIES:
+:RULE_ID: later-party-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 3, p. 6
+:END:
+#+begin_quote
+Plaintiff’s counsel or, if plaintiff is appearing pro se, defendant’s counsel, shall provide this Order to any parties who first appear after the date of this Order and to parties who are known to exist but have not yet entered appearances.
+#+end_quote
+Provide the order to later-appearing parties and known parties who have not appeared.
+
+** Deliver this order and the trial order to clients
+:PROPERTIES:
+:RULE_ID: client-order-copies
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 4, p. 6
+:END:
+#+begin_quote
+Counsel are ordered to deliver to their respective clients a copy of this Order and of the Court’s trial order, which will contain the schedule that the Court sets at the scheduling conference.
+#+end_quote
+Give each client copies of this order and the trial order.
 
 * Verification
