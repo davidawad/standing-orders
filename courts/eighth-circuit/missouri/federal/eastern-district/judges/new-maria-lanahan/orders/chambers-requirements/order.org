@@ -17,13 +17,343 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order establishes procedures for Rule 16 conferences, case-management changes, sealing, discovery disputes, ADR, and motions. It sets filing and courtroom conduct requirements, including careful human verification of AI-generated filings. It also describes the handling of unopposed motions, extensions, and withdrawal requests.
 
 * Rules
+** Verify generative AI language against traditional legal sources
+:PROPERTIES:
+:RULE_ID: human-check-ai-filings
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing contains generative AI-drafted language
+:LOCATOR: § 14, p. 3
+:END:
+#+begin_quote
+All attorneys and pro se litigants appearing before the Court must ensure the accuracy and reliability of all filings drafted by generative artificial intelligence (such as ChatGPT, Harvey.AI, or Google Bard) and that any language drafted by generative artificial intelligence is fully checked for accuracy by a human being, using print reporters or traditional legal databases.
+#+end_quote
+Verify all AI-drafted language for accuracy and reliability through human review using print reporters or traditional legal databases.
+
+** Nonexistent or misrepresented case law may lead to sanctions
+:PROPERTIES:
+:RULE_ID: ai-citation-sanctions
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing contains nonexistent or misrepresented case law
+:LOCATOR: § 14, p. 3
+:END:
+#+begin_quote
+The Court may issue sanctions for submitting non-existent caselaw or for misrepresenting a case.
+#+end_quote
+Submitting nonexistent or misrepresented case law may result in sanctions, including fines, striking a document, or dismissal.
+** Counsel and self-represented parties must follow the applicable rules
+:PROPERTIES:
+:RULE_ID: follow-rules
+:TOPIC: other
+:PROPOSED_TOPIC: procedural-rules
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+expected to know those rules and to follow them.
+#+end_quote
+Counsel are expected to know and follow the local and federal rules.
+
+** Lead counsel must appear in person for Rule 16 absent truly exceptional circumstances
+:PROPERTIES:
+:RULE_ID: lead-counsel-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Absent truly exceptional circumstances, lead counsel must appear in person for the Rule 16 conference.
+#+end_quote
+Lead counsel must attend in person unless truly exceptional circumstances apply.
+
+** Prepare to discuss case facts and joint scheduling plan matters at Rule 16
+:PROPERTIES:
+:RULE_ID: rule16-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+All attending counsel should be prepared to discuss the facts of the case and all other matters set out in the parties’ joint scheduling plan.
+#+end_quote
+Counsel should prepare to address the facts and all matters in the joint plan.
+
+** Move to amend a CMO provision before the applicable deadline
+:PROPERTIES:
+:RULE_ID: cmo-amendment
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: change cannot be amended by stipulation
+:MODIFIES: Fed. R. Civ. P. 29
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+that party must file a motion to amend the CMO before the applicable deadline.
+#+end_quote
+A party seeking a non-stipulable CMO change must file its motion before the deadline.
+
+** Seek other parties’ consent and label a CMO motion in both title and body
+:PROPERTIES:
+:RULE_ID: cmo-consent-label
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+The moving party should solicit the consent of all other parties and include the term “unopposed” or “consent” in both the body and the title of the motion, as appropriate.
+#+end_quote
+Solicit consent and use “unopposed” or “consent” in both motion title and body.
+
+** Provide legal and factual grounds for any sealing request
+:PROPERTIES:
+:RULE_ID: sealing-basis
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+The Court expects counsel to provide a sufficient legal and factual basis to justify any sealing request.
+#+end_quote
+A sealing request must provide a sufficient legal and factual basis.
+
+** Begin settlement negotiations as early as practicable
+:PROPERTIES:
+:RULE_ID: early-settlement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Parties are encouraged to undertake settlement negotiations at the earliest practicable point in the litigation.
+#+end_quote
+The court encourages early settlement negotiations.
+
+** ADR lead counsel must work with opposing counsel to select a neutral
+:PROPERTIES:
+:RULE_ID: adr-neutral
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Lead counsel must work with opposing counsel to select a neutral.
+#+end_quote
+Plaintiff’s counsel is designated lead counsel for ADR and must coordinate neutral selection.
+
+** Immediately notify the court upon settlement
+:PROPERTIES:
+:RULE_ID: settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+The parties must immediately notify the Court upon reaching a settlement.
+#+end_quote
+Notify the court immediately when a settlement is reached.
+
+** Use clear record citations with CM/ECF docket numbers when possible
+:PROPERTIES:
+:RULE_ID: record-citations
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+Citations to the record must be consistent, easily understood, and—whenever possible—include a CM/ECF docket entry number.
+#+end_quote
+Cite the record consistently and clearly, preferably with docket entry numbers.
+
+** File an Exhibit Key when filing numerous exhibits
+:PROPERTIES:
+:RULE_ID: exhibit-key
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+When filing numerous exhibits, after a CM/ECF docket entry number is assigned, the filing party should file an “Exhibit Key,” identifying the docket entry at which each exhibit appears
+#+end_quote
+After the docket number is assigned, a filing with numerous exhibits should include an Exhibit Key locating each exhibit.
+
+** Do not file duplicative motions
+:PROPERTIES:
+:RULE_ID: no-duplicative-filings
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+Duplicative filings are prohibited.
+#+end_quote
+Duplicative filings are prohibited.
+
+** Coordinate a single summary-judgment motion when multiple defendants raise similar grounds
+:PROPERTIES:
+:RULE_ID: joint-summary-judgment
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: multiple defendants represented by same counsel
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+if three defendants intend to move for summary judgment on the same or similar grounds, their counsel must coordinate to file a single motion for summary judgment, memorandum in support, and statement of uncontroverted material facts.
+#+end_quote
+Defendants with similar grounds must coordinate one motion and supporting filings.
+
+** Identify prior extension requests in the motion title
+:PROPERTIES:
+:RULE_ID: extension-title
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 11, p. 2
+:END:
+#+begin_quote
+The title of a motion seeking an extension should indicate if there have been prior requests, e.g., “Third Request for an Extension.”
+#+end_quote
+State the sequence number of prior extension requests in the title.
+
+** Support withdrawal that leaves a person unrepresented with an affidavit of consent
+:PROPERTIES:
+:RULE_ID: withdrawal-affidavit
+:TOPIC: other
+:PROPOSED_TOPIC: withdrawal-of-counsel
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 12, p. 2
+:END:
+#+begin_quote
+Any motion to withdraw as counsel that will leave an individual unrepresented should be supported by an affidavit documenting the individual’s consent.
+#+end_quote
+Include an affidavit documenting the client’s consent when withdrawal would leave the person unrepresented.
+
+** Request an ex parte hearing if the client does not consent to counsel’s withdrawal
+:PROPERTIES:
+:RULE_ID: withdrawal-hearing
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 12, p. 2
+:END:
+#+begin_quote
+If the individual does not consent, then the attorney seeking to withdraw should request an ex parte hearing on the motion.
+#+end_quote
+Seek an ex parte hearing if the client objects to withdrawal.
+
+** Advocates must prepare for proceedings and advise clients and witnesses of courtroom rules
+:PROPERTIES:
+:RULE_ID: courtroom-preparation
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 14(a), p. 3
+:END:
+#+begin_quote
+Advocates are expected to be thoroughly prepared for every proceeding. Counsel must make clients and witnesses aware of all courtroom rules.
+#+end_quote
+Prepare thoroughly and ensure clients and witnesses know the rules.
+
+** Lead counsel should check in and introduce attendees; only counsel who entered an appearance may speak
+:PROPERTIES:
+:RULE_ID: courtroom-check-in
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 14(c), p. 3
+:END:
+#+begin_quote
+Upon arrival, lead counsel should report to the Courtroom Deputy and introduce additional counsel, support staff, and parties. No advocate may speak in Court unless he or she has entered an appearance in the case.
+#+end_quote
+Lead counsel should check in and introduce attendees; advocates must have appeared before speaking.
+
+** Do not photograph, record, or broadcast in the courtroom
+:PROPERTIES:
+:RULE_ID: recording-prohibition
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(d), p. 3
+:END:
+#+begin_quote
+Photographs, audio/video recordings, and broadcasting are prohibited in the courtroom.
+#+end_quote
+Photography, audio/video recording, and broadcasting are barred.
+
+** Laptops and tablets may be used only at counsel tables
+:PROPERTIES:
+:RULE_ID: devices-location
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(d), p. 3
+:END:
+#+begin_quote
+Laptops and tablets are not allowed except at counsel tables.
+#+end_quote
+Laptops and tablets are prohibited outside counsel tables.
+
+** Turn off electronic devices and do not use them during proceedings absent advance authorization
+:PROPERTIES:
+:RULE_ID: electronic-devices
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(e), p. 3
+:END:
+#+begin_quote
+Cell phones and other electronic devices must be turned off and may not be used during a court proceeding unless specifically authorized in advance.
+#+end_quote
+Keep devices off during court proceedings unless the court authorized use in advance.
 
 * Verification
