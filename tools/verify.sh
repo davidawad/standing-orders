@@ -63,7 +63,7 @@ else
          (if (.provenance.left_evidence | url) | not then "SO-E210 \($file): \($w): status left needs provenance.left_evidence (the URL showing it)" else empty end)
        else
          (if ((.provenance.confirmed | isdate) and (.provenance.confirmed_url | url)) | not then "SO-E211 \($file): \($w): not confirmed on the court'"'"'s site -- fix: set provenance.confirmed (today) and provenance.confirmed_url, or status left with left_evidence" else empty end),
-         (if (($issuers | index($j.id)) == null) and .chambers.none_published == null then "SO-E212 \($file): \($w): no orders and no none_published -- fix: fetch the judge'"'"'s orders, or set chambers.none_published with every page you checked" else empty end)
+         (if (($issuers | index($j.id)) == null) and .chambers.none_published == null then "SO-E212 \($file): \($w): no orders and no none_published -- fix: fetch the judge'"'"'s orders, or set chambers.none_published with every page you checked" else empty end),
          (if (($issuers | index($j.id)) != null) and .chambers.none_published != null then "SO-E214 \($file): \($w): has orders and none_published at once -- fix: none_published is only for a judge with no published orders; remove it" else empty end),
        end))' "$roster" | while read -r l; do echo "$l"; done > "$tmp/roster" || f "SO-E200 $roster: the roster checks could not run -- fix: check jq and the file"
   while read -r l; do f "$l"; done < "$tmp/roster"
