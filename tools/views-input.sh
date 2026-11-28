@@ -6,7 +6,11 @@ set -euo pipefail
 courts=$(mktemp); trap 'rm -f "$courts"' EXIT
 jq -r '.courts | to_entries | to_entries[] | [.key, .value.key, .value.value.name, .value.value.path] | @tsv' data/courts.json > "$courts"
 {
-  while IFS=$'\t' read -r i a n p; do s=0; [ -f "$p/sources.json" ] && s=1; printf '%s\t0\tC\t%s\t%s\t%s\t%s\n' "$i" "$a" "$n" "$p" "$s"; done < "$courts"
+  while IFS=$'\t' read -r i a n p; do
+    s=0; [ -f "$p/sources.json" ] && s=1
+    printf '%s\t0\tC\t%s\t%s\t%s\t%s\n' "$i" "$a" "$n" "$p" "$s"
+    jq -r --arg court "$a" --arg index "$i" '.courts[]? | select(.court == $court) | $index + "\t0\tN\t" + .court + "\t" + (if .reason == "refuses datacenter IPs" then "refuses_datacenter_IPs" else "robots_txt_disallows" end)' data/not-surveyed.json 2>/dev/null || true
+  done < "$courts"
   jq -r --slurpfile c data/courts.json -f tools/judges.jq $(cut -f4 "$courts" | sed 's#$#/roster.json#') \
     | awk -F'\t' -v OFS='\t' 'NR == FNR { idx[$2] = $1; next } { print idx[$1], 1, "J", $0 }' "$courts" -
   find courts -name order.org -exec awk -f tools/orders.awk {} + \

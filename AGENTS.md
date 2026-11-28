@@ -43,6 +43,7 @@ The ready units are in `data/worklist.json`. Today the only unit kind is
 - `EFFECTIVE` only as the document states it. Never from PDF metadata or guesswork.
 - Sources: public court websites and free dockets only. No PACER fee
   documents. Honor robots.txt and the crawl delay; one court host per unit.
+- A site that refuses us stays not surveyed.
 - Never delete a judge or an order. A departed judge gets `status: left`
   with evidence. A replaced order gets `STATUS: superseded`, and the new
   one names it in `SUPERSEDES`.

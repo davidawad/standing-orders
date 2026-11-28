@@ -3,467 +3,467 @@
 
 5042 judges. Complete 8, collected 1280, no standing orders (confirmed) 1978, missing 0, not surveyed 891, left 885.
 
-| Court | Alias | Judges | Complete | Collected | No standing orders (confirmed) | Missing | Not surveyed | Left |
-|---|---|---|---|---|---|---|---|---|
-| [Supreme Court of the United States](courts/supreme-court-of-the-united-states) | `scotus` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |
-| [Court of Appeals for the Federal Circuit](courts/federal-circuit/court-of-appeals) | `cafc` | 18 | 0 | 0 | 18 | 0 | 0 | 0 |
-| [United States Court of Federal Claims](courts/federal-circuit/court-of-federal-claims) | `uscfc` | 35 | 0 | 0 | 21 | 0 | 0 | 14 |
-| [United States Court of International Trade](courts/federal-circuit/court-of-international-trade) | `cit` | 16 | 0 | 7 | 6 | 0 | 0 | 3 |
-| [United States Court of Veteran Appeals](courts/federal-circuit/court-of-veteran-appeals) | `cavc` | 18 | 0 | 0 | 17 | 0 | 0 | 1 |
-| [Patent Trial and Appeal Board](courts/federal-circuit/patent-trial-and-appeal-board) | `ptab` | 155 | 0 | 0 | 155 | 0 | 0 | 0 |
-| [Trademark Trial and Appeal Board](courts/federal-circuit/trademark-trial-and-appeal-board) | `ttab` | 20 | 0 | 0 | 20 | 0 | 0 | 0 |
-| [U S Air Force Court of Criminal Appeals](courts/military/air-force-court-of-criminal-appeals) | `afcca` | 12 | 0 | 0 | 12 | 0 | 0 | 0 |
-| [U S Army Court of Criminal Appeals](courts/military/army-court-of-criminal-appeals) | `acca` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |
-| [U S Coast Guard Court of Criminal Appeals](courts/military/coast-guard-court-of-criminal-appeals) | `uscgcoca` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [United States Court of Appeals For The Armed Forces](courts/military/court-of-appeals-for-the-armed-forces) | `armfor` | 13 | 0 | 0 | 13 | 0 | 0 | 0 |
-| [United States Court of Military Commission Review](courts/military/court-of-military-commission-review) | `mc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [U S Navy Marine Corps Court of Criminal Appeals](courts/military/navy-marine-corps-court-of-criminal-appeals) | `nmcca` | 16 | 0 | 0 | 16 | 0 | 0 | 0 |
-| [United States Department of Justice Board of Immigration Appeals](courts/national/board-of-immigration-appeals) | `bia` | 19 | 0 | 0 | 19 | 0 | 0 | 0 |
-| [United States Foreign Intelligence Surveillance Court](courts/national/foreign-intelligence-surveillance-court) | `fisc` | 11 | 0 | 0 | 11 | 0 | 0 | 0 |
-| [United States Foreign Intelligence Surveillance Court of Review](courts/national/foreign-intelligence-surveillance-court-of-review) | `fiscr` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |
-| [United States Judicial Panel on Multidistrict Litigation](courts/national/judicial-panel-on-multidistrict-litigation) | `jpml` | 7 | 0 | 0 | 7 | 0 | 0 | 0 |
-| [United States Tax Court](courts/national/tax-court) | `tax` | 50 | 0 | 0 | 37 | 0 | 0 | 13 |
-| [United States Bankruptcy Appellate Panel of The First Circuit](courts/first-circuit/bankruptcy-appellate-panel) | `bap1` | 11 | 0 | 0 | 11 | 0 | 0 | 0 |
-| [Court of Appeals for the First Circuit](courts/first-circuit/court-of-appeals) | `ca1` | 7 | 0 | 0 | 6 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. Maine](courts/first-circuit/maine/federal/bankruptcy-district) | `meb` | 2 | 0 | 1 | 1 | 0 | 0 | 0 |
-| [District Court, D. Maine](courts/first-circuit/maine/federal/district) | `med` | 11 | 0 | 0 | 7 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, D. Massachusetts](courts/first-circuit/massachusetts/federal/bankruptcy-district) | `mab` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |
-| [District Court, D. Massachusetts](courts/first-circuit/massachusetts/federal/district) | `mad` | 31 | 0 | 26 | 4 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. New Hampshire](courts/first-circuit/new-hampshire/federal/bankruptcy-district) | `nhb` | 5 | 0 | 0 | 4 | 0 | 0 | 1 |
-| [District Court, D. New Hampshire](courts/first-circuit/new-hampshire/federal/district) | `nhd` | 8 | 0 | 0 | 7 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. Puerto Rico](courts/first-circuit/puerto-rico/federal/bankruptcy-district) | `prb` | 5 | 0 | 0 | 4 | 0 | 0 | 1 |
-| [District Court, D. Puerto Rico](courts/first-circuit/puerto-rico/federal/district) | `prd` | 11 | 0 | 0 | 0 | 0 | 11 | 0 |
-| [United States Bankruptcy Court, D. Rhode Island](courts/first-circuit/rhode-island/federal/bankruptcy-district) | `rib` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |
-| [District Court, D. Rhode Island](courts/first-circuit/rhode-island/federal/district) | `rid` | 9 | 0 | 0 | 6 | 0 | 0 | 3 |
-| [Supreme Judicial Court of Maine](courts/first-circuit/maine/state/supreme-judicial-court) | `me` | 17 | 0 | 0 | 7 | 0 | 0 | 10 |
-| [Massachusetts Appeals Court](courts/first-circuit/massachusetts/state/appeals-court) | `massappct` | 29 | 0 | 0 | 24 | 0 | 0 | 5 |
-| [Massachusetts District Court, Appellate Division](courts/first-circuit/massachusetts/state/district-court-appellate-division) | `massdistctapp` | 15 | 0 | 0 | 15 | 0 | 0 | 0 |
-| [Massachusetts Supreme Judicial Court](courts/first-circuit/massachusetts/state/supreme-judicial-court) | `mass` | 15 | 0 | 0 | 7 | 0 | 0 | 8 |
-| [Supreme Court of New Hampshire](courts/first-circuit/new-hampshire/state/supreme-court) | `nh` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Tribunal De Apelaciones De Puerto Rico/Court of Appeals of Puerto Rico](courts/first-circuit/puerto-rico/state/court-of-appeals) | `prapp` | 36 | 0 | 0 | 36 | 0 | 0 | 0 |
-| [Supreme Court of Puerto Rico](courts/first-circuit/puerto-rico/state/supreme-court) | `prsupreme` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |
-| [Supreme Court of Rhode Island](courts/first-circuit/rhode-island/state/supreme-court) | `ri` | 7 | 0 | 0 | 4 | 0 | 0 | 3 |
-| [Court of Appeals for the Second Circuit](courts/second-circuit/court-of-appeals) | `ca2` | 28 | 2 | 0 | 26 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, D. Connecticut](courts/second-circuit/connecticut/federal/bankruptcy-district) | `ctb` | 3 | 0 | 2 | 1 | 0 | 0 | 0 |
-| [United States District Court for the District of Connecticut](courts/second-circuit/connecticut/federal/district) | `ctd` | 24 | 0 | 19 | 1 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, E.D. New York](courts/second-circuit/new-york/federal/bankruptcy-eastern-district) | `nyeb` | 10 | 3 | 3 | 0 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, N.D. New York](courts/second-circuit/new-york/federal/bankruptcy-northern-district) | `nynb` | 5 | 2 | 0 | 0 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, S.D. New York](courts/second-circuit/new-york/federal/bankruptcy-southern-district) | `nysb` | 15 | 0 | 10 | 1 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, W.D. New York](courts/second-circuit/new-york/federal/bankruptcy-western-district) | `nywb` | 4 | 0 | 2 | 0 | 0 | 0 | 2 |
-| [District Court, E.D. New York](courts/second-circuit/new-york/federal/eastern-district) | `nyed` | 40 | 0 | 0 | 0 | 0 | 40 | 0 |
-| [District Court, N.D. New York](courts/second-circuit/new-york/federal/northern-district) | `nynd` | 22 | 1 | 0 | 14 | 0 | 0 | 7 |
-| [District Court, S.D. New York](courts/second-circuit/new-york/federal/southern-district) | `nysd` | 72 | 0 | 61 | 1 | 0 | 0 | 10 |
-| [District Court, W.D. New York](courts/second-circuit/new-york/federal/western-district) | `nywd` | 20 | 0 | 14 | 0 | 0 | 0 | 6 |
-| [United States Bankruptcy Court, D. Vermont](courts/second-circuit/vermont/federal/bankruptcy-district) | `vtb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [District Court, D. Vermont](courts/second-circuit/vermont/federal/district) | `vtd` | 6 | 0 | 2 | 3 | 0 | 0 | 1 |
-| [Connecticut Court of Appeals](courts/second-circuit/connecticut/state/court-of-appeals) | `connappct` | 14 | 0 | 0 | 0 | 0 | 14 | 0 |
-| [Connecticut Supreme Court](courts/second-circuit/connecticut/state/supreme-court) | `conn` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Appellate Terms of the Supreme Court of New York](courts/second-circuit/new-york/state/appellate-terms-of-the-supreme-court) | `nyappterm` | 10 | 0 | 0 | 0 | 0 | 10 | 0 |
-| [New York Court of Appeals](courts/second-circuit/new-york/state/court-of-appeals) | `ny` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [The Four Departments of the Appellate Division](courts/second-circuit/new-york/state/four-departments-of-the-appellate-division) | `nyappdiv` | 19 | 0 | 0 | 0 | 0 | 19 | 0 |
-| [Supreme Court of Vermont](courts/second-circuit/vermont/state/supreme-court) | `vt` | 6 | 0 | 0 | 0 | 0 | 6 | 0 |
-| [Court of Appeals for the Third Circuit](courts/third-circuit/court-of-appeals) | `ca3` | 24 | 0 | 0 | 24 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, D. Delaware](courts/third-circuit/delaware/federal/bankruptcy-district) | `deb` | 10 | 0 | 7 | 0 | 0 | 0 | 3 |
-| [United States District Court for the District of Delaware](courts/third-circuit/delaware/federal/district) | `ded` | 13 | 0 | 9 | 0 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, D. New Jersey](courts/third-circuit/new-jersey/federal/bankruptcy-district) | `njb` | 11 | 0 | 8 | 0 | 0 | 0 | 3 |
-| [District Court, D. New Jersey](courts/third-circuit/new-jersey/federal/district) | `njd` | 53 | 0 | 37 | 0 | 0 | 0 | 16 |
-| [United States Bankruptcy Court, E.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/bankruptcy-eastern-district) | `paeb` | 6 | 0 | 3 | 0 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, M.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/bankruptcy-middle-district) | `pamb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/bankruptcy-western-district) | `pawb` | 5 | 0 | 4 | 0 | 0 | 0 | 1 |
-| [District Court, E.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/eastern-district) | `paed` | 55 | 0 | 36 | 1 | 0 | 0 | 18 |
-| [District Court, M.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/middle-district) | `pamd` | 17 | 0 | 15 | 0 | 0 | 0 | 2 |
-| [District Court, W.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/western-district) | `pawd` | 26 | 0 | 19 | 1 | 0 | 0 | 6 |
-| [United States Bankruptcy Court, D. Virgin Islands](courts/third-circuit/virgin-islands/federal/bankruptcy-district) | `vib` | 5 | 0 | 0 | 5 | 0 | 0 | 0 |
-| [District Court, Virgin Islands](courts/third-circuit/virgin-islands/federal/district) | `vid` | 9 | 0 | 0 | 5 | 0 | 0 | 4 |
-| [Delaware Supreme Court](courts/third-circuit/delaware/state/supreme-court) | `del` | 11 | 0 | 0 | 5 | 0 | 0 | 6 |
-| [Supreme Court of New Jersey](courts/third-circuit/new-jersey/state/supreme-court) | `nj` | 4 | 0 | 0 | 0 | 0 | 4 | 0 |
-| [Commonwealth Court of Pennsylvania](courts/third-circuit/pennsylvania/state/commonwealth-court) | `pacommwct` | 12 | 0 | 0 | 0 | 0 | 12 | 0 |
-| [Superior Court of Pennsylvania](courts/third-circuit/pennsylvania/state/superior-court) | `pasuperct` | 18 | 0 | 0 | 0 | 0 | 18 | 0 |
-| [Supreme Court of Pennsylvania](courts/third-circuit/pennsylvania/state/supreme-court) | `pa` | 4 | 0 | 0 | 0 | 0 | 4 | 0 |
-| [Court of Appeals for the Fourth Circuit](courts/fourth-circuit/court-of-appeals) | `ca4` | 19 | 0 | 0 | 18 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. Maryland](courts/fourth-circuit/maryland/federal/bankruptcy-district) | `mdb` | 10 | 0 | 5 | 1 | 0 | 0 | 4 |
-| [District Court, D. Maryland](courts/fourth-circuit/maryland/federal/district) | `mdd` | 30 | 0 | 0 | 27 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, E.D. North Carolina](courts/fourth-circuit/north-carolina/federal/bankruptcy-eastern-district) | `nceb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, M.D. North Carolina](courts/fourth-circuit/north-carolina/federal/bankruptcy-middle-district) | `ncmb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. North Carolina](courts/fourth-circuit/north-carolina/federal/bankruptcy-western-district) | `ncwb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |
-| [District Court, E.D. North Carolina](courts/fourth-circuit/north-carolina/federal/eastern-district) | `nced` | 10 | 0 | 9 | 1 | 0 | 0 | 0 |
-| [District Court, M.D. North Carolina](courts/fourth-circuit/north-carolina/federal/middle-district) | `ncmd` | 11 | 0 | 2 | 8 | 0 | 0 | 1 |
-| [District Court, W.D. North Carolina](courts/fourth-circuit/north-carolina/federal/western-district) | `ncwd` | 12 | 0 | 10 | 1 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. South Carolina](courts/fourth-circuit/south-carolina/federal/bankruptcy-district) | `scb` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |
-| [District Court, D. South Carolina](courts/fourth-circuit/south-carolina/federal/district) | `scd` | 26 | 0 | 21 | 3 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, E.D. Virginia](courts/fourth-circuit/virginia/federal/bankruptcy-eastern-district) | `vaeb` | 6 | 0 | 0 | 5 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Virginia](courts/fourth-circuit/virginia/federal/bankruptcy-western-district) | `vawb` | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
-| [District Court, E.D. Virginia](courts/fourth-circuit/virginia/federal/eastern-district) | `vaed` | 31 | 0 | 4 | 22 | 0 | 0 | 5 |
-| [District Court, W.D. Virginia](courts/fourth-circuit/virginia/federal/western-district) | `vawd` | 12 | 0 | 8 | 1 | 0 | 0 | 3 |
-| [United States District Court, N.D. West Virginia](courts/fourth-circuit/west-virginia/federal/bankruptcy-northern-district) | `wvnb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, S.D. West Virginia](courts/fourth-circuit/west-virginia/federal/bankruptcy-southern-district) | `wvsb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| [District Court, N.D. West Virginia](courts/fourth-circuit/west-virginia/federal/northern-district) | `wvnd` | 8 | 0 | 0 | 8 | 0 | 0 | 0 |
-| [District Court, S.D. West Virginia](courts/fourth-circuit/west-virginia/federal/southern-district) | `wvsd` | 10 | 0 | 0 | 9 | 0 | 0 | 1 |
-| [Court of Appeals of Maryland](courts/fourth-circuit/maryland/state/court-of-appeals) | `md` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Court of Special Appeals of Maryland](courts/fourth-circuit/maryland/state/court-of-special-appeals) | `mdctspecapp` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Court of Appeals of North Carolina](courts/fourth-circuit/north-carolina/state/court-of-appeals) | `ncctapp` | 9 | 0 | 0 | 0 | 0 | 9 | 0 |
-| [Supreme Court of North Carolina](courts/fourth-circuit/north-carolina/state/supreme-court) | `nc` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Court of Appeals of South Carolina](courts/fourth-circuit/south-carolina/state/court-of-appeals) | `scctapp` | 8 | 0 | 0 | 0 | 0 | 8 | 0 |
-| [Supreme Court of South Carolina](courts/fourth-circuit/south-carolina/state/supreme-court) | `sc` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Court of Appeals of Virginia](courts/fourth-circuit/virginia/state/court-of-appeals) | `vactapp` | 27 | 0 | 0 | 21 | 0 | 0 | 6 |
-| [Supreme Court of Virginia](courts/fourth-circuit/virginia/state/supreme-court) | `va` | 13 | 0 | 0 | 10 | 0 | 0 | 3 |
-| [Intermediate Court of Appeals of West Virginia](courts/fourth-circuit/west-virginia/state/intermediate-court-of-appeals) | `wvactapp` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |
-| [West Virginia Supreme Court](courts/fourth-circuit/west-virginia/state/supreme-court) | `wva` | 10 | 0 | 0 | 5 | 0 | 0 | 5 |
-| [Court of Appeals for the Fifth Circuit](courts/fifth-circuit/court-of-appeals) | `ca5` | 24 | 0 | 0 | 24 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, E.D. Louisiana](courts/fifth-circuit/louisiana/federal/bankruptcy-eastern-district) | `laeb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, M.D. Louisiana](courts/fifth-circuit/louisiana/federal/bankruptcy-middle-district) | `lamb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Louisiana](courts/fifth-circuit/louisiana/federal/bankruptcy-western-district) | `lawb` | 3 | 0 | 2 | 1 | 0 | 0 | 0 |
-| [United States District Court Eastern District of Louisiana](courts/fifth-circuit/louisiana/federal/eastern-district) | `laed` | 26 | 0 | 12 | 10 | 0 | 0 | 4 |
-| [District Court, M.D. Louisiana](courts/fifth-circuit/louisiana/federal/middle-district) | `lamd` | 6 | 0 | 6 | 0 | 0 | 0 | 0 |
-| [District Court, W.D. Louisiana](courts/fifth-circuit/louisiana/federal/western-district) | `lawd` | 23 | 0 | 10 | 9 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, N.D. Mississippi](courts/fifth-circuit/mississippi/federal/bankruptcy-northern-district) | `msnb` | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, S.D. Mississippi](courts/fifth-circuit/mississippi/federal/bankruptcy-southern-district) | `mssb` | 3 | 0 | 1 | 1 | 0 | 0 | 1 |
-| [District Court, N.D. Mississippi](courts/fifth-circuit/mississippi/federal/northern-district) | `msnd` | 10 | 0 | 0 | 9 | 0 | 0 | 1 |
-| [District Court, S.D. Mississippi](courts/fifth-circuit/mississippi/federal/southern-district) | `mssd` | 19 | 0 | 1 | 14 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, E.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-eastern-district) | `txeb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, N.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-northern-district) | `txnb` | 9 | 0 | 6 | 0 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, S.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-southern-district) | `txsb` | 8 | 0 | 5 | 0 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, W.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-western-district) | `txwb` | 8 | 0 | 5 | 0 | 0 | 0 | 3 |
-| [District Court, E.D. Texas](courts/fifth-circuit/texas/federal/eastern-district) | `txed` | 19 | 0 | 0 | 0 | 0 | 19 | 0 |
-| [District Court, N.D. Texas](courts/fifth-circuit/texas/federal/northern-district) | `txnd` | 25 | 0 | 0 | 0 | 0 | 25 | 0 |
-| [District Court, S.D. Texas](courts/fifth-circuit/texas/federal/southern-district) | `txsd` | 61 | 0 | 31 | 11 | 0 | 0 | 19 |
-| [District Court, W.D. Texas](courts/fifth-circuit/texas/federal/western-district) | `txwd` | 39 | 0 | 23 | 11 | 0 | 0 | 5 |
-| [Louisiana Court of Appeal](courts/fifth-circuit/louisiana/state/court-of-appeal) | `lactapp` | 51 | 0 | 0 | 8 | 0 | 0 | 43 |
-| [Supreme Court of Louisiana](courts/fifth-circuit/louisiana/state/supreme-court) | `la` | 12 | 0 | 0 | 7 | 0 | 0 | 5 |
-| [Court of Appeals of Mississippi](courts/fifth-circuit/mississippi/state/court-of-appeals) | `missctapp` | 15 | 0 | 0 | 0 | 0 | 15 | 0 |
-| [Mississippi Supreme Court](courts/fifth-circuit/mississippi/state/supreme-court) | `miss` | 9 | 0 | 0 | 0 | 0 | 9 | 0 |
-| [Court of Civil Appeals of Texas](courts/fifth-circuit/texas/state/court-of-civil-appeals) | `texapp` | 46 | 0 | 0 | 0 | 0 | 46 | 0 |
-| [Court of Criminal Appeals of Texas](courts/fifth-circuit/texas/state/court-of-criminal-appeals) | `texcrimapp` | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| [Texas Supreme Court](courts/fifth-circuit/texas/state/supreme-court) | `tex` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [United States Bankruptcy Appellate Panel of The Sixth Circuit](courts/sixth-circuit/bankruptcy-appellate-panel) | `bap6` | 6 | 0 | 0 | 6 | 0 | 0 | 0 |
-| [Court of Appeals for the Sixth Circuit](courts/sixth-circuit/court-of-appeals) | `ca6` | 32 | 0 | 0 | 32 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, E.D. Kentucky](courts/sixth-circuit/kentucky/federal/bankruptcy-eastern-district) | `kyeb` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Kentucky](courts/sixth-circuit/kentucky/federal/bankruptcy-western-district) | `kywb` | 5 | 0 | 2 | 1 | 0 | 0 | 2 |
-| [District Court, E.D. Kentucky](courts/sixth-circuit/kentucky/federal/eastern-district) | `kyed` | 13 | 0 | 2 | 8 | 0 | 0 | 3 |
-| [District Court, W.D. Kentucky](courts/sixth-circuit/kentucky/federal/western-district) | `kywd` | 13 | 0 | 0 | 11 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, E.D. Michigan](courts/sixth-circuit/michigan/federal/bankruptcy-eastern-district) | `mieb` | 9 | 0 | 7 | 0 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, W.D. Michigan](courts/sixth-circuit/michigan/federal/bankruptcy-western-district) | `miwb` | 3 | 0 | 3 | 0 | 0 | 0 | 0 |
-| [District Court, E.D. Michigan](courts/sixth-circuit/michigan/federal/eastern-district) | `mied` | 33 | 0 | 28 | 1 | 0 | 0 | 4 |
-| [District Court, W.D. Michigan](courts/sixth-circuit/michigan/federal/western-district) | `miwd` | 12 | 0 | 3 | 5 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, N.D. Ohio](courts/sixth-circuit/ohio/federal/bankruptcy-northern-district) | `ohnb` | 8 | 0 | 7 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, S.D. Ohio](courts/sixth-circuit/ohio/federal/bankruptcy-southern-district) | `ohsb` | 9 | 0 | 5 | 0 | 0 | 0 | 4 |
-| [District Court, N.D. Ohio](courts/sixth-circuit/ohio/federal/northern-district) | `ohnd` | 32 | 0 | 23 | 3 | 0 | 0 | 6 |
-| [District Court, S.D. Ohio](courts/sixth-circuit/ohio/federal/southern-district) | `ohsd` | 31 | 0 | 22 | 6 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, E.D. Tennessee](courts/sixth-circuit/tennessee/federal/bankruptcy-eastern-district) | `tneb` | 5 | 0 | 3 | 0 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, M.D. Tennessee](courts/sixth-circuit/tennessee/federal/bankruptcy-middle-district) | `tnmb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Tennessee](courts/sixth-circuit/tennessee/federal/bankruptcy-western-district) | `tnwb` | 7 | 0 | 4 | 0 | 0 | 0 | 3 |
-| [District Court, E.D. Tennessee](courts/sixth-circuit/tennessee/federal/eastern-district) | `tned` | 18 | 0 | 13 | 0 | 0 | 0 | 5 |
-| [District Court, M.D. Tennessee](courts/sixth-circuit/tennessee/federal/middle-district) | `tnmd` | 10 | 0 | 7 | 0 | 0 | 0 | 3 |
-| [District Court, W.D. Tennessee](courts/sixth-circuit/tennessee/federal/western-district) | `tnwd` | 15 | 0 | 7 | 5 | 0 | 0 | 3 |
-| [Court of Appeals of Kentucky](courts/sixth-circuit/kentucky/state/court-of-appeals) | `kyctapp` | 12 | 0 | 0 | 0 | 0 | 12 | 0 |
-| [Kentucky Supreme Court](courts/sixth-circuit/kentucky/state/supreme-court) | `ky` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Michigan Court of Appeals](courts/sixth-circuit/michigan/state/court-of-appeals) | `michctapp` | 48 | 0 | 0 | 24 | 0 | 0 | 24 |
-| [Michigan Supreme Court](courts/sixth-circuit/michigan/state/supreme-court) | `mich` | 10 | 0 | 0 | 7 | 0 | 0 | 3 |
-| [Ohio Court of Appeals](courts/sixth-circuit/ohio/state/court-of-appeals) | `ohioctapp` | 48 | 0 | 0 | 0 | 0 | 48 | 0 |
-| [Ohio Supreme Court](courts/sixth-circuit/ohio/state/supreme-court) | `ohio` | 6 | 0 | 0 | 0 | 0 | 6 | 0 |
-| [Court of Appeals of Tennessee](courts/sixth-circuit/tennessee/state/court-of-appeals) | `tennctapp` | 12 | 0 | 0 | 0 | 0 | 12 | 0 |
-| [Court of Criminal Appeals of Tennessee](courts/sixth-circuit/tennessee/state/court-of-criminal-appeals) | `tenncrimapp` | 10 | 0 | 0 | 0 | 0 | 10 | 0 |
-| [Tennessee Supreme Court](courts/sixth-circuit/tennessee/state/supreme-court) | `tenn` | 3 | 0 | 0 | 0 | 0 | 3 | 0 |
-| [Court of Appeals for the Seventh Circuit](courts/seventh-circuit/court-of-appeals) | `ca7` | 7 | 0 | 0 | 7 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, C.D. Illinois](courts/seventh-circuit/illinois/federal/bankruptcy-central-district) | `ilcb` | 4 | 0 | 2 | 0 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, N.D. Illinois](courts/seventh-circuit/illinois/federal/bankruptcy-northern-district) | `ilnb` | 16 | 0 | 9 | 0 | 0 | 0 | 7 |
-| [United States Bankruptcy Court, S.D. Illinois](courts/seventh-circuit/illinois/federal/bankruptcy-southern-district) | `ilsb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |
-| [District Court, C.D. Illinois](courts/seventh-circuit/illinois/federal/central-district) | `ilcd` | 12 | 0 | 6 | 3 | 0 | 0 | 3 |
-| [District Court, N.D. Illinois](courts/seventh-circuit/illinois/federal/northern-district) | `ilnd` | 63 | 0 | 49 | 0 | 0 | 0 | 14 |
-| [District Court, S.D. Illinois](courts/seventh-circuit/illinois/federal/southern-district) | `ilsd` | 9 | 0 | 8 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, N.D. Indiana](courts/seventh-circuit/indiana/federal/bankruptcy-northern-district) | `innb` | 5 | 0 | 3 | 0 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, S.D. Indiana](courts/seventh-circuit/indiana/federal/bankruptcy-southern-district) | `insb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |
-| [District Court, N.D. Indiana](courts/seventh-circuit/indiana/federal/northern-district) | `innd` | 19 | 0 | 12 | 2 | 0 | 0 | 5 |
-| [District Court, S.D. Indiana](courts/seventh-circuit/indiana/federal/southern-district) | `insd` | 20 | 0 | 10 | 7 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, E.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/bankruptcy-eastern-district) | `wieb` | 5 | 0 | 3 | 0 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, W.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/bankruptcy-western-district) | `wiwb` | 5 | 0 | 1 | 2 | 0 | 0 | 2 |
-| [District Court, E.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/eastern-district) | `wied` | 14 | 0 | 8 | 4 | 0 | 0 | 2 |
-| [District Court, W.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/western-district) | `wiwd` | 10 | 0 | 3 | 1 | 0 | 0 | 6 |
-| [Appellate Court of Illinois](courts/seventh-circuit/illinois/state/appellate-court) | `illappct` | 65 | 0 | 0 | 56 | 0 | 0 | 9 |
-| [Illinois Supreme Court](courts/seventh-circuit/illinois/state/supreme-court) | `ill` | 13 | 0 | 0 | 7 | 0 | 0 | 6 |
-| [Indiana Court of Appeals](courts/seventh-circuit/indiana/state/court-of-appeals) | `indctapp` | 23 | 0 | 0 | 20 | 0 | 0 | 3 |
-| [Indiana Supreme Court](courts/seventh-circuit/indiana/state/supreme-court) | `ind` | 8 | 0 | 0 | 5 | 0 | 0 | 3 |
-| [Court of Appeals of Wisconsin](courts/seventh-circuit/wisconsin/state/court-of-appeals) | `wisctapp` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |
-| [Wisconsin Supreme Court](courts/seventh-circuit/wisconsin/state/supreme-court) | `wis` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [United States Bankruptcy Appellate Panel of The Eighth Circuit](courts/eighth-circuit/bankruptcy-appellate-panel) | `bap8` | 6 | 0 | 0 | 6 | 0 | 0 | 0 |
-| [Court of Appeals for the Eighth Circuit](courts/eighth-circuit/court-of-appeals) | `ca8` | 17 | 0 | 0 | 14 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, E.D. Arkansas](courts/eighth-circuit/arkansas/federal/bankruptcy-eastern-district) | `areb` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Arkansas](courts/eighth-circuit/arkansas/federal/bankruptcy-western-district) | `arwb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| [United States District Court for the Eastern District of Arkansas](courts/eighth-circuit/arkansas/federal/eastern-district) | `ared` | 14 | 0 | 0 | 13 | 0 | 0 | 1 |
-| [United States District Court for the Western District of Arkansas](courts/eighth-circuit/arkansas/federal/western-district) | `arwd` | 14 | 0 | 3 | 6 | 0 | 0 | 5 |
-| [United States Bankruptcy Court, N.D. Iowa](courts/eighth-circuit/iowa/federal/bankruptcy-northern-district) | `ianb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, S.D. Iowa](courts/eighth-circuit/iowa/federal/bankruptcy-southern-district) | `iasb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [District Court, N.D. Iowa](courts/eighth-circuit/iowa/federal/northern-district) | `iand` | 5 | 0 | 4 | 1 | 0 | 0 | 0 |
-| [District Court, S.D. Iowa](courts/eighth-circuit/iowa/federal/southern-district) | `iasd` | 11 | 0 | 0 | 7 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, D. Minnesota](courts/eighth-circuit/minnesota/federal/bankruptcy-district) | `mnb` | 8 | 0 | 5 | 0 | 0 | 0 | 3 |
-| [District Court, D. Minnesota](courts/eighth-circuit/minnesota/federal/district) | `mnd` | 30 | 0 | 22 | 3 | 0 | 0 | 5 |
-| [United States Bankruptcy Court, E.D. Missouri](courts/eighth-circuit/missouri/federal/bankruptcy-eastern-district) | `moeb` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, W.D. Missouri](courts/eighth-circuit/missouri/federal/bankruptcy-western-district) | `mowb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |
-| [District Court, E.D. Missouri](courts/eighth-circuit/missouri/federal/eastern-district) | `moed` | 29 | 0 | 18 | 3 | 0 | 0 | 8 |
-| [District Court, W.D. Missouri](courts/eighth-circuit/missouri/federal/western-district) | `mowd` | 24 | 0 | 12 | 7 | 0 | 0 | 5 |
-| [United States Bankruptcy Court, D. Nebraska](courts/eighth-circuit/nebraska/federal/bankruptcy-district) | `nebraskab` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |
-| [United States District Court, Nebraska](courts/eighth-circuit/nebraska/federal/district) | `ned` | 10 | 0 | 6 | 4 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, D. North Dakota](courts/eighth-circuit/north-dakota/federal/bankruptcy-district) | `ndb` | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
-| [District Court, D. North Dakota](courts/eighth-circuit/north-dakota/federal/district) | `ndd` | 6 | 0 | 1 | 4 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. South Dakota](courts/eighth-circuit/south-dakota/federal/bankruptcy-district) | `sdb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [District Court, D. South Dakota](courts/eighth-circuit/south-dakota/federal/district) | `sdd` | 11 | 0 | 1 | 8 | 0 | 0 | 2 |
-| [Arkansas Court of Appeals](courts/eighth-circuit/arkansas/state/court-of-appeals) | `arkctapp` | 10 | 0 | 0 | 0 | 0 | 10 | 0 |
-| [Arkansas Supreme Court](courts/eighth-circuit/arkansas/state/supreme-court) | `ark` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Court of Appeals of Iowa](courts/eighth-circuit/iowa/state/court-of-appeals) | `iowactapp` | 18 | 0 | 0 | 14 | 0 | 0 | 4 |
-| [Supreme Court of Iowa](courts/eighth-circuit/iowa/state/supreme-court) | `iowa` | 12 | 0 | 0 | 7 | 0 | 0 | 5 |
-| [Court of Appeals of Minnesota](courts/eighth-circuit/minnesota/state/court-of-appeals) | `minnctapp` | 23 | 0 | 0 | 0 | 0 | 23 | 0 |
-| [Supreme Court of Minnesota](courts/eighth-circuit/minnesota/state/supreme-court) | `minn` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Missouri Court of Appeals](courts/eighth-circuit/missouri/state/court-of-appeals) | `moctapp` | 35 | 0 | 0 | 0 | 0 | 35 | 0 |
-| [Missouri Court of Appeals, Eastern District](courts/eighth-circuit/missouri/state/court-of-appeals-eastern-district) | `moctapped` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Missouri Court of Appeals, Southern District](courts/eighth-circuit/missouri/state/court-of-appeals-southern-district) | `moctappsd` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Missouri Court of Appeals, Western District](courts/eighth-circuit/missouri/state/court-of-appeals-western-district) | `moctappwd` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Supreme Court of Missouri](courts/eighth-circuit/missouri/state/supreme-court) | `mo` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Nebraska Court of Appeals](courts/eighth-circuit/nebraska/state/court-of-appeals) | `nebctapp` | 8 | 0 | 0 | 6 | 0 | 0 | 2 |
-| [Nebraska Supreme Court](courts/eighth-circuit/nebraska/state/supreme-court) | `neb` | 13 | 0 | 0 | 7 | 0 | 0 | 6 |
-| [North Dakota Court of Appeals](courts/eighth-circuit/north-dakota/state/court-of-appeals) | `ndctapp` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [North Dakota Supreme Court](courts/eighth-circuit/north-dakota/state/supreme-court) | `nd` | 4 | 0 | 0 | 0 | 0 | 4 | 0 |
-| [Supreme Court of South Dakota](courts/eighth-circuit/south-dakota/state/supreme-court) | `sd` | 10 | 0 | 0 | 5 | 0 | 0 | 5 |
-| [United States Bankruptcy Appellate Panel of The Ninth Circuit](courts/ninth-circuit/bankruptcy-appellate-panel) | `bap9` | 6 | 0 | 0 | 6 | 0 | 0 | 0 |
-| [Court of Appeals for the Ninth Circuit](courts/ninth-circuit/court-of-appeals) | `ca9` | 52 | 0 | 0 | 51 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, D. Alaska](courts/ninth-circuit/alaska/federal/bankruptcy-district) | `akb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| [United States District Court for the District of Alaska](courts/ninth-circuit/alaska/federal/district) | `akd` | 12 | 0 | 0 | 10 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, D. Arizona](courts/ninth-circuit/arizona/federal/bankruptcy-district) | `arb` | 11 | 0 | 8 | 0 | 0 | 0 | 3 |
-| [United States District Court for the District of Arizona](courts/ninth-circuit/arizona/federal/district) | `azd` | 50 | 0 | 29 | 14 | 0 | 0 | 7 |
-| [United States Bankruptcy Court, C.D. California](courts/ninth-circuit/california/federal/bankruptcy-central-district) | `cacb` | 32 | 0 | 19 | 1 | 0 | 0 | 12 |
-| [United States Bankruptcy Court, E.D. California](courts/ninth-circuit/california/federal/bankruptcy-eastern-district) | `caeb` | 9 | 0 | 2 | 4 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, N.D. California](courts/ninth-circuit/california/federal/bankruptcy-northern-district) | `canb` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [United States Bankruptcy Court, S.D. California](courts/ninth-circuit/california/federal/bankruptcy-southern-district) | `casb` | 5 | 0 | 2 | 0 | 0 | 0 | 3 |
-| [United States District Court for the Central District of California](courts/ninth-circuit/california/federal/central-district) | `cacd` | 75 | 0 | 56 | 4 | 0 | 0 | 15 |
-| [United States District Court for the Eastern District of California](courts/ninth-circuit/california/federal/eastern-district) | `caed` | 32 | 0 | 24 | 0 | 0 | 0 | 8 |
-| [United States District Court for the Northern District of California](courts/ninth-circuit/california/federal/northern-district) | `cand` | 43 | 0 | 35 | 0 | 0 | 0 | 8 |
-| [United States District Court for the Southern District of California](courts/ninth-circuit/california/federal/southern-district) | `casd` | 45 | 0 | 34 | 3 | 0 | 0 | 8 |
-| [United States Bankruptcy Court, D. Guam](courts/ninth-circuit/guam/federal/bankruptcy-district) | `gub` | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
-| [District Court, D. Guam](courts/ninth-circuit/guam/federal/district) | `gud` | 4 | 0 | 0 | 2 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, D. Hawaii](courts/ninth-circuit/hawaii/federal/bankruptcy-district) | `hib` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
-| [United States District Court for the District of Hawaii](courts/ninth-circuit/hawaii/federal/district) | `hid` | 15 | 0 | 9 | 4 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, D. Idaho](courts/ninth-circuit/idaho/federal/bankruptcy-district) | `idb` | 5 | 0 | 2 | 0 | 0 | 0 | 3 |
-| [United States District Court for the District of Idaho](courts/ninth-circuit/idaho/federal/district) | `idd` | 9 | 0 | 5 | 1 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, D. Montana](courts/ninth-circuit/montana/federal/bankruptcy-district) | `mtb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| [District Court, D. Montana](courts/ninth-circuit/montana/federal/district) | `mtd` | 12 | 0 | 0 | 9 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, D. Nevada](courts/ninth-circuit/nevada/federal/bankruptcy-district) | `nvb` | 6 | 0 | 5 | 0 | 0 | 0 | 1 |
-| [District Court, D. Nevada](courts/ninth-circuit/nevada/federal/district) | `nvd` | 20 | 0 | 0 | 0 | 0 | 20 | 0 |
-| [United States Bankruptcy Court, Northern Mariana Islands](courts/ninth-circuit/northern-mariana-islands/federal/bankruptcy-district) | `nmib` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
-| [District Court, Northern Mariana Islands](courts/ninth-circuit/northern-mariana-islands/federal/district) | `nmid` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, D. Oregon](courts/ninth-circuit/oregon/federal/bankruptcy-district) | `orb` | 6 | 0 | 0 | 5 | 0 | 0 | 1 |
-| [District Court, D. Oregon](courts/ninth-circuit/oregon/federal/district) | `ord` | 25 | 0 | 20 | 1 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, E.D. Washington](courts/ninth-circuit/washington/federal/bankruptcy-eastern-district) | `waeb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, W.D. Washington](courts/ninth-circuit/washington/federal/bankruptcy-western-district) | `wawb` | 7 | 0 | 4 | 0 | 0 | 0 | 3 |
-| [District Court, E.D. Washington](courts/ninth-circuit/washington/federal/eastern-district) | `waed` | 14 | 0 | 0 | 11 | 0 | 0 | 3 |
-| [District Court, W.D. Washington](courts/ninth-circuit/washington/federal/western-district) | `wawd` | 28 | 0 | 19 | 7 | 0 | 0 | 2 |
-| [Alaska Court of Appeals](courts/ninth-circuit/alaska/state/court-of-appeals) | `alaskactapp` | 3 | 0 | 0 | 0 | 0 | 3 | 0 |
-| [Alaska Supreme Court](courts/ninth-circuit/alaska/state/supreme-court) | `alaska` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [High Court of American Samoa](courts/ninth-circuit/american-samoa/state/high-court) | `amsamoa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Arizona Court of Appeals](courts/ninth-circuit/arizona/state/court-of-appeals) | `arizctapp` | 23 | 0 | 0 | 0 | 0 | 23 | 0 |
-| [Arizona Supreme Court](courts/ninth-circuit/arizona/state/supreme-court) | `ariz` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [California Court of Appeal, Fifth Appellate District](courts/ninth-circuit/california/state/court-of-appeal-fifth-district) | `calctapp5d` | 13 | 0 | 0 | 10 | 0 | 0 | 3 |
-| [California Court of Appeal, First Appellate District](courts/ninth-circuit/california/state/court-of-appeal-first-district) | `calctapp1d` | 26 | 0 | 0 | 18 | 0 | 0 | 8 |
-| [California Court of Appeal, Fourth Appellate District](courts/ninth-circuit/california/state/court-of-appeal-fourth-district) | `calctapp4d` | 36 | 0 | 0 | 26 | 0 | 0 | 10 |
-| [California Court of Appeal, Second Appellate District](courts/ninth-circuit/california/state/court-of-appeal-second-district) | `calctapp2d` | 42 | 0 | 0 | 32 | 0 | 0 | 10 |
-| [California Court of Appeal, Sixth Appellate District](courts/ninth-circuit/california/state/court-of-appeal-sixth-district) | `calctapp6d` | 9 | 0 | 0 | 7 | 0 | 0 | 2 |
-| [California Court of Appeal, Third Appellate District](courts/ninth-circuit/california/state/court-of-appeal-third-district) | `calctapp3d` | 15 | 0 | 0 | 10 | 0 | 0 | 5 |
-| [California Courts of Appeal](courts/ninth-circuit/california/state/courts-of-appeal) | `calctapp` | 3 | 0 | 0 | 1 | 0 | 0 | 2 |
-| [California Superior Court](courts/ninth-circuit/california/state/superior-court) | `calsuperct` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Diego](courts/ninth-circuit/california/state/superior-court/san-diego-county) | `calsuperct-sandiego` | 144 | 0 | 31 | 113 | 0 | 0 | 0 |
-| [California Superior Court, Appellate Division](courts/ninth-circuit/california/state/superior-court-appellate-division) | `calappdeptsuper` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [California Supreme Court](courts/ninth-circuit/california/state/supreme-court) | `cal` | 7 | 0 | 0 | 6 | 0 | 0 | 1 |
-| [Supreme Court of Guam](courts/ninth-circuit/guam/state/supreme-court) | `guam` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |
-| [Hawaii Intermediate Court of Appeals](courts/ninth-circuit/hawaii/state/intermediate-court-of-appeals) | `hawapp` | 19 | 0 | 0 | 7 | 0 | 0 | 12 |
-| [Supreme Court of Hawaii](courts/ninth-circuit/hawaii/state/supreme-court) | `haw` | 8 | 0 | 0 | 4 | 0 | 0 | 4 |
-| [Idaho Court of Appeals](courts/ninth-circuit/idaho/state/court-of-appeals) | `idahoctapp` | 8 | 0 | 0 | 4 | 0 | 0 | 4 |
-| [Idaho Supreme Court](courts/ninth-circuit/idaho/state/supreme-court) | `idaho` | 10 | 0 | 0 | 5 | 0 | 0 | 5 |
-| [Montana Supreme Court](courts/ninth-circuit/montana/state/supreme-court) | `mont` | 8 | 0 | 0 | 7 | 0 | 0 | 1 |
-| [Court of Appeals of Nevada](courts/ninth-circuit/nevada/state/court-of-appeals) | `nevapp` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Nevada Supreme Court](courts/ninth-circuit/nevada/state/supreme-court) | `nev` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Supreme Court of The Commonwealth of The Northern Mariana Islands](courts/ninth-circuit/northern-mariana-islands/state/supreme-court) | `nmi` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |
-| [Court of Appeals of Oregon](courts/ninth-circuit/oregon/state/court-of-appeals) | `orctapp` | 13 | 0 | 0 | 13 | 0 | 0 | 0 |
-| [Oregon Supreme Court](courts/ninth-circuit/oregon/state/supreme-court) | `or` | 14 | 0 | 0 | 7 | 0 | 0 | 7 |
-| [Court of Appeals of Washington](courts/ninth-circuit/washington/state/court-of-appeals) | `washctapp` | 43 | 0 | 0 | 22 | 0 | 0 | 21 |
-| [Washington Supreme Court](courts/ninth-circuit/washington/state/supreme-court) | `wash` | 15 | 0 | 0 | 9 | 0 | 0 | 6 |
-| [United States Bankruptcy Appellate Panel of The Tenth Circuit](courts/tenth-circuit/bankruptcy-appellate-panel) | `bap10` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |
-| [Court of Appeals for the Tenth Circuit](courts/tenth-circuit/court-of-appeals) | `ca10` | 24 | 0 | 0 | 19 | 0 | 0 | 5 |
-| [United States Bankruptcy Court, D. Colorado](courts/tenth-circuit/colorado/federal/bankruptcy-district) | `cob` | 6 | 0 | 5 | 0 | 0 | 0 | 1 |
-| [United States District Court for the District of Colorado](courts/tenth-circuit/colorado/federal/district) | `cod` | 30 | 0 | 24 | 0 | 0 | 0 | 6 |
-| [United States Bankruptcy Court, D. Kansas](courts/tenth-circuit/kansas/federal/bankruptcy-district) | `ksb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |
-| [District Court, D. Kansas](courts/tenth-circuit/kansas/federal/district) | `ksd` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |
-| [United States Bankruptcy Court, D. New Mexico](courts/tenth-circuit/new-mexico/federal/bankruptcy-district) | `nmb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |
-| [District Court, D. New Mexico](courts/tenth-circuit/new-mexico/federal/district) | `nmd` | 26 | 0 | 15 | 5 | 0 | 0 | 6 |
-| [United States Bankruptcy Court, E.D. Oklahoma](courts/tenth-circuit/oklahoma/federal/bankruptcy-eastern-district) | `okeb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, N.D. Oklahoma](courts/tenth-circuit/oklahoma/federal/bankruptcy-northern-district) | `oknb` | 3 | 0 | 0 | 1 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, W.D. Oklahoma](courts/tenth-circuit/oklahoma/federal/bankruptcy-western-district) | `okwb` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |
-| [United States District Court for the District of Oklahoma](courts/tenth-circuit/oklahoma/federal/district) | `okd` | 11 | 0 | 10 | 1 | 0 | 0 | 0 |
-| [United States District Court, Oklahoma Eastern](courts/tenth-circuit/oklahoma/federal/eastern-district) | `oked` | 7 | 0 | 7 | 0 | 0 | 0 | 0 |
-| [United States District Court, Oklahoma Northern](courts/tenth-circuit/oklahoma/federal/northern-district) | `oknd` | 13 | 0 | 10 | 1 | 0 | 0 | 2 |
-| [United States District Court, Oklahoma Western](courts/tenth-circuit/oklahoma/federal/western-district) | `okwd` | 17 | 0 | 9 | 3 | 0 | 0 | 5 |
-| [United States Bankruptcy Court, D. Utah](courts/tenth-circuit/utah/federal/bankruptcy-district) | `utb` | 8 | 0 | 6 | 0 | 0 | 0 | 2 |
-| [District Court, D. Utah](courts/tenth-circuit/utah/federal/district) | `utd` | 19 | 0 | 10 | 6 | 0 | 0 | 3 |
-| [United States Bankruptcy Court, D. Wyoming](courts/tenth-circuit/wyoming/federal/bankruptcy-district) | `wyb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [District Court, D. Wyoming](courts/tenth-circuit/wyoming/federal/district) | `wyd` | 10 | 0 | 6 | 2 | 0 | 0 | 2 |
-| [Colorado Court of Appeals](courts/tenth-circuit/colorado/state/court-of-appeals) | `coloctapp` | 45 | 0 | 0 | 22 | 0 | 0 | 23 |
-| [Colorado Supreme Court](courts/tenth-circuit/colorado/state/supreme-court) | `colo` | 11 | 0 | 0 | 7 | 0 | 0 | 4 |
-| [Court of Appeals of Kansas](courts/tenth-circuit/kansas/state/court-of-appeals) | `kanctapp` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |
-| [Supreme Court of Kansas](courts/tenth-circuit/kansas/state/supreme-court) | `kan` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [New Mexico Court of Appeals](courts/tenth-circuit/new-mexico/state/court-of-appeals) | `nmctapp` | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| [New Mexico Supreme Court](courts/tenth-circuit/new-mexico/state/supreme-court) | `nm` | 9 | 0 | 0 | 5 | 0 | 0 | 4 |
-| [Court of Civil Appeals of Oklahoma](courts/tenth-circuit/oklahoma/state/court-of-civil-appeals) | `oklacivapp` | 12 | 0 | 0 | 0 | 0 | 12 | 0 |
-| [Court of Criminal Appeals of Oklahoma](courts/tenth-circuit/oklahoma/state/court-of-criminal-appeals) | `oklacrimapp` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [Supreme Court of Oklahoma](courts/tenth-circuit/oklahoma/state/supreme-court) | `okla` | 9 | 0 | 0 | 0 | 0 | 9 | 0 |
-| [Court of Appeals of Utah](courts/tenth-circuit/utah/state/court-of-appeals) | `utahctapp` | 12 | 0 | 0 | 7 | 0 | 0 | 5 |
-| [Utah Supreme Court](courts/tenth-circuit/utah/state/supreme-court) | `utah` | 4 | 0 | 0 | 0 | 0 | 4 | 0 |
-| [Wyoming Supreme Court](courts/tenth-circuit/wyoming/state/supreme-court) | `wyo` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |
-| [United States Court of Appeals for the Eleventh Circuit](courts/eleventh-circuit/court-of-appeals) | `ca11` | 22 | 0 | 0 | 22 | 0 | 0 | 0 |
-| [United States Bankruptcy Court for the Middle District of Alabama](courts/eleventh-circuit/alabama/federal/bankruptcy-middle-district) | `almb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
-| [United States Bankruptcy Court, N.D. Alabama](courts/eleventh-circuit/alabama/federal/bankruptcy-northern-district) | `alnb` | 5 | 0 | 5 | 0 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, S.D. Alabama](courts/eleventh-circuit/alabama/federal/bankruptcy-southern-district) | `alsb` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
-| [United States District Court for the Middle District of Alabama](courts/eleventh-circuit/alabama/federal/middle-district) | `almd` | 15 | 0 | 3 | 7 | 0 | 0 | 5 |
-| [United States District Court for the Northern District of Alabama](courts/eleventh-circuit/alabama/federal/northern-district) | `alnd` | 16 | 0 | 0 | 0 | 0 | 16 | 0 |
-| [United States District Court for the Southern District of Alabama](courts/eleventh-circuit/alabama/federal/southern-district) | `alsd` | 11 | 0 | 8 | 3 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, M.D. Florida](courts/eleventh-circuit/florida/federal/bankruptcy-middle-district) | `flmb` | 14 | 0 | 10 | 0 | 0 | 0 | 4 |
-| [United States Bankruptcy Court, N.D. Florida](courts/eleventh-circuit/florida/federal/bankruptcy-northern-district) | `flnb` | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, Southern District Florida](courts/eleventh-circuit/florida/federal/bankruptcy-southern-district) | `flsb` | 8 | 0 | 0 | 0 | 0 | 8 | 0 |
-| [United States District Court for the Middle District of Florida](courts/eleventh-circuit/florida/federal/middle-district) | `flmd` | 65 | 0 | 8 | 49 | 0 | 0 | 8 |
-| [United States District Court for the Northern District of Florida](courts/eleventh-circuit/florida/federal/northern-district) | `flnd` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |
-| [United States District Court for the Southern District of Florida](courts/eleventh-circuit/florida/federal/southern-district) | `flsd` | 42 | 0 | 0 | 0 | 0 | 42 | 0 |
-| [United States Bankruptcy Court, M.D. Georgia](courts/eleventh-circuit/georgia/federal/bankruptcy-middle-district) | `gamb` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |
-| [United States Bankruptcy Court, N.D. Georgia](courts/eleventh-circuit/georgia/federal/bankruptcy-northern-district) | `ganb` | 10 | 0 | 0 | 0 | 0 | 10 | 0 |
-| [United States Bankruptcy Court, S.D. Georgia](courts/eleventh-circuit/georgia/federal/bankruptcy-southern-district) | `gasb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |
-| [United States District Court for the Middle District of Georgia](courts/eleventh-circuit/georgia/federal/middle-district) | `gamd` | 11 | 0 | 0 | 9 | 0 | 0 | 2 |
-| [United States District Court for the Northern District of Georgia](courts/eleventh-circuit/georgia/federal/northern-district) | `gand` | 34 | 0 | 14 | 10 | 0 | 0 | 10 |
-| [United States District Court for the Southern District of Georgia](courts/eleventh-circuit/georgia/federal/southern-district) | `gasd` | 8 | 0 | 4 | 3 | 0 | 0 | 1 |
-| [Alabama Court of Civil Appeals](courts/eleventh-circuit/alabama/state/court-of-civil-appeals) | `alacivapp` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Alabama Court of Criminal Appeals](courts/eleventh-circuit/alabama/state/court-of-criminal-appeals) | `alacrimapp` | 6 | 0 | 0 | 0 | 0 | 6 | 0 |
-| [Supreme Court of Alabama](courts/eleventh-circuit/alabama/state/supreme-court) | `ala` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Florida District Courts of Appeal](courts/eleventh-circuit/florida/state/district-courts-of-appeal) | `fladistctapp` | 102 | 0 | 0 | 0 | 0 | 102 | 0 |
-| [Florida Fifth District Court of Appeal](courts/eleventh-circuit/florida/state/fifth-district-court-of-appeal) | `fladistctapp5` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Florida First District Court of Appeal](courts/eleventh-circuit/florida/state/first-district-court-of-appeal) | `fladistctapp1` | 13 | 0 | 0 | 13 | 0 | 0 | 0 |
-| [Florida Fourth District Court of Appeal](courts/eleventh-circuit/florida/state/fourth-district-court-of-appeal) | `fladistctapp4` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Florida Second District Court of Appeal](courts/eleventh-circuit/florida/state/second-district-court-of-appeal) | `fladistctapp2` | 15 | 0 | 0 | 15 | 0 | 0 | 0 |
-| [Florida Sixth District Court of Appeal](courts/eleventh-circuit/florida/state/sixth-district-court-of-appeal) | `fladistctapp6` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Florida Supreme Court](courts/eleventh-circuit/florida/state/supreme-court) | `fla` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |
-| [Florida Third District Court of Appeal](courts/eleventh-circuit/florida/state/third-district-court-of-appeal) | `fladistctapp3` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Georgia Court of Appeals](courts/eleventh-circuit/georgia/state/court-of-appeals) | `gactapp` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |
-| [Georgia Supreme Court](courts/eleventh-circuit/georgia/state/supreme-court) | `ga` | 15 | 0 | 0 | 9 | 0 | 0 | 6 |
-| [Court of Appeals for the D.C. Circuit](courts/dc-circuit/court-of-appeals) | `cadc` | 15 | 0 | 0 | 15 | 0 | 0 | 0 |
-| [United States Bankruptcy Court, District of Columbia](courts/dc-circuit/district-of-columbia/federal/bankruptcy-district) | `dcb` | 2 | 0 | 1 | 1 | 0 | 0 | 0 |
-| [District Court, District of Columbia](courts/dc-circuit/district-of-columbia/federal/district) | `dcd` | 44 | 0 | 7 | 22 | 0 | 0 | 15 |
-| [District of Columbia Court of Appeals](courts/dc-circuit/district-of-columbia/state/court-of-appeals) | `dc` | 32 | 0 | 0 | 11 | 0 | 0 | 21 |
-| [District Courts of Travis County, Texas (Austin)](courts/fifth-circuit/texas/state/district-court-travis) | `txdistrict-travis` | 21 | 0 | 10 | 11 | 0 | 0 | 0 |
-| [Superior Court of California, County of Alameda](courts/ninth-circuit/california/state/superior-court/alameda-county) | `calsuperct-alameda` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Alpine](courts/ninth-circuit/california/state/superior-court/alpine-county) | `calsuperct-alpine` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Amador](courts/ninth-circuit/california/state/superior-court/amador-county) | `calsuperct-amador` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Butte](courts/ninth-circuit/california/state/superior-court/butte-county) | `calsuperct-butte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Calaveras](courts/ninth-circuit/california/state/superior-court/calaveras-county) | `calsuperct-calaveras` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Colusa](courts/ninth-circuit/california/state/superior-court/colusa-county) | `calsuperct-colusa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Contra Costa](courts/ninth-circuit/california/state/superior-court/contra-costa-county) | `calsuperct-contracosta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Del Norte](courts/ninth-circuit/california/state/superior-court/del-norte-county) | `calsuperct-delnorte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of El Dorado](courts/ninth-circuit/california/state/superior-court/el-dorado-county) | `calsuperct-eldorado` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Fresno](courts/ninth-circuit/california/state/superior-court/fresno-county) | `calsuperct-fresno` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Glenn](courts/ninth-circuit/california/state/superior-court/glenn-county) | `calsuperct-glenn` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Humboldt](courts/ninth-circuit/california/state/superior-court/humboldt-county) | `calsuperct-humboldt` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Imperial](courts/ninth-circuit/california/state/superior-court/imperial-county) | `calsuperct-imperial` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Inyo](courts/ninth-circuit/california/state/superior-court/inyo-county) | `calsuperct-inyo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Kern](courts/ninth-circuit/california/state/superior-court/kern-county) | `calsuperct-kern` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Kings](courts/ninth-circuit/california/state/superior-court/kings-county) | `calsuperct-kings` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Lake](courts/ninth-circuit/california/state/superior-court/lake-county) | `calsuperct-lake` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Lassen](courts/ninth-circuit/california/state/superior-court/lassen-county) | `calsuperct-lassen` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Los Angeles](courts/ninth-circuit/california/state/superior-court/los-angeles-county) | `calsuperct-losangeles` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Madera](courts/ninth-circuit/california/state/superior-court/madera-county) | `calsuperct-madera` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Marin](courts/ninth-circuit/california/state/superior-court/marin-county) | `calsuperct-marin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Mariposa](courts/ninth-circuit/california/state/superior-court/mariposa-county) | `calsuperct-mariposa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Mendocino](courts/ninth-circuit/california/state/superior-court/mendocino-county) | `calsuperct-mendocino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Merced](courts/ninth-circuit/california/state/superior-court/merced-county) | `calsuperct-merced` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Modoc](courts/ninth-circuit/california/state/superior-court/modoc-county) | `calsuperct-modoc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Mono](courts/ninth-circuit/california/state/superior-court/mono-county) | `calsuperct-mono` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Monterey](courts/ninth-circuit/california/state/superior-court/monterey-county) | `calsuperct-monterey` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Napa](courts/ninth-circuit/california/state/superior-court/napa-county) | `calsuperct-napa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Nevada](courts/ninth-circuit/california/state/superior-court/nevada-county) | `calsuperct-nevada` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Orange](courts/ninth-circuit/california/state/superior-court/orange-county) | `calsuperct-orange` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Placer](courts/ninth-circuit/california/state/superior-court/placer-county) | `calsuperct-placer` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Plumas](courts/ninth-circuit/california/state/superior-court/plumas-county) | `calsuperct-plumas` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Riverside](courts/ninth-circuit/california/state/superior-court/riverside-county) | `calsuperct-riverside` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sacramento](courts/ninth-circuit/california/state/superior-court/sacramento-county) | `calsuperct-sacramento` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Benito](courts/ninth-circuit/california/state/superior-court/san-benito-county) | `calsuperct-sanbenito` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Bernardino](courts/ninth-circuit/california/state/superior-court/san-bernardino-county) | `calsuperct-sanbernardino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Francisco](courts/ninth-circuit/california/state/superior-court/san-francisco-county) | `calsuperct-sanfrancisco` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Joaquin](courts/ninth-circuit/california/state/superior-court/san-joaquin-county) | `calsuperct-sanjoaquin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Luis Obispo](courts/ninth-circuit/california/state/superior-court/san-luis-obispo-county) | `calsuperct-sanluisobispo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Mateo](courts/ninth-circuit/california/state/superior-court/san-mateo-county) | `calsuperct-sanmateo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Santa Barbara](courts/ninth-circuit/california/state/superior-court/santa-barbara-county) | `calsuperct-santabarbara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Santa Clara](courts/ninth-circuit/california/state/superior-court/santa-clara-county) | `calsuperct-santaclara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Santa Cruz](courts/ninth-circuit/california/state/superior-court/santa-cruz-county) | `calsuperct-santacruz` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Shasta](courts/ninth-circuit/california/state/superior-court/shasta-county) | `calsuperct-shasta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sierra](courts/ninth-circuit/california/state/superior-court/sierra-county) | `calsuperct-sierra` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Siskiyou](courts/ninth-circuit/california/state/superior-court/siskiyou-county) | `calsuperct-siskiyou` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Solano](courts/ninth-circuit/california/state/superior-court/solano-county) | `calsuperct-solano` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sonoma](courts/ninth-circuit/california/state/superior-court/sonoma-county) | `calsuperct-sonoma` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Stanislaus](courts/ninth-circuit/california/state/superior-court/stanislaus-county) | `calsuperct-stanislaus` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sutter](courts/ninth-circuit/california/state/superior-court/sutter-county) | `calsuperct-sutter` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Tehama](courts/ninth-circuit/california/state/superior-court/tehama-county) | `calsuperct-tehama` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Trinity](courts/ninth-circuit/california/state/superior-court/trinity-county) | `calsuperct-trinity` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Tulare](courts/ninth-circuit/california/state/superior-court/tulare-county) | `calsuperct-tulare` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Tuolumne](courts/ninth-circuit/california/state/superior-court/tuolumne-county) | `calsuperct-tuolumne` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Ventura](courts/ninth-circuit/california/state/superior-court/ventura-county) | `calsuperct-ventura` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Yolo](courts/ninth-circuit/california/state/superior-court/yolo-county) | `calsuperct-yolo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Yuba](courts/ninth-circuit/california/state/superior-court/yuba-county) | `calsuperct-yuba` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Alameda](courts/ninth-circuit/california/state/superior-court-appellate-division/alameda-county) | `calappdeptsuper-alameda` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Alpine](courts/ninth-circuit/california/state/superior-court-appellate-division/alpine-county) | `calappdeptsuper-alpine` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Amador](courts/ninth-circuit/california/state/superior-court-appellate-division/amador-county) | `calappdeptsuper-amador` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Butte](courts/ninth-circuit/california/state/superior-court-appellate-division/butte-county) | `calappdeptsuper-butte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Calaveras](courts/ninth-circuit/california/state/superior-court-appellate-division/calaveras-county) | `calappdeptsuper-calaveras` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Colusa](courts/ninth-circuit/california/state/superior-court-appellate-division/colusa-county) | `calappdeptsuper-colusa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Contra Costa](courts/ninth-circuit/california/state/superior-court-appellate-division/contra-costa-county) | `calappdeptsuper-contracosta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Del Norte](courts/ninth-circuit/california/state/superior-court-appellate-division/del-norte-county) | `calappdeptsuper-delnorte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of El Dorado](courts/ninth-circuit/california/state/superior-court-appellate-division/el-dorado-county) | `calappdeptsuper-eldorado` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Fresno](courts/ninth-circuit/california/state/superior-court-appellate-division/fresno-county) | `calappdeptsuper-fresno` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Glenn](courts/ninth-circuit/california/state/superior-court-appellate-division/glenn-county) | `calappdeptsuper-glenn` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Humboldt](courts/ninth-circuit/california/state/superior-court-appellate-division/humboldt-county) | `calappdeptsuper-humboldt` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Imperial](courts/ninth-circuit/california/state/superior-court-appellate-division/imperial-county) | `calappdeptsuper-imperial` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Inyo](courts/ninth-circuit/california/state/superior-court-appellate-division/inyo-county) | `calappdeptsuper-inyo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Kern](courts/ninth-circuit/california/state/superior-court-appellate-division/kern-county) | `calappdeptsuper-kern` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Kings](courts/ninth-circuit/california/state/superior-court-appellate-division/kings-county) | `calappdeptsuper-kings` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Lake](courts/ninth-circuit/california/state/superior-court-appellate-division/lake-county) | `calappdeptsuper-lake` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Lassen](courts/ninth-circuit/california/state/superior-court-appellate-division/lassen-county) | `calappdeptsuper-lassen` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Los Angeles](courts/ninth-circuit/california/state/superior-court-appellate-division/los-angeles-county) | `calappdeptsuper-losangeles` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Madera](courts/ninth-circuit/california/state/superior-court-appellate-division/madera-county) | `calappdeptsuper-madera` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Marin](courts/ninth-circuit/california/state/superior-court-appellate-division/marin-county) | `calappdeptsuper-marin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Mariposa](courts/ninth-circuit/california/state/superior-court-appellate-division/mariposa-county) | `calappdeptsuper-mariposa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Mendocino](courts/ninth-circuit/california/state/superior-court-appellate-division/mendocino-county) | `calappdeptsuper-mendocino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Merced](courts/ninth-circuit/california/state/superior-court-appellate-division/merced-county) | `calappdeptsuper-merced` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Modoc](courts/ninth-circuit/california/state/superior-court-appellate-division/modoc-county) | `calappdeptsuper-modoc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Mono](courts/ninth-circuit/california/state/superior-court-appellate-division/mono-county) | `calappdeptsuper-mono` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Monterey](courts/ninth-circuit/california/state/superior-court-appellate-division/monterey-county) | `calappdeptsuper-monterey` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Napa](courts/ninth-circuit/california/state/superior-court-appellate-division/napa-county) | `calappdeptsuper-napa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Nevada](courts/ninth-circuit/california/state/superior-court-appellate-division/nevada-county) | `calappdeptsuper-nevada` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Orange](courts/ninth-circuit/california/state/superior-court-appellate-division/orange-county) | `calappdeptsuper-orange` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Placer](courts/ninth-circuit/california/state/superior-court-appellate-division/placer-county) | `calappdeptsuper-placer` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Plumas](courts/ninth-circuit/california/state/superior-court-appellate-division/plumas-county) | `calappdeptsuper-plumas` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Riverside](courts/ninth-circuit/california/state/superior-court-appellate-division/riverside-county) | `calappdeptsuper-riverside` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sacramento](courts/ninth-circuit/california/state/superior-court-appellate-division/sacramento-county) | `calappdeptsuper-sacramento` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Benito](courts/ninth-circuit/california/state/superior-court-appellate-division/san-benito-county) | `calappdeptsuper-sanbenito` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Bernardino](courts/ninth-circuit/california/state/superior-court-appellate-division/san-bernardino-county) | `calappdeptsuper-sanbernardino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Diego](courts/ninth-circuit/california/state/superior-court-appellate-division/san-diego-county) | `calappdeptsuper-sandiego` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Francisco](courts/ninth-circuit/california/state/superior-court-appellate-division/san-francisco-county) | `calappdeptsuper-sanfrancisco` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Joaquin](courts/ninth-circuit/california/state/superior-court-appellate-division/san-joaquin-county) | `calappdeptsuper-sanjoaquin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Luis Obispo](courts/ninth-circuit/california/state/superior-court-appellate-division/san-luis-obispo-county) | `calappdeptsuper-sanluisobispo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of San Mateo](courts/ninth-circuit/california/state/superior-court-appellate-division/san-mateo-county) | `calappdeptsuper-sanmateo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Santa Barbara](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-barbara-county) | `calappdeptsuper-santabarbara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Santa Clara](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-clara-county) | `calappdeptsuper-santaclara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Santa Cruz](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-cruz-county) | `calappdeptsuper-santacruz` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Shasta](courts/ninth-circuit/california/state/superior-court-appellate-division/shasta-county) | `calappdeptsuper-shasta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sierra](courts/ninth-circuit/california/state/superior-court-appellate-division/sierra-county) | `calappdeptsuper-sierra` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Siskiyou](courts/ninth-circuit/california/state/superior-court-appellate-division/siskiyou-county) | `calappdeptsuper-siskiyou` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Solano](courts/ninth-circuit/california/state/superior-court-appellate-division/solano-county) | `calappdeptsuper-solano` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sonoma](courts/ninth-circuit/california/state/superior-court-appellate-division/sonoma-county) | `calappdeptsuper-sonoma` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Stanislaus](courts/ninth-circuit/california/state/superior-court-appellate-division/stanislaus-county) | `calappdeptsuper-stanislaus` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Sutter](courts/ninth-circuit/california/state/superior-court-appellate-division/sutter-county) | `calappdeptsuper-sutter` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Tehama](courts/ninth-circuit/california/state/superior-court-appellate-division/tehama-county) | `calappdeptsuper-tehama` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Trinity](courts/ninth-circuit/california/state/superior-court-appellate-division/trinity-county) | `calappdeptsuper-trinity` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Tulare](courts/ninth-circuit/california/state/superior-court-appellate-division/tulare-county) | `calappdeptsuper-tulare` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Tuolumne](courts/ninth-circuit/california/state/superior-court-appellate-division/tuolumne-county) | `calappdeptsuper-tuolumne` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Ventura](courts/ninth-circuit/california/state/superior-court-appellate-division/ventura-county) | `calappdeptsuper-ventura` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Yolo](courts/ninth-circuit/california/state/superior-court-appellate-division/yolo-county) | `calappdeptsuper-yolo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Superior Court of California, County of Yuba](courts/ninth-circuit/california/state/superior-court-appellate-division/yuba-county) | `calappdeptsuper-yuba` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Court | Alias | Judges | Complete | Collected | No standing orders (confirmed) | Missing | Not surveyed | Left | Not-surveyed reason |
+|---|---|---|---|---|---|---|---|---|---|
+| [Supreme Court of the United States](courts/supreme-court-of-the-united-states) | `scotus` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |  |
+| [Court of Appeals for the Federal Circuit](courts/federal-circuit/court-of-appeals) | `cafc` | 18 | 0 | 0 | 18 | 0 | 0 | 0 |  |
+| [United States Court of Federal Claims](courts/federal-circuit/court-of-federal-claims) | `uscfc` | 35 | 0 | 0 | 21 | 0 | 0 | 14 |  |
+| [United States Court of International Trade](courts/federal-circuit/court-of-international-trade) | `cit` | 16 | 0 | 7 | 6 | 0 | 0 | 3 |  |
+| [United States Court of Veteran Appeals](courts/federal-circuit/court-of-veteran-appeals) | `cavc` | 18 | 0 | 0 | 17 | 0 | 0 | 1 |  |
+| [Patent Trial and Appeal Board](courts/federal-circuit/patent-trial-and-appeal-board) | `ptab` | 155 | 0 | 0 | 155 | 0 | 0 | 0 |  |
+| [Trademark Trial and Appeal Board](courts/federal-circuit/trademark-trial-and-appeal-board) | `ttab` | 20 | 0 | 0 | 20 | 0 | 0 | 0 |  |
+| [U S Air Force Court of Criminal Appeals](courts/military/air-force-court-of-criminal-appeals) | `afcca` | 12 | 0 | 0 | 12 | 0 | 0 | 0 |  |
+| [U S Army Court of Criminal Appeals](courts/military/army-court-of-criminal-appeals) | `acca` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |  |
+| [U S Coast Guard Court of Criminal Appeals](courts/military/coast-guard-court-of-criminal-appeals) | `uscgcoca` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [United States Court of Appeals For The Armed Forces](courts/military/court-of-appeals-for-the-armed-forces) | `armfor` | 13 | 0 | 0 | 13 | 0 | 0 | 0 |  |
+| [United States Court of Military Commission Review](courts/military/court-of-military-commission-review) | `mc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [U S Navy Marine Corps Court of Criminal Appeals](courts/military/navy-marine-corps-court-of-criminal-appeals) | `nmcca` | 16 | 0 | 0 | 16 | 0 | 0 | 0 |  |
+| [United States Department of Justice Board of Immigration Appeals](courts/national/board-of-immigration-appeals) | `bia` | 19 | 0 | 0 | 19 | 0 | 0 | 0 |  |
+| [United States Foreign Intelligence Surveillance Court](courts/national/foreign-intelligence-surveillance-court) | `fisc` | 11 | 0 | 0 | 11 | 0 | 0 | 0 |  |
+| [United States Foreign Intelligence Surveillance Court of Review](courts/national/foreign-intelligence-surveillance-court-of-review) | `fiscr` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |  |
+| [United States Judicial Panel on Multidistrict Litigation](courts/national/judicial-panel-on-multidistrict-litigation) | `jpml` | 7 | 0 | 0 | 7 | 0 | 0 | 0 |  |
+| [United States Tax Court](courts/national/tax-court) | `tax` | 50 | 0 | 0 | 37 | 0 | 0 | 13 |  |
+| [United States Bankruptcy Appellate Panel of The First Circuit](courts/first-circuit/bankruptcy-appellate-panel) | `bap1` | 11 | 0 | 0 | 11 | 0 | 0 | 0 |  |
+| [Court of Appeals for the First Circuit](courts/first-circuit/court-of-appeals) | `ca1` | 7 | 0 | 0 | 6 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. Maine](courts/first-circuit/maine/federal/bankruptcy-district) | `meb` | 2 | 0 | 1 | 1 | 0 | 0 | 0 |  |
+| [District Court, D. Maine](courts/first-circuit/maine/federal/district) | `med` | 11 | 0 | 0 | 7 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, D. Massachusetts](courts/first-circuit/massachusetts/federal/bankruptcy-district) | `mab` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |  |
+| [District Court, D. Massachusetts](courts/first-circuit/massachusetts/federal/district) | `mad` | 31 | 0 | 26 | 4 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. New Hampshire](courts/first-circuit/new-hampshire/federal/bankruptcy-district) | `nhb` | 5 | 0 | 0 | 4 | 0 | 0 | 1 |  |
+| [District Court, D. New Hampshire](courts/first-circuit/new-hampshire/federal/district) | `nhd` | 8 | 0 | 0 | 7 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. Puerto Rico](courts/first-circuit/puerto-rico/federal/bankruptcy-district) | `prb` | 5 | 0 | 0 | 4 | 0 | 0 | 1 |  |
+| [District Court, D. Puerto Rico](courts/first-circuit/puerto-rico/federal/district) | `prd` | 11 | 0 | 0 | 0 | 0 | 11 | 0 |  |
+| [United States Bankruptcy Court, D. Rhode Island](courts/first-circuit/rhode-island/federal/bankruptcy-district) | `rib` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |  |
+| [District Court, D. Rhode Island](courts/first-circuit/rhode-island/federal/district) | `rid` | 9 | 0 | 0 | 6 | 0 | 0 | 3 |  |
+| [Supreme Judicial Court of Maine](courts/first-circuit/maine/state/supreme-judicial-court) | `me` | 17 | 0 | 0 | 7 | 0 | 0 | 10 |  |
+| [Massachusetts Appeals Court](courts/first-circuit/massachusetts/state/appeals-court) | `massappct` | 29 | 0 | 0 | 24 | 0 | 0 | 5 |  |
+| [Massachusetts District Court, Appellate Division](courts/first-circuit/massachusetts/state/district-court-appellate-division) | `massdistctapp` | 15 | 0 | 0 | 15 | 0 | 0 | 0 |  |
+| [Massachusetts Supreme Judicial Court](courts/first-circuit/massachusetts/state/supreme-judicial-court) | `mass` | 15 | 0 | 0 | 7 | 0 | 0 | 8 |  |
+| [Supreme Court of New Hampshire](courts/first-circuit/new-hampshire/state/supreme-court) | `nh` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [Tribunal De Apelaciones De Puerto Rico/Court of Appeals of Puerto Rico](courts/first-circuit/puerto-rico/state/court-of-appeals) | `prapp` | 36 | 0 | 0 | 36 | 0 | 0 | 0 |  |
+| [Supreme Court of Puerto Rico](courts/first-circuit/puerto-rico/state/supreme-court) | `prsupreme` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |  |
+| [Supreme Court of Rhode Island](courts/first-circuit/rhode-island/state/supreme-court) | `ri` | 7 | 0 | 0 | 4 | 0 | 0 | 3 |  |
+| [Court of Appeals for the Second Circuit](courts/second-circuit/court-of-appeals) | `ca2` | 28 | 2 | 0 | 26 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, D. Connecticut](courts/second-circuit/connecticut/federal/bankruptcy-district) | `ctb` | 3 | 0 | 2 | 1 | 0 | 0 | 0 |  |
+| [United States District Court for the District of Connecticut](courts/second-circuit/connecticut/federal/district) | `ctd` | 24 | 0 | 19 | 1 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, E.D. New York](courts/second-circuit/new-york/federal/bankruptcy-eastern-district) | `nyeb` | 10 | 3 | 3 | 0 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, N.D. New York](courts/second-circuit/new-york/federal/bankruptcy-northern-district) | `nynb` | 5 | 2 | 0 | 0 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, S.D. New York](courts/second-circuit/new-york/federal/bankruptcy-southern-district) | `nysb` | 15 | 0 | 10 | 1 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, W.D. New York](courts/second-circuit/new-york/federal/bankruptcy-western-district) | `nywb` | 4 | 0 | 2 | 0 | 0 | 0 | 2 |  |
+| [District Court, E.D. New York](courts/second-circuit/new-york/federal/eastern-district) | `nyed` | 40 | 0 | 0 | 0 | 0 | 40 | 0 |  |
+| [District Court, N.D. New York](courts/second-circuit/new-york/federal/northern-district) | `nynd` | 22 | 1 | 0 | 14 | 0 | 0 | 7 |  |
+| [District Court, S.D. New York](courts/second-circuit/new-york/federal/southern-district) | `nysd` | 72 | 0 | 61 | 1 | 0 | 0 | 10 |  |
+| [District Court, W.D. New York](courts/second-circuit/new-york/federal/western-district) | `nywd` | 20 | 0 | 14 | 0 | 0 | 0 | 6 |  |
+| [United States Bankruptcy Court, D. Vermont](courts/second-circuit/vermont/federal/bankruptcy-district) | `vtb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |  |
+| [District Court, D. Vermont](courts/second-circuit/vermont/federal/district) | `vtd` | 6 | 0 | 2 | 3 | 0 | 0 | 1 |  |
+| [Connecticut Court of Appeals](courts/second-circuit/connecticut/state/court-of-appeals) | `connappct` | 14 | 0 | 0 | 0 | 0 | 14 | 0 | refuses datacenter IPs |
+| [Connecticut Supreme Court](courts/second-circuit/connecticut/state/supreme-court) | `conn` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [Appellate Terms of the Supreme Court of New York](courts/second-circuit/new-york/state/appellate-terms-of-the-supreme-court) | `nyappterm` | 10 | 0 | 0 | 0 | 0 | 10 | 0 | refuses datacenter IPs |
+| [New York Court of Appeals](courts/second-circuit/new-york/state/court-of-appeals) | `ny` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [The Four Departments of the Appellate Division](courts/second-circuit/new-york/state/four-departments-of-the-appellate-division) | `nyappdiv` | 19 | 0 | 0 | 0 | 0 | 19 | 0 | refuses datacenter IPs |
+| [Supreme Court of Vermont](courts/second-circuit/vermont/state/supreme-court) | `vt` | 6 | 0 | 0 | 0 | 0 | 6 | 0 | refuses datacenter IPs |
+| [Court of Appeals for the Third Circuit](courts/third-circuit/court-of-appeals) | `ca3` | 24 | 0 | 0 | 24 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, D. Delaware](courts/third-circuit/delaware/federal/bankruptcy-district) | `deb` | 10 | 0 | 7 | 0 | 0 | 0 | 3 |  |
+| [United States District Court for the District of Delaware](courts/third-circuit/delaware/federal/district) | `ded` | 13 | 0 | 9 | 0 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, D. New Jersey](courts/third-circuit/new-jersey/federal/bankruptcy-district) | `njb` | 11 | 0 | 8 | 0 | 0 | 0 | 3 |  |
+| [District Court, D. New Jersey](courts/third-circuit/new-jersey/federal/district) | `njd` | 53 | 0 | 37 | 0 | 0 | 0 | 16 |  |
+| [United States Bankruptcy Court, E.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/bankruptcy-eastern-district) | `paeb` | 6 | 0 | 3 | 0 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, M.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/bankruptcy-middle-district) | `pamb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/bankruptcy-western-district) | `pawb` | 5 | 0 | 4 | 0 | 0 | 0 | 1 |  |
+| [District Court, E.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/eastern-district) | `paed` | 55 | 0 | 36 | 1 | 0 | 0 | 18 |  |
+| [District Court, M.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/middle-district) | `pamd` | 17 | 0 | 15 | 0 | 0 | 0 | 2 |  |
+| [District Court, W.D. Pennsylvania](courts/third-circuit/pennsylvania/federal/western-district) | `pawd` | 26 | 0 | 19 | 1 | 0 | 0 | 6 |  |
+| [United States Bankruptcy Court, D. Virgin Islands](courts/third-circuit/virgin-islands/federal/bankruptcy-district) | `vib` | 5 | 0 | 0 | 5 | 0 | 0 | 0 |  |
+| [District Court, Virgin Islands](courts/third-circuit/virgin-islands/federal/district) | `vid` | 9 | 0 | 0 | 5 | 0 | 0 | 4 |  |
+| [Delaware Supreme Court](courts/third-circuit/delaware/state/supreme-court) | `del` | 11 | 0 | 0 | 5 | 0 | 0 | 6 |  |
+| [Supreme Court of New Jersey](courts/third-circuit/new-jersey/state/supreme-court) | `nj` | 4 | 0 | 0 | 0 | 0 | 4 | 0 | refuses datacenter IPs |
+| [Commonwealth Court of Pennsylvania](courts/third-circuit/pennsylvania/state/commonwealth-court) | `pacommwct` | 12 | 0 | 0 | 0 | 0 | 12 | 0 | refuses datacenter IPs |
+| [Superior Court of Pennsylvania](courts/third-circuit/pennsylvania/state/superior-court) | `pasuperct` | 18 | 0 | 0 | 0 | 0 | 18 | 0 | refuses datacenter IPs |
+| [Supreme Court of Pennsylvania](courts/third-circuit/pennsylvania/state/supreme-court) | `pa` | 4 | 0 | 0 | 0 | 0 | 4 | 0 | refuses datacenter IPs |
+| [Court of Appeals for the Fourth Circuit](courts/fourth-circuit/court-of-appeals) | `ca4` | 19 | 0 | 0 | 18 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. Maryland](courts/fourth-circuit/maryland/federal/bankruptcy-district) | `mdb` | 10 | 0 | 5 | 1 | 0 | 0 | 4 |  |
+| [District Court, D. Maryland](courts/fourth-circuit/maryland/federal/district) | `mdd` | 30 | 0 | 0 | 27 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, E.D. North Carolina](courts/fourth-circuit/north-carolina/federal/bankruptcy-eastern-district) | `nceb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, M.D. North Carolina](courts/fourth-circuit/north-carolina/federal/bankruptcy-middle-district) | `ncmb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. North Carolina](courts/fourth-circuit/north-carolina/federal/bankruptcy-western-district) | `ncwb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |  |
+| [District Court, E.D. North Carolina](courts/fourth-circuit/north-carolina/federal/eastern-district) | `nced` | 10 | 0 | 9 | 1 | 0 | 0 | 0 |  |
+| [District Court, M.D. North Carolina](courts/fourth-circuit/north-carolina/federal/middle-district) | `ncmd` | 11 | 0 | 2 | 8 | 0 | 0 | 1 |  |
+| [District Court, W.D. North Carolina](courts/fourth-circuit/north-carolina/federal/western-district) | `ncwd` | 12 | 0 | 10 | 1 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. South Carolina](courts/fourth-circuit/south-carolina/federal/bankruptcy-district) | `scb` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |  |
+| [District Court, D. South Carolina](courts/fourth-circuit/south-carolina/federal/district) | `scd` | 26 | 0 | 21 | 3 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, E.D. Virginia](courts/fourth-circuit/virginia/federal/bankruptcy-eastern-district) | `vaeb` | 6 | 0 | 0 | 5 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Virginia](courts/fourth-circuit/virginia/federal/bankruptcy-western-district) | `vawb` | 2 | 0 | 2 | 0 | 0 | 0 | 0 |  |
+| [District Court, E.D. Virginia](courts/fourth-circuit/virginia/federal/eastern-district) | `vaed` | 31 | 0 | 4 | 22 | 0 | 0 | 5 |  |
+| [District Court, W.D. Virginia](courts/fourth-circuit/virginia/federal/western-district) | `vawd` | 12 | 0 | 8 | 1 | 0 | 0 | 3 |  |
+| [United States District Court, N.D. West Virginia](courts/fourth-circuit/west-virginia/federal/bankruptcy-northern-district) | `wvnb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, S.D. West Virginia](courts/fourth-circuit/west-virginia/federal/bankruptcy-southern-district) | `wvsb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |  |
+| [District Court, N.D. West Virginia](courts/fourth-circuit/west-virginia/federal/northern-district) | `wvnd` | 8 | 0 | 0 | 8 | 0 | 0 | 0 |  |
+| [District Court, S.D. West Virginia](courts/fourth-circuit/west-virginia/federal/southern-district) | `wvsd` | 10 | 0 | 0 | 9 | 0 | 0 | 1 |  |
+| [Court of Appeals of Maryland](courts/fourth-circuit/maryland/state/court-of-appeals) | `md` | 7 | 0 | 0 | 0 | 0 | 7 | 0 | refuses datacenter IPs |
+| [Court of Special Appeals of Maryland](courts/fourth-circuit/maryland/state/court-of-special-appeals) | `mdctspecapp` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [Court of Appeals of North Carolina](courts/fourth-circuit/north-carolina/state/court-of-appeals) | `ncctapp` | 9 | 0 | 0 | 0 | 0 | 9 | 0 | refuses datacenter IPs |
+| [Supreme Court of North Carolina](courts/fourth-circuit/north-carolina/state/supreme-court) | `nc` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [Court of Appeals of South Carolina](courts/fourth-circuit/south-carolina/state/court-of-appeals) | `scctapp` | 8 | 0 | 0 | 0 | 0 | 8 | 0 |  |
+| [Supreme Court of South Carolina](courts/fourth-circuit/south-carolina/state/supreme-court) | `sc` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |  |
+| [Court of Appeals of Virginia](courts/fourth-circuit/virginia/state/court-of-appeals) | `vactapp` | 27 | 0 | 0 | 21 | 0 | 0 | 6 |  |
+| [Supreme Court of Virginia](courts/fourth-circuit/virginia/state/supreme-court) | `va` | 13 | 0 | 0 | 10 | 0 | 0 | 3 |  |
+| [Intermediate Court of Appeals of West Virginia](courts/fourth-circuit/west-virginia/state/intermediate-court-of-appeals) | `wvactapp` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |  |
+| [West Virginia Supreme Court](courts/fourth-circuit/west-virginia/state/supreme-court) | `wva` | 10 | 0 | 0 | 5 | 0 | 0 | 5 |  |
+| [Court of Appeals for the Fifth Circuit](courts/fifth-circuit/court-of-appeals) | `ca5` | 24 | 0 | 0 | 24 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, E.D. Louisiana](courts/fifth-circuit/louisiana/federal/bankruptcy-eastern-district) | `laeb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, M.D. Louisiana](courts/fifth-circuit/louisiana/federal/bankruptcy-middle-district) | `lamb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Louisiana](courts/fifth-circuit/louisiana/federal/bankruptcy-western-district) | `lawb` | 3 | 0 | 2 | 1 | 0 | 0 | 0 |  |
+| [United States District Court Eastern District of Louisiana](courts/fifth-circuit/louisiana/federal/eastern-district) | `laed` | 26 | 0 | 12 | 10 | 0 | 0 | 4 |  |
+| [District Court, M.D. Louisiana](courts/fifth-circuit/louisiana/federal/middle-district) | `lamd` | 6 | 0 | 6 | 0 | 0 | 0 | 0 |  |
+| [District Court, W.D. Louisiana](courts/fifth-circuit/louisiana/federal/western-district) | `lawd` | 23 | 0 | 10 | 9 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, N.D. Mississippi](courts/fifth-circuit/mississippi/federal/bankruptcy-northern-district) | `msnb` | 2 | 0 | 2 | 0 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, S.D. Mississippi](courts/fifth-circuit/mississippi/federal/bankruptcy-southern-district) | `mssb` | 3 | 0 | 1 | 1 | 0 | 0 | 1 |  |
+| [District Court, N.D. Mississippi](courts/fifth-circuit/mississippi/federal/northern-district) | `msnd` | 10 | 0 | 0 | 9 | 0 | 0 | 1 |  |
+| [District Court, S.D. Mississippi](courts/fifth-circuit/mississippi/federal/southern-district) | `mssd` | 19 | 0 | 1 | 14 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, E.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-eastern-district) | `txeb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, N.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-northern-district) | `txnb` | 9 | 0 | 6 | 0 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, S.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-southern-district) | `txsb` | 8 | 0 | 5 | 0 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, W.D. Texas](courts/fifth-circuit/texas/federal/bankruptcy-western-district) | `txwb` | 8 | 0 | 5 | 0 | 0 | 0 | 3 |  |
+| [District Court, E.D. Texas](courts/fifth-circuit/texas/federal/eastern-district) | `txed` | 19 | 0 | 0 | 0 | 0 | 19 | 0 |  |
+| [District Court, N.D. Texas](courts/fifth-circuit/texas/federal/northern-district) | `txnd` | 25 | 0 | 0 | 0 | 0 | 25 | 0 |  |
+| [District Court, S.D. Texas](courts/fifth-circuit/texas/federal/southern-district) | `txsd` | 61 | 0 | 31 | 11 | 0 | 0 | 19 |  |
+| [District Court, W.D. Texas](courts/fifth-circuit/texas/federal/western-district) | `txwd` | 39 | 0 | 23 | 11 | 0 | 0 | 5 |  |
+| [Louisiana Court of Appeal](courts/fifth-circuit/louisiana/state/court-of-appeal) | `lactapp` | 51 | 0 | 0 | 8 | 0 | 0 | 43 |  |
+| [Supreme Court of Louisiana](courts/fifth-circuit/louisiana/state/supreme-court) | `la` | 12 | 0 | 0 | 7 | 0 | 0 | 5 |  |
+| [Court of Appeals of Mississippi](courts/fifth-circuit/mississippi/state/court-of-appeals) | `missctapp` | 15 | 0 | 0 | 0 | 0 | 15 | 0 | refuses datacenter IPs |
+| [Mississippi Supreme Court](courts/fifth-circuit/mississippi/state/supreme-court) | `miss` | 9 | 0 | 0 | 0 | 0 | 9 | 0 | refuses datacenter IPs |
+| [Court of Civil Appeals of Texas](courts/fifth-circuit/texas/state/court-of-civil-appeals) | `texapp` | 46 | 0 | 0 | 0 | 0 | 46 | 0 | refuses datacenter IPs |
+| [Court of Criminal Appeals of Texas](courts/fifth-circuit/texas/state/court-of-criminal-appeals) | `texcrimapp` | 1 | 0 | 0 | 0 | 0 | 1 | 0 | refuses datacenter IPs |
+| [Texas Supreme Court](courts/fifth-circuit/texas/state/supreme-court) | `tex` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [United States Bankruptcy Appellate Panel of The Sixth Circuit](courts/sixth-circuit/bankruptcy-appellate-panel) | `bap6` | 6 | 0 | 0 | 6 | 0 | 0 | 0 |  |
+| [Court of Appeals for the Sixth Circuit](courts/sixth-circuit/court-of-appeals) | `ca6` | 32 | 0 | 0 | 32 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, E.D. Kentucky](courts/sixth-circuit/kentucky/federal/bankruptcy-eastern-district) | `kyeb` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Kentucky](courts/sixth-circuit/kentucky/federal/bankruptcy-western-district) | `kywb` | 5 | 0 | 2 | 1 | 0 | 0 | 2 |  |
+| [District Court, E.D. Kentucky](courts/sixth-circuit/kentucky/federal/eastern-district) | `kyed` | 13 | 0 | 2 | 8 | 0 | 0 | 3 |  |
+| [District Court, W.D. Kentucky](courts/sixth-circuit/kentucky/federal/western-district) | `kywd` | 13 | 0 | 0 | 11 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, E.D. Michigan](courts/sixth-circuit/michigan/federal/bankruptcy-eastern-district) | `mieb` | 9 | 0 | 7 | 0 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, W.D. Michigan](courts/sixth-circuit/michigan/federal/bankruptcy-western-district) | `miwb` | 3 | 0 | 3 | 0 | 0 | 0 | 0 |  |
+| [District Court, E.D. Michigan](courts/sixth-circuit/michigan/federal/eastern-district) | `mied` | 33 | 0 | 28 | 1 | 0 | 0 | 4 |  |
+| [District Court, W.D. Michigan](courts/sixth-circuit/michigan/federal/western-district) | `miwd` | 12 | 0 | 3 | 5 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, N.D. Ohio](courts/sixth-circuit/ohio/federal/bankruptcy-northern-district) | `ohnb` | 8 | 0 | 7 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, S.D. Ohio](courts/sixth-circuit/ohio/federal/bankruptcy-southern-district) | `ohsb` | 9 | 0 | 5 | 0 | 0 | 0 | 4 |  |
+| [District Court, N.D. Ohio](courts/sixth-circuit/ohio/federal/northern-district) | `ohnd` | 32 | 0 | 23 | 3 | 0 | 0 | 6 |  |
+| [District Court, S.D. Ohio](courts/sixth-circuit/ohio/federal/southern-district) | `ohsd` | 31 | 0 | 22 | 6 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, E.D. Tennessee](courts/sixth-circuit/tennessee/federal/bankruptcy-eastern-district) | `tneb` | 5 | 0 | 3 | 0 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, M.D. Tennessee](courts/sixth-circuit/tennessee/federal/bankruptcy-middle-district) | `tnmb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Tennessee](courts/sixth-circuit/tennessee/federal/bankruptcy-western-district) | `tnwb` | 7 | 0 | 4 | 0 | 0 | 0 | 3 |  |
+| [District Court, E.D. Tennessee](courts/sixth-circuit/tennessee/federal/eastern-district) | `tned` | 18 | 0 | 13 | 0 | 0 | 0 | 5 |  |
+| [District Court, M.D. Tennessee](courts/sixth-circuit/tennessee/federal/middle-district) | `tnmd` | 10 | 0 | 7 | 0 | 0 | 0 | 3 |  |
+| [District Court, W.D. Tennessee](courts/sixth-circuit/tennessee/federal/western-district) | `tnwd` | 15 | 0 | 7 | 5 | 0 | 0 | 3 |  |
+| [Court of Appeals of Kentucky](courts/sixth-circuit/kentucky/state/court-of-appeals) | `kyctapp` | 12 | 0 | 0 | 0 | 0 | 12 | 0 | refuses datacenter IPs |
+| [Kentucky Supreme Court](courts/sixth-circuit/kentucky/state/supreme-court) | `ky` | 7 | 0 | 0 | 0 | 0 | 7 | 0 | refuses datacenter IPs |
+| [Michigan Court of Appeals](courts/sixth-circuit/michigan/state/court-of-appeals) | `michctapp` | 48 | 0 | 0 | 24 | 0 | 0 | 24 |  |
+| [Michigan Supreme Court](courts/sixth-circuit/michigan/state/supreme-court) | `mich` | 10 | 0 | 0 | 7 | 0 | 0 | 3 |  |
+| [Ohio Court of Appeals](courts/sixth-circuit/ohio/state/court-of-appeals) | `ohioctapp` | 48 | 0 | 0 | 0 | 0 | 48 | 0 | refuses datacenter IPs |
+| [Ohio Supreme Court](courts/sixth-circuit/ohio/state/supreme-court) | `ohio` | 6 | 0 | 0 | 0 | 0 | 6 | 0 | refuses datacenter IPs |
+| [Court of Appeals of Tennessee](courts/sixth-circuit/tennessee/state/court-of-appeals) | `tennctapp` | 12 | 0 | 0 | 0 | 0 | 12 | 0 |  |
+| [Court of Criminal Appeals of Tennessee](courts/sixth-circuit/tennessee/state/court-of-criminal-appeals) | `tenncrimapp` | 10 | 0 | 0 | 0 | 0 | 10 | 0 |  |
+| [Tennessee Supreme Court](courts/sixth-circuit/tennessee/state/supreme-court) | `tenn` | 3 | 0 | 0 | 0 | 0 | 3 | 0 |  |
+| [Court of Appeals for the Seventh Circuit](courts/seventh-circuit/court-of-appeals) | `ca7` | 7 | 0 | 0 | 7 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, C.D. Illinois](courts/seventh-circuit/illinois/federal/bankruptcy-central-district) | `ilcb` | 4 | 0 | 2 | 0 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, N.D. Illinois](courts/seventh-circuit/illinois/federal/bankruptcy-northern-district) | `ilnb` | 16 | 0 | 9 | 0 | 0 | 0 | 7 |  |
+| [United States Bankruptcy Court, S.D. Illinois](courts/seventh-circuit/illinois/federal/bankruptcy-southern-district) | `ilsb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |  |
+| [District Court, C.D. Illinois](courts/seventh-circuit/illinois/federal/central-district) | `ilcd` | 12 | 0 | 6 | 3 | 0 | 0 | 3 |  |
+| [District Court, N.D. Illinois](courts/seventh-circuit/illinois/federal/northern-district) | `ilnd` | 63 | 0 | 49 | 0 | 0 | 0 | 14 |  |
+| [District Court, S.D. Illinois](courts/seventh-circuit/illinois/federal/southern-district) | `ilsd` | 9 | 0 | 8 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, N.D. Indiana](courts/seventh-circuit/indiana/federal/bankruptcy-northern-district) | `innb` | 5 | 0 | 3 | 0 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, S.D. Indiana](courts/seventh-circuit/indiana/federal/bankruptcy-southern-district) | `insb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |  |
+| [District Court, N.D. Indiana](courts/seventh-circuit/indiana/federal/northern-district) | `innd` | 19 | 0 | 12 | 2 | 0 | 0 | 5 |  |
+| [District Court, S.D. Indiana](courts/seventh-circuit/indiana/federal/southern-district) | `insd` | 20 | 0 | 10 | 7 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, E.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/bankruptcy-eastern-district) | `wieb` | 5 | 0 | 3 | 0 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, W.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/bankruptcy-western-district) | `wiwb` | 5 | 0 | 1 | 2 | 0 | 0 | 2 |  |
+| [District Court, E.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/eastern-district) | `wied` | 14 | 0 | 8 | 4 | 0 | 0 | 2 |  |
+| [District Court, W.D. Wisconsin](courts/seventh-circuit/wisconsin/federal/western-district) | `wiwd` | 10 | 0 | 3 | 1 | 0 | 0 | 6 |  |
+| [Appellate Court of Illinois](courts/seventh-circuit/illinois/state/appellate-court) | `illappct` | 65 | 0 | 0 | 56 | 0 | 0 | 9 |  |
+| [Illinois Supreme Court](courts/seventh-circuit/illinois/state/supreme-court) | `ill` | 13 | 0 | 0 | 7 | 0 | 0 | 6 |  |
+| [Indiana Court of Appeals](courts/seventh-circuit/indiana/state/court-of-appeals) | `indctapp` | 23 | 0 | 0 | 20 | 0 | 0 | 3 |  |
+| [Indiana Supreme Court](courts/seventh-circuit/indiana/state/supreme-court) | `ind` | 8 | 0 | 0 | 5 | 0 | 0 | 3 |  |
+| [Court of Appeals of Wisconsin](courts/seventh-circuit/wisconsin/state/court-of-appeals) | `wisctapp` | 13 | 0 | 0 | 0 | 0 | 13 | 0 | refuses datacenter IPs |
+| [Wisconsin Supreme Court](courts/seventh-circuit/wisconsin/state/supreme-court) | `wis` | 7 | 0 | 0 | 0 | 0 | 7 | 0 | refuses datacenter IPs |
+| [United States Bankruptcy Appellate Panel of The Eighth Circuit](courts/eighth-circuit/bankruptcy-appellate-panel) | `bap8` | 6 | 0 | 0 | 6 | 0 | 0 | 0 |  |
+| [Court of Appeals for the Eighth Circuit](courts/eighth-circuit/court-of-appeals) | `ca8` | 17 | 0 | 0 | 14 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, E.D. Arkansas](courts/eighth-circuit/arkansas/federal/bankruptcy-eastern-district) | `areb` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Arkansas](courts/eighth-circuit/arkansas/federal/bankruptcy-western-district) | `arwb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |  |
+| [United States District Court for the Eastern District of Arkansas](courts/eighth-circuit/arkansas/federal/eastern-district) | `ared` | 14 | 0 | 0 | 13 | 0 | 0 | 1 |  |
+| [United States District Court for the Western District of Arkansas](courts/eighth-circuit/arkansas/federal/western-district) | `arwd` | 14 | 0 | 3 | 6 | 0 | 0 | 5 |  |
+| [United States Bankruptcy Court, N.D. Iowa](courts/eighth-circuit/iowa/federal/bankruptcy-northern-district) | `ianb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, S.D. Iowa](courts/eighth-circuit/iowa/federal/bankruptcy-southern-district) | `iasb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |  |
+| [District Court, N.D. Iowa](courts/eighth-circuit/iowa/federal/northern-district) | `iand` | 5 | 0 | 4 | 1 | 0 | 0 | 0 |  |
+| [District Court, S.D. Iowa](courts/eighth-circuit/iowa/federal/southern-district) | `iasd` | 11 | 0 | 0 | 7 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, D. Minnesota](courts/eighth-circuit/minnesota/federal/bankruptcy-district) | `mnb` | 8 | 0 | 5 | 0 | 0 | 0 | 3 |  |
+| [District Court, D. Minnesota](courts/eighth-circuit/minnesota/federal/district) | `mnd` | 30 | 0 | 22 | 3 | 0 | 0 | 5 |  |
+| [United States Bankruptcy Court, E.D. Missouri](courts/eighth-circuit/missouri/federal/bankruptcy-eastern-district) | `moeb` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, W.D. Missouri](courts/eighth-circuit/missouri/federal/bankruptcy-western-district) | `mowb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |  |
+| [District Court, E.D. Missouri](courts/eighth-circuit/missouri/federal/eastern-district) | `moed` | 29 | 0 | 18 | 3 | 0 | 0 | 8 |  |
+| [District Court, W.D. Missouri](courts/eighth-circuit/missouri/federal/western-district) | `mowd` | 24 | 0 | 12 | 7 | 0 | 0 | 5 |  |
+| [United States Bankruptcy Court, D. Nebraska](courts/eighth-circuit/nebraska/federal/bankruptcy-district) | `nebraskab` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |  |
+| [United States District Court, Nebraska](courts/eighth-circuit/nebraska/federal/district) | `ned` | 10 | 0 | 6 | 4 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, D. North Dakota](courts/eighth-circuit/north-dakota/federal/bankruptcy-district) | `ndb` | 1 | 0 | 0 | 1 | 0 | 0 | 0 |  |
+| [District Court, D. North Dakota](courts/eighth-circuit/north-dakota/federal/district) | `ndd` | 6 | 0 | 1 | 4 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. South Dakota](courts/eighth-circuit/south-dakota/federal/bankruptcy-district) | `sdb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |  |
+| [District Court, D. South Dakota](courts/eighth-circuit/south-dakota/federal/district) | `sdd` | 11 | 0 | 1 | 8 | 0 | 0 | 2 |  |
+| [Arkansas Court of Appeals](courts/eighth-circuit/arkansas/state/court-of-appeals) | `arkctapp` | 10 | 0 | 0 | 0 | 0 | 10 | 0 | refuses datacenter IPs |
+| [Arkansas Supreme Court](courts/eighth-circuit/arkansas/state/supreme-court) | `ark` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [Court of Appeals of Iowa](courts/eighth-circuit/iowa/state/court-of-appeals) | `iowactapp` | 18 | 0 | 0 | 14 | 0 | 0 | 4 |  |
+| [Supreme Court of Iowa](courts/eighth-circuit/iowa/state/supreme-court) | `iowa` | 12 | 0 | 0 | 7 | 0 | 0 | 5 |  |
+| [Court of Appeals of Minnesota](courts/eighth-circuit/minnesota/state/court-of-appeals) | `minnctapp` | 23 | 0 | 0 | 0 | 0 | 23 | 0 | refuses datacenter IPs |
+| [Supreme Court of Minnesota](courts/eighth-circuit/minnesota/state/supreme-court) | `minn` | 7 | 0 | 0 | 0 | 0 | 7 | 0 | refuses datacenter IPs |
+| [Missouri Court of Appeals](courts/eighth-circuit/missouri/state/court-of-appeals) | `moctapp` | 35 | 0 | 0 | 0 | 0 | 35 | 0 | refuses datacenter IPs |
+| [Missouri Court of Appeals, Eastern District](courts/eighth-circuit/missouri/state/court-of-appeals-eastern-district) | `moctapped` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [Missouri Court of Appeals, Southern District](courts/eighth-circuit/missouri/state/court-of-appeals-southern-district) | `moctappsd` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [Missouri Court of Appeals, Western District](courts/eighth-circuit/missouri/state/court-of-appeals-western-district) | `moctappwd` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [Supreme Court of Missouri](courts/eighth-circuit/missouri/state/supreme-court) | `mo` | 7 | 0 | 0 | 0 | 0 | 7 | 0 | refuses datacenter IPs |
+| [Nebraska Court of Appeals](courts/eighth-circuit/nebraska/state/court-of-appeals) | `nebctapp` | 8 | 0 | 0 | 6 | 0 | 0 | 2 |  |
+| [Nebraska Supreme Court](courts/eighth-circuit/nebraska/state/supreme-court) | `neb` | 13 | 0 | 0 | 7 | 0 | 0 | 6 |  |
+| [North Dakota Court of Appeals](courts/eighth-circuit/north-dakota/state/court-of-appeals) | `ndctapp` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [North Dakota Supreme Court](courts/eighth-circuit/north-dakota/state/supreme-court) | `nd` | 4 | 0 | 0 | 0 | 0 | 4 | 0 | refuses datacenter IPs |
+| [Supreme Court of South Dakota](courts/eighth-circuit/south-dakota/state/supreme-court) | `sd` | 10 | 0 | 0 | 5 | 0 | 0 | 5 |  |
+| [United States Bankruptcy Appellate Panel of The Ninth Circuit](courts/ninth-circuit/bankruptcy-appellate-panel) | `bap9` | 6 | 0 | 0 | 6 | 0 | 0 | 0 |  |
+| [Court of Appeals for the Ninth Circuit](courts/ninth-circuit/court-of-appeals) | `ca9` | 52 | 0 | 0 | 51 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, D. Alaska](courts/ninth-circuit/alaska/federal/bankruptcy-district) | `akb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |  |
+| [United States District Court for the District of Alaska](courts/ninth-circuit/alaska/federal/district) | `akd` | 12 | 0 | 0 | 10 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, D. Arizona](courts/ninth-circuit/arizona/federal/bankruptcy-district) | `arb` | 11 | 0 | 8 | 0 | 0 | 0 | 3 |  |
+| [United States District Court for the District of Arizona](courts/ninth-circuit/arizona/federal/district) | `azd` | 50 | 0 | 29 | 14 | 0 | 0 | 7 |  |
+| [United States Bankruptcy Court, C.D. California](courts/ninth-circuit/california/federal/bankruptcy-central-district) | `cacb` | 32 | 0 | 19 | 1 | 0 | 0 | 12 |  |
+| [United States Bankruptcy Court, E.D. California](courts/ninth-circuit/california/federal/bankruptcy-eastern-district) | `caeb` | 9 | 0 | 2 | 4 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, N.D. California](courts/ninth-circuit/california/federal/bankruptcy-northern-district) | `canb` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |  |
+| [United States Bankruptcy Court, S.D. California](courts/ninth-circuit/california/federal/bankruptcy-southern-district) | `casb` | 5 | 0 | 2 | 0 | 0 | 0 | 3 |  |
+| [United States District Court for the Central District of California](courts/ninth-circuit/california/federal/central-district) | `cacd` | 75 | 0 | 56 | 4 | 0 | 0 | 15 |  |
+| [United States District Court for the Eastern District of California](courts/ninth-circuit/california/federal/eastern-district) | `caed` | 32 | 0 | 24 | 0 | 0 | 0 | 8 |  |
+| [United States District Court for the Northern District of California](courts/ninth-circuit/california/federal/northern-district) | `cand` | 43 | 0 | 35 | 0 | 0 | 0 | 8 |  |
+| [United States District Court for the Southern District of California](courts/ninth-circuit/california/federal/southern-district) | `casd` | 45 | 0 | 34 | 3 | 0 | 0 | 8 |  |
+| [United States Bankruptcy Court, D. Guam](courts/ninth-circuit/guam/federal/bankruptcy-district) | `gub` | 1 | 0 | 0 | 1 | 0 | 0 | 0 |  |
+| [District Court, D. Guam](courts/ninth-circuit/guam/federal/district) | `gud` | 4 | 0 | 0 | 2 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, D. Hawaii](courts/ninth-circuit/hawaii/federal/bankruptcy-district) | `hib` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |  |
+| [United States District Court for the District of Hawaii](courts/ninth-circuit/hawaii/federal/district) | `hid` | 15 | 0 | 9 | 4 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, D. Idaho](courts/ninth-circuit/idaho/federal/bankruptcy-district) | `idb` | 5 | 0 | 2 | 0 | 0 | 0 | 3 |  |
+| [United States District Court for the District of Idaho](courts/ninth-circuit/idaho/federal/district) | `idd` | 9 | 0 | 5 | 1 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, D. Montana](courts/ninth-circuit/montana/federal/bankruptcy-district) | `mtb` | 1 | 0 | 1 | 0 | 0 | 0 | 0 |  |
+| [District Court, D. Montana](courts/ninth-circuit/montana/federal/district) | `mtd` | 12 | 0 | 0 | 9 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, D. Nevada](courts/ninth-circuit/nevada/federal/bankruptcy-district) | `nvb` | 6 | 0 | 5 | 0 | 0 | 0 | 1 |  |
+| [District Court, D. Nevada](courts/ninth-circuit/nevada/federal/district) | `nvd` | 20 | 0 | 0 | 0 | 0 | 20 | 0 |  |
+| [United States Bankruptcy Court, Northern Mariana Islands](courts/ninth-circuit/northern-mariana-islands/federal/bankruptcy-district) | `nmib` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |  |
+| [District Court, Northern Mariana Islands](courts/ninth-circuit/northern-mariana-islands/federal/district) | `nmid` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, D. Oregon](courts/ninth-circuit/oregon/federal/bankruptcy-district) | `orb` | 6 | 0 | 0 | 5 | 0 | 0 | 1 |  |
+| [District Court, D. Oregon](courts/ninth-circuit/oregon/federal/district) | `ord` | 25 | 0 | 20 | 1 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, E.D. Washington](courts/ninth-circuit/washington/federal/bankruptcy-eastern-district) | `waeb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, W.D. Washington](courts/ninth-circuit/washington/federal/bankruptcy-western-district) | `wawb` | 7 | 0 | 4 | 0 | 0 | 0 | 3 |  |
+| [District Court, E.D. Washington](courts/ninth-circuit/washington/federal/eastern-district) | `waed` | 14 | 0 | 0 | 11 | 0 | 0 | 3 |  |
+| [District Court, W.D. Washington](courts/ninth-circuit/washington/federal/western-district) | `wawd` | 28 | 0 | 19 | 7 | 0 | 0 | 2 |  |
+| [Alaska Court of Appeals](courts/ninth-circuit/alaska/state/court-of-appeals) | `alaskactapp` | 3 | 0 | 0 | 0 | 0 | 3 | 0 | refuses datacenter IPs |
+| [Alaska Supreme Court](courts/ninth-circuit/alaska/state/supreme-court) | `alaska` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [High Court of American Samoa](courts/ninth-circuit/american-samoa/state/high-court) | `amsamoa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Arizona Court of Appeals](courts/ninth-circuit/arizona/state/court-of-appeals) | `arizctapp` | 23 | 0 | 0 | 0 | 0 | 23 | 0 | refuses datacenter IPs |
+| [Arizona Supreme Court](courts/ninth-circuit/arizona/state/supreme-court) | `ariz` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [California Court of Appeal, Fifth Appellate District](courts/ninth-circuit/california/state/court-of-appeal-fifth-district) | `calctapp5d` | 13 | 0 | 0 | 10 | 0 | 0 | 3 |  |
+| [California Court of Appeal, First Appellate District](courts/ninth-circuit/california/state/court-of-appeal-first-district) | `calctapp1d` | 26 | 0 | 0 | 18 | 0 | 0 | 8 |  |
+| [California Court of Appeal, Fourth Appellate District](courts/ninth-circuit/california/state/court-of-appeal-fourth-district) | `calctapp4d` | 36 | 0 | 0 | 26 | 0 | 0 | 10 |  |
+| [California Court of Appeal, Second Appellate District](courts/ninth-circuit/california/state/court-of-appeal-second-district) | `calctapp2d` | 42 | 0 | 0 | 32 | 0 | 0 | 10 |  |
+| [California Court of Appeal, Sixth Appellate District](courts/ninth-circuit/california/state/court-of-appeal-sixth-district) | `calctapp6d` | 9 | 0 | 0 | 7 | 0 | 0 | 2 |  |
+| [California Court of Appeal, Third Appellate District](courts/ninth-circuit/california/state/court-of-appeal-third-district) | `calctapp3d` | 15 | 0 | 0 | 10 | 0 | 0 | 5 |  |
+| [California Courts of Appeal](courts/ninth-circuit/california/state/courts-of-appeal) | `calctapp` | 3 | 0 | 0 | 1 | 0 | 0 | 2 |  |
+| [California Superior Court](courts/ninth-circuit/california/state/superior-court) | `calsuperct` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Diego](courts/ninth-circuit/california/state/superior-court/san-diego-county) | `calsuperct-sandiego` | 144 | 0 | 31 | 113 | 0 | 0 | 0 |  |
+| [California Superior Court, Appellate Division](courts/ninth-circuit/california/state/superior-court-appellate-division) | `calappdeptsuper` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [California Supreme Court](courts/ninth-circuit/california/state/supreme-court) | `cal` | 7 | 0 | 0 | 6 | 0 | 0 | 1 |  |
+| [Supreme Court of Guam](courts/ninth-circuit/guam/state/supreme-court) | `guam` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |  |
+| [Hawaii Intermediate Court of Appeals](courts/ninth-circuit/hawaii/state/intermediate-court-of-appeals) | `hawapp` | 19 | 0 | 0 | 7 | 0 | 0 | 12 |  |
+| [Supreme Court of Hawaii](courts/ninth-circuit/hawaii/state/supreme-court) | `haw` | 8 | 0 | 0 | 4 | 0 | 0 | 4 |  |
+| [Idaho Court of Appeals](courts/ninth-circuit/idaho/state/court-of-appeals) | `idahoctapp` | 8 | 0 | 0 | 4 | 0 | 0 | 4 |  |
+| [Idaho Supreme Court](courts/ninth-circuit/idaho/state/supreme-court) | `idaho` | 10 | 0 | 0 | 5 | 0 | 0 | 5 |  |
+| [Montana Supreme Court](courts/ninth-circuit/montana/state/supreme-court) | `mont` | 8 | 0 | 0 | 7 | 0 | 0 | 1 |  |
+| [Court of Appeals of Nevada](courts/ninth-circuit/nevada/state/court-of-appeals) | `nevapp` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | refuses datacenter IPs |
+| [Nevada Supreme Court](courts/ninth-circuit/nevada/state/supreme-court) | `nev` | 7 | 0 | 0 | 0 | 0 | 7 | 0 | refuses datacenter IPs |
+| [Supreme Court of The Commonwealth of The Northern Mariana Islands](courts/ninth-circuit/northern-mariana-islands/state/supreme-court) | `nmi` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |  |
+| [Court of Appeals of Oregon](courts/ninth-circuit/oregon/state/court-of-appeals) | `orctapp` | 13 | 0 | 0 | 13 | 0 | 0 | 0 |  |
+| [Oregon Supreme Court](courts/ninth-circuit/oregon/state/supreme-court) | `or` | 14 | 0 | 0 | 7 | 0 | 0 | 7 |  |
+| [Court of Appeals of Washington](courts/ninth-circuit/washington/state/court-of-appeals) | `washctapp` | 43 | 0 | 0 | 22 | 0 | 0 | 21 |  |
+| [Washington Supreme Court](courts/ninth-circuit/washington/state/supreme-court) | `wash` | 15 | 0 | 0 | 9 | 0 | 0 | 6 |  |
+| [United States Bankruptcy Appellate Panel of The Tenth Circuit](courts/tenth-circuit/bankruptcy-appellate-panel) | `bap10` | 9 | 0 | 0 | 9 | 0 | 0 | 0 |  |
+| [Court of Appeals for the Tenth Circuit](courts/tenth-circuit/court-of-appeals) | `ca10` | 24 | 0 | 0 | 19 | 0 | 0 | 5 |  |
+| [United States Bankruptcy Court, D. Colorado](courts/tenth-circuit/colorado/federal/bankruptcy-district) | `cob` | 6 | 0 | 5 | 0 | 0 | 0 | 1 |  |
+| [United States District Court for the District of Colorado](courts/tenth-circuit/colorado/federal/district) | `cod` | 30 | 0 | 24 | 0 | 0 | 0 | 6 |  |
+| [United States Bankruptcy Court, D. Kansas](courts/tenth-circuit/kansas/federal/bankruptcy-district) | `ksb` | 4 | 0 | 3 | 0 | 0 | 0 | 1 |  |
+| [District Court, D. Kansas](courts/tenth-circuit/kansas/federal/district) | `ksd` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |  |
+| [United States Bankruptcy Court, D. New Mexico](courts/tenth-circuit/new-mexico/federal/bankruptcy-district) | `nmb` | 2 | 0 | 1 | 0 | 0 | 0 | 1 |  |
+| [District Court, D. New Mexico](courts/tenth-circuit/new-mexico/federal/district) | `nmd` | 26 | 0 | 15 | 5 | 0 | 0 | 6 |  |
+| [United States Bankruptcy Court, E.D. Oklahoma](courts/tenth-circuit/oklahoma/federal/bankruptcy-eastern-district) | `okeb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, N.D. Oklahoma](courts/tenth-circuit/oklahoma/federal/bankruptcy-northern-district) | `oknb` | 3 | 0 | 0 | 1 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, W.D. Oklahoma](courts/tenth-circuit/oklahoma/federal/bankruptcy-western-district) | `okwb` | 3 | 0 | 0 | 2 | 0 | 0 | 1 |  |
+| [United States District Court for the District of Oklahoma](courts/tenth-circuit/oklahoma/federal/district) | `okd` | 11 | 0 | 10 | 1 | 0 | 0 | 0 |  |
+| [United States District Court, Oklahoma Eastern](courts/tenth-circuit/oklahoma/federal/eastern-district) | `oked` | 7 | 0 | 7 | 0 | 0 | 0 | 0 |  |
+| [United States District Court, Oklahoma Northern](courts/tenth-circuit/oklahoma/federal/northern-district) | `oknd` | 13 | 0 | 10 | 1 | 0 | 0 | 2 |  |
+| [United States District Court, Oklahoma Western](courts/tenth-circuit/oklahoma/federal/western-district) | `okwd` | 17 | 0 | 9 | 3 | 0 | 0 | 5 |  |
+| [United States Bankruptcy Court, D. Utah](courts/tenth-circuit/utah/federal/bankruptcy-district) | `utb` | 8 | 0 | 6 | 0 | 0 | 0 | 2 |  |
+| [District Court, D. Utah](courts/tenth-circuit/utah/federal/district) | `utd` | 19 | 0 | 10 | 6 | 0 | 0 | 3 |  |
+| [United States Bankruptcy Court, D. Wyoming](courts/tenth-circuit/wyoming/federal/bankruptcy-district) | `wyb` | 2 | 0 | 0 | 1 | 0 | 0 | 1 |  |
+| [District Court, D. Wyoming](courts/tenth-circuit/wyoming/federal/district) | `wyd` | 10 | 0 | 6 | 2 | 0 | 0 | 2 |  |
+| [Colorado Court of Appeals](courts/tenth-circuit/colorado/state/court-of-appeals) | `coloctapp` | 45 | 0 | 0 | 22 | 0 | 0 | 23 |  |
+| [Colorado Supreme Court](courts/tenth-circuit/colorado/state/supreme-court) | `colo` | 11 | 0 | 0 | 7 | 0 | 0 | 4 |  |
+| [Court of Appeals of Kansas](courts/tenth-circuit/kansas/state/court-of-appeals) | `kanctapp` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |  |
+| [Supreme Court of Kansas](courts/tenth-circuit/kansas/state/supreme-court) | `kan` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |  |
+| [New Mexico Court of Appeals](courts/tenth-circuit/new-mexico/state/court-of-appeals) | `nmctapp` | 1 | 0 | 0 | 0 | 0 | 1 | 0 |  |
+| [New Mexico Supreme Court](courts/tenth-circuit/new-mexico/state/supreme-court) | `nm` | 9 | 0 | 0 | 5 | 0 | 0 | 4 |  |
+| [Court of Civil Appeals of Oklahoma](courts/tenth-circuit/oklahoma/state/court-of-civil-appeals) | `oklacivapp` | 12 | 0 | 0 | 0 | 0 | 12 | 0 | refuses datacenter IPs |
+| [Court of Criminal Appeals of Oklahoma](courts/tenth-circuit/oklahoma/state/court-of-criminal-appeals) | `oklacrimapp` | 5 | 0 | 0 | 0 | 0 | 5 | 0 | refuses datacenter IPs |
+| [Supreme Court of Oklahoma](courts/tenth-circuit/oklahoma/state/supreme-court) | `okla` | 9 | 0 | 0 | 0 | 0 | 9 | 0 | refuses datacenter IPs |
+| [Court of Appeals of Utah](courts/tenth-circuit/utah/state/court-of-appeals) | `utahctapp` | 12 | 0 | 0 | 7 | 0 | 0 | 5 |  |
+| [Utah Supreme Court](courts/tenth-circuit/utah/state/supreme-court) | `utah` | 4 | 0 | 0 | 0 | 0 | 4 | 0 | refuses datacenter IPs |
+| [Wyoming Supreme Court](courts/tenth-circuit/wyoming/state/supreme-court) | `wyo` | 5 | 0 | 0 | 0 | 0 | 5 | 0 |  |
+| [United States Court of Appeals for the Eleventh Circuit](courts/eleventh-circuit/court-of-appeals) | `ca11` | 22 | 0 | 0 | 22 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court for the Middle District of Alabama](courts/eleventh-circuit/alabama/federal/bankruptcy-middle-district) | `almb` | 3 | 0 | 2 | 0 | 0 | 0 | 1 |  |
+| [United States Bankruptcy Court, N.D. Alabama](courts/eleventh-circuit/alabama/federal/bankruptcy-northern-district) | `alnb` | 5 | 0 | 5 | 0 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, S.D. Alabama](courts/eleventh-circuit/alabama/federal/bankruptcy-southern-district) | `alsb` | 2 | 0 | 0 | 2 | 0 | 0 | 0 |  |
+| [United States District Court for the Middle District of Alabama](courts/eleventh-circuit/alabama/federal/middle-district) | `almd` | 15 | 0 | 3 | 7 | 0 | 0 | 5 |  |
+| [United States District Court for the Northern District of Alabama](courts/eleventh-circuit/alabama/federal/northern-district) | `alnd` | 16 | 0 | 0 | 0 | 0 | 16 | 0 |  |
+| [United States District Court for the Southern District of Alabama](courts/eleventh-circuit/alabama/federal/southern-district) | `alsd` | 11 | 0 | 8 | 3 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, M.D. Florida](courts/eleventh-circuit/florida/federal/bankruptcy-middle-district) | `flmb` | 14 | 0 | 10 | 0 | 0 | 0 | 4 |  |
+| [United States Bankruptcy Court, N.D. Florida](courts/eleventh-circuit/florida/federal/bankruptcy-northern-district) | `flnb` | 2 | 0 | 2 | 0 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, Southern District Florida](courts/eleventh-circuit/florida/federal/bankruptcy-southern-district) | `flsb` | 8 | 0 | 0 | 0 | 0 | 8 | 0 |  |
+| [United States District Court for the Middle District of Florida](courts/eleventh-circuit/florida/federal/middle-district) | `flmd` | 65 | 0 | 8 | 49 | 0 | 0 | 8 |  |
+| [United States District Court for the Northern District of Florida](courts/eleventh-circuit/florida/federal/northern-district) | `flnd` | 13 | 0 | 0 | 0 | 0 | 13 | 0 |  |
+| [United States District Court for the Southern District of Florida](courts/eleventh-circuit/florida/federal/southern-district) | `flsd` | 42 | 0 | 0 | 0 | 0 | 42 | 0 |  |
+| [United States Bankruptcy Court, M.D. Georgia](courts/eleventh-circuit/georgia/federal/bankruptcy-middle-district) | `gamb` | 5 | 0 | 0 | 3 | 0 | 0 | 2 |  |
+| [United States Bankruptcy Court, N.D. Georgia](courts/eleventh-circuit/georgia/federal/bankruptcy-northern-district) | `ganb` | 10 | 0 | 0 | 0 | 0 | 10 | 0 |  |
+| [United States Bankruptcy Court, S.D. Georgia](courts/eleventh-circuit/georgia/federal/bankruptcy-southern-district) | `gasb` | 4 | 0 | 0 | 3 | 0 | 0 | 1 |  |
+| [United States District Court for the Middle District of Georgia](courts/eleventh-circuit/georgia/federal/middle-district) | `gamd` | 11 | 0 | 0 | 9 | 0 | 0 | 2 |  |
+| [United States District Court for the Northern District of Georgia](courts/eleventh-circuit/georgia/federal/northern-district) | `gand` | 34 | 0 | 14 | 10 | 0 | 0 | 10 |  |
+| [United States District Court for the Southern District of Georgia](courts/eleventh-circuit/georgia/federal/southern-district) | `gasd` | 8 | 0 | 4 | 3 | 0 | 0 | 1 |  |
+| [Alabama Court of Civil Appeals](courts/eleventh-circuit/alabama/state/court-of-civil-appeals) | `alacivapp` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |  |
+| [Alabama Court of Criminal Appeals](courts/eleventh-circuit/alabama/state/court-of-criminal-appeals) | `alacrimapp` | 6 | 0 | 0 | 0 | 0 | 6 | 0 |  |
+| [Supreme Court of Alabama](courts/eleventh-circuit/alabama/state/supreme-court) | `ala` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |  |
+| [Florida District Courts of Appeal](courts/eleventh-circuit/florida/state/district-courts-of-appeal) | `fladistctapp` | 102 | 0 | 0 | 0 | 0 | 102 | 0 |  |
+| [Florida Fifth District Court of Appeal](courts/eleventh-circuit/florida/state/fifth-district-court-of-appeal) | `fladistctapp5` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Florida First District Court of Appeal](courts/eleventh-circuit/florida/state/first-district-court-of-appeal) | `fladistctapp1` | 13 | 0 | 0 | 13 | 0 | 0 | 0 |  |
+| [Florida Fourth District Court of Appeal](courts/eleventh-circuit/florida/state/fourth-district-court-of-appeal) | `fladistctapp4` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Florida Second District Court of Appeal](courts/eleventh-circuit/florida/state/second-district-court-of-appeal) | `fladistctapp2` | 15 | 0 | 0 | 15 | 0 | 0 | 0 |  |
+| [Florida Sixth District Court of Appeal](courts/eleventh-circuit/florida/state/sixth-district-court-of-appeal) | `fladistctapp6` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Florida Supreme Court](courts/eleventh-circuit/florida/state/supreme-court) | `fla` | 7 | 0 | 0 | 0 | 0 | 7 | 0 |  |
+| [Florida Third District Court of Appeal](courts/eleventh-circuit/florida/state/third-district-court-of-appeal) | `fladistctapp3` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Georgia Court of Appeals](courts/eleventh-circuit/georgia/state/court-of-appeals) | `gactapp` | 13 | 0 | 0 | 0 | 0 | 13 | 0 | refuses datacenter IPs |
+| [Georgia Supreme Court](courts/eleventh-circuit/georgia/state/supreme-court) | `ga` | 15 | 0 | 0 | 9 | 0 | 0 | 6 |  |
+| [Court of Appeals for the D.C. Circuit](courts/dc-circuit/court-of-appeals) | `cadc` | 15 | 0 | 0 | 15 | 0 | 0 | 0 |  |
+| [United States Bankruptcy Court, District of Columbia](courts/dc-circuit/district-of-columbia/federal/bankruptcy-district) | `dcb` | 2 | 0 | 1 | 1 | 0 | 0 | 0 |  |
+| [District Court, District of Columbia](courts/dc-circuit/district-of-columbia/federal/district) | `dcd` | 44 | 0 | 7 | 22 | 0 | 0 | 15 |  |
+| [District of Columbia Court of Appeals](courts/dc-circuit/district-of-columbia/state/court-of-appeals) | `dc` | 32 | 0 | 0 | 11 | 0 | 0 | 21 |  |
+| [District Courts of Travis County, Texas (Austin)](courts/fifth-circuit/texas/state/district-court-travis) | `txdistrict-travis` | 21 | 0 | 10 | 11 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Alameda](courts/ninth-circuit/california/state/superior-court/alameda-county) | `calsuperct-alameda` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Alpine](courts/ninth-circuit/california/state/superior-court/alpine-county) | `calsuperct-alpine` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Amador](courts/ninth-circuit/california/state/superior-court/amador-county) | `calsuperct-amador` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Butte](courts/ninth-circuit/california/state/superior-court/butte-county) | `calsuperct-butte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Calaveras](courts/ninth-circuit/california/state/superior-court/calaveras-county) | `calsuperct-calaveras` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Colusa](courts/ninth-circuit/california/state/superior-court/colusa-county) | `calsuperct-colusa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Contra Costa](courts/ninth-circuit/california/state/superior-court/contra-costa-county) | `calsuperct-contracosta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Del Norte](courts/ninth-circuit/california/state/superior-court/del-norte-county) | `calsuperct-delnorte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of El Dorado](courts/ninth-circuit/california/state/superior-court/el-dorado-county) | `calsuperct-eldorado` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Fresno](courts/ninth-circuit/california/state/superior-court/fresno-county) | `calsuperct-fresno` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Glenn](courts/ninth-circuit/california/state/superior-court/glenn-county) | `calsuperct-glenn` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Humboldt](courts/ninth-circuit/california/state/superior-court/humboldt-county) | `calsuperct-humboldt` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Imperial](courts/ninth-circuit/california/state/superior-court/imperial-county) | `calsuperct-imperial` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Inyo](courts/ninth-circuit/california/state/superior-court/inyo-county) | `calsuperct-inyo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Kern](courts/ninth-circuit/california/state/superior-court/kern-county) | `calsuperct-kern` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Kings](courts/ninth-circuit/california/state/superior-court/kings-county) | `calsuperct-kings` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Lake](courts/ninth-circuit/california/state/superior-court/lake-county) | `calsuperct-lake` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Lassen](courts/ninth-circuit/california/state/superior-court/lassen-county) | `calsuperct-lassen` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Los Angeles](courts/ninth-circuit/california/state/superior-court/los-angeles-county) | `calsuperct-losangeles` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Madera](courts/ninth-circuit/california/state/superior-court/madera-county) | `calsuperct-madera` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Marin](courts/ninth-circuit/california/state/superior-court/marin-county) | `calsuperct-marin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Mariposa](courts/ninth-circuit/california/state/superior-court/mariposa-county) | `calsuperct-mariposa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Mendocino](courts/ninth-circuit/california/state/superior-court/mendocino-county) | `calsuperct-mendocino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Merced](courts/ninth-circuit/california/state/superior-court/merced-county) | `calsuperct-merced` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Modoc](courts/ninth-circuit/california/state/superior-court/modoc-county) | `calsuperct-modoc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Mono](courts/ninth-circuit/california/state/superior-court/mono-county) | `calsuperct-mono` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Monterey](courts/ninth-circuit/california/state/superior-court/monterey-county) | `calsuperct-monterey` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Napa](courts/ninth-circuit/california/state/superior-court/napa-county) | `calsuperct-napa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Nevada](courts/ninth-circuit/california/state/superior-court/nevada-county) | `calsuperct-nevada` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Orange](courts/ninth-circuit/california/state/superior-court/orange-county) | `calsuperct-orange` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Placer](courts/ninth-circuit/california/state/superior-court/placer-county) | `calsuperct-placer` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Plumas](courts/ninth-circuit/california/state/superior-court/plumas-county) | `calsuperct-plumas` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Riverside](courts/ninth-circuit/california/state/superior-court/riverside-county) | `calsuperct-riverside` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sacramento](courts/ninth-circuit/california/state/superior-court/sacramento-county) | `calsuperct-sacramento` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Benito](courts/ninth-circuit/california/state/superior-court/san-benito-county) | `calsuperct-sanbenito` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Bernardino](courts/ninth-circuit/california/state/superior-court/san-bernardino-county) | `calsuperct-sanbernardino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Francisco](courts/ninth-circuit/california/state/superior-court/san-francisco-county) | `calsuperct-sanfrancisco` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Joaquin](courts/ninth-circuit/california/state/superior-court/san-joaquin-county) | `calsuperct-sanjoaquin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Luis Obispo](courts/ninth-circuit/california/state/superior-court/san-luis-obispo-county) | `calsuperct-sanluisobispo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Mateo](courts/ninth-circuit/california/state/superior-court/san-mateo-county) | `calsuperct-sanmateo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Santa Barbara](courts/ninth-circuit/california/state/superior-court/santa-barbara-county) | `calsuperct-santabarbara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Santa Clara](courts/ninth-circuit/california/state/superior-court/santa-clara-county) | `calsuperct-santaclara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Santa Cruz](courts/ninth-circuit/california/state/superior-court/santa-cruz-county) | `calsuperct-santacruz` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Shasta](courts/ninth-circuit/california/state/superior-court/shasta-county) | `calsuperct-shasta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sierra](courts/ninth-circuit/california/state/superior-court/sierra-county) | `calsuperct-sierra` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Siskiyou](courts/ninth-circuit/california/state/superior-court/siskiyou-county) | `calsuperct-siskiyou` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Solano](courts/ninth-circuit/california/state/superior-court/solano-county) | `calsuperct-solano` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sonoma](courts/ninth-circuit/california/state/superior-court/sonoma-county) | `calsuperct-sonoma` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Stanislaus](courts/ninth-circuit/california/state/superior-court/stanislaus-county) | `calsuperct-stanislaus` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sutter](courts/ninth-circuit/california/state/superior-court/sutter-county) | `calsuperct-sutter` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Tehama](courts/ninth-circuit/california/state/superior-court/tehama-county) | `calsuperct-tehama` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Trinity](courts/ninth-circuit/california/state/superior-court/trinity-county) | `calsuperct-trinity` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Tulare](courts/ninth-circuit/california/state/superior-court/tulare-county) | `calsuperct-tulare` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Tuolumne](courts/ninth-circuit/california/state/superior-court/tuolumne-county) | `calsuperct-tuolumne` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Ventura](courts/ninth-circuit/california/state/superior-court/ventura-county) | `calsuperct-ventura` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Yolo](courts/ninth-circuit/california/state/superior-court/yolo-county) | `calsuperct-yolo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Yuba](courts/ninth-circuit/california/state/superior-court/yuba-county) | `calsuperct-yuba` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Alameda](courts/ninth-circuit/california/state/superior-court-appellate-division/alameda-county) | `calappdeptsuper-alameda` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Alpine](courts/ninth-circuit/california/state/superior-court-appellate-division/alpine-county) | `calappdeptsuper-alpine` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Amador](courts/ninth-circuit/california/state/superior-court-appellate-division/amador-county) | `calappdeptsuper-amador` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Butte](courts/ninth-circuit/california/state/superior-court-appellate-division/butte-county) | `calappdeptsuper-butte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Calaveras](courts/ninth-circuit/california/state/superior-court-appellate-division/calaveras-county) | `calappdeptsuper-calaveras` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Colusa](courts/ninth-circuit/california/state/superior-court-appellate-division/colusa-county) | `calappdeptsuper-colusa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Contra Costa](courts/ninth-circuit/california/state/superior-court-appellate-division/contra-costa-county) | `calappdeptsuper-contracosta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Del Norte](courts/ninth-circuit/california/state/superior-court-appellate-division/del-norte-county) | `calappdeptsuper-delnorte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of El Dorado](courts/ninth-circuit/california/state/superior-court-appellate-division/el-dorado-county) | `calappdeptsuper-eldorado` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Fresno](courts/ninth-circuit/california/state/superior-court-appellate-division/fresno-county) | `calappdeptsuper-fresno` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Glenn](courts/ninth-circuit/california/state/superior-court-appellate-division/glenn-county) | `calappdeptsuper-glenn` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Humboldt](courts/ninth-circuit/california/state/superior-court-appellate-division/humboldt-county) | `calappdeptsuper-humboldt` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Imperial](courts/ninth-circuit/california/state/superior-court-appellate-division/imperial-county) | `calappdeptsuper-imperial` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Inyo](courts/ninth-circuit/california/state/superior-court-appellate-division/inyo-county) | `calappdeptsuper-inyo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Kern](courts/ninth-circuit/california/state/superior-court-appellate-division/kern-county) | `calappdeptsuper-kern` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Kings](courts/ninth-circuit/california/state/superior-court-appellate-division/kings-county) | `calappdeptsuper-kings` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Lake](courts/ninth-circuit/california/state/superior-court-appellate-division/lake-county) | `calappdeptsuper-lake` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Lassen](courts/ninth-circuit/california/state/superior-court-appellate-division/lassen-county) | `calappdeptsuper-lassen` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Los Angeles](courts/ninth-circuit/california/state/superior-court-appellate-division/los-angeles-county) | `calappdeptsuper-losangeles` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Madera](courts/ninth-circuit/california/state/superior-court-appellate-division/madera-county) | `calappdeptsuper-madera` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Marin](courts/ninth-circuit/california/state/superior-court-appellate-division/marin-county) | `calappdeptsuper-marin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Mariposa](courts/ninth-circuit/california/state/superior-court-appellate-division/mariposa-county) | `calappdeptsuper-mariposa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Mendocino](courts/ninth-circuit/california/state/superior-court-appellate-division/mendocino-county) | `calappdeptsuper-mendocino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Merced](courts/ninth-circuit/california/state/superior-court-appellate-division/merced-county) | `calappdeptsuper-merced` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Modoc](courts/ninth-circuit/california/state/superior-court-appellate-division/modoc-county) | `calappdeptsuper-modoc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Mono](courts/ninth-circuit/california/state/superior-court-appellate-division/mono-county) | `calappdeptsuper-mono` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Monterey](courts/ninth-circuit/california/state/superior-court-appellate-division/monterey-county) | `calappdeptsuper-monterey` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Napa](courts/ninth-circuit/california/state/superior-court-appellate-division/napa-county) | `calappdeptsuper-napa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Nevada](courts/ninth-circuit/california/state/superior-court-appellate-division/nevada-county) | `calappdeptsuper-nevada` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Orange](courts/ninth-circuit/california/state/superior-court-appellate-division/orange-county) | `calappdeptsuper-orange` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Placer](courts/ninth-circuit/california/state/superior-court-appellate-division/placer-county) | `calappdeptsuper-placer` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Plumas](courts/ninth-circuit/california/state/superior-court-appellate-division/plumas-county) | `calappdeptsuper-plumas` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Riverside](courts/ninth-circuit/california/state/superior-court-appellate-division/riverside-county) | `calappdeptsuper-riverside` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sacramento](courts/ninth-circuit/california/state/superior-court-appellate-division/sacramento-county) | `calappdeptsuper-sacramento` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Benito](courts/ninth-circuit/california/state/superior-court-appellate-division/san-benito-county) | `calappdeptsuper-sanbenito` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Bernardino](courts/ninth-circuit/california/state/superior-court-appellate-division/san-bernardino-county) | `calappdeptsuper-sanbernardino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Diego](courts/ninth-circuit/california/state/superior-court-appellate-division/san-diego-county) | `calappdeptsuper-sandiego` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Francisco](courts/ninth-circuit/california/state/superior-court-appellate-division/san-francisco-county) | `calappdeptsuper-sanfrancisco` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Joaquin](courts/ninth-circuit/california/state/superior-court-appellate-division/san-joaquin-county) | `calappdeptsuper-sanjoaquin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Luis Obispo](courts/ninth-circuit/california/state/superior-court-appellate-division/san-luis-obispo-county) | `calappdeptsuper-sanluisobispo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of San Mateo](courts/ninth-circuit/california/state/superior-court-appellate-division/san-mateo-county) | `calappdeptsuper-sanmateo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Santa Barbara](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-barbara-county) | `calappdeptsuper-santabarbara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Santa Clara](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-clara-county) | `calappdeptsuper-santaclara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Santa Cruz](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-cruz-county) | `calappdeptsuper-santacruz` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Shasta](courts/ninth-circuit/california/state/superior-court-appellate-division/shasta-county) | `calappdeptsuper-shasta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sierra](courts/ninth-circuit/california/state/superior-court-appellate-division/sierra-county) | `calappdeptsuper-sierra` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Siskiyou](courts/ninth-circuit/california/state/superior-court-appellate-division/siskiyou-county) | `calappdeptsuper-siskiyou` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Solano](courts/ninth-circuit/california/state/superior-court-appellate-division/solano-county) | `calappdeptsuper-solano` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sonoma](courts/ninth-circuit/california/state/superior-court-appellate-division/sonoma-county) | `calappdeptsuper-sonoma` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Stanislaus](courts/ninth-circuit/california/state/superior-court-appellate-division/stanislaus-county) | `calappdeptsuper-stanislaus` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Sutter](courts/ninth-circuit/california/state/superior-court-appellate-division/sutter-county) | `calappdeptsuper-sutter` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Tehama](courts/ninth-circuit/california/state/superior-court-appellate-division/tehama-county) | `calappdeptsuper-tehama` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Trinity](courts/ninth-circuit/california/state/superior-court-appellate-division/trinity-county) | `calappdeptsuper-trinity` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Tulare](courts/ninth-circuit/california/state/superior-court-appellate-division/tulare-county) | `calappdeptsuper-tulare` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Tuolumne](courts/ninth-circuit/california/state/superior-court-appellate-division/tuolumne-county) | `calappdeptsuper-tuolumne` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Ventura](courts/ninth-circuit/california/state/superior-court-appellate-division/ventura-county) | `calappdeptsuper-ventura` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Yolo](courts/ninth-circuit/california/state/superior-court-appellate-division/yolo-county) | `calappdeptsuper-yolo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| [Superior Court of California, County of Yuba](courts/ninth-circuit/california/state/superior-court-appellate-division/yuba-county) | `calappdeptsuper-yuba` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |

@@ -85,6 +85,9 @@ def pages(xs: List<&2, String>) -> String:
     case Con{+h, t}:
       U.pick(String, String.is_empty(h), "", "- " ++ h ++ "\n") ++ pages(t)
 
+def not_surveyed_reason(+r: String) -> String:
+  U.pick(String, String.eq(r, "refuses_datacenter_IPs"), "refuses datacenter IPs", "robots.txt disallows")
+
 def judge_org(+c: List<&2, String>, +j: List<&2, String>, +own: List<&2, List<&2, String>>, +wide: List<&2, List<&2, String>>, +s: U32) -> String:
   +cpath = U.at(c, 2n)
   +jdir = cpath ++ "/judges/" ++ U.at(j, 3n)
@@ -133,7 +136,7 @@ def judges.go(+c: List<&2, String>, +cos: List<&2, List<&2, String>>, +wide: Lis
 
 # Per court: the files, a STATUS.md row, a README block, a worklist line; summed counts.
 type Acc is Data:
-  Acc{files: String, status: String, readme: String, work: String, judges: U32, n0: U32, n1: U32, n2: U32, n3: U32, n4: U32, n5: U32}
+  Acc{files: String, status: String, readme: String, work: String, judges: U32, n0: U32, n1: U32, n2: U32, n3: U32, n4: U32, n5: U32, not_surveyed: String}
 
 # extract and verify units of a court's current orders: extract when it has no rules and no NO_RULES, verify when it
 # has rules and no VERIFIED_BY.
@@ -152,27 +155,29 @@ def ounits(+c: List<&2, String>, os: List<&2, List<&2, String>>) -> String:
     case Con{o, t}:
       ounit(c, o) ++ ounits(c, t)
 
-def court.add(+c: List<&2, String>, o: Out, ow: String, rest: Acc) -> Acc:
+def court.add(+c: List<&2, String>, o: Out, ow: String, +reason: String, rest: Acc) -> Acc:
   match o rest:
-    case Out{fs, rs, +a, +b, +cc, +d, +e, +g} Acc{rf, rst, rr, rw, rj, r0, r1, r2, r3, r4, r5}:
+    case Out{fs, rs, +a, +b, +cc, +d, +e, +g} Acc{rf, rst, rr, rw, rj, r0, r1, r2, r3, r4, r5, +rns}:
       +n = (a + b + cc + d + e + g : U32)
       +todo = (a + b + cc : U32)
+      +note = U.pick(String, String.is_empty(reason), "", not_surveyed_reason(reason))
       Acc{fs ++ rf,
         "| [" ++ U.at(c, 1n) ++ "](" ++ U.at(c, 2n) ++ ") | `" ++ U.at(c, 0n) ++ "` | " ++ U32.show(n) ++ " | " ++ U32.show(e) ++ " | "
-          ++ U32.show(d) ++ " | " ++ U32.show(cc) ++ " | " ++ U32.show(b) ++ " | " ++ U32.show(a) ++ " | " ++ U32.show(g) ++ " |\n" ++ rst,
+          ++ U32.show(d) ++ " | " ++ U32.show(cc) ++ " | " ++ U32.show(b) ++ " | " ++ U32.show(a) ++ " | " ++ U32.show(g) ++ " | " ++ note ++ " |\n" ++ rst,
         U.pick(String, U32.is_eq(todo, 0), "", "<details><summary>" ++ U.at(c, 1n) ++ " (<code>" ++ U.at(c, 0n) ++ "</code>): "
           ++ U32.show(todo) ++ "</summary>\n\n| Judge | Position | State | Source |\n|---|---|---|---|\n" ++ rs ++ "\n</details>\n") ++ rr,
         U.pick(String, Bool.or(String.eq(U.at(c, 3n), "0"), U32.is_gt(a, 0)),
           "survey:" ++ U.at(c, 0n) ++ "\tsurvey\t" ++ U.at(c, 0n) ++ "\t" ++ U.at(c, 2n) ++ "\t" ++ U32.show(n) ++ "\n", "") ++ ow ++ rw,
-        (rj + n : U32), (r0 + a : U32), (r1 + b : U32), (r2 + cc : U32), (r3 + d : U32), (r4 + e : U32), (r5 + g : U32)}
+        (rj + n : U32), (r0 + a : U32), (r1 + b : U32), (r2 + cc : U32), (r3 + d : U32), (r4 + e : U32), (r5 + g : U32),
+        U.pick(String, String.is_empty(note), rns, "| [" ++ U.at(c, 1n) ++ "](" ++ U.at(c, 2n) ++ ") | `" ++ U.at(c, 0n) ++ "` | " ++ note ++ " |\n" ++ rns)}
 
 # Flush one court: its judges (collected in reverse) against its orders.
-def flush(+c: List<&2, String>, js: List<&2, List<&2, String>>, +os: List<&2, List<&2, String>>, rest: Acc) -> Acc:
+def flush(+c: List<&2, String>, js: List<&2, List<&2, String>>, +os: List<&2, List<&2, String>>, +reason: String, rest: Acc) -> Acc:
   match c:
     case Nil{}:
       rest
     case Con{h, t}:
-      court.add(c, judges.go(c, os, by("court", os), List.reverse(&2, List<&2, String>, js)), ounits(c, os), rest)
+      court.add(c, judges.go(c, os, by("court", os), List.reverse(&2, List<&2, String>, js)), ounits(c, os), reason, rest)
 
 def tail1(xs: List<&2, String>) -> List<&2, String>:
   match xs:
@@ -186,12 +191,13 @@ type Line is Data:
   LC{rec: List<&2, String>}
   LJ{rec: List<&2, String>}
   LO{rec: List<&2, String>}
+  LN{rec: List<&2, String>}
   LX{}
 
 def line(+l: List<&2, String>) -> Line:
   +tag = U.at(l, 0n)
   +r = tail1(l)
-  U.pick(Line, String.eq(tag, "C"), LC{r}, U.pick(Line, String.eq(tag, "J"), LJ{r}, U.pick(Line, String.eq(tag, "O"), LO{r}, LX{})))
+  U.pick(Line, String.eq(tag, "C"), LC{r}, U.pick(Line, String.eq(tag, "J"), LJ{r}, U.pick(Line, String.eq(tag, "O"), LO{r}, U.pick(Line, String.eq(tag, "N"), LN{r}, LX{}))))
 
 def tagged(ls: List<&2, List<&2, String>>) -> List<&2, Line>:
   match ls:
@@ -200,35 +206,37 @@ def tagged(ls: List<&2, List<&2, String>>) -> List<&2, Line>:
     case Con{l, t}:
       line(l) <> tagged(t)
 
-def stream(ls: List<&2, Line>, +c: List<&2, String>, js: List<&2, List<&2, String>>, +os: List<&2, List<&2, String>>) -> Acc:
+def stream(ls: List<&2, Line>, +c: List<&2, String>, js: List<&2, List<&2, String>>, +os: List<&2, List<&2, String>>, +reason: String) -> Acc:
   match ls:
     case Nil{}:
-      flush(c, js, os, Acc{"", "", "", "", 0, 0, 0, 0, 0, 0, 0})
+      flush(c, js, os, reason, Acc{"", "", "", "", 0, 0, 0, 0, 0, 0, 0, ""})
     case Con{LC{r}, t}:
-      flush(c, js, os, stream(t, r, [], []))
+      flush(c, js, os, reason, stream(t, r, [], [], ""))
     case Con{LJ{r}, t}:
-      stream(t, c, r <> js, os)
+      stream(t, c, r <> js, os, reason)
     case Con{LO{r}, t}:
-      stream(t, c, js, r <> os)
+      stream(t, c, js, r <> os, reason)
+    case Con{LN{r}, t}:
+      stream(t, c, js, os, U.at(r, 1n))
     case Con{LX{}, t}:
-      stream(t, c, js, os)
+      stream(t, c, js, os, reason)
 
 def render.acc(acc: Acc) -> String:
   match acc:
-    case Acc{fs, st, rd, wk, +n, +a, +b, +c, d, e, g}:
+    case Acc{fs, st, rd, wk, +n, +a, +b, +c, d, e, g, +ns}:
       fs
         ++ "@@FILE STATUS.md\n<!-- GENERATED by standing-orders views -->\n# Status\n\n" ++ U32.show(n) ++ " judges. Complete " ++ U32.show(e)
         ++ ", collected " ++ U32.show(d) ++ ", no standing orders (confirmed) " ++ U32.show(c) ++ ", missing " ++ U32.show(b)
         ++ ", not surveyed " ++ U32.show(a) ++ ", left " ++ U32.show(g) ++ ".\n\n"
-        ++ "| Court | Alias | Judges | Complete | Collected | No standing orders (confirmed) | Missing | Not surveyed | Left |\n|---|---|---|---|---|---|---|---|---|\n" ++ st
+        ++ "| Court | Alias | Judges | Complete | Collected | No standing orders (confirmed) | Missing | Not surveyed | Left | Not-surveyed reason |\n|---|---|---|---|---|---|---|---|---|---|\n" ++ st
         ++ "@@FILE .cache/views/readme.md\n<!-- GENERATED by standing-orders views from roster.json and the order folders; do not edit by hand -->\n\n"
         ++ U32.show((a + b : U32)) ++ " of " ++ U32.show(n) ++ " judges have no standing orders collected yet (" ++ U32.show(a)
         ++ " not surveyed, " ++ U32.show(b) ++ " surveyed with nothing found and not confirmed as none). " ++ U32.show(c)
         ++ " judges are confirmed to publish no standing orders; a judge is marked that way only when a survey checked the judge's pages and recorded them (`chambers.none_published` in roster.json). Every judge has a file, `judges/<id>/judge.org`, and `tools/standing-orders judge <name>` finds one.\n\n"
-        ++ rd ++ "@@FILE .cache/views/worklist.tsv\n" ++ wk
+        ++ "### Courts not surveyed\n\n| Court | Alias | Reason |\n|---|---|---|\n" ++ ns ++ "\n" ++ rd ++ "@@FILE .cache/views/worklist.tsv\n" ++ wk
 
 def render(ls: List<&2, List<&2, String>>) -> String:
-  render.acc(stream(tagged(ls), [], [], []))
+  render.acc(stream(tagged(ls), [], [], [], ""))
 
 def recs.go(ls: List<&2, String>) -> List<&2, List<&2, String>>:
   match ls:

@@ -35,6 +35,61 @@ GNU GPL v3.0 for the code: see [LICENSE](LICENSE). Stored court documents are pu
 
 891 of 5042 judges have no standing orders collected yet (891 not surveyed, 0 surveyed with nothing found and not confirmed as none). 1978 judges are confirmed to publish no standing orders; a judge is marked that way only when a survey checked the judge's pages and recorded them (`chambers.none_published` in roster.json). Every judge has a file, `judges/<id>/judge.org`, and `tools/standing-orders judge <name>` finds one.
 
+### Courts not surveyed
+
+| Court | Alias | Reason |
+|---|---|---|
+| [U S Coast Guard Court of Criminal Appeals](courts/military/coast-guard-court-of-criminal-appeals) | `uscgcoca` | refuses datacenter IPs |
+| [United States Court of Military Commission Review](courts/military/court-of-military-commission-review) | `mc` | refuses datacenter IPs |
+| [Supreme Court of New Hampshire](courts/first-circuit/new-hampshire/state/supreme-court) | `nh` | refuses datacenter IPs |
+| [Connecticut Court of Appeals](courts/second-circuit/connecticut/state/court-of-appeals) | `connappct` | refuses datacenter IPs |
+| [Connecticut Supreme Court](courts/second-circuit/connecticut/state/supreme-court) | `conn` | refuses datacenter IPs |
+| [Appellate Terms of the Supreme Court of New York](courts/second-circuit/new-york/state/appellate-terms-of-the-supreme-court) | `nyappterm` | refuses datacenter IPs |
+| [New York Court of Appeals](courts/second-circuit/new-york/state/court-of-appeals) | `ny` | refuses datacenter IPs |
+| [The Four Departments of the Appellate Division](courts/second-circuit/new-york/state/four-departments-of-the-appellate-division) | `nyappdiv` | refuses datacenter IPs |
+| [Supreme Court of Vermont](courts/second-circuit/vermont/state/supreme-court) | `vt` | refuses datacenter IPs |
+| [Supreme Court of New Jersey](courts/third-circuit/new-jersey/state/supreme-court) | `nj` | refuses datacenter IPs |
+| [Commonwealth Court of Pennsylvania](courts/third-circuit/pennsylvania/state/commonwealth-court) | `pacommwct` | refuses datacenter IPs |
+| [Superior Court of Pennsylvania](courts/third-circuit/pennsylvania/state/superior-court) | `pasuperct` | refuses datacenter IPs |
+| [Supreme Court of Pennsylvania](courts/third-circuit/pennsylvania/state/supreme-court) | `pa` | refuses datacenter IPs |
+| [Court of Appeals of Maryland](courts/fourth-circuit/maryland/state/court-of-appeals) | `md` | refuses datacenter IPs |
+| [Court of Special Appeals of Maryland](courts/fourth-circuit/maryland/state/court-of-special-appeals) | `mdctspecapp` | refuses datacenter IPs |
+| [Court of Appeals of North Carolina](courts/fourth-circuit/north-carolina/state/court-of-appeals) | `ncctapp` | refuses datacenter IPs |
+| [Supreme Court of North Carolina](courts/fourth-circuit/north-carolina/state/supreme-court) | `nc` | refuses datacenter IPs |
+| [Court of Appeals of Mississippi](courts/fifth-circuit/mississippi/state/court-of-appeals) | `missctapp` | refuses datacenter IPs |
+| [Mississippi Supreme Court](courts/fifth-circuit/mississippi/state/supreme-court) | `miss` | refuses datacenter IPs |
+| [Court of Civil Appeals of Texas](courts/fifth-circuit/texas/state/court-of-civil-appeals) | `texapp` | refuses datacenter IPs |
+| [Court of Criminal Appeals of Texas](courts/fifth-circuit/texas/state/court-of-criminal-appeals) | `texcrimapp` | refuses datacenter IPs |
+| [Texas Supreme Court](courts/fifth-circuit/texas/state/supreme-court) | `tex` | refuses datacenter IPs |
+| [Court of Appeals of Kentucky](courts/sixth-circuit/kentucky/state/court-of-appeals) | `kyctapp` | refuses datacenter IPs |
+| [Kentucky Supreme Court](courts/sixth-circuit/kentucky/state/supreme-court) | `ky` | refuses datacenter IPs |
+| [Ohio Court of Appeals](courts/sixth-circuit/ohio/state/court-of-appeals) | `ohioctapp` | refuses datacenter IPs |
+| [Ohio Supreme Court](courts/sixth-circuit/ohio/state/supreme-court) | `ohio` | refuses datacenter IPs |
+| [Court of Appeals of Wisconsin](courts/seventh-circuit/wisconsin/state/court-of-appeals) | `wisctapp` | refuses datacenter IPs |
+| [Wisconsin Supreme Court](courts/seventh-circuit/wisconsin/state/supreme-court) | `wis` | refuses datacenter IPs |
+| [Arkansas Court of Appeals](courts/eighth-circuit/arkansas/state/court-of-appeals) | `arkctapp` | refuses datacenter IPs |
+| [Arkansas Supreme Court](courts/eighth-circuit/arkansas/state/supreme-court) | `ark` | refuses datacenter IPs |
+| [Court of Appeals of Minnesota](courts/eighth-circuit/minnesota/state/court-of-appeals) | `minnctapp` | refuses datacenter IPs |
+| [Supreme Court of Minnesota](courts/eighth-circuit/minnesota/state/supreme-court) | `minn` | refuses datacenter IPs |
+| [Missouri Court of Appeals](courts/eighth-circuit/missouri/state/court-of-appeals) | `moctapp` | refuses datacenter IPs |
+| [Missouri Court of Appeals, Eastern District](courts/eighth-circuit/missouri/state/court-of-appeals-eastern-district) | `moctapped` | refuses datacenter IPs |
+| [Missouri Court of Appeals, Southern District](courts/eighth-circuit/missouri/state/court-of-appeals-southern-district) | `moctappsd` | refuses datacenter IPs |
+| [Missouri Court of Appeals, Western District](courts/eighth-circuit/missouri/state/court-of-appeals-western-district) | `moctappwd` | refuses datacenter IPs |
+| [Supreme Court of Missouri](courts/eighth-circuit/missouri/state/supreme-court) | `mo` | refuses datacenter IPs |
+| [North Dakota Court of Appeals](courts/eighth-circuit/north-dakota/state/court-of-appeals) | `ndctapp` | refuses datacenter IPs |
+| [North Dakota Supreme Court](courts/eighth-circuit/north-dakota/state/supreme-court) | `nd` | refuses datacenter IPs |
+| [Alaska Court of Appeals](courts/ninth-circuit/alaska/state/court-of-appeals) | `alaskactapp` | refuses datacenter IPs |
+| [Alaska Supreme Court](courts/ninth-circuit/alaska/state/supreme-court) | `alaska` | refuses datacenter IPs |
+| [Arizona Court of Appeals](courts/ninth-circuit/arizona/state/court-of-appeals) | `arizctapp` | refuses datacenter IPs |
+| [Arizona Supreme Court](courts/ninth-circuit/arizona/state/supreme-court) | `ariz` | refuses datacenter IPs |
+| [Court of Appeals of Nevada](courts/ninth-circuit/nevada/state/court-of-appeals) | `nevapp` | refuses datacenter IPs |
+| [Nevada Supreme Court](courts/ninth-circuit/nevada/state/supreme-court) | `nev` | refuses datacenter IPs |
+| [Court of Civil Appeals of Oklahoma](courts/tenth-circuit/oklahoma/state/court-of-civil-appeals) | `oklacivapp` | refuses datacenter IPs |
+| [Court of Criminal Appeals of Oklahoma](courts/tenth-circuit/oklahoma/state/court-of-criminal-appeals) | `oklacrimapp` | refuses datacenter IPs |
+| [Supreme Court of Oklahoma](courts/tenth-circuit/oklahoma/state/supreme-court) | `okla` | refuses datacenter IPs |
+| [Utah Supreme Court](courts/tenth-circuit/utah/state/supreme-court) | `utah` | refuses datacenter IPs |
+| [Georgia Court of Appeals](courts/eleventh-circuit/georgia/state/court-of-appeals) | `gactapp` | refuses datacenter IPs |
+
 <details><summary>Supreme Court of the United States (<code>scotus</code>): 9</summary>
 
 | Judge | Position | State | Source |
