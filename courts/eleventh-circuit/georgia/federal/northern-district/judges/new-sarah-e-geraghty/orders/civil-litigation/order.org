@@ -17,13 +17,361 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Geraghty’s standing order addresses civil case administration, pro se filings, discovery, summary judgment, and trial. It sets filing and service procedures, deadlines for extensions and pretrial materials, and detailed discovery dispute and courtroom rules.
 
 * Rules
+** No merits discussion with chambers
+:PROPERTIES:
+:RULE_ID: no-merits-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.B, p. 4
+:END:
+#+begin_quote
+Neither the parties nor their counsel should discuss the merits of the case with Ms. Pittman or any of the Court’s law clerks.
+#+end_quote
+Do not discuss merits with the courtroom deputy or law clerks.
+
+** Courtesy copies not required except emergency or request
+:PROPERTIES:
+:RULE_ID: courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.D, p. 5
+:END:
+#+begin_quote
+Except for emergency motions filed pursuant to Local Rule 7.2(B),1 the delivery of a hard copy of a document, in addition to the electronically filed copy, is not necessary, as the Court prefers to rely on its electronic access to court filings.
+#+end_quote
+Paper copies are generally unnecessary; the Court may request them for motions with voluminous exhibits.
+
+** Label e-filed exhibits by content
+:PROPERTIES:
+:RULE_ID: exhibit-labels
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.E, p. 6
+:END:
+#+begin_quote
+The parties should label all electronically uploaded exhibits and attachments according to their content.
+#+end_quote
+Use descriptive labels for e-filed exhibits and attachments.
+
+** Pro se filings must be motions when seeking court action
+:PROPERTIES:
+:RULE_ID: pro-se-motion
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.B, p. 9
+:END:
+#+begin_quote
+If a litigant seeks court action, the appropriate procedure is to put the request in writing, in the form of a motion, file the motion with the Clerk’s Office, and serve the opposing party or party’s counsel.
+#+end_quote
+A self-represented litigant must seek relief by filed and served motion, not an ex parte communication.
+
+** Deputy emails are not official filings
+:PROPERTIES:
+:RULE_ID: email-not-filing
+:TOPIC: pro-se
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.B, p. 10
+:END:
+#+begin_quote
+Emails to the Courtroom Deputy Clerk do not constitute official filings with the Court.
+#+end_quote
+File documents with the Clerk; emailing chambers does not file them.
+
+** Pro se parties update current address
+:PROPERTIES:
+:RULE_ID: pro-se-address
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.B, p. 10
+:END:
+#+begin_quote
+Pro se parties are required to keep the Court advised of their current address at all times while the case is pending.
+#+end_quote
+Keep the Court informed of a current address.
+
+** Serve additional papers and file service certificate
+:PROPERTIES:
+:RULE_ID: pro-se-service
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 12
+:END:
+#+begin_quote
+Each pleading or paper described in Rule 5, including papers related to discovery required to be served, motions, notices and similar papers, shall include a certificate stating the date on which an accurate copy of that pleading or document was served (e.g., mailed or hand-delivered) on the defendant(s) or their counsel.
+#+end_quote
+Self-represented filers must serve additional papers and include the service date certificate.
+
+** Proposed orders required for listed motions
+:PROPERTIES:
+:RULE_ID: proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:LOCATOR: § III.B, p. 13
+:END:
+#+begin_quote
+Please provide a proposed order for (1) consent, unopposed, or joint motions; (2) motions seeking an extension of time, and (3) motions seeking an extension of page limitations.
+#+end_quote
+Attach a proposed order to these motion types.
+
+** Extension motion details
+:PROPERTIES:
+:RULE_ID: extension-details
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.C, p. 14
+:END:
+#+begin_quote
+Parties seeking an extension should explain with specificity the unanticipated or unforeseen circumstances necessitating the extension and should set forth a timetable for the completion of the tasks for which the extension is sought.
+#+end_quote
+Explain the unforeseen circumstances and provide a completion timetable.
+
+** Page extension request due two days early
+:PROPERTIES:
+:RULE_ID: page-extension-deadline
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:VALUE: 2
+:UNIT: days
+:LOCATOR: § III.D, p. 14
+:END:
+#+begin_quote
+Parties seeking an extension of the page limit must do so at least 2 days in advance of their filing deadline and should explain with specificity the circumstances necessitating additional pages.
+#+end_quote
+Request extra pages at least two days before the filing deadline.
+
+** No stipulations extending time or page limits
+:PROPERTIES:
+:RULE_ID: no-stipulated-extensions
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.E, p. 15
+:END:
+#+begin_quote
+Parties may not stipulate to extensions of time or additional pages.
+#+end_quote
+A motion is required for either kind of extension.
+
+** R&R objections limited to 15 pages
+:PROPERTIES:
+:RULE_ID: rr-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 15
+:UNIT: pages
+:LOCATOR: § III.F, p. 15
+:END:
+#+begin_quote
+Objections and responses to objections shall be limited to 15 pages, absent special permission of the Court.
+#+end_quote
+Objections and responses are limited to 15 pages without permission.
+
+** File notice of tentative settlement
+:PROPERTIES:
+:RULE_ID: settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.H, p. 15
+:END:
+#+begin_quote
+When all parties to a matter have reached a tentative settlement or agreed to a settlement in principle, but have not yet completed all steps necessary to document the settlement, they should alert the Court to this status by filing a Notice of Settlement (or Notice of Tentative Settlement) that indicates the amount of time needed to complete the settlement process and dismiss the action.
+#+end_quote
+Notify the Court of a tentative settlement and estimate time needed to finalize and dismiss.
+
+** Serve discovery early enough for due date before cutoff
+:PROPERTIES:
+:RULE_ID: discovery-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § IV.A, p. 16
+:END:
+#+begin_quote
+All discovery must be served early enough so that the responses thereto are due on or before the last day of the discovery period.
+#+end_quote
+Serve requests early enough for responses before the discovery cutoff.
+
+** Initial disclosures complete; no supplementation reservation
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § IV.C, p. 17
+:END:
+#+begin_quote
+Initial disclosures should be as complete as possible based upon information reasonably available. Responses may not be reserved for later supplementation.
+#+end_quote
+Make complete initial disclosures based on reasonably available information.
+
+** Specific objections to each discovery request
+:PROPERTIES:
+:RULE_ID: discovery-objections
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § IV.D, p. 18
+:END:
+#+begin_quote
+Instead, each individual discovery request must be met with specific objections which apply to each request.
+#+end_quote
+Make only specific objections applicable to each request.
+
+** Email deputy after conferring before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.I, pp. 21–22
+:END:
+#+begin_quote
+prior to filing any motion related to discovery, including but not limited to motions to compel discovery, to quash a subpoena, for a protective order, or for sanctions (with the exception of unopposed, consent, or joint motions to extend the discovery period), the movant, after conferring with the respondent in a good-faith effort to resolve the dispute by agreement, must contact the Courtroom Deputy Clerk, Ms. Pittman, by email, copying opposing counsel, to notify her that there is a discovery dispute.
+#+end_quote
+Confer in good faith and email the deputy clerk with opposing counsel copied before a discovery motion.
+
+** Discovery issue letters limited to three pages
+:PROPERTIES:
+:RULE_ID: discovery-letter-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § IV.I, p. 22
+:END:
+#+begin_quote
+Prior to the call, the Court will typically request that each side submit a brief statement by email of no more than 3 pages setting forth the issues in advance of the conference call.
+#+end_quote
+Each side’s emailed issue statement is limited to three pages.
+
+** Summary judgment briefs include record citations
+:PROPERTIES:
+:RULE_ID: sj-record-citations
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § V.A, p. 25
+:END:
+#+begin_quote
+All citations to the record evidence should be contained in each party’s brief, not just in the party’s statement of undisputed (or disputed) facts.
+#+end_quote
+Include record citations in the summary-judgment brief itself.
+
+** Copy numbered facts into response
+:PROPERTIES:
+:RULE_ID: sj-response-format
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: § V.B, p. 26
+:END:
+#+begin_quote
+A party responding to a statement of material facts shall copy into its response document the numbered statement to which it is responding and provide its response to that statement immediately following.
+#+end_quote
+Repeat each numbered fact immediately before the response.
+
+** Pretrial order deadline 30 days after later event
+:PROPERTIES:
+:RULE_ID: pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:LOCATOR: § VI.A, p. 27
+:END:
+#+begin_quote
+The proposed consolidated Pretrial Order shall be filed no later than 30 days after the close of discovery, or entry of the Court’s ruling on any pending motions for summary judgment, whichever is later, unless another specific date has been set by the Court.
+#+end_quote
+File the proposed pretrial order by the later 30-day deadline unless the Court sets another date.
+
+** Do not reserve or incorporate witnesses and exhibits
+:PROPERTIES:
+:RULE_ID: pretrial-witness-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § VI.A, p. 28
+:END:
+#+begin_quote
+In listing witnesses or exhibits, a party may not reserve the right to supplement their list nor may a party adopt another party’s list by reference.
+#+end_quote
+List each witness and exhibit without reserving supplementation or adopting another party’s list.
+
+** Equipment motion three business days before hearing or trial
+:PROPERTIES:
+:RULE_ID: trial-equipment
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: court-days
+:LOCATOR: § VI.F, p. 35
+:END:
+#+begin_quote
+This should be done not less than three (3) business days prior to the hearing or trial, to allow for proper notification to the United States Marshals Service.
+#+end_quote
+Move for permission to bring trial equipment at least three business days in advance.
+
+** Unified jury instructions due seven days pretrial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: § VI.G, p. 36
+:END:
+#+begin_quote
+A single, unified set of requests to charge and proposed verdict forms are required to be filed no later than seven (7) days before the date of trial and emailed to the Courtroom Deputy Clerk in Microsoft Word format.
+#+end_quote
+File and email one unified set of instructions and proposed verdict forms at least seven days before trial.
 
 * Verification
