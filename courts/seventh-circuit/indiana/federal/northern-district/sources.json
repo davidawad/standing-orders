@@ -1,0 +1,316 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "innd",
+  "robots": {
+    "url": "https://www.innd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.innd.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/(content/(chief-judge-holly-brady|magistrate-judge-(andrew-l-teel|michael-g-gotsch-sr|abizer-zanzi|scott-j-frankel)|judge-(gretchen-s-lund|damon-r-leichty|cristal-c-brisco-0))|judges-info/(JED|JEM|JTM|TLS|PPS|APR))$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.innd.uscourts.gov/usdc-general-orders?order=field_genorder_number&sort=desc",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/innd/files/2026-(23|24)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8551-holly-ann-brady",
+      "url": "https://www.innd.uscourts.gov/content/chief-judge-holly-brady",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judge-brady-consent-proceed-magistrate-judge",
+          "https://www.innd.uscourts.gov/judge-brady-preliminary-pretrial-conference-rule-16-scheduling-conference",
+          "https://www.innd.uscourts.gov/judge-brady-trial-date",
+          "https://www.innd.uscourts.gov/judge-brady-motions-and-briefs",
+          "https://www.innd.uscourts.gov/judge-brady-discovery-motions",
+          "https://www.innd.uscourts.gov/judge-brady-settlement",
+          "https://www.innd.uscourts.gov/judge-brady-final-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-brady-motions-limine",
+          "https://www.innd.uscourts.gov/judge-brady-trial-briefs",
+          "https://www.innd.uscourts.gov/judge-brady-jury-selection-and-voir-dire",
+          "https://www.innd.uscourts.gov/judge-brady-trial-procedures",
+          "https://www.innd.uscourts.gov/judge-brady-opening-statements",
+          "https://www.innd.uscourts.gov/judge-brady-reading-depositions",
+          "https://www.innd.uscourts.gov/judge-brady-objections-and-bench-conferences",
+          "https://www.innd.uscourts.gov/judge-brady-scheduling",
+          "https://www.innd.uscourts.gov/judge-brady-pretrial-motions",
+          "https://www.innd.uscourts.gov/judge-brady-change-plea-hearings",
+          "https://www.innd.uscourts.gov/judge-brady-criminal-jury-selection-and-voir-dire",
+          "https://www.innd.uscourts.gov/judge-brady-criminal-trial-procedures",
+          "https://www.innd.uscourts.gov/judge-brady-opening-statements-cr",
+          "https://www.innd.uscourts.gov/judge-brady-objections-and-bench-conferences-cr",
+          "https://www.innd.uscourts.gov/judge-brady-what-happens-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-brady-what-should-be-pretrial-order",
+          "https://www.innd.uscourts.gov/judge-brady-what-time-does-court-start-during-trial",
+          "https://www.innd.uscourts.gov/judge-brady-does-court-have-motion-call-day",
+          "https://www.innd.uscourts.gov/judge-brady-can-counsel-attend-proceedings-court-telephonically"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "847-jon-ernest-deguilio",
+      "url": "https://www.innd.uscourts.gov/judges-info/JED",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judges-info/JED/Preliminary_Pretrial_conference",
+          "https://www.innd.uscourts.gov/judges-info/JED/Trial_Date",
+          "https://www.innd.uscourts.gov/judges-info/JED/Motions_and_Briefs",
+          "https://www.innd.uscourts.gov/judges-info/JED/Discovery_Motions",
+          "https://www.innd.uscourts.gov/judges-info/JED/Settlement",
+          "https://www.innd.uscourts.gov/judges-info/JED/Final_Pretrial_Conference",
+          "https://www.innd.uscourts.gov/judges-info/JED/Motions_in_Limine",
+          "https://www.innd.uscourts.gov/judges-info/JED/Trial_Briefs",
+          "https://www.innd.uscourts.gov/judges-info/JED/Jury_Selection",
+          "https://www.innd.uscourts.gov/judges-info/JED/Trial%20Procedures",
+          "https://www.innd.uscourts.gov/judges-info/JED/Opening_Statements",
+          "https://www.innd.uscourts.gov/judges-info/JED/Reading_Depositions",
+          "https://www.innd.uscourts.gov/judges-info/JED/Objections_and_Bench_Conferences",
+          "https://www.innd.uscourts.gov/judges-info/JED/Scheduling",
+          "https://www.innd.uscourts.gov/judges-info/JED/Pretrial_motions",
+          "https://www.innd.uscourts.gov/judges-info/JED/Change_of_Plea_Hearing",
+          "https://www.innd.uscourts.gov/judges-info/JED/CR_Jury_Instructions",
+          "https://www.innd.uscourts.gov/judges-info/JED/CR_Trial_Procedures",
+          "https://www.innd.uscourts.gov/judges-info/JED/Correctly_Pleading_Jurisdiction"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2287-james-tyne-moody",
+      "url": "https://www.innd.uscourts.gov/judges-info/JTM",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judges-info/JTM/ConsentToProceedBeforeMagistrateCivil",
+          "https://www.innd.uscourts.gov/judges-info/JTM/FinalPreTrialConferenceCivil",
+          "https://www.innd.uscourts.gov/sites/innd/files/JTMTrialTimeline.pdf",
+          "https://www.innd.uscourts.gov/judges-info/JTM/InformalExchangeOfDiscovery",
+          "https://www.innd.uscourts.gov/judges-info/JTM/InitialStatusConference",
+          "https://www.innd.uscourts.gov/sites/innd/files/JTMSettlementConferenceInstructions.pdf",
+          "https://www.innd.uscourts.gov/judges-info/JTM/TrialProcedures",
+          "https://www.innd.uscourts.gov/judges-info/JTM/JurySelectionProcedures",
+          "https://www.innd.uscourts.gov/judges-info/JTM/CriminalScheduling",
+          "https://www.innd.uscourts.gov/judges-info/JTM/CriminalDefencePretrialMotions",
+          "https://www.innd.uscourts.gov/judges-info/JTM/CriminalChangeOfDefendantsPlea",
+          "https://www.innd.uscourts.gov/judges-info/JTM/CriminalJurySelectionProcedures"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3061-theresa-lazar-springmann",
+      "url": "https://www.innd.uscourts.gov/judges-info/TLS",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judges-info/TLS/Consent_to_Proceed_Before_the_Magistrate",
+          "https://www.innd.uscourts.gov/judges-info/TLS/PreliminaryPretrialConference",
+          "https://www.innd.uscourts.gov/judges-info/TLS/Discovery",
+          "https://www.innd.uscourts.gov/judges-info/TLS/Motions_and_Briefs",
+          "https://www.innd.uscourts.gov/judges-info/TLS/Settlement_and_Mediation",
+          "https://www.innd.uscourts.gov/judges-info/TLS/Final_Pretrial_Conference",
+          "https://www.innd.uscourts.gov/judges-info/TLS/Motions_in_Limine",
+          "https://www.innd.uscourts.gov/judges-info/TLS/TrialBriefs",
+          "https://www.innd.uscourts.gov/judges-info/TLS/VoirDire_and_JurySelection",
+          "https://www.innd.uscourts.gov/judges-info/TLS/JuryTrialProcedure",
+          "https://www.innd.uscourts.gov/judges-info/TLS/OpeningStatements",
+          "https://www.innd.uscourts.gov/judges-info/TLS/Objections_and_BenchConferences",
+          "https://www.innd.uscourts.gov/judges-info/TLS/ReadingDepositions"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2972-philip-p-simon",
+      "url": "https://www.innd.uscourts.gov/judges-info/PPS",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judges-info/PPS/Consent_to_Proceed_Before_a_Magistrate_Judge",
+          "https://www.innd.uscourts.gov/judges-info/PPS/TelephonicHearings",
+          "https://www.innd.uscourts.gov/judges-info/PPS/PreliminaryPretrialConference",
+          "https://www.innd.uscourts.gov/content/judge-simon-bright-line-conference",
+          "https://www.innd.uscourts.gov/judges-info/PPS/FinalPretrialConference",
+          "https://www.innd.uscourts.gov/sites/innd/files/PPSSettlementConferenceInstructions.pdf",
+          "https://www.innd.uscourts.gov/judges-info/PPS/CivilVoirDireInstructions",
+          "https://www.innd.uscourts.gov/judges-info/PPS/TrialProcedures",
+          "https://www.innd.uscourts.gov/judges-info/PPS/SchedulingInCriminalCases",
+          "https://www.innd.uscourts.gov/judges-info/PPS/MotionsInCriminalCases",
+          "https://www.innd.uscourts.gov/judges-info/PPS/Change_of_DefentantsPlea",
+          "https://www.innd.uscourts.gov/judges-info/PPS/CriminalJurySelection",
+          "https://www.innd.uscourts.gov/content/judge-simon-sentencing-memoranda-and-motions",
+          "https://www.innd.uscourts.gov/content/judge-simon-what-happens-judge-simons-bright-line-conferences",
+          "https://www.innd.uscourts.gov/content/judge-simon-what-happens-judge-simons-final-pretrial-conferences",
+          "https://www.innd.uscourts.gov/content/judge-simon-does-judge-simon-have-motion-call-day",
+          "https://www.innd.uscourts.gov/content/judge-simon-what-should-be-final-pretrial-order",
+          "https://www.innd.uscourts.gov/content/judge-simon-who-should-be-present-settlement-conference",
+          "https://www.innd.uscourts.gov/content/judge-simon-what-time-does-court-start-and-end-during-trial"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gretchen-s-lund",
+      "url": "https://www.innd.uscourts.gov/content/judge-gretchen-s-lund",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judge-lund-consent-proceed-magistrate-judge",
+          "https://www.innd.uscourts.gov/judge-lund-preliminary-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-lund-trial-date",
+          "https://www.innd.uscourts.gov/judge-lund-motions-and-briefs",
+          "https://www.innd.uscourts.gov/judge-lund-discovery-motions",
+          "https://www.innd.uscourts.gov/judge-lund-settlement",
+          "https://www.innd.uscourts.gov/judge-lund-final-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-lund-motions-limine",
+          "https://www.innd.uscourts.gov/judge-lund-trial-briefs",
+          "https://www.innd.uscourts.gov/judge-lund-jury-selection-and-voir-dire",
+          "https://www.innd.uscourts.gov/judge-lund-trial-procedures",
+          "https://www.innd.uscourts.gov/judge-lund-opening-statements",
+          "https://www.innd.uscourts.gov/judge-lund-reading-depositions",
+          "https://www.innd.uscourts.gov/judge-lund-objections-and-bench-conferences",
+          "https://www.innd.uscourts.gov/judge-lund-scheduling",
+          "https://www.innd.uscourts.gov/judge-lund-pretrial-motions",
+          "https://www.innd.uscourts.gov/judge-lund-change-plea-hearing",
+          "https://www.innd.uscourts.gov/judge-lund-criminal-final-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-lund-criminal-jury-selection-and-voir-dire",
+          "https://www.innd.uscourts.gov/judge-lund-criminal-trial-procedures"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14419-damon-ray-leichty",
+      "url": "https://www.innd.uscourts.gov/content/judge-damon-r-leichty",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judge-leichty-consent-proceed-magistrate-judge",
+          "https://www.innd.uscourts.gov/judge-leichty-preliminary-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-leichty-status-conference-and-trial-date",
+          "https://www.innd.uscourts.gov/judge-leichty-motions-and-briefs",
+          "https://www.innd.uscourts.gov/judge-leichty-discovery-disputes",
+          "https://www.innd.uscourts.gov/judge-leichty-settlement",
+          "https://www.innd.uscourts.gov/judge-leichty-motions-summary-judgment",
+          "https://www.innd.uscourts.gov/judge-leichty-motions-limine",
+          "https://www.innd.uscourts.gov/judge-leichty-civil-final-pretrial-conference",
+          "https://www.innd.uscourts.gov/judge-leichty-trial-briefs",
+          "https://www.innd.uscourts.gov/judge-leichty-jury-selection-and-voir-dire",
+          "https://www.innd.uscourts.gov/judge-leichty-civil-trial-procedures",
+          "https://www.innd.uscourts.gov/judge-leichty-opening-statements",
+          "https://www.innd.uscourts.gov/judge-leichty-reading-depositions",
+          "https://www.innd.uscourts.gov/judge-leichty-objections-and-bench-conferences",
+          "https://www.innd.uscourts.gov/judge-leichty-instruction-conference-and-timing-final-argument",
+          "https://www.innd.uscourts.gov/judges-info/DRL/Scheduling",
+          "https://www.innd.uscourts.gov/judges-info/DRL/PretrialMotions",
+          "https://www.innd.uscourts.gov/judges-info/DRL/MotionsToContinue",
+          "https://www.innd.uscourts.gov/judges-info/DRL/PleaHearings",
+          "https://www.innd.uscourts.gov/judges-info/DRL/VoirDire",
+          "https://www.innd.uscourts.gov/judges-info/DRL/FinalPretrialConference",
+          "https://www.innd.uscourts.gov/judges-info/DRL/TrialProcedures",
+          "https://www.innd.uscourts.gov/judges-info/DRL/TrialTiming",
+          "https://www.innd.uscourts.gov/judges-info/DRL/TrialArgument",
+          "https://www.innd.uscourts.gov/judges-info/DRL/Sentencing"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cristal-c-brisco",
+      "url": "https://www.innd.uscourts.gov/content/judge-cristal-c-brisco-0",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/sites/innd/files/CourtroomProceduresandTrialPracticeBeforeJudgeCristalC.Brisco.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9246-john-martin",
+      "url": "https://www.innd.uscourts.gov/judges-info/JEM",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/sites/innd/files/JM%20courtroom%20video%20policy.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-abizer-zanzi",
+      "url": "https://www.innd.uscourts.gov/content/magistrate-judge-abizer-zanzi",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judge-zanzi-discovery-disputes"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-scott-j-frankel",
+      "url": "https://www.innd.uscourts.gov/content/magistrate-judge-scott-j-frankel",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-preliminary-pretrial",
+          "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-consent-proceed-magistrate-judge",
+          "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-final-pretrial-conference",
+          "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-trial-procedures"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-andrew-rodovich",
+      "url": "https://www.innd.uscourts.gov/judges-info/APR",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innd.uscourts.gov/judge-rodovich-consent-proceed-magistrate",
+          "https://www.innd.uscourts.gov/judge-rodovich-preliminary-hearing",
+          "https://www.innd.uscourts.gov/judge-rodovich-detention-hearing",
+          "https://www.innd.uscourts.gov/judge-rodovich-arraignment",
+          "https://www.innd.uscourts.gov/judge-rodovich-sentencing-misdemeanor-case"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9244-michael-g-gotsch-sr",
+      "url": "https://www.innd.uscourts.gov/content/magistrate-judge-michael-g-gotsch-sr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-andrew-l-teel",
+      "url": "https://www.innd.uscourts.gov/content/magistrate-judge-andrew-l-teel",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Drupal 7 site. The judges-information page links directly to each judge profile. Each judge publishes procedural materials as separately linked HTML tabs and PDFs; the per-judge manual URL lists enumerate every practice page reviewed for this survey. General Orders are on a sortable, paginated index; the recipe filters current generally applicable practice orders by order number. robots.txt allows public pages and requests a 10 second crawl delay."
+}
