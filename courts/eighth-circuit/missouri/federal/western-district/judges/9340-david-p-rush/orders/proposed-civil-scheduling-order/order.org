@@ -17,13 +17,82 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The form sets proposed dates for joinder, amendment, experts, motions, discovery completion, and trial.
 
 * Rules
+** Expert deadline
+:PROPERTIES:
+:RULE_ID: expert-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 60
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: A.c, p. 1
+:END:
+#+begin_quote
+Plaintiff’s Expert Designation Deadline: Click or tap to enter a date. (At least 60 days before discovery deadline)
+#+end_quote
+Set plaintiff expert disclosures at least 60 days before discovery closes.
+** Dispositive deadline
+:PROPERTIES:
+:RULE_ID: dispositive-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: A.e, p. 1
+:END:
+#+begin_quote
+Dispositive Motion Deadline: Click or tap to enter a date. (Local Rule 16.1(d)(2) – within 30 days after close of discovery)
+#+end_quote
+Set dispositive motions within 30 days after discovery closes.
+** Discovery cutoff
+:PROPERTIES:
+:RULE_ID: discovery-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 180
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: B.c, p. 1
+:END:
+#+begin_quote
+Discovery Deadline: Click or tap to enter a date. (Not more than 180 days from submission of this proposed order)
+#+end_quote
+Set the discovery cutoff no more than 180 days after submitting the proposal.
+** Trial date
+:PROPERTIES:
+:RULE_ID: trial-date
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 150
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: D, p. 1
+:END:
+#+begin_quote
+(150 days from dispositive motion deadline, or later)
+#+end_quote
+Propose trial at least 150 days after the dispositive-motion deadline.
 
 * Verification
