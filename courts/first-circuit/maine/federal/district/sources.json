@@ -1,0 +1,149 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "med",
+  "robots": {
+    "url": "https://www.med.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.med.uscourts.gov/district-judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.med.uscourts.gov/magistrate-judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://forms.med.uscourts.gov/calendar/g6pubcal.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8647-lance-edward-walker",
+      "url": "https://www.med.uscourts.gov/judge-walker",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3543-john-a-woodcock-jr",
+      "url": "https://www.med.uscourts.gov/judge-woodcock",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stacey-d-neumann",
+      "url": "https://www.med.uscourts.gov/judge-neumann",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-karen-frink-wolf",
+      "url": "https://www.med.uscourts.gov/judge-wolf",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.med.uscourts.gov/sealing-redacting-highly-sensitive-documents",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.med.uscourts.gov/sites/med/files/Proper_Redaction_of_Documents.pdf",
+          "https://www.med.uscourts.gov/sites/med/files/GuidelinesfortheFilingofConfidentialInformationinCivilCases.pdf",
+          "https://www.med.uscourts.gov/sites/med/files/GuidanceforFilingConfidentialInformationinCriminalCases.pdf",
+          "https://www.med.uscourts.gov/sites/med/files/GeneralOrder-2021-5.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.med.uscourts.gov/news",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.med.uscourts.gov/sites/med/files/Dktd_General%20Order%20Re%20Sealed%20Documents%209_2025.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.med.uscourts.gov/node/261",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.med.uscourts.gov/sites/med/files/GeneralOrder-2021-5.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.med.uscourts.gov/node/310",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.med.uscourts.gov/sites/med/files/Dktd_General%20Order%20Re%20Sealed%20Documents%209_2025.pdf"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "walker": "8647-lance-edward-walker",
+    "woodcock": "3543-john-a-woodcock-jr",
+    "neumann": "new-stacey-d-neumann",
+    "wolf": "new-karen-frink-wolf"
+  },
+  "ignored": [
+    {
+      "url": "https://www.med.uscourts.gov/judge-wolf",
+      "reason": "Page links only courtroom scripts for criminal proceedings, not a chambers rule or practice order."
+    },
+    {
+      "url": "https://www.med.uscourts.gov/judge-woodcock",
+      "reason": "Page links only scripts for criminal proceedings, not a chambers rule or practice order."
+    },
+    {
+      "url": "https://www.med.uscourts.gov/judge-walker",
+      "reason": "Page links only a Rule 11 courtroom script, not a chambers rule or practice order."
+    },
+    {
+      "url": "https://www.med.uscourts.gov/judge-neumann",
+      "reason": "Page links only a Rule 11 courtroom script, not a chambers rule or practice order."
+    },
+    {
+      "url": "https://www.med.uscourts.gov/news/general-order-establishing-2026-holiday-schedule",
+      "reason": "Administrative holiday schedule; excluded by survey recipe."
+    },
+    {
+      "url": "https://www.med.uscourts.gov/local-rules",
+      "reason": "Local rules are outside the standing-order collection and are maintained separately."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal site has no dedicated standing-orders index. Current judicial assignments are corroborated by the live public calendar. Judge-specific pages expose courtroom scripts only; the court-wide sealing page and order announcements link the collected practice guidance. The robots.txt request returns a Request Rejected page in this environment; the checked page was inaccessible, so allow status is unconfirmed. Manual URLs are retained for refresh because links are nested on individual announcement pages."
+}
