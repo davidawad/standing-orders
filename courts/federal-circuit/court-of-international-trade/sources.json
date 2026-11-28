@@ -1,0 +1,171 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cit",
+  "robots": {
+    "url": "https://www.cit.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.cit.uscourts.gov/judges-united-states-court-international-trade",
+      "read": {
+        "kind": "links",
+        "match": "/content/(chief-judge-mark-barnett|judge-m-miller-baker|judge-jennifer-choe-groves|senior-judge-richard-k-eaton|senior-judge-leo-m-gordon|judge-gary-s-katzmann|judge-claire-r-kelly|judge-joseph-laroski-jr|judge-timothy-m-reif|senior-judge-jane-restani|senior-judge-timothy-c-stanceu|judge-lisa-w-wang|judge-kara-m-westercamp)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "181-mark-allen-barnett",
+      "url": "https://www.cit.uscourts.gov/content/chief-judge-mark-barnett",
+      "read": {
+        "kind": "links",
+        "match": "Template_Rule_56\\.2_Proposed_Scheduling_Order\\.pdf|Chambers_Bookmarking_Procedure\\.pdf"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15320-maurice-miller-baker",
+      "url": "https://www.cit.uscourts.gov/content/judge-m-miller-baker",
+      "read": {
+        "kind": "links",
+        "match": "Document%20Formatting%20in%20Cases%20Assigned%20to%20Judge%20Baker\\.pdf|Instructions%20to%20Counsel%20in%201581%28c%29%20Cases%20Assigned%20to%20Judge%20Baker\\.pdf|Certification%20of%20appendix%20contents%20form\\.pdf|Judge_Baker_Dispositive_Motion_Courtesy_Copy_Instructions\\.pdf"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8531-jennifer-choe-groves",
+      "url": "https://www.cit.uscourts.gov/content/judge-jennifer-choe-groves",
+      "read": {
+        "kind": "links",
+        "match": "JCG%20Remote%20Proceeding%20Procedures\\.pdf|Choe-Groves\\.StandingOrder\\.(AmendingSchedule|ArtificialIntelligence)\\.pdf"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "962-richard-k-eaton",
+      "url": "https://www.cit.uscourts.gov/content/senior-judge-richard-k-eaton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1246-leo-maury-gordon",
+      "url": "https://www.cit.uscourts.gov/content/senior-judge-leo-m-gordon",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8532-gary-s-katzmann",
+      "url": "https://www.cit.uscourts.gov/content/judge-gary-s-katzmann",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1736-claire-rita-kelly",
+      "url": "https://www.cit.uscourts.gov/content/judge-claire-r-kelly",
+      "read": {
+        "kind": "links",
+        "match": "Order_on_Artificial_Intelligence-Judge_Kelly\\.pdf"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-a-laroski-jr",
+      "url": "https://www.cit.uscourts.gov/content/judge-joseph-laroski-jr",
+      "read": {
+        "kind": "links",
+        "match": "Template_Rule_56\\.2_Proposed_Scheduling_Order_JAL\\.docx"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14441-timothy-m-reif",
+      "url": "https://www.cit.uscourts.gov/content/judge-timothy-m-reif",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.cit.uscourts.gov/content/judge-timothy-m-reif"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2700-jane-a-restani",
+      "url": "https://www.cit.uscourts.gov/content/senior-judge-jane-restani",
+      "read": {
+        "kind": "links",
+        "match": "JAR_Order_on_Artificial_Intelligence\\.pdf"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3077-timothy-c-stanceu",
+      "url": "https://www.cit.uscourts.gov/content/senior-judge-timothy-c-stanceu",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lisa-w-wang",
+      "url": "https://www.cit.uscourts.gov/content/judge-lisa-w-wang",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kara-m-westercamp",
+      "url": "https://www.cit.uscourts.gov/content/judge-kara-m-westercamp",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cit.uscourts.gov/chambers-procedures",
+      "read": {
+        "kind": "links",
+        "match": "Standard_Chambers-Procedures\\.pdf|Form%20SCP-[1-4]\\.pdf"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cit.uscourts.gov/uscit-rules-forms-chambers-procedures-guidelines-and-administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "Standard_Chambers-Procedures\\.pdf|AO-02-01\\.pdf|AO-21-01\\.pdf|Administrative%20Order%2025-01\\.pdf|Administrative%20Order%2025-02\\.pdf|Administrative%20Order%2026-01\\.pdf"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.cit.uscourts.gov/rules-and-forms",
+      "read": {
+        "kind": "links",
+        "match": "/artificial-intelligence-practice-court$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages: the judges directory is /judges-united-states-court-international-trade (the shorter /judges path returns 404). Each profile is a stable /content/... page. Standard Chambers Procedures is shared by the judges and linked via /chambers-procedures; that index also links four courtwide forms. The orders index lists relevant e-filing, sealed-document and 2025/2026 IEEPA administrative orders. Judge Reif publishes an extension-motion note in his profile page; his linked SDNY materials concern a different court and are excluded. Follow robots.txt Crawl-delay: 10 seconds.",
+  "ignored": [
+    {
+      "url": "https://www.cit.uscourts.gov/rules-and-forms",
+      "reason": "General rules, fees, and administrative material were reviewed; specific courtwide practice guidance is linked from the dedicated chambers and orders indexes."
+    }
+  ]
+}
