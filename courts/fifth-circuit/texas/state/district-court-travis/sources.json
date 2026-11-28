@@ -1,0 +1,202 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txdistrict-travis",
+  "robots": {
+    "url": "https://www.traviscountytx.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.traviscountytx.gov/courts/civil/district",
+      "read": {
+        "kind": "links",
+        "match": "^/courts/civil/district/(?:53|98|126|200|201|250|261|345|353|419|455th-civil-district-court|459)$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.traviscountytx.gov/courts/criminal/district",
+      "read": {
+        "kind": "links",
+        "match": "^/courts/criminal/district/(?:147|167|299|331|390|403|427|450|460)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.traviscountytx.gov/courts/civil/district",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/20261028-10232026_Local_Rules_of_Civil_Procedure_and_Rules_of_Decorum_-_Effective_11012026.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20261029-Travis_County_Standing_Order_on_Family_Law_Procedures_-_Effective_11012026.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/standing-order-for-family-law-cases-1-1-2020.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20241120-Final_Amended_Standing_Order_on_Submission_Nov._2024.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20230502-STANDING_PRETRIAL_SCHEDULING_ORDER_FOR_CIVIL_AND_FAMILY_JURY_TRIALS_IN_THE_TRAVIS_COUNTY_DISTRICT_COURTS-5-1-23.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20261029-Civil_Standing_Order_for_Motions_for_Summary_Judgment_-Effective_11012026.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20250918-Interim_Standing_Orders_on_the_Scheduling_of_Cases_and_Associate_Judges.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20241126-Overview_of_Practice_in_Travis_County_Civil_and_Family_District_Courts_for_Bench_Book_FINAL.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.traviscountytx.gov/courts/criminal/attorneys/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/General_Order_of_Referral_and_Authorization_for_Travis_County_Criminal_Law_Magistrate_to_Act_on_Certain_Matters_-_Effective_January_6_2026.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/09-30-2025_General_Order_of_Referral_and_Authorization_for_Travis_County_Criminal_Law_Associate_Judges_to_Act_on_Certain_Matters.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/District_Standing_Order_Regarding_Texas_CCP_Art_17.027.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Standing_Order_re_Discovery_Prior_to_Bail_Determination.Final.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Standing_Order_on_Gun_Holsters_in_the_CJC.07-24.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Joint_Standing_Order_PTS_Elect_Dev.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/District_Courts_Standing_Order_on_Discovery_of_Criminal_History_Record_Information.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Dist_Standing_Order_Regardling_Release_of_Bond_Condition_Records.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Amended-Standing_Order_to_Release_Arrestees_After_DAs_Office_Rejects_Charges.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Standing_Order_Releasing_Report_Made_Pursuant_to_Art._16.22_Tex._CCP.District.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Joint-Standing-Order-Concerning-Certain-Magistrated-Complaints.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/District_Courts_Standing_Order_Relating_to_The_District_Attorneys_Disclosure_Files_-_Effective_January_8_2019.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/District_Courts_Standing_Order_Related_to_Art._38.50_of_the_Tex._CCP_-_Notification_of_the_Appropriate_Retention_and_Preservation_Period_for_Toxicological_Evidence_-_Effective_April_5_2019.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/District_Courts_Standing_Order_on_Warrants_of_Arrest_and_Bonds_on_Motions_to_Revoke_or_Adjudicate_Community_Supervision_-_Effective_June_27_2017.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.traviscountytx.gov/courts/criminal/attorneys/policies",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/Travis_County_District_Courts_Local_Rules.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/Digital_Orders_Memo.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.traviscountytx.gov/courts/criminal/attorneys/guidelines",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/guidelines-299-dc.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/guidelines-390-dc.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/guidelines-403-dc.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/guidelines-427-dc.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/guidelines-460-dc.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jan-soifer",
+      "url": "https://www.traviscountytx.gov/courts/civil/district/345",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/20230614-345ths_Procedures_for_Remote_Hearings_as_of_June_2023.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20230614-345ths_Expectations_and_Preferences_as_of_June_2023.pdf",
+          "https://www.traviscountytx.gov/images/courts/Docs/20240228-345ths_Guidance_on_Electronic_Exhibits_as_of_February_2024.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dayna-blazey",
+      "url": "https://www.traviscountytx.gov/courts/criminal/district/167",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/167th-Order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maria-cantu-hexsel",
+      "url": "https://www.traviscountytx.gov/courts/civil/district/53",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/20260324-INSTRUCTIONS_AND_GUIDANCE_FOR_UPLOADING_EXHIBITS_IN_BOX_002-53rd.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-laurie-eiserloh",
+      "url": "https://www.traviscountytx.gov/courts/civil/district/455th-civil-district-court",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/20250924-Courtroom_Etiquette_Guidelines2.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maya-guerra-gamble",
+      "url": "https://www.traviscountytx.gov/courts/civil/district/459",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.traviscountytx.gov/images/courts/Docs/20250630-Second_Amended_459th_Civil_District_Court.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/fair_defense.pdf",
+      "reason": "Fair Defense Act plan, administrative plan"
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/Language_Access_Plan.pdf",
+      "reason": "Language access plan, not a practice order"
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/CCL_Standing_Order_Regarding_Texas_CCP_Art._17.027.pdf",
+      "reason": "County Courts at Law order, outside this district-court survey"
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/Standing_Order_Appointing_Attorneys_for_Magistration.pdf",
+      "reason": "Attorney appointment order, administrative"
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/CCL_Standing_Order_on_Release_of_Bond_Condition_Records.pdf",
+      "reason": "County Courts at Law order, outside this district-court survey"
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/6-29-2026-Civil-Standing-Orders-Family-Cases.pdf",
+      "reason": "June filing superseded by the October 23, 2026 order on the same topic; the replacement is fetched."
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/20230508-Local_Rules_of_Civil_Procedure_and_Rules_of_Decorum_5-2-2023.pdf",
+      "reason": "Older local rules are superseded by the 2026 rules."
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/the-167th_Standing_Exhibit_Order.pdf",
+      "reason": "Alternate page link returned HTTP 404; the working 167th-Order.pdf link is fetched."
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/20260225-2027_jnjschedule_approved.pdf",
+      "reason": "Docket schedule, administrative calendar."
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/20250304-2026_jnjschedule_approved.pdf",
+      "reason": "Docket schedule, administrative calendar."
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/courts/Docs/cps_docket_response_weather.pdf",
+      "reason": "Weather closure information, administrative notice."
+    },
+    {
+      "url": "https://www.traviscountytx.gov/images/06032024_126th_Juvvenile_Court_Info.pdf",
+      "reason": "General information document, not a standing order or practice standard."
+    }
+  ],
+  "quirks": "Travis County hosts the state district courts rather than a federal court site. Judge pages identify active presiding district judges and repeat links to courtwide rules; criminal order indexes mix district, county-court and administrative documents. Orders are manually enumerated to keep the refresh scope on district-court practice. Civil judge pages publish courtwide civil orders; 345th remote-hearing procedures and criminal individual-court guidelines/exhibit order are judge-specific."
+}
