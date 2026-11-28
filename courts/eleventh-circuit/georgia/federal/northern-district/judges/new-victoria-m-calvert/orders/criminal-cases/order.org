@@ -17,13 +17,469 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets Judge Calvert’s procedures in criminal cases, including scheduling after a case is ready for trial, continuances, sealing, pleas, sentencing, and trial. It gives filing deadlines for motions in limine, Rule 404(b) notices, voir dire questions, and jury instructions. It also addresses courtroom equipment and trial exhibits.
 
 * Rules
+
+** Contact chambers if running late
+:PROPERTIES:
+:RULE_ID: late-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: § I.a, p. 3
+:END:
+#+begin_quote
+As a professional courtesy, counsel should contact Ms. Shanks or call Chambers if running late for a Court hearing.
+#+end_quote
+If delayed, counsel should notify the courtroom deputy or chambers.
+
+** Local counsel must remain in the case
+:PROPERTIES:
+:RULE_ID: local-counsel-continuity
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.b.i, pp. 3–4
+:END:
+#+begin_quote
+Local counsel will not be allowed to withdraw unless another local counsel has entered an appearance.
+#+end_quote
+Substitute local counsel before current local counsel withdraws.
+
+** All counsel must register for CM/ECF
+:PROPERTIES:
+:RULE_ID: ecf-registration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.b.ii, p. 4
+:END:
+#+begin_quote
+All counsel — including counsel admitted pro hac vice — must register and participate in the Court’s electronic filing system, CM/ECF.
+#+end_quote
+Every attorney must register for and use CM/ECF.
+
+** File leave requests electronically
+:PROPERTIES:
+:RULE_ID: leave-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.b.iii, p. 4
+:END:
+#+begin_quote
+All requests for, or notices of leaves of absence, must be electronically filed. Counsel should not mail or hand-deliver paper copies to chambers.
+#+end_quote
+File leave requests and notices electronically, not as paper copies to chambers.
+
+** Comply with local rule before withdrawal
+:PROPERTIES:
+:RULE_ID: withdrawal-compliance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.b.iv, pp. 4–5
+:END:
+#+begin_quote
+Counsel who do not comply with Civil Local Rule 83.1 will not be allowed to withdraw from the case until compliance is achieved.
+#+end_quote
+Counsel cannot withdraw until complying with the local rule.
+
+** File trial continuance motion at least one week early
+:PROPERTIES:
+:RULE_ID: trial-continuance-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § II.b, p. 5
+:END:
+#+begin_quote
+If a trial has been scheduled, the party requesting a continuance should file a motion at least one week prior to trial (absent unforeseen circumstances).
+#+end_quote
+File a trial continuance motion at least one week before trial unless unforeseen circumstances prevent it.
+
+** Continuance motion must state position and duration
+:PROPERTIES:
+:RULE_ID: continuance-motion-content
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.b, p. 5
+:END:
+#+begin_quote
+That motion should indicate whether the motion is joint, unopposed or with consent, or opposed. The motion should also state the length of the requested continuance.
+#+end_quote
+State whether the motion is joint, consented to, or opposed, and give the requested duration.
+
+** Plea and sentencing continuance requests are due one week early
+:PROPERTIES:
+:RULE_ID: plea-sentencing-continuance
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: § II.b, p. 6
+:END:
+#+begin_quote
+Absent unforeseen circumstances, requests for a continuance of a plea or sentencing hearing should be made at least one week in advance.
+#+end_quote
+Request a continuance of a plea or sentencing hearing at least one week beforehand unless unforeseen circumstances prevent it.
+
+** File redacted copy with motion to seal
+:PROPERTIES:
+:RULE_ID: criminal-seal-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.c, p. 6
+:END:
+#+begin_quote
+If only a portion of the document discusses sensitive information, the party must also file a redacted version of the document as a separate filing contemporaneously with the motion to seal.
+#+end_quote
+When seeking to seal only part of a document, file its redacted version at the same time as the motion.
+
+** Email plea agreements three business days before plea hearing
+:PROPERTIES:
+:RULE_ID: plea-agreement-email
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § II.d, p. 6
+:END:
+#+begin_quote
+Plea agreements must be emailed to Ms. Shanks at least three business days prior to the change of plea hearing.
+#+end_quote
+Email the plea agreement to the courtroom deputy at least three business days before the hearing.
+
+** Alert chambers to mandatory bond revocation issue
+:PROPERTIES:
+:RULE_ID: bond-revocation-alert
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.d, p. 7
+:END:
+#+begin_quote
+If a defendant is pleading guilty to an offense that typically requires mandatory bond revocation at the time of the plea, counsel for the Government should alert defense counsel to this issue prior to the plea hearing.
+#+end_quote
+Government counsel should notify defense counsel before the plea hearing when bond revocation is typically mandatory.
+
+** Notify chambers of bond revocation dispute one day before plea hearing
+:PROPERTIES:
+:RULE_ID: bond-revocation-dispute
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § II.d, p. 7
+:END:
+#+begin_quote
+If there is a dispute about this, the parties are directed to alert Ms. Shanks at least one day before the plea hearing and should be prepared to address this issue at the change of plea hearing.
+#+end_quote
+Alert the courtroom deputy at least one day before the hearing and be prepared to discuss the dispute.
+
+** Send PSR objections to probation officer before sentencing
+:PROPERTIES:
+:RULE_ID: psr-objections
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.e, p. 7
+:END:
+#+begin_quote
+all objections to the Presentence Investigation Report (PSR) must be sent to the probation officer in advance of sentencing.
+#+end_quote
+Send PSR objections to the probation officer before sentencing.
+
+** File sentencing memoranda and responses before hearing
+:PROPERTIES:
+:RULE_ID: sentencing-memoranda-deadlines
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: § II.e, p. 7
+:END:
+#+begin_quote
+Sentencing memoranda should be filed at least three business days prior to the sentencing hearing. Any responses should be filed at least one business day prior to the sentencing hearing.
+#+end_quote
+File sentencing memoranda three business days before the hearing and responses one business day before it.
+
+** Raise objections to supervision conditions at sentencing
+:PROPERTIES:
+:RULE_ID: supervision-conditions-objections
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.e, p. 8
+:END:
+#+begin_quote
+Any objections to the standard or special conditions should be raised at the sentencing hearing.
+#+end_quote
+Raise objections to standard or special supervision conditions at the sentencing hearing.
+
+** Request voluntary surrender extension a week in advance
+:PROPERTIES:
+:RULE_ID: surrender-extension
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § II.f, p. 8
+:END:
+#+begin_quote
+Any motions seeking an extension of the voluntary surrender date should be made at least one week prior to the voluntary surrender date and note the Government’s position on the motion. A proposed order should also be included.
+#+end_quote
+File a motion at least one week before the surrender date, state the Government’s position, and include a proposed order.
+
+** File equipment proposed order three business days before hearing
+:PROPERTIES:
+:RULE_ID: courtroom-equipment-order
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § II.g, pp. 8–9
+:END:
+#+begin_quote
+This should be done not less than three business days prior to the hearing or trial, to allow for proper notification to the U.S. Marshals Service.
+#+end_quote
+A party without a blue attorney ID card must file an order identifying the equipment, date, and courtroom at least three business days before the proceeding.
+
+** Defendant must appear at pretrial conference absent timely waiver
+:PROPERTIES:
+:RULE_ID: defendant-pretrial-appearance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 3
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § III.a, p. 9
+:END:
+#+begin_quote
+The defendant is required to appear at the pretrial conference unless a written and signed waiver is filed on the docket three days prior to the pretrial conference.
+#+end_quote
+The defendant must attend unless a signed written waiver is docketed three days in advance; the court may still require attendance.
+
+** File limine motions and oppositions by pretrial deadlines
+:PROPERTIES:
+:RULE_ID: criminal-limine-deadlines
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § III.a, pp. 9–10
+:END:
+#+begin_quote
+Unless otherwise directed, motions in limine shall be filed at least 14 days before the pretrial conference. Briefs in opposition to motions in limine should be filed at least one week before the pretrial conference.
+#+end_quote
+File motions 14 days and oppositions one week before the pretrial conference.
+
+** Limit consolidated limine pleadings to 25 pages
+:PROPERTIES:
+:RULE_ID: criminal-limine-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § III.a, p. 10
+:END:
+#+begin_quote
+The motions in limine and responses shall take the form of a consolidated pleading no longer than 25 pages in length.
+#+end_quote
+File limine motions and responses together in a consolidated pleading capped at 25 pages.
+
+** Government must give notice of Rule 404(b) evidence
+:PROPERTIES:
+:RULE_ID: 404b-notice-content
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § III.a, p. 10
+:END:
+#+begin_quote
+the Government must provide written notice of any evidence of other crimes, wrongs, or acts that it intends to offer at trial and to articulate the permitted purpose for which it it intends to offer the evidence and the reasoning that supports the purpose.
+#+end_quote
+Government notice must identify the evidence and state the permitted purpose and supporting reasoning.
+
+** Serve Rule 404(b) notice by location-based deadline
+:PROPERTIES:
+:RULE_ID: 404b-notice-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: conduct alleged within the Northern District of Georgia (21 days if outside)
+:LOCATOR: § III.a, p. 10
+:END:
+#+begin_quote
+if the Rule 404(b) evidence pertains to acts or conduct that allegedly occured within the Northern District of Georgia, notice shall be provided no later than 14 days before trial. If the alleged acts occurred outside the Northern District of Georgia, notice shall be provided no later than 21 days before trial.
+#+end_quote
+Give notice at least 14 days before trial for alleged in-district conduct or 21 days for out-of-district conduct.
+
+** File proposed voir dire questions seven days before pretrial conference
+:PROPERTIES:
+:RULE_ID: voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § III.b, p. 10
+:END:
+#+begin_quote
+The parties must file their proposed voir dire questions at least seven (7) days before the pretrial conference for approval by the Court.
+#+end_quote
+File proposed voir dire questions at least seven days before the pretrial conference.
+
+** Request additional alternate jurors before selection
+:PROPERTIES:
+:RULE_ID: additional-alternates
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § III.b, p. 11
+:END:
+#+begin_quote
+If the parties believe additional alternate jurors should be selected, they must make a request before jury selection begins.
+#+end_quote
+Request any additional alternates before jury selection starts.
+
+** Number trial exhibits sequentially
+:PROPERTIES:
+:RULE_ID: trial-exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § III.c, p. 12
+:END:
+#+begin_quote
+Exhibits should be numbered sequentially (e.g., P-1, P-2, etc.); do not use, e.g., P-1a, P-1b, etc. for a group of exhibits.
+#+end_quote
+Number each exhibit sequentially and do not use sub-numbered groups.
+
+** Provide witness lists before witnesses are called
+:PROPERTIES:
+:RULE_ID: witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:LOCATOR: § III.c, p. 12
+:END:
+#+begin_quote
+The parties should also provide witness lists to the Court, Ms. Shanks, and the court reporter prior to their witnesses being called.
+#+end_quote
+Deliver witness lists to the court, courtroom deputy, and court reporter before calling witnesses.
+
+** File and email proposed jury instructions by Friday before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § III.d, p. 12
+:END:
+#+begin_quote
+Proposed jury instructions must be filed and emailed to Ms. Shanks in Microsoft Word no later than the Friday before trial begins.
+#+end_quote
+File and email the instructions as a Word document by the Friday before trial.
+
+** Identify pattern instructions and cite authority for others
+:PROPERTIES:
+:RULE_ID: jury-instructions-citation
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § III.d, p. 12
+:END:
+#+begin_quote
+Each instruction must be on a separate page and note if it is a pattern instruction. If it is not a pattern instruction, the party should include a citation to legal authority that supports the instruction.
+#+end_quote
+Put each instruction on its own page and identify pattern instructions; cite authority for nonpattern instructions.
+
+** Review court draft before charge conference
+:PROPERTIES:
+:RULE_ID: review-court-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § III.d, p. 13
+:END:
+#+begin_quote
+Counsel are expected to have reviewed the Court’s draft before the charge conference.
+#+end_quote
+Counsel must review the court’s draft instructions before the charge conference.
 
 * Verification
