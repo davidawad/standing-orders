@@ -1,0 +1,749 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "scd",
+  "robots": {
+    "url": "https://www.scd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 5
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.scd.uscourts.gov/Judges/distjudge.asp",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.scd.uscourts.gov/Judges/magjudge.asp",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/Mediation_Alternative_Dispute_Resolution/Harwell_Standing_Order_Conduct_Mediation\\.pdf|/Other_Judge_Specific_Forms/Harwell_ERISA_Specialized_Case_Management_And_Scheduling_Order\\.pdf|/Special_Instructions/Harwell_Standing_Order_Requests_for_Continuances_Criminal_Pretrial_Conferences\\.pdf|/Special_Instructions/Herlong_Standing%20Order_Presentence_Reports\\.pdf|/Special_Instructions/Herlong_Standing_Order_Binding_Exhibits\\.pdf|/Special_Instructions/Herlong_Standing_Order_Govt_Foreclosures\\.pdf|/Special_Instructions/Herlong_Standing_Order_in_all_Civil_Matters_Regarding_Requests_for_Default_and_Default_Judgment\\.pdf|/Special_Instructions/Herlong_Standing_Order_in_Criminal_Cases\\.pdf|/Special_Instructions/Herlong_Standing_Order_Settlement\\.pdf|/Mediation_Alternative_Dispute_Resolution/Wooten_Standing_Order_Conduct_Mediation\\.pdf|/Scheduling_Orders/Wooten_Amended_Scheduling_Order\\.docx)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.scd.uscourts.gov/StandingOrders/index.asp",
+      "read": {
+        "kind": "links",
+        "match": "^/StandingOrders/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14464-cheryl-allen-lydon",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=lydon&m18zk=Judge%20Lydon%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2431-david-c-norton",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=norton&m18zk=Judge%20Norton%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1175-richard-mark-gergel",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=gergel&m18zk=Judge%20Gergel%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1926-mary-geiger-lewis",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=lewis&m18zk=Judge%20Lewis%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1431-bruce-howe-hendricks",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=hendricks&m18zk=Judge%20Hendricks%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8563-donald-cecil-coggins-jr",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=coggins&m18zk=Judge%20Coggins%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-dawson",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=dawson&m18zk=Judge%20Dawson%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9530-jacquelyn-d-austin",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=austin&m18zk=Judge%20Austin%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sheria-clarke",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=clarke&m18zk=Judge%20Clarke%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "105-joseph-fletcher-anderson-jr",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=joe%20anderson&m18zk=Judge%20Joe%20Anderson%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "775-cameron-mcgowan-currie",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=currie&m18zk=Judge%20Currie%20:%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "505-timothy-martin-cain",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=cain&m18zk=Judge%20Cain%20:%20%20Form%20Orders%20And%20Operational%20Orders",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14516-thomas-edward-rogers-iii",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=rogers&m18zk=Magistrate%20Judge%20Rogers%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9533-paige-j-gossett",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=gossett&m18zk=Magistrate%20Judge%20Gossett%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9536-kevin-mcdonald",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=mcdonald&m18zk=Magistrate%20Judge%20McDonald%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9538-kaymani-d-west",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=west&m18zk=Magistrate%20Judge%20West%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9531-mary-gordon-baker",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=baker&m18zk=Magistrate%20Judge%20Baker%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14478-molly-h-cherry",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=cherry&m18zk=Magistrate%20Judge%20Cherry%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-brown",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=brown&m18zk=Magistrate%20Judge%20Brown%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-everett-e-mcmillian",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=mcmillian&m18zk=Magistrate%20Judge%20McMillian%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9532-robert-l-buchanan-jr",
+      "url": "https://www.scd.uscourts.gov/Forms/index.asp?c1ygho=53gHeoKnBkj&mname=buchanan&m18zk=Magistrate%20Judge%20Buchanan%20:%20%20Form%20Orders%20And%20Instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/Forms/.*\\.(pdf|docx)$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The public site uses classic ASP. District and magistrate roster lists are separate. The linked per-judge Forms pages filter court forms to the selected judge; most individual order/template links are below /Forms/. Court crawl policy specifies Request-rate: 1/5 and Visit-time 0100-1245 GMT. Judge page says “Sherri A. Lydon” while CourtListener seed lists Cheryl Allen Lydon; retained the seeded identity because the page does not independently establish a name/identity change. Austin appears as a U.S. District Judge on the district page despite a magistrate-only CourtListener seed position. Per-judge forms pages link the current PDF/DOCX materials directly, so their recipes match those file links mechanically. The courtwide StandingOrders index also contains historical, administrative and case-specific archive items; skipped links are itemized under ignored, and current practice links are tracked by the PDF matcher.",
+  "ignored": [
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Court_Reporters/Court_Reporter_Management_Plan.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Criminal_CJA_Procedure/Amended_Plan_For_Implementing_The_Criminal_Justice_Act_Of_1964.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Criminal_CJA_Procedure/CJA_Plan_2025.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Criminal_CJA_Procedure/Order_Appointing_The_Federal_Public_Defender_To_Represent_Crack_Amendment_Defendants_With_Consent.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Criminal_CJA_Procedure/Order_Appointing_The_Federal_Public_Defender_To_Represent_Crack_Amendment_Defendants_With_Consent_Re_Amendment_750_2010.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_A.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_B.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_C.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_D.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_E.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_F.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revised_Collateral_Forfeiture_Schedule_G.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/CVB/Revision_Of_Collateral_Forfeiture_Schedules.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Electronic_Case_Filing/3.22-MC-711__Order_Regarding_PACER_Fee_Exemption_for_Dong.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Electronic_Case_Filing/3.22-MC-727__Order_Regarding_PACER_Fee_Exemption_for_Passas.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Electronic_Case_Filing/3.23-MC-44__Order_Regarding_PACER_Fee_Exemption_for_Boldt.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Electronic_Case_Filing/3.23-MC-45__Order_Regarding_PACER_Fee_Exemption_for_Mani.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Electronic_Case_Filing/3.23-MC-940_PACER_Exemption_Order_for_Jett Petus.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Employment_Dispute_Resolution_and_EEO/Employment_Dispute_Resolution_and_EEO_Plan.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Federal_Public_Defender_Appointment_2022/Appointment of WIlliam Fletcher Nettles IV as Federal Public Defender for the District of South Carolina.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Federal_Public_Defender_Appointment_Amendment_782/3.14-mc-292_Federal_Public_Defender_Appointment_ Amendment_782.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Federal_Public_Defender_Interim_Appointment_2022/Appointment_of_William_Fletcher_Nettles_IV_as_Interim_Federal_Public_Defender_for_the_District_of_SC.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Advance_Payment_Of_Fees_To_The_United_States_Court,_District_Of_South_Carolina.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Order_Regarding_Deposit_and_Investment_of_Registry_Funds.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Alexander.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Amireh.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Arredondo.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Arthur_Smith.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Bacigalupo.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Bavli.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Benson.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Berger.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Bin.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Boldt.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Byers.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Cardenas.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Chan.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Cheng.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Dougal.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-DPIC.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-E._Garrett_West.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Fitzpatrick.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Fordon.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Garrett_West.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Gonzalez.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-He.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Herrmann.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Homer.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Huang.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Huhn.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Jaro.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-JBerger.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Joanna_C._Schwartz.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Lee.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Loadenthal(2).pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Loadenthal.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Lord-Krause.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Love.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Matthew_Baker.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Minah_Lee.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Munir.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Plante.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Powell.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Professor_Conrad_Miller.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Reitinger.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Richards.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Ringler.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Rosen.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Sancho.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Sanders.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Shanks.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Stewart.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Stith.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Stitt.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Tang.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-West.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption-Xia.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption-Zentefis.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption_Gertsberg.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/Pacer_Fee_Exemption_Savage-2025.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption_Savage.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fees/PACER_Fee_Exemption_Zentefis.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Fifth Amended Order Regarding Court Operations in Response to COVID-19/Fifth_Amended_Standing_Order_Regarding_Court_Operations_in_Response_to_COVID-19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Holiday_Schedule/3-24-mc-00778_Holiday_Order_2024.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Holiday_Schedule/3-25-mc-00762_Holiday_Order_2025.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Holiday_Schedule/3-26-mc-1192_Holiday_Order_2026.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Jury/Expenditures_for_Juror_Meals_Amended.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Jury/Grand_Jury_Fees.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Jury/Jury_Selection_Plan.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Jury/Petit_Jury_Fees.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Court Operations in Response to COVID-19/3.23_MC-252_Order_Terminating_All_COVID-19_Orders.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding District Clerks Office Operations in Response to COVID-19/Amended_Order_Regarding_District_Clerks_Office_Operations_in_Response_to_COVID-19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Interim CJA Voucher Process due to COVID-19 Response/Order_Regarding_Interim_CJA_Voucher_Process_due_to_COVID-19_Response.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Interim CJA Voucher Process due to COVID-19 Response/Revocation_of_Order_Regarding_Interim_CJA_Voucher_Process_due_to_COVID-19_Response.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding the Use of Face Coverings and Masks due to COVID-19/Amended_Order_Regarding_the_Use_of_Face_Coverings_and_Masks_due_to_COVID-19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding the Use of Face Coverings and Masks due to COVID-19/Order_Regarding_the_Use_of_Face_Coverings_and_Masks_due_to_COVID-19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding the Use of Face Coverings and Masks due to COVID-19/Second_Amended_Order_Regarding_the_Use_of_Face_Coverings_and_Masks_due_to_COVID-19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding the Use of Face Coverings and Masks due to COVID-19/Third_Amended_Order_Regarding_the_Use_of_Face_Coverings_and_Masks_due_to_COVID-19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Amended_Order_Regarding_Video_Teleconferencing_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Fifth_Amended_Standing_Order_Regarding_Video_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Fourth_Amended_Standing_Order_Regarding_Video_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Second_Amended_Standing_Order_Regarding_Video_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Sixth_Amended_Standing_Order_on_Video_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Standing_Order_Regarding_Video_Teleconferencing_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order Regarding Video Teleconferencing and Telephone Conferencing/Third_Amended_Standing_Order_Regarding_Video_and_Telephone_Conferencing.pdf",
+      "reason": "Superseded version; the court index also links the seventh amended video and telephone conferencing order, which was collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order_Appointing_US_Attorney/Order_Appointing_Bryan_P._Stirling_as_the_United_States_Attorney_for_the_District_of_South_Carolina.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order_Appointing_US_Attorney/Order_Appointing_Corey_F._Ellis_as_the_United_States_Attorney_for_the_District_of_South_Carolina.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order_Regarding_Sealing_Documents_in_Criminal_Matters/3-24-mc-319-RBH - Recision of 2014 Standing Order Regarding Sealing Documents Filed in Criminal Matters.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Order_Regarding_Sealing_Documents_in_Criminal_Matters/3.14-mc-333_Order_Regarding_Sealing_Documents_In_Criminal_Matters.pdf",
+      "reason": "Rescinded historical criminal-sealing order; the 2024 replacement and rescission orders were collected."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Restrictions On Visitors to Courthouses due to Coronavirus/20mc101 Standing Order in re COVID19.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Restrictions On Visitors to Courthouses due to Coronavirus/Amended_Order_Regarding_Restrictions_on_Visitors_to_Courthouses_due_to_Coronavirus.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Restrictions On Visitors to Courthouses due to Coronavirus/Fourth_Amended_Standing_Order_Regarding_Restrictions_on_Visitors_to_Courthouses_due_to_Coronavirus_(COVID-19).pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Restrictions On Visitors to Courthouses due to Coronavirus/Second_Amended_Order_Regarding_Restrictions_on_Visitors_to_Courthouses_due_to_Coronavirus.pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Restrictions On Visitors to Courthouses due to Coronavirus/Third Amended Standing Order Regarding Restrictions on Visitors to Courthouses due to Coronavirus (COVID-19).pdf",
+      "reason": "Historical or terminated emergency/closure order; no current practice requirements."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Sealed Sentencing Documents/Houck_Operation_Order_RE_Sealing_Sentencing_Documents.pdf",
+      "reason": "Judge-specific operational order not linked from the current rostered judge pages; not a generally applicable court order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-23-MC-864_Designation_Order_Judge_Coggins.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-23-MC-865_Designation_Order_Judge_Coggins.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-23-MC-866_Designation_Order_Judge_Bell.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-24-mc-395_Order_Declining_to_Adopt_the_Discovery_Protocols_for_Charleston_Division_Employment_Cases_(Pilot Program).pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-24-mc-740_Designation_for_Judge_Lewis_4th_Circuit_Court_of_Appeals.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-24-mc-824_Order_Recalling_Judge_Buchanan.pdf",
+      "reason": "Judge designation or service-status order, not standing practice guidance."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-25-mc-694_Procedures_for_the_Filing_of_Sealed_Documents.pdf",
+      "reason": "Historical, case-specific, or administrative item on the archive index; not a current generally applicable practice order."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3-25-mc-815_Designation_Honorable_Cameron_McGowan_Currie.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3.23-MC-765_Order_Recalling_Judge Buchanan.pdf",
+      "reason": "Judge designation or service-status order, not standing practice guidance."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3.23-MC-844_Designation_Judge_Coggins_to_hold_a_district_court_in_the_Western_District_of_North_Carolina.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3.23-MC-874_Designation_for_the_Honorable_Donald_C._Coggins_in _Meyers_v._Honeycutt_5.23.cv.00184.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3.23-MC-885_Designation_Order_for_Judge_Coggins.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Uncategorized/3.24-mc-43_Designation_for_Judge_Dawson_4th_Circuit_Court_of_Appeals_March_19_2024.pdf",
+      "reason": "Administrative, case-specific, or plan material outside the court-wide practice orders collected for this unit."
+    }
+  ]
+}
