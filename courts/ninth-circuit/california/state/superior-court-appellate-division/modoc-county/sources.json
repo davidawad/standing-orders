@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-modoc",
+  "robots": {
+    "url": "https://www.modoc.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.modoc.courts.ca.gov/general-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.modoc.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.modoc.courts.ca.gov/system/files/local-rules/modocrules-07-01-2024.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Appendix A contains Appellate Division local rules. It states that the presiding judge rotates among Modoc, Sierra, Lassen and Plumas every two years; the listed local rules page does not identify the current panel or judge-specific appellate orders."
+}
