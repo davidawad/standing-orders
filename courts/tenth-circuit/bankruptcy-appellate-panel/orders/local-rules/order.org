@@ -17,13 +17,312 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The BAP local rules supplement Part VIII of the Federal Rules of Bankruptcy Procedure and govern filings, disclosures, motions, briefs, appendices, oral argument, and other appellate procedures. Attorneys generally must use ECF; pro se parties may file electronically and may consent to email service. The rules prescribe required appeal statements and disclosures, filing formats and brief limits, and procedures for motions and sealed records. The local rules took effect January 1, 2026.
 
 * Rules
+** Attorneys must file electronically; pro se litigants may choose ECF
+:PROPERTIES:
+:RULE_ID: electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: L.R. 8001-1(a)–(b), p. 2
+:END:
+#+begin_quote
+Attorneys filing documents with this Court must file all documents electronically using the Electronic Case Filing (“ECF”) system.
+#+end_quote
+Attorneys must use ECF for all filings. Pro se litigants may, but need not, use ECF.
+
+** Pro se ECF registration consents to electronic service
+:PROPERTIES:
+:RULE_ID: pro-se-ecf-service-consent
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se litigant registers to file using ECF
+:LOCATOR: L.R. 8001-1(b), p. 2
+:END:
+#+begin_quote
+Registering to file using the ECF system is deemed consent to electronic service.
+#+end_quote
+A pro se litigant who registers for ECF is treated as consenting to electronic service.
+
+** Pro se parties may consent to email service by providing an email address or filing a motion
+:PROPERTIES:
+:RULE_ID: pro-se-email-service
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8001-1(c), p. 2
+:END:
+#+begin_quote
+A pro se litigant who provides an email address in a notice of appeal or Statement of Pro Se Status filed with the Court is deemed to have consented to service via email to that email address provided for the duration of the appeal.
+#+end_quote
+The stated email address becomes the service address for the appeal. A pro se litigant may also request email service by motion.
+
+** Attorney may seek an ECF exemption by motion for good cause
+:PROPERTIES:
+:RULE_ID: attorney-ecf-exemption
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: motion showing good cause
+:LOCATOR: L.R. 8001-2(a), p. 3
+:END:
+#+begin_quote
+An attorney may seek an exemption from mandatory electronic filing by filing a motion showing good cause.
+#+end_quote
+An attorney seeking exemption must file a good-cause motion; all pro se litigants are exempt filers.
+
+** Exempt filers must sign filings and proofs of service
+:PROPERTIES:
+:RULE_ID: exempt-filer-signatures
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8001-2(e), p. 3
+:END:
+#+begin_quote
+Exempt filers must sign all filings and proofs of service.
+#+end_quote
+Every filing and proof of service submitted by an exempt filer must be signed.
+
+** Appeal statement must include party contact and admission or pro se information
+:PROPERTIES:
+:RULE_ID: admission-pro-se-statement
+:TOPIC: other
+:PROPOSED_TOPIC: appeal-statements
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: L.R. 8003-2(a), p. 12
+:END:
+#+begin_quote
+The Statement of Admission to Practice or Pro Se Status must contain the following information: the party’s name; mailing address; telephone number; ECF email address (or, for exempt filers who wish to be served by email, a consent to service by email including the email address to which service should be directed); and confirmation the attorney appearing on behalf of the party is admitted to practice before this Court in compliance with 10th Cir. BAP L.R. 8026-1 or that the party is appearing without counsel.
+#+end_quote
+The statement identifies the party, contact information, and counsel's admission or the party's pro se status.
+
+** Appeared attorneys may withdraw only with leave
+:PROPERTIES:
+:RULE_ID: attorney-withdrawal
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-appearance
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: L.R. 8003-2(a)(2), p. 12
+:END:
+#+begin_quote
+Attorneys who have appeared in this Court may not withdraw without leave of court.
+#+end_quote
+An attorney who has appeared must obtain leave before withdrawing.
+
+** Parties must file a Statement of Interested Parties
+:PROPERTIES:
+:RULE_ID: interested-party-statement
+:TOPIC: other
+:PROPOSED_TOPIC: appeal-disclosures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: parties other than governmental units
+:LOCATOR: L.R. 8003-2(b), p. 13
+:END:
+#+begin_quote
+All parties, other than governmental units, must file a Statement of Interested Parties disclosing by name any interested party who is not listed in the notice of appeal. If there are none, a statement to that effect must be filed.
+#+end_quote
+Non-governmental parties must identify unlisted interested parties or state that none exist.
+
+** Artificial entity must disclose parent and significant public owners
+:PROPERTIES:
+:RULE_ID: entity-ownership-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: appeal-disclosures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: artificial entity is a party
+:LOCATOR: L.R. 8003-2(b)(2), p. 13
+:END:
+#+begin_quote
+When an artificial entity is a party to an appeal, the party must identify any parent entity and any publicly held entity that owns 10% or more of its equity interests or state that there is no such entity.
+#+end_quote
+The disclosure must identify any parent and any public owner at or above the 10% threshold, or state none exists.
+
+** Party must promptly amend interested-party statement when new information is learned
+:PROPERTIES:
+:RULE_ID: amend-interested-party-statement
+:TOPIC: other
+:PROPOSED_TOPIC: appeal-disclosures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8003-2(b)(4), p. 13
+:END:
+#+begin_quote
+A party who learns that an otherwise undisclosed party is an interested party must promptly file an amended Statement of Interested Parties.
+#+end_quote
+Newly discovered interested parties require a prompt amended statement.
+
+** Appeal fees must be paid to the bankruptcy court
+:PROPERTIES:
+:RULE_ID: appeal-fee-recipient
+:TOPIC: other
+:PROPOSED_TOPIC: appeal-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: L.R. 8003-3(a), p. 14
+:END:
+#+begin_quote
+Fees prescribed by the Miscellaneous Fee Schedule issued per 28 U.S.C. § 1930 must be paid to the bankruptcy court.
+#+end_quote
+The required appeal fee is paid to the bankruptcy court.
+
+** Appellant must file election in notice of appeal; other electing party files with BAP
+:PROPERTIES:
+:RULE_ID: election-filing-location
+:TOPIC: other
+:PROPOSED_TOPIC: appeal-election
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: L.R. 8005-1(a)–(b), p. 19
+:END:
+#+begin_quote
+An appellant’s statement of election to have an appeal heard by the district court must be included in the notice of appeal that is filed with the bankruptcy court.
+#+end_quote
+An appellant includes its election in the notice of appeal; another party elects by filing with the BAP.
+
+** Filer-created documents submitted electronically must be text-searchable PDFs
+:PROPERTIES:
+:RULE_ID: searchable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8011-2(a), p. 40
+:END:
+#+begin_quote
+Filings of documents created by the filer, filed by ECF or email, must be in text-searchable PDFs.
+#+end_quote
+Electronically submitted filer-created documents must be text-searchable PDFs.
+
+** Hyperlinks do not replace citations and are not part of the appellate record
+:PROPERTIES:
+:RULE_ID: hyperlinks-not-record
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8011-2(b), p. 40
+:END:
+#+begin_quote
+Electronically filed documents may, but need not, contain hyperlinks to citations to the record on appeal or relevant legal authority, but hyperlinked documents or material do not replace citations to the appendix, record, or legal authority and are not considered part of the appellate record.
+#+end_quote
+Hyperlinks are optional and do not substitute for record or authority citations.
+
+** Briefs must satisfy prescribed contents and organization
+:PROPERTIES:
+:RULE_ID: brief-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: Fed. R. Bankr. P. 8014(a)–(c), pp. 51–52
+:END:
+#+begin_quote
+The appellant’s brief must contain the following under appropriate headings and in the order indicated:
+#+end_quote
+Appellant briefs must include the rule's listed sections in order; appellee and reply briefs follow the specified adapted requirements.
+
+** Principal briefs are limited to 30 pages and reply briefs to 15 pages unless type-volume limits are met
+:PROPERTIES:
+:RULE_ID: brief-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: Fed. R. Bankr. P. 8015(a)(7)(A), p. 55
+:END:
+#+begin_quote
+A principal brief must not exceed 30 pages, or a reply brief 15 pages, unless it complies with (B).
+#+end_quote
+Briefs may exceed the page limit only if they meet the alternative type-volume limits and certificate requirements.
+
+** Rehearing motions are due within 14 days and must identify overlooked or misapprehended points
+:PROPERTIES:
+:RULE_ID: rehearing-deadline-and-content
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-rehearing
+:VALUE: 14
+:UNIT: days
+:LOCATOR: Fed. R. Bankr. P. 8022(a)(1)–(2), p. 76
+:END:
+#+begin_quote
+any motion for rehearing by the district court or BAP must be filed within 14 days after a judgment on appeal is entered.
+#+end_quote
+The motion is due within 14 days after judgment and must state with particularity the points of law or fact allegedly overlooked or misapprehended.
+
+** Rehearing responses require a court request; oral argument is not permitted
+:PROPERTIES:
+:RULE_ID: rehearing-response-argument
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: respondent
+:APPLIES_TO: petition-for-rehearing
+:LOCATOR: Fed. R. Bankr. P. 8022(a)(3)–(4), p. 76
+:END:
+#+begin_quote
+Unless the district court or BAP requests, no response to a motion for rehearing is permitted.
+#+end_quote
+Responses are barred absent a request, and rehearing motions are not argued orally.
+
+** Unpublished opinions require an “unpublished” parenthetical
+:PROPERTIES:
+:RULE_ID: unpublished-citation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8026-5, p. 89
+:END:
+#+begin_quote
+Citation to any unpublished opinions must include an “unpublished” parenthetical.
+#+end_quote
+When citing an unpublished opinion, identify it as unpublished in a parenthetical.
+
+** No photography, recording, or broadcast of proceedings unless the Court orders otherwise
+:PROPERTIES:
+:RULE_ID: no-recording-proceedings
+:TOPIC: other
+:PROPOSED_TOPIC: courtroom-recording
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the Court orders otherwise
+:LOCATOR: L.R. 8026-4, p. 89
+:END:
+#+begin_quote
+Unless the Court orders otherwise, no person may use any electronic device to take photographs or make video or audio recordings of, or broadcast in any way, proceedings.
+#+end_quote
+Electronic photography, recording, and broadcasting of proceedings are prohibited absent a court order.
 
 * Verification
