@@ -17,13 +17,72 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets a civil scheduling conference and requires service of pleadings, a joint Rule 26(f) report, and early case planning. It sets a 120-day deadline for class certification motions and requires a detailed plan for extensions.
 
 * Rules
+** Serve complaint and file proof of service
+:PROPERTIES:
+:RULE_ID: complaint-service-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: A.1, p. 1
+:END:
+#+begin_quote
+If plaintiff has not already served the operative complaint on all defendants, plaintiff shall do so promptly and shall file proofs of service of the summons and complaint within three (3) days thereafter.
+#+end_quote
+Serve the operative complaint promptly and file proof of service within three days.
+
+** File joint Rule 26(f) report 14 days before conference
+:PROPERTIES:
+:RULE_ID: rule26-report-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: B, p. 2
+:END:
+#+begin_quote
+The Joint Rule 26(f) Report must be filed not later than fourteen (14) days before the scheduling conference.
+#+end_quote
+File one jointly signed report no later than 14 days before the conference.
+
+** File class certification motion within 120 days
+:PROPERTIES:
+:RULE_ID: class-certification-deadline
+:TOPIC: class-and-complex
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 120
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:CONDITION: unless the Court orders otherwise
+:CASE_TYPES: civil
+:LOCATOR: C.1(c), p. 3
+:END:
+#+begin_quote
+the motion must be filed not later than 120 days from the date originally set for the scheduling conference, unless the Court orders otherwise.
+#+end_quote
+File the class certification motion within 120 days of the originally scheduled conference unless the Court orders otherwise.
 
 * Verification
