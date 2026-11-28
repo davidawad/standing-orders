@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "prapp",
+  "robots": {
+    "url": "https://poderjudicial.pr/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://poderjudicial.pr/tribunal-apelaciones/jueces-del-tribunal-de-apelaciones/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://poderjudicial.pr/leyes-y-reglamentos-de-la-rama-judicial/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://poderjudicial.pr/Documentos/Leyes-Reglamentos/Leyes/apelaciones.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://poderjudicial.pr/documentos/leyes-reglamentos/Orden-Administrativa-TA.pdf",
+      "reason": "Administrative order on panel designation; excluded from practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judge directory embeds 36 distinct biographies on one page and does not link individual chambers procedures or orders. The tribunal overview links the administrative panel-designation order (ignored); the appellate regulation is listed on the judicial laws and regulations index. The regulation PDF is a consolidated text with amendments that have separate effective dates; leave EFFECTIVE unset."
+}
