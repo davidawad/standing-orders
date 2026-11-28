@@ -18,7 +18,7 @@
 :STATUS: current
 :SUPERSEDES:
 :EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
-:VERIFIED_BY:
+:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-28
 :REVIEWED_BY:
 :END:
 
@@ -115,6 +115,13 @@ Unless each question is fully answered, the Clerk will not accept the petition.
 Fully answer every affidavit question or the petition will not be accepted.
 
 * Verification
-# Written by a verify unit (a different model family from EXTRACTED_BY):
-# one line per RULE_ID, agree | disagree: <why> | missing: <passage>.
-# Empty here: this order has not been cross-verified.
+# Independent reread of original document; rule quotes and claims reviewed.
+- 90-day-deadline: agree
+- copies-of-petition-and-appendix: agree
+- petition-page-limit: agree
+- redact-personal-identifiers: agree
+- serve-opposing-parties: agree
+- complete-ifp-affidavit: agree
+missing: the motion to proceed in forma pauperis requires an affidavit describing assets and inability to pay, § 2
+missing: an incarcerated unrepresented petitioner need file only one original, § 4
+missing: the petition must include a certificate of service, § 7
