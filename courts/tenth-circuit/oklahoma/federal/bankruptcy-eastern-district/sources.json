@@ -1,0 +1,273 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "okeb",
+  "robots": {
+    "url": "https://www.okeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.okeb.uscourts.gov/judge-info",
+      "read": {
+        "kind": "links",
+        "match": "^/judges-info/judge-example$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-thomas",
+      "url": "https://www.okeb.uscourts.gov/judges-info/judge-example",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.okeb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^(/sites/okeb/files/.*\\.pdf(%20)?|/content/general-order[^?#]*)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.okeb.uscourts.gov/content/general-order-22-02",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/okeb/files/general-ordes/GO22-02\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okeb.uscourts.gov/local-procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/(content/administrative-procedures|documents-containing-personal-identifiers-motion-redact-restrict-seal)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okeb.uscourts.gov/content/administrative-procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/okeb/files/AdministrativeProceduresFinal_2022_0\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okeb.uscourts.gov/documents-containing-personal-identifiers-motion-redact-restrict-seal",
+      "read": {
+        "kind": "links",
+        "match": "^/forms/(restrictingdocument|restrictingclaim-0|restrictingvoluntarypetition-0)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okeb.uscourts.gov/forms/restrictingdocument",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/okeb/files/forms/RestrictingDocument\\.docx$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okeb.uscourts.gov/forms/restrictingclaim-0",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/okeb/files/forms/Restricting_Claim_0\\.docx$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okeb.uscourts.gov/forms/restrictingvoluntarypetition-0",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/okeb/files/forms/RestrictingVoluntaryPetition_0\\.docx$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO2.pdf",
+      "reason": "Referral of Title 11 cases; jurisdictional transfer, not a practice procedure."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO39.pdf",
+      "reason": "Courthouse tobacco restriction; not a case, filing, hearing, or chambers procedure."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO73.pdf",
+      "reason": "Interim-rule repeal/adoption superseded by later rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO74.pdf",
+      "reason": "Interim rule for a specific statute, superseded by later rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO09-01.pdf",
+      "reason": "Local-rule adoption order superseded by later local rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO09-02.pdf",
+      "reason": "Local-rule adoption order superseded by later local rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/2010-05.pdf",
+      "reason": "Local-rule amendment superseded by later local rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO12-09.pdf%20",
+      "reason": "Filing-fee installment order; fee matters are excluded from this survey."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-13-01",
+      "reason": "The linked page returns 404; its closed-case privacy-motions procedure is covered by current redaction guidance."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO13-11.pdf",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO14-05.pdf",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO14-06.pdf",
+      "reason": "Attorney fee schedule order; fee matters are excluded from this survey."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO14-07_0.pdf",
+      "reason": "Local-rule amendment superseded by later local rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO14-08.pdf",
+      "reason": "Federal-rule amendment order superseded by current federal rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO15_05.pdf",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO15-06.pdf",
+      "reason": "Local-rule amendment order superseded by later local rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO16-11.pdf",
+      "reason": "Court registry administration order, not a case procedure."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO16-12.pdf",
+      "reason": "Attorney fee schedule order; fee matters are excluded from this survey."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-17-13-0",
+      "reason": "Local-rule and local-form amendments superseded by later local rules and forms."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-18-01",
+      "reason": "Adopts a chapter 13 plan form; current form is published separately."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO_18-08.pdf",
+      "reason": "Court relocation and signature logistics, no longer current."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO19-01.pdf",
+      "reason": "Government-shutdown deadline order expired."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-19-05",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-19-07",
+      "reason": "Local-rule and form amendments superseded by later rules and forms."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-20-08-order-adopting-interim-bankruptcy-rules",
+      "reason": "Interim-rule adoption superseded by current rules."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO-20-15.pdf",
+      "reason": "Temporary signature suspension expired."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/general-ordes/GO_20-16.pdf",
+      "reason": "Interim rule superseded by current Bankruptcy Rule 1020."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-20-22-closing-bankruptcy-court-eastern-district-oklahoma",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-no-21-09",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-22-01",
+      "reason": "Appointment notice, not a practice procedure; current judge confirmed from the judges page."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO22-20.pdf",
+      "reason": "Interim rule superseded by current Bankruptcy Rule 1020 and statutory amendments."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-22-23-court-closings",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/23-02%20OKEB%20EDR.pdf",
+      "reason": "Appointment of EDR coordinators, not a case procedure."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-closing-court",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-no-23-07",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/go-24-04",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/general-order-no-24-16",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO24_17.pdf",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/GO25-05.pdf",
+      "reason": "Expired court-closing order."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/sites/okeb/files/General%20Order%20appointing%20Acting%20clerk.pdf",
+      "reason": "Appointment of clerk, administrative matter."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/content/administrative-procedures",
+      "reason": "Detail page; its PDF is fetched from this page."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/forms/restrictingdocument",
+      "reason": "Detail page; its model order is fetched from this page."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/forms/restrictingclaim-0",
+      "reason": "Detail page; its model order is fetched from this page."
+    },
+    {
+      "url": "https://www.okeb.uscourts.gov/forms/restrictingvoluntarypetition-0",
+      "reason": "Detail page; its model order is fetched from this page."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judge Info menu includes legacy Sarah Hall and Janice Loyd profiles; the homepage and staff directory identify Paul R. Thomas as the sitting bankruptcy judge. The general-orders index mixes active practice orders with expired closures, amendments and administrative orders, and includes a dead 13-01 page link. Its active links are direct; local procedural pages link the current administrative procedures and restriction model orders. robots.txt requests a 10-second crawl delay."
+}
