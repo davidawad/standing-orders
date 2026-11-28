@@ -1,0 +1,191 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cavc",
+  "robots": {
+    "url": "https://www.uscourts.cavc.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.uscourts.cavc.gov/judges.php",
+      "read": {
+        "kind": "links",
+        "match": "(allen|pietsch|meredith|toth|falvey|laurer|jaquith|kramer|holdaway|greene|kasold|hagel|moorman|lance|davis|schoelen|bartley)\\.php$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14454-michael-patrick-allen",
+      "url": "https://www.uscourts.cavc.gov/allen.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9670-margaret-bartley",
+      "url": "https://www.uscourts.cavc.gov/bartley.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10073-robert-n-davis",
+      "url": "https://www.uscourts.cavc.gov/davis.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10287-joseph-l-falvey-jr",
+      "url": "https://www.uscourts.cavc.gov/falvey.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10072-lawrence-b-hagel",
+      "url": "https://www.uscourts.cavc.gov/hagel.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15392-grant-colton-jaquith",
+      "url": "https://www.uscourts.cavc.gov/jaquith.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9899-bruce-kasold",
+      "url": "https://www.uscourts.cavc.gov/kasold.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9865-alan-g-lance-sr",
+      "url": "https://www.uscourts.cavc.gov/lance.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15387-scott-j-laurer",
+      "url": "https://www.uscourts.cavc.gov/laurer.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9873-amanda-l-meredith",
+      "url": "https://www.uscourts.cavc.gov/meredith.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10240-william-a-moorman",
+      "url": "https://www.uscourts.cavc.gov/moorman.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9913-coral-wong-pietsch",
+      "url": "https://www.uscourts.cavc.gov/pietsch.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10137-mary-j-schoelen",
+      "url": "https://www.uscourts.cavc.gov/schoelen.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10054-joseph-l-toth",
+      "url": "https://www.uscourts.cavc.gov/toth.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kenneth-b-kramer",
+      "url": "https://www.uscourts.cavc.gov/kramer.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ronald-m-holdaway",
+      "url": "https://www.uscourts.cavc.gov/holdaway.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-p-greene-jr",
+      "url": "https://www.uscourts.cavc.gov/greene.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.uscourts.cavc.gov/court_rules_and_procedures.php",
+      "read": {
+        "kind": "links",
+        "match": "^procedural_requirements\\.php$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.uscourts.cavc.gov/miscellaneous_orders.php",
+      "read": {
+        "kind": "links",
+        "match": "documents/MiscOrder(09|10)-26\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site has a static PHP judges directory with separate biographical pages and no judge-specific practice orders linked from those profiles. The current Miscellaneous Orders index is long; the recipe selects the ACMS implementation order (09-26) and the current rules/form revisions (10-26), while administrative recalls, closures, committees, and ceremonial orders are not practice guidance. Rule 33 procedural guidance is an HTML page linked from Court Rules and Procedures. Robots disallows /cgi-bin/, /images/, /Interactive/, and /scripts/; ordinary public pages and documents are allowed."
+}
