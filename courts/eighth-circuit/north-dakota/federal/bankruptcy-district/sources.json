@@ -1,0 +1,118 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ndb",
+  "robots": {
+    "url": "https://www.ndb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ndb.uscourts.gov/judge-info",
+      "read": {
+        "kind": "links",
+        "match": "/judges-info/judge-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8872-shon-kaelberer-hastings",
+      "url": "https://www.ndb.uscourts.gov/judges-info/judge-example",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndb.uscourts.gov/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx|htm)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndb.uscourts.gov/judge-info",
+      "read": {
+        "kind": "links",
+        "match": "/Reference_Library/Sample_[A-Za-z_]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndb.uscourts.gov/courtroom-guidance-0",
+      "read": {
+        "kind": "links",
+        "match": "use%20of%20electronic%20devices\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndb.uscourts.gov/video-conferences",
+      "read": {
+        "kind": "links",
+        "match": "ND%20Procedures%20for%20Video%20Hearings\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndb.uscourts.gov/telephonic-hearings",
+      "read": {
+        "kind": "links",
+        "match": "rule_5001-1.*\\.htm$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.ndb.uscourts.gov/sites/default/files/nd_local_rules/ND_Local_Rules.htm",
+      "reason": "Frameset launcher with no rule text; the full current local rules are collected from the linked PDF."
+    },
+    {
+      "url": "https://www.ndb.uscourts.gov/sites/default/files/local_rules/Local%20Rules%20revisions%20logs.pdf",
+      "reason": "Reference sheet of revisions; the operative rules are collected from the current local rules PDF."
+    },
+    {
+      "url": "https://www.ndb.uscourts.gov/sites/default/files/General_Orders/2023%20General%20Order%20PACER%20Exemption%20for%20Trustees.pdf",
+      "reason": "Administrative PACER fee exemption, not a practice order."
+    },
+    {
+      "url": "http://www.ndb.uscourts.gov/sites/default/files/ECF_Attorney_Manual/ecf_atty_manual.htm",
+      "reason": "Filing-system manual, not a standing order or court-issued practice rule."
+    },
+    {
+      "url": "http://www.ndb.uscourts.gov/sites/default/files/forms/Application_To_Be_Included_On_Transcriber_List.pdf",
+      "reason": "Administrative application for the court transcriber list."
+    },
+    {
+      "url": "http://www.ndb.uscourts.gov/sites/default/files/nd_local_rules/local_rules/rule_5001-1_-_telephonic_hearings.htm",
+      "reason": "Standalone copy of Bankruptcy Rule 5001-1, already included in the collected current local rules."
+    },
+    {
+      "url": "http://www.ndb.uscourts.gov/sites/default/files/nd_local_rules/Local_Rules/Rule_5001-2_-_Video_Conferences.htm",
+      "reason": "Standalone copy of Bankruptcy Rule 5001-2, already included in the collected current local rules."
+    },
+    {
+      "url": "https://www.ndb.uscourts.gov/zoom-instructions",
+      "reason": "Technical Zoom connection instructions, not a standing order or procedural rule."
+    },
+    {
+      "url": "https://www.ndb.uscourts.gov/VCtestform",
+      "reason": "Technical request form for a video connection test."
+    },
+    {
+      "url": "https://www.ndb.uscourts.gov/telephonic-hearings",
+      "reason": "Telephonic conference access and etiquette page; its published Rule 5001-1 is included in the current local rules, while conference access details are operational instructions."
+    },
+    {
+      "url": "https://www.ndb.uscourts.gov/video-conferences",
+      "reason": "Video-conference access page; published Rule 5001-2 is included in the current local rules and hearing requirements are collected in Video Hearing Procedures; access details are operational."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judge Info page lists only Judge Shon Hastings and links to his contact page; that page has no judge-issued orders. Court-wide rules and orders are on Local Rules and Orders. The site mixes General_Orders and the misspelled general-ordes path. Its ND_Local_Rules.htm link is an Adobe RoboHelp frameset launcher without rule text; use Official local rules 2023.pdf. The 2016 Rule 1007-I and older BAP and jury-trial standing-order PDFs are preserved as served; pdftotext yields empty text for the scanned BAP and jury-trial PDFs. Crawl delay is 10 seconds."
+}
