@@ -1,0 +1,63 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-humboldt",
+  "robots": {
+    "url": "https://www.humboldt.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.humboldt.courts.ca.gov/system/files/general/appellate-division-memo-07-03-2024.pdf",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-timothy-a-canning",
+      "url": "https://www.humboldt.courts.ca.gov/system/files/general/appellate-division-memo-07-03-2024.pdf",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-april-a-van-dyke",
+      "url": "https://www.humboldt.courts.ca.gov/system/files/general/appellate-division-memo-07-03-2024.pdf",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lawrence-m-killoran",
+      "url": "https://www.humboldt.courts.ca.gov/system/files/general/appellate-division-memo-07-03-2024.pdf",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-steven-m-steward",
+      "url": "https://www.humboldt.courts.ca.gov/system/files/general/appellate-division-memo-07-03-2024.pdf",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.humboldt.courts.ca.gov/general-information/remote-and-telephonic-appearances/judicial-assignmentscalendars",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.humboldt.courts.ca.gov/forms-filings/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.humboldt.courts.ca.gov/system/files/general/appellate-division-memo-07-03-2024.pdf",
+      "reason": "The amended 2026-2027 Appellate Division memo is a judicial assignment and calendar notice, not a standing order or judge-specific practice document."
+    },
+    {
+      "url": "https://www.humboldt.courts.ca.gov/forms-filings/local-rules",
+      "reason": "The current local rules were reviewed; no Appellate Division-specific standing order or judge-specific practice document was found."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court's Judicial Assignments/Calendars page links a static Appellate Bench PDF whose current content is amended through June 30, 2027. That memo names the four Appellate Division judges and identifies courtroom 4; the local rules and Appeals page provide procedure but no judge-specific orders. No initials were found in these court sources."
+}
