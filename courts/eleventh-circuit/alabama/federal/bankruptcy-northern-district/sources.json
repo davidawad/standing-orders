@@ -1,0 +1,161 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "alnb",
+  "robots": {
+    "url": "https://www.alnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.alnb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/node/(142|140|17|144|326)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8666-david-s-crawford",
+      "url": "https://www.alnb.uscourts.gov/node/326",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8667-jennifer-h-henderson",
+      "url": "https://www.alnb.uscourts.gov/node/142",
+      "read": {
+        "kind": "links",
+        "match": ".*(Practitioner%20Best.*|Western%20Division%20Negative%20Notice%20List.*|Admin%20Order%2022-04.*|20-11%20Western.*|AO20-0~1.*|Administrative%20Order%20No.%2020-01.*|admin17_07)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8668-clifton-r-jessup-jr",
+      "url": "https://www.alnb.uscourts.gov/node/144",
+      "read": {
+        "kind": "links",
+        "match": ".*(Administrative%20Order%2025-01_0|Administrative%20Order%2023-03)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8669-tamara-o-mitchell",
+      "url": "https://www.alnb.uscourts.gov/node/140",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8670-james-j-robinson",
+      "url": "https://www.alnb.uscourts.gov/node/17",
+      "read": {
+        "kind": "links",
+        "match": ".*(JJR%20June%202024%20Report|Instructions%20for%20Mortgage)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alnb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alnb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%201801.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%201904.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%20Order%2022-01.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%20Order%2022-02%20Re%20Extend%20Stay%209.1.22.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%20Order%2022-05.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%20Order%2024-01%202024-08-28.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%20Order%2026-03.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin1502.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder1504.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder1509.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder1510.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder16_06.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder20-02wInterimRules.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder21-03.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder21-04.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder23-01.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Administrative%20Order%2019-01.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Administrative%20Order%2019-02.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Administrative%20Order%2020-08.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Administrative%20Order%2023-02.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AmendedAdminOrder16_01CRJ.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/CRJAdministrativeOrder1507.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin0607.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin0801.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1004.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1008_0.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1202.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1702.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1703.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1704.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1705.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/admin1706.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alnb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin%20Order%2020-09%20Interim%20Rule%201020.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/AdminOrder21-01_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alnb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=2",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/Admin1501.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/CRJAdministrativeOrder1505.pdf",
+          "https://www.alnb.uscourts.gov/sites/alnb/files/general-ordes/CRJAdministrativeOrder1506.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.alnb.uscourts.gov/sites/alnb/files/AdminOrdersAllCombinedFile_09302026.pdf",
+      "reason": "Combined administrative-order archive, not an individual order link; current distinct practice documents are linked from the judge pages."
+    },
+    {
+      "url": "https://www.alnb.uscourts.gov/sites/alnb/files/AdminOrdersEasternAll_09012022.pdf",
+      "reason": "Combined administrative-order archive, not an individual order link; current distinct practice documents are linked from the judge pages."
+    },
+    {
+      "url": "https://www.alnb.uscourts.gov/sites/alnb/files/AdminOrdersNorthernALL_09302026.pdf",
+      "reason": "Combined administrative-order archive, not an individual order link; current distinct practice documents are linked from the judge pages."
+    },
+    {
+      "url": "https://www.alnb.uscourts.gov/sites/alnb/files/AdminOrdersSouthernAll_06292021.pdf",
+      "reason": "Combined administrative-order archive, not an individual order link; current distinct practice documents are linked from the judge pages."
+    },
+    {
+      "url": "https://www.alnb.uscourts.gov/sites/alnb/files/AdminOrdersWesternALL_093022.pdf",
+      "reason": "Combined administrative-order archive, not an individual order link; current distinct practice documents are linked from the judge pages."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is static HTML with direct document links. Honor its 10-second robots crawl delay. Judge initials are listed on the homepage. Crawford’s judge page names him D. Sims Crawford (DSC), while the CourtListener roster has David S. Crawford. The Local Rules and Orders page links combined division archives; the paginated Administrative Orders page says it lists current orders and links individual documents. Current filing and courtroom practice orders were fetched individually; staffing, closures, and trustee-internal controls were excluded."
+}
