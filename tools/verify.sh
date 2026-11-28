@@ -44,7 +44,7 @@ roster="$path/roster.json"
 if ! jq -e . "$roster" >/dev/null 2>&1; then
   f "SO-E201 $roster: missing or not JSON -- fix: restore it from master and edit by hand"
 else
-  orders_issuers=$(find "$path" -path '*/orders/*' -name order.org -exec awk '/^\* /{exit} /^:ISSUED_BY:/{sub(/^:ISSUED_BY:[ \t]*/, ""); print}' {} + 2>/dev/null | tr ' ' '\n' | sort -u | jq -R -s 'split("\n") | map(select(length > 0))')
+  orders_issuers=$(find "$path" -path '*/orders/*' -name order.org -exec awk 'FNR == 1 { h = 1 } /^\* / { h = 0 } h && /^:ISSUED_BY:/ { sub(/^:ISSUED_BY:[ \t]*/, ""); print }' {} + 2>/dev/null | tr ' ' '\n' | sort -u | jq -R -s 'split("\n") | map(select(length > 0))')
   jq -r --arg a "$id" --arg file "$roster" --argjson issuers "$orders_issuers" '
     def isdate: type == "string" and test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$");
     def url: type == "string" and test("^https?://");
@@ -64,6 +64,7 @@ else
        else
          (if ((.provenance.confirmed | isdate) and (.provenance.confirmed_url | url)) | not then "SO-E211 \($file): \($w): not confirmed on the court'"'"'s site -- fix: set provenance.confirmed (today) and provenance.confirmed_url, or status left with left_evidence" else empty end),
          (if (($issuers | index($j.id)) == null) and .chambers.none_published == null then "SO-E212 \($file): \($w): no orders and no none_published -- fix: fetch the judge'"'"'s orders, or set chambers.none_published with every page you checked" else empty end)
+         (if (($issuers | index($j.id)) != null) and .chambers.none_published != null then "SO-E214 \($file): \($w): has orders and none_published at once -- fix: none_published is only for a judge with no published orders; remove it" else empty end),
        end))' "$roster" | while read -r l; do echo "$l"; done > "$tmp/roster" || f "SO-E200 $roster: the roster checks could not run -- fix: check jq and the file"
   while read -r l; do f "$l"; done < "$tmp/roster"
   ids=$(jq -r '.judges[].id' "$roster")
