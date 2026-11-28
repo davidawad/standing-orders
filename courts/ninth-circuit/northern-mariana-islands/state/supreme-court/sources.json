@@ -1,0 +1,53 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nmi",
+  "robots": {
+    "url": "https://www.nmijudiciary.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nmijudiciary.gov/justices",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cnmilaw.gov/court-rules",
+      "read": {"kind": "links", "match": "docs/courtrules/R(01|17)\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://cnmilaw.gov/documents?type=general_order",
+      "read": {"kind": "links", "match": "docs/orders/go/2000-GO-(100|200|400)\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alexandro-castro",
+      "url": "https://www.nmijudiciary.gov/justices",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-manglona",
+      "url": "https://www.nmijudiciary.gov/justices",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-roberto-naraja",
+      "url": "https://www.nmijudiciary.gov/justices",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://cnmilaw.gov/docs/courtrules/R26.pdf",
+      "reason": "The Supreme Court Style Manual governs internal court drafting, not requirements for litigants."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judiciary site is Wix-based; the justices' biographies are cards on one page, with no stable individual chambers URLs. Court Rules and General Orders are cataloged by the Law Revision Commission at cnmilaw.gov; links on those catalogs resolve to direct PDF documents. R17 is the current electronic-filing rule and says it supersedes the prior electronic-filing rules. The justices page lists Chief Justice Alexandro C. Castro and Associate Justices John A. Manglona and Roberto C. Naraja."
+}
