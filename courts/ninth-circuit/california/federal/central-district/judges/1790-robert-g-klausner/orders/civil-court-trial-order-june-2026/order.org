@@ -17,13 +17,193 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets the schedule and trial preparation requirements for court trials. It establishes deadlines for pleadings, discovery, ADR, pretrial submissions, motions in limine, findings, and trial exhibits. For trials on the briefs, it also requires scheduled briefing and a joint separate statement.
 
 * Rules
+** File and serve joinder or pleading-amendment motions within 15 days
+:PROPERTIES:
+:RULE_ID: joinder-amendment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: days
+:CONDITION: deadline runs from date of order
+:LOCATOR: Scheduling ¶ 1, p. 1
+:END:
+#+begin_quote
+All motions to join other parties or to amend the pleadings shall be filed and served within fifteen (15) days of the date of this order.
+#+end_quote
+File and serve joinder and pleading-amendment motions within 15 days of the order.
+
+** Complete discovery by the scheduling order cutoff
+:PROPERTIES:
+:RULE_ID: discovery-completion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: Scheduling ¶ 3, p. 2
+:END:
+#+begin_quote
+All discovery shall be complete by the discovery cut-off date specified in the Scheduling Order.
+#+end_quote
+Finish discovery by the cutoff, rather than merely serving requests by then.
+
+** Select an ADR procedure
+:PROPERTIES:
+:RULE_ID: select-adr
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Scheduling ¶ 4, p. 2
+:END:
+#+begin_quote
+Pursuant to Local Rule 16-15, the parties in every case must select an ADR Procedure.
+#+end_quote
+The parties must select an ADR procedure.
+
+** Hold the final settlement officer meeting at least 45 days before pretrial
+:PROPERTIES:
+:RULE_ID: adr-final-meeting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Scheduling ¶ 4, p. 2
+:END:
+#+begin_quote
+The final meeting with the parties’ settlement officer must take place no later than 45 days before the Final Pretrial Conference.
+#+end_quote
+Complete the final settlement officer meeting no later than 45 days before the final pretrial conference.
+
+** File the memoranda of contentions and joint witness and exhibit lists 21 days before pretrial
+:PROPERTIES:
+:RULE_ID: pretrial-submission-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Final Pre-Trial Conference, p. 3
+:END:
+#+begin_quote
+The Memoranda of Contentions of Fact and Law, Witness List and Exhibit List are due twenty-one (21) days before the Final Pre-Trial Conference.
+#+end_quote
+Submit these memoranda and lists 21 days before the final pretrial conference.
+
+** File and serve motions in limine at least 45 days before trial
+:PROPERTIES:
+:RULE_ID: limine-motions-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 1, p. 4
+:END:
+#+begin_quote
+All motions in limine must be filed and served a minimum of forty-five (45) days prior to the scheduled trial date.
+#+end_quote
+File and serve each motion at least 45 days before trial.
+
+** File and serve oppositions to motions in limine at least 25 days before trial
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 1, p. 4
+:END:
+#+begin_quote
+All opposition documents must be filed and served at least twenty-five (25) days prior to the scheduled trial date.
+#+end_quote
+Serve and file opposition documents at least 25 days before trial.
+
+** File and serve replies on motions in limine at least 10 days before trial
+:PROPERTIES:
+:RULE_ID: limine-reply-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 1, p. 4
+:END:
+#+begin_quote
+All reply documents must be filed and served at least ten (10) days prior to the scheduled trial date.
+#+end_quote
+Serve and file replies at least 10 days before trial.
+
+** Prepare proposed findings and conclusions 21 days before trial
+:PROPERTIES:
+:RULE_ID: proposed-findings-preparation
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 2, p. 4
+:END:
+#+begin_quote
+Twenty-one (21) days before the trial date, all counsel are to have prepared proposed findings of fact and conclusions of law.
+#+end_quote
+Counsel must prepare proposed findings and conclusions 21 days before trial.
+
+** File the joint separate statement on the opposition deadline in trials on the briefs
+:PROPERTIES:
+:RULE_ID: briefs-joint-separate-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:CONDITION: trial on the briefs
+:LOCATOR: Trial on the Briefs ¶ 2, p. 6
+:END:
+#+begin_quote
+On the date Oppositions are due, the parties shall file a Joint Separate Statement of Undisputed and Disputed Facts.
+#+end_quote
+File the joint separate statement on the date oppositions are due.
 
 * Verification

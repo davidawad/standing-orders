@@ -17,13 +17,244 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order governs jury trials and sets discovery, ADR, pretrial, motion-in-limine, jury-instruction, and exhibit procedures. It specifies the sequence and format for exchanging proposed instructions and objections, the required joint and disputed instruction sets, and trial exhibit materials. It warns that noncompliance with the instruction schedule may result in sanctions.
 
 * Rules
+** Complete discovery by the cutoff in the scheduling order
+:PROPERTIES:
+:RULE_ID: discovery-completion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: Scheduling ¶ 2, pp. 1–2
+:END:
+#+begin_quote
+All discovery shall be complete by the discovery cut-off date specified in the Scheduling Order.
+#+end_quote
+Discovery must be completed by the cutoff.
+
+** Select an ADR settlement procedure
+:PROPERTIES:
+:RULE_ID: select-adr
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Scheduling ¶ 3, p. 3
+:END:
+#+begin_quote
+Pursuant to Local Rule 16-15, the parties in every case must select an ADR settlement procedure.
+#+end_quote
+The parties must choose an ADR settlement procedure.
+
+** Complete the final settlement officer meeting at least 45 days before pretrial
+:PROPERTIES:
+:RULE_ID: adr-final-meeting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Scheduling ¶ 3, p. 3
+:END:
+#+begin_quote
+The final meeting with the parties’ settlement officer must take place no later than 45 days before the Final Pretrial Conference.
+#+end_quote
+Complete the final settlement officer meeting at least 45 days before the final pretrial conference.
+
+** File and serve motions in limine at least 45 days before trial
+:PROPERTIES:
+:RULE_ID: limine-motion-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 1, p. 4
+:END:
+#+begin_quote
+All motions in limine must be filed and served a minimum of forty-five (45) days prior to the scheduled trial date.
+#+end_quote
+File and serve motions in limine at least 45 days before trial.
+
+** File and serve oppositions to motions in limine at least 25 days before trial
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 1, p. 4
+:END:
+#+begin_quote
+All opposition documents must be filed and served at least twenty-five (25) days prior to the scheduled trial date.
+#+end_quote
+File and serve opposition papers by 25 days before trial.
+
+** File and serve replies to motions in limine at least 10 days before trial
+:PROPERTIES:
+:RULE_ID: limine-reply-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 1, p. 4
+:END:
+#+begin_quote
+All reply documents must be filed and served at least ten (10) days prior to the scheduled trial date.
+#+end_quote
+File and serve replies by 10 days before trial.
+
+** Plaintiff serves proposed jury instructions and verdict forms 35 days before trial
+:PROPERTIES:
+:RULE_ID: plaintiff-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:CASE_TYPES: civil
+:VALUE: 35
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 2, p. 4
+:END:
+#+begin_quote
+Thirty-five (35) days before trial, plaintiff shall serve plaintiff's proposed jury instructions and special verdict forms on defendant.
+#+end_quote
+Plaintiff must serve proposed instructions and special verdict forms 35 days before trial.
+
+** Defendant serves objections and additional instructions 28 days before trial
+:PROPERTIES:
+:RULE_ID: defendant-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 2, p. 4
+:END:
+#+begin_quote
+Twenty-eight (28) days before trial, defendant shall serve on plaintiff defendant's objections to plaintiff’s instructions together with any additional instructions defendant intends to offer.
+#+end_quote
+Defendant must serve objections and any additional proposed instructions 28 days before trial.
+
+** Counsel meet and confer on instructions 21 days before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 2, p. 4
+:END:
+#+begin_quote
+Twenty-one (21) days before trial, counsel are ordered to meet and confer to attempt to come to agreement on the proposed jury instructions.
+#+end_quote
+Counsel must meet and confer about proposed instructions 21 days before trial.
+
+** File agreed instructions and disputed instructions with supporting papers 16 days before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-filing
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: civil
+:VALUE: 16
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Preparation ¶ 2, pp. 4–5
+:END:
+#+begin_quote
+Sixteen (16) days before trial, counsel shall file with the Court a JOINT set of jury instructions on which there is agreement.
+#+end_quote
+File the agreed joint set 16 days before trial; also file disputed instructions with points and authorities as required by the order.
+
+** Submit requested instructions in full, separately, numbered, and limited to one subject
+:PROPERTIES:
+:RULE_ID: requested-instruction-format
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: civil
+:LOCATOR: Trial Preparation ¶ 2, p. 5
+:END:
+#+begin_quote
+Each requested instruction shall be set forth in full; be on a separate page; be numbered; cover only one subject or principle of law; not repeat principles of law contained in any other requested instructions; and cite the authority for a source of the requested instruction.
+#+end_quote
+Each proposed instruction must satisfy the listed content, page, numbering, scope, and citation requirements.
+
+** Prepare trial exhibits in indexed binders and submit an original and one copy
+:PROPERTIES:
+:RULE_ID: trial-exhibit-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: copies
+:LOCATOR: Trial Preparation ¶ 3, p. 6
+:END:
+#+begin_quote
+Counsel are to prepare their exhibits for presentation at the trial by placing them in binders which are indexed by exhibit number with tabs or dividers on the right side. Counsel shall submit to the Court an original and one copy of the binders.
+#+end_quote
+Use indexed binders with right-side tabs or dividers and provide the Court an original and one copy.
+
+** Submit original tagged exhibits, a bench book, and three copies each of exhibit and witness lists on the first trial day
+:PROPERTIES:
+:RULE_ID: first-day-trial-materials
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Trial Preparation ¶ 3, pp. 6–7
+:END:
+#+begin_quote
+The Court requires that the following be submitted to the Courtroom Deputy Clerk on the first day of trial:
+#+end_quote
+Provide the required originals, bench book, and three copies of exhibit and witness lists on the first day of trial, following the specific tagging and tabbing directions in the order.
 
 * Verification
