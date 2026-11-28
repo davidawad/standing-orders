@@ -1,0 +1,55 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txeb",
+  "robots": {
+    "url": "https://www.txeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txeb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "/content/(judgeRhoades|judgesearcy)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8966-brenda-t-rhoades",
+      "url": "https://www.txeb.uscourts.gov/content/judgeRhoades",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txeb.uscourts.gov/content/judgeRhoades",
+          "https://www.txeb.uscourts.gov/sites/txeb/files/2025-03-18.VIRTUAL.HEARINGS.WITH_.CISCO_.WEBEX_.pdf",
+          "https://www.txeb.uscourts.gov/sites/txeb/files/Fillable_Statement_of_Redaction_of_Personal_Identifiers_in_Transcript_3.27.17.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joshua-searcy",
+      "url": "https://www.txeb.uscourts.gov/content/judgesearcy",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txeb.uscourts.gov/content/judgesearcy",
+          "https://www.txeb.uscourts.gov/sites/txeb/files/2025-03-18.VIRTUAL.HEARINGS.WITH_.CISCO_.WEBEX_.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txeb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "general-orders/.*(26-2|26-1|24-1).*\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judges-info links to current judge pages. Judge procedures are inline on each judge page. The general-orders index paginates older orders and has historical links under a misspelled general-ordes path; the current first page links the fetched 26-2, 26-1 and 24-1 orders. PDFs are scanned images, so pdftotext produces blank text for those orders. The judge pages also link to a shared Webex hearing guide and transcript redaction statement form; both are listed in the manual page recipes and stored once at court level."
+}
