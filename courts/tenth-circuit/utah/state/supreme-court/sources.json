@@ -1,0 +1,59 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "utah",
+  "robots": {
+    "url": "https://www.utcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.utcourts.gov/en/courts/other-court-info/judges-bios/appellate-courts/supreme-court.html",
+      "read": {
+        "kind": "links",
+        "match": "/en/courts/other-court-info/judges-bios/appellate-courts/supreme-court/[^/]+\\.html$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://legacy.utcourts.gov/rules/urap-scso.php",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://legacy.utcourts.gov/rules/urapdocs/9.pdf",
+          "https://legacy.utcourts.gov/rules/urapdocs/10.pdf",
+          "https://legacy.utcourts.gov/rules/urapdocs/12.pdf",
+          "https://legacy.utcourts.gov/rules/urapdocs/17.pdf",
+          "https://legacy.utcourts.gov/rules/urapdocs/18.pdf",
+          "https://legacy.utcourts.gov/rules/urapdocs/19.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/7.pdf",
+      "reason": "Standing Order 7 establishes a professionalism counseling program, not a filing or case-management procedure."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/13.pdf",
+      "reason": "Small claims online dispute resolution pilot program."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/14.pdf",
+      "reason": "Creates an administrative task force."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/15.pdf",
+      "reason": "Creates a legal services regulatory sandbox program."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/16.pdf",
+      "reason": "Authorizes a housing stability legal advocate pilot program."
+    }
+  ],
+  "quirks": "The current site serves the justices index and biographies under /en/courts/other-court-info/judges-bios. Courtwide appellate standing orders remain on legacy.utcourts.gov/rules/urap-scso.php. The court's robots.txt allows these current biography and rules paths and specifies no crawl delay; legacy.utcourts.gov timed out from this pod during the survey. No individual chambers procedures or case-number initials were published on the justices' pages."
+}
