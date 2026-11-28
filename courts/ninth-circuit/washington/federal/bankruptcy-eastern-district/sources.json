@@ -1,0 +1,52 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "waeb",
+  "robots": {
+    "url": "https://www.waeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.waeb.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/(judge-frederick-p-corbit|chief-judge-whitman-l-holt)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8994-frederick-p-corbit",
+      "url": "https://www.waeb.uscourts.gov/judge/judge-frederick-p-corbit",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.waeb.uscourts.gov/judge/judge-frederick-p-corbit"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8995-whitman-l-holt",
+      "url": "https://www.waeb.uscourts.gov/judge/chief-judge-whitman-l-holt",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.waeb.uscourts.gov/judge/chief-judge-whitman-l-holt"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.waeb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/waeb/files/general-orders/GO%20No\\.%20(25|26)-01%20-%20Signed\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages link directly to judge pages and signed general-order PDFs; robots.txt sets Crawl-delay: 10. Judges page currently lists only Chief Judge Holt and Judge Corbit. The general-orders index is an archive; current applicable local-rule amendments GO 25-01 and GO 26-01 are recorded, while older amendments are incorporated in the consolidated local rules. Courtroom numbers are not published on judge pages. Judge initials are documented on the official opinions index (FPC, WLH)."
+}
