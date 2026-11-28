@@ -1,0 +1,398 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "utd",
+  "robots": {
+    "url": "https://www.utd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.utd.uscourts.gov/directory-listing",
+      "read": {
+        "kind": "links",
+        "match": "^/(judge|senior-judge|magistrate-judge|chief-judge)-[a-z0-9-]+-chambers-directory$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.utd.uscourts.gov/rules-practice",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/Civil%20Rules%20Final%202025.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/Criminal%20Rules%20Final%202025.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/Patent%20Rules%20Final%202024.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/ECF%20Procedures%20Manual%20FINAL%20250314_1.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.utd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General%20Order%2026-004.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General%20Order%2025-004%20RJS%20Final.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General%20Order%2024-004%20Implementing%20Access%20Levels%20to%20Criminal%20Cases%20and%20Documents%20FINAL%20RJS%20With%20Watermark.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General%20Order%2021-002%20HSD%20Procedure%20FINAL.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General_Order_22-003_%28Amended%29_ESI_Discovery_RJS_FINAL_240522.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General%20Order%20ESI%20Discovery%20Final%20%28003%29.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/general-orders/General_Order_20-022_FILE_STAMPED.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8622-jill-n-parrish",
+      "url": "https://www.utd.uscourts.gov/judge-jill-n-parrish-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/judge-jill-n-parrish"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8622-jill-n-parrish",
+      "url": "https://www.utd.uscourts.gov/judge-jill-n-parrish",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/CivilStandingOrder.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/CriminalStandingOrder.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/CivilTrialOrder_ExampleWithDateCalculations.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2942-robert-james-shelby",
+      "url": "https://www.utd.uscourts.gov/chief-judge-robert-j-shelby-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8612-howard-curtis-nielson-jr",
+      "url": "https://www.utd.uscourts.gov/judge-howard-c-nielson-jr-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/judge-howard-c-nielson-jr"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8612-howard-curtis-nielson-jr",
+      "url": "https://www.utd.uscourts.gov/judge-howard-c-nielson-jr",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/HCN%20Standing%20Order%20for%20Civil%20Cases.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/HCN%20Proposed%20Order%20Template_0.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-barlow",
+      "url": "https://www.utd.uscourts.gov/judge-david-barlow-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ann-marie-mciff-allen",
+      "url": "https://www.utd.uscourts.gov/judge-ann-marie-mciff-allen-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/judge-ann-marie-mciff-allen"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ann-marie-mciff-allen",
+      "url": "https://www.utd.uscourts.gov/judge-ann-marie-mciff-allen",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/Order%20for%20Indigent%20Travel-1.docx",
+          "https://www.utd.uscourts.gov/sites/utd/files/Allen_Deposition_Designation%20Form.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2828-david-sam",
+      "url": "https://www.utd.uscourts.gov/senior-judge-david-sam-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "524-tena-campbell",
+      "url": "https://www.utd.uscourts.gov/senior-judge-tena-campbell-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1773-dale-a-kimball",
+      "url": "https://www.utd.uscourts.gov/senior-judge-dale-kimball-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3106-brian-theadore-stewart",
+      "url": "https://www.utd.uscourts.gov/senior-judge-ted-stewart-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3334-clark-waddoups",
+      "url": "https://www.utd.uscourts.gov/senior-judge-clark-waddoups-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/senior-judge-clark-waddoups"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3334-clark-waddoups",
+      "url": "https://www.utd.uscourts.gov/senior-judge-clark-waddoups",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/Template%20for%20Order%20to%20Continue%20Jury%20Trial%20Waddoups.docx",
+          "https://www.utd.uscourts.gov/sites/utd/files/Stock%20Pretrial%20Order%20-%20Civil%20Jury_CW.docx",
+          "https://www.utd.uscourts.gov/sites/utd/files/Stock%20Pretrial%20Order%20%20-%20Criminal%20Trial_CW.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2436-david-ogden-nuffer",
+      "url": "https://www.utd.uscourts.gov/judge-david-nuffer-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/judge-nuffer-chambers"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2436-david-ogden-nuffer",
+      "url": "https://www.utd.uscourts.gov/judge-nuffer-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9610-cecilia-m-romero",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-cecilia-m-romero-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/chief-magistrate-judge-cecilia-m-romero"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9610-cecilia-m-romero",
+      "url": "https://www.utd.uscourts.gov/chief-magistrate-judge-cecilia-m-romero",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/Romero%20Joint%20Civil%20Trial%20Notice.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9609-dustin-b-pead",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-dustin-b-pead-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/magistrate-judge-dustin-b-pead"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9609-dustin-b-pead",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-dustin-b-pead",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15369-daphne-a-oberg",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-daphne-oberg-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/magistrate-judge-daphne-oberg"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15369-daphne-a-oberg",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-daphne-oberg",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/Discovery%20Management%20Order.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/ESI%20Checklist.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/Standard%20Juror%20Questionnaire--Civil.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/Standard%20Voir%20Dire--Civil.pdf",
+          "https://www.utd.uscourts.gov/sites/utd/files/Deposition%20Designation%20Form.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14428-jared-c-bennett",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-jared-c-bennett-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9608-paul-kohler",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-paul-kohler-chambers-directory",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/magistrate-judge-paul-kohler"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9608-paul-kohler",
+      "url": "https://www.utd.uscourts.gov/magistrate-judge-paul-kohler",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-barlow",
+      "url": "https://www.utd.uscourts.gov/chief-magistrate-judge-cecilia-m-romero",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.utd.uscourts.gov/sites/utd/files/Barlow%20Standard%20Civil%20Jury%20Trial%20Order%20042225.docx",
+          "https://www.utd.uscourts.gov/file/barlow-standard-civil-bench-trial-orderdocx"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Final%20Approved%20Jury%20Plan%202022.pdf",
+      "reason": "Administrative court plan, not a standing order governing routine practice."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/waddoups_cv_pretrialo_bench.doc",
+      "reason": "The only Word file linked for this template is legacy .doc; tools/standing-orders fetch cannot store it as served. The .wpd alternative is also unsupported."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/waddoups_cv_pretrialo_bench.wpd",
+      "reason": "WordPerfect version of a model pretrial order; the fetcher supports PDF, HTML, and DOCX only."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/waddoups_stock_gen_instruct.doc",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/waddoups_cv_stock_prelim.doc",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Stock%20General%20Instructions%20-%20Criminal.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Stock%20Preliminary%20Instructions%20-%20Criminal.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Stock%20Voir%20Dire%20-%20Criminal.docx",
+      "reason": "Jury voir dire materials, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Romero%20Stock%20Civil%20Voir%20Dire.docx",
+      "reason": "Jury voir dire materials, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Romero%20Preliminary%20Jury%20Instructions%20-%20Civil.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Romero%20General%20Jury%20Instructions%20-%20Civil.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Judge%20Allen%20Stock%20Federal%20Criminal%20Preliminary%20Jury%20Instructions%20%28as%20revised%20August%2012%202024%29.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Judge%20Allen%20Stock%20Final%20Criminal%20Jury%20Instructions%20%28as%20revised%20August%2021%202024%29.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Allen%20-%20Stock%20Civil%20Jury%20Instructions.%20Preliminary.Final_.special%20verdict%20form%202025.docx",
+      "reason": "Jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Model%20Civil%20Jury%20Instructions.docx",
+      "reason": "Model jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/Model%20Criminal%20Jury%20Instructions.docx",
+      "reason": "Model jury instructions, not a standing order or chamber procedure."
+    },
+    {
+      "url": "https://www.utd.uscourts.gov/sites/utd/files/EffectiveLegalWriting.pdf",
+      "reason": "Reference material about legal writing, not an order or practice requirement."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Robots requests a 10-second crawl delay; set FETCH_DELAY=10. Judges Directory links to separate chambers directories and, for some judges, Practices & Procedures pages that are themselves HTML procedural orders. The General Orders index contains archived and administrative material alongside current orders. The court superseded G.O. 25-004 with 26-004; G.O. 22-003 was amended in 2024 and supersedes 20-022. One Waddoups civil bench pretrial template is linked only as legacy DOC/WPD formats unsupported by fetch; its directory lists the DOCX civil-jury and criminal templates."
+}
