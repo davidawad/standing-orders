@@ -1,0 +1,41 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "msnd",
+  "robots": {
+    "url": "https://www.msnd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.msnd.uscourts.gov/judges-information",
+      "read": {"kind": "links", "match": "/judges/judge-[a-z]+$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.msnd.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {"kind": "links", "match": "STANDING\\.ORDER_\\.criminal_filing\\.psych_\\.matters_FINAL\\.pdf$|MSND%20Policy%20on%20Possession%20of%20Electronic%20Devices_11\\.19\\.2026\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.msnd.uscourts.gov/forms/all-forms/general_orders",
+      "read": {"kind": "links", "match": "NDMS%20-%20General%20Order%20on%20HSDs.*\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.msnd.uscourts.gov/forms/msnd-administrative-procedures-revised-10012025",
+      "read": {"kind": "links", "match": "MSND%20-%20Administrative%20Procedures%20-%20Revised%2010\\.01\\.2025\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.msnd.uscourts.gov/sites/msnd/files/general-ordes/STAP%20-%20Filed%201.pdf", "reason": "Speedy Trial Act plan is an administrative plan, not an individual chambers or general practice order."},
+    {"url": "https://www.msnd.uscourts.gov/sites/msnd/files/forms/Ord_Regard_Deposit_Investment_Registry_Funds.pdf", "reason": "Registry funds deposit and investment order is administrative, outside the practice collection."},
+    {"url": "https://www.msnd.uscourts.gov/sites/msnd/files/general-ordes/Ord_Vacating_Std_Ordrs.pdf", "reason": "The index labels this as vacating standing orders, and its stale linked PDF currently returns 404; no operative text to collect."},
+    {"url": "https://www.msnd.uscourts.gov/sites/msnd/files/forms/2024%20Local%20Civil%20Rules%20MSSD%20MSND_12.1.2024.pdf", "reason": "Uniform local rules are codified rules, not standing orders."},
+    {"url": "https://www.msnd.uscourts.gov/sites/msnd/files/forms/MSND%20-%20Administrative%20Procedures%20-%20Revised%2008.28.2023_1.pdf", "reason": "Superseded administrative procedures; the current 2025 revision is collected."}
+  ],
+  "needs_browser": false,
+  "quirks": "The judges page links to a separate profile for each sitting judge; those profiles only provide chambers contact details, with no individual orders. Case initials are visible in the court's public calendar. The current courthouse device policy is the file named with 11.19.2026 even though the all-forms listing shows an older 2018 title. Local-rules-and-orders has a stale broken link to the 2012 vacatur PDF. Court-host crawl delay is 10 seconds; set FETCH_DELAY=10 for fetches."
+}
