@@ -1,0 +1,64 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "va",
+  "robots": {
+    "url": "https://www.vacourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vacourts.gov/courts/scv/home",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vacourts.gov/courts/scv/home",
+      "read": {
+        "kind": "links",
+        "match": "writ_panel_procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vacourts.gov/courts/scv/rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vacourts.gov/courts/scv/forms",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.vacourts.gov/courts/scv/rules",
+      "reason": "Contains the general Rules of Court and rule-amendment orders; no separate standing or general order index was identified."
+    },
+    {
+      "url": "https://www.vacourts.gov/courts/scv/orders_unpublished/home",
+      "reason": "Lists case-specific unpublished appellate orders, not standing practice orders."
+    },
+    {
+      "url": "https://www.vacourts.gov/courts/scv/forms",
+      "reason": "Lists forms and applications; no individual justice chambers procedures."
+    },
+    {
+      "url": "https://www.vacourts.gov/static/courts/scv/writ_panel.pdf",
+      "reason": "Lists cases set for hearing; docket only."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal Supreme Court home page lists current, senior, and former justices in an accordion in server-rendered HTML. No per-justice chambers pages or initials are published. Writ Panel Procedures is a direct PDF link from the home page. The court rules page contains rule amendments, and the unpublished-orders page is case-specific; neither is a standing-order index."
+}
