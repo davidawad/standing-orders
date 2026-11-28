@@ -17,13 +17,228 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Giugliano’s procedures cover adjournments, remote appearances, emergency matters, briefing, chambers copies, discovery, and CNO practice.
 
 * Rules
+** File adjournment confirmation one business day before hearing
+:PROPERTIES:
+:RULE_ID: adjournment-followup
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 1
+:UNIT: days
+:LOCATOR: Requesting Adjournments on Consent
+:END:
+#+begin_quote
+If the requested adjournment is granted, a follow-up letter, confirming the consent of all (adverse/interested) parties to the adjournment that lists all matters to be adjourned, must be received by Chambers and filed electronically on the docket at least one business day prior to the hearing.
+#+end_quote
+File the consent confirmation at least one business day before the hearing.
+** Notify court of settlement one day before hearing
+:PROPERTIES:
+:RULE_ID: settlement-adjournment-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 1
+:UNIT: days
+:LOCATOR: Settlement or Withdrawal of Motions and Adversary Proceedings
+:END:
+#+begin_quote
+When a motion or adversary proceeding has been settled or withdrawn, the movant should inform the Courtroom Deputy Clerk by email and file a confirming letter on the docket at least 1 business day prior to the scheduled hearing.
+#+end_quote
+Email the deputy and file a letter at least one business day before the hearing.
+** Request early call of uncontested matter
+:PROPERTIES:
+:RULE_ID: calendar-uncontested
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Uncontested Matters
+:END:
+#+begin_quote
+When a calendar matter is uncontested, a party may request that the matter be heard at the beginning of the calendar by speaking with the courtroom deputy before the call of the calendar.
+#+end_quote
+Ask the courtroom deputy before the calendar call.
+** Register for hearings at least two business days ahead
+:PROPERTIES:
+:RULE_ID: hearing-registration
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: days
+:LOCATOR: Registering for Appearances Through eCourt Appearances
+:END:
+#+begin_quote
+Regardless of whether a hearing is by videoconference or in-person, all attorneys and unrepresented parties are required to register with eCourt Appearances at least two business days in advance of the scheduled hearing.
+#+end_quote
+All attorneys and unrepresented parties must register two business days in advance.
+** Do not share links with unregistered persons
+:PROPERTIES:
+:RULE_ID: no-sharing-hearing-links
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Registering for Appearances Through eCourt Appearances
+:END:
+#+begin_quote
+SHARING VIDEO LINKS OR DIAL-IN NUMBERS WITH THOSE WHO HAVE NOT REGISTERED WITH eCOURT APPEARANCES IS PROHIBITED.
+#+end_quote
+Do not share hearing links or call-in details with unregistered persons.
+** Serve Chapter 13 dismissal opposition 72 hours before hearing
+:PROPERTIES:
+:RULE_ID: chapter13-dismissal-opposition
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 72
+:UNIT: hours
+:LOCATOR: Deadline to Oppose Chapter 13 Trustee’s Motion to Dismiss and to Submit Documents to the Chapter 13 Trustee
+:END:
+#+begin_quote
+All papers in opposition to the Chapter 13 Trustee’s motion to dismiss must be filed and transmitted so as to be received by the Chapter 13 Trustee at least 72 hours in advance of the scheduled hearing.
+#+end_quote
+Ensure the trustee receives opposition at least 72 hours before the hearing.
+** Docket emergency papers before requesting hearing
+:PROPERTIES:
+:RULE_ID: emergency-motion-docket
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Emergency Motions
+:END:
+#+begin_quote
+The motion or application and any affidavit or affirmation required by E.D.N.Y. Local Bankruptcy Rule 9077-1 should be docketed before a hearing is requested.
+#+end_quote
+Docket the motion and required declaration before requesting a hearing.
+** Stay relief motions excluded from presentment
+:PROPERTIES:
+:RULE_ID: no-stay-relief-presentment
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Notices of Presentment
+:END:
+#+begin_quote
+Judge Giugliano will entertain motions by notice of presentment to the extent permitted by the Bankruptcy Code and the Bankruptcy Rules, and in accordance with E.D.N.Y. Local Bankruptcy Rule 2002-1, with the exception of motions for stay relief in any case filed under any chapter of the Bankruptcy Code.
+#+end_quote
+Do not seek stay relief by notice of presentment.
+** Limit moving briefs to 30 pages and replies to 15
+:PROPERTIES:
+:RULE_ID: brief-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 30
+:UNIT: pages
+:LOCATOR: Form and Contents of Briefs
+:END:
+#+begin_quote
+Except as permitted by the Court, moving and responsive briefs shall be no more than 30 pages in length. Reply briefs shall be no more than 15 pages exclusive of the table of contents and table of authorities.
+#+end_quote
+Moving and responsive briefs are limited to 30 pages and replies to 15 pages.
+** Provide two chambers copies for specified filings
+:PROPERTIES:
+:RULE_ID: chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: copies
+:LOCATOR: Copies of Pleadings
+:END:
+#+begin_quote
+Two sets of chambers copies are required for first-day motions in chapter 11 cases, for motions and supporting documents in adversary proceedings, for all memoranda of law and for any other documents exceeding 50 pages.
+#+end_quote
+Provide two sets for the listed filings.
+** Confer and request conference before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-motion-prerequisite
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Discovery Disputes
+:END:
+#+begin_quote
+discovery motions may not be filed until the parties have (i) conferred to attempt to resolve the dispute and (ii) requested a discovery conference with the Court which was either denied or which conference did not resolve the dispute.
+#+end_quote
+Confer and request a court conference before filing a discovery motion.
+** Discovery conference request limited to two pages
+:PROPERTIES:
+:RULE_ID: discovery-request-two-pages
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: pages
+:LOCATOR: Discovery Disputes
+:END:
+#+begin_quote
+If a conference is requested, the party requesting the conference must submit a writing of not more than two pages in length to the Court on notice to counsel for all affected parties, including opposing counsel, explaining why there is a need for a conference on a discovery issue.
+#+end_quote
+Submit a reasoned request of at most two pages and notify affected counsel.
+** CNO available 48 hours after objection deadline
+:PROPERTIES:
+:RULE_ID: cno-48-hours
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 48
+:UNIT: hours
+:LOCATOR: Unopposed Motions / Certificates of No Objection
+:END:
+#+begin_quote
+If a motion has been filed, appropriate notice has been given, and no objection, responsive pleading, or request for an adjournment has filed on the docket or received by the movant within 48 hours after the objection deadline, the movant may file a certificate of no objection (“CNO”) with the proposed order attached as an exhibit.
+#+end_quote
+A movant may file a CNO after 48 hours without response.
+** File agenda 24 hours before calendar with six matters
+:PROPERTIES:
+:RULE_ID: chapter11-agenda
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 24
+:UNIT: hours
+:LOCATOR: Agendas
+:END:
+#+begin_quote
+In chapter 11 cases where six (6) or more matters are scheduled for the same hearing date, counsel for the debtor(s) shall file with the Court no less than twenty-four (24) hours in advance of the hearing an agenda
+#+end_quote
+File an agenda at least 24 hours before a Chapter 11 hearing with six or more matters.
 
 * Verification
