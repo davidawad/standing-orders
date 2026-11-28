@@ -1,0 +1,69 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ptab",
+  "robots": {
+    "url": "https://www.uspto.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.uspto.gov/about-us/organizational-offices/patent-trial-and-appeal-board",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.uspto.gov/patents/ptab/resources",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.uspto.gov/patents/ptab/trial-practice-guide"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.uspto.gov/patents/ptab/latest-developments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.uspto.gov/patents/ptab/hearings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.uspto.gov/patents/ptab/hearings",
+          "https://www.uspto.gov/sites/default/files/documents/PTAB-Hearing-Guide.pdf?MURL=PTABHearingGuide"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.uspto.gov/patents/ptab/procedures/standard-operating-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.uspto.gov/patents/ptab/procedures/standard-operating-procedures",
+      "reason": "SOP 1-4 describe internal judge assignment, precedent designation, remand, and decision-review processes; none establishes judge-specific chambers rules or a party practice guide."
+    },
+    {
+      "url": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "reason": "Index of adjudicative decisions, not standing orders or practice directions."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The PTAB publishes a single APJ roster and no per-judge chambers or standing-order pages. APJs are agency adjudicators; the public board-wide practice materials are the Trial Practice Guide and oral-hearing resources. No case-number initials are published on the official judge page. The source pages expose content as ordinary HTML and direct links."
+}
