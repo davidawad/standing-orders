@@ -1,0 +1,428 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vid",
+  "robots": {
+    "url": "https://www.vid.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vid.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/honorable-[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15373-robert-anthony-malloy",
+      "url": "https://www.vid.uscourts.gov/content/honorable-robert-molloy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9628-ruth-miller",
+      "url": "https://www.vid.uscourts.gov/content/honorable-ruth-miller",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-evan-rikhye",
+      "url": "https://www.vid.uscourts.gov/content/honorable-evan-rikhye",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-emile-henderson-iii",
+      "url": "https://www.vid.uscourts.gov/content/honorable-emile-henderson-iii",
+      "read": {
+        "kind": "links",
+        "match": "/sites/vid/files/Cannon_Policies_and_Procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-g-alan-teague",
+      "url": "https://www.vid.uscourts.gov/content/honorable-alan-teague",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=3",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=4",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=5",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=6",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vid.uscourts.gov/standing-general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "robert-molloy": "15373-robert-anthony-malloy",
+    "evan-rikhye": "new-evan-rikhye",
+    "emile-henderson-iii": "new-emile-henderson-iii",
+    "alan-teague": "new-g-alan-teague",
+    "ruth-miller": "9628-ruth-miller"
+  },
+  "ignored": [
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/BKSTT2026.pdf",
+      "reason": "Hearing calendar or trustee roster, not a standing order."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/BKSTX2026.pdf",
+      "reason": "Hearing calendar or trustee roster, not a standing order."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/BKC%20Trustee%20Listing.pdf",
+      "reason": "Not a current standing or general order governing practice in this survey."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/local_rules/260130_Local%20Rules%20Criminal%20Procedure_effective%202.1.26[ECF%2010-2].pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/local_rules/260130_Local%20Rules%20Civil%20Procedure_effective%202.1.26[ECF%2010-1].pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/local_rules/260130_Local%20Bankruptcy%20Rules_effective%202.1.26[ECF%2010-3].pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/local_rules/260130_Local%20Rules%20for%20Certain%20Admiralty%20and%20Martime%20Claims_effective%202.1.26[ECF%2010-4].pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/local_rules/iop.pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/local_rules/Virap00.pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/StandingOrderreServiceProviderRequests.pdf",
+      "reason": "Circuit-wide CJA administration or payment order, not issued by the District Court of the Virgin Islands."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/ThirdCircuitCourtofAppeals-ReviewofCJAInterimPayments.pdf",
+      "reason": "Circuit-wide CJA administration or payment order, not issued by the District Court of the Virgin Islands."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/StandingOrderreSubmissionofInterimVouchersinBudgetedCases_0.pdf",
+      "reason": "Circuit-wide CJA administration or payment order, not issued by the District Court of the Virgin Islands."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/45th%20COVID-19%20Order%20Concerning%20Operations%20%28CARES%20Act%20Order%29.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/FORTY-THIRD%20OPERATIONAL%20COVID%20ORDER.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/42nd%20DVI%20COVID%20Operational%20Order.Docketed.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/41st%20%20COVID-19%20Order.%20Concerning%20Operations.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/40th%20DVI%20COVID%20Operational%20Order.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirty-Ninth%20Order%20COVID%20Order-CARES%20Act..pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirty-Eighth%20Operational%20Order%20Concerning%20COVID-19%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirty-Seventh%20Operational%20Order%20Concerning%20COVID-19%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirty-Sixth%20Operational%20Order%20Concerning%20COVID-19%20Outbreak%20-%20FINAL.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirty-Fifth%20COVID%20Order%20Cares%20Act.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirty-Fourth%20Operational%20Order%20Concerning%20COVID-19%20Outbreak%20%28Mar%202022%29.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Order%20-%20Thirty-Third%20Operational%20Order%20Concerning%20COVID-19%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/ThirtySecondCOVIDOrderOperation.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/ThirtyFirstCOVIDOrderCARESAct.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Thirtieth%20Operational%20Order%20Concerning%20COVID-19%20Outbreak.12.2021.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-Ninth%20Order%20Concerning%20Court%20Operations%20During%20COVID%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-Eighth%20Operational%20COVID%20Order.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-Seventh%20Order%20Concerning%20Court%20Operations%20During%20COVID%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-Sixth%20Order%20Concerning%20Court%20Operations%20During%20COVID%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-Fifth%20Order%20Concerning%20Operations%20of%20the%20District%20Court%20of%20the%20Virgin%20Islands.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/TwentFourthOrderCOVID-19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/TwentyThirdOrderCOVID-19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-SecondOrderCOVID-19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twenty-First%20Order%20Concerning%20Operations%20of%20DCVI%20During%20%20COVID-19%20Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/TWENTIETH%20OPERATIONAL%20COVID%20ORDER.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/NINETEENTH%20OPERATIONAL%20COVID%20ORDER.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/EIGHTEENTH%20OPERATIONAL%20COVID%20ORDER.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/21mc12%20General%20Order.pdf",
+      "reason": "Earlier highly sensitive document order superseded by the current 2025 sealed document order."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/SEVENTEENTH%20OPERATIONAL%20COVID%20ORDER.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Sixteenth%20Order%20Distribution.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/15thCOVIDOrder.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/FourteenthOrderConcerningOperations_COVID19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/ThirteenthOrderConcerningDCVIOperations.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Twelfth%20COVID%2019%20Order.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Eleventh%20COVID%20Order%20-%20FINAL.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Tenth%20Order%20COVID-19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/NinthOrderConcerningOperationsDuringCOVID19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/EigthOrderConcerningOperationsDuringCOVID19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Seventh%20OrderConcerningOperationsDuringCOVID.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/SecondOrderConcerningAccessDuringCOVID.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/SixthOrderConcerningOperationsCOVID19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/FifthOrderConcerningOperationsCOVID19.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/COVID-19FourthOrder.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/COVID-19ThirdOrderReVideoConf.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/TeleworkingOrderCovid%2019Outbreak.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/CoronaVirusOperationsOrder.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/CoronavirusAccessOrder.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/GeneralOrderBKRulesDec2017.pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/SecondHurricaneOrder.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/AmendedGeneralHurricaneOrder2017.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/HuricaneOrder2017.pdf",
+      "reason": "Archived emergency operations order from an earlier sequence, superseded by later numbered orders."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/OrderTo%20AmendBankruptcyLocalRules2016.pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Misc_2015-0012_USFWS_Forfeiture_of_Collateral_and_Mandatory_Appearances_Order.pdf",
+      "reason": "Forfeiture collateral schedule; administrative schedule, excluded by the survey brief."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Misc_2015-0011_NPS_Forfeiture_of_Collateral_and_Mandatory_Appearances_Order.pdf",
+      "reason": "Forfeiture collateral schedule; administrative schedule, excluded by the survey brief."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Order_AmendBankruptcyLocalRules_LocalBankruptcyRules.2014Amendments.pdf",
+      "reason": "Historical rule amendment; current local rules are published separately and supersede this amendment."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/Order%20Appointing%20Additional%20Members%20to%20CJA%20Panel.pdf",
+      "reason": "Circuit-wide CJA administration or payment order, not issued by the District Court of the Virgin Islands."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/general-ordes/CJA%20Panel%20Order%20of%20Appointment%202014.pdf",
+      "reason": "Circuit-wide CJA administration or payment order, not issued by the District Court of the Virgin Islands."
+    },
+    {
+      "url": "https://www.vid.uscourts.gov/sites/vid/files/CannonVacationTimeMemo.pdf",
+      "reason": "Staff vacation scheduling memo, not a chambers procedure or standing order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages expose plain links without JavaScript. The general-orders listing is paginated (page=1 through page=6) and retains archived COVID/hurricane orders, old local-rule amendments, schedules, and administrative material; ignored lists the links not collected. Current practice orders captured from these indexes are the 2025 sealed-document and 8 U.S.C. §1325 orders, the 46th and 44th COVID orders, the electronic-device policy, and the detainee appearance orders. Judge Henderson’s page links a PDF explicitly naming former Magistrate Judge George W. Cannon; it is stored under Cannon and is not attributed to Henderson. Per-judge case initials were confirmed from court docket headers and official opinions."
+}
