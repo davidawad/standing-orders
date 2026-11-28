@@ -17,13 +17,300 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Represented attorneys must use ECF unless excused for good cause, and pro se users need advance court approval to file electronically. The rules govern filing time, service, sealed documents, signatures, retention, technical failures, and public access. Filers remain responsible for deadlines, document security, and compliance with the filing requirements.
 
 * Rules
+** Attorneys must use ECF unless exempted
+:PROPERTIES:
+:RULE_ID: attorneys-use-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 1, p. 1
+:END:
+#+begin_quote
+Attorneys must utilize the ECF system, unless specifically exempted by the Court for good cause shown.
+#+end_quote
+Attorneys must file through ECF unless the court grants an exemption for good cause.
+
+** Pro se parties may use ECF only with prior authorization
+:PROPERTIES:
+:RULE_ID: pro-se-ecf-authorization
+:TOPIC: pro-se
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: prior Court authorization
+:LOCATOR: Rule 1, p. 1
+:END:
+#+begin_quote
+Pro se filers may (with prior Court authorization) utilize the ECF system but are not required to.
+#+end_quote
+Self-represented filers may opt into ECF after obtaining the court's prior approval.
+
+** Pro se filers without ECF must file with the Clerk by mail or delivery
+:PROPERTIES:
+:RULE_ID: pro-se-paper-filing
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se filer does not use ECF
+:LOCATOR: Rule 1, p. 1
+:END:
+#+begin_quote
+Pro se filers who do not utilize the ECF system shall file all documents with the Clerk of Court by U.S. Mail or personal delivery to the Clerk’s Office.
+#+end_quote
+Pro se parties who do not use ECF must submit all filings to the Clerk by mail or personal delivery.
+
+** Attorneys must use an individual PACER account for ECF
+:PROPERTIES:
+:RULE_ID: individual-pacer-account
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 2, p. 2
+:END:
+#+begin_quote
+The PACER username and password issued to an individual attorney, not a law firm or administrator, must be used for the retrieval and filing of official court documents.
+#+end_quote
+Each attorney must use their own PACER credentials to retrieve and file official documents.
+
+** Pro se ECF privileges require approval in each case
+:PROPERTIES:
+:RULE_ID: pro-se-ecf-case-specific
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se party seeks ECF privileges
+:LOCATOR: Rule 2, p. 2
+:END:
+#+begin_quote
+Pro Se Filing User privileges are case specific; pro se filers must seek prior Court approval in each unique case filed.
+#+end_quote
+A pro se filer must seek approval separately for every case.
+
+** Filing users must safeguard passwords
+:PROPERTIES:
+:RULE_ID: password-security
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 2, p. 2
+:END:
+#+begin_quote
+No attorney or other Filing User may knowingly permit or cause to permit a Filing User’s password to be used by anyone other than an authorized agent of that Filing User.
+#+end_quote
+Filing users must not knowingly allow anyone except their authorized agent to use their password.
+
+** Filing users must promptly respond to compromised passwords
+:PROPERTIES:
+:RULE_ID: compromised-password
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: user believes password security is compromised
+:LOCATOR: Rule 2, p. 2
+:END:
+#+begin_quote
+If an attorney or Filing User comes to believe the security of their existing password has been compromised, they should change that password immediately via www.pacer.gov and notify the CM/ECF Help Desk at (866) 867-3169 or (866) 222-2104.
+#+end_quote
+On suspected compromise, the user should immediately change the password and notify the Help Desk.
+
+** ECF filing is complete upon electronic notice
+:PROPERTIES:
+:RULE_ID: filing-completion-notice
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 3, p. 3
+:END:
+#+begin_quote
+Electronic transmission of a document to the ECF system consistent with these rules, together with the transmission of a “Notice of Electronic Filing” from the Court, constitutes filing of the document for all purposes of the Federal Rules of Civil Procedure, Federal Rules of Criminal Procedure, and the Local Rules of this Court, and constitutes entry of the document on the docket kept by the clerk under Federal Rules of Civil Procedure 58 and 79 and Federal Rules of Criminal Procedure 49 and 55.
+#+end_quote
+The transmission and the court's Notice of Electronic Filing constitute filing and docket entry.
+
+** Electronic filings are timely only before midnight local time
+:PROPERTIES:
+:RULE_ID: ecf-midnight-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 12
+:UNIT: hours
+:CONDITION: unless the Court sets a specific time
+:LOCATOR: Rule 3, p. 3
+:END:
+#+begin_quote
+Filing must be completed before midnight local time where the Court is located to be considered timely filed that day unless a specific time is set by the Court.
+#+end_quote
+Unless the court orders a specific time, an ECF filing must be completed before midnight at the court's location.
+
+** Filers must calculate response deadlines themselves
+:PROPERTIES:
+:RULE_ID: calculate-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 3, p. 3
+:END:
+#+begin_quote
+The filer is responsible for calculating the response time under the federal and/or local rules. Any date generated by CM/ECF is a guideline only, and, if the Court has ordered the response to be filed on a date certain, the Court's order governs the response deadline.
+#+end_quote
+Do not rely on a CM/ECF generated date as controlling; calculate the deadline and follow any specific court order.
+
+** Filings larger than 35 MB must be divided into segments
+:PROPERTIES:
+:RULE_ID: segment-large-filings
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document exceeds 35 MB
+:LOCATOR: Rule 5, p. 5
+:END:
+#+begin_quote
+If the document exceeds 35.0 MB, then it must be divided into segments, with the first segment being the main document and all subsequent segments as attachments to the main document. Each segment should not exceed 35.0 MB.
+#+end_quote
+Divide larger documents into a main-document segment and attachment segments, each no larger than 35 MB.
+
+** Sealed filings must be submitted electronically as sealed PDF attachments
+:PROPERTIES:
+:RULE_ID: sealed-ecf-pdf
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: court orders or allows sealing, or law requires sealing
+:LOCATOR: Rule 6, p. 6
+:END:
+#+begin_quote
+When the Court has ordered or otherwise allowed a document to be filed under seal, or when the law requires a document to be sealed (e.g., 18 U.S.C. §3509(d); Fed. R. Crim. P. 6(e)), the document shall be electronically filed. The sealed PDF document must be attached to the event.
+#+end_quote
+File a sealed document electronically as a PDF attached to the relevant event.
+
+** Filing users are responsible for redaction and sealing
+:PROPERTIES:
+:RULE_ID: sealed-redaction-responsibility
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 6, p. 6
+:END:
+#+begin_quote
+Filing Users must bear ultimate responsibility for ensuring that information is properly redacted and/or sealed.
+#+end_quote
+The filer must ensure sensitive information is properly redacted or sealed.
+
+** Retain scanned signed originals for five years after final resolution
+:PROPERTIES:
+:RULE_ID: retain-originals
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: manually signed original scanned into ECF
+:LOCATOR: Rule 7, p. 7
+:END:
+#+begin_quote
+Manually signed original documents scanned into the system by the attorney or party must be maintained by the filer for 5 years after final resolution of the action, including final disposition of all appeals.
+#+end_quote
+Keep scanned manually signed originals for five years after the action and all appeals are finally resolved.
+
+** Electronic signature name must match the filing user's login id
+:PROPERTIES:
+:RULE_ID: signature-login-match
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 8, p. 8
+:END:
+#+begin_quote
+The “s/” name on the document and the filer’s login id must be the same or the document will be stricken.
+#+end_quote
+The signature name on the document must match the filing user's login id.
+
+** Serve paper copies on exempt attorneys and nonregistered pro se users
+:PROPERTIES:
+:RULE_ID: paper-service-non-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 9, p. 9
+:END:
+#+begin_quote
+A paper copy of any electronically filed document should be served upon attorneys who are exempted from utilizing the ECF system, as set out in Electronic Case Filing Rule 1, and pro se users not registered for electronic service.
+#+end_quote
+Provide paper service to exempt attorneys and pro se parties who are not registered for electronic service.
+
+** Technical problems on the filer's end do not excuse an untimely filing
+:PROPERTIES:
+:RULE_ID: filer-side-failure-not-excuse
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 11, p. 11
+:END:
+#+begin_quote
+Problems on the filer’s end such as issues with the filer’s Internet Service Provider (ISP), or hardware/software problems do not constitute a technical failure or excuse an untimely filing.
+#+end_quote
+An ISP or hardware/software problem on the filer's side is not a qualifying technical failure.
+
+** Move for leave by noon on the next court business day after a filer-side missed deadline
+:PROPERTIES:
+:RULE_ID: technical-failure-motion-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:CONDITION: motion seeks leave after filer-side problem caused missed deadline; include signed declaration
+:LOCATOR: Rule 11, p. 11
+:END:
+#+begin_quote
+If a party misses a filing deadline because of such problems, a motion for leave to file instanter, accompanied by a signed declaration stating the reason for missing the deadline, must be filed no later than 12:00 noon of the first day on which the Court is open for business following the original filing deadline.
+#+end_quote
+File the motion and signed explanation by noon on the next business day after the deadline.
+
+** Provide complete citations even when using hyperlinks
+:PROPERTIES:
+:RULE_ID: complete-hyperlink-citations
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13, p. 13
+:END:
+#+begin_quote
+Hyperlinks to cited authority may not replace standard citation format. Complete citations must be included in the text of the filed document.
+#+end_quote
+Include the full citation in the filing; a hyperlink alone is insufficient.
 
 * Verification

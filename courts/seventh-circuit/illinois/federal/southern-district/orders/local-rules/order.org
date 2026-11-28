@@ -17,13 +17,501 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Local Rules and appendices govern civil and criminal proceedings in the Southern District of Illinois from September 22, 2025, and supersede prior local rules. They set filing, disclosure, motion, discovery, trial, and attorney practice requirements. Particularly, parties must redact sensitive identifiers, meet and confer on discovery disputes, follow prescribed motion deadlines and formats, and prepare required pretrial submissions.
 
 * Rules
+** A filing that requires a fee must include the fee or an in forma pauperis motion
+:PROPERTIES:
+:RULE_ID: filing-fee-or-ifp
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 3.1(a)(1), p. 6
+:END:
+#+begin_quote
+Any document submitted for filing for which a filing fee is required must be accompanied by either the appropriate fee or a motion for leave to proceed in forma pauperis in accordance with subparagraph (b) of this Rule.
+#+end_quote
+Submit the required fee or an in forma pauperis motion with a fee-bearing filing.
+
+** Electronic filers must pay required fees through Pay.gov
+:PROPERTIES:
+:RULE_ID: paygov-fees
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: electronic filing and a filing, pro hac vice, or notice-of-appeal fee is due
+:LOCATOR: Rule 3.1(a)(2), p. 6
+:END:
+#+begin_quote
+All electronic filers are required to use the Pay.gov internet payment module in the Case Management/Electronic Case Filing (CM/ECF) system.
+#+end_quote
+Electronic filers must use the CM/ECF Pay.gov module for court fees.
+
+** Pro se parties must obtain permission in each case to use CM/ECF
+:PROPERTIES:
+:RULE_ID: pro-se-ecf-per-case
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se party seeks electronic filing
+:LOCATOR: Rule 3.1(a)(3), p. 6
+:END:
+#+begin_quote
+Pro se parties must file a motion for permission in each case to use the CM/ECF system and may pay by credit card, money order, or check made payable to “Clerk, U.S. District Court.”
+#+end_quote
+A self-represented party must request ECF permission separately in every case.
+
+** Unrepresented paper filings must follow the prescribed format
+:PROPERTIES:
+:RULE_ID: paper-original-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se filer not authorized to use CM/ECF
+:LOCATOR: Rule 5.1(a), p. 7
+:END:
+#+begin_quote
+All pleadings, motions, documents, and other paper originals presented for filing by a party proceeding pro se (who has not been authorized by the Court to use the CM/ECF system) shall be on 8 ½” x 11” white paper of good quality, flat and unfolded, and shall be plainly typewritten, printed, or prepared by a clearly legible duplication process and double-spaced, except for quoted material.
+#+end_quote
+Paper originals from pro se filers without ECF authorization must use letter-sized white paper and be legible and double-spaced.
+
+** Represented parties must file electronically unless exempted for good cause
+:PROPERTIES:
+:RULE_ID: represented-parties-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party is represented by counsel
+:LOCATOR: Rule 5.1(b)(1), p. 7
+:END:
+#+begin_quote
+All parties represented by counsel must file documents by electronic means that comply with procedures established by the Court unless specifically exempted for good cause shown.
+#+end_quote
+Represented parties must use the court's electronic filing procedures unless the court grants an exemption.
+
+** Electronic filings must be completed before midnight Central Time
+:PROPERTIES:
+:RULE_ID: local-ecf-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless Court sets a specific time
+:LOCATOR: Rule 5.1(b)(3), p. 7
+:END:
+#+begin_quote
+Filing a document electronically does not alter the filing deadline for that document. Filing must be completed before midnight (Central Time) to be considered timely filed that day unless a specific time is set by the Court.
+#+end_quote
+ECF does not extend a filing deadline; absent a specific court-set time, complete the filing before midnight Central Time.
+
+** Parties must omit or redact personal identifiers from filed documents
+:PROPERTIES:
+:RULE_ID: redact-personal-identifiers
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 5.1(c)(1)-(2), p. 7
+:END:
+#+begin_quote
+parties shall refrain from including, or shall redact where inclusion is necessary, personal identifiers from all pleadings filed with the Clerk of Court
+#+end_quote
+Parties and counsel are responsible for removing or redacting personal identifiers in pleadings and exhibits.
+
+** File a public redacted version when a filing contains personal data identifiers
+:PROPERTIES:
+:RULE_ID: public-redacted-version
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: a document contains personal data identifiers
+:LOCATOR: Rule 5.1(c)(3), p. 8
+:END:
+#+begin_quote
+In compliance with the E-Government Act of 2002, a party wishing to file a document containing personal data identifiers must file a redacted version in the public file (file electronically for CM/ECF cases or manually for non-CM/ECF cases).
+#+end_quote
+The public docket must contain a redacted version of a document containing personal data identifiers.
+
+** File a disclosure statement with the party's first filing addressed to the court
+:PROPERTIES:
+:RULE_ID: disclosure-statement-first-filing
+:TOPIC: other
+:PROPOSED_TOPIC: disclosure-statements
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: statement required by Fed. R. Civ. P. 7.1(a)
+:LOCATOR: Rule 7.1-1(b)(1)(A), p. 15
+:END:
+#+begin_quote
+file a disclosure statement as required by Fed. R. Civ. P. 7.1(a)(1) and/or (a)(2) with its first appearance, pleading, petition, application, motion, notice, response, or other request addressed to the Court
+#+end_quote
+File the required disclosure statement with the first appearance or other request to the court.
+
+** Promptly supplement disclosure statements after specified ownership or citizenship changes
+:PROPERTIES:
+:RULE_ID: supplement-disclosure-statement
+:TOPIC: other
+:PROPOSED_TOPIC: disclosure-statements
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: covered ownership or citizenship information changes
+:LOCATOR: Rule 7.1-1(b)(1)(B), p. 15
+:END:
+#+begin_quote
+promptly file a supplemental disclosure statement that identifies (i) any change of ownership of a nongovernmental corporate party or intervenor that results in a previously undisclosed entity or individual owning 10% or more of its stock or having 10% or more ownership interest, and/or (ii) any change of citizenship of an individual or entity whose citizenship is attributed to a party or intervenor.
+#+end_quote
+Update the statement promptly when a qualifying ownership or attributed citizenship change occurs.
+
+** Prisoners seeking in forma pauperis status must list their prior lawsuits
+:PROPERTIES:
+:RULE_ID: prisoner-lawsuit-history
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: prisoner seeks in forma pauperis status and history is not already in complaint or petition
+:LOCATOR: Rule 8.1(a)(2)(B), p. 16
+:END:
+#+begin_quote
+any prisoner seeking to proceed in forma pauperis must provide a complete list of all lawsuits the prisoner has filed in state or federal court while serving a term of imprisonment, including previous terms of imprisonment.
+#+end_quote
+The prisoner must disclose all state and federal lawsuits filed during any term of imprisonment.
+
+** Prisoner pleadings must be written and signed
+:PROPERTIES:
+:RULE_ID: prisoner-pleading-form
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pleading filed by prisoner
+:LOCATOR: Rule 8.1(b)(1), p. 17
+:END:
+#+begin_quote
+A complaint, petition, or motion filed by a prisoner shall be in writing (typed or legibly written) and signed.
+#+end_quote
+Prisoner complaints, petitions, and motions must be legible and signed.
+
+** Social Security review cases have no oral argument unless ordered
+:PROPERTIES:
+:RULE_ID: social-security-no-argument
+:TOPIC: oral-argument
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: action reviewing a final Social Security decision, unless Court orders otherwise
+:LOCATOR: Rule 9.1(c), p. 18
+:END:
+#+begin_quote
+There will be no oral argument in cases that fall within the scope of this Local Rule unless otherwise ordered by the Court.
+#+end_quote
+Oral argument is not held in covered Social Security cases unless the court orders it.
+
+** File documents requiring leave as exhibits to the leave motion
+:PROPERTIES:
+:RULE_ID: leave-document-exhibit
+:TOPIC: other
+:PROPOSED_TOPIC: leave-to-file
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Rule 15.1(a)(1), p. 18
+:END:
+#+begin_quote
+Any document that requires leave of the Court for filing must be filed on the docket as an exhibit to the motion requesting leave.
+#+end_quote
+Attach the proposed filing to the motion seeking leave.
+
+** A party granted leave must separately file the authorized document
+:PROPERTIES:
+:RULE_ID: separately-file-authorized-document
+:TOPIC: other
+:PROPOSED_TOPIC: leave-to-file
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: Court grants leave to file
+:LOCATOR: Rule 15.1(a)(3), p. 18
+:END:
+#+begin_quote
+Should the Court grant leave to file the document, it is the requesting party’s responsibility to file the document as a separate docket entry for it to be considered a part of the record and given full effect, within whatever timeframe the Court deems appropriate.
+#+end_quote
+After leave is granted, the requesting party must docket the document separately by the court's deadline.
+
+** Amended pleadings must include all claims and parties
+:PROPERTIES:
+:RULE_ID: complete-amended-pleading
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: amended pleading
+:LOCATOR: Rule 15.1(b)(1), p. 18
+:END:
+#+begin_quote
+Amendment by interlineation is not permitted. An amended pleading must contain all claims against all parties, as if starting anew.
+#+end_quote
+File a complete amended pleading; amendment by interlineation is not allowed.
+
+** Mark new or amended pleading material by underlining or redline
+:PROPERTIES:
+:RULE_ID: mark-amended-material
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: proposed amended pleading, except appointed counsel for previously unrepresented party
+:LOCATOR: Rule 15.1(b)(2), p. 18
+:END:
+#+begin_quote
+All new or amended material in a proposed amended pleading must be underlined or submitted in redlined form.
+#+end_quote
+Identify proposed changes with underlining or a redline.
+
+** Civil dismissal, pleading, and summary judgment motions have a 100-day cutoff
+:PROPERTIES:
+:RULE_ID: civil-motion-cutoff
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: motion to dismiss, judgment on pleadings, or summary judgment
+:LOCATOR: Rule 7.1(b)(1)(C), p. 14
+:END:
+#+begin_quote
+All civil motions to dismiss, for judgment on the pleadings, and for summary judgment must be filed no later than 100 days before the trial date or, if no trial date has been set, before the first day of the presumptive trial month.
+#+end_quote
+File these motions by the 100-day cutoff or, if no trial date exists, before the presumptive trial month begins.
+
+** Parties must confer at least 21 days before a scheduling conference
+:PROPERTIES:
+:RULE_ID: pre-scheduling-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 21
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Rule 16.2(a), p. 21
+:END:
+#+begin_quote
+At least 21 days before any scheduling conference set by the Court, the attorneys (and any unrepresented parties) must confer in accordance with Fed. R. Civ. P. 26(f).
+#+end_quote
+Counsel and unrepresented parties must hold the Rule 26(f) conference at least 21 days before the scheduling conference.
+
+** File a joint report within 14 days after the conference and at least 7 days before scheduling
+:PROPERTIES:
+:RULE_ID: scheduling-joint-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: Rule 16.2(a), p. 21
+:END:
+#+begin_quote
+Within 14 days after conferring, and at least 7 days before the date of the scheduling conference, a jointly prepared report must be submitted to the judge before whom the conference is set.
+#+end_quote
+Submit the joint report to the assigned judge within both stated time limits.
+
+** Do not file written discovery requests and responses with the Clerk
+:PROPERTIES:
+:RULE_ID: discovery-not-filed
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 26.1(b)(1), p. 25
+:END:
+#+begin_quote
+Interrogatories under Fed. R. Civ. P. 33 and the objections and answers thereto, requests for production or inspection under Fed. R. Civ. P. 34 and the objections and responses thereto
+#+end_quote
+Serve written discovery on the other parties but do not docket it.
+
+** Make good-faith efforts to confer before filing a discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-dispute-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 26.1(c)(2), p. 26
+:END:
+#+begin_quote
+The parties must make good faith efforts to timely meet and confer on any discovery dispute before filing a motion with the Court.
+#+end_quote
+Attempt a timely good-faith conference before asking the court to resolve a discovery dispute.
+
+** Discovery motions must certify conference efforts and describe the conference
+:PROPERTIES:
+:RULE_ID: discovery-motion-certification
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: except pro se prisoner cases
+:LOCATOR: Rule 26.1(c)(3), p. 26
+:END:
+#+begin_quote
+this Court shall hereafter refuse to hear any and all motions for discovery and production of documents under Rules 26 through 37 of the Federal Rules of Civil Procedure, unless the motion includes a certification that: (1) after consultation in person or by telephone or videoconference and good faith attempts to resolve differences, they are unable to reach an accord, or (2) counsel’s attempts to engage in such consultation were unsuccessful due to no fault of counsel’s.
+#+end_quote
+Certify a completed unsuccessful conference or efforts to arrange one; the requirement does not apply to pro se prisoner cases.
+
+** Attach disputed discovery or quote it verbatim in a discovery motion
+:PROPERTIES:
+:RULE_ID: attach-discovery-at-issue
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 26.1(c)(4), p. 26
+:END:
+#+begin_quote
+Any discovery motion filed pursuant to Fed. R. Civ. P. 26 through 37 shall have attached to it or the accompanying memorandum a copy of the actual discovery documents that are the subject of the motion or, in the alternative, set out in the memorandum a verbatim recitation of each interrogatory, request, answer, response, and/or objection that is the subject of the motion.
+#+end_quote
+Include the disputed discovery documents or reproduce each disputed item verbatim in the memorandum.
+
+** Serve written discovery in Microsoft Word format
+:PROPERTIES:
+:RULE_ID: written-discovery-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: except incarcerated pro se litigants, who may serve legible paper copies
+:LOCATOR: Rule 26.1(d)(1), p. 26
+:END:
+#+begin_quote
+Written discovery pursuant to Fed. R. Civ. P. 33, 34, and 36 shall be served on the responsive party in Microsoft Word format.
+#+end_quote
+Serve interrogatories, requests for production, and requests for admission as Word documents, subject to the stated incarcerated pro se exception.
+
+** Summary judgment briefs must include separately numbered, record-cited material facts
+:PROPERTIES:
+:RULE_ID: summary-judgment-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 56.1(a), p. 29
+:END:
+#+begin_quote
+Briefs in support of a motion for summary judgment must contain a Statement of Material Facts
+#+end_quote
+Support each asserted material fact with its own numbered paragraph and specific record citations, including page numbers.
+
+** Summary judgment oppositions must respond paragraph by paragraph
+:PROPERTIES:
+:RULE_ID: summary-judgment-response-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 56.1(b), p. 30
+:END:
+#+begin_quote
+Briefs in opposition to a motion for summary judgment must contain a Response to Statement of Material Facts. The response shall contain corresponding paragraphs to the Statement of Material Facts that state whether the fact is: (1) admitted; (2) disputed; (3) admitted in part and disputed in part (specifying which part is admitted and which part is disputed); or (4) not supported by the record citation.
+#+end_quote
+Respond to each numbered fact and identify whether it is admitted, disputed, partly admitted, or unsupported.
+
+** Uncontroverted facts in a summary judgment statement are deemed admitted
+:PROPERTIES:
+:RULE_ID: uncontroverted-facts-admitted
+:TOPIC: summary-judgment
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 56.1(g), p. 30
+:END:
+#+begin_quote
+All material facts set forth in a Statement of Material Facts or a Statement of Additional Material Facts shall be deemed admitted for purposes of summary judgment unless specifically disputed.
+#+end_quote
+Specifically dispute any material fact that should not be treated as admitted.
+
+** File a party's proposed jury instructions by email in Word format
+:PROPERTIES:
+:RULE_ID: jury-instructions-word-email
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Rule 51.1(a), p. 28
+:END:
+#+begin_quote
+In both civil and criminal cases, an electronic version of a party’s proposed jury instructions should be submitted by email to the presiding judge in Microsoft Word format.
+#+end_quote
+Email proposed instructions to the presiding judge in an editable Word document.
+
+** Do not communicate with jurors before or during trial
+:PROPERTIES:
+:RULE_ID: no-juror-contact
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Rule 53.1(a), p. 28
+:END:
+#+begin_quote
+Before and during trial, no attorney, party, or representative of either shall contact, converse, or otherwise communicate with a juror or potential juror on any subject, whether pertaining to the case or not.
+#+end_quote
+No attorney, party, or representative may communicate with a sitting or potential juror before or during trial.
+
+** Promptly notify chambers when a scheduled civil jury case is settled or disposed
+:PROPERTIES:
+:RULE_ID: jury-trial-settlement-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Rule 54.1(a), p. 28
+:END:
+#+begin_quote
+Whenever a civil case which has been set for jury trial is disposed of or settled by the parties, counsel shall immediately inform the chambers of the judge before whom the case is pending.
+#+end_quote
+Notify the judge's chambers immediately if a civil jury case settles or is otherwise disposed of.
+
+** File a request for costs within 30 days after judgment
+:PROPERTIES:
+:RULE_ID: costs-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: costs
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 54.2(c), p. 29
+:END:
+#+begin_quote
+Unless separately authorized by federal statute, a request for costs must be filed no later than 30 days after the entry of judgment.
+#+end_quote
+Absent separate statutory authority, request costs within 30 days after judgment.
 
 * Verification

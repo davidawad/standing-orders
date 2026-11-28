@@ -17,13 +17,353 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These procedures govern civil cases assigned a presumptive trial month, subject to case-specific court orders. They set scheduling, discovery, pretrial, and motion deadlines. Counsel and unrepresented parties must meet before scheduling and submit joint reports and pretrial orders, while discovery is conditioned on disclosures and conferral.
 
 * Rules
+** Track A trial settings are 8 to 10 months after first appearance or default
+:PROPERTIES:
+:RULE_ID: track-a-trial-setting
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: Track A
+:LOCATOR: Scheduling Practice, p. 1
+:END:
+#+begin_quote
+Track A cases are set for trial 8 to 10 months after the date of first appearance by a defendant or default.
+#+end_quote
+Track A cases ordinarily receive a trial setting 8 to 10 months after first appearance or default.
+
+** Track B trial settings are 11 to 14 months after first appearance or default
+:PROPERTIES:
+:RULE_ID: track-b-trial-setting
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: Track B
+:LOCATOR: Scheduling Practice, p. 1
+:END:
+#+begin_quote
+Track B cases are set for trial 11 to 14 months after the date of first appearance by a defendant or default.
+#+end_quote
+Track B cases ordinarily receive a trial setting 11 to 14 months after first appearance or default.
+
+** Track C trial settings are 15 to 18 months after first appearance or default
+:PROPERTIES:
+:RULE_ID: track-c-trial-setting
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: Track C
+:LOCATOR: Scheduling Practice, p. 1
+:END:
+#+begin_quote
+Track C cases are set for trial 15 to 18 months after the date of first appearance by a defendant or default.
+#+end_quote
+Track C cases ordinarily receive a trial setting 15 to 18 months after first appearance or default.
+
+** Track D trial settings are 19 to 24 months after first appearance or default
+:PROPERTIES:
+:RULE_ID: track-d-trial-setting
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: Track D
+:LOCATOR: Scheduling Practice, p. 1
+:END:
+#+begin_quote
+Track D cases are set for trial 19 to 24 months after the date of first appearance by a defendant or default.
+#+end_quote
+Track D cases ordinarily receive a trial setting 19 to 24 months after first appearance or default.
+
+** Counsel and unrepresented parties must meet at least 21 days before scheduling conference
+:PROPERTIES:
+:RULE_ID: pre-scheduling-meet
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:CONDITION: unless case is exempt under SDIL-LR 26.1(a)
+:LOCATOR: Scheduling Practice, p. 2
+:END:
+#+begin_quote
+Except in cases exempted under SDIL-LR 26.1(a), the attorneys and any unrepresented parties must meet in accord with SDIL-LR 16.2(a) at least 21 days before any scheduling conference set by the Court to candidly discuss the issues in the case and potential discovery needs.
+#+end_quote
+Counsel and unrepresented parties must confer about case issues and discovery needs at least 21 days before the scheduling conference, unless exempt.
+
+** Participants must discuss mediation and try to agree on a mediator
+:PROPERTIES:
+:RULE_ID: mediation-mediator-discussion
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:CONDITION: case referred to Mediation Program
+:LOCATOR: Scheduling Practice, p. 2
+:END:
+#+begin_quote
+Additionally, if the case has been referred into the Mediation Program, the attorneys and any unrepresented parties shall confer about the Mediation Program and attempt to agree upon a mediator.
+#+end_quote
+If the case is referred to mediation, discuss the program and attempt to select a mediator.
+
+** Submit the joint report within 14 days after the meeting
+:PROPERTIES:
+:RULE_ID: joint-report-14-days
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Scheduling Practice, p. 2
+:END:
+#+begin_quote
+Within 14 days after this meeting, and at least 7 days before the scheduling conference, the participants must submit a Joint Report of the Parties and Proposed Scheduling and Discovery Order via email to the assigned judge or magistrate judge.
+#+end_quote
+The participants must email the joint report and proposed order within 14 days after their meeting.
+
+** Submit the joint report at least 7 days before scheduling conference
+:PROPERTIES:
+:RULE_ID: joint-report-7-days
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Scheduling Practice, p. 2
+:END:
+#+begin_quote
+Within 14 days after this meeting, and at least 7 days before the scheduling conference, the participants must submit a Joint Report of the Parties and Proposed Scheduling and Discovery Order via email to the assigned judge or magistrate judge.
+#+end_quote
+The report and proposed order must also arrive at least seven days before the scheduling conference.
+
+** Track B, C, and D scheduling conferences occur within 40 days after track assignment
+:PROPERTIES:
+:RULE_ID: track-bcd-scheduling-conference
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:CONDITION: Track B, C, or D
+:LOCATOR: Scheduling Practice, p. 2
+:END:
+#+begin_quote
+All track B, C, and D cases will be set for a scheduling and discovery conference before the Court within 40 days after the track has been set.
+#+end_quote
+The court sets a scheduling and discovery conference within 40 days after assigning a B, C, or D track.
+
+** Submit the final pretrial order three days before final pretrial conference
+:PROPERTIES:
+:RULE_ID: final-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 3
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Scheduling Practice, p. 2
+:END:
+#+begin_quote
+The parties shall confer and jointly submit a Final Pretrial Order 3 days before the date of the final pretrial conference unless otherwise directed by the presiding judge.
+#+end_quote
+The parties must confer and jointly submit their final pretrial order three days before the conference unless the judge directs otherwise.
+
+** Complete discovery no later than 130 days before the presumptive trial month
+:PROPERTIES:
+:RULE_ID: discovery-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:VALUE: 130
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Disclosures and Discovery Practice, p. 3
+:END:
+#+begin_quote
+The cut-off date for all discovery, including experts and third parties, shall not be later than 130 days prior to the first day of the month of the presumptive trial date.
+#+end_quote
+All discovery, including expert and third-party discovery, must close by this deadline.
+
+** Do not seek discovery before making initial disclosures and conferring
+:PROPERTIES:
+:RULE_ID: discovery-after-own-disclosure-and-meet
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Disclosures and Discovery Practice, p. 3
+:END:
+#+begin_quote
+A party may not seek discovery from another source until: (a) the party seeking discovery has made its initial disclosures as required by Fed. R. Civ. P. 26(a), and (b) the parties have met and conferred as required by SDIL-LR 16.2(a).
+#+end_quote
+A party must first make its initial disclosures and complete the required conference before seeking discovery.
+
+** Do not seek discovery from a party before that party's disclosures are made or due
+:PROPERTIES:
+:RULE_ID: discovery-after-opponent-disclosure
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Disclosures and Discovery Practice, p. 3
+:END:
+#+begin_quote
+A party may not seek discovery from another party before such disclosures have been made by, or are due from, the other party.
+#+end_quote
+Discovery from another party must wait until that party has made its initial disclosures or they are due.
+
+** Certain civil motions must be supported by a brief
+:PROPERTIES:
+:RULE_ID: specified-motions-brief
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: motion to remand, dismiss, for judgment on pleadings, summary judgment, or post-trial motion
+:LOCATOR: Motion Practice, p. 3
+:END:
+#+begin_quote
+Motions to remand, motions to dismiss, motions for judgment on the pleadings, motions for summary judgment, and all post-trial motions shall be supported by a brief.
+#+end_quote
+Support each listed motion with a brief; the motion and brief may be combined.
+
+** Responses to specified motions are due within 30 days after service
+:PROPERTIES:
+:RULE_ID: specified-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Motion Practice, p. 4
+:END:
+#+begin_quote
+Adverse parties have 30 days after the service of a motion/brief to file a response.
+#+end_quote
+An adverse party has 30 days after service to respond to the specified motions.
+
+** Specified motions and responses are limited to 20 pages
+:PROPERTIES:
+:RULE_ID: specified-motion-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: Motion Practice, p. 4
+:END:
+#+begin_quote
+Motions/briefs and responses shall be no longer than 20 double-spaced typewritten pages in 12-point font.
+#+end_quote
+The motion or brief and its response may not exceed 20 pages, with double spacing and 12-point type.
+
+** Replies are disfavored, limited to five pages, and due within 14 days
+:PROPERTIES:
+:RULE_ID: specified-motion-reply
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:CONDITION: exceptional circumstances
+:LOCATOR: Motion Practice, p. 4
+:END:
+#+begin_quote
+Reply briefs are not favored and should be filed only in exceptional circumstances. Reply briefs, if any, shall be filed within 14 days of the service of a response and shall be no longer than 5 pages.
+#+end_quote
+Replies are disfavored, and any filed reply must meet the stated deadline and five-page limit.
+
+** Sur-replies are not permitted
+:PROPERTIES:
+:RULE_ID: no-sur-replies
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Motion Practice, p. 4
+:END:
+#+begin_quote
+Sur-reply briefs are not permitted.
+#+end_quote
+Parties may not file sur-replies.
+
+** Responses to other motions are due within 14 days after service
+:PROPERTIES:
+:RULE_ID: other-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: motion is not one of the listed motions requiring a brief
+:LOCATOR: Motion Practice, p. 4
+:END:
+#+begin_quote
+A party opposing such a motion shall have 14 days after service to file a written response.
+#+end_quote
+An opposing party has 14 days to respond to other motions.
+
+** A party seeking oral argument must file a motion explaining why
+:PROPERTIES:
+:RULE_ID: request-oral-argument
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Motion Practice, p. 4
+:END:
+#+begin_quote
+Any party desiring oral argument on a motion shall file a formal motion and state the reason why oral argument is requested.
+#+end_quote
+Request oral argument by formal motion and state the reason for it.
 
 * Verification
