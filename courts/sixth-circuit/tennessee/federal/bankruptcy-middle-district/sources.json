@@ -1,0 +1,91 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "tnmb",
+  "robots": {
+    "url": "https://www.tnmb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tnmb.uscourts.gov/bankruptcy-judges",
+      "read": {
+        "kind": "links",
+        "match": "/content/honorable-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8958-randal-s-mashburn",
+      "url": "https://www.tnmb.uscourts.gov/content/honorable-randal-s-mashburn",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8959-charles-m-walker",
+      "url": "https://www.tnmb.uscourts.gov/content/honorable-charles-m-walker",
+      "read": {
+        "kind": "links",
+        "match": "/(sites/tnmb/files/(GUIDELINES_FOR_CASH_COLLATERAL_FINANCING_STIPS\\.pdf|SCHEDULING_STATUS_CONF_FOR_CH_11_CASES\\.pdf|Employment%20of%20Professionals\\.pdf|MOTION_FOR_DEFAULT_JUDGMENT\\.pdf|Mediations\\.pdf|Adversary%20Proceedings\\.pdf|NOTICE_-_SERVICE_OF_MOTIONS_TO_AVOID_LIENS\\.pdf)|person-vs-virtual-participation-court-hearings)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nancy-king",
+      "url": "https://www.tnmb.uscourts.gov/content/honorable-nancy-b-king",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tnmb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/tnmb/files/(tfr/(LBR%209013%20Motion%20Practice%20Procedures%207\\.28\\.25|adr_program)\\.pdf|Admin%20ECF%20Procedures%20-%20rev%202026-8\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tnmb.uscourts.gov/substantive-administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "/general-ordes/24-3_Admin%20Order_%20E-Orders%20Implementation\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tnmb.uscourts.gov/substantive-administrative-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "/general-ordes/(Administrative%20Order%2023-3\\.pdf|23-2_SubChapter%20V%20Claims%20Bar%20Date_Redacted\\.pdf|23-1_Standing_Order_Relating_to_Attorney_Fees_in_Chapter_13_Cases\\.pdf|Administrative%20Order%2022-5%20Order_Regarding_Procedures_Scheduling_Court%20Matters_And_Court_Appearances\\.pdf|2021-2_UST%20Monthly%20Operating%20Reports\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tnmb.uscourts.gov/substantive-administrative-orders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "/general-ordes/Admin_Order_19-3_Extend_Stay\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tnmb.uscourts.gov/substantive-administrative-orders?page=3",
+      "reason": "Reviewed the oldest page of the administrative-orders archive. Its entries concern superseded fee and local-rule orders, historical government-appropriations relief, fund handling, or other administrative subjects; no current standing or practice order was identified."
+    },
+    {
+      "url": "https://www.tnmb.uscourts.gov/court-info/local-rules-and-orders",
+      "reason": "The index also links local-rule compilations, rule-change summaries, general user handbooks, and forms. These are not separately issued standing or general orders; the 9013 motion procedures and ADR program are collected above."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court uses a Drupal site with server-rendered judge pages. Mashburn and King publish their procedures inline in their judge pages; Walker's page links to separate procedure PDFs and one shared virtual-hearing procedure page. The administrative-orders path is misspelled 'general-ordes' and is paginated; the oldest archive page was reviewed and skipped. robots.txt requests a 10-second crawl delay. Courtroom numbers correspond to the courtroom deputies listed on the judge pages. Case initials are not published on the checked judge or procedures pages."
+}
