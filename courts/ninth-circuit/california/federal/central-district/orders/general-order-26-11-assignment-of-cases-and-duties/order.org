@@ -17,13 +17,165 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order establishes assignment and reassignment procedures for criminal and civil cases in the Central District of California. It requires the government to identify qualifying complex criminal cases and file a notice of related supervised-release cases, and it requires parties to flag certain statewide or nationwide injunctive or declaratory actions. Parties must promptly report specified related cases and may object to a related-case notice within seven days.
 
 * Rules
+** Criminal charging documents should be filed where most charged conduct occurred
+:PROPERTIES:
+:RULE_ID: criminal-division-venue
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: absent extraordinary circumstances
+:LOCATOR: § I.A.1.a.(1)(a), p. 3
+:END:
+#+begin_quote
+Absent extraordinary circumstances, an indictment or information should be filed in the division in which the majority of the events, acts, or omissions giving rise to the crime or crimes charged occurred.
+#+end_quote
+The indictment or information should be filed in the division where most of the charged conduct occurred.
+
+** Government must identify qualifying complex criminal cases when filing the indictment
+:PROPERTIES:
+:RULE_ID: complex-criminal-case-notice
+:TOPIC: class-and-complex
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: at least 8 defendants or government case-in-chief evidence expected to exceed 12 trial days
+:LOCATOR: § I.A.1.b, p. 4
+:END:
+#+begin_quote
+If a criminal case includes eight or more defendants in the indictment or if the presentation of evidence (including cross-examination) in the government’s case-in-chief will exceed twelve trial days, the government must file with the Court, at the time the indictment is filed, a Notice of Complex Case that states which of these factors is present.
+#+end_quote
+The government must file the notice with the indictment when either complexity threshold is met and identify the applicable factor.
+
+** Government must file a related supervised-release notice in qualifying reentry cases
+:PROPERTIES:
+:RULE_ID: related-supervised-release-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: § 1326 charge against a defendant serving supervised release for a prior § 1325 or § 1326 violation in this district
+:LOCATOR: § I.A.2.c, p. 8
+:END:
+#+begin_quote
+When a criminal case charges a violation of 8 U.S.C. § 1326 against a defendant who is serving a term of supervised release in this district for a previous violation of 8 U.S.C. §§ 1325 or 1326, the government must promptly file a Notice of Related Supervised-Release Case.
+#+end_quote
+The government must promptly file the notice in a qualifying reentry case; the case is then directly assigned to the judge who imposed supervised release.
+
+** Identify statewide or nationwide relief on the Civil Cover Sheet when opening a case
+:PROPERTIES:
+:RULE_ID: broad-relief-cover-sheet
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:CONDITION: action seeks to bar or mandate statewide enforcement of state law or nationwide enforcement of federal law
+:LOCATOR: § I.B.1.f, p. 13
+:END:
+#+begin_quote
+If such relief is sought when the case is opened, the parties must identify on the Civil Cover Sheet that the remedy sought has implications beyond the parties before the Court or that the case seeks to bar or mandate statewide or nationwide enforcement of a state or federal law.
+#+end_quote
+When requesting this broad relief at filing, identify it on the Civil Cover Sheet.
+
+** Flag later-added statewide or nationwide relief on the caption and notify the Clerk
+:PROPERTIES:
+:RULE_ID: broad-relief-later-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: broad relief is sought after case opening
+:LOCATOR: § I.B.1.f, p. 13
+:END:
+#+begin_quote
+If such relief is sought after the case is opened, the parties must identify that prominently on the caption of their filing and give separate notice to the Clerk of the filing.
+#+end_quote
+If the relief is added later, highlight it in the filing caption and separately notify the Clerk.
+
+** Parties must promptly report related criminal cases involving common conduct or defendants
+:PROPERTIES:
+:RULE_ID: related-criminal-case-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § II.J.1.a, p. 21
+:END:
+#+begin_quote
+Whenever a criminal case previously filed and one or more informations or indictments later filed:
+(1)   arise out of the same conspiracy, common scheme, transaction, series of transactions, or events; or
+(2)   involve one or more defendants in common and would entail substantial duplication of labor in pretrial, trial, or sentencing proceedings if heard by different judges.
+#+end_quote
+Promptly file a notice when a later criminal filing meets either relatedness criterion.
+
+** Parties must promptly report related civil cases, except shared IP alone is insufficient
+:PROPERTIES:
+:RULE_ID: related-civil-case-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.J.1.b, p. 22
+:END:
+#+begin_quote
+Whenever a previously filed civil case and a later-filed civil case:
+(1)   arise from the same or a closely related transaction, happening, or event;
+(2)   call for determination of the same or substantially related or similar questions of law and fact; or
+(3)   for other reasons would entail substantial duplication of labor if heard by different judges.
+That cases may involve the same patent, trademark, or copyright does not, by itself, constitute a circumstance contemplated by subparagraphs b.(1), (2), or (3).
+#+end_quote
+Promptly file a notice when a later civil case meets one of these criteria; shared patent, trademark, or copyright alone does not qualify.
+
+** Parties must promptly report related civil-forfeiture and criminal cases
+:PROPERTIES:
+:RULE_ID: related-forfeiture-criminal-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § II.J.1.c, p. 22
+:END:
+#+begin_quote
+Whenever a civil forfeiture case and a criminal case:
+(1)   arise from the same or a closely related transaction, happening, or event;
+(2)   call for determination of the same or substantially related or similar questions of law and fact; or
+(3)   involve one or more defendants from the criminal case in common and would entail substantial duplication of labor if heard by different judges.
+#+end_quote
+Promptly file a notice when a civil forfeiture and criminal case satisfy any listed relationship criterion.
+
+** Parties may object to a related-case notice within seven days
+:PROPERTIES:
+:RULE_ID: related-case-objection-deadline
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 7
+:UNIT: days
+:CONDITION: after service of notice or first appearance in the case, whichever applies
+:LOCATOR: § II.J.1.b, p. 22
+:END:
+#+begin_quote
+The parties may file an objection to the Notice of Related Cases within seven days of being served with it or within seven days of first appearing in the case.
+#+end_quote
+A party may object within seven days after service or its first appearance.
 
 * Verification

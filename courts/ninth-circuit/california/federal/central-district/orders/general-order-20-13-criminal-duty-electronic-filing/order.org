@@ -17,13 +17,269 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order requires electronic filing through CM/ECF for District Judge Criminal Duty Matters filed by the United States Attorney’s Office, subject to participation and filing-event rules. It specifies how participating filers open cases, caption and submit initial documents, and handle sealed filings and later papers. Other criminal duty matters remain subject to the local rule requiring paper filing unless otherwise directed.
 
 * Rules
+** USAO criminal duty matters must be filed electronically
+:PROPERTIES:
+:RULE_ID: usao-duty-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: District Judge Criminal Duty Matters filed by the USAO
+:LOCATOR: opening paragraphs; § I, p. 2
+:END:
+#+begin_quote
+Under this General Order, documents relating to all criminal duty matters filed by the United States Attorney’s Office and handled by the district judges of this district must be filed electronically.
+#+end_quote
+The USAO must file documents for District Judge Criminal Duty Matters electronically through CM/ECF.
+
+** Non-USAO district judge duty filings remain paper unless directed otherwise
+:PROPERTIES:
+:RULE_ID: non-usao-duty-paper-filing
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: District Judge Criminal Duty Matters not filed by the USAO
+:LOCATOR: § I, p. 2
+:END:
+#+begin_quote
+District Judge Criminal Duty Matters not filed by the USAO remain subject to Local Criminal Rule 49-1.2(b)(4) and, if filed with the Court, must be presented to the Clerk for filing in paper format unless otherwise directed.
+#+end_quote
+For duty matters outside the USAO pilot, filing is in paper unless the court directs otherwise.
+
+** Only designated USAO attorneys may participate; advance notice is required
+:PROPERTIES:
+:RULE_ID: participating-filer-designation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: court-days
+:CONDITION: notice to the Clerk’s Office before designating a new user; only the United States Attorney and Assistant United States Attorneys may be designated
+:LOCATOR: § II.A, p. 3
+:END:
+#+begin_quote
+To designate new users as Participating Filers, the USAO must give at least one court day’s advance notice to the Clerk’s Office. Only the United States Attorney and Assistant United States Attorneys may be designated as Participating Filers.
+#+end_quote
+A newly designated participant requires one court day’s advance notice, and only the named USAO attorneys are eligible.
+
+** Open a CM/ECF duty case and put its number on every filing
+:PROPERTIES:
+:RULE_ID: open-duty-case-caption-number
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § II.B, p. 3
+:END:
+#+begin_quote
+To submit a criminal duty matter for review by a United States District Judge under this General Order, a Participating Filer must first open a new criminal duty matter case in the Court’s CM/ECF System.
+#+end_quote
+Open the matter in CM/ECF before submitting it to a district judge.
+
+** Add the assigned case number to each document caption
+:PROPERTIES:
+:RULE_ID: duty-case-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § II.B, p. 3
+:END:
+#+begin_quote
+After creating the case docket and obtaining a case number, the filer must add that case number to the caption of each document filed in that case.
+#+end_quote
+After obtaining the CM/ECF case number, include it in every document caption.
+
+** Use the generic application event when no narrow event applies
+:PROPERTIES:
+:RULE_ID: generic-duty-application-event
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: criminal
+:CONDITION: the document does not clearly fit one of the first three listed filing events
+:LOCATOR: § II.C, p. 3
+:END:
+#+begin_quote
+Everything that does not clearly fall within one of the first three, narrowly tailored events must be filed using the generic, “Application re District Judge Criminal Duty Matter” event.
+#+end_quote
+Use the generic application event for documents that do not fit the three specific events.
+
+** Grand jury empanelment notice is docket number one and is automatically sealed
+:PROPERTIES:
+:RULE_ID: grand-jury-notice-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: file as Dkt. No. 1; the notice and docket text are automatically sealed
+:LOCATOR: § II.C.1, p. 4
+:END:
+#+begin_quote
+When a new grand jury is empaneled, a Notice of Grand Jury Empanelment must be electronically filed as docket number one (Dkt. No. 1) in the case.
+#+end_quote
+File the notice as the first docket entry; a separate seal application is unnecessary because the notice and docket text are sealed automatically.
+
+** File related grand-jury papers in the same case without a CR-15 notice
+:PROPERTIES:
+:RULE_ID: grand-jury-subsequent-filings
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: subsequent documents relating to the empaneled grand jury
+:LOCATOR: § II.C.1, p. 4
+:END:
+#+begin_quote
+All subsequent documents relating to this grand jury, such as orders appointing the foreperson, excusing jurors and appointing alternates, and orders of discharge, must be filed in the same case.
+#+end_quote
+Keep later grand-jury documents in the same docket; no CR-15 notice is required for them.
+
+** File forfeiture extension stipulation first with proposed order attached
+:PROPERTIES:
+:RULE_ID: forfeiture-extension-filing
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: docket number one; attach a Proposed Order; neither case nor stipulation is under seal
+:LOCATOR: § II.C.2, p. 4
+:END:
+#+begin_quote
+A Stipulation to Extend the Civil Forfeiture Complaint Filing Deadline must be electronically filed as docket number one (Dkt. No. 1) in the case, with a Proposed Order lodged as an attachment to the Stipulation.
+#+end_quote
+File the stipulation first with the proposed order attached; this filing is not sealed.
+
+** File practice application first with proposed order attached
+:PROPERTIES:
+:RULE_ID: practice-application-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: docket number one; attach a Proposed Order; neither case nor application is under seal
+:LOCATOR: § II.C.3, p. 4
+:END:
+#+begin_quote
+An Application for Leave of Court to Practice Under Local Rule 83-2.1.4.1 must be electronically filed as docket number one (Dkt. No. 1) in the case, with a Proposed Order lodged as an attachment to the Application.
+#+end_quote
+File the application first with a proposed order attached; neither filing is sealed.
+
+** Other covered duty applications must state relief and attach a proposed order
+:PROPERTIES:
+:RULE_ID: other-duty-application
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: criminal
+:CONDITION: docket number one; application and attachments are automatically sealed
+:LOCATOR: § II.C.4, p. 5
+:END:
+#+begin_quote
+For all other types of criminal duty matters to be reviewed by a district judge, file an Application detailing the relief sought as docket number one (Dkt. No. 1) and lodge a Proposed Order as an attachment to the Application.
+#+end_quote
+For other covered matters, the initial application must explain the relief and include a proposed order.
+
+** Seek leave to keep other duty-application documents sealed
+:PROPERTIES:
+:RULE_ID: continued-sealing-leave
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: criminal
+:CONDITION: if documents should remain sealed after the proposed order is signed, seek leave in the initial application or a separate application at Dkt. No. 2 with proposed order attached
+:LOCATOR: § II.C.4, p. 5
+:END:
+#+begin_quote
+leave of court must be sought if the filer believes that documents filed in the case should remain under seal after the Proposed Order has been signed.
+#+end_quote
+The automatic seal is temporary for these applications; request leave to maintain it after the proposed order is signed.
+
+** Give separate urgent notice only for after-hours emergency filings
+:PROPERTIES:
+:RULE_ID: urgent-after-hours-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: criminal
+:CONDITION: matter is urgent and filed outside normal business hours
+:LOCATOR: § II.D, p. 5
+:END:
+#+begin_quote
+The filer does not need to provide notice unless the matter is urgent and is filed outside normal business hours, in which case the filer should follow the Court’s emergency filing procedures, set forth in Local Rule 77-1.
+#+end_quote
+No separate notice is needed after an ordinary filing; urgent after-hours matters follow the emergency filing procedures.
+
+** File later related documents in the same case
+:PROPERTIES:
+:RULE_ID: later-documents-same-case
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: subsequent documents related to the original filing
+:LOCATOR: § II.G, p. 6
+:END:
+#+begin_quote
+Any subsequent documents related to the original filing should generally be electronically filed in the same case.
+#+end_quote
+Use the original case for later related filings; when filed there, no further judge notice or CR-15 is needed.
+
+** Request e-filing access if a later filing is inaccessible
+:PROPERTIES:
+:RULE_ID: request-case-efiling-access
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: assigned Participating Filer lacks e-filing access to the case
+:LOCATOR: § II.G, p. 6
+:END:
+#+begin_quote
+If it becomes necessary to file a subsequent document electronically in a case to which the assigned Participating Filer does not have e-filing access, the Participating Filer should contact the Clerk’s Office to request that e-filing access to the case be granted.
+#+end_quote
+Contact the Clerk’s Office to request access when a required later filing cannot be made electronically due to permissions.
+
+** Federal and local rules continue to apply
+:PROPERTIES:
+:RULE_ID: other-rules-continue
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: except for the stated exception to Local Criminal Rule 49-1.2(b)(4)
+:LOCATOR: § II.H, p. 6
+:END:
+#+begin_quote
+Except as noted with respect to Local Criminal Rule 49-1.2(b)(4), all federal and local rules continue to apply to documents filed under this General Order.
+#+end_quote
+The pilot changes only the identified paper-filing exception; other federal and local filing rules remain in force.
 
 * Verification
