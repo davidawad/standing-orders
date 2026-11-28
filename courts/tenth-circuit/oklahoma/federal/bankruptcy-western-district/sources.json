@@ -1,0 +1,93 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "okwb",
+  "robots": {
+    "url": "https://www.okwb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.okwb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okwb.uscourts.gov/content/chief-judge-sarah-hall",
+          "https://www.okwb.uscourts.gov/content/judge-janice-loyd"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8927-sarah-a-hall",
+      "url": "https://www.okwb.uscourts.gov/content/chief-judge-sarah-hall",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8928-janice-d-loyd",
+      "url": "https://www.okwb.uscourts.gov/content/judge-janice-loyd",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.okwb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/okwb/files/(GeneralOrder26-07\\.pdf|GeneralOrder26-6\\.pdf|GeneralOrder26-04\\.pdf|GeneralOrder26-03\\.pdf|GeneralOrder26-02\\.pdf|Local_Rules\\.pdf|GeneralOrder25-05\\.pdf|GeneralOrder24-05\\.pdf|GeneralOrder24-02\\.pdf|GenOrder23-01\\.pdf|General_Order21-01\\.pdf|GeneralOrder26-08\\.pdf|GeneralOrder26-05\\.pdf|MiscellaneousOrder25-07\\.pdf|MiscellaneousOrder25-05\\.pdf)$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/GeneralOrder26-08.pdf",
+      "reason": "Appointment of the Standing Local Rules Committee is administrative."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/GeneralOrder26-05.pdf",
+      "reason": "Holiday-related court closings are administrative."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/MiscellaneousOrder25-07.pdf",
+      "reason": "Appropriations lapse plan is expired and administrative."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/MiscellaneousOrder25-05.pdf",
+      "reason": "Appropriations lapse plan is expired and administrative."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/GeneralOrderOKWD25-3.pdf",
+      "reason": "Employment Dispute Resolution Plan is administrative."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/general-ordes/Petition%20preparer%20guidelines.pdf",
+      "reason": "Petition preparer guidelines govern petition preparers, not court practice for represented parties."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/GeneralOrder25-02.pdf",
+      "reason": "Superseded local rules adoption; current local rules are General Order 26-01."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/GeneralOrder24-02.pdf",
+      "reason": "Older local rules adoption, superseded by current local rules."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/GenOrder23-01.pdf",
+      "reason": "Older local rules adoption, superseded by current local rules."
+    },
+    {
+      "url": "https://www.okwb.uscourts.gov/sites/okwb/files/General_Order21-01.pdf",
+      "reason": "Older local rules adoption, superseded by current local rules."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges-info page links only to active Judge Sarah Hall and Judge Janice Loyd pages; those pages list chambers contacts and do not link standing orders. Judge Jackson is absent from the current roster page. General Orders are a Drupal HTML table with direct PDF links. The general-orders page has a 10 second robots crawl delay. Current Local_Rules.pdf is linked from the general-orders index as 26-01; the current page also links practice-specific orders. Ignore listed administrative or superseded orders."
+}
