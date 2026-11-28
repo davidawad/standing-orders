@@ -1,0 +1,99 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mont",
+  "robots": {
+    "url": "https://courts.mt.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/index",
+      "read": {
+        "kind": "links",
+        "match": "/About/bios/(Swanson|Shea|McKinnon|Baker|Bidegaray|Rice|Gustafson)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cory-swanson",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/Swanson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4996-james-jeremiah-shea",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/Shea",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4988-laurie-mckinnon",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/McKinnon",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4962-beth-baker",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/Baker",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-katherine-bidegaray",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/Bidegaray",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4994-jim-rice",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/Rice",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ingrid-gustafson",
+      "url": "https://courts.mt.gov/Courts/Supreme/About/bios/Gustafson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://courts.mt.gov/Courts/Rules/Supreme",
+      "read": {
+        "kind": "links",
+        "match": "getDocByCTrackId\\?DocId=451936$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://courts.mt.gov/external/orders/dailyorders",
+      "reason": "Daily orders/opinions listing, not a standing or practice order index."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The robots.txt URL returns 404 (no robots policy published); fetch still applies its default 2-second delay. Justice Biographies is described as the biographies of current justices but includes only the current seven as of 2026-11-28. The Court Rules page is the publication index for rules and court operating orders; its link to DocId=451936 is the current Internal Operating Rules amendment. Individual justice pages are biographies and link to no chambers or practice orders. Supreme Court case numbers have no per-justice initials on the court pages checked."
+}
