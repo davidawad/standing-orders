@@ -17,7 +17,7 @@ courts/<formbook court path>/
     orders/<slug>/order.org original.pdf text.txt
 ```
 
-Court paths and aliases are formbook's (CourtListener court ids, `data/courts.json`). The judge list comes from CourtListener's people-db bulk export and the Federal Judicial Center's service records (`data/roster-sources.json`, `data/roster.json`); the court's own judges page is the authority and wave 1 reconciles against it.
+Court paths and aliases are formbook's (CourtListener court ids, `data/courts.json`). The judge list comes from CourtListener's people-db bulk export and the Federal Judicial Center's service records (`data/roster-sources.json`, `data/roster.json`); the court's own judges page is the authority, and each court's survey unit reconciles against it.
 
 ```sh
 just roster-fetch   # download inputs into .cache/roster/
