@@ -17,13 +17,211 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Searcy uses in-person, virtual, and telephonic hearings, with location and docket-day limits on remote participation. Parties must notify courtroom staff about longer docket-day hearings, obtain approval for continuances or conversion requests, and meet the exhibit exchange and courtroom technology requirements. Witnesses generally must testify in person at in-person hearings, and security restrictions apply to everyone entering court.
 
 * Rules
+** Direct case-related telephone inquiries to courtroom deputies or case manager
+:PROPERTIES:
+:RULE_ID: case-inquiries-to-staff
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Communication, item 1
+:END:
+#+begin_quote
+Case-related telephone inquiries should be made to the courtroom deputies or the appropriate case manager, not to the law clerk or to the Judge.
+#+end_quote
+Route case-related telephone inquiries to court deputies or the case manager rather than the judge or law clerk.
 
+** Notify deputy of docket hearing estimated over one hour
+:PROPERTIES:
+:RULE_ID: docket-hearing-over-hour-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: hours
+:CONDITION: hearing on a Docket Day is estimated to last longer
+:LOCATOR: General Information on Hearings in Judge Searcy’s Court
+:END:
+#+begin_quote
+Parties must advise the appropriate Courtroom Deputy in advance if a hearing scheduled on a Docket Day is estimated to last more than one hour per LBR 9014(c).
+#+end_quote
+Tell the appropriate deputy in advance if a Docket Day hearing is expected to exceed one hour.
+
+** Continuance requires court approval and specified request
+:PROPERTIES:
+:RULE_ID: continuance-court-approval
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief hearing
+:LOCATOR: Agreements and Continuances
+:END:
+#+begin_quote
+Requests for continuance require Court approval. To request a continuance a party may either appear at the hearing to orally request a continuance, or may file a motion for continuance together with a proposed order for the Court to consider.
+#+end_quote
+A party must obtain court approval and may request it orally at the hearing or by motion with a proposed order.
+
+** Agreed continuance motion signed by all parties
+:PROPERTIES:
+:RULE_ID: agreed-continuance-signatures
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: motion for continuance is agreed
+:LOCATOR: Agreements and Continuances
+:END:
+#+begin_quote
+Agreed motions for continuance should be signed by all parties.
+#+end_quote
+All parties should sign an agreed continuance motion.
+
+** Timely tender witness and exhibit lists and exhibits
+:PROPERTIES:
+:RULE_ID: tender-witness-exhibit-materials
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:LOCATOR: Exhibits
+:END:
+#+begin_quote
+All parties are expected to timely comply with the requirement under LBR 9014(d)(2) to tender to all other parties: (a) a witness list; (b) an exhibit list; and (c) a copy of each of the listed exhibits, properly designated under LBR 7016(d), which that party may seek to introduce.
+#+end_quote
+Timely provide the other parties the witness list, exhibit list, and copies of listed exhibits properly designated under the local rule.
+
+** Notify deputy at least 24 hours before electronic presentation
+:PROPERTIES:
+:RULE_ID: electronic-presentation-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: party plans electronic presentation
+:LOCATOR: Courtroom Technology
+:END:
+#+begin_quote
+Any party planning to make such a presentation must contact and notify the appropriate Courtroom Deputy Clerk at least 24 hours in advance of any hearing or trial in which that party desires to make an electronic presentation.
+#+end_quote
+Contact and notify the deputy at least 24 hours before the hearing or trial.
+
+** Virtual appearances barred on Chapter 13 Docket Days
+:PROPERTIES:
+:RULE_ID: no-remote-ch13-docket-day
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: Chapter 13 Docket Day
+:LOCATOR: Chapter 13 Docket Day Procedures
+:END:
+#+begin_quote
+Virtual or Telephonic Appearances Are Not Permitted on Chapter 13 Docket Days.
+#+end_quote
+Parties may not appear virtually or telephonically on Chapter 13 Docket Days.
+
+** Witness at in-person hearing must appear in person absent advance permission
+:PROPERTIES:
+:RULE_ID: in-person-testimony
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: witness testifies at an In Person Hearing
+:LOCATOR: Telephonic Appearances
+:END:
+#+begin_quote
+A witness giving testimony at an In Person Hearing must appear in person.
+#+end_quote
+A testifying witness must appear in person at an in-person hearing unless the court gives advance special permission for remote testimony.
+
+** Request virtual appearance at least one day before hearing
+:PROPERTIES:
+:RULE_ID: virtual-appearance-request-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Requesting a Virtual Appearance
+:END:
+#+begin_quote
+A request for a Virtual Appearance should be made at least one day before a scheduled hearing, and preferably before the deadline for filing a witness or exhibit list as proscribed by LBR 7016(d).
+#+end_quote
+Request a virtual appearance at least one day before the hearing, preferably before witness and exhibit list deadlines.
+
+** Send virtual appearance request to deputy and affected parties
+:PROPERTIES:
+:RULE_ID: virtual-appearance-request-recipients
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Requesting a Virtual Appearance
+:END:
+#+begin_quote
+In addition to the appropriate courtroom deputy, a request for a Virtual Appearance must also be sent to all parties affected by the pleading to be considered by the Court including but not limited to counsel for movant, all objecting parties, any Trustee, the U.S. Trustee as appropriate, and any other affected party.
+#+end_quote
+Send the request to the courtroom deputy and every party affected by the matter.
+
+** File motion and agreed proposed order to convert in-person hearing
+:PROPERTIES:
+:RULE_ID: convert-hearing-motion
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:CONDITION: party requests conversion of a scheduled in-person hearing to virtual
+:LOCATOR: Requesting Conversion to a Virtual Hearing
+:END:
+#+begin_quote
+Parties may request that a scheduled In Person Hearing be converted into a Virtual Hearing by filing a “Motion to Convert In Person Hearing into Virtual Hearing” together with a proposed order agreed to and signed by all parties using the appropriate event in CM/ECF.
+#+end_quote
+Request conversion through the specified CM/ECF event with an agreed proposed order signed by all parties.
+
+** Provide electronic presentation equipment
+:PROPERTIES:
+:RULE_ID: party-supplies-presentation-equipment
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial
+:CONDITION: party makes electronic presentation in courtroom
+:LOCATOR: Courtroom Technology
+:END:
+#+begin_quote
+A party wishing to make such a presentation must supply the laptop computer and any necessary adapters for any such presentation.
+#+end_quote
+The presenting party supplies the laptop and any needed adapters.
+
+** Weapons barred beyond security checkpoint
+:PROPERTIES:
+:RULE_ID: weapons-security-ban
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Health and Safety Protocols, item 1
+:END:
+#+begin_quote
+Weapons of any type are NOT permitted beyond the security checkpoint for any reason by any person.
+#+end_quote
+No person may bring any weapon past the security checkpoint.
 * Verification
