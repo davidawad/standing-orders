@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mtb",
+  "robots": {
+    "url": "https://www.mtb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mtb.uscourts.gov/judicial-officers",
+      "read": {
+        "kind": "links",
+        "match": "^/content/hon-benjamin-p-hursh$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8862-benjamin-p-hursh",
+      "url": "https://www.mtb.uscourts.gov/node/340",
+      "read": {
+        "kind": "links",
+        "match": "/sites/mtb/files/.+\\.(docx|pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mtb.uscourts.gov/node/51",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mtb.uscourts.gov/sites/mtb/files/BPH_SO_26-01.pdf",
+          "https://www.mtb.uscourts.gov/sites/mtb/files/BPH_SO_25-1.pdf",
+          "https://www.mtb.uscourts.gov/sites/mtb/files/Order%202020-8%20%281329%28d%29%20CARES%20Modification%29%20Filed%204-29-20.pdf",
+          "https://www.mtb.uscourts.gov/sites/mtb/files/General%20Order%202018-1-BPH.pdf",
+          "https://www.mtb.uscourts.gov/sites/mtb/files/RBK_GO04-02.pdf",
+          "https://www.mtb.uscourts.gov/sites/mtb/files/RBK_GO03-06.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mtb.uscourts.gov/rules-statutes",
+      "read": {
+        "kind": "links",
+        "match": "LocalBankruptcyRules_12012025\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mtb.uscourts.gov/sites/mtb/files/LocalBankruptcyRules_12012026-Summary.pdf",
+      "reason": "Proposed 2026 local rule amendments summary, not adopted."
+    },
+    {
+      "url": "https://www.mtb.uscourts.gov/sites/mtb/files/LocalBankruptcyRules_12012026-Redline.pdf",
+      "reason": "Proposed 2026 local rule redline, not adopted."
+    },
+    {
+      "url": "https://www.mtb.uscourts.gov/sites/mtb/files/LocalBankruptcyRules_12012026.pdf",
+      "reason": "Proposed 2026 local rules, not adopted."
+    },
+    {
+      "url": "https://www.mtb.uscourts.gov/proposed-bankruptcy-local-forms",
+      "reason": "Proposed local forms, not adopted."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/standing-orders",
+      "reason": "BMM-37 is a District Court order linked from a separate court host, not an order issued by this Bankruptcy Court or its judge."
+    },
+    {
+      "url": "https://www.mtb.uscourts.gov/sites/mtb/files/General%20Order%202017-1-BPH.pdf",
+      "reason": "Assignment of closed cases and adversary proceedings; administrative case assignment."
+    },
+    {
+      "url": "https://www.mtb.uscourts.gov/sites/mtb/files/RBK_GO16-03.pdf",
+      "reason": "Deposit and investment of registry funds; court financial administration."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The host robots.txt sets a 10-second crawl delay. Judicial Officers lists only Judge Hursh. Proposed Orders is his page for two caption templates and 35 model-order templates; all are direct DOCX links (the proposed-order guideline is a PDF). Standing Orders is the court’s stated complete, periodically updated list of currently effective standing orders. The rules page also links proposed 2026 amendments, which are not adopted. Standing Order 2020-8 is listed as current although its text describes the CARES Act authority as lasting only through 2021-03-26; included per the court’s current-order index. General Orders 2018-1-BPH and 2003-06-RBK are image-only PDFs: the pinned pdftotext extractor produces empty text.txt files, so a later text extraction will need OCR or other handling outside this survey."
+}
