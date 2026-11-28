@@ -1,0 +1,110 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txnb",
+  "robots": {
+    "url": "https://www.txnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txnb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-stacey-g-c-jernigan|judge-mark-x-mullin|judge-edward-l-morris|judge-michelle-v-larson|judge-scott-w-everett|judge-brad-w-odell)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txnb.uscourts.gov/court-info/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8969-stacey-gc-jernigan",
+      "url": "https://www.txnb.uscourts.gov/content/chief-judge-stacey-g-c-jernigan",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txnb.uscourts.gov/content/chief-judge-stacey-g-c-jernigan",
+          "https://www.txnb.uscourts.gov/content/14-05-amended-notice-regarding-procedures-obtaining-approval-mortgage-loan-modifications"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8972-mark-x-mullin",
+      "url": "https://www.txnb.uscourts.gov/content/judge-mark-x-mullin",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txnb.uscourts.gov/content/judge-mark-x-mullin",
+          "https://www.txnb.uscourts.gov/content/06-06-notice-11-usc-%C2%A7-362c3b-motions-continuation-automatic-stay"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8971-edward-l-morris",
+      "url": "https://www.txnb.uscourts.gov/content/judge-edward-l-morris",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txnb.uscourts.gov/content/judge-edward-l-morris",
+          "https://www.txnb.uscourts.gov/sites/txnb/files/general-ordes/General%20Order%202023-05%20Remote%20Court%20Hearings-signed.pdf",
+          "https://www.txnb.uscourts.gov/sites/txnb/files/clerks-notices/Clerk%27s%20Notice%2020-04%20WebEx%20Court%20Appearance%20.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14444-michelle-vonsenden-larson",
+      "url": "https://www.txnb.uscourts.gov/content/judge-michelle-v-larson",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txnb.uscourts.gov/content/judge-michelle-v-larson",
+          "https://www.txnb.uscourts.gov/sites/txnb/files/general-ordes/General%20Order%202023-05%20Remote%20Court%20Hearings-signed.pdf",
+          "https://www.txnb.uscourts.gov/content/general-order-2023-04",
+          "https://www.txnb.uscourts.gov/sites/txnb/files/news/General%20Order%20Adopting%20Interim%20SBRA%20Rules.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-scott-w-everett",
+      "url": "https://www.txnb.uscourts.gov/content/judge-scott-w-everett",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txnb.uscourts.gov/content/judge-scott-w-everett"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brad-w-odell",
+      "url": "https://www.txnb.uscourts.gov/content/judge-brad-w-odell",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txnb.uscourts.gov/content/judge-brad-w-odell",
+          "https://www.txnb.uscourts.gov/content/14-05-amended-notice-regarding-procedures-obtaining-approval-mortgage-loan-modifications"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.txnb.uscourts.gov/sites/txnb/files/general-ordes/General%20Order%2019-02.JERNIGAN.REAPPOINTMENT.pdf",
+      "reason": "Administrative reappointment order; it contains no standing practice procedure."
+    }
+  ],
+  "quirks": "The Drupal judges index lists six sitting bankruptcy judges and links each judge page. The pages themselves contain the judges’ procedures in HTML, so their URLs are recorded as manual sources. Judge pages also link to court-level orders and notices, recorded on the corresponding manual source entries. The General Orders index page exposes only the administrative 2019 reappointment order; newer practice orders are linked from judge pages. robots.txt requests a 10-second crawl delay. The 2023-05 PDF is hosted under the court directory spelled general-ordes."
+}
