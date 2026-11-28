@@ -17,13 +17,405 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This form sets deadlines for pleadings, discovery, expert disclosures, motions, and trial setting. It also specifies discovery conduct and the information required in extension motions. Complete the blank dates in the entered scheduling order.
 
 * Rules
+** Motions to join parties by set deadline
+:PROPERTIES:
+:RULE_ID: join-parties-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: A.1, p. 1
+:END:
+#+begin_quote
+Any motion to join additional parties shall be filed on or before _________________.
+#+end_quote
+File any motion to join parties by the date supplied in the scheduling order.
+** Motions to amend pleadings by set deadline
+:PROPERTIES:
+:RULE_ID: amend-pleadings-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: A.2, p. 1
+:END:
+#+begin_quote
+Any motion to amend the pleadings shall be filed on or before _________________.
+#+end_quote
+File any motion to amend pleadings by the date supplied in the scheduling order.
+** MAP outside-mediator designation within 14 days
+:PROPERTIES:
+:RULE_ID: map-designation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ene-conference
+ :VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: B, p. 1
+:END:
+#+begin_quote
+parties assigned to the outside mediator category electronically file the Designation of Mediator within fourteen (14) calendar days after the Rule 26 meeting
+#+end_quote
+For MAP cases assigned an outside mediator, electronically file the mediator designation within 14 calendar days after the Rule 26 meeting.
+** MAP mediation within 75 days
+:PROPERTIES:
+:RULE_ID: map-mediation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ene-conference
+ :VALUE: 75
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: B, p. 1
+:END:
+#+begin_quote
+mediate the case within seventy-five (75) calendar days after the Rule 26 meeting.
+#+end_quote
+In covered MAP cases, mediate within 75 calendar days after the Rule 26 meeting.
+** Cooperate and communicate regularly in discovery
+:PROPERTIES:
+:RULE_ID: cooperative-discovery
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+The parties are ORDERED to work cooperatively and communicate regularly so that discovery can be completed in as cost-efficient manner as possible.
+#+end_quote
+Work cooperatively and communicate regularly to complete discovery efficiently.
+** Professional and courteous conduct in discovery
+:PROPERTIES:
+:RULE_ID: discovery-civility
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+Counsel shall conduct themselves consistent with their roles as officers of the court and to treat each other, all parties, and witnesses in a professional, courteous and respectful manner.
+#+end_quote
+Counsel must act professionally and treat participants respectfully.
+** Promptly respond to opposing counsel
+:PROPERTIES:
+:RULE_ID: prompt-responses
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+Communication from opposing counsel shall receive prompt and responsive replies.
+#+end_quote
+Respond promptly and substantively to opposing counsel’s communications.
+** Review ESI principles and discuss checklist before Rule 26(f)
+:PROPERTIES:
+:RULE_ID: esi-rule26
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+The parties are expected to review the Principles for the Discovery of Electronically Stored Information prior to the Rule 26(f) conference and to discuss the corresponding Checklist for Rule 26(f) Meet and Confer during the conference.
+#+end_quote
+Review the ESI principles before the Rule 26(f) conference and discuss the checklist during it.
+** Complete discovery by cutoff
+:PROPERTIES:
+:RULE_ID: discovery-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+Discovery shall be completed on or before _________________. This means that all discovery shall be completed, not simply submitted, on the date specified by this paragraph.
+#+end_quote
+Complete, rather than merely serve or submit, discovery by the date set in the schedule.
+** Schedule discovery early enough to finish by cutoff
+:PROPERTIES:
+:RULE_ID: discovery-schedule
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+all discovery requests and depositions shall be submitted and/or scheduled prior to the date specified in this paragraph and shall allow sufficient time for completion within the time specified by the Federal Rules of Civil Procedure, the Local Court Rules, and/or orders of this Court.
+#+end_quote
+Serve discovery and schedule depositions early enough to complete them by the cutoff under applicable rules and orders.
+** Court controls depositions
+:PROPERTIES:
+:RULE_ID: deposition-control
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: C, p. 2
+:END:
+#+begin_quote
+The Court reserves the right to exercise control over the taking of depositions.
+#+end_quote
+The court may control the conduct of depositions.
+** Provide expert designations by scheduled dates
+:PROPERTIES:
+:RULE_ID: expert-designations
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.1, p. 2
+:END:
+#+begin_quote
+The plaintiff shall designate any expert witnesses on or before _________________, and the defendant shall designate any expert witnesses on or before _________________.
+#+end_quote
+Each side must designate experts by its date in the schedule.
+** Provide expert affidavit and required disclosures
+:PROPERTIES:
+:RULE_ID: expert-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.2, pp. 2-3
+:END:
+#+begin_quote
+Along with each party’s designation of expert witnesses, each party shall provide the other parties with an affidavit from each expert witness designated pursuant to paragraph 1 above.
+#+end_quote
+With each designation, provide the other parties the expert affidavit containing the opinions, bases, data, exhibits, qualifications, compensation, and prior testimony information specified in the order.
+** Expert testimony limited to report and depositions
+:PROPERTIES:
+:RULE_ID: expert-scope
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.2, p. 3
+:END:
+#+begin_quote
+The expert’s testimony will be limited to opinions and information contained in the report and in any depositions that might be taken.
+#+end_quote
+An expert may testify only to opinions and information in the report and any deposition.
+** Treating physician records may satisfy disclosure; testimony limited
+:PROPERTIES:
+:RULE_ID: treating-physician
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.3, p. 3
+:END:
+#+begin_quote
+With respect to treating physicians, the requirements of paragraph 2 above and FRCP 26(a)(2)(B) may be satisfied by providing a copy of all the treating physician’s files, records and notes relating to the treating physician’s patient to the opposing party.
+#+end_quote
+For a treating physician, provide the patient-related files, records, and notes to satisfy the specified disclosure; testimony is limited to those records absent further disclosure.
+** Make experts available within 30 days of disclosure
+:PROPERTIES:
+:RULE_ID: expert-deposition
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: D.4, p. 4
+:END:
+#+begin_quote
+Experts will be made available for deposition in the order in which they are disclosed and within thirty (30) days of the date they are disclosed unless otherwise agreed upon by the parties.
+#+end_quote
+Make experts available in disclosure order within 30 days, unless the parties agree otherwise.
+** File discovery motions by cutoff and follow Local Rule 37.1
+:PROPERTIES:
+:RULE_ID: discovery-motions
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: E, p. 4
+:END:
+#+begin_quote
+Absent extraordinary circumstances, all discovery motions will be filed on or before _________________. See Local Rule 37.1 for procedures that must be followed before filing a discovery motion.
+#+end_quote
+File discovery motions by the date set, absent extraordinary circumstances, and follow Local Rule 37.1 before filing.
+** Discovery motions without Rule 37.1 compliance denied
+:PROPERTIES:
+:RULE_ID: discovery-motion-compliance
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: E, p. 4
+:END:
+#+begin_quote
+The Court will not entertain any discovery motion absent full compliance with Local Rule 37.1. Any discovery motion filed without complying with Local Rule 37.1 will be denied.
+#+end_quote
+A discovery motion that lacks full Rule 37.1 compliance will not be considered and will be denied.
+** Fax one-page dispute description 24 hours before teleconference
+:PROPERTIES:
+:RULE_ID: dispute-description
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+ :VALUE: 1
+:UNIT: pages
+:LOCATOR: E, p. 4
+:END:
+#+begin_quote
+Each party to the dispute shall fax a description of the discovery dispute, not to exceed one page in length, to the Court at 417-865-2618, and to opposing counsel at least 24 hours before the teleconference.
+#+end_quote
+Each side must fax the court and opposing counsel a dispute description of at most one page at least 24 hours before the call.
+** Notify parties of business records for self-authentication
+:PROPERTIES:
+:RULE_ID: business-records
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: F, p. 4
+:END:
+#+begin_quote
+pursuant to Federal Rules of Evidence 803(6), 902(11) and 902(12) on or before _________________.
+#+end_quote
+Give notice by the scheduled date of business records intended for self-authentication.
+** File certificate of service for business-record notice
+:PROPERTIES:
+:RULE_ID: business-record-service
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: F, p. 4
+:END:
+#+begin_quote
+A Certificate of Service signifying compliance shall be filed with the Court.
+#+end_quote
+File a certificate of service showing compliance with the business-record notice requirement.
+** File Daubert motions by set deadline
+:PROPERTIES:
+:RULE_ID: daubert-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: G, p. 5
+:END:
+#+begin_quote
+All motions to strike expert designations or preclude expert testimony premised on Daubert v. Merrill Dow Pharmaceuticals, Inc., 509 U.S. 579 (1993) shall be filed on or before _________________.
+#+end_quote
+File Daubert motions by the schedule’s deadline.
+** Failure to timely file Daubert motion waives arguments
+:PROPERTIES:
+:RULE_ID: daubert-waiver
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: G, p. 5
+:END:
+#+begin_quote
+Failure to file a Daubert motion prior to this deadline will constitute a waiver of any arguments based on Daubert.
+#+end_quote
+Daubert arguments are waived if no motion is filed by the deadline.
+** File dispositive motions by deadline
+:PROPERTIES:
+:RULE_ID: dispositive-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: H, p. 5
+:END:
+#+begin_quote
+All dispositive motions, except those under FRCP 12(h)(2) or (3), shall be filed on or before _________________.
+#+end_quote
+File dispositive motions by the scheduled date, except motions under Rule 12(h)(2) or (3).
+** Summary judgment motions comply with Local Rule 56.1
+:PROPERTIES:
+:RULE_ID: summary-judgment-rule
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: H, p. 5
+:END:
+#+begin_quote
+All motions for summary judgment shall comply with Local Rule 56.1.
+#+end_quote
+Summary judgment motions must comply with Local Rule 56.1.
+** Extension motions state required information
+:PROPERTIES:
+:RULE_ID: extension-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.1, pp. 5-6
+:END:
+#+begin_quote
+All motions for extension of time pursuant to FRCP 6(b) or FRCP 31, 33, 34 and 36 must state: a. The date when the pleading, response or other action is/was first due; b. The number of previous extensions and the date the last extension expires; c. The cause for the requested extension, including a statement as to why the action due has not been completed in the allotted time; and d. Whether the requested extension is approved or opposed by opposing counsel (agreement by counsel to a requested extension is not binding on the Court).
+#+end_quote
+State the original due date, prior extensions and latest expiration, reason for the request, and opposing counsel’s position; counsel’s agreement does not bind the court.
+** Request trial-setting conference after dispositive rulings or discovery closes
+:PROPERTIES:
+:RULE_ID: trial-setting
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: J, p. 6
+:END:
+#+begin_quote
+The Court will schedule a telephone conference to set this case for trial after the Court has ruled on dispositive motions. If dispositive motions are not being filed, a Notice shall be filed after the close of discovery requesting a telephone conference to set the case for trial.
+#+end_quote
+The court sets a telephone trial conference after dispositive rulings; if no dispositive motions will be filed, file a notice after discovery closes requesting one.
+** Complete and file proposed scheduling order through CM/ECF
+:PROPERTIES:
+:RULE_ID: filing-proposed-scheduling-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Instructions, p. 6
+:END:
+#+begin_quote
+This form should be completed and filed with the Court through the EM/ECF system using Civil – Other Filings – Other Documents – Proposed Scheduling Order.
+#+end_quote
+Complete the form and file it through the specified CM/ECF category.
+** E-mail Word copy to courtroom deputy
+:PROPERTIES:
+:RULE_ID: scheduling-order-copy
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Instructions, p. 6
+:END:
+#+begin_quote
+A copy of your filing should be e-mailed to Judge Harpool’s Courtroom Deputy in Word format.
+#+end_quote
+Email the courtroom deputy a Word copy of the filing.
 
 * Verification
