@@ -1,0 +1,67 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "scb",
+  "robots": {
+    "url": "https://www.scb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.scb.uscourts.gov/chambers-guidelines-information",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.scb.uscourts.gov/chambers-guidelines-information",
+      "read": {"kind": "links", "match": "2026ChambersGuidelines\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8949-helen-e-burris",
+      "url": "https://www.scb.uscourts.gov/content/judge-burris",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-l-jefferson-davis-iv",
+      "url": "https://www.scb.uscourts.gov/content/judge-davis",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-elisabetta-g-m-gasparini",
+      "url": "https://www.scb.uscourts.gov/content/judge-gasparini",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.scb.uscourts.gov/op-adm-orders",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.scb.uscourts.gov/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.scb.uscourts.gov/pdf/chambers_guidelines/Judge_Preferences.pdf",
+      "reason": "Legacy judge preferences PDF is not linked from current chambers information; the court's 2023 update says Judges Burris and Gasparini have no separate preferences posted."
+    },
+    {
+      "url": "https://www.scb.uscourts.gov/op-adm-orders",
+      "reason": "Reviewed current administrative and operating order list; listed items were administrative, superseded, or unrelated to courtroom practice."
+    },
+    {
+      "url": "https://www.scb.uscourts.gov/local-rules",
+      "reason": "Reviewed local rules index; local rules are a separate rules packet, not standing orders or judge procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The live judge roster is listed on Chambers Guidelines & Information, which links one current common guideline PDF. Individual judge pages list staff but no linked preferences; the 2023 court notice says Burris and Gasparini have no separate preferences posted. The operating-order listing is explicitly partial and mixes administrative orders; check the common-guidelines page first. robots.txt requests a 10-second crawl delay."
+}
