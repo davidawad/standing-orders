@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "bap8",
+  "robots": {
+    "url": "https://www.ca8.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca8.uscourts.gov/panel-judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca8.uscourts.gov/panel-rules-and-publications",
+      "read": {
+        "kind": "links",
+        "match": "bapiops\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://ecf.ca8.uscourts.gov/newbap/rules/localrules_bapDec2023.pdf",
+      "reason": "Local rules are generally applicable rules rather than a standing order, general order, practice standard, model order, form, guideline, or notice; checked as the linked rules publication."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current panel roster is the Panel Judges page (effective August 6, 2025); the January 2024 Internal Operating Procedures PDF is linked from Panel Rules and Publications and is the court-wide practice document. That page also links the December 2023 Local Rules, recorded under ignored because this survey collects standing orders and procedures, not generally applicable local rules. The older January 2024 IOPS PDF has an obsolete member list; do not use it to reconcile the current roster. This pod receives 404 responses for the court HTML pages and robots.txt over curl, while the official ECF PDF host is reachable; use the recorded URLs and a browser if refresh cannot read the HTML pages."
+}
