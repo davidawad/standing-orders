@@ -17,13 +17,112 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This scheduling order template sets deadlines for pleadings, discovery, motions, trial submissions, and pretrial filings. It also addresses witness and exhibit disclosures and motions in limine.
 
 * Rules
+** Move to join parties within 14 days
+:PROPERTIES:
+:RULE_ID: join-parties-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+Motions to join additional parties to be filed within 14 days of this order.
+#+end_quote
+File motions to join parties within 14 days.
+
+** Move to amend pleadings within 14 days
+:PROPERTIES:
+:RULE_ID: amend-pleadings-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Motions to amend pleadings to be filed within 14 days of this order.
+#+end_quote
+File motions to amend within 14 days.
+
+** List witnesses and exhibits intended for trial
+:PROPERTIES:
+:RULE_ID: witness-exhibit-list-completeness
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+The listing of witnesses and exhibits shall separately state those expected to be called or used and those which may be called or used if the need arises.
+#+end_quote
+Distinguish expected from contingent witnesses and exhibits.
+
+** List trial witnesses and exhibits or show good cause
+:PROPERTIES:
+:RULE_ID: unlisted-evidence-excluded
+:TOPIC: pretrial-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Except for good cause shown, no witness will be permitted to testify, and no exhibit will be admitted in any party’s case in chief unless such witness or exhibit was included in the party’s filed witness or exhibit list.
+#+end_quote
+Unlisted evidence is excluded absent good cause.
+
+** Consolidate motions in limine and confer
+:PROPERTIES:
+:RULE_ID: consolidate-motions-in-limine
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+Motions in limine shall be consolidated into a single filing
+#+end_quote
+File motions in limine together in one filing and include a certificate describing conferral.
+
+** Certify conference for motions in limine
+:PROPERTIES:
+:RULE_ID: mil-confer-certificate
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+The motion must include a certificate of conference reciting the efforts made to confer with opposing counsel regarding motions in limine.
+#+end_quote
+Document efforts to confer in the motion.
+
+** Include only disputed issues in motions in limine
+:PROPERTIES:
+:RULE_ID: only-disputed-mil-issues
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+Parties are expected to include only disputed issues in their motions in limine.
+#+end_quote
+Limit the filing to issues that remain disputed.
+
 
 * Verification
