@@ -1,0 +1,88 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ksb",
+  "robots": {
+    "url": "https://www.ksb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ksb.uscourts.gov/our-judges",
+      "read": {"kind": "links", "match": "^/judges-info/(herren|somers|berger)$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "14447-mitchell-l-herren",
+      "url": "https://www.ksb.uscourts.gov/judges-info/herren",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_BenchWarrant2024.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_Communications%20Regarding%20Cases2024.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_Default%20Judgment%20Guidelines2024.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_DispositiveMotionsGuidelines2024.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_Dockets_Hearings_and_Trials2025.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/Employ%20and%20Comp%20of%20Professionals-1_MLH.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/Judge_Policy.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_Final_PretrialOrderForm_2021-02-23.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_HearingSchedulingOrder.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MLH_OrderNoticeSchedConf_2021-02.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/ReportParties_MLH_2021-02.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8809-dale-l-somers",
+      "url": "https://www.ksb.uscourts.gov/judges-info/somers",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ksb.uscourts.gov/sites/ksb/files/DLSBenchWarrantGuidelines.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/DLSObtainingDefaultJudgment.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/Judge_Policy.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/DLS%20Notice%20of%20Expedited%20Hearings%20in%20Chapter%207%20and%2013%20Cases%2011_28_2023FINAL.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/DLSFeeGuidelines.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/PretrialOrderForm_06_11_19_0.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/ReportParties_06_11_19_0.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8807-robert-d-berger",
+      "url": "https://www.ksb.uscourts.gov/judges-info/berger",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ksb.uscourts.gov/sites/ksb/files/RDB_DefaultJudgment.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/FeeGuidelines_08-05-2013_RDB.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/Judge_Policy.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/MotionsDocketNoticingInstructions_RDB.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/PretrialOrderForm_09-16-2016.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/ReportParties_05-02-2016.pdf"
+      ]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ksb.uscourts.gov/standinggeneral-orders",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ksb.uscourts.gov/sites/ksb/files/SO_25_1.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/general-orders/SO_26-1.pdf"
+      ]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ksb.uscourts.gov/bnc-service-disruption",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ksb.uscourts.gov/sites/ksb/files/general-orders/GO_26-1.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/general-orders/GO_26-2.pdf",
+        "https://www.ksb.uscourts.gov/sites/ksb/files/general-orders/GO_26-3.pdf"
+      ]}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.ksb.uscourts.gov/local-rules", "reason": "Read local rules, forms, and the link to the standing/general orders index; local rules and administrative forms are outside this survey's order collection."},
+    {"url": "https://www.ksb.uscourts.gov/judges-info/somers", "reason": "The Deceased Debtors Tutorial is informational, not a practice order or standard."},
+    {"url": "https://www.ksb.uscourts.gov/standinggeneral-orders", "reason": "Archived orders on this page are marked abrogated or expired; court order 25-1 and standing order 26-1 are the current general practice orders."},
+    {"url": "https://www.ksb.uscourts.gov/standinggeneral-orders", "reason": "Other active entries concern trustee bank fees, registry fund investment, or superseded rules; they do not govern filing, service, hearings, or case management."},
+    {"url": "https://www.ksb.uscourts.gov/bnc-service-disruption", "reason": "News and FAQ links were checked; only General Orders 26-1, 26-2, and 26-3 contain the temporary procedural requirements."}
+  ],
+  "needs_browser": false,
+  "quirks": "The court's Drupal standing/general-orders page may return a stale cached list to curl; its official news and BNC service-disruption pages identify current 2026 orders. Judge profile pages expose order links as direct PDFs in Guidelines and Forms tabs. Robots.txt requires a 10-second crawl delay. Judge profile pages do not state case initials or courtroom numbers, so those roster fields remain empty."
+}
