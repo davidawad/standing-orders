@@ -21,7 +21,7 @@
       "url": "https://www.nhd.uscourts.gov/orders",
       "read": {
         "kind": "links",
-        "match": "^/pdf/(orders|Orders)/(Standing Order - NextGen\\.pdf|ADM 1 21-15\\.pdf|ADM 1 25-7 Order re Sealed Documents\\.pdf)$"
+        "match": "^/pdf/(orders|Orders)/(ADM 1 21-15\\.pdf|ADM 1 25-7 Order re Sealed Documents\\.pdf|ADM 1 26-1\\.pdf)$"
       }
     },
     {
@@ -107,10 +107,14 @@
   ],
   "ignored": [
     {
+      "url": "https://www.nhd.uscourts.gov/pdf/orders/Standing%20Order%20-%20NextGen.pdf",
+      "reason": "The linked 2019 order only set a one-time CM/ECF conversion outage and filing extension; those dates passed in November 2019."
+    },
+    {
       "url": "https://www.nhd.uscourts.gov/orders",
-      "reason": "The other linked orders are administrative, historical designations, or temporary notices unrelated to continuing court practice; only current electronic-filing and sealed-filing procedures are collected."
+      "reason": "The Orders index is a mixed archive. Other linked items are administrative orders, temporary notices, historical designations, or other matters that do not govern continuing filing or case procedure."
     }
   ],
   "needs_browser": false,
-  "quirks": "The court uses Drupal pages. Its Court Information page is the only public judge roster; it has no individual chambers pages or links. The Orders index is a mixed archive, so its link recipe matches the currently applicable NextGen ECF, highly sensitive information, and sealed-document procedures only. Clerk contact information and trial-period pages confirm case suffixes."
+  "quirks": "The court uses Drupal pages. Its Court Information page is the only public judge roster; it has no individual chambers pages or links. The Orders index is a mixed archive; the link recipe selects the currently applicable HSI and sealed-filing procedures plus the 2026 criminal sentencing procedure. The linked 2019 NextGen notice has expired one-time dates. Clerk contact information and trial-period pages confirm case suffixes."
 }
