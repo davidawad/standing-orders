@@ -1,0 +1,62 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "areb",
+  "robots": {
+    "url": "https://www.areb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.areb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-phyllis-m-jones|judge-richard-d-taylor)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8674-phyllis-m-jones",
+      "url": "https://www.areb.uscourts.gov/content/chief-judge-phyllis-m-jones",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8675-richard-d-taylor",
+      "url": "https://www.areb.uscourts.gov/content/judge-richard-d-taylor",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.areb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/arb/files/(GeneralOrder16\\.pdf|GeneralOrder20\\.pdf|GeneralOrder22\\.pdf|GeneralOrder24\\.pdf|Amendment%20General%20Order%20No\\.%2024\\.pdf|GeneralOrder29\\.pdf|GeneralOrder31\\.pdf|GeneralOrder35\\.pdf|GeneralOrder37\\.pdf|General%20Order%2042\\.pdf|Telephonic%20Hearings%20on%20Reaffirmation%20Agreements\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.areb.uscourts.gov/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.areb.uscourts.gov/local-rules",
+      "reason": "Reviewed local rules; they are the separately published local rules, not standing or general orders."
+    }
+  ],
+  "quirks": "The judges information page covers both Eastern and Western Arkansas bankruptcy courts; Judge Bianca M. Rucker is listed for the Western District and is not rostered here. The general-orders index includes historical, repealed and administrative orders; the recipe manually lists current orders on filing, privacy, counsel, courtroom, summary-judgment and hearing practice. Court robots.txt requires a 10-second crawl delay."
+}
