@@ -17,13 +17,86 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This proposed final pretrial order template sets out the required trial
+issues, witnesses, exhibits, and motions. It states that omitted pleaded
+claims or defenses are waived and identifies deadlines for jury and bench
+trial submissions.
 * Rules
+** Jury trial submissions due 14 days before trial
+:PROPERTIES:
+:RULE_ID: jury-submissions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: jury trial
+:LOCATOR: JURY / NON-JURY TRIAL
+:END:
+#+begin_quote
+At least fourteen (14) days prior to the trial date the parties shall file and serve by e-mail or personal delivery: (a) proposed jury instructions as required by L.R. 51-1 and (b) any special questions requested to be asked on voir dire.
+#+end_quote
+For a jury trial, file and serve proposed jury instructions and requested voir dire questions at least fourteen days before trial.
+
+** Bench trial findings due 28 days before trial
+:PROPERTIES:
+:RULE_ID: bench-findings-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: non-jury trial
+:LOCATOR: JURY / NON-JURY TRIAL
+:END:
+#+begin_quote
+At least twenty-eight (28) days prior to the trial date the parties shall lodge and serve by e-mail or personal delivery the findings of fact and conclusions of law the party expects the Court to make upon proof at the time of trial as required by L.R. 52-1.
+#+end_quote
+For a bench trial, lodge and serve proposed findings and conclusions at least twenty-eight days before trial.
+
+** Unlisted claims and defenses are waived
+:PROPERTIES:
+:RULE_ID: pretrial-order-waiver
+:TOPIC: pretrial-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: PARTIES’ CLAIMS AND DEFENSES
+:END:
+#+begin_quote
+If a party chooses to abandon a claim or defense previously alleged, it may do so by not including it in this order, and the failure to include any pleaded claim or defense will be deemed to effect such a waiver.
+#+end_quote
+Claims or defenses pleaded but omitted from the final pretrial order are waived.
+
+** Only listed witnesses may testify
+:PROPERTIES:
+:RULE_ID: listed-witnesses-only
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: except solely for impeachment
+:LOCATOR: WITNESS LISTS
+:END:
+#+begin_quote
+Only the witnesses identified in the lists will be permitted to testify (other than solely for impeachment).
+#+end_quote
+Only witnesses on the filed lists may testify, except for impeachment testimony.
 
 * Verification
