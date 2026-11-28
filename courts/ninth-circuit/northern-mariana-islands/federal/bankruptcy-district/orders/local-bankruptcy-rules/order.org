@@ -17,13 +17,262 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These local rules supplement the Federal Rules of Bankruptcy Procedure and govern filing, claims, Chapter 13 practice, motions, discovery, sealing, and administration in bankruptcy cases. Debtors must submit required case-opening information, creditor lists, and payment records on the prescribed schedule; motion papers and service must follow the local procedures. The rules also specify special procedures for claim objections, electronic filing, contested matters, and sealed documents.
 
 * Rules
+** File a declaration when debtor's other name suggests a separate entity
+:PROPERTIES:
+:RULE_ID: debtor-trade-name-declaration
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-petitions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: LBR 1005-1, p. 5
+:END:
+#+begin_quote
+If the petition lists other names used by the debtor that are modified by a term indicative of an artificial entity, such as “Inc.” or “LLC”, the debtor must file with the petition a declaration, stating that the name was used as a trade name but does not identify a separate legal entity.
+#+end_quote
+When a debtor lists a trade name that appears to identify an artificial entity, file a declaration that it is a trade name and not a separate entity.
+
+** Request more time to file case-opening documents by a motion with specified information
+:PROPERTIES:
+:RULE_ID: case-opening-extension
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-filings-and-deadlines
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: request to extend the case-opening document deadline
+:LOCATOR: LBR 1007-1(a)(3), pp. 5–6
+:END:
+#+begin_quote
+A debtor may request an extension of time to file case opening documents by filing with the court a Debtor’s Motion to Extend Time to File Case Opening Documents that states the date the petition was filed, the date set for the first meeting of creditors, the new deadline being requested, and the reason for the extension.
+#+end_quote
+Use the designated motion and state the petition date, first meeting date, requested new deadline, and reason for the extension.
+
+** Submit payment advices to the trustee by the earlier deadline
+:PROPERTIES:
+:RULE_ID: payment-advices-to-trustee
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-filings-and-deadlines
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:VALUE: 7
+:UNIT: days
+:CONDITION: submit no later than 7 days before first 341 meeting or 45 days after petition, whichever is earlier
+:LOCATOR: LBR 1007-1(b)(2), p. 6
+:END:
+#+begin_quote
+The copies of payment advices or other evidence of payment described in § 521(a)(1)(B)(iv) must be submitted to the trustee in a case under chapter 7, 12, or 13, or the Office of the United States Trustee in a case under chapter 11, not later than 7 days before the date first set for the first meeting of creditors under § 341, or 45 days after the date of the filing of the petition, whichever is earlier.
+#+end_quote
+Submit the debtor's payment advices or equivalent evidence to the trustee, or the U.S. Trustee in Chapter 11, by the earlier of seven days before the first creditors' meeting or 45 days after filing.
+
+** File a complete, verified creditor mailing matrix
+:PROPERTIES:
+:RULE_ID: creditor-mailing-matrix
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-petitions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: LBR 1007-2(a)–(d), p. 7
+:END:
+#+begin_quote
+The creditor list must be accompanied by the debtor’s verification that all entities included on Schedules D, E, F, G, and H have been listed in the creditor list
+#+end_quote
+Include a creditor list with complete names and addresses and the debtor's verification that it lists each entity on schedules D, E, F, G, and H.
+
+** Serve notices on added creditors and file an amended mailing matrix
+:PROPERTIES:
+:RULE_ID: amended-creditor-list-notice
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 1007-2(e), p. 7
+:END:
+#+begin_quote
+The debtor must file an amended creditor list to reflect any changes or additions to the names and addresses of entities included on Schedules D, E, F, G, or H
+#+end_quote
+Update the creditor matrix for additions or address changes and serve the amended-list parties with the case, meeting, deadline, and other clerk notices.
+
+** Replace amended schedules in full unless the original exceeds 15 pages
+:PROPERTIES:
+:RULE_ID: amended-schedules-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 15
+:UNIT: pages
+:CONDITION: documents originally exceeding 15 pages may be amended by a clearly identified supplement
+:LOCATOR: LBR 1009-1(a), p. 7
+:END:
+#+begin_quote
+Unless the originally filed document exceeds 15 pages, an amendment to a list, schedule, or statement must replace in its entirety, rather than supplement, the originally filed document. If the originally filed document exceeds 15 pages, the amendment must clearly indicate that it is supplemental in nature.
+#+end_quote
+Replace the entire original document when amending a list, schedule, or statement of 15 pages or fewer. For longer originals, clearly label the amendment as supplemental.
+
+** Serve new creditors when adding them to schedules
+:PROPERTIES:
+:RULE_ID: amended-schedule-service
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 1009-1(c), p. 8
+:END:
+#+begin_quote
+The debtor must file a certificate of service to show compliance with this provision.
+#+end_quote
+Serve the case commencement, creditors' meeting, and deadline notices on each added creditor or interested party, and file proof of service.
+
+** Give claimants at least 30 days to respond to claim objections
+:PROPERTIES:
+:RULE_ID: claim-objection-notice
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:VALUE: 30
+:UNIT: days
+:LOCATOR: LBR 3007-1(b), p. 25
+:END:
+#+begin_quote
+The objection must not give less than 30 days’ notice of the deadline to respond.
+#+end_quote
+A claim objection must provide at least 30 days' notice of the response deadline.
+
+** File a response to a claim objection seven days before the hearing
+:PROPERTIES:
+:RULE_ID: claim-objection-response
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 3007-1(c), p. 25
+:END:
+#+begin_quote
+A response is due 7 days before the scheduled hearing.
+#+end_quote
+A response to a claim objection must be filed seven days before the scheduled hearing.
+
+** State bankruptcy chapter and any hearing details in filing captions
+:PROPERTIES:
+:RULE_ID: bankruptcy-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 5005-1(b), p. 48
+:END:
+#+begin_quote
+the chapter of the Bankruptcy Code under which the case is currently pending
+#+end_quote
+Include the pending Bankruptcy Code chapter in each caption, and add the date, time, and judge for any related hearing or trial.
+
+** Electronically file documents unless a stated exception applies
+:PROPERTIES:
+:RULE_ID: bankruptcy-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 5005-4(a), p. 49
+:END:
+#+begin_quote
+Unless otherwise expressly provided in these rules, LR 5.3 or Appendix A of the Local Rules, all documents required to be filed with the court in connection with a case or proceeding must be electronically filed in the CM/ECF system.
+#+end_quote
+File required bankruptcy case documents electronically in CM/ECF unless the rules or court procedures provide an exception.
+
+** Give at least 34 days' notice of bankruptcy motions set for hearing
+:PROPERTIES:
+:RULE_ID: bankruptcy-motion-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 34
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 9013-1(c)(1), p. 64
+:END:
+#+begin_quote
+The filing party must give notice to all parties entitled to notice in accordance with LR 7.1 and the Federal Rules of Bankruptcy Procedure, not later than 34 days before the hearing.
+#+end_quote
+Give all parties entitled to notice at least 34 days' notice before the hearing on a bankruptcy motion.
+
+** Do not file surreplies or further briefs without leave
+:PROPERTIES:
+:RULE_ID: bankruptcy-no-surreply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: LBR 9013-1(c)(2), p. 65
+:END:
+#+begin_quote
+No surreply or further briefing is permitted without leave of court.
+#+end_quote
+Get leave before filing a surreply or other additional motion briefing.
+
+** Attach and reproduce the complete amended pleading
+:PROPERTIES:
+:RULE_ID: amended-pleading-complete-copy
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: LBR 9013-5, p. 66
+:END:
+#+begin_quote
+A party who moves to amend a pleading must attach the amendment to the motion. Any amendment to a pleading, whether filed as a matter of course or upon a motion to amend, must, except by leave of court, reproduce the entire pleading as amended, and may not incorporate any prior pleading by reference.
+#+end_quote
+Attach the proposed amendment to the motion and provide the entire amended pleading rather than incorporating an earlier pleading by reference, unless the court grants leave.
+
+** Use the district local sealing procedure in bankruptcy cases
+:PROPERTIES:
+:RULE_ID: bankruptcy-sealing-procedure
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 9018-1(a), p. 67
+:END:
+#+begin_quote
+The procedures in LR 79.2 apply to bankruptcy proceedings unless the court orders otherwise.
+#+end_quote
+Follow LR 79.2 for sealing filings in bankruptcy proceedings unless the court orders otherwise.
+
+** Serve all creditors with a motion seeking approval of a settlement
+:PROPERTIES:
+:RULE_ID: settlement-motion-service
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: LBR 9019-1(a), p. 67
+:END:
+#+begin_quote
+Except as provided in subdivision (b), a party may seek court approval of a settlement or stipulation by filing and serving on all creditors a motion pursuant to LBR 9013-1.
+#+end_quote
+Unless the rule's listed stipulation exceptions apply, seek settlement approval by motion and serve it on all creditors.
 
 * Verification
