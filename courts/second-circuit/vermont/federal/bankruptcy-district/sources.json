@@ -1,0 +1,574 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vtb",
+  "robots": {
+    "url": "https://www.vtb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "orders-index",
+      "url": "https://www.vtb.uscourts.gov/local-rules-and-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=3",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=4",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=5",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=6",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vtb.uscourts.gov/honorable-heather-z-cooper-biography",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-heather-z-cooper",
+      "url": "https://www.vtb.uscourts.gov/content/judge-coopers-chambers-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/GeneralOrder%23120.USBCAttyAdms.pdf",
+      "reason": "Administrative filing guide, not a standing order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/March%202025%20Attorney%20CMECF%20Instructions.pdf",
+      "reason": "Administrative filing guide, not a standing order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/15-05%20Appointing%20J%20Eaton%20Acting%20Clerk%20of%20the%20Bk%20Court.pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-09%20re%20COVID-19.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-10%20re%20COVID-19%20use%20of%20digital%20signatures.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-11%20re%20SBRA%20amend%20to%20Bk%20Rule%201020%20-%20Eff%204.23.20.pdf",
+      "reason": "Temporary SBRA/interim-rule implementation; later rule changes supersede the temporary measure."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-12%20re%20Extending%20COVID-19%20procedural%20modif%20-%206.24.20%20final.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-13%20re%20Extending%20COVID-19%20use%20of%20digital%20signatures%20-%206.24.20%20final.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-14%20re%20Further%20Extending%20COVID-19%20procedural%20modif%20.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/20-15%20re%20Further%20Extending%20COVID-19%20use%20of%20digital%20signatures%20.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/21-04%20Post-Covid%20Remote%20Hrgs%20%205.24.21.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/CRIS.USBC_.VT_.2016.pdf",
+      "reason": "Supporting CRIS document linked under the 16-05 entry; the order itself is collected."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO%20%23%2021-02%20re%20bk%27cy%20provisions%20in%20the%20CAA%202021%20w%20attached%20CAA%20excerpts.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO%20%23%2021-03%20re%20further%20extending%20pandemic%20procedural%20mods%20thru%207.4.21.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO%2021-05%20re%20Remote%20Hrgs%20with%20attachments%20-%20FINAL.pdf",
+      "reason": "Temporary pandemic or emergency procedure; the stated temporary period has ended or later hearing procedures supersede it."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO%2022-03%20re%20CARES%20Act%20expiration.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO1203[1].pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO13-01[1].pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/SO13-02[1].pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/Standing%20Order%20%23%2021-01%20re%20Proc%20for%20Filing%2C%20Svc%2C%20%20Mgmt%20of%20HSDs%20and%20Sealed%20Docs_0.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/Standing%20Order%20%2316-05.pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/Standing%20Order%202%20BNC%20outage%2026-04.pdf",
+      "reason": "Temporary BNC restoration or service interruption notice."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/Standing%20Order%2026-05%20Restoration%20of%20BNC.pdf",
+      "reason": "Temporary BNC restoration or service interruption notice."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/Standing%20Order%20BNC%20Service%20Disruption.pdf",
+      "reason": "Temporary BNC restoration or service interruption notice."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/The_Amended_Order_of_Reference_06-22-2012[1].pdf",
+      "reason": "Jurisdiction/reference designation, not a standing order governing filing or case practice."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/general-ordes/the_reference.pdf",
+      "reason": "Index/reference to superseded orders, not a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord00-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord00-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord00-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord02-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord02-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord02-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord02-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-5.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-6.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord03-7.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord04-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-10.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-11.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-12.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-5.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-6.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-7.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-8.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord05-9.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-01.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-02.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-03.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-04.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-05.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-06.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-07.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-08.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-09.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord06-10.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-01.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-02.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-03.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-04.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-05.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-06.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-07.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-08.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-09.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord07-10.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord08-01.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord08-02.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord10-01.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord10-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord10-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord10-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord11-01.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord11-02.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord11-03.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord11-04.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord11-05.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord12-01.pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord12-02.pdf",
+      "reason": "Legacy archive item not identified by the court as a current practice order."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-10.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-11.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-12.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-6.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-7.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-8.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord92-9.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord93-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord93-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord93-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord93-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord93-5.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord93-6.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord94-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord94-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord94-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord94-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord94-5.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-4.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-5.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-6.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord95-7.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord96-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord97-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord98-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord98-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord98-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord99-1.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord99-2.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    },
+    {
+      "url": "https://www.vtb.uscourts.gov/sites/vtb/files/ord99-3.pdf",
+      "reason": "Legacy archive item from before 2012; the court gives no indication on the current orders index that it remains operative, and current local rules govern those subjects."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. The judge biography lists Chief Bankruptcy Judge Heather Z. Cooper; her chambers page has no separate practice rules. The general-orders archive is paginated through page=6 and stores files under the misspelled general-ordes path. The 2025 CM/ECF manual repeats on each archive page. Temporary COVID/BNC notices and old archive entries are listed under ignored. Robots.txt requires a 10-second crawl delay. A duplicate link/fetch of Standing Order 22-06 is present in the working tree; standing-order-22-06 is the canonical source entry."
+}
