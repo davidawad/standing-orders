@@ -17,13 +17,394 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local rules govern First Circuit BAP appeals, including notices, elections, motions, briefing, appendices, service, and oral argument. They set filing deadlines and document requirements that apply alongside the Federal Rules of Bankruptcy Procedure.
 
 * Rules
+** Serve emergency fax filing within 24 hours
+:PROPERTIES:
+:RULE_ID: fax-service-deadline
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 24
+:UNIT: hours
+:PROPOSED_TOPIC: filing-methods
+:LOCATOR: L.R. 8001-1(c)(2)
+:END:
+#+begin_quote
+Such documents must be served on all other parties
+electronically or by facsimile or hand delivery within 24 hours after the initial transmission.
+#+end_quote
+Serve every emergency fax filing on all other parties by an authorized method within 24 hours.
+
+** File separate notice and fee for each appealed order
+:PROPERTIES:
+:RULE_ID: separate-notices
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: bankruptcy
+:PROPOSED_TOPIC: notice-of-appeal
+:LOCATOR: L.R. 8003-1(b)
+:END:
+#+begin_quote
+A separate notice of appeal and filing fee shall be filed for each bankruptcy
+court judgment, order, or decree being appealed except as provided in Fed. R. Bankr. P.
+8002(b)(3).
+#+end_quote
+Appeal each judgment, order, or decree with its own notice and filing fee, subject to the stated rule exception.
+
+** Pay appeal fee or seek waiver within 14 days
+:PROPERTIES:
+:RULE_ID: appeal-fee-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:CONDITION: after notice of appeal or order granting leave
+:LOCATOR: L.R. 8003-1(c)(1)
+:END:
+#+begin_quote
+within 14 days after filing the notice of appeal or the order granting the motion for
+leave to appeal to pay the filing fee or to file a motion to waive the filing fee
+#+end_quote
+Pay the fee or move to waive it within 14 days; failure may lead to dismissal.
+
+** Appellant states district-court election in notice of appeal
+:PROPERTIES:
+:RULE_ID: appellant-forum-election
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: bankruptcy
+:PROPOSED_TOPIC: appeal-forum
+:LOCATOR: L.R. 8005-1(b)(1)
+:END:
+#+begin_quote
+To elect to have the district court hear the appeal, an
+appellant must indicate the election in the notice of appeal.
+#+end_quote
+Include any appellant election in the notice of appeal; omission waives the election.
+
+** Appellee elects district-court forum within 30 days
+:PROPERTIES:
+:RULE_ID: appellee-forum-election
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: bankruptcy
+:VALUE: 30
+:UNIT: days
+:CONDITION: after service of notice of appeal
+:LOCATOR: L.R. 8005-1(b)(2)
+:END:
+#+begin_quote
+An appellee electing to have the district court hear the
+appeal shall file with the BAP, within 30 days from service of the notice of appeal, a
+statement of election that conforms substantially to Official Form 17B.
+#+end_quote
+The appellee must submit the required election statement within 30 days after service of the notice.
+
+** Appellee filing appeal papers may waive remaining election time
+:PROPERTIES:
+:RULE_ID: appellee-election-waiver
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: respondent
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:PROPOSED_TOPIC: appeal-forum
+:LOCATOR: L.R. 8005-1(b)(2)
+:END:
+#+begin_quote
+Unless the BAP orders otherwise, the filing of any document(s) (other than a notice of
+appearance) by an appellee with the BAP or with the bankruptcy court in connection with an
+appeal prior to filing a statement of election will result in a waiver of any time remaining in the
+30 day election period.
+#+end_quote
+An appellee may waive the remaining election period by filing appeal-related documents before filing its election statement.
+
+** Notify BAP of indicative ruling within seven days
+:PROPERTIES:
+:RULE_ID: indicative-ruling-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 7
+:UNIT: days
+:CONDITION: after bankruptcy court indicative ruling
+:LOCATOR: L.R. 8008-1(a)
+:END:
+#+begin_quote
+the movant shall, within 7 days, file with the BAP a motion in which it will notify the
+BAP of the bankruptcy court ruling and indicate whether it is seeking an order of remand and
+retention of jurisdiction or whether it is seeking an order dismissing the appeal.
+#+end_quote
+After the bankruptcy court issues an indicative ruling, notify the BAP within seven days and state the requested next step.
+
+** Report disposition after remand within seven days
+:PROPERTIES:
+:RULE_ID: remand-disposition-report
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 7
+:UNIT: days
+:CONDITION: after bankruptcy court order on remand
+:LOCATOR: L.R. 8008-1(b)
+:END:
+#+begin_quote
+the movant shall, within 7 days after the bankruptcy court has issued an order on the
+underlying motion for relief, file with the BAP a report indicating the disposition of the underlying
+motion for relief and whether the appeal has been rendered moot or the movant intends to proceed
+with the appeal.
+#+end_quote
+After the bankruptcy court rules on remand, the movant reports the outcome and whether the appeal continues within seven days.
+
+** Non-electronic filings received after 5 p.m. are not timely
+:PROPERTIES:
+:RULE_ID: non-ecf-filing-cutoff
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 5
+:UNIT: hours
+:CONDITION: p.m. clerk office local time
+:LOCATOR: L.R. 8011-1(a)
+:END:
+#+begin_quote
+any document(s), other than briefs and appendices, which are not filed electronically are timely filed if received in the office of the BAP clerk by 5:00 p.m.
+#+end_quote
+Non-electronic filings other than briefs and appendices must arrive at the clerk’s office by 5 p.m. to be timely.
+
+** File translations with non-English documents and cited Puerto Rico authorities
+:PROPERTIES:
+:RULE_ID: translation-requirement
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:PROPOSED_TOPIC: translation-requirements
+:LOCATOR: L.R. 8011-1(b)
+:END:
+#+begin_quote
+The BAP will disregard any document(s) not in the English
+language unless a contemporaneous official, certified, or stipulated translation(s) is furnished.
+#+end_quote
+Provide a qualifying translation with non-English filings and cited Puerto Rico authorities not available in English.
+
+** File a motion for reconsideration within 14 days
+:PROPERTIES:
+:RULE_ID: clerk-order-reconsideration
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:CONDITION: after service of notice of entry
+:LOCATOR: L.R. 8013-1(a)(2)
+:END:
+#+begin_quote
+Such a motion must be filed within 14 days of
+service of notice of the entry of the order.
+#+end_quote
+Move for reconsideration within 14 days after notice of entry.
+
+** Give advance telephone notice before emergency motion
+:PROPERTIES:
+:RULE_ID: emergency-motion-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: L.R. 8013-1(d)(1)
+:END:
+#+begin_quote
+Before filing an emergency motion, the movant shall telephone the BAP clerk
+to provide advance notice of the filing.
+#+end_quote
+Call the BAP clerk before filing an emergency motion.
+
+** Title emergency motion and identify requested decision period
+:PROPERTIES:
+:RULE_ID: emergency-motion-format
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: L.R. 8013-1(d)(2)
+:END:
+#+begin_quote
+A party requesting emergency determination shall plainly title its
+motion as one for emergency relief. The motion shall set forth a date or period within which it
+seeks such determination and request that the period for response be reduced to a specified date or
+period.
+#+end_quote
+Label the motion as emergency relief, state when a decision is sought, and request a shortened response period.
+
+** Support brief background facts with appendix citations
+:PROPERTIES:
+:RULE_ID: brief-appendix-citations
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: L.R. 8014-1(a)(1)
+:END:
+#+begin_quote
+Statements in briefs regarding background facts shall be
+supported by citation to the appendix. Citations to documents in the appendix shall be to pages of
+the appendix
+#+end_quote
+Cite background facts to appendix pages, not to the original pagination.
+
+** Attach related-case and interested-party statements to briefs
+:PROPERTIES:
+:RULE_ID: brief-disclosures
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CASE_TYPES: bankruptcy
+:PROPOSED_TOPIC: appellate-brief-content
+:LOCATOR: L.R. 8014-1(a)(2)–(3)
+:END:
+#+begin_quote
+Any party filing a brief shall file a statement,
+attached to the last page of its brief and substantially in the form of 1st Cir. BAP L.R. Official
+Form 1
+#+end_quote
+Attach the related-case statement and (for non-governmental parties) the interested-party statement to the last page of each brief.
+
+** File appendix separately, with caption cover and sequential pages
+:PROPERTIES:
+:RULE_ID: appendix-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: L.R. 8018-1(b)
+:END:
+#+begin_quote
+an appendix shall be a document separate from the brief, contain a cover page
+with the case caption, and be sequentially paginated.
+#+end_quote
+File a separate, sequentially paginated appendix with a case-caption cover; include only material properly before the bankruptcy court.
+
+** File brief extension motion before briefing deadline
+:PROPERTIES:
+:RULE_ID: brief-extension-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:CASE_TYPES: bankruptcy
+:LOCATOR: L.R. 8018-1(c)(1)
+:END:
+#+begin_quote
+A motion for extension of time for filing a brief shall:
+
+               be filed within the time limit established by the briefing order for the filing of
+such brief;
+#+end_quote
+Request an extension before the applicable brief deadline. The motion must explain prior deadlines and extensions, reasons, and requested time.
+
+** Include half-page oral-argument statement in opening or answering brief
+:PROPERTIES:
+:RULE_ID: oral-argument-statement
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 0.5
+:UNIT: pages
+:LOCATOR: L.R. 8019-1(a)
+:END:
+#+begin_quote
+The parties shall include, either in the opening or
+answering brief, a statement limited to one-half page setting forth the reasons oral argument
+should, or need not, be heard
+#+end_quote
+Include the statement after the tables of contents and authorities and before the brief text; it does not count toward the page limit.
+
+** Oral argument limited to 15 minutes per side
+:PROPERTIES:
+:RULE_ID: oral-argument-time
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 15
+:UNIT: minutes
+:LOCATOR: L.R. 8019-1(e)
+:END:
+#+begin_quote
+The BAP will permit no more than 15
+minutes per side for oral argument unless it announces otherwise.
+#+end_quote
+Counsel must stay within the stated total time and divide it among multiple arguing attorneys.
+
+** Respond to rehearing motion within 7 days
+:PROPERTIES:
+:RULE_ID: rehearing-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 7
+:UNIT: days
+:LOCATOR: L.R. 8022-1(a)
+:END:
+#+begin_quote
+Parties responding to a motion for rehearing may do so within 7 days after the
+#+end_quote
+A party responding to a rehearing motion may respond within seven days after service.
+
+** File entry of appearance or substitution promptly
+:PROPERTIES:
+:RULE_ID: appearance-substitution
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:PROPOSED_TOPIC: attorney-appearance
+:LOCATOR: L.R. 9010-1(a)
+:END:
+#+begin_quote
+An attorney who represents a party in an appeal, and who is not identified in the notice of appeal
+#+end_quote
+Counsel entering the appeal must promptly file and serve an appearance unless already identified or substituted.
+
 
 * Verification
