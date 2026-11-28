@@ -17,13 +17,60 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: mtd/orders/dlc-52
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order presumes that sealed case files may be unsealed after the case has been closed for at least three years, subject to listed exclusions. The clerk must notify parties, who have at least 21 days to show cause for continued sealing; absent a timely response, the file is unsealed.
 
 * Rules
+** Closed sealed files are presumptively unsealed after three years
+:PROPERTIES:
+:RULE_ID: sealed-file-three-year-review
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 36
+:UNIT: months
+:CONDITION: sealed case file closed for at least three years; listed case types excluded
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+sealed case files shall be presumptively considered suitable for unsealing after the case file has been closed for a period of three years or more. Such case files shall be unsealed unless the parties are able to show cause why the case file should be sealed permanently, or for some lesser fixed period.
+#+end_quote
+After a sealed case has been closed for three years, it is unsealed unless a party shows cause for continued sealing. The order excludes specified juvenile, tax, grand-jury, miscellaneous criminal, attorney-discipline, and CJA-billing matters.
+
+** Parties have at least 21 days to show cause after notice
+:PROPERTIES:
+:RULE_ID: sealed-file-show-cause-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 21
+:UNIT: days
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The parties shall have no fewer than 21 days from the date of the clerk’s notice in which to respond and show cause.
+#+end_quote
+Respond to the clerk’s unsealing notice and show cause within the period provided, which cannot be shorter than 21 days.
+
+** A party’s cause submission must be resolved by written order
+:PROPERTIES:
+:RULE_ID: sealed-file-show-cause-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Attempts to show cause why a case file should remain sealed shall be considered and resolved via written order by the presiding judge or, in the event the presiding judge is no longer serving on the court, by the chief judge or his or her designee.
+#+end_quote
+The presiding judge, or a successor specified in the order, resolves a request to keep the file sealed by written order.
 
 * Verification
