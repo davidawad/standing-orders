@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-mendocino",
+  "robots": {
+    "url": "https://www.mendocino.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mendocino.courts.ca.gov/general-information/court-operations/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mendocino.courts.ca.gov/general-information/court-rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mendocino.courts.ca.gov/system/files/local-rules/localrules.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The assignments page names the Appellate Panel: Patrick Pekin, Carly B. Dolan, Keith Faulder, and alternate FredRicco McCurry. Appellate rules are in the Local Rules PDF; no individual appellate-division orders are linked."
+}
