@@ -17,13 +17,166 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets criminal arraignment procedures, including plea change notice, plea agreement and motion deadlines, open-file discovery review, and trial related deadlines. It also warns that late motions may be denied and lack of diligence may be sanctioned.
 
 * Rules
+** Notify Clerk and government of plea change
+:PROPERTIES:
+:RULE_ID: plea-change
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Changes in Plea: defendant must promptly notify the Clerk of this Court and the government.
+#+end_quote
+Promptly notify both the Clerk and government if the plea changes.
+** Plea agreement deadline
+:PROPERTIES:
+:RULE_ID: plea-agreement-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 12
+:UNIT: hours
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Plea Agreement Filing Deadline: 12 noon on the third Friday before calendar call.
+#+end_quote
+File plea agreements by noon on the third Friday before calendar call.
+** Ask whether open-file policy applies
+:PROPERTIES:
+:RULE_ID: open-file-confirm
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 5(a)
+:END:
+#+begin_quote
+Counsel for defendant shall immediately ask the Assistant United States Attorney assigned to this case whether the “open-file policy” will be in effect;
+#+end_quote
+Defense counsel must immediately ask the assigned AUSA whether open-file discovery applies.
+** Initial open-file review within ten days
+:PROPERTIES:
+:RULE_ID: initial-open-file-review
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: ¶ 5(b)
+:END:
+#+begin_quote
+When the Open-File Policy is in effect, counsel for defendant shall, within ten (10) days of this Order, conduct an initial examination of the discovery materials available;
+#+end_quote
+When applicable, counsel conducts an initial discovery review within ten days.
+** Discovery motions due within fifteen days
+:PROPERTIES:
+:RULE_ID: discovery-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: within
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+Such a motion shall be contained in one pleading captioned “Motion for Discovery” and filed no later than 15 days from the date this Order is filed.
+#+end_quote
+Combine discovery requests in one pleading with the specified caption and file within 15 days.
+** Other pretrial motions due within thirty days
+:PROPERTIES:
+:RULE_ID: other-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: within
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+must be filed no later than 30 days from the date this order is filed and accompanied by a supporting memorandum of law.
+#+end_quote
+File covered Rule 12 motions within 30 days with a supporting memorandum.
+** Government expense subpoena motions deadline
+:PROPERTIES:
+:RULE_ID: subpoena-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+such motions must be filed no later than 1 business days before the term at which the case is scheduled to be tried.
+#+end_quote
+File Rule 17(b) motions by the stated pretrial term deadline.
+** Untimely motions summarily denied
+:PROPERTIES:
+:RULE_ID: untimely-motions
+:TOPIC: criminal-motions
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 9
+:END:
+#+begin_quote
+Motions Not Timely Filed Will Be Summarily Denied.
+#+end_quote
+Untimely motions are subject to summary denial.
+** Special jury instruction requests deadline
+:PROPERTIES:
+:RULE_ID: jury-instruction-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 11
+:END:
+#+begin_quote
+Special Jury Instruction Requests: shall be filed no later than one week prior to trial.
+#+end_quote
+File special instruction requests no later than one week before trial.
+** Mistrial motions deadline
+:PROPERTIES:
+:RULE_ID: mistrial-motions
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: days
+:LOCATOR: ¶ 12
+:END:
+#+begin_quote
+In the Event of a Mistrial: further pretrial motions must be filed within 15 days of declaration.
+#+end_quote
+After a mistrial, file further pretrial motions within 15 days.
 
 * Verification
