@@ -17,13 +17,99 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+In criminal appeals, defense counsel must give the defendant the completed notice and a copy of counsel's brief no later than the date the brief is filed. The defendant may file one optional pro se supplemental brief, limited to 31 legal-sized pages, double-spaced, within 30 days after the notice is mailed. The defendant must serve copies on counsel for both sides with a certificate of service and may request to view the appellate record within 10 days.
 
 * Rules
+** Counsel mails notice and brief to defendant by filing date
+:PROPERTIES:
+:RULE_ID: notice-mailing-deadline
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:CONDITION: notice and brief mailed to defendant
+:LOCATOR: Notice to Defendant, p. 1
+:END:
+#+begin_quote
+This date SHALL NOT be later than the date the brief is filed with the Fifth Circuit Court of Appeal.
+#+end_quote
+Counsel must mail the notice and brief to the defendant no later than the date the brief is filed.
+
+** Defendant may file one supplemental pro se brief of at most 31 pages
+:PROPERTIES:
+:RULE_ID: pro-se-brief-limit
+:TOPIC: page-limit
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:VALUE: 31
+:UNIT: pages
+:CONDITION: pro se supplemental brief; legal-sized paper, double-spaced; one brief
+:LOCATOR: Notice to Defendant, p. 1
+:END:
+#+begin_quote
+You are limited to one brief that is no more than 31 legal-sized pages, double-spaced.
+#+end_quote
+The defendant may submit one supplemental pro se brief, limited to 31 legal-sized pages and double-spaced.
+
+** Defendant's pro se brief due within 30 days of mailing
+:PROPERTIES:
+:RULE_ID: pro-se-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:VALUE: 30
+:UNIT: days
+:CONDITION: measured from mailing of notice
+:LOCATOR: Notice to Defendant, p. 1
+:END:
+#+begin_quote
+Your brief shall be filed within 30 DAYS of the date this notice was mailed to you by your attorney (as indicated above).
+#+end_quote
+Any supplemental pro se brief must be filed within 30 days after counsel mails the notice.
+
+** Defendant serves counsel with pro se brief and certificate
+:PROPERTIES:
+:RULE_ID: pro-se-brief-service
+:TOPIC: other
+:PROPOSED_TOPIC: pro-se-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:LOCATOR: Notice to Defendant, p. 1
+:END:
+#+begin_quote
+You must send a copy of your brief to your attorney and the attorney for the State of Louisiana and you must include a certificate, certifying that these copies were sent.
+#+end_quote
+The defendant must send the brief to defense counsel and the State's attorney and include a certificate that the copies were sent.
+
+** Defendant's record-view request due within 10 days
+:PROPERTIES:
+:RULE_ID: record-view-request-deadline
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 10
+:UNIT: days
+:CONDITION: written request to view the appellate record, measured from mailing of notice
+:LOCATOR: Notice to Defendant, p. 1
+:END:
+#+begin_quote
+You have 10 DAYS from the date this notice was mailed to you by your attorney (as indicated above) to file with this court a written request to view the record on appeal.
+#+end_quote
+The defendant must file a written request to view the appellate record within 10 days after the notice is mailed.
 
 * Verification
