@@ -1,0 +1,128 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ncmd",
+  "robots": {
+    "url": "https://www.ncmd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ncmd.uscourts.gov/judges-middle-district-north-carolina",
+      "read": {
+        "kind": "links",
+        "match": "^/court-info/court-locations/(winston-salem|greensboro|durham)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ncmd.uscourts.gov/standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "/(SO2\\.pdf|SO9\\.pdf|SO32\\.pdf|SO36\\.pdf|SO10\\.pdf|SO11\\.pdf|SO17\\.pdf|Amd_SO18\\.pdf|SO19\\.pdf|SO20\\.pdf|SO40\\.pdf|Standing%20Order%206%20amended%2020261119\\.pdf|SO30%20amended%2020260325\\.pdf|SO41%20amended%20202604\\.pdf)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ncmd.uscourts.gov/judicial-preferences-summary",
+      "read": {
+        "kind": "links",
+        "match": "/(working%20copies%20preferences\\.pdf|JudPref_CCE\\.pdf|JudPref_JGM\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9360-lawrence-patrick-auld",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/greensboro",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "275-loretta-copeland-biggs",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/winston-salem",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "958-catherine-caldwell-eagles",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/greensboro",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2476-william-lindsay-osteen-jr",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/greensboro",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9361-joi-elizabeth-peake",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/winston-salem",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2873-thomas-d-schroeder",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/winston-salem",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3230-norwood-carlton-tilley-jr",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/greensboro",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-bragdon",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/winston-salem",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lindsey-freeman",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/greensboro",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joanna-mcfadden",
+      "url": "https://www.ncmd.uscourts.gov/court-info/court-locations/durham",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The public Drupal pages are readable without JavaScript. robots.txt sets Crawl-delay: 10. The judges index links judges by courthouse location rather than individual profile pages. The Judicial Preferences Summary is a single updated PDF listing working-copy preferences; Eagles and McFadden also have linked judge-specific Preliminary Orders. Only the current listed standing orders concerning filing, service, case management, sealing, and courtroom procedure are collected; administrative plans and withdrawn/archive orders are excluded."
+}
