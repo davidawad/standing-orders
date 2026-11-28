@@ -17,13 +17,136 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The plan sets target time limits for arraignment, trial, sentencing, and retrial in criminal cases, subject to exclusions and extensions. It prioritizes criminal proceedings and gives priority to detained defendants and those presenting unusual release risks. Extensions must state reasons; expiration of a time limit can support release from custody but does not itself require dismissal.
 
 * Rules
+** Give preference to criminal proceedings and prioritize defendants in custody
+:PROPERTIES:
+:RULE_ID: criminal-priority
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 1(a)-(b), p. 1
+:END:
+#+begin_quote
+Preference shall be given to criminal proceedings as far as practicable as required by Rule 50(a) of the Federal Rules of Criminal Procedure.
+#+end_quote
+Criminal proceedings receive preference, particularly trials of defendants in custody or presenting unusual pretrial liberty risks.
 
+** Arraign defendant within 20 or 30 days
+:PROPERTIES:
+:RULE_ID: arraignment-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 20 / 30
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: § 2(a), p. 1
+:END:
+#+begin_quote
+If a defendant is prosecuted on an information or an indictment, he shall be arraigned and enter a plea within 20 days if in custody, or within 30 days if not in custody, calculated from the date of the filing of the information or the return of the indictment.
+#+end_quote
+The plan sets a 20-day arraignment target for defendants in custody and 30 days for those not in custody.
+
+** Commence trial within 90 or 180 days after not-guilty plea
+:PROPERTIES:
+:RULE_ID: criminal-trial-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 90 / 180
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: § 2(b), p. 1
+:END:
+#+begin_quote
+The trial shall commence within 90 days after a plea of not guilty if the defendant is held in custody; or, within 180 days if he is not in custody.
+#+end_quote
+The plan sets a 90-day target for detained defendants and 180 days for defendants not in custody.
+
+** Ordinarily sentence within 60 days
+:PROPERTIES:
+:RULE_ID: sentencing-deadline
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § 2(c), p. 2
+:END:
+#+begin_quote
+A defendant shall ordinarily be sentenced within 60 days of the date of his conviction or plea of guilty or nolo contendere.
+#+end_quote
+Sentencing ordinarily occurs within 60 days after conviction or a guilty or nolo contendere plea.
+
+** Retrial within 120 days unless extended for good cause
+:PROPERTIES:
+:RULE_ID: retrial-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 120
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+such trial shall commence at the earliest practicable time, but in any event not later than 120 days after the finality of any such order unless extended for good cause.
+#+end_quote
+A retrial begins as soon as practicable and no later than 120 days after the order becomes final unless extended for good cause.
+
+** Extensions state reasons
+:PROPERTIES:
+:RULE_ID: extension-reasons
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+Any extension Order entered in a case shall set forth the reason(s) therefor.
+#+end_quote
+An order extending a plan time limit must state the reasons for the extension.
+
+** Expired time limits do not automatically require dismissal
+:PROPERTIES:
+:RULE_ID: no-automatic-dismissal
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+Subject to the power of the Court to dismiss a case for unnecessary delay, the failure to conform with the time limits herein prescribed shall not require the dismissal of the prosecution.
+#+end_quote
+Noncompliance does not itself require dismissal, without limiting the Court’s power to dismiss for unnecessary delay.
+
+
+* Verification
 * Verification
