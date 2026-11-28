@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "massappct",
+  "robots": {
+    "url": "https://www.mass.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mass.gov/lists/appeals-court-justices",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.mass.gov/law-library/appeals-court-administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/info-details/appeals-court-administrative-order-20-[56]$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mass.gov/guides/guide-to-oral-arguments-in-the-appeals-court",
+      "read": {
+        "kind": "links",
+        "match": "^/policy-statement/revised-policy-regarding-motions-for-remote-oral-argument$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mass.gov/law-library/massachusetts-appeals-court-rules",
+      "reason": "Current Appeals Court Rules are consolidated rules, including former standing orders; they are not separately issued order documents."
+    },
+    {
+      "url": "https://www.mass.gov/info-details/single-justice-practice",
+      "reason": "General procedural guidance; not an order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court's justice list labels former justices in a separate section and links active justices to biographies using both /info-details and legacy /service-details routes. No judge-specific chambers rules or standing orders are published on the biographies. Appeals Court Rules now incorporate former standing orders. The administrative orders index links current Administrative Orders 20-5 and 20-6; the oral argument guide links the Revised Policy Regarding Motions for Remote Oral Argument. Mass.gov pages include site navigation and unrelated page sections in fetched HTML; use the title and order text within the original."
+}
