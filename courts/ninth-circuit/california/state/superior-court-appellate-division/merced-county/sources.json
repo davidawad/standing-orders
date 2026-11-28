@@ -20,20 +20,16 @@
       "role": "court-orders-index",
       "url": "https://www.merced.courts.ca.gov/forms-filing/local-rules",
       "read": {
-        "kind": "manual",
-        "urls": [
-          "https://www.merced.courts.ca.gov/system/files/local-rules/2026-july-local-rules.pdf"
-        ]
+        "kind": "links",
+        "match": "\\d{4}-(?:january|july)-local-rules\\.pdf$"
       }
     },
     {
       "role": "court-orders-index",
       "url": "https://www.merced.courts.ca.gov/forms-filing/standing-general-orders",
       "read": {
-        "kind": "manual",
-        "urls": [
-          "https://www.merced.courts.ca.gov/system/files/local-rules/all-standing-orders.pdf"
-        ]
+        "kind": "links",
+        "match": "all-standing-orders\\.pdf$"
       }
     }
   ],
