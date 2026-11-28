@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-yuba",
+  "robots": {
+    "url": "https://www.yuba.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.yuba.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.yuba.courts.ca.gov/general-information/news-and-events",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/(general/standing-order\\.pdf|2017-08-17-court-reporter-order\\.pdf|standing-order-use-recording-photography-devices\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yuba.courts.ca.gov/general-information/local-rules-court-superior-court-california-county-yuba",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/(local-rules/2022-order-assign-jls-felony\\.pdf)$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.yuba.courts.ca.gov/system/files/local-rules/72026-draft-yuba-county-local-rules-final-signed.pdf",
+      "reason": "Local rules are not a standalone order; draft not yet effective."
+    },
+    {
+      "url": "https://www.yuba.courts.ca.gov/system/files/local-rules/1016-12027-final-final-signed-draft-yuba-county-local-rules.pdf",
+      "reason": "Draft rules effective January 1, 2027 are not yet effective."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. Judicial Assignments page lists the five elected judges by department. News and Events links three courtwide orders; Local Rules page also lists the 2022 felony assignment order. Current judge assignments state Bendorf is Presiding Judge, Appellate Division; this court-specific roster follows all five elected judges listed for the superior court alias. robots.txt has no crawl delay."
+}
