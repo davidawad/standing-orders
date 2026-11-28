@@ -1,0 +1,27 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "laeb",
+  "robots": {"url": "https://www.laeb.uscourts.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 10},
+  "pages": [
+    {"role": "judges", "url": "https://www.laeb.uscourts.gov/judges-information", "read": {"kind": "links", "match": "^/content/judge-meredith-s-grabill-0$"}},
+    {"role": "judge-page", "judge": "8816-meredith-sue-grabill", "url": "https://www.laeb.uscourts.gov/content/judge-meredith-s-grabill-0", "read": {"kind": "manual", "urls": ["https://www.laeb.uscourts.gov/sites/laeb/files/FeeAppProcedures.pdf", "https://www.laeb.uscourts.gov/sites/laeb/files/MotionForFees13.pdf"]}},
+    {"role": "orders-index", "url": "https://www.laeb.uscourts.gov/judges-info/hearing-dates/judge-meredith-s-grabill-motion-days", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.laeb.uscourts.gov/court-info/local-rules-and-orders", "read": {"kind": "manual", "urls": [
+      "https://www.laeb.uscourts.gov/sites/laeb/files/local_rules/LocalRules050113.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/AGO2021-2_782025.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/AGO2019-4ComplexCases.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/GeneralOrder2024-5SubVOmnibusHearingsConsensualPlans.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/AGO2024-3_LMMProcedures.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/GeneralOrder2024-2Ch13PresumptiveFee.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/GeneralOrderreUCFApplications.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/AmendedGeneralOrder2020-8Ch13AttyFees.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/AmendedGeneralOrder2011-1Chapter13No-LookFees.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/general-ordes/SOC2008-2.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/general-ordes/SOC2007-1.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/general-ordes/SOC2006-4.pdf",
+      "https://www.laeb.uscourts.gov/sites/laeb/files/general-ordes/SOC2006-2.pdf"
+    ]}}
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site robots.txt permits public court pages and requires a 10-second crawl delay; set FETCH_DELAY=10 for fetch. Judge biographies expose procedures and attached documents in nested tabs. The Orders index includes rescinded and superseded entries; only current orders were selected."
+}
