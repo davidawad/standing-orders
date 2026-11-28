@@ -17,13 +17,180 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The plan sets expedited procedures and deadlines for criminal appeals, including transcript preparation, record assembly, addenda, briefing, and extensions. It requires counsel to arrange transcript payment when applicable, file a transcript authorization in in forma pauperis cases, comply with record citation requirements, and observe the briefing schedule.
 
 * Rules
+** Counsel must arrange payment for transcripts unless appeal is in forma pauperis
+:PROPERTIES:
+:RULE_ID: transcript-payment
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless the appeal is in forma pauperis
+:LOCATOR: § III.A.1.a, p. 1
+:END:
+#+begin_quote
+Unless the appeal is in forma pauperis, counsel must arrange with the court reporter for payment of the transcript cost.
+#+end_quote
+Counsel must arrange transcript payment with the reporter unless the appeal proceeds in forma pauperis.
+
+** Appellant's counsel must file an addendum with the opening brief
+:PROPERTIES:
+:RULE_ID: appellant-addendum
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:LOCATOR: § III.A.1.c, p. 2
+:END:
+#+begin_quote
+Appellant’s counsel must file an addendum with the opening brief.
+#+end_quote
+Appellant's counsel must file an addendum with the opening brief.
+
+** Appellant addendum must include judgment and challenged orders
+:PROPERTIES:
+:RULE_ID: addendum-required-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:LOCATOR: § III.A.1.c, p. 2
+:END:
+#+begin_quote
+The addendum must contain the judgment and commitment order and all orders challenged on appeal.
+#+end_quote
+Include the judgment and commitment order and all challenged orders in the addendum.
+
+** Appellee addendum is limited to 15 pages and may not duplicate
+:PROPERTIES:
+:RULE_ID: appellee-addendum-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: answering-brief
+:VALUE: 15
+:UNIT: pages
+:LOCATOR: § III.A.1.c, p. 2
+:END:
+#+begin_quote
+Appellee’s counsel may file an addendum; appellee’s addendum should not duplicate any materials included in appellant’s addendum and is limited to 15 pages, exclusive of any district court orders.
+#+end_quote
+An appellee may file an addendum, excluding district court orders from the 15-page limit, but must not duplicate the appellant's addendum.
+
+** Counsel must file CJA Form 24 within seven days in IFP appeals
+:PROPERTIES:
+:RULE_ID: cja24-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: in forma pauperis appeal
+:LOCATOR: § III.A.2, p. 2
+:END:
+#+begin_quote
+Counsel for appellant must file a completed CJA Form 24, which authorizes government payment of transcript costs, with the district court clerk within 7 days of the filing of the notice of appeal or within 7 days of the entry of an order granting the appellant permission to proceed in forma pauperis.
+#+end_quote
+In an in forma pauperis appeal, appellant's counsel must file completed CJA Form 24 within seven days of the notice of appeal or the order granting IFP status.
+
+** Privately retained counsel must move for IFP status when notice is filed
+:PROPERTIES:
+:RULE_ID: retained-counsel-ifp-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-brief
+:CONDITION: privately retained counsel and appellant unable to bear appeal costs
+:LOCATOR: § III.A.2, p. 2
+:END:
+#+begin_quote
+If counsel was privately retained in the district court and the appellant is unable to bear the costs of the appeal, counsel must file a motion for leave to proceed in forma pauperis with the district court clerk when the notice of appeal is filed.
+#+end_quote
+Privately retained counsel must file an IFP motion with the notice of appeal when the appellant cannot bear the appeal costs.
+
+** Criminal appeal record references must follow Rule 28A(j)
+:PROPERTIES:
+:RULE_ID: record-citation-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: § III.B.2, p. 3
+:END:
+#+begin_quote
+All references to the district court record must be in the format provided in Eighth Circuit Rule 28A(j).
+#+end_quote
+Counsel must cite the district court record in the format prescribed by Eighth Circuit Rule 28A(j), using docket, transcript, exhibit, and PSR references as specified in the plan.
+
+** Counsel must comply with appellate briefing rules
+:PROPERTIES:
+:RULE_ID: appellate-brief-rules
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: § III.B.2, p. 3
+:END:
+#+begin_quote
+All briefs must comply with FRAP 28, 29, 31, and 32, and 8th Cir. R. 28A.
+#+end_quote
+All briefs must comply with the listed Federal and Eighth Circuit rules.
+
+** Opening brief generally due 14 days after transcript filed
+:PROPERTIES:
+:RULE_ID: opening-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:VALUE: 14
+:UNIT: days
+:LOCATOR: § III.B.1, p. 3
+:END:
+#+begin_quote
+Generally, the schedule will require the appellant to file the opening brief 14 days after the district court clerk files the transcript with this court.
+#+end_quote
+The opening brief is generally due 14 days after the transcript is filed with the Court of Appeals.
+
+** Response brief due 21 days after opening brief
+:PROPERTIES:
+:RULE_ID: response-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: answering-brief
+:VALUE: 21
+:UNIT: days
+:LOCATOR: § III.B.1, p. 3
+:END:
+#+begin_quote
+The appellee’s response brief is due 21 days after appellant's brief is filed.
+#+end_quote
+The appellee's response brief is due 21 days after the appellant files its brief.
+
+** Reply brief due seven days after response brief
+:PROPERTIES:
+:RULE_ID: reply-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: reply-brief
+:VALUE: 7
+:UNIT: days
+:LOCATOR: § III.B.1, p. 3
+:END:
+#+begin_quote
+Appellant’s reply brief is due 7 days after appellee's brief is filed.
+#+end_quote
+The appellant's reply brief is due seven days after the appellee files its brief.
 
 * Verification
