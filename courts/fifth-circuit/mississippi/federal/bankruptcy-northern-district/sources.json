@@ -1,0 +1,54 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "msnb",
+  "robots": {
+    "url": "https://www.msnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.msnb.uscourts.gov/judges",
+      "read": {"kind": "links", "match": "^/judge-(maddox|woodard)$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8858-selene-d-maddox",
+      "url": "https://www.msnb.uscourts.gov/judge-maddox",
+      "read": {"kind": "links", "match": "^/video-conferencing-proceedings-judge-maddox$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8859-jason-d-woodard",
+      "url": "https://www.msnb.uscourts.gov/judge-woodard",
+      "read": {"kind": "links", "match": "^/(reaffirmation-agreement-policy|PretrialConference)$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8859-jason-d-woodard",
+      "url": "https://www.msnb.uscourts.gov/reaffirmation-agreement-policy",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8859-jason-d-woodard",
+      "url": "https://www.msnb.uscourts.gov/PretrialConference",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.msnb.uscourts.gov/standing-orders",
+      "read": {"kind": "links", "match": "^/sites/msnb/files/(SO_OrderOfReference\\.pdf|%28Standing%20Orders%20Page%29%20Order%20Adopting%20Amended%20Uniform%20Local%20Bankruptcy%20Rules%20eff%203-1-26\\.pdf|SO%20Ch%2013%20No%20Look%20Fee%20Eff%205-1-25\\.pdf|Standing%20Till%20Rate%20Order_Stamped_Filed_11-19-25\\.pdf|SO%20Adopting%20Amended%20Interim%20Rule%201020%20%28BTATC%29\\.pdf|Adopting%20interim%20bankruptcy%20rules%20to%20implement%20the%20small%20business%20reorganization\\.pdf|2019%20Adopting%20Interim%20Bankruptcy%20Rule%201007-I\\.pdf|SO_CmpFees\\.pdf|SO_ClosingRpt\\.pdf|standingorder-3\\.pdf|SO_PleadingDismissal\\.pdf|SO_CH13PostConfirmation\\.pdf|SO_DelNtcTr\\.pdf|so_notic_revised\\.pdf|SO_12-13MtgCreditors\\.pdf|SO_MailingUSTMotions\\.pdf|SO_SegTxDep\\.pdf|SO_DismReFees\\.pdf|SO_FilingPaymentAdvices\\.pdf|Obtaining%20Discharge%20Ch13\\.pdf|SO_Jurytrial\\.pdf|SO_Bond_Coverage\\.pdf|2021%20Payment%20of%20Attorney%20Fees%20in%20Ch.%2013%20Cases\\.pdf|SOELECDEV\\.pdf|SO_PROCEDURE%20FOR%20MODIFICATION%20OF%20CHAPTER%2013%20PLAN\\.pdf|SO_SDM_Video_Conference\\.pdf)$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.msnb.uscourts.gov/standing-orders", "reason": "The index also lists archival, superseded, repealed, administrative, or temporary service-interruption orders; only current practice orders are matched by the recipe."},
+    {"url": "https://www.msnb.uscourts.gov/judges", "reason": "Judges page links to calendars and disclosures in addition to judge profiles; those are not standing orders."},
+    {"url": "https://www.msnb.uscourts.gov/reaffirmation-agreement-policy", "reason": "Page contains a policy link outside the site files; currently being checked for practice-document links."},
+    {"url": "https://www.msnb.uscourts.gov/PretrialConference", "reason": "Page provides pretrial instructions and a sample form; non-order forms are excluded."}
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages are server-rendered. The /judges page links only to the two judge profiles. The Standing Orders index includes current, archival, superseded, repealed and temporary documents; the recipe uses a curated href regex to include current practice orders only. Robots.txt specifies Crawl-delay: 10; set FETCH_DELAY=10. Judge profiles state no courtroom numbers or case-number initials. Judge Woodard’s pretrial and reaffirmation pages, and Judge Maddox’s video-conferencing procedure, are linked from judge-specific site navigation."
+}
