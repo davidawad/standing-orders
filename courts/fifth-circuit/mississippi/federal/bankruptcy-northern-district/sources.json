@@ -29,13 +29,19 @@
       "role": "judge-page",
       "judge": "8859-jason-d-woodard",
       "url": "https://www.msnb.uscourts.gov/reaffirmation-agreement-policy",
-      "read": {"kind": "links", "match": "\\.pdf$"}
+      "read": {"kind": "links", "match": "^/sites/msnb/files/Reaff\\.pdf$"}
     },
     {
       "role": "judge-page",
       "judge": "8859-jason-d-woodard",
       "url": "https://www.msnb.uscourts.gov/PretrialConference",
-      "read": {"kind": "links", "match": "\\.pdf$"}
+      "read": {"kind": "links", "match": "^/sites/msnb/files/(Instr_for_Pretrial_Conference|Pretrial_Order_Form)\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8858-selene-d-maddox",
+      "url": "https://www.msnb.uscourts.gov/video-conferencing-proceedings-judge-maddox",
+      "read": {"kind": "manual", "urls": ["https://www.msnb.uscourts.gov/sites/msnb/files/SO_SDM_Video_Conference.pdf"]}
     },
     {
       "role": "orders-index",
@@ -45,10 +51,8 @@
   ],
   "ignored": [
     {"url": "https://www.msnb.uscourts.gov/standing-orders", "reason": "The index also lists archival, superseded, repealed, administrative, or temporary service-interruption orders; only current practice orders are matched by the recipe."},
-    {"url": "https://www.msnb.uscourts.gov/judges", "reason": "Judges page links to calendars and disclosures in addition to judge profiles; those are not standing orders."},
-    {"url": "https://www.msnb.uscourts.gov/reaffirmation-agreement-policy", "reason": "Page contains a policy link outside the site files; currently being checked for practice-document links."},
-    {"url": "https://www.msnb.uscourts.gov/PretrialConference", "reason": "Page provides pretrial instructions and a sample form; non-order forms are excluded."}
+    {"url": "https://www.msnb.uscourts.gov/judges", "reason": "Judges page links to calendars and disclosures in addition to judge profiles; those are not standing orders."}
   ],
   "needs_browser": false,
-  "quirks": "Drupal pages are server-rendered. The /judges page links only to the two judge profiles. The Standing Orders index includes current, archival, superseded, repealed and temporary documents; the recipe uses a curated href regex to include current practice orders only. Robots.txt specifies Crawl-delay: 10; set FETCH_DELAY=10. Judge profiles state no courtroom numbers or case-number initials. Judge Woodard’s pretrial and reaffirmation pages, and Judge Maddox’s video-conferencing procedure, are linked from judge-specific site navigation."
+  "quirks": "Drupal pages are server-rendered. The /judges page links only to the two judge profiles. Judge Woodard publishes a reaffirmation policy PDF and final pretrial conference instructions and sample form from his pages. Judge Maddox's video-conferencing HTML page summarizes a signed standing order PDF linked from the court-wide index. The Standing Orders index includes current, archival, superseded, repealed and temporary documents; the recipe uses a curated href regex to include current practice orders only. Robots.txt specifies Crawl-delay: 10; set FETCH_DELAY=10. Judge profiles state no courtroom numbers or case-number initials."
 }
