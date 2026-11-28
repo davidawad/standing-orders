@@ -23,7 +23,166 @@
 :END:
 
 * Summary
+This order sets requirements for the mandatory scheduling conference and joint Rule 26(f) report, including attendance, remote appearance, discovery planning, report content, and proposed case deadlines. It also addresses continuances, service, and class-certification and ADR planning.
 
 * Rules
+** Serve operative complaint and file proof within three days
+:PROPERTIES:
+:RULE_ID: msc-complaint-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: :VALUE: 3
+:UNIT: days
+
+:LOCATOR: § 1.d, p. 2
+:END:
+#+begin_quote
+If the plaintiff has not previously served the operative complaint on all defendants, the plaintiff shall promptly do so and file proof of service within three days thereafter.
+#+end_quote
+Serve the operative complaint and file proof within three days.
+** Confer on discovery plan 21 days before MSC
+:PROPERTIES:
+:RULE_ID: msc-discovery-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: :VALUE: 21
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+
+:LOCATOR: § 1.e, p. 2
+:END:
+#+begin_quote
+The parties are reminded of their obligations to (1) confer on a discovery plan at least 21 days before the scheduling conference
+#+end_quote
+Confer on the discovery plan no later than 21 days before the conference.
+** Make initial disclosures within 14 days after Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: msc-initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: :VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+
+:LOCATOR: § 1.e, p. 2
+:END:
+#+begin_quote
+make initial disclosures within 14 days after the parties’ Rule 26(f) conference.
+#+end_quote
+Serve initial disclosures within 14 days after the Rule 26(f) conference.
+** File joint Rule 26(f) report ten days before MSC
+:PROPERTIES:
+:RULE_ID: msc-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: :VALUE: 10
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+
+:LOCATOR: § 3.a, p. 3
+:END:
+#+begin_quote
+File the joint Rule 26(f) report no later than 10 days before the scheduling conference.
+#+end_quote
+File the report at least ten days before the conference.
+** Meet and confer in person or by video about report items
+:PROPERTIES:
+:RULE_ID: msc-report-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: § 3.b, p. 4
+:END:
+#+begin_quote
+The parties shall meet and confer in person or by videoconference and meaningfully discuss each item that must be addressed in the report.
+#+end_quote
+Discuss each required report topic in person or by video.
+** Jointly sign and file one report
+:PROPERTIES:
+:RULE_ID: msc-joint-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: § 3.c, p. 4
+:END:
+#+begin_quote
+The report shall be jointly signed and filed as a single submission by all parties.
+#+end_quote
+Submit one report signed by all parties.
+** Include required jurisdiction and case synopsis details
+:PROPERTIES:
+:RULE_ID: msc-report-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: § 3.d, pp. 4-5
+:END:
+#+begin_quote
+State the basis of federal jurisdiction. For federal-question jurisdiction, cite the federal law under which the claim arises. For diversity jurisdiction, state each party’s citizenship (including the citizenship of each member of a limited liability company and each partner of a partnership) and the amount in controversy.
+#+end_quote
+The report must detail the jurisdictional basis and a sufficiently detailed synopsis of facts and claims.
+** Start class discovery promptly and support extensions with plan
+:PROPERTIES:
+:RULE_ID: class-certification-plan
+:TOPIC: class-and-complex
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: :VALUE: 120
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+
+:LOCATOR: § 3.d(7)(c), p. 5
+:END:
+#+begin_quote
+The parties must act diligently and begin discovery immediately, because the motion must be filed no later than 120 days from the date originally set for the scheduling conference, unless the Court orders otherwise. Any request for additional time beyond the 120 days must be supported by a detailed “Class-Certification Plan”—attached as an exhibit at the end of the report—showing all anticipated activity and the corresponding date for each activity, up to the hearing on the motion.
+#+end_quote
+Begin class discovery promptly; extension requests require a detailed activity-and-date plan.
+** Attend ADR with corporate settlement authority
+:PROPERTIES:
+:RULE_ID: adr-participation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: § 3.d(8), p. 6
+:END:
+#+begin_quote
+Participation in ADR by all parties, including an officer with full settlement authority for corporate parties, is mandatory.
+#+end_quote
+All parties must attend ADR, including a corporate officer with full settlement authority.
+** Specify jury or court trial
+:PROPERTIES:
+:RULE_ID: trial-mode-default
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § 3.d(9), p. 7
+:END:
+#+begin_quote
+Specify whether trial will be by jury or by court. The default will be a court trial if the parties fail to specify.
+#+end_quote
+State the requested trial mode; absent specification, trial will be to the court.
 
 * Verification
