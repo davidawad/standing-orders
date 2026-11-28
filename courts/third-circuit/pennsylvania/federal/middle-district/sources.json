@@ -1,0 +1,244 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "pamd",
+  "robots": {
+    "url": "https://www.pamd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.pamd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-judge|judge-|chief-magistrate-judge|magistrate-judge)-[^/]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.pamd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-judge|judge-|chief-magistrate-judge|magistrate-judge)-[^/]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamd.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.pamd\\.uscourts\\.gov/sites/pamd/files/general-orders/[0-9]{4}-[0-9]{2}\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamd.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2025-06.pdf",
+          "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2024-05.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "367-matthew-william-brann",
+      "url": "https://www.pamd.uscourts.gov/content/chief-judge-matthew-w-brann",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/chief-judge-matthew-w-brann"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15349-jennifer-philpott-wilson",
+      "url": "https://www.pamd.uscourts.gov/content/judge-jennifer-p-wilson",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-jennifer-p-wilson"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-julia-k-munley",
+      "url": "https://www.pamd.uscourts.gov/content/judge-julia-k-munley",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-julia-k-munley"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9514-karoline-mehalchick",
+      "url": "https://www.pamd.uscourts.gov/content/judge-karoline-mehalchick",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-karoline-mehalchick"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9515-joseph-f-saporito-jr",
+      "url": "https://www.pamd.uscourts.gov/content/judge-joseph-f-saporito-jr",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-joseph-f-saporito-jr"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-keli-m-neary",
+      "url": "https://www.pamd.uscourts.gov/content/judge-keli-m-neary",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-keli-m-neary"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1699-yvette-kane",
+      "url": "https://www.pamd.uscourts.gov/content/judge-yvette-kane",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-yvette-kane"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2037-robert-david-mariani",
+      "url": "https://www.pamd.uscourts.gov/content/judge-robert-d-mariani",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-robert-d-mariani"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2029-malachy-edward-mannion",
+      "url": "https://www.pamd.uscourts.gov/content/judge-malachy-e-mannion",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/judge-malachy-e-mannion"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daryl-f-bloom",
+      "url": "https://www.pamd.uscourts.gov/content/chief-magistrate-judge-daryl-f-bloom",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/chief-magistrate-judge-daryl-f-bloom"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9516-susan-e-schwab",
+      "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-susan-e-schwab",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/magistrate-judge-susan-e-schwab"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-phillip-caraballo",
+      "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-phillip-caraballo",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/magistrate-judge-phillip-caraballo"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-leo-a-latella",
+      "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-leo-latella",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/magistrate-judge-leo-latella"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sean-a-camoni",
+      "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-sean-camoni",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/magistrate-judge-sean-camoni"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9513-martin-c-carlson",
+      "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-martin-c-carlson-recalled",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamd.uscourts.gov/content/magistrate-judge-martin-c-carlson-recalled"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2026-05.pdf",
+      "reason": "merit selection panel appointment process"
+    },
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2026-03.pdf",
+      "reason": "acceptance of service on judicial officers"
+    },
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2026-02.pdf",
+      "reason": "appointment of United States Attorney"
+    },
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2025-07.pdf",
+      "reason": "attorney admission fees"
+    },
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2025-05.pdf",
+      "reason": "temporary notice about Pennsylvania Attorney General cyberattack"
+    },
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2025-04.pdf",
+      "reason": "appointment of Sean A. Camoni"
+    },
+    {
+      "url": "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2025-03.pdf",
+      "reason": "appointment of Leo A. Latella"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages expose each judge’s chambers practices in tab content on the judge profile itself; fetch that profile as original.html. The Standing Orders index is paginated (10 items per page) and mixes practice orders with appointments, administrative notices, and fees. Robots requests a 10-second crawl delay. Judge initials and courtroom numbers were not stated on the checked pages, so remain empty/null."
+}
