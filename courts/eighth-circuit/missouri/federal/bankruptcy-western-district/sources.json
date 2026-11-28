@@ -1,0 +1,91 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mowb",
+  "robots": {
+    "url": "https://www.mow.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mow.uscourts.gov/court-unit-info/bankruptcy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.mow.uscourts.gov/court-unit-info/bankruptcy?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.mow.uscourts.gov/bankruptcy/debtors/faq",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.mow.uscourts.gov/judges/norton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8856-brian-t-fenimore",
+      "url": "https://www.mow.uscourts.gov/judges/fenimore",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8857-cynthia-a-norton",
+      "url": "https://www.mow.uscourts.gov/judges/norton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-eric-johnson",
+      "url": "https://www.mow.uscourts.gov/judges/johnson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mow.uscourts.gov/node/172",
+      "read": {
+        "kind": "links",
+        "match": "(BK-GO-2026-1|General%20Order%202025-1|BK-GO-2024-1|BK-GO-2023-[2345]).*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/BK-GO-2023-1-ReJudgeAssignment.pdf",
+      "reason": "Archived on the court index; vacated by General Order 2024-1."
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/Local%20Rules%20Adopted%201-5-2026.pdf",
+      "reason": "Local rule compilation rather than a standing or general order; individual amendments are collected as general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court's bankruptcy judge directory is paginated and mixes chambers staff into cards under its heading. The judge profile pages' U.S. Bankruptcy Judges section lists the three sitting judges; the debtor FAQ gives case initials. The judge profile pages show no published individual chambers orders. The bankruptcy resources page keeps current practice general orders above a separate archived section. Robots.txt requests a 10-second crawl delay."
+}
