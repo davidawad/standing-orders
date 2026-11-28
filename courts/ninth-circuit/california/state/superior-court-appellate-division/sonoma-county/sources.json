@@ -1,0 +1,81 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sonoma",
+  "robots": {
+    "url": "https://www.sonoma.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sonoma.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sonoma.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/local-rules/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sonoma.courts.ca.gov/news/general-order-re-cameras-courthouse",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/news/general-order-re-cameras-courthouse-5-27-2025\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sonoma.courts.ca.gov/news/standing-order-vacated",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sonoma.courts.ca.gov/news/family-law-personal-recording-order",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sonoma.courts.ca.gov/general-information/notices-standing-orders-and-press-releases",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.sonoma.courts.ca.gov/news/standing-order-vacated",
+          "https://www.sonoma.courts.ca.gov/news/family-law-personal-recording-order",
+          "https://www.sonoma.courts.ca.gov/news/general-order-re-cameras-courthouse"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sonoma.courts.ca.gov/general-information/notices-standing-orders-and-press-releases/previous-orders-notices-press-releases-year",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.sonoma.courts.ca.gov/news/standing-order-vacated",
+      "reason": "Notice confirms the Family Law personal-device-recording standing order dated 2026-07-27 was vacated; do not collect the vacated order as current."
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The legacy host sonoma.courts.ca.gov serves the site root, but current content and robots are on www.sonoma.courts.ca.gov; the brief’s legacy /general-information/judicial-officers URL returns 404. Judicial Assignments lists 24 judges with courtroom assignments and no individual profile links. The current notices index links to article pages; the Family Law personal-device-recording order was vacated, and the prior-year archive contains historical notices/orders. Only the 2026 local rules and 2025 courthouse camera order were active practice documents found. No individual chambers pages or judge case initials were published on the pages checked."
+}
