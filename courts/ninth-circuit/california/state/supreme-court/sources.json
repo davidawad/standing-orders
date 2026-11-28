@@ -1,0 +1,152 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cal",
+  "robots": {
+    "url": "https://supreme.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court",
+      "read": {
+        "kind": "links",
+        "match": "^/about-court/justices-court/(chief-justice|associate-justice|justice)-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patricia-guerrero",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court/chief-justice-patricia-guerrero",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3799-carol-ann-corrigan",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-carol-corrigan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3823-goodwin-hon-liu",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-goodwin-h-liu",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14028-leondra-reid-kruger",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-leondra-r-kruger",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14327-joshua-paul-groban",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-joshua-p-groban",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kelli-evans",
+      "url": "https://supreme.courts.ca.gov/about-court/justices-court/justice-kelli-m-evans",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supreme.courts.ca.gov/e-filing-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supreme.courts.ca.gov/e-filing-procedures/administrative-standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supreme.courts.ca.gov/news-and-events/administrative-order-2023-05-11",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2023-05/admin.%20order%202023-05-11.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supreme.courts.ca.gov/news-and-events/oral-argument-appearance-form",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-10/Supreme_Court_Oral_Argument_Appearance_Form_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supreme.courts.ca.gov/e-filing-procedures/e-filing",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2025-08/California%20Supreme%20Court%20E-filing%20Rules%20as%20Amended%20August%2013%202025.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://supreme.courts.ca.gov/news-and-events/administrative-order-2022-10-05",
+      "reason": "Fourth Standing Order concerning oral argument; superseded by the May 11, 2023 Fifth Standing Order."
+    },
+    {
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-01/administrative_order_2020-03-13.pdf",
+      "reason": "Superseded by the October 2022 Fourth Standing Order, which is itself superseded by the May 2023 Fifth Standing Order."
+    },
+    {
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-01/admininstrative_order_2020-03-27_second_concerning_oral_argument.pdf",
+      "reason": "Superseded by the October 2022 Fourth Standing Order, which is itself superseded by the May 2023 Fifth Standing Order."
+    },
+    {
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-01/administrative_order_2020-08-19_third_concerning_oral_argument.pdf",
+      "reason": "Superseded by the October 2022 Fourth Standing Order, which is itself superseded by the May 2023 Fifth Standing Order."
+    },
+    {
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2021-10/DCA-Guide-To-Electronic-Appellate-Documents.pdf",
+      "reason": "Appellate district guide, not a California Supreme Court order or rule."
+    },
+    {
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2025-08/Updated%20TF3%20Quick%20Start%20Guide-1.pdf",
+      "reason": "Third-party e-filing platform user guide; court rules govern filing requirements."
+    },
+    {
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2021-10/5dca-Adobe-PDF-Bookmark-Zoom-Settings.pdf",
+      "reason": "Fifth District Court of Appeal document formatting tip, not a Supreme Court order or rule."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal site has no per-justice practice pages: its six justice profiles are biographical only. E-filing and oral argument guidance is court-wide. The orders index links to article pages before PDFs; the recipe records the resulting file URLs on each article page. The current Fifth Standing Order concerning Oral Argument (2023-05-11) is a scanned PDF with no pdftotext text layer; fetch preserves the source bytes, but text extraction is empty."
+}
