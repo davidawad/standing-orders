@@ -17,13 +17,419 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The notice requires a signed pretrial order 14 days before the final pretrial conference and specifies its contents. It sets requirements for exhibits, witnesses, depositions, jury submissions, courtroom technology and trial attendance.
 
 * Rules
+** Plaintiff counsel prepares and submits signed pretrial order 14 days before conference
+:PROPERTIES:
+:RULE_ID: pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: I ¶ 1
+:END:
+#+begin_quote
+Counsel for the Plaintiff(s), with the cooperation and assistance of all other counsel and any unrepresented parties, shall prepare a written Pretrial Order in this case to be signed by all counsel of record and then submitted to the Court fourteen (14) days prior to the final pretrial conference.
+#+end_quote
+Plaintiff’s counsel prepares a written order with all counsel’s cooperation and signatures and submits it 14 days before the final pretrial conference.
+
+** Attach opposition to disputed pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-order-opposition
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I ¶ 1
+:END:
+#+begin_quote
+In the event that there is any disagreement with the content of the Pretrial Order or any part thereof, the objecting counsel or party shall attach an Opposition to the Pretrial Order prior to its submission to the Court.
+#+end_quote
+Attach an opposition before submission if any party disagrees with the proposed order.
+
+** Include jurisdiction basis and disputes
+:PROPERTIES:
+:RULE_ID: pretrial-jurisdiction
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 1
+:END:
+#+begin_quote
+The specific statute(s) or other authority upon which federal subject matter JURISDICTION is founded and any jurisdictional questions raised by any party.
+#+end_quote
+Identify the jurisdictional authority and any disputes.
+
+** List pending motions and issues
+:PROPERTIES:
+:RULE_ID: pretrial-pending-motions
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 2
+:END:
+#+begin_quote
+A list of all pending MOTIONS, if any, and specific issues raised in those pending motions.
+#+end_quote
+List pending motions and their issues.
+
+** State each party’s claims and established facts
+:PROPERTIES:
+:RULE_ID: pretrial-claims-facts
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I items 3–6
+:END:
+#+begin_quote
+3.     A brief statement of the PLAINTIFF’S CLAIMS.
+
+4.     A brief statement of the DEFENDANT’S CLAIMS.
+
+5.     A brief statement of the CLAIMS OF OTHER PARTIES, if any.
+
+6.     FACTS ESTABLISHED by pleadings or by stipulation of counsel.
+#+end_quote
+Briefly state each party’s claims and facts established by pleadings or stipulation.
+
+** List trial exhibits except impeachment-only documents
+:PROPERTIES:
+:RULE_ID: pretrial-exhibit-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 7(a)
+:END:
+#+begin_quote
+A list of all EXHIBITS (except documents for impeachment only) to be offered in evidence by all parties.
+#+end_quote
+List all proposed trial exhibits except impeachment-only documents.
+
+** State authenticity objections and reasons
+:PROPERTIES:
+:RULE_ID: pretrial-authenticity
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 7(b)(i)
+:END:
+#+begin_quote
+There are, or are not, objections to the AUTHENTICITY of the exhibit and the reasons therefore;
+#+end_quote
+State whether each exhibit’s authenticity is disputed and give the reasons.
+
+** Address exhibit admissibility objections
+:PROPERTIES:
+:RULE_ID: pretrial-admissibility
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 7(b)(ii)
+:END:
+#+begin_quote
+Objections, if any, to the ADMISSIBILITY of exhibits.
+#+end_quote
+Include any admissibility objections to exhibits.
+
+** List witnesses with contact details, expected testimony and call status
+:PROPERTIES:
+:RULE_ID: pretrial-witnesses
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 8(a)
+:END:
+#+begin_quote
+List all WITNESSES for each party, including their names, addresses, and a brief statement as to the nature of their expected testimony together with a representation whether they WILL be called to testify or MAY be called to testify.
+#+end_quote
+List each witness’s name, address, expected testimony and will-call or may-call status.
+
+** Produce or subpoena will-call witnesses
+:PROPERTIES:
+:RULE_ID: will-call-witnesses
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I item 8(b)
+:END:
+#+begin_quote
+WILL CALL witnesses shall be produced or subpoenaed by the party listing them and made available during the trial in order that such witnesses may be available to opposing counsel as witnesses even if not actually called upon to testify by the party so listing them.
+#+end_quote
+The listing party must produce or subpoena will-call witnesses and make them available during trial.
+
+** May-call witnesses need not be present
+:PROPERTIES:
+:RULE_ID: may-call-witnesses
+:TOPIC: exhibits-and-witnesses
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I item 8(c)
+:END:
+#+begin_quote
+MAY CALL witnesses shall be listed on the Pretrial Order, but there is no obligation to have may-call witnesses subpoenaed and present for the trial.
+#+end_quote
+List may-call witnesses, but they need not be subpoenaed or present.
+
+** Designate deposition witnesses and portions 28 days before trial
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+The parties shall designate which of the witnesses, if any, will testify by WRITTEN OR VIDEOTAPE DEPOSITIONS. Where written or video depositions are to be used, the parties shall designate for all other parties those portions of the deposition which are to be read or shown to the jury not later than twenty-eight (28) days prior to trial.
+#+end_quote
+Identify deposition witnesses and serve designations at least 28 days before trial.
+
+** File deposition objection motions 21 days before trial
+:PROPERTIES:
+:RULE_ID: deposition-objections
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+Motions in limine regarding any deposition objections shall be filed twenty-one (21) days prior to trial.
+#+end_quote
+File motions on deposition objections at least 21 days before trial.
+
+** Use only necessary deposition portions
+:PROPERTIES:
+:RULE_ID: deposition-portions
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+Only those portions of the deposition which are necessary to a party’s case shall be read or played to the jury.
+#+end_quote
+Use only the deposition portions necessary to a party’s case.
+
+** File transcript for video deposition
+:PROPERTIES:
+:RULE_ID: video-deposition-transcript
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+Where a video deposition is used, the parties shall file into evidence a written transcript of the deposition.
+#+end_quote
+File a written transcript into evidence when using a video deposition.
+
+** Limit videotaped deposition to 30 minutes
+:PROPERTIES:
+:RULE_ID: video-deposition-limit
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: minutes
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+Video-tape depositions to be used during trial must be edited to a MAXIMUM OF THIRTY (30) MINUTES.
+#+end_quote
+Edit trial videotaped depositions to no more than 30 minutes.
+
+** Limit deposition excerpts to 30 pages
+:PROPERTIES:
+:RULE_ID: deposition-page-limit
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+Depositions to be introduced or read at trial must be excerpted to a MAXIMUM OF THIRTY (30) PAGES.
+#+end_quote
+Limit deposition excerpts to 30 pages.
+
+** Provide reader for transcript reading
+:PROPERTIES:
+:RULE_ID: deposition-reader
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I item 8(d)
+:END:
+#+begin_quote
+A reader must be provided by the party who intends to have a transcript read during trial.
+#+end_quote
+The party using a transcript reading must provide the reader.
+
+** State proposed amendments and objections
+:PROPERTIES:
+:RULE_ID: pretrial-amendments
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 9
+:END:
+#+begin_quote
+State any proposed AMENDMENTS to the pleadings and what objections, if any, there may be to any proposed amendments.
+#+end_quote
+Identify proposed pleading amendments and any objections.
+
+** State additional matters and estimated trial length
+:PROPERTIES:
+:RULE_ID: pretrial-additional-matters
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I item 10
+:END:
+#+begin_quote
+State any ADDITIONAL MATTERS which may aid in the disposition of the case, including, e.g., settlement possibilities, whether the parties wish to engage in a summary jury trial, arbitration, mediation and/or trial before the United States Magistrate Judge, and an estimate of the probable length of the trial.
+#+end_quote
+Identify additional matters that may aid disposition, resolution options and likely trial length.
+
+** Identify jury or nonjury trial and evidence time
+:PROPERTIES:
+:RULE_ID: pretrial-trial-type-time
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: I items 11–12
+:END:
+#+begin_quote
+11.    State whether this matter is a jury or a non-jury trial.
+
+12.    Estimate the length of time each side requires for the presentation of their evidence.
+#+end_quote
+State whether trial is jury or nonjury and estimate each side’s evidence presentation time.
+
+** Unlisted exhibits and witnesses excluded absent good cause
+:PROPERTIES:
+:RULE_ID: unlisted-trial-materials
+:TOPIC: pretrial-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I item 13
+:END:
+#+begin_quote
+Except for good cause shown, only exhibits and witnesses listed in the Pretrial Order, or permitted to be listed in an amendment to the Pretrial Order, shall be admitted in evidence or allowed to testify.
+#+end_quote
+Absent good cause, only listed exhibits may be admitted and listed witnesses may testify.
+
+** Jointly file jury instructions 21 days before trial
+:PROPERTIES:
+:RULE_ID: joint-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: II.1
+:END:
+#+begin_quote
+The parties in a jury case shall file with the Clerk of Court joint jury instructions twenty-one (21) days prior to trial.
+#+end_quote
+File joint instructions 21 days before trial.
+
+** Include joint verdict or interrogatory form; no separate submissions
+:PROPERTIES:
+:RULE_ID: joint-verdict-form
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: verdict-form
+:LOCATOR: II.1
+:END:
+#+begin_quote
+The term "joint jury instructions" shall be construed to include a joint verdict or interrogatory form. NO SEPARATE FILINGS are allowed as to the joint jury instructions and interrogatories - all submissions must be joint with disagreements footnoted with case authority and pinpoint cite.
+#+end_quote
+Submit a joint verdict or interrogatory form and joint instructions; footnote disagreements with authority and pinpoint cites.
+
+** Reference Fifth Circuit pattern instructions by number and edition
+:PROPERTIES:
+:RULE_ID: pattern-instruction-reference
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: II.1
+:END:
+#+begin_quote
+All pattern instructions taken from the latest Edition of the 5th Circuit Pattern Instructions may be referenced by number and edition used.
+#+end_quote
+Identify those pattern instructions by number and edition.
+
+** Arrange courtroom equipment training before trial
+:PROPERTIES:
+:RULE_ID: courtroom-training
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II.2
+:END:
+#+begin_quote
+Counsel shall contact Judge Dick's Courtroom Deputy, Suzie Edwards at (225) 389-3634, so that training in the use of this equipment can be scheduled and completed prior to trial.
+#+end_quote
+Contact the courtroom deputy to schedule and complete courtroom technology training before trial.
+
+** Have authorized party representative present at trial
+:PROPERTIES:
+:RULE_ID: authorized-representative
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.3
+:END:
+#+begin_quote
+The parties are required to have a party or party representative at trial with full authority to compromise. the case.
+#+end_quote
+A party or representative with full settlement authority must attend trial.
 
 * Verification
