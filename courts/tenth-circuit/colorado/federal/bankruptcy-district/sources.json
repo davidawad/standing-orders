@@ -1,0 +1,68 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cob",
+  "robots": {
+    "url": "https://www.cob.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.cob.uscourts.gov/judges",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8730-kimberley-h-tyson",
+      "url": "https://www.cob.uscourts.gov/judges/chief-judge-kimberley-h-tyson-kht",
+      "read": {"kind": "links", "match": "(tyson_chambers_procedure_order_2025-01|Courtroom_Technology_Procedures)\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8728-michael-e-romero",
+      "url": "https://www.cob.uscourts.gov/judges/judge-michael-e-romero-mer",
+      "read": {"kind": "links", "match": "(Adversary_proceeding_scheduling|Chapter_13_Confirmation_Hearings|Emergency_Injunction_Motions|Relief_from_Stay_Motions|Courtroom_Technology_Procedures)\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8727-thomas-b-mcnamara",
+      "url": "https://www.cob.uscourts.gov/judges/judge-thomas-b-mcnamara-tbm",
+      "read": {"kind": "links", "match": "(mcnamara_(complying_with_bankruptcy_code_and_rules|consumer_practice_pointers_2017|presentation_of_evidence|telephonic_appearances|vacating_hearings|Court_Filings_Exceeding_100_Pages|adversary_summary_judgment|scheduling_conference|adversary_proceedings_pretrial_scheduling_order)|Courtroom_Technology_Procedures)\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8729-joseph-g-rosania-jr",
+      "url": "https://www.cob.uscourts.gov/judges/judge-joseph-g-rosania-jr-jgr",
+      "read": {"kind": "links", "match": "(rosania_(Exhibits|Settlement_Procedures|Ch13_Confirmation_Procedures|telephonic_procedures)|Courtroom_Technology_Procedures)\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cathleen-d-parker",
+      "url": "https://www.cob.uscourts.gov/judges/judge-cathleen-d-parker-cdp",
+      "read": {"kind": "manual", "urls": ["https://www.wyb.uscourts.gov/content/benchbook", "https://www.wyb.uscourts.gov/content/default-judgment-procedure", "https://www.wyb.uscourts.gov/content/electronic-evidence-procedures-frequently-asked-questions-faqs"]}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cob.uscourts.gov/general-orders",
+      "read": {"kind": "manual", "urls": [
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2026-3.pdf",
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2026-2.pdf",
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2026-1.pdf",
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2025-1.pdf",
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2023-01.pdf",
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2020-1.pdf",
+        "https://www.cob.uscourts.gov/sites/cst/cob/files/general-orders/gpo2016-1.pdf"
+      ]}
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {"url": "https://www.cob.uscourts.gov/general-orders?page=0", "reason": "The first archive page mixes administrative orders and older orders, many of which were superseded or vacated. Only currently applicable general procedure orders were collected."},
+    {"url": "https://www.cob.uscourts.gov/general-orders?page=1", "reason": "Historical general and administrative orders; none were identified as currently governing practice."},
+    {"url": "https://www.cob.uscourts.gov/general-orders?page=2", "reason": "Historical general and administrative orders; none were identified as currently governing practice."}
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and the /judges path returns 404; the judge menu and per-judge pages are live at /judges/... . Judges page lists four Denver judges and visiting Judge Cathleen D. Parker, whose cited materials are published on the District of Wyoming site. Wyoming robots.txt sets Crawl-delay: 10; use FETCH_DELAY=10 when refreshing the Parker links. The general-orders archive mixes administrative and historical orders; this manual recipe keeps current practice orders only. One identical Courtroom Technology Procedures PDF is linked from all four Denver judge pages and is fetched once as a court-level joint order. DECIDED: mark Elizabeth E. Brown left and add Judge Parker -- the court's current Judges menu lists Parker and omits Brown. DECIDED: leave service unknown for all sitting judges -- the checked court pages do not identify senior or recalled status. DECIDED: use manual order URLs for the mixed general-orders archive -- it includes historical and administrative documents that are not part of current practice."
+}
