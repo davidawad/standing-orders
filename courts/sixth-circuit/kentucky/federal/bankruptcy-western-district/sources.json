@@ -1,0 +1,69 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "kywb",
+  "robots": {
+    "url": "https://www.kywb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kywb.uscourts.gov/judges",
+      "read": {"kind": "links", "match": "^/content/(chief-judge-charles-r-merrill|judge-joan-lloyd|judge-mary-elisabeth-naumann)$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8813-joan-a-lloyd",
+      "url": "https://www.kywb.uscourts.gov/content/judge-joan-lloyd",
+      "read": {"kind": "manual", "urls": [
+        "https://www.kywb.uscourts.gov/content/judge-joan-lloyd",
+        "https://www.kywb.uscourts.gov/sites/kywb/files/REQUESTED%20LANGUAGE%20JAL%2013.docx",
+        "https://www.kywb.uscourts.gov/sites/kywb/files/jal_eeps_guide_faqs_for_attorneys.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-elisabeth-naumann",
+      "url": "https://www.kywb.uscourts.gov/content/judge-mary-elisabeth-naumann",
+      "read": {"kind": "manual", "urls": [
+        "https://www.kywb.uscourts.gov/content/judge-mary-elisabeth-naumann",
+        "https://www.kywb.uscourts.gov/sites/kywb/files/procedure_telephonic_appearances_mbn.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-charles-r-merrill",
+      "url": "https://www.kywb.uscourts.gov/content/chief-judge-charles-r-merrill",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kywb.uscourts.gov/general-orders",
+      "read": {"kind": "manual", "urls": [
+        "https://www.kywb.uscourts.gov/sites/kywb/files/2024-1_general_order.pdf",
+        "https://www.kywb.uscourts.gov/sites/kywb/files/go_2021_1.pdf"
+      ]}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2026_1_bnc.pdf", "reason": "Temporary Bankruptcy Noticing Center service disruption notice."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2021_3.pdf", "reason": "Pandemic facility access order, superseded by later court operations orders."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2021_2.pdf", "reason": "Pandemic court operations order; superseded by General Order 2024-1."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_9.pdf", "reason": "Pandemic operations order; superseded by General Order 2024-1."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_8.pdf", "reason": "Interim rules and forms notice, no longer current practice instructions."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_7.pdf", "reason": "Pandemic clerk's-office hours order; superseded by General Order 2024-1."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_6.pdf", "reason": "Pandemic operations order; superseded by General Order 2024-1."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_5.pdf", "reason": "Temporary rescheduling of 341 meetings and deadlines."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_4.pdf", "reason": "Temporary clerk's-office hours order."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_3.pdf", "reason": "Temporary signature requirements superseded by General Order 2024-1."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_2.pdf", "reason": "Pandemic public-hours notice, superseded by General Order 2024-1."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2020_1.pdf", "reason": "Interim rule adoption order, not an ongoing chambers or case-management practice order."},
+    {"url": "https://www.kywb.uscourts.gov/sites/kywb/files/go_2009-01.pdf", "reason": "Historical local-rule amendment order; current local rules are published separately."},
+    {"url": "https://www.kywb.uscourts.gov/local-rules", "reason": "Local rules index; refers to generally applicable rules rather than judge-specific or standing orders."},
+    {"url": "https://www.kywb.uscourts.gov/administrative-manual", "reason": "Administrative manual; not a standing or general order governing case practice."}
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge pages contain practice instructions inline; Judge Lloyd's page also links a requested-language DOCX and an evidence-system PDF, and Judge Naumann's page links a telephonic-appearance PDF. General Orders are listed newest-first. robots.txt sets Crawl-delay: 10, so set FETCH_DELAY=10. The judges page lists current judges but does not expose case-number initials; none were assigned without an example in a court document."
+}
