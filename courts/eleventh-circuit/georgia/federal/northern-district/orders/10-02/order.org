@@ -17,13 +17,65 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This order allows the Clerk to approve refunds for duplicate or mistaken online filing-fee payments and establishes the application and review process.
+
 * Rules
+
+** Request filing-fee refund by application in the case
+:PROPERTIES:
+:RULE_ID: refund-application
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 2, p. 2
+:END:
+#+begin_quote
+A payor must request a refund by application to the DCE/Clerk of Court.
+#+end_quote
+Explain the error and requested amount in an application filed through CM/ECF in the case where payment was made.
+
+** Seek judicial review within five days of refund denial
+:PROPERTIES:
+:RULE_ID: refund-denial-review
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+a payor may, within 5 days, move to have the Judge to whom the case is assigned review the deniaL
+#+end_quote
+A payor has five days to seek review of the Clerk’s denial.
+
+** Allow minimum 15 business days before ACH/debit refund approval
+:PROPERTIES:
+:RULE_ID: refund-ach-wait
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 15
+:UNIT: court-days
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+A waiting period of a minimum of 15 business days must expire, prior
+to the approval and lor funding of any refund request, where the original payment
+method used was ACH/Debit.
+#+end_quote
+ACH or debit refunds cannot be approved or funded until at least 15 business days after the original payment.
 
 * Verification
