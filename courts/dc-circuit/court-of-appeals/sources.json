@@ -1,0 +1,199 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cadc",
+  "robots": {
+    "url": "https://www.cadc.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.cadc.uscourts.gov/bios",
+      "read": {
+        "kind": "links",
+        "match": "^/content/[^\" ]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3065-srikanth-srinivasan",
+      "url": "https://www.cadc.uscourts.gov/content/sri-srinivasan-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1428-karen-lecraft-henderson",
+      "url": "https://www.cadc.uscourts.gov/content/karen-lecraft-henderson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2263-patricia-ann-millett",
+      "url": "https://www.cadc.uscourts.gov/content/patricia-millett",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2569-cornelia-thayer-livingston-pillard",
+      "url": "https://www.cadc.uscourts.gov/content/cornelia-tl-pillard",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3473-robert-leon-wilkins",
+      "url": "https://www.cadc.uscourts.gov/content/robert-l-wilkins",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8588-gregory-george-katsas",
+      "url": "https://www.cadc.uscourts.gov/content/gregory-g-katsas",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8626-neomi-jehangir-rao",
+      "url": "https://www.cadc.uscourts.gov/content/neomi-rao",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14418-justin-reed-walker",
+      "url": "https://www.cadc.uscourts.gov/content/justin-r-walker",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "605-julianna-michelle-childs",
+      "url": "https://www.cadc.uscourts.gov/content/j-michelle-childs",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6791-florence-y-pan",
+      "url": "https://www.cadc.uscourts.gov/content/florence-y-pan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bradley-n-garcia",
+      "url": "https://www.cadc.uscourts.gov/content/bradley-n-garcia",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "975-harry-thomas-edwards",
+      "url": "https://www.cadc.uscourts.gov/content/harry-t-edwards",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1212-douglas-howard-ginsburg",
+      "url": "https://www.cadc.uscourts.gov/content/douglas-h-ginsburg",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2660-arthur-raymond-randolph",
+      "url": "https://www.cadc.uscourts.gov/content/raymond-randolph",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2763-judith-ann-wilson-rogers",
+      "url": "https://www.cadc.uscourts.gov/content/judith-w-rogers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.cadc.uscourts.gov/general-notices",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/cadc/files/[^\" ]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.cadc.uscourts.gov/rules-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.cadc.uscourts.gov/circuit-rules-procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/cadc/files/[^\" ]+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf",
+      "reason": "The Circuit Rules are the court’s codified rules, not a standing or general order."
+    },
+    {
+      "url": "https://www.cadc.uscourts.gov/sites/cadc/files/rules-Handbook20260917.pdf",
+      "reason": "The Handbook of Practice and Internal Procedures is a codified practice manual, not a standing or general order."
+    },
+    {
+      "url": "https://www.cadc.uscourts.gov/sites/cadc/files/rules-IRONS.PDF",
+      "reason": "The Irons Footnote document is a statement of panel-decision practice, linked from the rules index rather than the Standing Orders index."
+    },
+    {
+      "url": "https://www.cadc.uscourts.gov/sites/cadc/files/rules-MandatoryCircuitConflictScreeningPlanandCertificationStatementApprovedbyCouncil20220630.pdf",
+      "reason": "Administrative judicial-conflict screening plan, not a filing or case-management order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court uses a shared Drupal navigation on judge biographies; the biographies index lists 15 active and senior judges. Judge biography pages contain no individual practice orders. The courtwide Standing Orders & General Notices page has direct PDF links to the collected procedural notices. Respect the court’s 10-second robots crawl delay."
+}
