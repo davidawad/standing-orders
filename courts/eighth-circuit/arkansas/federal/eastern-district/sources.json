@@ -1,0 +1,181 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ared",
+  "robots": {
+    "url": "https://www.are.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.are.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/.*judge.*$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "154-kristine-gerhard-baker",
+      "url": "https://www.are.uscourts.gov/content/chief-us-district-judge-kristine-g-baker",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9022-beth-deere",
+      "url": "https://www.are.uscourts.gov/content/us-magistrate-judge-beth-deere",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9023-patricia-s-harris",
+      "url": "https://www.are.uscourts.gov/content/us-magistrate-judge-patricia-s-harris",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9024-jerome-t-kearney",
+      "url": "https://www.are.uscourts.gov/content/chief-us-magistrate-judge-jerome-t-kearney",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2049-denzil-price-marshall-jr",
+      "url": "https://www.are.uscourts.gov/content/us-district-judge-d-p-marshall-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2249-brian-stacy-miller",
+      "url": "https://www.are.uscourts.gov/content/us-district-judge-brian-s-miller",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2289-james-maxwell-moody-jr",
+      "url": "https://www.are.uscourts.gov/content/us-district-judge-james-m-moody-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9025-j-thomas-ray",
+      "url": "https://www.are.uscourts.gov/content/us-magistrate-judge-j-thomas-ray",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9026-joseph-j-volpe",
+      "url": "https://www.are.uscourts.gov/content/us-magistrate-judge-joe-j-volpe",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3568-susan-webber-wright",
+      "url": "https://www.are.uscourts.gov/content/us-district-judge-susan-webber-wright",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lee-p-rudofsky",
+      "url": "https://www.are.uscourts.gov/content/us-district-judge-lee-p-rudofsky",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-edie-r-ervin",
+      "url": "https://www.are.uscourts.gov/content/us-magistrate-judge-edie-r-ervin",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-benecia-b-moore",
+      "url": "https://www.are.uscourts.gov/content/us-magistrate-judge-benecia-b-moore",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.are.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.are.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.are.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.are.uscourts.gov/sites/are/files/general-orders/COMPLETE%20COPY.pdf",
+      "reason": "Consolidated copy duplicates the individually listed general orders; use the discrete current orders for refresh."
+    },
+    {
+      "url": "https://www.are.uscourts.gov/sites/are/files/general-ordes/GO49.pdf",
+      "reason": "Appointment of the Federal Public Defender in ancillary matters; appointment order, excluded by the survey brief."
+    },
+    {
+      "url": "https://www.are.uscourts.gov/sites/are/files/general-ordes/GO55.pdf",
+      "reason": "Court Registry Investment System administration, not a practice requirement for litigants."
+    },
+    {
+      "url": "https://www.are.uscourts.gov/sites/are/files/general-ordes/GO56.pdf",
+      "reason": "Attorney admission and pro hac vice fees; fee schedule, excluded by the survey brief."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges directory links to stable /content/ judge profiles, which contain contact and courtroom information but no individual practice-order links. General Orders span three pages: the root, ?page=1, and ?page=2. The court serves most order PDFs under the misspelled /sites/are/files/general-ordes/ path; General Order 39 is under /general-orders/. The listing also offers a consolidated PDF, which duplicates the separately listed orders. Respect robots.txt Crawl-delay: 10."
+}
