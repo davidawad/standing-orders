@@ -1,0 +1,167 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wiwb",
+  "robots": {
+    "url": "https://www.wiwb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wiwb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-catherine-j-furay|judge-rachel-m-blise|judge-thomas-m-lynch)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9006-catherine-j-furay",
+      "url": "https://www.wiwb.uscourts.gov/content/chief-judge-catherine-j-furay",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wiwb/files/CourtroomPractice_CJF_MAY2024\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rachel-blise",
+      "url": "https://www.wiwb.uscourts.gov/content/judge-rachel-m-blise",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thomas-lynch",
+      "url": "https://www.wiwb.uscourts.gov/content/judge-thomas-m-lynch",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wiwb.uscourts.gov/general-and-administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202026-1.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/2026-2%2C%20General%20Order-061826.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202024-1.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202024-2.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202022-1.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-8.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-2.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-1.pdf",
+          "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%20No.%202020-4_combined.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wiwb.uscourts.gov/best-practices",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wiwb/files/(2-BestPractices_FlattenPDFs|3-BestPractices_OrdersFormat|4-BestPractices_LargePDFs|5-BestPractices_PoS-Filing|6-BestPractices_Exhibits|8-BestPractices_PoS-Timing_0|9-BestPractices_CorrectiveEntry)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wiwb.uscourts.gov/proposed-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wiwb.uscourts.gov/proposed-orders"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wiwb.uscourts.gov/court-info/local-rules-and-orders",
+      "reason": "The court's Local Rules landing page has no rule text or document links; current general orders are listed separately."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/1-BestPractices_ReferToManual.pdf",
+      "reason": "Points to the general ECF User's Manual rather than stating a court-specific practice requirement."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/7-BestPractices_PoS-Examples.pdf",
+      "reason": "Examples of proof-of-service forms; no additional practice rule."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/10-BestPractices_CallUs.pdf",
+      "reason": "Contact information, not a practice requirement."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/GeneralOrder2026-4.pdf",
+      "reason": "Temporary notice restoring Bankruptcy Noticing Center services after the service interruption."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202026-3.pdf",
+      "reason": "Temporary notice of the Bankruptcy Noticing Center service interruption; followed by General Order 2026-4 restoring service."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Administrative%20Order%20477%20RE%20Court%20Closure%202026%20Holiday%20Season.pdf",
+      "reason": "Administrative holiday closure order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Admin_Order_473.pdf",
+      "reason": "Administrative early-closure order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Admin_Order_472.pdf",
+      "reason": "Administrative early-closure order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Administrative%20Order%20458%20RE%20Court%20Closure%20over%20Christmas%20and%20New%20Years%20Holidays.pdf",
+      "reason": "Administrative holiday closure order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Administrative%20Order%20455%20RE%20Court%20Closure%20over%20Christmas%20and%20New%20Years%20Holidays.pdf",
+      "reason": "Administrative holiday closure order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Admin_Order_454.pdf",
+      "reason": "Administrative holiday closure order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Admin_Order_452-6.pdf",
+      "reason": "Administrative order addressing a temporary lapse in appropriations."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/Administrative%20Order%20403.pdf",
+      "reason": "Temporary public-health mask policy."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202021-1.pdf",
+      "reason": "Temporarily suspended wet-signature requirement; listed as a temporary pandemic order."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-3.pdf",
+      "reason": "Temporarily suspended wet-signature requirement."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-5.pdf",
+      "reason": "Temporarily suspended wet-signature requirement."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-6.pdf",
+      "reason": "Temporarily suspended wet-signature requirement."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%202020-7.pdf",
+      "reason": "Temporarily suspended wet-signature requirement."
+    },
+    {
+      "url": "https://www.wiwb.uscourts.gov/sites/wiwb/files/General%20Order%20Delegation%20of%20Authority.pdf",
+      "reason": "Internal delegation of clerk authority, not a practice rule directed to litigants."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site is Drupal and robots.txt sets Crawl-delay: 10. The general and administrative orders page mixes current practice orders with historical and temporary notices, so its recipe is manual. Best-practice PDFs are plain links and have a mechanical link recipe. Judge pages are not a common chambers-rules index: Furay links a courtroom-practice PDF and Blise/Lynch pages contain no individual orders. The Local Rules landing page was empty on 2026-11-28. Five fetched PDFs have no embedded text in the fetch-generated text.txt (the file contains only page breaks): General Order 2026-1 (sealed documents), General Order 2026-2 (dischargeability cases), General Order 2024-1 (Chapter 13 payments), General Order 2024-2 (student-loan dischargeability), and General Order 2020-8 (forbearance claims). The original PDFs are retained unchanged; extraction may need a text-capable source or OCR workflow."
+}
