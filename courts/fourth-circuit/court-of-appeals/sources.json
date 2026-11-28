@@ -1,0 +1,60 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca4",
+  "robots": {
+    "url": "https://www.ca4.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca4.uscourts.gov/judges/judges-of-the-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ca4.uscourts.gov/rules-and-procedures",
+      "read": {
+        "kind": "links",
+        "match": "(noticestandingorder(19|21)-01|highly-sensitive-documents-definition-and-guidance)\\.pdf"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca4.uscourts.gov/rules-and-procedures/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca4.uscourts.gov/docs/pdfs/fourthcircuitconflictscreeningplan.pdf?sfvrsn=eeaf70a3_14",
+      "reason": "Conflict Screening Plan is an internal administrative plan."
+    },
+    {
+      "url": "https://www.ca4.uscourts.gov/docs/pdfs/fourthcircuitfinaledrplanwithorder2020.pdf?sfvrsn=ac2fba09_2",
+      "reason": "Employment Dispute Resolution Plan is an administrative plan."
+    },
+    {
+      "url": "https://www.ca4.uscourts.gov/docs/pdfs/cjaplan.pdf?sfvrsn=c7a4a628_26",
+      "reason": "CJA Implementation Plan is an administrative plan."
+    },
+    {
+      "url": "https://www.ca4.uscourts.gov/docs/pdfs/resolution-jc-conflictbtwdctandcoas.pdf?sfvrsn=5f16b609_2",
+      "reason": "Judicial Council resolution concerns internal case administration."
+    },
+    {
+      "url": "https://www.ca4.uscourts.gov/docs/pdfs/non-adoption-bankruptcy-appellate-panels.pdf?sfvrsn=a1105e23_6",
+      "reason": "Bankruptcy appellate panel non-adoption resolution is administrative."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court lists individual judges and senior status on one page but provides no individual chambers rules pages. Courtwide practice documents are linked from Federal & Local Rules and General Orders; the same standing orders appear in both indexes. Case initials and courtrooms are not published on the judges page or in the linked practice documents. The judges page presents a static table whose entries link to biographies at FJC; it has no per-judge chambers URLs. Judicial Council Order 367 is a one-page scanned PDF with no extractable text."
+}
