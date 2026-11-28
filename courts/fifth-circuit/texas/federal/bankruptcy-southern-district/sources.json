@@ -1,0 +1,101 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txsb",
+  "robots": {
+    "url": "https://www.txs.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txs.uscourts.gov/page/bankruptcy-court",
+      "read": {
+        "kind": "links",
+        "match": "^/(content|page)/(chief-)?united-states-bankruptcy-judge-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8973-marvin-p-isgur",
+      "url": "https://www.txs.uscourts.gov/content/united-states-bankruptcy-judge-marvin-isgur",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txs.uscourts.gov/sites/txs/files/Court_Procedures_8-8-24.pdf",
+          "https://www.txs.uscourts.gov/sites/txs/files/Recusal%20Template.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8975-christopher-lopez",
+      "url": "https://www.txs.uscourts.gov/page/united-states-bankruptcy-judge-christopher-m-lopez",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txs.uscourts.gov/sites/txs/files/Lopez%20Court%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9716-jeffery-p-norman",
+      "url": "https://www.txs.uscourts.gov/page/united-states-bankruptcy-judge-jeffrey-p-norman",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txs.uscourts.gov/sites/txs/files/Courtroom%20%20Procedures%20updated%20031726.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8976-eduardo-v-rodriguez",
+      "url": "https://www.txs.uscourts.gov/content/chief-united-states-bankruptcy-judge-eduardo-v-rodriguez",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txs.uscourts.gov/sites/txs/files/Court%20Procedures%20April%2021%2C%202026%20Final.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alfredo-r-perez",
+      "url": "https://www.txs.uscourts.gov/page/united-states-bankruptcy-judge-alfredo-r-perez",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.txs.uscourts.gov/sites/txs/files/JP%20Court%20Procedures%201-5-26%20Update.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txs.uscourts.gov/bankruptcy/genord/",
+      "read": {
+        "kind": "links",
+        "match": "^/file/(9276|9362|11742|12302)/download"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.txs.uscourts.gov/file/9435/download",
+      "reason": "General Order 2026-3 only revises membership of the Complex Case Committee; it adds no case procedures."
+    },
+    {
+      "url": "https://www.txs.uscourts.gov/file/11996/download",
+      "reason": "General Order 2026-5 disbands the Subchapter V and Small Business Case Administration Committee; it adds no case procedures."
+    },
+    {
+      "url": "https://www.txs.uscourts.gov/sites/txs/files/video%20Platform%20Notice.pdf",
+      "reason": "Judge Isgur’s video platform upgrade notice is a technology notice, not a practice requirement."
+    }
+  ],
+  "quirks": "Drupal pages use direct links for judge procedures. The bankruptcy general-orders index links through /file/<node-id>/download?token=...; node IDs are stable but tokens may change. Court procedures are direct PDF links. Robots.txt requests a 10-second crawl delay; honor it for all downloads from this host."
+}
