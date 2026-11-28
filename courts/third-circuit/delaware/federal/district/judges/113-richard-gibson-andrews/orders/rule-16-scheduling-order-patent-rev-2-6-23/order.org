@@ -17,13 +17,204 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This patent scheduling order establishes a detailed case schedule covering discovery, claim construction, expert reports, dispositive motions, and trial. It also sets procedures and limits for discovery disputes, claim-construction briefing, motions in limine, jury materials, and mediation.
 
 * Rules
+** Make initial disclosures within five days
+:PROPERTIES:
+:RULE_ID: patent-initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+Unless otherwise agreed to by the parties, the parties shall make their initial disclosures pursuant to Federal Rule of Civil Procedure 26(a)(1) within five days of the date of this Order.
+#+end_quote
+Make Rule 26(a)(1) initial disclosures within five days unless the parties agree otherwise.
+** Use court process for discovery disputes
+:PROPERTIES:
+:RULE_ID: patent-discovery-disputes
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 3(f)
+:END:
+#+begin_quote
+Unless otherwise ordered, by no later than seven business days prior to the conference/argument, any party seeking relief shall file with the Court a letter, not to exceed three pages, outlining the issues in dispute and its position on those issues.
+#+end_quote
+Use the in-person discovery conference procedure; the moving party files a three-page letter seven business days before and any opposition letter five business days before.
+** Do not file discovery motion without leave
+:PROPERTIES:
+:RULE_ID: patent-no-discovery-motion
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 3(f)
+:END:
+#+begin_quote
+If a discovery-related motion is filed without leave of the Court, it will be denied without prejudice to the moving party’s right to bring the dispute to the Court through the discovery matters procedures set forth in this Order.
+#+end_quote
+A discovery motion requires leave; otherwise use the established dispute process.
+** Exchange claim terms and proposed constructions
+:PROPERTIES:
+:RULE_ID: claim-term-exchange
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+the parties shall exchange a list of those claim term(s)/phrase(s) that they believe need construction and their proposed claim construction of those term(s)/phrase(s)
+#+end_quote
+Exchange disputed terms and proposed constructions by the date in the scheduling order.
+** Submit joint claim construction chart
+:PROPERTIES:
+:RULE_ID: joint-claim-construction-chart
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+The Joint Claim Construction Chart, in Word format, shall be e-mailed simultaneously with filing to rga_civil@ded.uscourts.gov.
+#+end_quote
+Prepare and file the joint chart by the set date, include each side’s proposed construction and intrinsic support, and email it in Word format.
+** Observe claim construction brief word limits
+:PROPERTIES:
+:RULE_ID: claim-construction-word-limits
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 5000
+:UNIT: words
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+not to exceed 5,000 words, on ________. Defendant shall serve, but not file, its answering brief, not to exceed 7,500 words, on ________. Plaintiff shall serve, but not file, its reply brief, not to exceed 5,000 words, on ________. Defendant shall serve, but not file its sur-reply brief, not to exceed 2,500 words, on ________.
+#+end_quote
+Serve the claim construction briefs subject to the stated word limits and dates.
+** Limit claim construction hearing and request approval for testimony
+:PROPERTIES:
+:RULE_ID: claim-construction-hearing
+:TOPIC: patent-cases
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+Absent prior approval of the Court (which, if it is sought, must be done so by joint letter submission no later than the date on which answering claim construction briefs are due), the parties shall not present testimony at the argument, and the argument shall not exceed a total of three hours.
+#+end_quote
+Testimony requires prior approval sought by joint letter; argument time is capped at three hours absent court approval.
+** Notify expert-report objections within one week
+:PROPERTIES:
+:RULE_ID: expert-report-objection
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9(a)
+:END:
+#+begin_quote
+the complaining party must notify the offending party within one week of the submission of the expert report.
+#+end_quote
+Notify the other party of an expert-report scope or timeliness objection within one week and try to resolve it promptly.
+** File Daubert objections by dispositive-motion deadline
+:PROPERTIES:
+:RULE_ID: daubert-deadline
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 9(b)
+:END:
+#+begin_quote
+it shall be made by motion no later than the deadline for dispositive motions set forth herein, unless otherwise ordered by the Court.
+#+end_quote
+File expert admissibility objections by motion no later than the dispositive-motion deadline.
+** Limit case-dispositive briefs
+:PROPERTIES:
+:RULE_ID: patent-dispositive-brief-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 40
+:UNIT: pages
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+each side is limited to one forty-page opening brief
+#+end_quote
+Absent good cause and court order, each side has one 40-page opening brief, one 40-page answer, and one 20-page reply for these motions.
+** File joint final pretrial order by fourth business day deadline
+:PROPERTIES:
+:RULE_ID: patent-joint-pretrial-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: ¶ 12
+:END:
+#+begin_quote
+The parties shall file a joint proposed final pretrial order in compliance with Local Rule 16.3(c) no later than 5 p.m. on the fourth business day before the date of the final pretrial conference.
+#+end_quote
+File the joint proposed order by 5 p.m. on the fourth business day before the conference.
+** Limit and separately file motions in limine
+:PROPERTIES:
+:RULE_ID: patent-limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: ¶ 13
+:END:
+#+begin_quote
+Each party shall be limited to three in limine requests, unless otherwise permitted by the Court.
+#+end_quote
+File separate motions in limine, with each request limited to three pages of argument, three pages in opposition, and one reply page; no separate briefing absent permission.
+** Submit jury materials by pretrial deadline
+:PROPERTIES:
+:RULE_ID: patent-jury-materials
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: ¶ 14
+:END:
+#+begin_quote
+the parties should file (i) proposed voir dire, (ii) preliminary jury instructions, (iii) final jury instructions, and (iv) special verdict forms no later than 6 p.m. on the fourth business day before the date of the final pretrial conference.
+#+end_quote
+File the four listed jury materials by 6 p.m. on the fourth business day before the pretrial conference and email Word copies simultaneously.
+** Conduct mediation before pretrial conference
+:PROPERTIES:
+:RULE_ID: patent-mediation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: ¶ 17
+:END:
+#+begin_quote
+The Parties are required to engage in good faith in an in-person mediation. They are to hire a jointly agreed-upon mediator.
+#+end_quote
+Conduct an in-person good-faith mediation with a jointly selected mediator before the pretrial conference and submit the required joint status statement one week beforehand.
 
 * Verification
