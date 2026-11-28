@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-tuolumne",
+  "robots": {
+    "url": "https://www.tuolumne.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tuolumne.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.tuolumne.courts.ca.gov/forms-filings-rules/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/local-rules/local-rules-effective-aug-27-2026\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tuolumne.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tuolumne.courts.ca.gov/news/new-presiding-and-assistant-presiding-judge-elected",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-laura-l-krieg",
+      "url": "https://www.tuolumne.courts.ca.gov/judge-krieg-bio",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-hallie-gorman-campbell",
+      "url": "https://www.tuolumne.courts.ca.gov/judge-campbell-bio",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-c-beyersdorf",
+      "url": "https://www.tuolumne.courts.ca.gov/general-information/judicial-assignments/judge-david-c-beyersdorf-biography",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sarah-j-carrillo",
+      "url": "https://www.tuolumne.courts.ca.gov/general-information/judicial-assignments/judge-sarah-j-carrillo-biography",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The Judicial Assignments page lists four sitting judges with departments and one commissioner; the commissioner is not a judge. Individual judge biography pages contain no chambers rules or standing orders. The current Local Rules page links a rules revision effective August 27, 2026. The local rules archive contains superseded editions; only the current edition was collected. The presiding-judge election notice confirms Krieg and Campbell leadership terms for 2026."
+}
