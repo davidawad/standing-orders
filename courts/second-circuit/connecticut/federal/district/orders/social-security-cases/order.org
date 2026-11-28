@@ -17,13 +17,91 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets pleading, response, briefing, page-limit, timing, formatting, and fee procedures for Social Security review actions.
+
 
 * Rules
+** Complaint includes SSN or beneficiary control number and no attachments
+:PROPERTIES:
+:RULE_ID: ss-complaint
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: I. Commencing an Action
+:END:
+#+begin_quote
+The complaint must state either the Plaintiff's full Social Security Number
+#+end_quote
+Include the identifier and do not attach evidence or argument.
+
+** Plaintiff files motion and brief within 30 days
+:PROPERTIES:
+:RULE_ID: plaintiff-brief
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 30
+:UNIT: days
+:LOCATOR: III(a)
+:END:
+#+begin_quote
+The Plaintiff must file and serve a Motion to Reverse the Decision of the Commissioner, accompanied by a brief, within 30 days after the filing of the Certified Administrative Record
+#+end_quote
+File motion and brief by the applicable 30-day deadline.
+
+** Briefs capped at 40 pages
+:PROPERTIES:
+:RULE_ID: page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+ :VALUE: 40
+:UNIT: pages
+:LOCATOR: III(b)-(d)
+:END:
+#+begin_quote
+The Plaintiff’s brief shall not exceed 40 pages.
+#+end_quote
+Briefs may not exceed 40 pages.
+
+** Reply due within 14 days and capped at 10 pages
+:PROPERTIES:
+:RULE_ID: ss-reply
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+ :VALUE: 14
+:UNIT: days
+:LOCATOR: III(e)
+:END:
+#+begin_quote
+The Plaintiff’s reply brief, if any, must be limited to responding to the Commissioner’s brief, must be filed within 14 days of the date of the filing of the Commissioner’s brief and may not exceed 10 pages.
+#+end_quote
+Limit reply to response, file within 14 days, and stay within 10 pages.
+
+** Use searchable PDF formatting
+:PROPERTIES:
+:RULE_ID: ss-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V(e)
+:END:
+#+begin_quote
+all documents filed electronically, including the copy of the Administrative Record, must be filed in OCR text searchable PDF format.
+#+end_quote
+File electronically in searchable PDF format.
+
 
 * Verification
