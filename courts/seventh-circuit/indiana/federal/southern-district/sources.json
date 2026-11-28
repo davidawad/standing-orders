@@ -1,0 +1,309 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "insd",
+  "robots": {
+    "url": "https://www.insd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.insd.uscourts.gov/district-judges",
+      "read": {
+        "kind": "links",
+        "match": "/content/(chief-judge|senior-judge|judge)-[^\" ]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.insd.uscourts.gov/magistrate-judges",
+      "read": {
+        "kind": "links",
+        "match": "/content/(magistrate-judge|recalled-magistrate-judge)-[^\" ]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.insd.uscourts.gov/recalled-judges",
+      "read": {
+        "kind": "links",
+        "match": "/content/recalled-magistrate-judge-[^\" ]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.insd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.insd.uscourts.gov/sites/insd/files/2026.1.30%20GO%202026-02%20Amended%20General%20Order%20on%20Sealed%20Documents.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/2024.05.09%20GO-Policy%202024-13%20HSDs%20-%20REVISED%20per%20AO.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/2026.4.17-%20GO%202026-07%20-%20Prisoner%20E-Filing%20Amended%20General%20Order.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/2025.10.1%20-%20GO%202025-18%20-%20Prisoner%20E-Filing%20Amended%20General%20Order.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/2024.11.06%20GO-Policy%202024-35%20-%20Electronic%20Submissions%20to%20the%20Court%20by%20Pro%20Se%20Litigants.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/2024.04.15-GO%202024-11%20-%20Case%20Assignment%20Order.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/general-ordes/General%20Order%20Re%20Bodily%20Fluids.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/Order%20-%20General%20Order%20Re%20Cell%20Phones.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/general-ordes/Speedy%20Trial%20Act%20Plan.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "170-sarah-evans-barker",
+      "url": "https://www.insd.uscourts.gov/content/senior-judge-sarah-evans-barker",
+      "read": {
+        "kind": "links",
+        "match": "Courtroom%20Procedures%20SEB\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3587-richard-l-young",
+      "url": "https://www.insd.uscourts.gov/content/senior-judge-richard-l-young",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2013-jane-elizabeth-magnus-stinson",
+      "url": "https://www.insd.uscourts.gov/content/judge-jane-e-magnus-stinson",
+      "read": {
+        "kind": "links",
+        "match": "JMS%20PRACTICES%20AND%20PROCEDURES\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2617-tanya-walton-pratt",
+      "url": "https://www.insd.uscourts.gov/content/judge-tanya-walton-pratt",
+      "read": {
+        "kind": "links",
+        "match": "TWP%20Courtroom%20Procedures%20and%20Trial%20Practice\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8582-james-patrick-hanlon",
+      "url": "https://www.insd.uscourts.gov/content/judge-james-patrick-hanlon",
+      "read": {
+        "kind": "links",
+        "match": "JPH%20Practices%20and%20Procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9248-matthew-brookman",
+      "url": "https://www.insd.uscourts.gov/content/judge-matthew-p-brookman",
+      "read": {
+        "kind": "links",
+        "match": "MPB%20Practices%20and%20Procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-justin-r-olson",
+      "url": "https://www.insd.uscourts.gov/content/judge-justin-r-olson",
+      "read": {
+        "kind": "links",
+        "match": "JRO%20Practices%20and%20Procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8640-james-russell-sweeney-ii",
+      "url": "https://www.insd.uscourts.gov/content/chief-judge-james-r-sweeney-ii",
+      "read": {
+        "kind": "links",
+        "match": "JRS%20PRACTICES%20AND%20PROCEDURES\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9247-tim-a-baker",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-tim-baker",
+      "read": {
+        "kind": "links",
+        "match": "Courtroom%20Procedures%20TAB\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9249-mark-j-dinsmore",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-mark-j-dinsmore",
+      "read": {
+        "kind": "links",
+        "match": "Courtroom%20Procedures%20MJD\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15340-mario-garcia",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-mario-garcia",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kellie-m-barr",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-kellie-m-barr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-m-kendra-klump",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-m-kendra-klump",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-crystal-s-wildeman",
+      "url": "https://www.insd.uscourts.gov/node/1526",
+      "read": {
+        "kind": "links",
+        "match": "CSW%20Practices%20and%20Procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9251-craig-m-mckee",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-craig-m-mckee",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9253-van-t-willis",
+      "url": "https://www.insd.uscourts.gov/content/magistrate-judge-van-t-willis",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9250-debra-mcvicker-lynch",
+      "url": "https://www.insd.uscourts.gov/content/recalled-magistrate-judge-debra-mcvicker-lynch",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.insd.uscourts.gov/case-management-plans",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.insd.uscourts.gov/sites/insd/files/Uniform%20CMP%20-%20Revised%2010-7-24.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/Uniform%20CMP%20-%20ESI%20Supplement.pdf",
+          "https://www.insd.uscourts.gov/sites/insd/files/Patent%20CMP%20Final%208-27-2021.pdf"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "tim-a-baker": "9247-tim-a-baker",
+    "sarah-evans-barker": "170-sarah-evans-barker",
+    "matthew-brookman": "9248-matthew-brookman",
+    "mark-j-dinsmore": "9249-mark-j-dinsmore",
+    "kennard-p-foster": "10091-kennard-p-foster",
+    "mario-garcia": "15340-mario-garcia",
+    "james-patrick-hanlon": "8582-james-patrick-hanlon",
+    "william-t-lawrence": "1872-william-t-lawrence",
+    "debra-mcvicker-lynch": "9250-debra-mcvicker-lynch",
+    "jane-elizabeth-magnus-stinson": "2013-jane-elizabeth-magnus-stinson",
+    "craig-m-mckee": "9251-craig-m-mckee",
+    "tanya-walton-pratt": "2617-tanya-walton-pratt",
+    "doris-l-pryor": "9252-doris-l-pryor",
+    "james-russell-sweeney-ii": "8640-james-russell-sweeney-ii",
+    "van-t-willis": "9253-van-t-willis",
+    "richard-l-young": "3587-richard-l-young",
+    "justin-r-olson": "new-justin-r-olson",
+    "kellie-m-barr": "new-kellie-m-barr",
+    "m-kendra-klump": "new-m-kendra-klump",
+    "crystal-s-wildeman": "new-crystal-s-wildeman"
+  },
+  "needs_browser": false,
+  "quirks": "The court site is Drupal. robots.txt specifies Crawl-delay: 10. District, magistrate and recalled judge directories link to individual profile pages. Personal procedure PDFs are linked from the listed judge pages; several profiles publish no personal practice document. General Orders is a current index; skip administrative plans and orders unrelated to filing or courtroom practice. The General Orders page includes archived and administrative links; sources.json records current practice orders and identifies excluded administrative/security links in ignored. The separate Case Management Plans index links PDF and DOC versions; this recipe tracks the three current practice PDFs.",
+  "ignored": [
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2021.04.01%20GO-Policy%202021-08%20-%20Deposit%20and%20Investment%20of%20Registry%20Funds.pdf",
+      "reason": "Registry-fund administration, not court procedure."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2023.10.26%20GO%202023-41%20USSG%20Amd.%20821%20Appointments.pdf",
+      "reason": "Appointment of counsel for a sentencing-guideline matter."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2022.05.25%20GO-Policy%202022-12-%20Speedy%20Trial%20New%20Albany%20Closure.pdf",
+      "reason": "Temporary court-facility closure order."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2021.06.23%20GO-Policy%202021-17%20July%202%20court%20closed.pdf",
+      "reason": "Court holiday/closure order."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2023.09.21%20GO-Policy%202023-33%20Vacate%20First%20Step%20USSG%20Orders.pdf",
+      "reason": "CJA appointment order."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2023.09.21%20GO-Policy%202023-32%20Vacate%20Rehaif%20Johnson%20Orders.pdf",
+      "reason": "CJA appointment order."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/general-ordes/CJRA%20Plan.pdf",
+      "reason": "Civil Justice Reform Act plan, not an individual practice order."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/general-ordes/Bankruptcy%20Reference%20Order.pdf",
+      "reason": "Administrative bankruptcy case-reference order."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2022.06.23%20GO-Policy%202022-15%20-%20Civil%20Unrest%20Courthouse%20Entry.pdf",
+      "reason": "Courthouse security and access policy."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2025.3.20%20GO%202025-05%20-%20Security%20Procedures%20IP%20March%202025%20Final.pdf",
+      "reason": "Courthouse security procedures."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2025.3.20%20-%20GO%202025-06%20Security%20Procedures%20TH%20EV%20NA%20March%202025%202Final.pdf",
+      "reason": "Courthouse security procedures."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/Jury%20Plan%20-%20Final%20Draft%20Updated%20Nov%202024%20-%20FINAL%20and%20SIGNED%20Feb%202025.pdf",
+      "reason": "Jury-selection plan."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/general-ordes/2024.03.08%20GO%20CJA%20Plan%20Amended%20-%20FINAL-Signed%203-8-2024.pdf",
+      "reason": "Criminal Justice Act administrative plan."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/CJA%20Dev%20Panel%20Procedures%20Updated%202025-Signed.pdf",
+      "reason": "CJA panel administration, not general case procedure."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/sites/insd/files/2023.09.21%20GO-Policy%202023-34%20Transcript%20Fee%20Rates%202024-2025.pdf",
+      "reason": "Transcript fee schedule."
+    },
+    {
+      "url": "https://www.insd.uscourts.gov/content/recalled-bankruptcy-judge-robyn-l-moberly",
+      "reason": "Bankruptcy judge, listed separately from District Court district and magistrate judges; not rostered for court id insd."
+    }
+  ]
+}
