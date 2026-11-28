@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 unit=${1:-}; kind=${unit%%:*}; id=${unit#*:}
-[ "$kind" = survey ] || [ "$kind" = refresh ] || { echo "context: only survey:<court> and refresh:<court> units exist yet" >&2; exit 2; }
+case "$kind" in survey|refresh) ;; extract|verify) exec "$(dirname "$0")/context-order.sh" "$kind" "$id" ;; *) echo "context: unit kinds are survey, refresh, extract, verify" >&2; exit 2 ;; esac
 path=$(jq -r --arg a "$id" '.courts[$a].path // empty' data/courts.json)
 name=$(jq -r --arg a "$id" '.courts[$a].name // empty' data/courts.json)
 [ -n "$path" ] || { echo "unknown court $id" >&2; exit 2; }
