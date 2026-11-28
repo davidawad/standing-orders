@@ -1,0 +1,20 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "jpml",
+  "robots": {"url": "https://jpml.uscourts.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 10},
+  "pages": [
+    {"role": "judges", "url": "https://jpml.uscourts.gov/content/panel-judges", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://jpml.uscourts.gov/rules-procedures", "read": {"kind": "links", "match": "(Panel%20Rules%20Effective%202-19-2026\\.pdf|Order%20Adopting%202026%20Panel%20Rules%20%28Signed%29\\.pdf)$"}}
+  ],
+  "ignored": [
+    {"url": "https://jpml.uscourts.gov/panel-orders", "reason": "Lists case-specific transfer and remand decisions, not standing or general practice orders."},
+    {"url": "https://jpml.uscourts.gov/sites/jpml/files/121925%20Rules%20Revision%20-%20Redline.pdf", "reason": "Redline is superseded by the effective Panel Rules PDF; retained for reference only."},
+    {"url": "https://jpml.uscourts.gov/sites/jpml/files/28_USC_1407%20-%2011-28-23.pdf", "reason": "Statute, not a court-issued practice order."},
+    {"url": "https://jpml.uscourts.gov/sites/jpml/files/28%20USC%202112.pdf", "reason": "Statute, not a court-issued practice order."},
+    {"url": "https://jpml.uscourts.gov/sites/jpml/files/Checklist%20for%20New%20MDL%20Motion-3-2011.pdf", "reason": "Filing aid, not a standing or general order."},
+    {"url": "https://jpml.uscourts.gov/sites/jpml/files/JPML-FAQ-2-19-26.pdf", "reason": "FAQ, not a standing or general order."},
+    {"url": "https://jpml.uscourts.gov/sites/jpml/files/JPML%20Fee%20Schedule%2012-1-2023.pdf", "reason": "Fee schedule, excluded administrative material."}
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal. The Panel Judges page lists current members first, followed by a historical roster; use only the opening current-member block. No individual JPML chambers pages are published. robots.txt allows crawling and sets Crawl-delay: 10 seconds. The origin rejects the user agent Mozilla/5.0; the default curl user agent succeeds. The Panel Orders index contains case-specific adjudications, not standing practice orders."
+}
