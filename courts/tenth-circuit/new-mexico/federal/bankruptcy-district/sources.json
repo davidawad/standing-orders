@@ -1,0 +1,69 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nmb",
+  "robots": {
+    "url": "https://www.nmb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nmb.uscourts.gov/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8886-robert-h-jacobvitz",
+      "url": "https://www.nmb.uscourts.gov/judges-info/jacobvitz",
+      "read": {"kind": "manual", "urls": ["https://www.nmb.uscourts.gov/judges-info/general-chambers-procedures"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8887-david-t-thuma",
+      "url": "https://www.nmb.uscourts.gov/judges-info/thuma",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8886-robert-h-jacobvitz",
+      "url": "https://www.nmb.uscourts.gov/judges-info/courtrooms",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nmb.uscourts.gov/judges-info/general-chambers-procedures",
+      "read": {"kind": "links", "match": "^(/sites/default/files/(schedulingconferences\\.pdf|generalchambers/(Telephone_appearances|Indv_ch_11procedures|Ch_13_procedures|procedure_staymotions|zoom|servincontestedmatters|Supporting_Motions_summaryjudgment)(\\.pdf)?)|general-chambers-procedures/(preliminary-hearings|jacobvitz-notice))$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {"kind": "links", "match": "^https://www\\.nmb\\.uscourts\\.gov/sites/default/files/general-ordes/.*\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {"kind": "links", "match": "^https://www\\.nmb\\.uscourts\\.gov/sites/default/files/general-ordes/.*\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/offer_POC_ch11cases.pdf", "reason": "Sample offer-of-proof document, not a standing or practice procedure."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/subchapterv-chart.pdf", "reason": "Educational reference chart, not an order or practice procedure."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/Computation_Objection_Period.pdf", "reason": "Educational explanation of deadline computation, not a court procedure."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/20_reasons_orders_ret.pdf", "reason": "Clerk's filing guidance, not an order or practice procedure."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/online_atty_manual/Submitting_Proposed_Orders_via_E-Orders_in_CM_ECF.htm", "reason": "The court's link returns HTTP 404; document unavailable at survey time."},
+    {"url": "https://www.nmb.uscourts.gov/judges-info/general-chambers-procedures/appeartelephone", "reason": "Boilerplate language for hearing notices, rather than a separate procedure."},
+    {"url": "https://www.nmb.uscourts.gov/judges-info/general-chambers-procedures/appearconf", "reason": "Boilerplate language for conference-call hearing notices, rather than a separate procedure."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/12016819622.pdf", "reason": "Administrative order about non-practice subject (23-MC-00004-18)."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/Shutdownorder-19-00001-2.pdf", "reason": "Expired government shutdown deadline order."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/18-01-7.pdf", "reason": "Expired government shutdown deadline order."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/18-01-12-24-18.pdf", "reason": "Administrative court closure order."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/18-1.pdf", "reason": "Administrative order about deadlines during the 2018 government shutdown."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/addendum_b.pdf", "reason": "Historical administrative addendum, not a current practice order."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/addendum_a_0.pdf", "reason": "Historical administrative addendum, not a current practice order."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/stdorderbms.pdf", "reason": "Administrative order authorizing panel trustees."}
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and robots.txt requests a 10-second crawl delay. The current judges menu lists only Chief Judge Jacobvitz; David Thuma's judge page is a memorial notice, and the court's May 9, 2025 news notice records his death. General Chambers' Procedures is a single expandable index that says its procedures apply in all cases; order PDFs and practice pages are direct links, while recommended forms and educational references are mixed into the same index. General and Administrative Orders is paginated, with links under the misspelled general-ordes path. The index also contains old administrative, closure, and shutdown orders."
+}
