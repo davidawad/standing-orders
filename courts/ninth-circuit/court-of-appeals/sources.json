@@ -1,0 +1,30 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca9",
+  "robots": {
+    "url": "https://www.ca9.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca9.uscourts.gov/about/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca9.uscourts.gov/rules",
+      "read": {
+        "kind": "links",
+        "match": "General%20Orders%20Effective.*\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current judges directory lists 51 circuit judges, gives court case initials and chamber city, and links only to Federal Judicial Center biographies. It has no per-judge chambers or practice-order pages. The Rules page links the compiled General Orders PDF; its filename is version-dated, so update the link matcher when the court posts a replacement."
+}
