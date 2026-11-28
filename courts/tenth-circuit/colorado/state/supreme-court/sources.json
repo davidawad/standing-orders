@@ -1,0 +1,124 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "colo",
+  "robots": {
+    "url": "https://www.coloradojudicial.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.coloradojudicial.gov/supreme-court/supreme-court-judges-and-staff",
+      "read": {
+        "kind": "links",
+        "match": "^/contact/(monica-m-marquez|brian-d-boatright|william-w-hood-iii|richard-l-gabriel|carlos-samour-jr|maria-e-berkenkotter|susan-blanco)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "monica-marquez",
+      "url": "https://www.coloradojudicial.gov/contact/monica-m-marquez",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "brian-boatright",
+      "url": "https://www.coloradojudicial.gov/contact/brian-d-boatright",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "william-w-hood-iii",
+      "url": "https://www.coloradojudicial.gov/contact/william-w-hood-iii",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-richard-gabriel",
+      "url": "https://www.coloradojudicial.gov/contact/richard-l-gabriel",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-carlos-samour-jr",
+      "url": "https://www.coloradojudicial.gov/contact/carlos-samour-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maria-e-berkenkotter",
+      "url": "https://www.coloradojudicial.gov/contact/maria-e-berkenkotter",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-blanco",
+      "url": "https://www.coloradojudicial.gov/contact/susan-blanco",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.coloradojudicial.gov/supreme-court/policies-fees-and-miscellaneous",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.coloradojudicial.gov/Courts/Supreme_Court/cjds",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/(2025-12/CJD%2011-01.*\\.pdf|2025-02/12-01.*\\.pdf)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.coloradojudicial.gov/Courts/Supreme_Court/cjds?page=1",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/(2026-11/CJD%2005-(01|03).*\\.pdf|2023-08/CJD%2006-01.*\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.coloradojudicial.gov/supreme-court/chief-justice-administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/media/(11626|11628|11629)$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The active justice roster is the seven contact pages linked from the Supreme Court Judges and Staff page. Individual pages are biographies and publish no chambers rules. Practice documents are in Policies, Fees and Miscellaneous, the canonical Chief Justice Directives index (/Courts/Supreme_Court/cjds), and the Chief Justice Administrative Orders page. The older /supreme-court/chief-justice-directives index contains stale file links; use the canonical /Courts/Supreme_Court/cjds index. Administrative order links use /media/<id> and redirect to PDFs.",
+  "ignored": [
+    {
+      "url": "https://www.coloradojudicial.gov/sites/default/files/2025-11/CJD05-01%20Amendments%20Effective%2011.10.2025%20signed%20WEB%20A11Y.pdf",
+      "reason": "The policies page retains a stale 2025 PDF link that now returns 404; the canonical directives index links the effective November 2026 CJD 05-01, which is fetched."
+    }
+  ]
+}
