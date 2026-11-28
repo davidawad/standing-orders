@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca10",
+  "robots": {
+    "url": "https://www.ca10.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca10.uscourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca10.uscourts.gov/clerk/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca10.uscourts.gov/clerk/news/january-21-2021-general-order-re-highly-sensitive-documents",
+      "read": {
+        "kind": "links",
+        "match": "HSDGeneralOrderJanuary(?:%20|\\s)2021-Final\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca10.uscourts.gov/clerk/rules",
+      "reason": "Current FRAP and local rules are available here; they are not a separate standing or general order. The General Orders index states prior orders, including e-filing orders, were incorporated into the local rules effective January 1, 2011."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court judges page lists sitting active and senior circuit judges but links only to Federal Judicial Center bios; there are no individual chambers or procedure pages. The General Orders index states all other prior orders were incorporated into the local rules effective January 1, 2011. The 2021 HSD general order remains linked from its article and states it is effective until the court orders otherwise."
+}
