@@ -1,0 +1,569 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "dcd",
+  "robots": {
+    "url": "https://www.dcd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.dcd.uscourts.gov/district-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge|district-judge)-[^?]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.dcd.uscourts.gov/senior-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/senior-judge-[^?]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.dcd.uscourts.gov/magistrate-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/magistrate-judge-[^?]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.dcd.uscourts.gov/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/Standing%20Order%20No%2021-3%20in%20re%20procedures%20for%20the%20filing%2C%20service%2C%20and%20management%20of%20highly%20sensitive%20documents.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/Exec.%20Order%2025-49.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/SO%2022-05_Process%20for%20Public%20Posting%20of%20Unsealed%20Govt%20Investigative%20Appls_20220125.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "201-john-d-bates",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-john-d-bates",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "201-john-d-bates",
+      "url": "https://www.dcd.uscourts.gov/judge-john-d-bates-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "313-james-emanuel-boasberg",
+      "url": "https://www.dcd.uscourts.gov/content/chief-judge-james-e-boasberg",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "620-tanya-sue-chutkan",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-tanya-s-chutkan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "620-tanya-sue-chutkan",
+      "url": "https://www.dcd.uscourts.gov/judge-tanya-s-chutkans-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/ExhibitListTemplate.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/ExhibitListTemplateCriminal-12.1.22.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/CriminalJuryStrikes.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/TSC%20Civil%20Pretrial%20Order%20Template%20%28PDF%29.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/TSC%20Criminal%20Pretrial%20Order%20Template%20%28PDF%29.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/SmpleSchedulingOrder_0.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/Statement_of_Facts_Response_Example.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "710-rudolph-contreras",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-rudolph-contreras",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "719-christopher-reid-cooper",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-christopher-r-cooper",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "719-christopher-reid-cooper",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-christopher-r-cooper",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14424-zia-m-faruqui",
+      "url": "https://www.dcd.uscourts.gov/content/magistrate-judge-zia-m-faruqui",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14424-zia-m-faruqui",
+      "url": "https://www.dcd.uscourts.gov/magistrate-judge-zia-m-faruquis-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1124-paul-l-friedman",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-paul-l-friedman",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1124-paul-l-friedman",
+      "url": "https://www.dcd.uscourts.gov/judge-paul-l-friedmans-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8575-dabney-langhorne-friedrich",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-dabney-l-friedrich",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8575-dabney-langhorne-friedrich",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-dabney-l-friedrich",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9133-g-michael-harvey",
+      "url": "https://www.dcd.uscourts.gov/content/magistrate-judge-g-michael-harvey",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9133-g-michael-harvey",
+      "url": "https://www.dcd.uscourts.gov/magistrate-judge-g-michael-harveys-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1536-beryl-alaine-howell",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-beryl-howell",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1536-beryl-alaine-howell",
+      "url": "https://www.dcd.uscourts.gov/judge-beryl-howells-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1602-amy-berman-jackson",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-amy-berman-jackson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1602-amy-berman-jackson",
+      "url": "https://www.dcd.uscourts.gov/judge-amy-berman-jacksons-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8589-timothy-james-kelly",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-timothy-j-kelly",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8589-timothy-james-kelly",
+      "url": "https://www.dcd.uscourts.gov/judge-timothy-j-kellys-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/Civil%20Standing%20Order%20Template%20%28Revised%20March%202021%29.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1810-colleen-kollar-kotelly",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-colleen-kollar-kotelly",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1844-royce-c-lamberth",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-royce-c-lamberth",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1911-richard-j-leon",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-richard-j-leon",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8602-trevor-neil-mcfadden",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-trevor-n-mcfadden",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8602-trevor-neil-mcfadden",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-trevor-n-mcfadden",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2209-amit-priyavadan-mehta",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-amit-p-mehta",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2209-amit-priyavadan-mehta",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-amit-p-mehta",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2334-randolph-daniel-moss",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-randolph-d-moss",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2334-randolph-daniel-moss",
+      "url": "https://www.dcd.uscourts.gov/judge-randolph-d-mosss-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/1_RDMStandingOrder-Nov2019Revised.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8611-carl-john-nichols",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-carl-j-nichols",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8611-carl-john-nichols",
+      "url": "https://www.dcd.uscourts.gov/judge-carl-j-nicholss-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/CJNSampleCivilStandingOrder.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3133-emmet-g-sullivan",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-emmet-g-sullivan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3133-emmet-g-sullivan",
+      "url": "https://www.dcd.uscourts.gov/judge-emmet-g-sullivans-court-web-page",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/Standing%20Order%20in%20Civil%20Cases%20Template_March%202022%20Update.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/EGS%20Standing%20Brady%20Order_10-2025.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/MaterialFactsTemplate.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3362-reggie-b-walton",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-reggie-b-walton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3362-reggie-b-walton",
+      "url": "https://www.dcd.uscourts.gov/district-judge-reggie-b-waltons-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/General%20Order%20for%20Civil%20Cases%20Before%20the%20Honorable%20Reggie%20B.%20Walton.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/General%20Order%20Governing%20Criminal%20Cases%20Before%20the%20Honorable%20Reggie%20B.%20Walton.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/Order%20for%20Initial%20Scheduling%20Conference.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-barbara-rothstein",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-barbara-j-rothstein",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-barbara-rothstein",
+      "url": "https://www.dcd.uscourts.gov/content/senior-judge-barbara-j-rothstein",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jia-cobb",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-jia-m-cobb",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jia-cobb",
+      "url": "https://www.dcd.uscourts.gov/judge-jia-m-cobbs-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ana-reyes",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ana-reyes",
+      "url": "https://www.dcd.uscourts.gov/judge-ana-c-reyes-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/2026.05.11%20FINAL%20CIVIL%20STANDING%20ORDER%20%28ACR%29.pdf",
+          "https://www.dcd.uscourts.gov/sites/dcd/files/10-7-2026%20Revised%20Criminal%20Standing%20Order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-loren-alikhan",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-loren-l-alikhan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-loren-alikhan",
+      "url": "https://www.dcd.uscourts.gov/judge-loren-l-alikhans-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amir-ali",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-amir-h-ali",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amir-ali",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-amir-h-ali",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sparkle-sooknanan",
+      "url": "https://www.dcd.uscourts.gov/content/district-judge-sparkle-l-sooknanan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sparkle-sooknanan",
+      "url": "https://www.dcd.uscourts.gov/judge-sparkle-l-sooknanans-court-webpage",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-moxila-upadhyaya",
+      "url": "https://www.dcd.uscourts.gov/content/magistrate-judge-moxila-a-upadhyaya",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-moxila-upadhyaya",
+      "url": "https://www.dcd.uscourts.gov/content/magistrate-judge-moxila-a-upadhyaya",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-sharbaugh",
+      "url": "https://www.dcd.uscourts.gov/content/magistrate-judge-matthew-j-sharbaugh",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-sharbaugh",
+      "url": "https://www.dcd.uscourts.gov/content/magistrate-judge-matthew-j-sharbaugh",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8611-carl-john-nichols",
+      "url": "https://www.dcd.uscourts.gov/file/cjnsamplecivilstandingorderpdf",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcd.uscourts.gov/sites/dcd/files/CJNSampleCivilStandingOrder.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.dcd.uscourts.gov/news/standing-orders-regarding-unsealing-limited-docket-information-sealed-applications",
+      "reason": "The page lists time-limited historical disclosure orders and attachments for sealed-application docket numbers; it does not set an ongoing filing or courtroom procedure."
+    }
+  ],
+  "quirks": "Drupal judge indexes point to stable profile pages; selected judges link a separate court webpage with manually listed PDF templates and standing orders. The standing-orders page also contains case-specific or administrative documents; only the ongoing filing procedures are collected. Court robots.txt sets Crawl-delay: 10."
+}
