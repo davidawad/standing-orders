@@ -17,13 +17,314 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Callaway’s May 2026 preferences address hearing format, exhibits, communications with chambers, continuances, and settlements. They set limits on remote participation and require advance filing of hearing exhibits and witness lists. They also prescribe the documents and appearances required when a matter settles.
 
 * Rules
+** Consumer motions-day hearings are in person; telephone use is limited
+:PROPERTIES:
+:RULE_ID: consumer-motions-day-format
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § 1(a)-(b), p. 1
+:END:
+#+begin_quote
+Consumer motions hearings days are held in person. The trustee attorney will be present in the courtroom for those hearings. All cases involving witness testimony, presentation of exhibits, or complex argument must be presented in person.
+#+end_quote
+Consumer motions-day hearings are held in person, and matters with testimony, exhibits, or complex argument must be presented in person.
+
+** Telephone argument or cross-examination requires agreement and prior court permission
+:PROPERTIES:
+:RULE_ID: consumer-hearing-telephone-limit
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: absent agreement of trustee and opposing counsel and prior court permission
+:LOCATOR: § 1(b), p. 1
+:END:
+#+begin_quote
+The telephone line will be open only for emergency matters. Argument of legal positions and cross-examination of witnesses will not be permitted by telephone absent (a) agreement of the trustee and opposing counsel, and (b) prior permission of the court.
+#+end_quote
+Telephone lines are for emergencies; legal argument and witness cross-examination require both opposing-party agreement and prior court permission.
+
+** Hearings without a remote designation default to in person
+:PROPERTIES:
+:RULE_ID: hearing-format-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: no telephonic or video designation on the corresponding calendar
+:LOCATOR: § 2(a), p. 1
+:END:
+#+begin_quote
+In the absence of a telephonic or video designation setting, the default position will be in person at the stated venue.
+#+end_quote
+Attend in person at the stated venue unless the calendar designates a telephone or video hearing.
+
+** Counsel needs advance approval to attend an in-person hearing by telephone
+:PROPERTIES:
+:RULE_ID: telephone-listen-only-approval
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CONDITION: telephone attendance at an in-person hearing
+:LOCATOR: § 2(b), p. 1
+:END:
+#+begin_quote
+Counsel may attend in-person hearings by telephone if approved in advance in order to listen to the hearing.
+#+end_quote
+Counsel may attend by telephone to listen only if the court approves in advance.
+
+** Telephone participants need advance permission for argument, evidence, or witness examination
+:PROPERTIES:
+:RULE_ID: telephone-participation-limit
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CONDITION: absent advance court permission and opposing counsel’s prior consent
+:LOCATOR: § 2(b), p. 1
+:END:
+#+begin_quote
+In the absence of prior permission from the court, counsel attending telephonically will not be allowed to examine witnesses, present documentary evidence, or make legal argument. Permission may be sought by emailing the case manager and obtaining the prior consent of opposing counsel.
+#+end_quote
+Without advance court permission, telephonic counsel may only listen; requests require emailing the case manager and obtaining opposing counsel’s prior consent.
+
+** Remote video hearing requests are due at least three full business days in advance
+:PROPERTIES:
+:RULE_ID: remote-video-request-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 2(c), p. 1
+:END:
+#+begin_quote
+Counsel may jointly request that the court, in its discretion, set a matter for hearing by remote video process (such as Zoom). The request should be made as far in advance as possible and in any event at least three full business days in advance of the hearing.
+#+end_quote
+Counsel should jointly request remote video as early as possible, and no later than three full business days before the hearing.
+
+** Remote video hearings normally require all interested parties’ consent
+:PROPERTIES:
+:RULE_ID: remote-video-party-consent
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: joint request for remote video hearing
+:LOCATOR: § 2(c), p. 1
+:END:
+#+begin_quote
+The setting of a hearing by remote video will normally require consent of all interested parties. If the matter is contested, will require the testimony of multiple witnesses, or contains numerous documentary exhibits, the court will likely require an in-person hearing.
+#+end_quote
+Remote video ordinarily requires all interested parties’ consent. Contested matters, multiple witnesses, or numerous documentary exhibits will likely be heard in person.
+
+** Remote participants bear the risk of communication failure
+:PROPERTIES:
+:RULE_ID: remote-appearance-communication-risk
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § 2(d), p. 1
+:END:
+#+begin_quote
+When appearing by remote video or telephone, all risk of communication breakdown lies with the party using telephonic or remote video means. The court may proceed in the event of non-appearance.
+#+end_quote
+Remote participants bear the risk of a communication breakdown, and the court may proceed if they do not appear.
+
+** File hearing exhibits and witness lists by 4:00 p.m. the day before
+:PROPERTIES:
+:RULE_ID: hearing-exhibits-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Documentary exhibits expected to be presented or relied upon at hearing, along with a list of witnesses, must be filed in the case CM/ECF docket in PDF by 4:00 pm prevailing Eastern Time the day before the hearing.
+#+end_quote
+File expected documentary exhibits and the witness list as PDFs in CM/ECF by 4:00 p.m. Eastern Time on the day before the hearing.
+
+** Provide a law-clerk set when using paper copies
+:PROPERTIES:
+:RULE_ID: hearing-paper-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: paper copies are used
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+However, when using paper copies, please include a set for law clerks.
+#+end_quote
+If using paper copies, provide a set for the law clerks.
+
+** Relief requests must be written motions filed with the clerk
+:PROPERTIES:
+:RULE_ID: relief-by-written-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4(a), p. 2
+:END:
+#+begin_quote
+All requests for relief should be in the form of written motions filed with the Clerk of the Court.
+#+end_quote
+Seek relief through a written motion filed with the clerk.
+
+** Do not communicate ex parte about a pending case
+:PROPERTIES:
+:RULE_ID: callaway-pending-case-ex-parte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4(b), p. 2
+:END:
+#+begin_quote
+Ex parte contact with Judge Callaway about pending cases is strictly prohibited. All communications concerning pending cases may only be made on the record in open court.
+#+end_quote
+Communicate about pending cases only on the record in open court.
+
+** Keep staff communications within the procedural subject they raise
+:PROPERTIES:
+:RULE_ID: staff-contact-limited-to-subject
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4(c), p. 2
+:END:
+#+begin_quote
+At Judge Callaway’s direction, staff may contact counsel regarding scheduling, procedural, and venue matters. In such event, refrain from engaging in discussions regarding legal argument or matters that are not the subject of the communication.
+#+end_quote
+When staff contacts counsel about scheduling, procedure, or venue, do not raise legal argument or other unrelated matters.
+
+** Request non-consumer continuances by written motion after consulting opposing counsel
+:PROPERTIES:
+:RULE_ID: continuance-motion-and-conferral
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: non-consumer day matter
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+A continuance for a non-consumer day matter must be requested by written motion. Opposing counsel should be consulted in advance.
+#+end_quote
+Move in writing to continue a non-consumer-day matter and consult opposing counsel beforehand.
+
+** Continuance motions state the reason, agreement status, and added time sought
+:PROPERTIES:
+:RULE_ID: continuance-motion-content
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: non-consumer day matter
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+Continuance motions should concisely state the reason for the requested continuance; whether the continuance is agreed; and the amount of additional time needed.
+#+end_quote
+State the reason, whether the request is agreed, and how much additional time is needed.
+
+** Immediately notify the case manager when a matter settles before hearing
+:PROPERTIES:
+:RULE_ID: settlement-notice-to-case-manager
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CONDITION: matter settled before hearing
+:LOCATOR: § 6(a), p. 2
+:END:
+#+begin_quote
+If a matter is settled in advance of hearing, please immediately contact the case manager so that the court may readjust its limited resources accordingly.
+#+end_quote
+If a matter settles before the hearing, promptly tell the case manager so the court can adjust its calendar.
+
+** All parties must appear and announce an unwritten settlement at a scheduled hearing
+:PROPERTIES:
+:RULE_ID: unwritten-settlement-announcement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: settlement not reduced to writing and signed before the scheduled hearing
+:LOCATOR: § 6(c), p. 2
+:END:
+#+begin_quote
+If a proposed settlement has not been reduced to writing and signed by all parties prior to a scheduled hearing, all parties must appear and announce the terms of the settlement into the record.
+#+end_quote
+When no signed written settlement exists before the hearing, all parties must appear and state the settlement terms on the record.
+
+** Announced settlement terms bind the parties subject to required approval
+:PROPERTIES:
+:RULE_ID: settlement-announcement-effect
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: terms announced on the record; subject to approval of settlement motion if required
+:LOCATOR: § 6(c), p. 2
+:END:
+#+begin_quote
+Once the terms of a settlement are announced, the court will consider the parties bound by the agreement announced on the record, subject only to approval of the settlement motion if required.
+#+end_quote
+The court treats settlement terms announced on the record as binding, subject to any required approval.
+
+** File Rule 9019 settlement motions in the main bankruptcy case
+:PROPERTIES:
+:RULE_ID: settlement-approval-filing-location
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: settlement requires approval under Fed. R. Bankr. P. 9019
+:LOCATOR: § 6(d), p. 2
+:END:
+#+begin_quote
+If a settlement requires approval pursuant to Federal Rule of Bankruptcy Procedure 9019, a motion seeking approval of the settlement must be filed in CM/ECF in the main bankruptcy case rather than in the adversary proceeding (if applicable).
+#+end_quote
+File a required Rule 9019 settlement-approval motion in the main bankruptcy case, not the adversary proceeding.
+
+** Submit proposed settlement order and adversary judgment with a Rule 9019 motion
+:PROPERTIES:
+:RULE_ID: settlement-proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: settlement requires approval under Fed. R. Bankr. P. 9019 and involves an adversary proceeding
+:LOCATOR: § 6(d), p. 2
+:END:
+#+begin_quote
+Along with the motion, parties should submit a proposed form of order approving the settlement in the main case and a proposed form of judgment or dismissal order in the adversary proceeding.
+#+end_quote
+Submit a proposed settlement-approval order in the main case and a proposed judgment or dismissal order in the adversary proceeding.
 
 * Verification
