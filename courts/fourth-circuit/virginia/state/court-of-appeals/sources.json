@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vactapp",
+  "robots": {
+    "url": "https://www.vacourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vacourts.gov/courts/cav/appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vacourts.gov/courts/cav/home",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vacourts.gov/courts/scv/rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judges page lists active and senior judges, but has no stable per-judge pages or links to chambers procedures. The Court of Appeals home page links to the Supreme Court of Virginia Rules of Court; no Court of Appeals standing or general orders index or judge-specific practice orders were found. Individual oral-argument pages and the court home page were checked for each sitting judge; no judge-published orders were found. Rule practice is governed by the Rules of the Supreme Court of Virginia."
+}
