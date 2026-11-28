@@ -1,0 +1,180 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "arwd",
+  "robots": {
+    "url": "https://www.arwd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.arwd.uscourts.gov/judge-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-judge-|district-judge-|magistrate-judge-).+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.arwd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/(?:sites/arwd/files/(?:General%20Order%20No.%202026-03\\.pdf|2025-04_CaseReassignment-to-JudgeSingleton_10-1-25\\.pdf|Administrative%20Order%202025-1\\.\\.Administrative%20Order%202025-1\\.\\.pdf|2023-12-07_GenOrd-ProvidingFPDCounselin821Cases\\.pdf|General%20Order%202021-12\\.pdf|General%20Order%202021-1%20%28HSDs%29\\.pdf|2019-0917%20ARWD%20GO%202019-3%20weapons%20in%20court%20facilities\\.pdf|2018-0203%20ARWD%20GO%202018-1%20Cross%20District%20Designation\\.pdf|general-ordes/(?:19_1|42|7_0|41|39|40|32|38|34|24|15)\\.pdf)|file/(?:generalorder2024-05pdf|generalorder2024-030pdf|generalorder2024-020pdf))$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "410-timothy-lloyd-brooks",
+      "url": "https://www.arwd.uscourts.gov/judge-brooks-forms",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/arwd/files/(?:Protective%20Order%20Policy_0\\.pdf|FORM%20-%20Instructions%20and%20Procedures%20for%20Deposition%20Designations\\.pdf|Rule%2026%20Outline\\.docx|Judge%20Brooks%20Standard%20Protective%20Order\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-clay-fowlkes",
+      "url": "https://www.arwd.uscourts.gov/judge-fowlkes-forms",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/arwd/files/DCF%20-%20(?:Protective%20Order%20Policy\\.pdf|Rule%2026%20Outline%20-%20As%20of%20July%202026\\.docx|Standard%20Protective%20Order\\.docx|FORM%20-%20PDF-Instructions%20and%20Procedures%20for%20Deposition%20Designations\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9028-mark-ford",
+      "url": "https://www.arwd.uscourts.gov/judge-ford-forms",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/arwd/files/(?:Protective%20Order%20Policy\\.pdf|FORM%20-%20Instructions%20and%20Procedures%20for%20Deposition%20Designations\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "410-timothy-lloyd-brooks",
+      "url": "https://www.arwd.uscourts.gov/content/chief-judge-timothy-l-brooks",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "832-robert-toombs-dawson",
+      "url": "https://www.arwd.uscourts.gov/content/senior-district-judge-robert-t-dawson-0",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9028-mark-ford",
+      "url": "https://www.arwd.uscourts.gov/content/magistrate-judge-mark-e-ford",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1446-susan-owens-hickey",
+      "url": "https://www.arwd.uscourts.gov/content/district-judge-susan-o-hickey",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1502-paul-kinloch-holmes-iii",
+      "url": "https://www.arwd.uscourts.gov/content/senior-district-judge-p-k-holmes-iii",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-clay-fowlkes",
+      "url": "https://www.arwd.uscourts.gov/content/district-judge-david-clay-fowlkes",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-thomas-shepherd",
+      "url": "https://www.arwd.uscourts.gov/content/district-judge-john-thomas-shepherd",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christy-d-comstock",
+      "url": "https://www.arwd.uscourts.gov/content/magistrate-judge-christy-d-comstock",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-spencer-g-singleton",
+      "url": "https://www.arwd.uscourts.gov/content/magistrate-judge-spencer-g-singleton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/FORM%20-%20Witness%20List.doc",
+      "reason": "Blank trial witness-list form; not a standing or practice order."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/FORM%20-%20Exhibit%20List%20%283%29.doc",
+      "reason": "Blank trial exhibit-list form; not a standing or practice order."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/FORM%20-%20Deposition%20Designations%20%281%29.doc",
+      "reason": "Blank deposition-designations form; its linked instructions are collected separately."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/Standard%20Protective%20Order.docx",
+      "reason": "Alternate Word copy of the collected Judge Brooks standard protective order PDF."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/Rule%2026%20Outline%20-%20Instructions_0.doc",
+      "reason": "Legacy DOC format outline form; not an order and the same Rule 26 materials are collected from Brooks."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/DCF%20-%20FORM%20-%20Deposition%20Designations.docx",
+      "reason": "Blank deposition-designations form; its linked instructions are collected separately."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/DCF%20-%20FORM%20-%20Exhibit%20List.docx",
+      "reason": "Blank trial exhibit-list form; not a standing or practice order."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/DCF%20-%20FORM%20-%20Witness%20List%20.docx",
+      "reason": "Blank trial witness-list form; not a standing or practice order."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/CJA23%20financial%20affidavit.pdf",
+      "reason": "Case-specific financial affidavit form, not chambers procedure."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/sites/arwd/files/VTC%20consent%20form%20MJ.pdf",
+      "reason": "Blank consent form, not a standing or practice order."
+    }
+  ],
+  "quirks": "The Drupal judge-information menu lists active judges only; senior judges Dawson and Holmes have separate official profile pages. Brooks, Fowlkes, and Ford have individual forms pages with the linked practice documents; other checked judge profiles had no linked judge-specific orders. General Orders mixes active practice orders with administrative, appointment, holiday, and historical entries; 2026-03 expressly replaces 2019-3, and the index itself notes 2018-2 was abrogated by 2021-12."
+}
