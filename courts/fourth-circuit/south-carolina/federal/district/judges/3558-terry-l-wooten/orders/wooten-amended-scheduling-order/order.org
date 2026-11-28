@@ -17,13 +17,64 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model scheduling order sets deadlines for pleadings, discovery, motions, mediation, pretrial submissions, and trial.
 
 * Rules
+** Consult to resolve discovery motions first
+:PROPERTIES:
+:RULE_ID: discovery-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+No motions relating to discovery shall be filed until counsel have consulted and attempted to resolve the matter as required by Local Civil Rule 7.02.
+#+end_quote
+Consult and attempt resolution under the local rule before filing discovery motions.
 
+** File motions in limine at least seven days before jury selection
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 9
+:END:
+#+begin_quote
+Motions in limine must be filed at least 7 days prior to jury selection.
+#+end_quote
+File motions in limine at least seven days before jury selection.
+
+** File and exchange pretrial disclosures and objections within 14 days
+:PROPERTIES:
+:RULE_ID: pretrial-disclosures
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+The parties shall file and exchange Rule 26(a)(3) pretrial disclosures by [DATE]. Within 14 days after service of the disclosures, the parties shall file and exchange any Rule 26(a)(3) objections
+#+end_quote
+Exchange pretrial disclosures and file objections within 14 days after service.
+
+* Verification
 * Verification
