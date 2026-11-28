@@ -1,0 +1,583 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "illappct",
+  "robots": {
+    "url": "https://www.illinoiscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.illinoiscourts.gov/courts/circuit-court/chief-judges-and-administrative-staff/?t=appellate",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/appellate-court-local-rules/",
+      "read": {
+        "kind": "links",
+        "match": "(?:Local%20Rules%20(?:1st|2nd|4th|5th)\\.pdf|First%20District%20Local%20Order%2005-15-26\\.pdf|3rd%20District%20Appellate%20Court%20Local%20Rules\\.pdf|WorkersComp_AdminOrder\\.pdf|AC%20Procedural%20Rules\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/appellate-court-local-rules/",
+      "read": {
+        "kind": "links",
+        "match": "(?:First%20District%20Local%20Order%2005-15-26\\.pdf|WorkersComp_AdminOrder\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7220-joseph-birkett",
+      "url": "https://www.illinoiscourts.gov/justice/25/Joseph-E-Birkett/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7245-james-smith",
+      "url": "https://www.illinoiscourts.gov/justice/23/James-Fitzgerald-Smith/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-c-anderson",
+      "url": "https://www.illinoiscourts.gov/justice/2347/John-C-Anderson/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-b-barberis",
+      "url": "https://www.illinoiscourts.gov/justice/46/John-B-Barberis/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-bertani",
+      "url": "https://www.illinoiscourts.gov/justice/665/Matthew-Bertani/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-m-boie",
+      "url": "https://www.illinoiscourts.gov/justice/47/Mark-M-Boie/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-c-bollinger",
+      "url": "https://www.illinoiscourts.gov/justice/780/Robert-C-Bollinger/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-liam-c-brennan",
+      "url": "https://www.illinoiscourts.gov/justice/555/Liam-C-Brennan/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-judy-lynn-cates",
+      "url": "https://www.illinoiscourts.gov/justice/48/Judy-Lynn-Cates/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-peter-c-cavanagh",
+      "url": "https://www.illinoiscourts.gov/justice/39/Peter-C-Cavanagh/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-h-clarke",
+      "url": "https://www.illinoiscourts.gov/justice/2407/Mark-H-Clarke/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cynthia-y-cobbs",
+      "url": "https://www.illinoiscourts.gov/justice/1/Cynthia-Y-Cobbs/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-linda-e-davenport",
+      "url": "https://www.illinoiscourts.gov/justice/543/Linda-E-Davenport/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-craig-h-dearmond",
+      "url": "https://www.illinoiscourts.gov/justice/40/Craig-H-DeArmond/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-eugene-doherty",
+      "url": "https://www.illinoiscourts.gov/justice/500/Eugene-Doherty/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thomas-m-donnelly",
+      "url": "https://www.illinoiscourts.gov/justice/89/Thomas-M-Donnelly/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-w-ellis",
+      "url": "https://www.illinoiscourts.gov/justice/6/David-W-Ellis/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-timothy-c-evans",
+      "url": "https://www.illinoiscourts.gov/justice/324/Timothy-C-Evans/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-celia-gamrath",
+      "url": "https://www.illinoiscourts.gov/justice/331/Celia-Gamrath/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-raylene-grischow",
+      "url": "https://www.illinoiscourts.gov/justice/807/Raylene-Grischow/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-james-hackett",
+      "url": "https://www.illinoiscourts.gov/justice/2390/James-Hackett/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thomas-m-harris",
+      "url": "https://www.illinoiscourts.gov/justice/41/Thomas-M-Harris/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-p-hettel",
+      "url": "https://www.illinoiscourts.gov/justice/709/Joseph-P-Hettel/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-e-holdridge",
+      "url": "https://www.illinoiscourts.gov/justice/33/William-E-Holdridge/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nathaniel-howse",
+      "url": "https://www.illinoiscourts.gov/justice/12/Nathaniel-Howse/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-f-hutchinson",
+      "url": "https://www.illinoiscourts.gov/justice/28/Susan-F-Hutchinson/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-b-hyman",
+      "url": "https://www.illinoiscourts.gov/justice/13/Michael-B-Hyman/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sharon-o-johnson",
+      "url": "https://www.illinoiscourts.gov/justice/8/Sharon-O-Johnson/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ann-b-jorgensen",
+      "url": "https://www.illinoiscourts.gov/justice/29/Ann-B-Jorgensen/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-m-kennedy",
+      "url": "https://www.illinoiscourts.gov/justice/569/Christopher-M-Kennedy/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-james-a-knecht",
+      "url": "https://www.illinoiscourts.gov/justice/42/James-A-Knecht/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bertina-e-lampkin",
+      "url": "https://www.illinoiscourts.gov/justice/14/Bertina-E-Lampkin/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amy-c-lannerd",
+      "url": "https://www.illinoiscourts.gov/justice/817/Amy-C-Lannerd/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-freddrenna-m-lyle",
+      "url": "https://www.illinoiscourts.gov/justice/2451/Freddrenna-M-Lyle/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-d-mchaney",
+      "url": "https://www.illinoiscourts.gov/justice/918/Michael-D-McHaney/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-d-mclaren",
+      "url": "https://www.illinoiscourts.gov/justice/30/Robert-D-McLaren/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-raymond-w-mitchell",
+      "url": "https://www.illinoiscourts.gov/justice/248/Raymond-W-Mitchell/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-margaret-j-mullen",
+      "url": "https://www.illinoiscourts.gov/justice/2266/Margaret-J-Mullen/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-r-navarro",
+      "url": "https://www.illinoiscourts.gov/justice/384/David-R-Navarro/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ramon-ocasio",
+      "url": "https://www.illinoiscourts.gov/justice/2128/Ramon-Ocasio-III/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lance-r-peterson",
+      "url": "https://www.illinoiscourts.gov/justice/712/Lance-R-Peterson/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aurelia-pucinski",
+      "url": "https://www.illinoiscourts.gov/justice/20/Aurelia-Pucinski/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-clare-j-quish",
+      "url": "https://www.illinoiscourts.gov/justice/264/Clare-J-Quish/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jesse-g-reyes",
+      "url": "https://www.illinoiscourts.gov/justice/21/Jesse-G-Reyes/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-k-rochford",
+      "url": "https://www.illinoiscourts.gov/justice/22/Mary-K-Rochford/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-s-schostok",
+      "url": "https://www.illinoiscourts.gov/justice/31/Mary-S-Schostok/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amy-sholar",
+      "url": "https://www.illinoiscourts.gov/justice/2050/Amy-Sholar/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-margaret-stanton-mcbride",
+      "url": "https://www.illinoiscourts.gov/justice/16/Margaret-Stanton-McBride/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-j-steigmann",
+      "url": "https://www.illinoiscourts.gov/justice/43/Robert-J-Steigmann/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rena-m-van-tine",
+      "url": "https://www.illinoiscourts.gov/justice/187/Rena-M-Van-Tine/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-l-vancil",
+      "url": "https://www.illinoiscourts.gov/justice/2147/David-L-Vancil-Jr/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-barry-l-vaughan",
+      "url": "https://www.illinoiscourts.gov/justice/967/Barry-L-Vaughan/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-debra-b-walker",
+      "url": "https://www.illinoiscourts.gov/justice/280/Debra-B-Walker/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-carl-a-walker",
+      "url": "https://www.illinoiscourts.gov/justice/24/Carl-A-Walker/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thaddeus-l-wilson",
+      "url": "https://www.illinoiscourts.gov/justice/434/Thaddeus-L-Wilson/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kathryn-e-zenoff",
+      "url": "https://www.illinoiscourts.gov/justice/32/Kathryn-E-Zenoff/justice/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/districts-first-district/",
+      "read": {
+        "kind": "links",
+        "match": "Local%20Rules%201st\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/districts-second-district/",
+      "read": {
+        "kind": "links",
+        "match": "Local%20Rules%202nd\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/districts-third-district/",
+      "read": {
+        "kind": "links",
+        "match": "3rd%20District%20Appellate%20Court%20Local%20Rules\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/districts-fourth-district/",
+      "read": {
+        "kind": "links",
+        "match": "Local%20Rules%204th\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.illinoiscourts.gov/courts/appellate-court/districts-fifth-district/",
+      "read": {
+        "kind": "links",
+        "match": "Local%20Rules%205th\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [],
+  "needs_browser": true,
+  "quirks": "The official judicial directory shows 30 results initially and appends the remaining 26 through an ASP.NET WebForms postback; refresh needs a browser or equivalent postback. Each linked justice profile was checked and is a biography with no individual chambers orders. The central Appellate Court Local Rules page links all current district rules, the First District local amending order, the workers-compensation administrative order, and the Uniform Administrative and Procedural Rules. Each district page also links its current local rules. No standalone appellate general-orders index was found."
+}
