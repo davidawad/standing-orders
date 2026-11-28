@@ -17,13 +17,167 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+These instructions describe how parties may request restriction and redaction of documents containing personal identifiers. They specify the required motion, service, fee, proposed order, and re-filing steps for one or multiple cases, including special procedures for debtors and claims.
 * Rules
+
+** File motion, certificate of mailing, proposed order, and fee to redact identifiers
+:PROPERTIES:
+:RULE_ID: identifier-redaction-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Party or Creditor Filer, one case, ¶ 1
+:END:
+#+begin_quote
+The filer should file a Motion to Redact Personal Identifiers.
+#+end_quote
+File a motion and proposed order, pay the prescribed fee, and certify mailing to the debtor, trustee, U.S. Trustee, and any person whose identifiers were exposed. The redacted document may be attached to the motion.
+
+** One motion and fee may cover multiple documents in a single case
+:PROPERTIES:
+:RULE_ID: multiple-documents-one-case
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Party or Creditor Filer, one case, ¶ 2
+:END:
+#+begin_quote
+The filer may redact multiple documents in a single case within one motion and pay only one fee.
+#+end_quote
+One motion and one fee may cover multiple affected documents in the same case.
+
+** No motion to reopen needed solely to redact in closed case
+:PROPERTIES:
+:RULE_ID: no-reopen-redaction
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: case is closed
+:LOCATOR: Party or Creditor Filer, one case, ¶ 3
+:END:
+#+begin_quote
+If the case is closed, a Motion to Reopen is NOT necessary.
+#+end_quote
+A closed case need not be reopened solely to file the identifier-redaction motion.
+
+** Refile redacted document within seven days after final order
+:PROPERTIES:
+:RULE_ID: redacted-refiling-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: except when redacted copy attached to motion; proof of claim still must be refiled
+:LOCATOR: Party or Creditor Filer, one case, ¶ 4
+:END:
+#+begin_quote
+The filer shall refile the document(s) with the personal identifiers redacted within seven (7) days of the entry of the final Order
+#+end_quote
+Refile each redacted document within seven days after the final order unless it was attached to the motion. A claim must be refiled within seven days.
+
+** No additional fee for redaction motion when underlying document ordinarily has filing fee
+:PROPERTIES:
+:RULE_ID: no-underlying-filing-fee
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: motion seeks only redaction, not new relief
+:LOCATOR: Party or Creditor Filer, one case, ¶ 5
+:END:
+#+begin_quote
+If the redacted document(s) would normally require a fee, (ie. relief from stay/abandonment) the fee is not required since it is the motion is not asking for new relief.
+#+end_quote
+The underlying motion fee is not charged because the redaction request seeks no new relief.
+
+** Debtor may request waiver of prescribed fee to redact another party's filing
+:PROPERTIES:
+:RULE_ID: debtor-redaction-fee-waiver
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CONDITION: debtor seeks redaction of document filed by another party
+:LOCATOR: Debtor Filer
+:END:
+#+begin_quote
+If a Debtor desires to file a Motion to Redact Personal Identifiers from a document that was filed by a party other than the Debtor, the Debtor may file a Motion, a certificate of mailing stating service on the Trustee, U.S. Trustee, submit a proposed order and request that the prescribed fee be waived within the Motion and the order.
+#+end_quote
+A debtor may request waiver in the motion and proposed order and must certify service on the trustee and U.S. Trustee. The debtor pays no fee.
+
+** Original filer refiles redacted document within seven days after debtor's redaction order
+:PROPERTIES:
+:RULE_ID: original-filer-refiles-after-debtor-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: debtor's motion granted
+:LOCATOR: Debtor Filer
+:END:
+#+begin_quote
+After the Order is entered granting the Motion to Redact Personal Identifiers, the filer of the original document shall refile the document with the personal identifiers redacted within seven (7) days of the entry of the final Order.
+#+end_quote
+The original filer, not the debtor, must file the redacted replacement within seven days after the final order.
+
+** Use miscellaneous proceeding for identifier motions affecting multiple cases
+:PROPERTIES:
+:RULE_ID: multiple-case-redaction-proceeding
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: identifiers exposed in multiple cases
+:LOCATOR: Multiple Cases, ¶ 1
+:END:
+#+begin_quote
+If a party is required to file a Motion to Redact Personal Identifiers in multiple affected cases, the party should open a Miscellaneous Proceeding and pay the prescribed fee to file the Miscellaneous Proceeding.
+#+end_quote
+For multiple affected cases, open a miscellaneous proceeding and pay its fee; contact the Court before filing.
+
+** Omnibus motion identifies each affected case and document and includes service certificate
+:PROPERTIES:
+:RULE_ID: omnibus-redaction-motion-content
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: motion concerns multiple cases
+:LOCATOR: Multiple Cases, ¶ 2
+:END:
+#+begin_quote
+The omnibus motion to redact should identify each of the affected cases and information to be redacted in each case by docket entry number and name of document.
+#+end_quote
+Identify each case and document by docket number and name, pay the fee for each case, and certify service on the debtor, exposed person, trustee, and U.S. Trustee.
+
+** No reopening required and refile redacted copies within seven days in each case
+:PROPERTIES:
+:RULE_ID: multiple-case-refiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: each affected case
+:LOCATOR: Multiple Cases, ¶¶ 3–4
+:END:
+#+begin_quote
+The filer must refile the document(s) with the personal identifiers redacted within seven (7) days of the entry of the final Order in each affected case.
+#+end_quote
+No motion to reopen is needed for closed cases; refile redacted copies within seven days after the final order in each affected case.
 
 * Verification

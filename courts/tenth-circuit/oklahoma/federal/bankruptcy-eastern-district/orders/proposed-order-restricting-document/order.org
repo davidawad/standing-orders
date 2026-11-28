@@ -17,13 +17,99 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This model order restricts public access to a document that contains personal identifiers and requires the original filer to replace it with an otherwise identical redacted document. The Court will not act on the restricted original until the corrected copy is filed, and specified parties retain a path to request access.
 * Rules
+
+** Clerk restricts public access to original document
+:PROPERTIES:
+:RULE_ID: restrict-original-document
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Order Restricting Document, p. 1
+:END:
+#+begin_quote
+Upon entry of this Order, the Clerk of Court shall restrict public access to the original document.
+#+end_quote
+On entry, the Clerk restricts public access to the unredacted original.
+
+** Original filer files redacted replacement within seven days
+:PROPERTIES:
+:RULE_ID: redacted-document-refiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: Order Restricting Document, p. 1
+:END:
+#+begin_quote
+The filer of the original document shall re-file the original document with all personal identifiers redacted as required by Fed. R. Bankr. P 9037 within seven (7) days of the entry of this order.
+#+end_quote
+The original filer must refile the document with identifiers redacted within seven days.
+
+** Court takes no requested action on restricted original until redacted copy filed
+:PROPERTIES:
+:RULE_ID: no-action-before-redacted-copy
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Order Restricting Document, p. 1
+:END:
+#+begin_quote
+The Court will not take any requested action on the restricted original document unless and until a properly redacted document is filed with the Court.
+#+end_quote
+The Court will not address relief requested in the restricted original before a properly redacted replacement is filed.
+
+** Replacement identical except for redacted information
+:PROPERTIES:
+:RULE_ID: redacted-document-identical
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Order Restricting Document, p. 1
+:END:
+#+begin_quote
+The replacement document shall be identical to the original document it replaces, except for the redacted information.
+#+end_quote
+Make no changes to the replacement other than the required redactions.
+
+** Specified parties may seek access to original document by motion
+:PROPERTIES:
+:RULE_ID: restricted-document-access
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Order Restricting Document, p. 1
+:END:
+#+begin_quote
+Nothing in this order shall affect the rights of the United States Trustee, the debtors,
+#+end_quote
+The U.S. Trustee, debtors, specified counsel, and trustees may request access to the original by appropriate motion.
+
+** Movant notifies all parties who received original
+:PROPERTIES:
+:RULE_ID: restricted-document-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Order Restricting Document, p. 2
+:END:
+#+begin_quote
+MOVANT TO NOTIFY ALL PARTIES RECEIVING THE
+#+end_quote
+Notify all original recipients of entry of the order.
 
 * Verification

@@ -17,13 +17,618 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+These procedures govern CM/ECF filing and related courtroom processes in the Eastern District of Oklahoma. They specify who must file electronically, how filings and exhibits must be prepared, and what privacy, service, hearing, order, transcript, appeal, and default procedures apply.
 * Rules
+
+** Attorneys file electronically unless exception applies
+:PROPERTIES:
+:RULE_ID: attorney-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing, p. 2
+:END:
+#+begin_quote
+An entity represented by an attorney shall file electronically, unless nonelectronic filing is allowed by the court for good cause or is allowed or required by local rule.
+#+end_quote
+Represented entities must file electronically unless the Court or local rule permits paper filing.
+
+** Filing is available at all times; follow Clerk's instructions during system failure
+:PROPERTIES:
+:RULE_ID: system-outage-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: CM/ECF unavailable
+:LOCATOR: Electronic Filing, p. 2
+:END:
+#+begin_quote
+If the CM/ECF system is unavailable, call the court to receive instructions on how and where to submit your document to the court for filing.
+#+end_quote
+When CM/ECF is unavailable, contact the Court for filing instructions; emailed or faxed documents are not filed without prior documented approval.
+
+** File before midnight local time to receive that day's filing date
+:PROPERTIES:
+:RULE_ID: filing-day-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: filing-deadline
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing, p. 2
+:END:
+#+begin_quote
+Filing must be completed before midnight in the time zone for the court location in ordered to be considered filed that day.
+#+end_quote
+Complete filing before midnight in the Court's time zone for it to be treated as filed that day.
+
+** Pro se debtors file on paper except initial eSR petition documents
+:PROPERTIES:
+:RULE_ID: pro-se-debtor-filing
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing, p. 2
+:END:
+#+begin_quote
+Pro se debtors are not permitted to register an electronic filing account with the court.
+#+end_quote
+Self-represented debtors generally file on paper; after using eSR to file the petition, initial documents are electronic and later filings are paper.
+
+** Electronic filing account name matches document signature block
+:PROPERTIES:
+:RULE_ID: account-name-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing, p. 2
+:END:
+#+begin_quote
+The name on the filing account must match the name on the pleading or document.
+#+end_quote
+Use the same name on the CM/ECF account and the filed document.
+
+** Change compromised filing password immediately
+:PROPERTIES:
+:RULE_ID: compromised-password
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filer believes password security was compromised
+:LOCATOR: Electronic Filing, p. 3
+:END:
+#+begin_quote
+An Electronic Filer having reason to believe that the security of the filer’s password has been compromised shall change the password immediately
+#+end_quote
+Immediately change a password if its security may have been compromised.
+
+** Use filing-agent account for employees filing on behalf of attorney or trustee
+:PROPERTIES:
+:RULE_ID: filing-agent-account
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing, p. 3
+:END:
+#+begin_quote
+If an attorney or trustee requires an employee to file on their behalf, they should obtain a filing agent account for each employee needing access to file electronically on their behalf.
+#+end_quote
+Obtain a separate filing-agent account for each employee who files for an attorney or trustee.
+
+** Keep account email address current
+:PROPERTIES:
+:RULE_ID: current-email-address
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing, p. 3
+:END:
+#+begin_quote
+It is the responsibility of the Attorney to keep email addresses current.
+#+end_quote
+Attorneys must maintain a current email address; stale information may suspend filing privileges.
+
+** File attachments as PDF with related document
+:PROPERTIES:
+:RULE_ID: file-exhibits-with-pleading
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 4
+:END:
+#+begin_quote
+Exhibits must be submitted as a PDF attachment to and docketed with the document to which they relate.
+#+end_quote
+File exhibits as PDF attachments to the related pleading; do not docket them separately unless ordered.
+
+** Scanned PDF may not exceed 35 MB and should be 300 dpi black and white
+:PROPERTIES:
+:RULE_ID: scanned-document-specifications
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 4
+:END:
+#+begin_quote
+No single scanned PDF file, whether containing a document or an attachment, shall exceed 35MB in size.
+#+end_quote
+Keep each scanned PDF at or below 35 MB; scans should be black and white at 300 dpi.
+
+** Sign electronically with scanned signature or typed s/ name
+:PROPERTIES:
+:RULE_ID: electronic-signature-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 4
+:END:
+#+begin_quote
+A document filed by electronic means shall either:
+#+end_quote
+Use a scanned written signature or a typed “s/” followed by the name in the signature location.
+
+** Agreed document includes other signer's written signature or produce it on request
+:PROPERTIES:
+:RULE_ID: agreed-document-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: agreed document electronically filed by one party
+:LOCATOR: Electronic Filing of Documents, p. 4
+:END:
+#+begin_quote
+Agreed documents should contain the written signature of the individual that is not electronically filing the document.
+#+end_quote
+Include the nonfiling signer's written signature or be prepared to produce it on Court request.
+
+** Motion to seal filed without attaching protected document
+:PROPERTIES:
+:RULE_ID: motion-to-seal-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 4
+:END:
+#+begin_quote
+A motion to file a document under seal shall be filed electronically without attachment of the subject document for which protection is sought.
+#+end_quote
+File the seal motion without attaching the document to be protected; file the document separately using the sealed-document event.
+
+** Sealed case or proceeding submitted on paper with motion and fee
+:PROPERTIES:
+:RULE_ID: sealed-case-paper-submission
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 4
+:END:
+#+begin_quote
+A case or proceeding to be filed under seal requires the filer to submit the case or proceeding to the court on paper along with a motion to seal and any required fee.
+#+end_quote
+Submit a sealed case or proceeding on paper with a seal motion and required fee; filing occurs after order entry and payment.
+
+** Contact Clerk on same business day about filing error
+:PROPERTIES:
+:RULE_ID: filing-error-notification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 5
+:END:
+#+begin_quote
+If an error is made, the Electronic Filer should contact the Clerk’s Office on the same business day
+#+end_quote
+Contact the Clerk the same business day about an error and be ready to withdraw or refile if it cannot be fixed.
+
+** Match document title to selected CM/ECF event
+:PROPERTIES:
+:RULE_ID: match-title-to-event
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 5
+:END:
+#+begin_quote
+The title of the document should match the event that is chosen in the CM/ECF system.
+#+end_quote
+Choose the docket event that corresponds to the document title; call the Clerk if the matching relief type cannot be found.
+
+** Partially redact personal identifiers before filing
+:PROPERTIES:
+:RULE_ID: redact-personal-identifiers
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 5
+:END:
+#+begin_quote
+Electronic Filers must partially redact the following personal data identifiers from documents filed with the court:
+#+end_quote
+Show only the last four digits of SSNs and financial account numbers, only the year of birth, and minors' initials. The filer is responsible for redaction.
+
+** Do not redact full SSN from restricted Official Form B121
+:PROPERTIES:
+:RULE_ID: form-b121-identifier
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 5
+:END:
+#+begin_quote
+Official Form B121 should include the debtor’s full social security number.
+#+end_quote
+Do not redact the debtor's full SSN from B121 because CM/ECF restricts that form from public view.
+
+** Redact and refile document after order restricting exposed identifiers
+:PROPERTIES:
+:RULE_ID: refile-redacted-document
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document containing personal identifiers was restricted by order
+:LOCATOR: Electronic Filing of Documents, p. 6
+:END:
+#+begin_quote
+The restricted document shall be refiled in accordance with subsection H of these procedures, Electronic Filing of Documents, Privacy Provisions.
+#+end_quote
+After the order is signed and access is restricted, refile a properly redacted copy.
+
+** Mailing lists include all seven specified government entities
+:PROPERTIES:
+:RULE_ID: mailing-list-government-entities
+:TOPIC: other
+:PROPOSED_TOPIC: mailing-list
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Electronic Filing of Documents, p. 6
+:END:
+#+begin_quote
+All mailing lists filed with the court must contain the following entities and their addresses.
+#+end_quote
+Include each government entity and current address listed in the procedures.
+
+** Provide hearing exhibit copies to parties and two Court copies by scheduling order deadline
+:PROPERTIES:
+:RULE_ID: hearing-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Exhibits Offered at Trials or Hearings, p. 6
+:END:
+#+begin_quote
+Parties intending to offer exhibits at trial or hearing should provide copies for all parties and two (2) copies for the court prior to the hearing by the dates required in the order scheduling the trial or hearing, unless otherwise ordered.
+#+end_quote
+Provide copies for all parties and two for the Court by the deadline in the scheduling order. Exhibits become part of the record only when admitted.
+
+** Give admitted exhibits to courtroom recorder before proceeding ends
+:PROPERTIES:
+:RULE_ID: admitted-exhibit-recording
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Exhibits Offered at Trials or Hearings, p. 6
+:END:
+#+begin_quote
+The attorney introducing the exhibit is responsible for ensuring the exhibit is admitted on the record and is given to the ECRO prior to conclusion of the hearing.
+#+end_quote
+The introducing attorney must ensure admission on the record and deliver the exhibit to the courtroom recorder before conclusion.
+
+** Submit hearing exhibits in listed formats and label documents and photographs
+:PROPERTIES:
+:RULE_ID: exhibit-file-formats
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Exhibits Offered at Trials or Hearings, p. 7
+:END:
+#+begin_quote
+Documents and photographs in PDF format or paper
+#+end_quote
+Use PDF or paper for documents and photos, MP3 for audio, and MP4 for video; clearly label documents and photos with exhibit number.
+
+** Request courtroom technology system in advance
+:PROPERTIES:
+:RULE_ID: request-courtroom-technology
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Courtroom Technology, p. 7
+:END:
+#+begin_quote
+Request for use of the evidence presentation system should be made in advance of the trial or hearing date.
+#+end_quote
+Request the evidence presentation system before the hearing or trial.
+
+** Pay filing fees through approved online payment vendor
+:PROPERTIES:
+:RULE_ID: pay-filing-fee
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Fees, p. 7
+:END:
+#+begin_quote
+All filers shall pay fees through the court approved internet payment processing vendor, pay.gov.
+#+end_quote
+Pay required filing fees through Pay.gov; nonpayment may lock filing access and result in striking or dismissal.
+
+** Review transcript and request identifier redaction within 21 days
+:PROPERTIES:
+:RULE_ID: transcript-redaction-request
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 21
+:UNIT: days
+:LOCATOR: Transcripts, p. 7
+:END:
+#+begin_quote
+If any redaction is required, counsel must file with the Court a Notice of request for Redaction within 21 calendar days from the filing of the transcript indicating where the personal identifiers appear in the transcript by page and line.
+#+end_quote
+Review the transcript and file a redaction notice within 21 calendar days, identifying page and line for the specified identifiers. The same duty applies when another person requested the transcript.
+
+** Do not rely on web or app docket as final
+:PROPERTIES:
+:RULE_ID: confirm-final-docket
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: Appearance at Scheduled Hearings, p. 8
+:END:
+#+begin_quote
+Dockets on the website or ChapMobile App are for the convenience of counsel and should not be relied on as a final docket since pleadings can be filed 24 hours a day that could change the docket.
+#+end_quote
+Website and app dockets may be stale; verify the final docket.
+
+** Pretrial and status conferences are telephonic unless Court orders otherwise
+:PROPERTIES:
+:RULE_ID: conference-format
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: unless otherwise ordered
+:LOCATOR: Appearance at Scheduled Hearings, p. 8
+:END:
+#+begin_quote
+The court conducts all pre-trial and status conferences via telephone conference unless otherwise ordered.
+#+end_quote
+Pretrial and status conferences are by telephone; preliminary and evidentiary hearings are in person unless ordered otherwise.
+
+** Only attorneys may appear by telephone with notice or order; no telephonic trials
+:PROPERTIES:
+:RULE_ID: telephone-appearance-limit
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: except as otherwise ordered
+:LOCATOR: Appearance at Scheduled Hearings, pp. 8–9
+:END:
+#+begin_quote
+Only attorneys may participate by telephone in a hearing or other proceeding. Witnesses, parties represented by attorneys or pro se parties may not participate by telephone.
+#+end_quote
+Only attorneys may participate by telephone, and only with notice or court order. Telephone appearances are barred for trials and evidentiary contested hearings unless ordered.
+
+** Telephone participants identify themselves each time, do not record, hold, or use speakerphone
+:PROPERTIES:
+:RULE_ID: telephone-participant-conduct
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Appearance at Scheduled Hearings, pp. 8–9
+:END:
+#+begin_quote
+Attorneys shall not record or rebroadcast a telephone hearing or other proceeding
+#+end_quote
+Do not record or rebroadcast, allow unidentified listeners, use a speakerphone, or place the call on hold. State your name each time you speak; counsel bears conference-call costs absent other order.
+
+** Submit proposed order with each request for relief except listed motions
+:PROPERTIES:
+:RULE_ID: proposed-order-with-request
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Submission of Orders and Judgments, p. 9
+:END:
+#+begin_quote
+For all motions, applications, objections to claims, and other requests for relief, the electronic Filer shall submit an appropriate proposed order at the time of filing.
+#+end_quote
+File a proposed order with the request for relief, except debtor motions to convert or dismiss, installment-fee applications, Chapter 7 fee waivers, and motions to reopen.
+
+** Upload proposed order through CM/ECF and select order type matching hearing status
+:PROPERTIES:
+:RULE_ID: upload-order-type
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Submission of Orders and Judgments, pp. 9–10
+:END:
+#+begin_quote
+Proposed orders and judgments shall be submitted to the court through the CM/ECF system
+#+end_quote
+Use the order-upload process and select Hearing Scheduled, Ex Parte, Hearing Held, or Expedited as applicable, replacing a prior order where instructed.
+
+** Proposed order has four-inch first-page margin and specified last lines
+:PROPERTIES:
+:RULE_ID: proposed-order-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Submission of Orders and Judgments, p. 10
+:END:
+#+begin_quote
+All proposed orders shall have a 4-inch margin on the first page only.
+#+end_quote
+Omit signature and date lines; end with “Movant shall notify all interested parties” followed by centered ###. Include submitting attorney and firm on last page.
+
+** Submit proposed order in PDF using specified font and size
+:PROPERTIES:
+:RULE_ID: proposed-order-pdf-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Submission of Orders and Judgments, p. 10
+:END:
+#+begin_quote
+Proposed orders must be submitted in PDF format.
+#+end_quote
+Use PDF, and use Times New Roman or Courier in black, 12 point, consistently throughout.
+
+** Include traditional citation alongside hyperlinks in court filings
+:PROPERTIES:
+:RULE_ID: hyperlink-citation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Submission of Orders and Judgments, p. 10
+:END:
+#+begin_quote
+traditional citation method for the cited authority
+#+end_quote
+Hyperlinks may be used, but include a conventional citation as well.
+
+** Consent order sets future obligations and notice/service on default relief
+:PROPERTIES:
+:RULE_ID: consent-order-obligations-and-service
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Guidelines for Consent Orders, pp. 10–11
+:END:
+#+begin_quote
+The proposed order must provide for service of the order, ex parte motion, affidavit or other supporting materials on debtors and their attorney (if debtors have counsel).
+#+end_quote
+Consent orders should prescribe future obligations and provide for service on debtor and counsel of default-related papers.
+
+** Fee requests over presumptive limit set for hearing
+:PROPERTIES:
+:RULE_ID: consent-order-fee-hearing
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: consent order requests fees and costs over presumptive fee
+:LOCATOR: Guidelines for Consent Orders, p. 11
+:END:
+#+begin_quote
+Consent orders containing requests for fees and costs totaling more than the presumptive fee shall be set for hearing in compliance with Local Rule 2016-1(D) Compensation of Professionals.
+#+end_quote
+Set a hearing for a consent order asking for fees and costs above the presumptive fee.
+
+** Consent orders cannot grant listed default remedies
+:PROPERTIES:
+:RULE_ID: consent-order-prohibited-terms
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Guidelines for Consent Orders, p. 11
+:END:
+#+begin_quote
+The judge will not sign proposed orders that:
+#+end_quote
+Do not provide for abandonment on default, res judicata after conversion, affidavit-only default relief, immediate debtor default, or immediate foreclosure. Stay relief after default requires a motion, affidavit, and consent order.
+
+** Successor seeking to enforce consent order proves succession to original party's rights
+:PROPERTIES:
+:RULE_ID: consent-order-successor-proof
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: successor enforces consent order after debtor default
+:LOCATOR: Guidelines for Consent Orders, p. 11
+:END:
+#+begin_quote
+the successor must prove that it has succeeded to the rights of the original party.
+#+end_quote
+A successor creditor must prove succession to enforce a consent order.
+
+** Link notice of appeal to appealed order and attach it
+:PROPERTIES:
+:RULE_ID: notice-of-appeal-attachment
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Appeals, p. 11
+:END:
+#+begin_quote
+An Electronic Filer shall link the Notice of Appeal to the order or judgment being appealed and shall attach the order or judgment being appealed to the Notice of Appeal.
+#+end_quote
+Link and attach the appealed order or judgment to the notice of appeal.
+
+** Serve summons and complaint under Bankruptcy Rule 7004; request alias summons after seven days
+:PROPERTIES:
+:RULE_ID: adversary-summons-service
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: Issuance of Summons for an Adversary Proceeding, p. 12
+:END:
+#+begin_quote
+Service of a Summons and a Complaint shall be made pursuant to Bankruptcy Rule 7004.
+#+end_quote
+Serve the summons and complaint under Rule 7004 with the local certificate form. If not served within seven days after issuance, request an alias summons.
+
+** Request for clerk's default contains dates, nonresponse, and status declarations
+:PROPERTIES:
+:RULE_ID: clerk-default-request-content
+:TOPIC: other
+:PROPOSED_TOPIC: default-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Default Judgment Guidelines, p. 12
+:END:
+#+begin_quote
+A Request for Clerk’s Entry of Default shall include the following:
+#+end_quote
+Include summons issue/service and service-affidavit dates, answer deadline, failure to defend, nonminor/nonincompetent status, and military-service declaration with supporting facts or inability to determine.
 
 * Verification
