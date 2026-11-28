@@ -34,8 +34,14 @@ org="$dir/order.org"
 if [ "$cmd" = fetch ]; then
   [ -n "${opt[url]:-}" ] && [ -n "${opt[linked-from]:-}" ] || die "fetch needs --url and --linked-from"
   tmp="$dir/.download"
-  sleep "${FETCH_DELAY:-2}"; curl -fsSL --retry 4 --retry-delay 10 --retry-all-errors -A "standing-orders (+https://gitlab.com/davidawad/standing-orders)" -o "$tmp" "${opt[url]}" \
-    || { rm -f "$tmp"; die "SO-E404 download failed: ${opt[url]} -- if the site needs a browser, save the file by hand as $dir/original.<ext> and run extract-text"; }
+  # court firewalls differ: some reject curl's default User-Agent, some a bare browser one, some ours; try each in turn
+  ok=0
+  for ua in "" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" "standing-orders (+https://gitlab.com/davidawad/standing-orders)"; do
+    sleep "${FETCH_DELAY:-2}"
+    if [ -z "$ua" ]; then curl -fsSL --retry 2 --retry-delay 5 --retry-all-errors -o "$tmp" "${opt[url]}" && { ok=1; break; }
+    else curl -fsSL --retry 2 --retry-delay 5 --retry-all-errors -A "$ua" -o "$tmp" "${opt[url]}" && { ok=1; break; }; fi
+  done
+  [ $ok = 1 ] || { rm -f "$tmp"; die "SO-E404 download failed: ${opt[url]} -- if the site needs a browser, save the file by hand as $dir/original.<ext> and run extract-text"; }
   case "$(head -c 5 "$tmp" | od -An -c | tr -d ' \n')" in
     %PDF*) ext=pdf ;;
     PK003004*) ext=docx ;;
