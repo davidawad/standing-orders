@@ -17,13 +17,160 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The criminal procedures address court communications, emergencies and travel requests, continuances, motion practice, briefing limits, and trial submissions. Counsel must confer on motions, provide the required certificates and factual support, and file timely responses. The procedures also specify materials and courtesy copies required for trial.
 
 * Rules
+** Limit procedural inquiries to judicial assistant
+:PROPERTIES:
+:RULE_ID: procedural-inquiries-to-ja
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.B, Contact with Court Personnel
+:END:
+#+begin_quote
+Case-related telephone, letter, and email inquiries are strictly limited to procedural matters and should be made only to the Judicial Assistant.
+#+end_quote
+Direct procedural inquiries to the judicial assistant, not the court’s law clerks.
 
+** Send copy of emergency motion to chambers after filing
+:PROPERTIES:
+:RULE_ID: emergency-motion-chambers-copy
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: emergency motion is filed electronically
+:LOCATOR: § 2.B, Emergencies and Travel
+:END:
+#+begin_quote
+A copy of emergency motions must be sent directly to Chambers after their electronic filing.
+#+end_quote
+After electronic filing, send a copy of the emergency motion directly to chambers.
+
+** Submit travel requests five business days before controlling deadline
+:PROPERTIES:
+:RULE_ID: travel-request-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-cutoff
+:RELATION: before
+:LOCATOR: § 2.C, Emergencies and Travel
+:END:
+#+begin_quote
+Travel requests must be submitted to Chambers a minimum of five (5) business days before the controlling deadline, with exceptions only for verifiable medical emergencies or funerals.
+#+end_quote
+Submit travel requests at least five business days before the controlling deadline, subject to the listed exceptions.
+
+** File continuance motion three business days before deadline
+:PROPERTIES:
+:RULE_ID: continuance-motion-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-cutoff
+:RELATION: before
+:LOCATOR: § 3.A, Continuances
+:END:
+#+begin_quote
+Motions for continuance must be filed at least three (3) business days prior to date of the controlling deadline
+#+end_quote
+File a continuance motion at least three business days before the controlling deadline.
+
+** Include conference certificate with motion
+:PROPERTIES:
+:RULE_ID: motion-conference-certificate
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 6.A.2, Motion Practice
+:END:
+#+begin_quote
+Motions must conform with CrLR 12.2 and contain a certificate verifying that opposing counsel was consulted but no agreement could be reached.
+#+end_quote
+Include a certificate that opposing counsel was consulted and no agreement was reached.
+
+** Support fact-dependent motion with affidavit or declaration
+:PROPERTIES:
+:RULE_ID: motion-factual-support
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion presents issues of fact
+:LOCATOR: § 6.A.3, Motion Practice
+:END:
+#+begin_quote
+If the motion presents issues of fact, it shall be supported by affidavit or declaration that sets forth with particularity the material facts at issue.
+#+end_quote
+Support fact-dependent motions with an affidavit or declaration detailing the material facts.
+
+** Limit memoranda to 25 pages absent leave
+:PROPERTIES:
+:RULE_ID: memorandum-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § 6.B, Page Limits and Briefing Requirements
+:END:
+#+begin_quote
+Without leave of Court, all memoranda of law are limited to 25 pages, 12-point font, double-spaced, with 1” margins.
+#+end_quote
+Memoranda are limited to 25 pages and must use 12-point font, double spacing, and one-inch margins unless the court grants leave.
+
+** File response to opposed request for relief within seven days
+:PROPERTIES:
+:RULE_ID: opposed-filing-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: opposed filing requests relief from the court
+:LOCATOR: § 6.G, Response Deadline
+:END:
+#+begin_quote
+triggers a duty for the opposing party to file a response within seven (7) days of filing.
+#+end_quote
+File a response within seven days after an opposed filing requesting relief.
+
+** Government response to suppression motion due within 14 days
+:PROPERTIES:
+:RULE_ID: suppression-response-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: opposition-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: motion to suppress evidence
+:LOCATOR: § 6.H, Motion to Suppress Response Deadline
+:END:
+#+begin_quote
+The Government shall have fourteen (14) days to file a response.
+#+end_quote
+The government’s response to a suppression motion is due within fourteen days.
 * Verification
