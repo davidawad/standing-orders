@@ -17,51 +17,13 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
-:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY:
+:VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
-This sample scheduling order sets case deadlines and trial milestones. It requires timely objections to expert testimony and joint status reports, and makes dates binding absent a court order.
-
 * Rules
 
-** Raise expert reliability objection within 14 days
-:PROPERTIES:
-:RULE_ID: expert-objection-deadline
-:TOPIC: case-management
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: motion-brief
-:LOCATOR: Scheduling Order, item 2
-:VALUE: 14
-:UNIT: days
-:ANCHOR: motion-filing
-:RELATION: within
-:END:
-#+begin_quote
-Any objections to the reliability of an expert’s proposed testimony under Federal Rule of Evidence 702 shall be made by motion, specifically stating the basis for the objection and identifying the objectionable testimony, not later than 14 days of receipt of the written report of the expert’s proposed testimony or not later than 14 days of the expert’s deposition, if a deposition is taken, whichever is later. The failure to strictly comply with this paragraph will be deemed a waiver of any objection that could have been make pursuant to Federal Rule of Evidence 702.
-#+end_quote
-A Rule 702 reliability challenge must be made by a specific motion within 14 days after the report or deposition, whichever is later.
-
-** No schedule date changes without court order
-:PROPERTIES:
-:RULE_ID: scheduling-date-changes
-:TOPIC: case-management
-:MODALITY: prohibits
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: Scheduling Order, concluding paragraph
-:END:
-#+begin_quote
-IT IS THE FURTHER ORDER OF THE COURT that no date set by this Order can be changed except for good cause and upon written Order of this Court prior to the date scheduled.
-#+end_quote
-The parties must follow the schedule; a date changes only by written order on good cause.
-
-
 * Verification
-- expert-objection-deadline: agree
-- scheduling-date-changes: agree
-- missing: Scheduling Order, p. 2 — parties must comply with Rule 26 disclosure and discovery deadlines; trial counsel must attend the pretrial conference unless excused in advance, and litigants need prior Court approval to attend.
