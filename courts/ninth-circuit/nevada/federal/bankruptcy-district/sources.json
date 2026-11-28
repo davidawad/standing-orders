@@ -1,0 +1,130 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nvb",
+  "robots": {
+    "url": "https://www.nvb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nvb.uscourts.gov/judges/",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/chambers/(cox|nakagawa|landis|barnes|zive)/$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/guidelines/(cox|nakagawa|landis|barnes|zive)/$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/guidelines/district-wide/$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nvb.uscourts.gov/rules-forms/rules/local-rules/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/downloads/rules/local-rules-2021_final.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nvb.uscourts.gov/rules-forms/rules/administrative-orders/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/downloads/rules/general-order-2019-07.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8889-natalie-m-cox",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/cox/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/judges/guidelines/cox/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8890-august-b-landis",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/landis/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/judges/guidelines/landis/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8891-mike-k-nakagawa",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/nakagawa/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/judges/guidelines/nakagawa/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8892-gregg-w-zive",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/zive/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/judges/guidelines/zive/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-hilary-l-barnes",
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/barnes/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nvb.uscourts.gov/judges/guidelines/barnes/"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "cox": "8889-natalie-m-cox",
+    "landis": "8890-august-b-landis",
+    "nakagawa": "8891-mike-k-nakagawa",
+    "zive": "8892-gregg-w-zive",
+    "barnes": "new-hilary-l-barnes"
+  },
+  "ignored": [
+    {
+      "url": "https://www.nvb.uscourts.gov/judges/guidelines/spraker/",
+      "reason": "District of Alaska judge; the Nevada page says content coming soon and the judge directory does not list him."
+    },
+    {
+      "url": "https://www.nvb.uscourts.gov/rules-forms/rules/administrative-orders/",
+      "reason": "Other listed orders are judge appointments, expired COVID face-covering requirements, local-rule adoption history, or case reassignment; reviewed and not current practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court website has no robots.txt (the URL returns the site's standard 404 page); fetch uses the default 2-second delay. Judge directory pages link to stable chambers profiles; individual judicial guidelines are substantive HTML pages linked from /judges/guidelines/. Beesley is absent from the current directory. Barnes serves in both Las Vegas and Reno. The guidelines index also has a Spraker stub that is not a Nevada judge. The rules index links the complete 2021 local-rules PDF; the general orders index labels General Order 2019-07 as the amended Pro Bono Program order."
+}
