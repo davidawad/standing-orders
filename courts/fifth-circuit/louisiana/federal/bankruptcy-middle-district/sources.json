@@ -1,0 +1,79 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "lamb",
+  "robots": {
+    "url": "https://www.lamb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lamb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/content/judge-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-a-crawford",
+      "url": "https://www.lamb.uscourts.gov/content/judge-michael-crawford",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamb.uscourts.gov/guidelines-consent-orders"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lamb.uscourts.gov/standing-general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/lamb/files/(general-orders/so_[^\" ]+\\.pdf|so_[^\" ]+\\.pdf|Standing%20Order[^\" ]+\\.pdf|Standing_Order[^\" ]+\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lamb.uscourts.gov/administrative-procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/lamb/files/[^\" ]+[Aa]dministrative[^\" ]+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/so_2023-3.pdf",
+      "reason": "fee schedule for Chapter 13 debtor counsel; the survey recipe excludes fee schedules"
+    },
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/so_2023-2.pdf",
+      "reason": "revokes superseded 2020 standing orders; it states no continuing practice requirements"
+    },
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/so_2022-4.pdf",
+      "reason": "revokes superseded standing orders; it states no continuing practice requirements"
+    },
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/so_2022-2.pdf",
+      "reason": "the link is inside an HTML comment and is not an active entry on the index"
+    },
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/so_2015-4.pdf",
+      "reason": "historical interim rule readoption no longer listed as current; local rules have since been adopted"
+    },
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/2022_Local_Rules.pdf",
+      "reason": "local rules are the baseline rules, outside the standing-orders collection"
+    },
+    {
+      "url": "https://www.lamb.uscourts.gov/sites/lamb/files/2022_Local_Rules_redline.pdf",
+      "reason": "redline of local rules, not a standing or general order"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site has no judge index: the homepage names Chief Bankruptcy Judge Michael A. Crawford, whose profile page is the court’s sole current Lamb judge page. Judge tabs contain contact details only. Crawford’s stay-relief consent-order guidelines are on a separate page; courtwide orders are linked on Standing & General Orders. robots.txt requests a 10-second crawl delay; set FETCH_DELAY=10. The site navigation also links hearing-date pages for Meredith S. Grabill and John W. Kolwe, but those identify judges of the Eastern and Western Districts, not Lamb sitting judges."
+}
