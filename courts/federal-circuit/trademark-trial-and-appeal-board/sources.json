@@ -1,0 +1,49 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ttab",
+  "robots": {
+    "url": "https://www.uspto.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.uspto.gov/about-us/organizational-offices/trademark-trial-and-appeal-board",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.uspto.gov/trademarks/trademark-trial-and-appeal-board/ttab-policy-and-guidance-resources",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.uspto.gov/sites/default/files/documents/StandardProtectiveOrder_02052020_rvd.pdf",
+          "https://www.uspto.gov/sites/default/files/documents/panelingmemo-09222023.pdf",
+          "https://www.uspto.gov/trademarks/ttab/teleconferencing-cases-ttab-og-date-20",
+          "https://www.uspto.gov/learning-and-resources/ip-policy/general-counsel-public-board-hearing-information"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://tbmp.uspto.gov/RDMS/TBMP/current",
+      "reason": "The TBMP is a nonbinding manual of procedure, not a standing order, and is maintained as a live e-version outside the downloadable order formats."
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks-application-process/appealing-trademark-decisions/ethics-guidance",
+      "reason": "Agency ethics guidance for employees, not practice requirements for parties."
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/trademark-trial-and-appeal-board/ttab-policy-and-guidance-resources",
+      "reason": "Rulemaking notices, FAQs, fee information, precedent designations and other resources were reviewed; only the four linked procedural orders/guidelines listed for fetching govern practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "USPTO maintains the TTAB roster centrally; no individual judge chambers pages or judge-issued practice orders are published. The chief and deputy participate in deciding matters and are included as sitting judges. The TTAB policy page links board-wide procedural guidance and its adopted Standard Protective Order; the TBMP e-version is a live manual, not a downloadable standing order."
+}
