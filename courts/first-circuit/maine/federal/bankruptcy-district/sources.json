@@ -1,0 +1,70 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "meb",
+  "robots": {
+    "url": "https://www.meb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.meb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "/content/judge-(peter-g-cary|michael-fagone)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8835-peter-g-cary",
+      "url": "https://www.meb.uscourts.gov/content/judge-peter-g-cary",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8836-michael-a-fagone",
+      "url": "https://www.meb.uscourts.gov/content/judge-michael-fagone",
+      "read": {
+        "kind": "links",
+        "match": "/sites/meb/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.meb.uscourts.gov/forms",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.meb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/meb/files/general-orders/.*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.meb.uscourts.gov/sites/meb/files/Relief_from_stay_Order_MAF.doc",
+      "reason": "Judge Fagone's relief-from-stay form duplicates the standard form attached to his relief-from-stay procedures PDF."
+    },
+    {
+      "url": "https://www.meb.uscourts.gov/sites/meb/files/Fee_application_Order_MAF.docx",
+      "reason": "Judge Fagone's fee-application form duplicates the standard form attached to his fee-application requirements PDF."
+    },
+    {
+      "url": "https://www.meb.uscourts.gov/sites/meb/files/522%28f%29_Lien_Avoidance_Order_MAF.doc",
+      "reason": "Judge Fagone's lien-avoidance form duplicates the standard form attached to his section 522(f) requirements PDF."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court's Drupal judge pages expose direct PDF links; Cary's page has hearing calendars but no orders. Fagone's three separate DOC/DOCX templates on the forms index duplicate forms attached to the corresponding procedure PDFs, so the procedure PDFs are the canonical copies. The general-orders index lists the 2026-10-28 General Order 26-02, which modifies some obligations in General Order 26-01, and the 2026-10-21 General Order 26-01."
+}
