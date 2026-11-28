@@ -1,0 +1,115 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "orb",
+  "robots": {
+    "url": "https://www.orb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.orb.uscourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8929-trish-m-brown",
+      "url": "https://www.orb.uscourts.gov/portland-office-listing",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8930-david-w-hercher",
+      "url": "https://www.orb.uscourts.gov/portland-office-listing",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8931-peter-c-mckittrick",
+      "url": "https://www.orb.uscourts.gov/portland-office-listing",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8932-thomas-m-renn",
+      "url": "https://www.orb.uscourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kathryn-f-evans",
+      "url": "https://www.orb.uscourts.gov/eugene-office-listing",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-teresa-h-pearson",
+      "url": "https://www.orb.uscourts.gov/portland-office-listing",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.orb.uscourts.gov/rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.orb.uscourts.gov/sites/orb/files/documents/general-orders/Gen.%20Order%2026-3_BNC%20Service%20Disruption.pdf",
+          "https://www.orb.uscourts.gov/sites/orb/files/documents/general-orders/Gen.%20Order%2026-4_BNC%20Service%20Disruption%20II_2.pdf",
+          "https://www.orb.uscourts.gov/sites/orb/files/documents/general-orders/GO%2025-5%20Adoption%20of%20Amendments%20of%20Local%20Bankruptcy%20Rules%20and%20Forms%20Effective%20December%201%2C%202025.pdf",
+          "https://www.orb.uscourts.gov/sites/orb/files/documents/local_rules/GO%2026-5%20Adoption%20of%20Amendments%20of%20Local%20Bankruptcy%20Rules%20and%20Forms%20Effective%2012.1.26.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.orb.uscourts.gov/sites/orb/files/documents/local_rules/Gen.%20Order%2026-2%20Official%20Court%20Closings.pdf",
+      "reason": "Court closure and holiday scheduling only; administrative, not a chamber practice order."
+    },
+    {
+      "url": "https://www.orb.uscourts.gov/file/gen-order-26-1-adoption-2026-edr-planpdf",
+      "reason": "Employment dispute resolution policy; administrative personnel matter, not case practice."
+    },
+    {
+      "url": "https://www.orb.uscourts.gov/sites/orb/files/documents/local_rules/LBR.120126%20clean.pdf",
+      "reason": "Codified local rules; not an individual or general standing order."
+    },
+    {
+      "url": "https://www.orb.uscourts.gov/sites/orb/files/documents/local_rules/LBR.120126%20redline.pdf",
+      "reason": "Redline companion to codified local rules; not an order."
+    },
+    {
+      "url": "https://www.orb.uscourts.gov/sites/orb/files/documents/local_rules/LBR.120126%20-%20Summary%20of%20Local%20Rule%20Changes.pdf",
+      "reason": "Summary companion to codified local rules; not an order."
+    },
+    {
+      "url": "https://www.orb.uscourts.gov/sites/orb/files/documents/local_rules/LBR.120125%20clean.pdf",
+      "reason": "Prior codified local rules; not an individual or general standing order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal /judges page lists sitting judges but has no individual chamber links. Portland and Eugene office listings provide judge case initials; they do not state courtroom numbers. Judge-specific procedures were checked on those pages and the Rules index, with none found. The /rules page lists court-wide general orders; direct order links are recorded manually. robots.txt specifies a 10-second crawl delay."
+}
