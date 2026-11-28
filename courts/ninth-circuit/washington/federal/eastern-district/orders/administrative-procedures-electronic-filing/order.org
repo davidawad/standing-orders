@@ -17,13 +17,214 @@
 :REVISED: 2025-10-08
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The procedures govern electronic filing and service, document preparation, sealed and highly sensitive filings, privacy, and docket corrections. Attorneys generally must use CM/ECF, and several filing and service requirements apply to all parties. The rules specify special methods for sealed documents, large exhibits, and proposed orders.
+
 * Rules
+
+** Attorneys must register and electronically file
+:PROPERTIES:
+:RULE_ID: attorney-ecf-registration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: III.B.1
+:END:
+#+begin_quote
+Attorneys admitted to the bar of this court (including those admitted pro hac vice) shall register as Filing Users of the System. Filing Users Registered with the System are required to electronically file documents into the System and accept electronic service of pleadings and other papers through the System.
+#+end_quote
+Attorneys admitted in the court must register, file electronically, and accept electronic service.
+
+** Electronic filing deadline is midnight Pacific Time
+:PROPERTIES:
+:RULE_ID: ecf-deadline
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.E
+:END:
+#+begin_quote
+Unless otherwise ordered by the court, filing deadlines shall be Midnight Pacific Time on the day the documents are required to be filed.
+#+end_quote
+Unless the court orders otherwise, electronically filed documents are due by midnight Pacific Time.
+
+** Serve paper copies on nonregistered parties
+:PROPERTIES:
+:RULE_ID: service-nonregistered-parties
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.F
+:END:
+#+begin_quote
+If the recipient is not a registered participant in the System, service must be made by the filer in paper form in accordance with the Federal Rules.
+#+end_quote
+Serve parties who are not registered in paper under the Federal Rules.
+
+** File service certificate identifying service method for nonregistered recipients
+:PROPERTIES:
+:RULE_ID: certificate-of-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.F
+:END:
+#+begin_quote
+A certificate of service on all parties who are not registered participants of the System but are entitled to service or notice is still required when a party files a document electronically. The certificate will be filed electronically on the document itself and must state the manner in which service was accomplished on each party.
+#+end_quote
+An electronic filing must include a certificate describing how each nonregistered recipient was served.
+
+** Include hearing information in motion caption
+:PROPERTIES:
+:RULE_ID: motion-hearing-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: V.G
+:END:
+#+begin_quote
+Pursuant to LCivR 7(i), any party filing a motion shall insert the date, time, and place (or phone number if by telephone) for the hearing in the motion’s caption.
+#+end_quote
+State the hearing date, time, and location or telephone number in the motion caption.
+
+** Sequentially paginate complete filing
+:PROPERTIES:
+:RULE_ID: document-pagination
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.G
+:END:
+#+begin_quote
+All documents, including any exhibits and attachments to the documents, shall be sequentially paginated in their entirety, with the page numbers appearing at the bottom of each page.
+#+end_quote
+Paginate documents, exhibits, and attachments continuously, with page numbers at the bottom.
+
+** Segment exhibits larger than 50 MB
+:PROPERTIES:
+:RULE_ID: large-exhibits-size
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.H
+:END:
+#+begin_quote
+An exhibit larger than fifty megabytes in size must be filed in separate segments, with each segment less than fifty megabytes in size.
+#+end_quote
+Split exhibits over 50 MB into segments under 50 MB each.
+
+** Provide courtesy copy for filings over 100 pages
+:PROPERTIES:
+:RULE_ID: courtesy-copy-length
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.H
+:END:
+#+begin_quote
+For documents, including exhibits, over 100 pages in length, a courtesy paper copy for the judge must be filed with the Clerk. The courtesy copy shall be clearly marked, “Judge’s Courtesy Copy of Electronic Filing,” and must be three-hole punched and tabbed (if applicable).
+#+end_quote
+For filings over 100 pages, file a marked, three-hole-punched and tabbed paper courtesy copy with the Clerk.
+
+** File sealed documents in paper
+:PROPERTIES:
+:RULE_ID: sealed-documents-paper
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI.B
+:END:
+#+begin_quote
+Pursuant to General Order No. 2025-13, sealed documents must be filed in
+        paper. There is no electronic access to sealed documents other than by court
+        staff. Service must be in paper.
+#+end_quote
+File sealed documents and serve them in paper; court staff alone have electronic access.
+
+** Redact protected personal information in filings
+:PROPERTIES:
+:RULE_ID: privacy-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI.D
+:END:
+#+begin_quote
+The responsibility to redact filings rests with the
+         filer.
+#+end_quote
+Limit listed personal identifiers to the specified truncated forms in court filings.
+
+** Seek leave before filing highly sensitive document
+:PROPERTIES:
+:RULE_ID: hsd-leave-request
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI.C.2.a
+:END:
+#+begin_quote
+Any party seeking to file an HSD must, before such filing, seek leave of the Court for such filing.
+#+end_quote
+Obtain leave before submitting a highly sensitive document.
+
+** Call clerk to advise of emergency filing
+:PROPERTIES:
+:RULE_ID: emergency-filing-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.R
+:END:
+#+begin_quote
+Mandatory electronic filing also applies to emergency pleadings. The filer shall call the Clerk’s Office to advise the court of the emergency nature of the filing.
+#+end_quote
+Emergency pleadings remain subject to electronic filing, and the filer must call the Clerk’s Office to alert it.
+
+** Email proposed order as Word attachment and include case number and title
+:PROPERTIES:
+:RULE_ID: proposed-orders-email
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: V.O
+:END:
+#+begin_quote
+A proposed order shall also be attached as a Word file to an Internet e-mail
+#+end_quote
+Email the Word version of each proposed order to the assigned judge with the case number and order title in the subject.
+
+** Call help desk before refiling docket error
+:PROPERTIES:
+:RULE_ID: docket-error-refiling
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.P
+:END:
+#+begin_quote
+The filer should contact the CM/ECF Help Desk (1-866-236-5100 or ecfinfo@waed.uscourts.gov) for direction prior to re-filing a document.
+#+end_quote
+Contact the help desk for directions before refiling a document filed in error.
 
 * Verification
