@@ -1,0 +1,143 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "okwd",
+  "robots": {
+    "url": "https://www.okwd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.okwd.uscourts.gov/chamber-listings",
+      "read": {
+        "kind": "links",
+        "match": "^/(chief-judge|judge|magistrate-judge)-[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okwd.uscourts.gov/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okwd.uscourts.gov/sites/okwd/files/LocalRules2026.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/2025ECFPoliciesManual.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.okwd.uscourts.gov/chambers-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okwd.uscourts.gov/sites/okwd/files/GENERAL%20RULES%20FOR%20TRIAL%20OF%20CASES%20BEFORE%20JUDGE.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Guidelines%20for%20requesting%20extensions%20of%20scheduling%20order%20deadlines_PALK.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/AI_Guidelines_JudgePalk.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Guidelines%20for%20Confidentiality%20Orders.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Court%20Call%20Procedures%20CJDeGiusti.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/FAST-TRACK-PROCEDURE_Judge-DeGiusti-.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/GENERAL_RULES_FOR_TRIAL_OF_CASES_BEFORE_JUDGE_TIMOTHY_D.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Chamber%20Procedures%20of%20civil%20cases%20JDishman.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Civil%20Case_Guidelines_for_confidentiality_orders_J.Dishman2020.02.12.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Telephonic_Appearances_through_ATT-amended_procedures_J_Dishman.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Goodwin_Chambers_Rules.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/general.rules_.ofcourt.revisedjune13.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Guidelinesfor_Confidentiality_Orders_JHEATON.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Jones_General_Chambers_Rules.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Jones_General_Trial_Rules.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Chambers-Rules_Russell.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/General_Rules_for_judge_mitchell.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Protective%20Orders.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Settlement_Conferences_for_judge_mitchell.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Mitchell_Scheduling_Order.docx",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/Waiver_of_Appearance_at_Arraignment_JMitchell.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.okwd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-25-7.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-%2024-9.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-24-7.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-25-6.pdf",
+          "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-25-4.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8654-patrick-robert-wyrick",
+      "url": "https://www.okwd.uscourts.gov/judge-patrick-r-wyrick",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9485-shon-t-erwin",
+      "url": "https://www.okwd.uscourts.gov/magistrate-judge-shon-t-erwin-okc-office",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amanda-maxfield-green",
+      "url": "https://www.okwd.uscourts.gov/magistrate-judge-amanda-maxfield",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-chris-m-stephens",
+      "url": "https://www.okwd.uscourts.gov/magistrate-judge-chris-m-stephens",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-25-5.pdf",
+      "reason": "The current General Orders index says vacated by General Order 25-7."
+    },
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-24-8.pdf",
+      "reason": "The current General Orders index says superseded by General Order 25-6."
+    },
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/general-order-26-1.pdf",
+      "reason": "Linked as General Order 26-1, but the official URL returns 404; magistrate authority text could not be obtained."
+    },
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/Eastern%20District%20Plea_Petition.fillable.May_2018a-1.pdf",
+      "reason": "Eastern District of Oklahoma plea petition form, not a Western District standing order."
+    },
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/CiviljuryInstruc_JHeaton.pdf",
+      "reason": "Jury instructions, not a standing order or chambers procedure."
+    },
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/CriminaljuryInstruc_JHeaton.pdf",
+      "reason": "Jury instructions, not a standing order or chambers procedure."
+    },
+    {
+      "url": "https://www.okwd.uscourts.gov/sites/okwd/files/ALM_Chamber_Rules.pdf",
+      "reason": "Legacy chamber rules not attributable to a current judge on the court's 2026 judge list."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Robots requests a 10-second delay; use FETCH_DELAY=10. The 2026 Local Rules PDF supplies current district, senior, and magistrate judge names; chamber-listings provides individual pages. Chamber-rules is a consolidated link index. Its 26-1 link currently returns 404, and the index explicitly says G.O. 25-5 was vacated by 25-7 and G.O. 24-8 superseded by 25-6."
+}
