@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "afcca",
+  "robots": {
+    "url": "https://afcca.law.af.mil/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://afcca.law.af.mil/resources_1_5.html",
+      "read": {
+        "kind": "links",
+        "match": "^afcca_data/cp/appellate_judges_.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://afcca.law.af.mil/resources_1_4.html",
+      "read": {
+        "kind": "links",
+        "match": "^afcca_data/cp/(afcca_rules_of_practice_and_procedure.*|9_-_jajm_art_140a_redaction_guide.*)\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://afcca.law.af.mil/afcca_data/cp/court_staff_20_nov_26_3095523.pdf",
+      "reason": "Court staff directory; not an order or judge practice guidance."
+    },
+    {
+      "url": "https://afcca.law.af.mil/afcca_data/cp/panel_constitution_ltr_20_nov_26_3095446.pdf",
+      "reason": "Panel constitution letter; administrative assignment information, not practice guidance."
+    },
+    {
+      "url": "https://afcca.law.af.mil/afcca_data/cp/past_judges_-_alphabetical_27_jul_26_2938475.pdf",
+      "reason": "Historical list of past judges, not the sitting roster."
+    },
+    {
+      "url": "https://afcca.law.af.mil/afcca_data/cp/afcca_citation_guide_2017_ed..pdf",
+      "reason": "Citation formatting guide, not a practice order or case-management requirement."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The personnel page links a dated PDF roster rather than listing judges as HTML; it lists reserve appellate military judges as assigned to the court. The resources page has separate personnel and court-rules indexes. There are no individual judge procedure pages; the court-wide rules PDF and Article 140a redaction guide are the practice documents. robots.txt returns 404, so no crawl delay is published."
+}
