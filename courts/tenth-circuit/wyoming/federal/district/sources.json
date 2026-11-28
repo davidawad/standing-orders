@@ -1,0 +1,628 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wyd",
+  "robots": {
+    "url": "https://www.wyd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wyd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wyd.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wyd.uscourts.gov/cmecf-nextgen",
+      "read": {
+        "kind": "links",
+        "match": "cmprocmanual_0\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2986-scott-wesley-skavdahl",
+      "url": "https://www.wyd.uscourts.gov/judges-info/judge-example",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1117-nancy-dell-freudenthal",
+      "url": "https://www.wyd.uscourts.gov/content/judge-nancy-d-freudenthal",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1630-alan-bond-johnson",
+      "url": "https://www.wyd.uscourts.gov/content/judge-alan-b-johnson",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9658-kelly-h-rankin",
+      "url": "https://www.wyd.uscourts.gov/content/chief-judge-kelly-h-rankin",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stephanie-a-hambrick",
+      "url": "https://www.wyd.uscourts.gov/content/magistrate-judge-stephanie-hambrick",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-scott-p-klosterman",
+      "url": "https://www.wyd.uscourts.gov/content/chief-magistrate-judge-scott-p-klosterman",
+      "read": {
+        "kind": "links",
+        "match": "\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9657-teresa-m-mckee",
+      "url": "https://www.wyd.uscourts.gov/content/magistrate-judge-teresa-m-mckee",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9659-r-michael-shickich",
+      "url": "https://www.wyd.uscourts.gov/content/magistrate-judge-r-michael-shickich",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202025-04.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202025-03.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%20Regarding%20Attorney%20Admission%20Fees%20Administration.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202023-05.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202023-04.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202023-03_0.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202023-03.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202022-07.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202022-05A.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202022-02-B.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202022-04-A.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202022-06.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%2022-04%20Assignment%20of%20New%20Cases%20to%20Senior%20Judge%20NDF.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202022-03.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%20Amend%202005-04.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%2022-01%20Extending%20and%20Reauthorizing%20Video%20Telephone%20Hearings%20February%202022%20signed.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Order%20adopting%20Local%20Civil%20Rules%202022%20-%20WY.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%2021-06%20Extending%20and%20Reauthorizing%20Video%20Telephone%20Hearings%20December%202021%20copy%20signed.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202021-05.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202021-04-A.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202021-04.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202021-03%20A.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202021-02.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202021-01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-15.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-14.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-13.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-05-A.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-10.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-09.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%2020-08%20%20Extending%20%26%20Reauthorizing%20Video%20or%20Telephone%20For%20CR%20Proceedings.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-07.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-06.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-05.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-04.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202020-03%20.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/general-ordes/General%20Order%2020-02.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/EntryOrderCovid%20WY.pdf",
+      "reason": "Temporary, expired, or pandemic-related order no longer governing current procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/2019_05_CRD.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2019-02.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2019-01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2019-02.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2018-03.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2018-02.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2018-01.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/local_rules/2017_order_cv_localrules.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Administrative%20General%20Order%202017-05.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/ORDER%20AMENDING%20COLLATERAL%20FINE%20SCHEDULE%202017.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202017-01.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General%20Order%202017-02.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2016-4.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Order_Removing_Condition_Requiring_One_Time_CoPay_Nov_2016.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Order_establishing_mandatory_standard_conditions_Nov_2016.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2015-5.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2015-4.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_re_Application_of_Amendment_782_USSG.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_re_Direct_Assignment_of_Civil_Cases_to_MJs.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/gen_ord_passports_06_30_14.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Amended_order_adopting_local_rules.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Order%20establishing%20Collateral%20Schedule%20WRIR.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/gen_ord_2013-03.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/gen_ord_2013-01.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/gen_ord_brimmer_10_19_12.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/PSR_general_order.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_Allowing_Personal_Data_Devices_For_Empaneled_Jurors.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/rankin_disc_ord.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_Re_CJA_panel_attorneys.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_re_District_Detention_Committee.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2011_05.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2011_03.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_2011-02.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2011_01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2010_03.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2010_02.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2010_01.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/General_Order_Dec_1_Amendments.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2009_05.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2009_04.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2009_03.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2009_02.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2009_01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2009_06.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2008_06.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2008_05.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2008_04.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2008_03.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2008_02.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2008_01.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2007_01.pdf",
+      "reason": "Historical assignment or designation order superseded by current assignment orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2006_01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2005_06.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2005_05.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2005_04.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2005_03.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2005_02.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2005_01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2004_01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2003_02.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2003_01.pdf",
+      "reason": "Adoption notice; the currently published local rules are maintained separately."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2002_02.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2002_01.pdf",
+      "reason": "Administrative or historical order outside the current practice procedures collected for this survey."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2000_02.pdf",
+      "reason": "Substantive sentencing or collateral-fine order, not filing or courtroom procedure."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Gen_Ord_2000_01.pdf",
+      "reason": "Administrative fee or transcript-rate order, not a standing practice requirement."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-civ.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-crim.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/3_SSAComplaintv1_Final%20642015.docx",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/Creating_the_Best_Transcript_Possiblejbd.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/prop_matrix.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/ndfsvoir-civil_0.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/ndfsvoir-crim_0.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/ndfinstruct-civil.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/ndfinstruct-criminal.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/ABJstockinstructions.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/khrinstruct-civ.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-crim.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/def_initial_appear_WY94m_cellfriendly.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-civ.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-crim.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-civ.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/swsinstruct-crim.docx",
+      "reason": "Court stock jury instructions or voir dire materials, not judge practice orders."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    },
+    {
+      "url": "https://www.wyd.uscourts.gov/sites/wyd/files/JuryPlan.pdf",
+      "reason": "General form, educational attachment, complaint template, or informational material, not a judge-specific practice order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court uses Drupal pages with static PDF and DOCX links. The judges navigation identifies four district judges and four current magistrate judges; Mark L. Carman and Richard D. Gist are absent. The court orders index is a historical list, so ignored entries mark administrative, expired, and unrelated items. Some unchanged generic forms are linked from more than one judge page; links are recorded on each applicable page. A 10-second crawl delay is specified in robots.txt."
+}
