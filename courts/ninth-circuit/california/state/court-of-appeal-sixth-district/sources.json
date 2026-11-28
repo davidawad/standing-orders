@@ -1,0 +1,139 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calctapp6d",
+  "robots": {
+    "url": "https://appellate.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/justices",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/6dca/bio/[^/]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "13188-mary-j-greenwood",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/mary-j-greenwood",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6426-adrienne-m-grover",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/adrienne-m-grover",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "13837-allison-marston-danner",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/allison-m-danner",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cynthia-lie",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/cynthia-c-lie",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-charles-wilson",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/charles-e-wilson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-bromberg",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/daniel-h-bromberg",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-charles-adams",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/bio/charles-f-adams",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/local-rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/local-rules-orders"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/practices-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/practices-procedures",
+          "https://appellate.courts.ca.gov/system/files/2026-04/sample_order_ext_request.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/electronic-filing",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/electronic-filing",
+          "https://appellate.courts.ca.gov/node/2523",
+          "https://appellate.courts.ca.gov/node/4840"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/forms",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/sites/default/files/appellate/default/2024-06/6DCA-AugOrderCR%20Rev12122023%20-%20Criminal.pdf",
+          "https://appellate.courts.ca.gov/sites/default/files/appellate/default/2024-06/6DCA-AugOrderCV%20Rev12122023%20-%20Civil.pdf",
+          "https://appellate.courts.ca.gov/sites/default/files/appellate/default/2023-09/6dca-mediation-statement-form.pdf",
+          "https://appellate.courts.ca.gov/system/files/2025-10/Record%20Request%20Form%20for%20Public%2010-15-2025.pdf",
+          "https://appellate.courts.ca.gov/system/files/2026-04/Form%206DCA-002%20-%20Electronic%20Authorization%20Form%20Pro%20Pers.pdf",
+          "https://appellate.courts.ca.gov/system/files/forms-filing/6dca-ntcstlmt.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The district uses Drupal pages. The Justices page links to individual bio pages; no justice page publishes chambers rules or standing orders. Local rules and the Practices & Procedures content are embedded in HTML pages, while Local Rule 2 is also available as its own node. The pages are server-rendered, including accordion content. Forms and the sample extension order are direct PDF links.",
+  "ignored": [
+    {
+      "url": "https://selfhelp.courts.ca.gov/find-forms?query=appeals",
+      "reason": "Statewide Judicial Council form index, not Sixth District orders or local forms."
+    }
+  ]
+}
