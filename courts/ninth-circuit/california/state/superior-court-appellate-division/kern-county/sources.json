@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-kern",
+  "robots": {
+    "url": "https://www.kern.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kern.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.kern.courts.ca.gov/divisions/appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kern.courts.ca.gov/forms-filing/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The appellate division page describes appeal filing and contact information but does not identify the annually assigned appellate panel or link to panel-specific practice orders. The courtwide judicial officers and standing-orders pages were checked; general trial-court orders are not represented as appellate-division standing orders."
+}
