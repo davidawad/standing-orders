@@ -1,0 +1,126 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wvnb",
+  "robots": {
+    "url": "https://www.wvnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wvnb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/judges-info/judge-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9007-david-l-bissett",
+      "url": "https://www.wvnb.uscourts.gov/judges-info/judge-bissett",
+      "read": {
+        "kind": "links",
+        "match": "/sites/wvnb/files/best%20practices2024\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9007-david-l-bissett",
+      "url": "https://www.wvnb.uscourts.gov/node/678",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wvnb.uscourts.gov/node/678"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9007-david-l-bissett",
+      "url": "https://www.wvnb.uscourts.gov/exhibit-instructions",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wvnb.uscourts.gov/exhibit-instructions"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wvnb.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wvnb/files/local_rules/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wvnb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wvnb/files/general-ordes/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wvnb.uscourts.gov/clerks-instructions-practice-and-procedure",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wvnb/files/.+\\.(pdf|doc)$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "judge-bissett": "9007-david-l-bissett"
+  },
+  "ignored": [
+    {
+      "url": "https://wvnb-admin.jdc.ao.dcn/guidelines-chapter-13-virtual-hearings-0",
+      "reason": "AO hostname is not resolvable from this pod; the same guideline is collected from the court-hosted /node/678 page."
+    },
+    {
+      "url": "https://wvnb-admin.jdc.ao.dcn/exhibit-instructions",
+      "reason": "AO hostname is not resolvable from this pod; the same instructions are collected from the court-hosted /exhibit-instructions page."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/general-ordes/General%20Order%2022-2.pdf",
+      "reason": "Personnel appointment of an acting clerk; administrative."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/general-ordes/Administrative%20Order%2024-7.pdf",
+      "reason": "Administrative order; outside standing practice materials."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/general-ordes/Admin%20Order%202025%20New%20Years%20Holiday%20Schedule.pdf",
+      "reason": "Holiday closure schedule; administrative."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/general-ordes/Delegation%20of%20Authority.pdf",
+      "reason": "Delegation of authority to promulgate local rules; organizational rather than a litigant practice order."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/general-ordes/3%2020%20mc%2021%20Amended%20Order%20In%20Re%20Restrictions%20on%20Visitors%20to%20Courthouses.pdf",
+      "reason": "Temporary courthouse visitor restrictions; courthouse operations, not ongoing case practice."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/general-ordes/General%20Order%2023-02.pdf",
+      "reason": "Clerk appointment; administrative personnel action."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/local_rules/Local%20Rules.pdf",
+      "reason": "Earlier local-rules edition ended September 30, 2019; the court links the current edition separately."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/Order%20Setting%20Disclosure%20Statement%20Hearing.doc",
+      "reason": "Proposed order template rather than a practice rule; legacy .doc format is outside the fetch command supported formats."
+    },
+    {
+      "url": "https://www.wvnb.uscourts.gov/sites/wvnb/files/Order%20Approving%20Disclosure%20Statement%20and%20Setting%20Confirmation%20Hearing.doc",
+      "reason": "Proposed order template rather than a practice rule; legacy .doc format is outside the fetch command supported formats."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site; robots.txt specifies a 10-second crawl delay. The judges index lists only Judge Bissett. Judge detail links to two AO-hosted pages whose contents are available on court-hosted aliases (/node/678 and /exhibit-instructions). The General Orders index directory is misspelled general-ordes; use its exact links. Several listed archival or administrative entries are excluded with reasons. The Clerk Instructions page has two legacy .doc proposed-order templates, which are not practice rules and cannot be fetched in the supported artifact formats."
+}
