@@ -1,0 +1,363 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mowd",
+  "robots": {
+    "url": "https://www.mow.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mow.uscourts.gov/district/judges",
+      "read": {
+        "kind": "links",
+        "match": "/judges/[a-z]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.mow.uscourts.gov/district/sched_orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/BCW_criminal_rules_trial_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/BP-oral-arg-new-lawyers.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/BP_Procedures_PSO_and_Pretrial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/BP_civil_schedule_and_trial_order.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Bough-oral-arg-new-lawyers.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Class%20Action%20Proposed%20Scheduling%20Order%20MBB_1.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/Consent-Entry-Felony-Plea-US-Magistrate-Judge-WJE.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Courtroom-Trial-Procedures-Decorum-Policy-LMC.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK-Initial-Standing-Order-for-Civil-Cases.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Bench_Trial_Rules.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Bench_Trial_Rules_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_CivilSchedTrialOrd_JuryTrial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Civil_Rules_Jury%20Trial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Civil_Scheduling_and_Trial_Orders__for_Non_Jury_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Criminal_Rules_for_Jury_Trial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DPR-Proposed-Civil-Scheduling-Order.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/DPR_Criminal_Scheduling_Orders.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/General%20Civil%20Scheduling%20Order%20MBB.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/JAM-Waiver_of_Appearance_at_Arraignment_on_Superseding_Indictment.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/LMC-2024ConferenceDates.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/LMC_Order_MAP_Mediations_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/MDH_Rules_of_Bench_Trial_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/MDH_Rules_of_Jury_Trail_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/MDH_Scheduling_Order_0923x.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Procedures%20as%20to%20Proposed%20Scheduling%20Orders%20MBB.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Courtroom%20Procedures%20and%20Decorum%20Policy.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Discovery%20Dispute%20Protocol.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Model_Criminal_Jury_Instructions.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Oral%20Argument%20Permitted%20for%20New%20Attorneys.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Proposed_Civil_Scheduling_Order.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Standard_Rule_16_Order.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Rule-16-CM-Report-LMC.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/Rules%20of%20Jury%20Trials%20MBB.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Bench_Rules_of_Trial_civil_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Jury_Rules_of_Trial_Civil.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Procedures_Proposed_Scheduling_Orders.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Trial_Scheduling_Order_Advisory_Jury_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Trial_Scheduling_Order_Bench_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Trial_and_Scheduling_Order_Jury_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_agreed_protective_order_guidelines_form_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20and%20Bench%20Trial%20Order%20%28June2026%29.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20and%20Bench%20Trial%20Order%20%28June2026%29_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20and%20Jury%20Trial%20Order%20%28June2026%29.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20for%20Class%20Cert%20and%20Jury%20Trial%20Orde.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/StandingOrderMediationsSettlementConferences-WBG.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WBG_Waiver_of_Appearance_at_Arraignment_on_Superseding_Indictment.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE-Criminal-Pretrial-Conf-Sch-2026-2027.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE-Criminal-Sch-Trial-Order.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Change_Plea_Hearing_Colloquy_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Civil_Scheduling_and_Jury_Trial_Order_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Courtroom_Procedures_Policy_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Standing_Order_Change_Plea.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/rk_model_civil_preliminary_instructions.docx"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mow.uscourts.gov/district/rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/go.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/MAP_GO.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DC_Civil%20ESI%20Principles.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DC_Criminal%20ESI%20Principles%20and%20Checklist.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "337-stephen-rogers-bough",
+      "url": "https://www.mow.uscourts.gov/judges/bough",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/Bough-oral-arg-new-lawyers.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Bench_Rules_of_Trial_civil_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Jury_Rules_of_Trial_Civil.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Procedures_Proposed_Scheduling_Orders.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Trial_Scheduling_Order_Advisory_Jury_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Trial_Scheduling_Order_Bench_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_Trial_and_Scheduling_Order_Jury_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/SRB_agreed_protective_order_guidelines_form_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9335-lajuana-counts",
+      "url": "https://www.mow.uscourts.gov/judges/counts",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/Courtroom-Trial-Procedures-Decorum-Policy-LMC.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/LMC-2024ConferenceDates.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/LMC_Order_MAP_Mediations_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Rule-16-CM-Report-LMC.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9336-james-c-england",
+      "url": "https://www.mow.uscourts.gov/judges/england",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9337-willie-j-epps-jr",
+      "url": "https://www.mow.uscourts.gov/judges/epps",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/Consent-Entry-Felony-Plea-US-Magistrate-Judge-WJE.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE-Criminal-Pretrial-Conf-Sch-2026-2027.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE-Criminal-Sch-Trial-Order.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Change_Plea_Hearing_Colloquy_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Civil_Scheduling_and_Jury_Trial_Order_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Courtroom_Procedures_Policy_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WJE_Standing_Order_Change_Plea.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1042-gary-a-fenner",
+      "url": "https://www.mow.uscourts.gov/judges/fenner",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15337-william-brian-gaddy",
+      "url": "https://www.mow.uscourts.gov/judges/gaddy",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/StandingOrderMediationsSettlementConferences-WBG.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/WBG_Waiver_of_Appearance_at_Arraignment_on_Superseding_Indictment.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1141-fernando-j-gaitan-jr",
+      "url": "https://www.mow.uscourts.gov/judges/gaitan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1371-m-douglas-harpool",
+      "url": "https://www.mow.uscourts.gov/judges/harpool",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/MDH_Rules_of_Bench_Trial_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/MDH_Rules_of_Jury_Trail_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/MDH_Scheduling_Order_0923x.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9338-sarah-w-hays",
+      "url": "https://www.mow.uscourts.gov/judges/hays",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1716-david-gregory-kays",
+      "url": "https://www.mow.uscourts.gov/judges/kays",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK-Initial-Standing-Order-for-Civil-Cases.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Bench_Trial_Rules.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Bench_Trial_Rules_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_CivilSchedTrialOrd_JuryTrial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Civil_Rules_Jury%20Trial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Civil_Scheduling_and_Trial_Orders__for_Non_Jury_Trials.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/DGK_Criminal_Rules_for_Jury_Trial.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8592-roseann-ambrosia-ketchmark",
+      "url": "https://www.mow.uscourts.gov/judges/ketchmark",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Courtroom%20Procedures%20and%20Decorum%20Policy.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Discovery%20Dispute%20Protocol.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Model_Criminal_Jury_Instructions.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Oral%20Argument%20Permitted%20for%20New%20Attorneys.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Proposed_Civil_Scheduling_Order.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/RK-Standard_Rule_16_Order.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/rk_model_civil_preliminary_instructions.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1866-nanette-kay-laughrey",
+      "url": "https://www.mow.uscourts.gov/judges/laughrey",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2558-mary-elizabeth-phillips",
+      "url": "https://www.mow.uscourts.gov/judges/phillips",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/BP-oral-arg-new-lawyers.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/BP_Procedures_PSO_and_Pretrial.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/BP_civil_schedule_and_trial_order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9340-david-p-rush",
+      "url": "https://www.mow.uscourts.gov/judges/rush",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/DPR-Proposed-Civil-Scheduling-Order.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/DPR_Criminal_Scheduling_Orders.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2822-howard-frederic-sachs",
+      "url": "https://www.mow.uscourts.gov/judges/sachs",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3018-ortrie-d-smith",
+      "url": "https://www.mow.uscourts.gov/judges/smith",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3508-brian-curtis-wimes",
+      "url": "https://www.mow.uscourts.gov/judges/wimes",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/BCW_criminal_rules_trial_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20and%20Bench%20Trial%20Order%20%28June2026%29.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20and%20Bench%20Trial%20Order%20%28June2026%29_0.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20and%20Jury%20Trial%20Order%20%28June2026%29.pdf",
+          "https://www.mow.uscourts.gov/sites/mow/files/Scheduling%20for%20Class%20Cert%20and%20Jury%20Trial%20Orde.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-megan-blair-benton",
+      "url": "https://www.mow.uscourts.gov/judges/benton",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/Class%20Action%20Proposed%20Scheduling%20Order%20MBB_1.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/General%20Civil%20Scheduling%20Order%20MBB.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/Procedures%20as%20to%20Proposed%20Scheduling%20Orders%20MBB.docx",
+          "https://www.mow.uscourts.gov/sites/mow/files/Rules%20of%20Jury%20Trials%20MBB.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jill-a-morris",
+      "url": "https://www.mow.uscourts.gov/judges/morris",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mow.uscourts.gov/sites/mow/files/JAM-Waiver_of_Appearance_at_Arraignment_on_Superseding_Indictment.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/Judge%20Bough%20Clerkship%20Application%20Information.pdf",
+      "reason": "clerkship hiring information, not a practice requirement"
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/SRB-NoticeRegardingPoliticalDonations.pdf",
+      "reason": "notice about political donations, not case practice"
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/JIB-Announcement.pdf",
+      "reason": "jury instruction builder announcement, not a practice requirement"
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/JIB-Quick-Guide.pdf",
+      "reason": "jury instruction builder software guide, not a practice requirement"
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/RK-Model_Criminal_Jury_Instructions.docx",
+      "reason": "duplicate Word version of the linked PDF"
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/WJE_Civil_Scheduling_and_Jury_Trial_Order.docx",
+      "reason": "duplicate Word version of the linked PDF"
+    },
+    {
+      "url": "https://www.mow.uscourts.gov/sites/mow/files/LMC-2024ConferenceDates.pdf",
+      "reason": "2024 conference schedule is expired and superseded by current calendar"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages. /district/judges lists district, magistrate, inactive senior, and bankruptcy judges together; only district and magistrate entries belong in this roster. The scheduling and trial orders index groups direct chamber document links by judge. Judge pages show courtroom codes; the room number is a separate field. Crawling must wait 10 seconds per robots.txt."
+}
