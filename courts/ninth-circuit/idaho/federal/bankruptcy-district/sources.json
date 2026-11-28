@@ -95,7 +95,31 @@
           "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Electronic_Case_Filing_3728.pdf?Content_ID=3728",
           "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Fax_Filing_3729.pdf?Content_ID=3729",
           "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Pro_Se_Email_Filing_3702.pdf?Content_ID=3702",
-          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/General_Order_Referring_Bankruptcy_Cases_3227.pdf?Content_ID=3227"
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/General_Order_Referring_Bankruptcy_Cases_3227.pdf?Content_ID=3227",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Updated_Court_Operations_During_the_COVID-19_Pande_4010.pdf?Content_ID=4010",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Limited_Release_of_Info_in_Database_1566.pdf?Content_ID=1566"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-noah-g-hillen",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Forms.cfm?lni=172",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Sample_Pretrial_Order__Order_Re_Exs__Witnesses_34.pdf?Content_ID=34"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brent-r-wilson",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Forms.cfm?lni=415",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Sample_Pretrial_Order__Order_Re_Exs__Witnesses_34.pdf?Content_ID=34"
         ]
       }
     }
@@ -115,5 +139,9 @@
     }
   ],
   "needs_browser": false,
-  "quirks": "The court serves HTML and Content_Fetcher documents without crawl directives: /robots.txt redirects to a 404 page (checked 2026-11-28). Judge navigation retains a legacy Hursh archive link, but the active judges page body lists only Hillen and Wilson. Judge requirements are separate server-rendered HTML pages, recorded as manual self-URLs. Court-wide index contains current and historical documents; only current documents governing filings, sealing, mediation, bankruptcy case assignment or the local bankruptcy rules are in the fetch list; older/superseded and administrative items are skipped."
+  "quirks": "The court serves HTML and Content_Fetcher documents without crawl directives: /robots.txt redirects to a 404 page (checked 2026-11-28). Judge navigation retains a legacy Hursh archive link, but the active judges page body lists only Hillen and Wilson. Judge requirements are separate server-rendered HTML pages, recorded as manual self-URLs. Court-wide index contains current and historical documents; only current documents governing filings, sealing, mediation, bankruptcy case assignment or the local bankruptcy rules are in the fetch list; older/superseded and administrative items are skipped.",
+  "chambers_slugs": {
+    "hillen": "new-noah-g-hillen",
+    "wilson": "new-brent-r-wilson"
+  }
 }
