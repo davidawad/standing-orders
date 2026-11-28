@@ -23,112 +23,60 @@
 :END:
 
 * Summary
-Judge Stong conducts hearings in person or by video as the Court determines. Hearing participants must register through eCourt Appearances, provide contact details, register at least two business days in advance, and connect early while muted.
+Judge Stong may conduct hearings in person or by video, as the Court determines. Hearing participants must register through eCourt Appearances at least two business days before the hearing, and video access instructions are sent by email. Participants should connect early and keep audio and video muted until their case is called.
 
 * Rules
-** Hearings are in person or by video as directed
+** Hearing format determined by the Court
 :PROPERTIES:
 :RULE_ID: hearing-format
 :TOPIC: remote-appearance
 :MODALITY: default
 :SUBJECT: parties
-:APPLIES_TO: *
+:APPLIES_TO: hearing
 :CASE_TYPES: bankruptcy
 :LOCATOR: For Hearings Before Judge Stong
 :END:
 #+begin_quote
 All hearings before Judge Stong will be conducted in person or video, as the Court deems appropriate.
 #+end_quote
-The court determines whether hearings are in person or by video.
-** Register through eCourt Appearances
+The Court determines whether a hearing is held in person or by video.
+
+** Register for hearings through eCourt Appearances
 :PROPERTIES:
-:RULE_ID: hearing-registration
-:TOPIC: hearing-scheduling
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CASE_TYPES: bankruptcy
-:LOCATOR: For Hearings Before Judge Stong
-:END:
-#+begin_quote
-Whether the hearing is in person or by video, please use eCourt Appearances to register to appear at a hearing.
-#+end_quote
-Register for every hearing, whether in person or by video.
-** Provide identifying and party information when registering
-:PROPERTIES:
-:RULE_ID: hearing-registration-information
-:TOPIC: hearing-scheduling
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CASE_TYPES: bankruptcy
-:LOCATOR: For Hearings Before Judge Stong
-:END:
-#+begin_quote
-To register, please provide your name, address, e-mail address, telephone number, and the party that you represent, if applicable.
-#+end_quote
-Provide contact information and identify the party represented.
-** Register at least two business days before hearing
-:PROPERTIES:
-:RULE_ID: hearing-registration-two-business-days
-:TOPIC: hearing-scheduling
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CASE_TYPES: bankruptcy
- :VALUE: 2
-:UNIT: days
-:LOCATOR: For Hearings Before Judge Stong
-:END:
-#+begin_quote
-Please be sure to register at least two business days before your hearing.
-#+end_quote
-Complete registration at least two business days before the hearing.
-** Connect ten minutes before hearing
-:PROPERTIES:
-:RULE_ID: hearing-connection-ten-minutes-early
+:RULE_ID: register-hearing-appearance
 :TOPIC: remote-appearance
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: *
+:APPLIES_TO: hearing
 :CASE_TYPES: bankruptcy
- :VALUE: 10
+:VALUE: 2
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: For Hearings Before Judge Stong
+:END:
+#+begin_quote
+Whether the hearing is in person or by video, please use eCourt Appearances to register to appear at a hearing. To register, please provide your name, address, e-mail address, telephone number, and the party that you represent, if applicable. Please be sure to register at least two business days before your hearing.
+#+end_quote
+Register through eCourt Appearances at least two business days before the hearing and provide the requested identifying and representation information.
+
+** Connect before the scheduled hearing and remain muted
+:PROPERTIES:
+:RULE_ID: connect-before-hearing
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:VALUE: 10
 :UNIT: minutes
+:ANCHOR: hearing
+:RELATION: before
 :LOCATOR: For Hearings Before Judge Stong
 :END:
 #+begin_quote
-On your hearing date, please connect at least ten minutes before your scheduled hearing time
+On your hearing date, please connect at least ten minutes before your scheduled hearing time and keep your audio and video on mute until your case is called
 #+end_quote
-Connect at least ten minutes before the scheduled time.
-** Remain muted until case is called
-:PROPERTIES:
-:RULE_ID: hearing-muted-until-called
-:TOPIC: remote-appearance
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CASE_TYPES: bankruptcy
-:LOCATOR: For Hearings Before Judge Stong
-:END:
-#+begin_quote
-and keep your audio and video on mute until your case is called
-#+end_quote
-Keep audio and video muted until the case is called.
-** Contact courtroom deputy if unable to register online
-:PROPERTIES:
-:RULE_ID: registration-fallback-contact
-:TOPIC: hearing-scheduling
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CASE_TYPES: bankruptcy
- :VALUE: 2
-:UNIT: days
-:LOCATOR: For Hearings Before Judge Stong
-:END:
-#+begin_quote
-In the event that you are not able to register online, you may call or email Judge Stong’s courtroom deputy for instructions at (347) 394-1864, ess_hearings@nyeb.uscourts.gov, at least two (2) business days prior to the hearing date.
-#+end_quote
-If online registration is unavailable, contact the courtroom deputy at least two business days before the hearing.
+Connect at least ten minutes before the hearing and keep audio and video muted until the case is called.
 
 * Verification
