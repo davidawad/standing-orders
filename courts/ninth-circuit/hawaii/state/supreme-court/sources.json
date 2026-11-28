@@ -1,0 +1,96 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "haw",
+  "robots": {
+    "url": "https://www.courts.state.hi.us/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.state.hi.us/courts/supreme/justices/justices",
+      "read": {
+        "kind": "links",
+        "match": "/(associate-justice-vladimir-p-devens|courts/supreme/justices/associate_justice_sabrina_s_mckenna|judge-todd-w-eddins|courts/appeals/associate_judge_lisa_m_ginoza)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4120-sabrina-s-mckenna",
+      "url": "https://www.courts.state.hi.us/courts/supreme/justices/associate_justice_sabrina_s_mckenna",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-vladimir-devens",
+      "url": "https://www.courts.state.hi.us/associate-justice-vladimir-p-devens",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-todd-eddins",
+      "url": "https://www.courts.state.hi.us/judge-todd-w-eddins",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lisa-ginoza",
+      "url": "https://www.courts.state.hi.us/courts/appeals/associate_judge_lisa_m_ginoza",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.state.hi.us/legal_references/rules/rulesofcourt",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.state.hi.us/courts/sct_variousorders_2020_to_current",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.state.hi.us/covid-19-information-page",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.state.hi.us/legal_references/rules/rulesofcourt",
+      "reason": "The index publishes codified court rules and amendments; it is not an index of standing or general orders separate from the governing rules."
+    },
+    {
+      "url": "https://www.courts.state.hi.us/courts/sct_variousorders_2020_to_current",
+      "reason": "The current entries are case-specific Supreme Court docket orders; they do not establish general filing, motion, sealing, e-filing, discovery, case-management, or courtroom procedures."
+    },
+    {
+      "url": "https://www.courts.state.hi.us/covid-19-information-page",
+      "reason": "The page is an archive of temporary pandemic-era operational measures; no continuing Supreme Court practice order is linked."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Supreme Court Justices page lists four sitting justices although it says the court has one chief justice and four associate justices; it currently shows one vacancy. Justice biography pages are stable but do not link chambers rules. The Supreme Court Various Orders index lists docket-specific orders, not a practice-order collection. The rules index has current codified Hawaiʻi court rules and rule amendments; no separate Supreme Court general-practice order or individual justice procedure page was found. robots.txt allows public pages and gives no crawl delay."
+}
