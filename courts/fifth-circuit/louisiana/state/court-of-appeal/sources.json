@@ -1,0 +1,20 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "lactapp",
+  "robots": {"url": "https://www.fifthcircuit.org/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.fifthcircuit.org/personnel.aspx", "read": {"kind": "links", "match": "^div[A-Z]\\.aspx$"}},
+    {"role": "judge-page", "judge": "7371-susan-m-chehardy", "url": "https://www.fifthcircuit.org/divD.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-fredericka-wicker", "url": "https://www.fifthcircuit.org/divB.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "7396-jude-g-gravois", "url": "https://www.fifthcircuit.org/divH.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "7410-marc-johnson", "url": "https://www.fifthcircuit.org/divC.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-stephen-windhorst", "url": "https://www.fifthcircuit.org/divE.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-john-molaison-jr", "url": "https://www.fifthcircuit.org/divG.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-scott-schlegel", "url": "https://www.fifthcircuit.org/divF.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-timothy-marcel", "url": "https://www.fifthcircuit.org/divI.aspx", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.fifthcircuit.org/LocalRules.aspx", "read": {"kind": "links", "match": "^/pdf/LocalRules_Printable\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.fifthcircuit.org/LocalRules.aspx", "read": {"kind": "links", "match": "^/pdf/ProSeBriefNotice\\.pdf$"}}
+  ],
+  "needs_browser": false,
+  "quirks": "The personnel page lists sitting judges by division and links to each division bio. No judge-specific orders appear on those pages; procedural requirements are in the court-wide Local Rules. The Local Rules page includes links to a printable PDF and the Criminal Pro Se Briefing Notice. robots.txt disallows only amazon-QBusiness; default curl agent is permitted."
+}
