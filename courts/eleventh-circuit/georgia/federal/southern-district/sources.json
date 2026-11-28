@@ -1,0 +1,126 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gasd",
+  "robots": {
+    "url": "https://www.gasd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gasd.uscourts.gov/court-directory",
+      "read": {
+        "kind": "links",
+        "match": "^/judge-[a-z-]+-instructions-and-forms$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasd.uscourts.gov/judge-baker-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "RSB_Standing_Order\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasd.uscourts.gov/judge-baker-civil-cases",
+      "read": {
+        "kind": "links",
+        "match": "(Rule26GeneralInstructionOrderJudgeBakerCases|RSBStandingOrder-Sept2020|JudgeBakerCivilTrialInstructions)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasd.uscourts.gov/judge-baker-criminal-cases",
+      "read": {
+        "kind": "links",
+        "match": "(RSB_EFILING_PSIs_SENT_DOCS-Sept2020|RSBInstructionsProceduresHearingElecMeans|RSBStandingOrder-Sept2020)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasd.uscourts.gov/judge-hall-instructions-and-forms",
+      "read": {
+        "kind": "links",
+        "match": "(Procedures-PSI-Reports|Standing-Order-Filing-PSI-Reports)\\.pdf$|JRH-InstructionsProceduresHearingsElectronicMeans\\.docx$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasd.uscourts.gov/judge-ray-instructions-and-forms",
+      "read": {
+        "kind": "links",
+        "match": "(Third-Amended-SOP-MAGISTRATE-JUDGE-RAY-Revised|SOP-Warrant-Applications)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9200-brian-k-epps",
+      "url": "https://www.gasd.uscourts.gov/judge-epps-instructions-and-forms",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3540-lisa-godbey-wood",
+      "url": "https://www.gasd.uscourts.gov/judge-wood-instructions-and-forms",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gasd.uscourts.gov/attorneys",
+      "read": {
+        "kind": "links",
+        "match": "MC121-002\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gasd.uscourts.gov/cmecf-info",
+      "read": {
+        "kind": "links",
+        "match": "407mc45StandingOrder\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gasd.uscourts.gov/covid-19-information",
+      "read": {
+        "kind": "links",
+        "match": "123mc13-Filed\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gasd.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.gasd.uscourts.gov/court-info/local-rules-and-orders",
+      "reason": "Checked: the page publishes the Local Rules but no separate general-order listing; the Local Rules PDF is excluded from standing-order collection."
+    },
+    {
+      "url": "https://www.gasd.uscourts.gov/civil-and-criminal-both",
+      "reason": "Checked: this page is primarily forms; the Highly Sensitive Documents Standing Order is collected separately from the attorneys index."
+    },
+    {
+      "url": "https://www.gasd.uscourts.gov/covid-19-information",
+      "reason": "The older MC120/MC121/MC122 COVID-19 and CARES Act orders are historical emergency operations and renewal orders; only the page’s latest General Order MC123-13 is collected."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal site has no single direct-link general-orders index: the Local Rules & General Orders page currently publishes only the Local Rules, while courtwide standing orders are linked from For Attorneys, CM/ECF Info, and the COVID-19 archive. The court-directory page lists seven sitting judges; James E. Graham is absent. Epps and Wood have judge pages with no judge-specific orders. Filter index links to the procedural documents; ignore forms. The shared PSI filing procedure linked from Judge Hall’s page also expressly applies to Judge Wood; it is stored court-level with both sitting judges as issuers. robots.txt sets Crawl-delay: 10."
+}
