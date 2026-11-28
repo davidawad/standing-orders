@@ -17,13 +17,201 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This guide gives the CM/ECF procedures for sealing documents in public, non-sealed civil cases. It requires leave of court before filing under seal, prescribes the application and sealed-filing sequence, and explains service, labeling, redaction, chambers-copy, and technical-failure procedures. Its screen-by-screen instructions give additional event-specific steps for sealing applications, motions, oppositions, replies, documents, and in-camera review.
 
 * Rules
+** Obtain leave and electronically apply before a sealed filing
+:PROPERTIES:
+:RULE_ID: leave-before-sealing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Overview, p. 2
+:END:
+#+begin_quote
+Before filing any sealed document, you must have leave of court. Even if a statute or rule authorizes the filing of a particular document under seal, you must obtain a court order in the case in which you plan to file that document. Accordingly, you must first electronically file an Application for Leave to File Under Seal, following the instructions set forth below at page 5.
+#+end_quote
+Obtain a court order in the case and first file the application electronically before filing a document under seal.
+
+** Include supporting declaration, proposed order, and sealed and redacted versions as applicable
+:PROPERTIES:
+:RULE_ID: seal-application-attachments
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CONDITION: application to seal a document, with partial sealing where applicable
+:LOCATOR: Overview, p. 2
+:END:
+#+begin_quote
+Your Application must be accompanied by: (1) a declaration; (2) a proposed order; (3) a redacted version of any documents of which only a portion is proposed to be filed under seal; and (4) an unredacted version of the documents proposed to be filed under seal.
+#+end_quote
+Submit the declaration and proposed order with the application, plus the redacted version when only part is sealed and the unredacted document proposed for sealing.
+
+** File confidential-support declaration through sealed declaration event
+:PROPERTIES:
+:RULE_ID: confidential-designator-declaration
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: declaration
+:CONDITION: filer designated the document confidential under a protective order
+:LOCATOR: Overview, p. 2
+:END:
+#+begin_quote
+Note that, if you are the party that has designated a document confidential pursuant to a protective order, L.R. 79-5.2.2(b)(i) requires you to file a Declaration explaining why the documents should be filed under seal. You should use the “Sealed Declaration in Support” event to file this declaration.
+#+end_quote
+A party that designated material confidential must explain why sealing is warranted in a declaration filed through the designated sealed event.
+
+** File documents under seal after leave is granted and link them to the sealing order
+:PROPERTIES:
+:RULE_ID: file-sealed-document-after-leave
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: after leave to file under seal is granted
+:LOCATOR: Overview, p. 2
+:END:
+#+begin_quote
+Once leave to file a document under seal has been granted, the party that requested leave to file under seal must proceed to file the document. Clerk’s Office staff will not do this for you. If you obtain leave to file a document under seal, you must follow through and file it under seal, or you will not be able to rely on the document in the case.
+#+end_quote
+The requesting party must complete the sealed filing; the Clerk’s Office will not file it for the party.
+
+** Link sealed filing to the motion and order granting leave
+:PROPERTIES:
+:RULE_ID: link-sealed-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: filing a sealed exhibit or other sealed document
+:LOCATOR: Overview, p. 2
+:END:
+#+begin_quote
+Any document filed under seal must also be linked to the court order granting permission to so file.
+#+end_quote
+Link the document to the order authorizing the sealed filing; sealed exhibits should also be linked to the related motion.
+
+** Serve sealed documents and attachments separately, with certificate and NEF
+:PROPERTIES:
+:RULE_ID: serve-sealed-documents
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Overview, p. 2
+:END:
+#+begin_quote
+The filing party is therefore responsible for serving all sealed documents and attachments on opposing counsel by other means. A certificate of service must be included with every sealed filing and a copy of the NEF should be served with the sealed document.
+#+end_quote
+Because sealed filings are inaccessible through the NEF, separately serve opposing counsel and include a certificate of service and a copy of the NEF.
+
+** Use a designated sealed-filing event
+:PROPERTIES:
+:RULE_ID: use-sealed-event
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Overview, p. 3
+:END:
+#+begin_quote
+Only documents properly filed using specific sealed docket entries are SEALED upon submission.
+#+end_quote
+Use the appropriate event from the Under Seal Filing Events menu; a regular docket event does not seal the document.
+
+** Mark sealed documents with the court-order legend
+:PROPERTIES:
+:RULE_ID: seal-document-caption
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Overview, p. 3
+:END:
+#+begin_quote
+All sealed documents should be clearly marked as “FILED UNDER SEAL PURSUANT TO ORDER OF THE COURT DATED ______.”
+#+end_quote
+Mark each sealed document with the stated legend and date of the order.
+
+** Keep confidential information out of public docket text
+:PROPERTIES:
+:RULE_ID: public-docket-text
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Overview, p. 3
+:END:
+#+begin_quote
+When electronically filing a sealed document, remember, the DOCKET ENTRY can be viewed by the public, even though the attached DOCUMENT will be sealed.
+#+end_quote
+Draft docket entry text with the understanding that it remains public even when the attachment is sealed.
+
+** Email proposed order and deliver sealed chambers copies
+:PROPERTIES:
+:RULE_ID: seal-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Overview, p. 3
+:END:
+#+begin_quote
+A Word Perfect or Microsoft Word version of the proposed order must be emailed to chambers as required by L.R. 5-4.4.2, and mandatory chambers copies of e-filed sealed documents must be provided to chambers pursuant to L.R. 5-4.5, just as with any e-filed documents. However, mandatory chambers copies must be provided in sealed envelopes, with a copy of the title page attached to the front of each envelope.
+#+end_quote
+Email the proposed order in an editable format and provide mandatory chambers copies of sealed filings in sealed envelopes with the title page attached.
+
+** Redact only confidential portions and label redacted documents
+:PROPERTIES:
+:RULE_ID: redaction-scope-and-label
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: filing a redacted version
+:LOCATOR: Overview, p. 4
+:END:
+#+begin_quote
+If you are required to file a redacted version of a document, only the portions of the document that are confidential should be redacted. Be sure to add the word REDACTED in the caption of the document and in the docket text of the entry.
+#+end_quote
+Limit redactions to confidential material and identify the document as REDACTED in both its caption and docket text.
+
+** If electronic filing fails, submit paper copies in sealed envelopes and a PDF CD
+:PROPERTIES:
+:RULE_ID: sealing-technical-failure
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: technical failure of CM/ECF prevents electronic filing
+:LOCATOR: Overview, p. 4
+:END:
+#+begin_quote
+If you cannot file a sealed document electronically due to a technical failure of CM/ECF, you must file it in paper pursuant to L.R. 5-4.6.2. The original and the judge’s copy of all such documents must be submitted for filing in separate sealed envelopes, with a copy of the title page attached to the front of each envelope. An additional copy must be provided in PDF format on a CD.
+#+end_quote
+Use the prescribed paper process after a CM/ECF technical failure, including separate sealed envelopes for the original and judge’s copy and a PDF copy on CD.
+
+** Stop and restart if the sealed-filing screen does not turn red
+:PROPERTIES:
+:RULE_ID: confirm-sealed-screen
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Overview, p. 4
+:END:
+#+begin_quote
+If the screen does not turn red, STOP immediately. You will need to start your docket entry over to ensure you are using the proper sealed document event.
+#+end_quote
+If the red-screen indicator does not appear, stop and restart the docket entry using the proper sealed event.
 
 * Verification
