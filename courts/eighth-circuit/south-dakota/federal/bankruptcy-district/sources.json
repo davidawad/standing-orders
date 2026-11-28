@@ -1,0 +1,60 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "sdb",
+  "robots": {
+    "url": "https://www.sdb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sdb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/content/hon-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-laura-l-kulm-ask",
+      "url": "https://www.sdb.uscourts.gov/content/hon-laura-l-kulm-ask",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sdb.uscourts.gov/practicepointers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sdb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.sdb\\.uscourts\\.gov/sites/sdb/files/general-orders/General%20Order%20(Regarding%20BNC%20Service%20Disruption|Amending%20Local%20Bankruptcy%20Rules)\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "laura-l-kulm-ask": "new-laura-l-kulm-ask"
+  },
+  "ignored": [
+    {
+      "url": "https://www.sdb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "reason": "The index also lists administrative assignments, committee appointments, court administration, historical or withdrawn rules, and BAP/district-court orders outside current bankruptcy practice. Only the current BNC service-disruption order and July 2026 local-rule amendment were collected."
+    },
+    {
+      "url": "https://www.sdb.uscourts.gov/practicepointers",
+      "reason": "Practice Pointers links general educational materials, forms, and reference charts, not judge-issued standing orders or court orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "DECIDED: Set crawl delay to 10 seconds -- robots.txt requests Crawl-delay: 10. The Drupal homepage identifies the sitting bankruptcy judge (Laura L. Kulm Ask); her individual page publishes chambers contact and scheduling information but no judge-authored order. Practice Pointers are general reference materials. The General Orders index mixes administrative, historical, and practice orders; the recipe matches the two current practice orders collected. Case initials were not stated on the checked judge or court pages."
+}
