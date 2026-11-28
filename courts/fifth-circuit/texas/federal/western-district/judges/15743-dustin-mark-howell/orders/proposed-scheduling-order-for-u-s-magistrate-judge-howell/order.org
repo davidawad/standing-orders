@@ -17,13 +17,62 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This proposed scheduling order sets deadlines for ADR, settlement offers, pleadings, experts, discovery, and dispositive motions. Parties must exchange expert disclosures and timely raise Rule 702 objections. It also requires the parties to confer over exhibit objections before the final pretrial conference.
+
 * Rules
+** File motions objecting to ADR at least 60 days before the ADR deadline
+:PROPERTIES:
+:RULE_ID: adr-objection-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 60
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+A motion objecting to ADR must be filed not later than 60 days before that deadline.
+#+end_quote
+File an ADR objection motion at least 60 days before the order’s ADR deadline.
+
+** File Rule 702 objections within 14 days after the expert report or deposition, whichever is later
+:PROPERTIES:
+:RULE_ID: expert-objection-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+An objection to the reliability of an expert’s proposed testimony under Federal Rule of Evidence 702 shall be made by motion, specifically stating the basis for the objection, and identifying the objectionable testimony, within 14 days of receipt of the written report of the expert’s proposed testimony, or within 14 days of the expert’s deposition, if a deposition is taken, whichever is later.
+#+end_quote
+Move within 14 days of the later report or deposition and identify the challenged testimony and grounds.
+
+** Confer over exhibit objections after receiving the final exhibit list
+:PROPERTIES:
+:RULE_ID: pretrial-exhibit-conference
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: ¶ 8, pp. 2-3
+:END:
+#+begin_quote
+after receiving the final exhibit list, the parties confer with each other to discuss, and resolve, if possible, any objections they may have to each other’s exhibits.
+#+end_quote
+Confer over objections to the opposing party’s exhibits after receiving the final list.
 
 * Verification
