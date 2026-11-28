@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-delnorte",
+  "robots": {
+    "url": "https://www.delnorte.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.delnorte.courts.ca.gov/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.delnorte.courts.ca.gov/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.delnorte.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.delnorte.courts.ca.gov/general-information/standing-orders",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.delnorte.courts.ca.gov/general-information/local-rules",
+      "reason": "The court's published local rules were checked; they identify no Appellate Division judge roster or judge-specific appellate practice order. The page's 2012 local-rules PDF is not a standing-order document."
+    },
+    {
+      "url": "https://www.delnorte.courts.ca.gov/general-information/standing-orders",
+      "reason": "The courtwide standing-orders index was checked. It does not identify an Appellate Division-specific order; the appellate division has no assigned-judge list on the court's home page."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Appeals and Judicial Officers paths checked were not published (404). The court home page, local-rules index, and standing-orders index were reachable. No stable Appellate Division roster or judge-specific appellate practice pages are published; the appellate roster remains empty."
+}
