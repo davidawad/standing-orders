@@ -1,0 +1,39 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "iasb",
+  "robots": {
+    "url": "https://www.iasb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.iasb.uscourts.gov/judges-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8779-lee-m-jackwig",
+      "url": "https://www.iasb.uscourts.gov/judges-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.iasb.uscourts.gov/orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/iasb/files/(General_Order_2009-1|General_Order_2016-2|IASB-Order-2020-[23]|2020_1_SBRA_GeneralOrder|IASB-Order-2020-4|Order-2022-[12])\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The public Judge’s Chambers page lists only Judge Lee M. Jackwig and provides contact information but no linked chambers procedures; Judge Anita L. Shodeen is no longer listed. The Orders index mixes historical, administrative, and practice orders. The recipe tracks the direct PDF links for case assignment (2009-1), attorney admission/CM/ECF (2016-2), the listed COVID filing and signature procedures (2020-2 and 2020-3), and the Rule 1020 order chain (2020-1, 2020-4, 2022-1, 2022-2). No judge case-number initials were found on the checked court pages; Judge Jackwig’s courtroom schedule identifies courtroom 430."
+}
