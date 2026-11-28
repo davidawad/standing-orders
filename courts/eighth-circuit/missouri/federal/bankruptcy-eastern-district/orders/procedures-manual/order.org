@@ -17,13 +17,371 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This manual supplements the district’s bankruptcy local rules with filing, hearing, meeting-of-creditors, case-management, and CM/ECF procedures. It explains document submission and payment practices, debtor documentation for § 341 meetings, remote appearances, and selected Chapter 11, Chapter 13, adversary, and appeal procedures.
 
 * Rules
+** Attorneys file electronically; paper filing available to non-attorneys unable to e-file
+:PROPERTIES:
+:RULE_ID: attorney-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: General Filing Requirements, pp. 10-11
+:END:
+#+begin_quote
+all documents must be filed electronically using the Court’s CM/ECF system. Any non-attorney filer unable to file electronically must file its documents following the specifications of L.R. 9004.
+#+end_quote
+Attorneys must use CM/ECF; a non-attorney unable to e-file may submit documents under Local Rule 9004.
+
+** Facsimile filing is prohibited
+:PROPERTIES:
+:RULE_ID: no-fax-filing
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General Filing Requirements, p. 10
+:END:
+#+begin_quote
+Pursuant to L.R. 5005(B), facsimile filing is prohibited.
+#+end_quote
+Documents may not be filed by fax.
+
+** Drop-box users provide contact information and exact payment; no cash
+:PROPERTIES:
+:RULE_ID: dropbox-filing-payment
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Drop Box Filing, p. 11
+:END:
+#+begin_quote
+Filers using the drop box must provide their contact information with the pleading in case the court needs to contact them. They must also include the appropriate filing fee in the form of a cashier’s check or money order, if applicable. Do not deposit cash in the drop box.
+#+end_quote
+A drop-box filing must include filer contact information and, when required, exact payment by cashier’s check or money order; cash must not be deposited.
+
+** File exhibits on the record and provide copies on request
+:PROPERTIES:
+:RULE_ID: exhibit-filing
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Exhibit Requirements, p. 11
+:END:
+#+begin_quote
+L.R. 9040 requires all exhibits to be filed on the record as an attachment or as a separate docket entry.
+#+end_quote
+Exhibits must be filed as attachments or separate docket entries; an authorized summary form may be used only with permission, and actual exhibits must be provided on request.
+
+** List IRS and state/federal tax authorities on specified creditor matrices
+:PROPERTIES:
+:RULE_ID: matrix-required-addresses
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: Chapter 13
+:LOCATOR: Matrix and Verification of Matrix, p. 12
+:END:
+#+begin_quote
+The Missouri Department of Revenue and the United States Attorney’s Office, Eastern District of Missouri should be listed on the matrix in all Chapter 13 cases, using the following addresses:
+#+end_quote
+Chapter 13 creditor matrices should include the Missouri Department of Revenue and the U.S. Attorney at the addresses given in the manual.
+
+** Reschedule and renotice stay-relief hearing after case reinstatement
+:PROPERTIES:
+:RULE_ID: reschedule-stay-motion-hearing
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Hearings, p. 13
+:END:
+#+begin_quote
+If a case is dismissed while a motion for relief from the automatic stay is pending, and the case is reinstated, the movant will need to contact the Courtroom Deputy to reschedule the hearing on the motion and notice the rescheduled hearing to all necessary parties.
+#+end_quote
+After reinstatement, the movant must obtain a new date and notify all necessary parties.
+
+** Use Local Form 1 to request installment payment of filing fee
+:PROPERTIES:
+:RULE_ID: installment-fee-form
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-fee-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: bankruptcy-fee-procedure
+:LOCATOR: Payment of Filing Fee in Installments, p. 13
+:END:
+#+begin_quote
+Local Form 1 must be used to apply to pay the fee in installments.
+#+end_quote
+An installment application must use Local Form 1.
+
+** Chapter 13 installment filing fee is paid through the plan
+:PROPERTIES:
+:RULE_ID: chapter13-fee-through-plan
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-fee-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: Chapter 13 installment payment
+:LOCATOR: Payment of Filing Fee in Installments, p. 13
+:END:
+#+begin_quote
+When paying the filing fee in installments in a Chapter 13 case, the fee must be paid through the plan.
+#+end_quote
+Chapter 13 installment filing fees must be paid through the plan.
+
+** Installment application denied if counsel was paid $300 or more before filing
+:PROPERTIES:
+:RULE_ID: installment-fee-attorney-payment
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-fee-procedure
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: bankruptcy-fee-procedure
+:LOCATOR: Payment of Filing Fee in Installments, p. 13
+:END:
+#+begin_quote
+If the debtor’s attorney has been paid $300 or more prior to the filing of the petition, any application to pay in installments will be denied.
+#+end_quote
+The debtor cannot use installments if counsel received at least $300 before the petition.
+
+** Obtain consent and request telephone appearance at least two business days before hearing
+:PROPERTIES:
+:RULE_ID: telephone-appearance-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: days
+:CONDITION: ordinary notice; business days
+:LOCATOR: Telephonic Hearing Procedures, p. 16
+:END:
+#+begin_quote
+An attorney or a party in a case may request to participate in any hearing via telephone by contacting the Courtroom Deputy for the Judge presiding over the case at the email address below at least two (2) business days before the date of the hearing
+#+end_quote
+A party must request a telephone appearance from the Courtroom Deputy at least two business days ahead, or as soon as possible in the stated short-notice circumstance. The party must obtain all other parties’ consent before contacting the court.
+
+** Telephone appearance requires court authorization
+:PROPERTIES:
+:RULE_ID: telephone-appearance-authorization
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Telephonic Hearing Procedures, p. 16
+:END:
+#+begin_quote
+A party may only participate by telephone with Court authorization.
+#+end_quote
+A telephone appearance is allowed only when authorized by the court.
+
+** Mute telephone when not speaking and do not place it on hold
+:PROPERTIES:
+:RULE_ID: telephone-mute
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Telephonic Hearing Procedures, p. 16
+:END:
+#+begin_quote
+Those participating by telephone must put their telephones on “mute” except when they need to be heard and shall not put their telephones on “hold.”
+#+end_quote
+Telephone participants must mute themselves except while speaking and must not use hold.
+
+** Remain available from scheduled start until excused
+:PROPERTIES:
+:RULE_ID: telephone-availability
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Telephonic Hearing Procedures, p. 16
+:END:
+#+begin_quote
+All parties shall remain available for the telephonic participation beginning at the scheduled hearing time until they are excused by the Court.
+#+end_quote
+Telephone participants must remain available from the scheduled time until excused.
+
+** Telephone participation waives in-person appearance
+:PROPERTIES:
+:RULE_ID: telephone-waiver
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Telephonic Hearing Procedures, p. 16
+:END:
+#+begin_quote
+Participation by telephone waives any right to appear in person.
+#+end_quote
+A party who appears by telephone gives up the right to appear in person.
+
+** Provide Chapter 7 trustee documents at least 14 days before initial creditors meeting
+:PROPERTIES:
+:RULE_ID: chapter7-trustee-documents
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CONDITION: Chapter 7
+:LOCATOR: Required Documentation, pp. 20-21
+:END:
+#+begin_quote
+In Chapter 7 cases, debtors must provide the following documentation to the trustee at least 14 days prior to the initial § 341 meeting of creditors:
+#+end_quote
+Chapter 7 debtors must provide the listed identity, tax, income, account, and other documents to the trustee at least 14 days before the initial meeting.
+
+** Provide Chapter 13 trustee documents at least 14 days before initial creditors meeting
+:PROPERTIES:
+:RULE_ID: chapter13-trustee-documents
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CONDITION: Chapter 13
+:LOCATOR: Required Documentation, p. 21
+:END:
+#+begin_quote
+In Chapter 13 cases, debtors must provide the following documentation to the trustee at least 14 days prior to the initial § 341 meeting of creditors:
+#+end_quote
+Chapter 13 debtors must provide the listed identity, tax, income, and trustee-questionnaire documents at least 14 days before the initial meeting.
+
+** Debtors bring identification and Social Security proof to creditors meeting
+:PROPERTIES:
+:RULE_ID: debtor-341-identification
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Required Documentation, p. 21
+:END:
+#+begin_quote
+All individual debtors must bring photo identification and proof of social security number.
+#+end_quote
+Every individual debtor must bring photo ID and acceptable proof of the Social Security number to the meeting.
+
+** Written request and documentation required to waive creditors-meeting attendance
+:PROPERTIES:
+:RULE_ID: waiver-341-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Waiver of Attendance, p. 21
+:END:
+#+begin_quote
+A request by a debtor to be excused from attendance at the meeting of creditors must be made in writing to the Office of the United States Trustee and copied to the case trustee.
+#+end_quote
+A debtor must make a written request to the U.S. Trustee and copy the case trustee; the application must include support for an accepted ground.
+
+** Unobjected Chapter 13 plan may be confirmed before hearing
+:PROPERTIES:
+:RULE_ID: chapter13-plan-confirmation
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: Chapter 13; no timely objection
+:LOCATOR: Chapter 12 and 13 Plan and Confirmation, p. 22
+:END:
+#+begin_quote
+Confirmation of a plan or amended plan may take place prior to the confirmation hearing if no timely objection is filed.
+#+end_quote
+The court may confirm a Chapter 13 plan or amended plan before the hearing when no timely objection is filed.
+
+** Trustee provides proposed Chapter 13 confirmation order
+:PROPERTIES:
+:RULE_ID: chapter13-confirmation-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: proposed-order
+:CONDITION: Chapter 13
+:LOCATOR: Chapter 12 and 13 Plan and Confirmation, p. 22
+:END:
+#+begin_quote
+The trustee shall provide a proposed order confirming the plan or the pre- or post-confirmation amended plan.
+#+end_quote
+The trustee must submit a proposed confirmation order for the plan or amended plan.
+
+** Contact Clerk of Court before substantial Chapter 11 case when coordination is useful
+:PROPERTIES:
+:RULE_ID: chapter11-coordination
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: Chapter 11
+:LOCATOR: Coordination with Court, p. 23
+:END:
+#+begin_quote
+If you believe coordination with the Court is necessary or helpful before filing any substantial Chapter 11 case, please contact only the Clerk of Court at (314) 244-4601.
+#+end_quote
+For useful pre-filing coordination in a substantial Chapter 11 case, counsel should contact only the Clerk of Court.
+
+** File adversary complaint and cover sheet for Rule 7001 proceedings
+:PROPERTIES:
+:RULE_ID: adversary-complaint
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Adversary Proceedings, p. 24
+:END:
+#+begin_quote
+An adversary complaint and cover sheet must be filed when a party is initiating any of the types of proceedings set forth in Fed. R. Bankr. P. 7001.
+#+end_quote
+A proceeding listed in Rule 7001 must be commenced with an adversary complaint and cover sheet.
+
+** Serve United States and agencies under Rule 7004 requirements
+:PROPERTIES:
+:RULE_ID: adversary-service-government
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Summons, p. 24
+:END:
+#+begin_quote
+Subsections (4) and (5) of Fed. R. Bank. P. 7004 govern service on the United States or its agencies of a summons, complaints, and motions in contested matters
+#+end_quote
+Plaintiffs and moving parties must follow Rule 7004 when serving the United States or its agencies; deficient service can jeopardize the case.
+
+** Timely appeal notice is filed within 14 days
+:PROPERTIES:
+:RULE_ID: bankruptcy-appeal-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CONDITION: appeal
+:LOCATOR: Notice of Appeal and Process, p. 26
+:END:
+#+begin_quote
+An appeal is timely if filed within 14 days of the date of entry of the order or judgment being appealed.
+#+end_quote
+A notice of appeal must be filed within 14 days after entry of the appealed order or judgment.
 
 * Verification
