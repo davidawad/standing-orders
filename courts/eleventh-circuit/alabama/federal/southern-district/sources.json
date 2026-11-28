@@ -5,7 +5,7 @@
     "url": "https://www.alsd.uscourts.gov/robots.txt",
     "checked": "2026-11-28",
     "allows": true,
-    "crawl_delay_s": 2
+    "crawl_delay_s": 10
   },
   "pages": [
     {
@@ -231,5 +231,5 @@
     }
   ],
   "needs_browser": false,
-  "quirks": "The Drupal judges information page links stable judge profile pages; those profiles currently expose only Communication tabs. Practice PDFs are collected from the shared Pretrial Orders, Courtroom Procedures, Local Rules and Standing Orders, and General Orders indexes. Direct curl to robots.txt in this pod returned a server rejection/404; linked PDFs were fetchable, and downloads were spaced at least 2 seconds apart."
+  "quirks": "The court sets Crawl-delay: 10 in robots.txt; future fetches must set FETCH_DELAY=10 (the fetcher default is shorter). The Drupal judges information page links stable judge profile pages; those profiles currently expose only Communication tabs. Practice PDFs are collected from the shared Pretrial Orders, Courtroom Procedures, Local Rules and Standing Orders, and General Orders indexes."
 }
