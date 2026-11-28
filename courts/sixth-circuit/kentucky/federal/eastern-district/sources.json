@@ -1,0 +1,303 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "kyed",
+  "robots": {
+    "url": "https://www.kyed.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kyed.uscourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.kyed.uscourts.gov/district-judges",
+      "read": {
+        "kind": "links",
+        "match": "/judge-[a-z]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.kyed.uscourts.gov/senior-judges",
+      "read": {
+        "kind": "links",
+        "match": "/judge-[a-z]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.kyed.uscourts.gov/magistrate-judges",
+      "read": {
+        "kind": "links",
+        "match": "/judge-[a-z]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kyed.uscourts.gov/general-orders-0",
+      "read": {
+        "kind": "links",
+        "match": "/(?:sites/kyed/files/(?:gen26-15_|jt2026-01_|gen26-14_|gen25-18\\.pdf|gen25-16\\.pdf|gen25-15\\.pdf|gen25-7%20|gen23-21_|gen23-8\\.pdf|gen22-15\\.pdf|jt24-03_|jt24-02_|jt24-01_|jt23-2%20|jt23-1\\.pdf|jt22-01\\.pdf|gen22-8\\.pdf|jgo21-1\\.pdf|flatgen21-1\\.pdf|gen19-5A_0\\.pdf|gen18-13\\.pdf))$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-s-chad-meredith",
+      "url": "https://www.kyed.uscourts.gov/judge-scm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "461-david-l-bunning",
+      "url": "https://www.kyed.uscourts.gov/judge-dlb",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "509-karen-k-caldwell",
+      "url": "https://www.kyed.uscourts.gov/judge-kkc",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8549-claria-horn-boom",
+      "url": "https://www.kyed.uscourts.gov/judge-chb",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8648-robert-earl-wier",
+      "url": "https://www.kyed.uscourts.gov/judge-rew",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.kyed.uscourts.gov/judge-rew"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2687-danny-c-reeves",
+      "url": "https://www.kyed.uscourts.gov/judge-dcr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9259-edward-b-atkins",
+      "url": "https://www.kyed.uscourts.gov/judge-eba",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9260-hanly-a-ingram",
+      "url": "https://www.kyed.uscourts.gov/judge-hai",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9261-candace-j-smith",
+      "url": "https://www.kyed.uscourts.gov/judge-cjs",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9262-matthew-atwood-stinnett",
+      "url": "https://www.kyed.uscourts.gov/judge-mas",
+      "read": {
+        "kind": "links",
+        "match": "/sites/kyed/files/(?:Standing%20Order\\.pdf|Civil_Discovery_Dispute_Process\\.pdf|Civil_Discovery_Dispute_Worksheet_%28Fill%29\\.pdf|Consent%20to%20Proceed%20Before%20a%20MJ%20in%20a%20Civil%20Action\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9262-matthew-atwood-stinnett",
+      "url": "https://www.kyed.uscourts.gov/judge-mas",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.kyed.uscourts.gov/judge-mas"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "judge-scm": "new-s-chad-meredith",
+    "judge-dlb": "461-david-l-bunning",
+    "judge-kkc": "509-karen-k-caldwell",
+    "judge-chb": "8549-claria-horn-boom",
+    "judge-rew": "8648-robert-earl-wier",
+    "judge-dcr": "2687-danny-c-reeves",
+    "judge-eba": "9259-edward-b-atkins",
+    "judge-hai": "9260-hanly-a-ingram",
+    "judge-cjs": "9261-candace-j-smith",
+    "judge-mas": "9262-matthew-atwood-stinnett"
+  },
+  "ignored": [
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/Privacy_Rules.pdf",
+      "reason": "Informational E-Government privacy notice, not a practice order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen26-21_Appointment_J_Parman.pdf",
+      "reason": "Appointment order; not a court practice requirement."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen26-7_Reappointment_Matthew_A_Stinnett.pdf",
+      "reason": "Judicial appointment/reappointment order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen26-3_Reappointment_Hanly_A_Ingram.pdf",
+      "reason": "Judicial appointment/reappointment order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen25-13.pdf",
+      "reason": "Judicial appointment/reappointment order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen25-12_Holding_Certain_Civil_Matters_In_Abeyance.pdf",
+      "reason": "Temporary case hold; its stated 14-day period has expired."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen25-10_Holding_Certain_Civil_Matters_In_Abeyance.pdf",
+      "reason": "Temporary case hold; its stated 14-day period has expired."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen25-5_Merit%20Selection%20Panel.pdf",
+      "reason": "Appointment of a selection panel, not a case procedure."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen25-2_Appointment_of_Criminal_Justice_Act_Committee.pdf",
+      "reason": "Appointment of a committee, not a case procedure."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen25-6_Payments%20Received%20Prior%20to%20Sentencing.pdf",
+      "reason": "Clerk payment processing procedure, not a filing or chambers practice rule."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/jt23-3%20Transcript%20Fees%20of%20Court%20Reporters.pdf",
+      "reason": "Transcript fee schedule."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen22-9.pdf",
+      "reason": "Payment scale for court-ordered treatment services."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/jt21-2.pdf",
+      "reason": "Transcript fee schedule."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen21-3.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen21-2.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen20-23A.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen20-22A.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen20-21A.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen20-18A.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen20-17A.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen20-14a.pdf",
+      "reason": "Expired COVID-19 court-operations order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen18-26%20flat.pdf",
+      "reason": "Criminal Justice Act plan, not a case practice order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen-16-7_CRIS.pdf",
+      "reason": "Registry funds and financial administration order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/GO_6-01_PHV_fees.pdf",
+      "reason": "Attorney admission fee order."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/Social_Security_Standing_Order.pdf",
+      "reason": "Social Security scheduling order superseded by General Order 22-15; index title says 13-7 while GO 22-15 says it supersedes 13-17."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen14-11.pdf",
+      "reason": "Courtroom device-use policy, not case practice."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/GEN_12-16.pdf",
+      "reason": "Authorizes bankruptcy judges to promulgate bankruptcy rules; outside this court survey."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/JGO_12-1_Adj_JurisA.pdf",
+      "reason": "Adjoining-district jurisdiction order, not a KYED case practice procedure."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/GO_10-17_cell%20phones_filed.pdf",
+      "reason": "Courthouse communication-device policy."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/Sealed_gen_10_3.pdf",
+      "reason": "Legacy sealed-document media procedure, superseded by electronic filing procedures."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/GO_8_19.pdf",
+      "reason": "Petit and grand jury service administration."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/gen8-13.pdf",
+      "reason": "Juror information handling procedure."
+    },
+    {
+      "url": "https://www.kyed.uscourts.gov/sites/kyed/files/JGO_08_01.pdf",
+      "reason": "Legacy transcript redaction notice; current privacy duties are governed by federal rules and ECF procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge pages are at /judge-<three-letter court initials>. Judge pages are mostly identity/contact pages; Judge Wier publishes trial-exhibit submission instructions in HTML, and Judge Stinnett publishes procedural FAQs in HTML plus a linked sealing order. The General Orders index mixes current practice orders with appointments, expired temporary orders, financial schedules, jury administration, and historic rules; the links recipe selects the practice orders collected here. General Order 26-14 expressly says it supersedes 25-14, while 25-16 is a separate earlier assignment order; Social Security GO 22-15 says it supersedes 13-17 although the index labels the older PDF 13-7. The Stinnett page also links the Civil Discovery Dispute Process, its worksheet, and the standard civil magistrate consent form; these are tracked from the judge page. The page also links an arrest-notification portal and warrant/waiver forms that are administrative or matter-specific forms, not practice orders."
+}
