@@ -1,0 +1,54 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-tehama",
+  "robots": {
+    "url": "https://www.tehama.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tehama.courts.ca.gov/general-information/court-calendars",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.tehama.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/forms-and-filings/(final-draft-2026-local-rules-10225-remediated-11-6-26-wh|standing-order-2026-(05-release-juvenile-information|06-family-law-facilitator-complaint-resolution-procedure|07-preparation-court-reporter-transcripts|08-courts-practices-body-worn-cameras-courthouse-courtrooms-detention-areas-and-its-entrances-and-exits|09-provisional-qualification-interpreters-authorization|10-official-court-reporters-pro-tempore-updated|13-photography-and-recording-courthouse)-remediated-10-27-26-wh)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-c-mcglynn",
+      "url": "https://www.tehama.courts.ca.gov/general-information/case-management-conference",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.tehama.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tehama.courts.ca.gov/general-information/local-rules",
+      "reason": "Standing Orders 2026-01 through 2026-04 and 2026-11 through 2026-12 on this index are administrative or rescission/records-management orders; excluded from practice order collection."
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The Court Calendars page lists four sitting judges by surname and current department assignments; the homepage identifies Presiding Judge C. Todd Bottke and Assistant Presiding Judge Matthew C. McGlynn; the current court calendar lists the names Jonathan W. Skillman and Laura S. Woods. There is no separate Judicial Officers page. The Local Rules page also serves as the standing-orders index, with 2026 numbered orders. Three standing orders are explicitly expiring December 31, 2026. The Case Management Conference page identifies Judge McGlynn and carries court practice instructions. Non-practice administrative standing orders were excluded."
+}
