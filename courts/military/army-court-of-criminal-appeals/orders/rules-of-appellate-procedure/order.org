@@ -17,13 +17,2811 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These rules govern counsel appearances, filing and service, briefs, motions, and
+other proceedings before the Army Court of Criminal Appeals. They prescribe
+electronic filing and document formats, briefing schedules, protections for sealed
+and sensitive information, and procedures for extraordinary writs, oral argument,
+and rehearing. The rules also specify when parties may seek relief and the required
+contents and timing of those requests.
 
 * Rules
+** Counsel must be qualified to practice
+:PROPERTIES:
+:RULE_ID: counsel-qualification
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 9(a), p. 12
+:END:
+#+begin_quote
+All Counsel. Counsel in any case before the Court shall be a member in good
+standing of the bar of a federal court or the highest court of a state, territory,
+commonwealth, or possession of the United States.
+#+end_quote
+Counsel in a case must be in good standing in a qualifying bar.
+
+** Civilian counsel must file a notice of appearance within seven days
+:PROPERTIES:
+:RULE_ID: appearance-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 12.1(a), p. 18
+:END:
+#+begin_quote
+Civilian counsel shall file a written notice of appearance with the Clerk of Court
+within 7 days of retention by the appellant.
+#+end_quote
+Civilian counsel must file a written appearance within seven days after retention.
+
+** Civilian counsel's appearance must include an email address
+:PROPERTIES:
+:RULE_ID: appearance-email
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 12.1(a), p. 18
+:END:
+#+begin_quote
+Any written notice of appearance or other document that constitutes a notice of
+appearance shall include civilian counsel's email address below the signature block.
+#+end_quote
+The appearance document must show civilian counsel's email address below its signature.
+
+** Counsel must request leave to withdraw
+:PROPERTIES:
+:RULE_ID: counsel-withdrawal-leave
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 12(b), p. 18
+:END:
+#+begin_quote
+Leave to withdraw by any counsel who has entered an appearance under subsection (a)
+must be requested by motion in accordance with Rule 23.
+#+end_quote
+Counsel who has appeared must move for leave before withdrawing.
+
+** A defense withdrawal motion must state the appellant's position and representation plan
+:PROPERTIES:
+:RULE_ID: defense-withdrawal-contents
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 12(b), p. 18
+:END:
+#+begin_quote
+A motion by an appellate defense counsel must indicate whether the accused consents
+or objects to the withdrawal, the reasons for the withdrawal, and the provisions that
+have been made for continued representation of the accused.
+#+end_quote
+An appellate defense counsel's withdrawal motion must explain the appellant's position,
+the reasons, and how representation will continue.
+
+** Counsel must send the appellant a copy of a defense withdrawal motion
+:PROPERTIES:
+:RULE_ID: defense-withdrawal-service
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 12(b), p. 18
+:END:
+#+begin_quote
+A copy of a motion filed by an appellate defense counsel shall be delivered or mailed
+to the accused by the moving counsel.
+#+end_quote
+The moving defense counsel must deliver or mail the motion to the accused.
+
+** Pro hac vice counsel must provide a current good-standing certificate and disciplinary affidavit
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-documents
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 12.2(a), p. 18
+:END:
+#+begin_quote
+Counsel appearing pro hac vice shall file a Certificate of Good Standing from a
+qualified Bar dated within one year of the appearance, as well as an affidavit stating
+the attorney has never been disbarred or suspended from the practice of law and is not
+currently under investigation or pending disciplinary action.
+#+end_quote
+Pro hac vice counsel must file a certificate dated within the preceding year and the
+specified disciplinary-status affidavit.
+
+** Pro hac vice counsel must be admitted before oral argument
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-argument-admission
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: Rule 12.2(a), p. 18
+:END:
+#+begin_quote
+Counsel must be formally admitted to the Bar of this Court prior to making an oral
+argument to the Court.
+#+end_quote
+Pro hac vice counsel must complete formal admission before arguing.
+
+** A notice of appearance is required for capital-case successor defense counsel
+:PROPERTIES:
+:RULE_ID: capital-successor-appearance
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: successor appellate defense counsel in a capital case
+:LOCATOR: Rule 12.3, p. 19
+:END:
+#+begin_quote
+Additionally, the successor appellate defense counsel must submit to this Court a
+Notice of Appearance in accordance with this rule within 7 days of assignment to the
+case or retention by the appellant.
+#+end_quote
+Successor defense counsel in a capital case must file an appearance within seven days.
+
+** File papers with the Clerk in the manner required by Service Court rules
+:PROPERTIES:
+:RULE_ID: filing-method
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13(a), p. 19
+:END:
+#+begin_quote
+A notice of appearance, pleading, or other paper required or permitted to be filed
+with the Court must be filed with the Clerk of that Court in such place and manner as
+may be required by Service Court rules.
+#+end_quote
+Papers must be filed with the Clerk using the applicable Service Court procedure.
+
+** Serve every counsel of record at or before filing
+:PROPERTIES:
+:RULE_ID: service-at-filing
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: Rule 13(b), p. 19
+:END:
+#+begin_quote
+At or before the filing of any pleading or other paper relative to a case, a copy
+thereof shall be served on all counsel of record, including amicus curiae counsel.
+#+end_quote
+Serve all counsel of record, including amicus counsel, no later than filing.
+
+** Electronic service is complete on transmission
+:PROPERTIES:
+:RULE_ID: electronic-service-time
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13(c), p. 19
+:END:
+#+begin_quote
+Service by electronic means is complete upon transmission.
+#+end_quote
+Electronic service takes effect when transmitted.
+
+** Non-electronic service is complete on receipt
+:PROPERTIES:
+:RULE_ID: non-electronic-service-time
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13(c), p. 19
+:END:
+#+begin_quote
+If transmitted by mail or by other non-electronic means, service is complete upon
+receipt.
+#+end_quote
+Mail and other non-electronic service takes effect when received.
+
+** Use the Court's prescribed filing email
+:PROPERTIES:
+:RULE_ID: electronic-filing-address
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.1, p. 19
+:END:
+#+begin_quote
+The prescribed method for filing documents with the Court 1s electronic filing at the
+following e-mail address:
+
+       usarmy. pentagon.hqda-otjag. mbx.clerk-of-court-efiling@army.mil
+#+end_quote
+Electronic filings go to the Clerk's designated email address. No other electronic
+filing method is accepted without the Clerk's permission.
+
+** Paper filing generally requires a motion granted by the Court
+:PROPERTIES:
+:RULE_ID: paper-filing-permission
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.1, p. 19
+:END:
+#+begin_quote
+Except as provided in Rule 6.9, 6.10 and 6.12, paper filings shall only be permitted
+by motion, granted by the Court.
+#+end_quote
+Outside the listed sealed or classified matters, paper filing requires a granted motion.
+
+** Electronic filings must be a single formatted PDF
+:PROPERTIES:
+:RULE_ID: electronic-filing-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.2, p. 20
+:END:
+#+begin_quote
+Any filing submitted electronically shall be converted into a single .pdf formatted
+file (without scanning, if practical, to reduce overall file size), typed, and double-spaced.
+#+end_quote
+Submit each electronic filing as one typed, double-spaced PDF; avoid scanning when practical.
+
+** Electronic filings must use the specified font, paper size, and margins
+:PROPERTIES:
+:RULE_ID: electronic-filing-page-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.2, p. 20
+:END:
+#+begin_quote
+The filing will use a font of Times New Roman 14-point so as to produce a clear black
+image on a single-side of white 8.5-inch by 11-inch paper. The margins shall be set to
+1-inch on all four sides.
+#+end_quote
+Use 14-point Times New Roman, 8.5-by-11-inch white pages, and one-inch margins.
+
+** Combine appendices and attachments into the filed PDF
+:PROPERTIES:
+:RULE_ID: electronic-filing-attachments
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.2, p. 20
+:END:
+#+begin_quote
+Any appendix or attachment to the pleading will be combined with the pleading into a
+single .pdf file and submitted as a single document.
+#+end_quote
+Include appendices and attachments in the same PDF as the pleading.
+
+** Use the required filing name in the email subject and PDF filename
+:PROPERTIES:
+:RULE_ID: filing-name-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.2(a), (c), p. 20
+:END:
+#+begin_quote
+LAST NAME-ACMIS Number-Filing Title-(YYMMDD)
+#+end_quote
+Use the prescribed last-name, ACMIS number, filing title, and date pattern for both
+the subject line and PDF filename.
+
+** Each filing email must include the prescribed transmission and service certification
+:PROPERTIES:
+:RULE_ID: email-filing-certification
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.2(b), p. 20
+:END:
+#+begin_quote
+I hereby certify the following documents were transmitted on the date/time of this
+message.
+
+              LAST NAME-ACMIS Number-Filing Title-(YYMMDD)
+
+       [X] attachment(s) were served.
+
+       Please acknowledge receipt of this message.
+#+end_quote
+The email narrative must certify transmission, identify the filing, state the number
+of served attachments, and request acknowledgment.
+
+** Send each filing in a separate email
+:PROPERTIES:
+:RULE_ID: one-filing-per-email
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.2(e), p. 20
+:END:
+#+begin_quote
+Each filing with the court must be submitted in a separate email. Multiple filings with
+the Court in a single email will not be accepted.
+#+end_quote
+Submit each filing in its own email.
+
+** Paper filings must use the specified format and include two copies
+:PROPERTIES:
+:RULE_ID: paper-filing-format-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: copies
+:LOCATOR: Rule 13.3, p. 21
+:END:
+#+begin_quote
+Any filing submitted in paper shall be printed single-sided, typed, double-spaced, using
+Times New Roman 14-point, with 1 inch margins so as to produce a clear black image on
+white 8.5-inch by 11-inch paper. The margins shall be set to 1 inch on all four sides.
+See Rule 13.2. Two copies of the filing shall also be provided
+#+end_quote
+Permitted paper filings use the specified type and page format and include two copies.
+
+** Paper filings must be single-sided, except joint appendices over 100 pages
+:PROPERTIES:
+:RULE_ID: paper-single-sided
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.3, p. 21
+:END:
+#+begin_quote
+The document shall be printed single-sided; double-sided printing is not permitted,
+except under Rule 25.2 for Joint Appendices.
+#+end_quote
+Paper documents are single-sided unless the joint-appendix exception applies.
+
+** Facsimile filings require Clerk authorization and are limited to 25 pages
+:PROPERTIES:
+:RULE_ID: fax-filing-limits
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: Rule 13.4, p. 21
+:END:
+#+begin_quote
+Facsimile filing is highly disfavored and requires authorization by the Clerk of Court.
+Upon permission from the Clerk of Court, any filing not exceeding 25 pages in length
+in its entirety may be filed by facsimile transmission.
+#+end_quote
+A fax filing needs Clerk authorization and cannot exceed 25 pages.
+
+** Serve all counsel of record and document service
+:PROPERTIES:
+:RULE_ID: service-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.5, p. 22
+:END:
+#+begin_quote
+Pleadings shall be served on all counsel of record, including civilian defense counsel,
+amicus curiae counsel, and counsel for the victim filing an interlocutory appeal of a
+trial ruling, and will be evidenced in the document by use of the certificate format
+noted below.
+#+end_quote
+Serve all counsel of record, including the listed civilian, amicus, and victim counsel,
+and show service in the document.
+
+** Place the proof-of-service certificate on the page after the signature
+:PROPERTIES:
+:RULE_ID: certificate-placement
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.6, p. 22
+:END:
+#+begin_quote
+The Proof of Service attestation shall be made by a Certificate of Service attestation
+on the next page after the signature block of the counsel submitting said pleading.
+#+end_quote
+Put the certificate of service on the page immediately following counsel's signature block.
+
+** Civilian service certificates must reflect contemporaneous service on associated military counsel
+:PROPERTIES:
+:RULE_ID: civilian-service-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: service is upon civilian counsel who has associated military counsel
+:LOCATOR: Rule 13.6, p. 22
+:END:
+#+begin_quote
+When service is upon civilian counsel, the certificate must reflect contemporaneous
+service on associated military counsel, if any.
+#+end_quote
+When serving civilian counsel, show contemporaneous service on any associated military counsel.
+
+** A filing returned for correction does not toll its deadline
+:PROPERTIES:
+:RULE_ID: returned-filing-deadline
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 13.7, p. 22
+:END:
+#+begin_quote
+Returned filings will not be attached to the record of trial and will not serve to toll
+the filing deadline.
+#+end_quote
+A returned filing does not stop the filing clock.
+
+** Correct returned filings within 48 hours to avoid being treated as late
+:PROPERTIES:
+:RULE_ID: returned-filing-correction
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 13.7, p. 22
+:END:
+#+begin_quote
+Pleadings returned for errors may be corrected and re-filed within 48 hours of the
+email notification from the Court; if timely corrected, such pleadings will not be
+considered out of time.
+#+end_quote
+Counsel may correct and refile an erroneous pleading within 48 hours after notice;
+timely correction is not considered out of time.
+
+** Formal papers must be signed and include the required signer information
+:PROPERTIES:
+:RULE_ID: signature-information
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 14, p. 23
+:END:
+#+begin_quote
+All formal papers shall be signed, either by hand or electronically, and shall include,
+at a minimum, the signer's name, military grade (if applicable), email address, and the
+capacity in which the paper is signed.
+#+end_quote
+Every formal paper needs a handwritten or electronic signature with the listed identifying details.
+
+** Signatures certify truth, good faith, and no unnecessary delay
+:PROPERTIES:
+:RULE_ID: signature-certification
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 14, p. 23
+:END:
+#+begin_quote
+Such signature constitutes a certification that the statements made therein are true
+and correct to the best of the knowledge, information, and belief of the person or
+persons signing the paper and that the paper is filed in good faith and not for purposes
+of unnecessary delay.
+#+end_quote
+Signing certifies the statements to the signer's knowledge and that the paper is filed
+in good faith without unnecessary delay.
+
+** Non-federal civilian counsel and pro se appellants must provide contact details
+:PROPERTIES:
+:RULE_ID: civilian-signature-details
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 14.1, p. 23
+:END:
+#+begin_quote
+Non-federal civilian counsel or an appellant proceeding pro se must also include the
+name of law firm (if applicable), mailing address, telephone number, and email address
+below the signature line of each filing.
+#+end_quote
+Each filing signed by non-federal civilian counsel or a pro se appellant must include
+the listed contact information below the signature.
+
+** Compute deadlines by excluding the triggering day and extending when the last day is closed
+:PROPERTIES:
+:RULE_ID: time-computation
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 15, p. 23
+:END:
+#+begin_quote
+In computing any period of time prescribed or allowed by these rules, order of the
+Court, or any applicable statute, the day of the act, event or default after which the
+designated period of time begins to run is not to be included. The last day of the period
+so computed is to be included, unless it is a Saturday, Sunday, or legal holiday, or a
+day on which the Court is closed when the act to be done is the filing of a paper with
+the Court, in which event the period runs until the end of the next day that is not a
+Saturday, Sunday, holiday, or day on which the Court is closed.
+#+end_quote
+Exclude the triggering day. If the last day for filing falls on a weekend, holiday, or
+court closure, the period runs through the next open day.
+
+** Unless otherwise specified, days means calendar days
+:PROPERTIES:
+:RULE_ID: days-calendar-days
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 15, p. 23
+:END:
+#+begin_quote
+Unless specified otherwise, "days" indicates calendar days.
+#+end_quote
+Unqualified day counts use calendar days.
+
+** A withdrawal of appellate review requires a signed appellant-and-counsel document
+:PROPERTIES:
+:RULE_ID: withdrawal-signatures
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 16.1(b), p. 24
+:END:
+#+begin_quote
+The motion must be accompanied by a document executed by both appellant and a
+detailed trial defense counsel, civilian counsel, or appellate defense counsel. The
+document must be dated and signed both by counsel and appellant.
+#+end_quote
+An appellate-review withdrawal motion needs a dated document signed by both the
+appellant and qualifying defense counsel.
+
+** Withdrawal requires the appellant to be informed of appellate rights and consequences
+:PROPERTIES:
+:RULE_ID: withdrawal-informed
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 16.1(b), p. 24
+:END:
+#+begin_quote
+The Court will not accept a withdrawal until the accused/appellant is fully informed of
+his/her appellate rights and of the consequences of withdrawing from appellate review
+and the request for withdrawal must be in substantial compliance with R.C.M. 1115.
+#+end_quote
+The appellant must be fully informed, and the request must substantially comply with
+R.C.M. 1115, before the Court accepts withdrawal.
+
+** Supplemental appellant briefs require leave and good cause
+:PROPERTIES:
+:RULE_ID: supplemental-brief-leave
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:LOCATOR: Rule 17.1(e), p. 25
+:END:
+#+begin_quote
+Any Supplemental Brief on Behalf of Appellant must be submitted by Motion for Leave
+to File, showing good cause for the delayed filing.
+#+end_quote
+An appellant seeking to file a supplemental brief must move for leave and show good cause.
+
+** Classified material must be filed on paper as a supplemental filing
+:PROPERTIES:
+:RULE_ID: classified-filing-method
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 17.2(a), p. 25
+:END:
+#+begin_quote
+Briefs that include classified material will not be filed electronically. If such material
+needs to be filed, it will be submitted to the Court on paper as a supplemental filing to
+the document in which the material would otherwise appear.
+#+end_quote
+Do not electronically file classified content; submit it on paper as a supplement.
+
+** Sealed-record content in a pleading requires leave by motion
+:PROPERTIES:
+:RULE_ID: sealed-record-leave
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 17.2(b), p. 25
+:END:
+#+begin_quote
+If it is necessary in a particular case to include matters from the sealed portion of a
+record of trial in a pleading, counsel shall, by motion, seek leave of the Court to include
+sealed matters in the pleadings.
+#+end_quote
+Counsel must obtain leave by motion before including sealed-record material in a pleading.
+
+** A sealed-content motion must identify the material and explain necessity
+:PROPERTIES:
+:RULE_ID: sealed-content-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 17.2(b), p. 25
+:END:
+#+begin_quote
+Such motion must specify the pages or items within the sealed exhibit from which
+counsel seeks to extract information for inclusion in the pleadings. Counsel must show
+good cause why the pleadings must include information contained in the sealed portion
+of the record and why it is not sufficient to reference the sealed item in a manner that
+does not reveal the content of the sealed record.
+#+end_quote
+Identify the sealed pages or items, show good cause, and explain why a non-revealing
+reference will not suffice.
+
+** File a granted sealed-content pleading on paper under seal and file a redacted electronic version
+:PROPERTIES:
+:RULE_ID: sealed-pleading-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 17.2(b), p. 26
+:END:
+#+begin_quote
+If the Court grants the motion, counsel shall file the pleadings in paper, sealed, with
+the Clerk of Court and electronically file a redacted version of the pleading, removing
+any matters excerpted or derived solely from the sealed portion of the record of trial.
+#+end_quote
+After leave, file the complete pleading on paper under seal and an electronic version
+redacted to remove sealed-derived content.
+
+** Do not include private or sensitive information without prior approval
+:PROPERTIES:
+:RULE_ID: sensitive-information-approval
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 17.2(c), p. 26
+:END:
+#+begin_quote
+Counsel shall refrain from using private and sensitive information in all pleadings
+unless prior approval from the Court has been received.
+#+end_quote
+Pleadings must omit private or sensitive information unless the Court approved its use.
+
+** Redact specified personal identifiers from filings
+:PROPERTIES:
+:RULE_ID: personal-identifier-redactions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 17.2(c)(1)-(7), pp. 26-27
+:END:
+#+begin_quote
+The following specific information shall be removed from any filing:
+
+   (1) Names of complainants, victims, law enforcement agents, and, when referencing
+   testimony provided during a closed session of the trial, witnesses. If an identifier is
+   used, use only the rank and initials of complainants, victims, law enforcement
+   agents, and witnesses;
+
+   (2) Social Security Numbers. If an individual's social security number is relevant,
+   use only the last four digits;
+
+   (3) Financial account information. If financial account numbers are relevant, use
+   only the last four digits;
+
+   (4) Home addresses. If a home address is relevant, use only the city and state;
+
+   (5) Telephone numbers. If a telephone number is relevant, use only the last four
+   digits;
+
+   (6) Personal e-mail addresses. If a personal e-mail address is relevant, use only the
+   first two characters and domain separated by asterisks (e.g.a2***@msn.com):
+
+   (7) Dates of birth. If a named individual's date of birth is relevant, use only the
+   year, unless birth month is relevant to the charged offense.
+#+end_quote
+Remove the listed names and identifiers, using only the limited substitute information
+specified when relevant.
+
+** Move promptly to strike or seek other relief for a violation of the privacy rule
+:PROPERTIES:
+:RULE_ID: privacy-violation-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 17.2(d), p. 27
+:END:
+#+begin_quote
+Motions to Strike a Brief or to request other relief for violation of this rule must be
+filed as soon as possible, and ordinarily within 7 days from the date of the filing in
+question.
+#+end_quote
+Seek relief as soon as possible, ordinarily within seven days after the offending filing.
+
+** Briefs over 30 pages must include contents and authorities tables
+:PROPERTIES:
+:RULE_ID: brief-tables-over-30
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CONDITION: brief exceeds 30 pages
+:LOCATOR: Rule 17.3(a)-(b), p. 27
+:END:
+#+begin_quote
+Any brief in excess of 30 pages must include a table of contents contained therein,
+along with a table of cases (alphabetically arranged), statutes and other authorities
+cited, and references to the pages of the brief where cited.
+#+end_quote
+A brief exceeding 30 pages must include a contents table and an alphabetized table of
+cases, statutes, and other authorities with page references.
+
+** Briefs may not exceed 50 pages without leave and good cause
+:PROPERTIES:
+:RULE_ID: brief-50-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:VALUE: 50
+:UNIT: pages
+:LOCATOR: Rule 17.3(b), p. 27
+:END:
+#+begin_quote
+Briefs must not exceed 50 pages in length excluding tables and appendices; however,
+under extraordinary circumstances, counsel may submit a Motion for Leave to File Brief
+Exceeding 50 Pages demonstrating good cause to exceed the page limit.
+#+end_quote
+Briefs have a 50-page limit excluding tables and appendices; exceeding it requires
+extraordinary circumstances and a motion showing good cause.
+
+** An appellee must respond to an allowed supplemental appellant brief within 30 days
+:PROPERTIES:
+:RULE_ID: supplemental-brief-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: court grants leave to file appellant's supplemental brief
+:LOCATOR: Rule 17.1(e), p. 25
+:END:
+#+begin_quote
+If the motion is granted, the appellee must file a response within 30 days.
+#+end_quote
+An appellee must respond within 30 days after leave to file the supplemental brief is granted.
+
+** An accused's brief is due within 60 days after referral notice
+:PROPERTIES:
+:RULE_ID: accused-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 18(d), p. 28
+:END:
+#+begin_quote
+Any brief for an accused shall be filed within 60 days after appellate counsel has been
+notified that the Judge Advocate General has referred the record to the Court.
+#+end_quote
+The accused's brief is due 60 days after appellate counsel receives notice of referral.
+
+** The United States' answer is due within 30 days after the accused's brief
+:PROPERTIES:
+:RULE_ID: government-answer-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: Judge Advocate General directed government appellate counsel to represent the United States
+:LOCATOR: Rule 18(d), p. 28
+:END:
+#+begin_quote
+If the Judge Advocate General has directed appellate government counsel to represent
+the United States, such counsel shall file an answer on behalf of the United States
+within 30 days after any brief and assignments of error have been filed on behalf of
+the accused.
+#+end_quote
+When government counsel is directed to appear, the answer is due within 30 days after
+the accused files a brief and assignments of error.
+
+** An accused may reply within seven days after the response brief
+:PROPERTIES:
+:RULE_ID: accused-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 18(d), p. 28
+:END:
+#+begin_quote
+Appellate counsel for an accused may file a reply brief no later than 7 days after the
+filing of a response brief on behalf of the United States.
+#+end_quote
+The accused may file a reply within seven days after the government's response.
+
+** A represented accused may not file pro se submissions
+:PROPERTIES:
+:RULE_ID: no-pro-se-when-represented
+:TOPIC: pro-se
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: accused is represented by counsel who appeared in the matter
+:LOCATOR: Rule 18(c)(2), p. 28
+:END:
+#+begin_quote
+An accused who is represented by counsel who has made an appearance in a matter
+before the Court may not file pro se submissions.
+#+end_quote
+An accused with appearing counsel cannot file submissions on their own behalf.
+
+** Submit Grostefon issues with the accused's brief unless the Court grants prior leave
+:PROPERTIES:
+:RULE_ID: grostefon-timing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief
+:LOCATOR: Rule 18.2(c), p. 28
+:END:
+#+begin_quote
+Absent prior leave of the Court, Grostefon issues shall be submitted at the same time
+as appellant's brief.
+#+end_quote
+Submit personal issues with the appellant's brief unless prior leave permits later filing.
+
+** Extraordinary-relief petitions are due promptly and no later than 20 days after learning of the challenged action
+:PROPERTIES:
+:RULE_ID: writ-petition-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-writ
+:VALUE: 20
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: except habeas corpus and error coram nobis petitions
+:LOCATOR: Rule 19(b)(1), p. 29
+:END:
+#+begin_quote
+A petition for extraordinary relief shall be filed as soon as possible but, in any event,
+no later than 20 days after the petitioner learns of the action complained of. This does
+not, however, apply to petitions for writs of habeas corpus or error coram nobis, which
+may be filed at any time.
+#+end_quote
+File promptly and within 20 days of learning of the challenged action, except that
+habeas and coram nobis petitions may be filed at any time.
+
+** An extraordinary-relief petition must include the required history, facts, issues, relief, and jurisdictional showing
+:PROPERTIES:
+:RULE_ID: writ-petition-contents
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Rule 19(b)(2), pp. 29-30
+:END:
+#+begin_quote
+A petition for extraordinary relief shall contain, at a minimum, the following:
+
+      (A) A history of the case including whether prior actions have been filed or
+      are pending for the same relief in the Court or any other court and the
+      disposition or status of such actions;
+
+      (B) A concise and objective statement of all facts relevant to the issue
+      presented and of any pertinent opinion, order, or ruling;
+
+      (C) A copy of any order or opinion or any parts of the record that may be
+      essential to understand the matters set forth in the petition;
+
+      (D) A statement of the issue(s);
+
+      (E) The specific relief sought;
+
+      (F) In the case of a petition filed in the course of an ongoing proceeding, a
+      statement of whether a stay of proceedings is requested. A proceeding is
+      considered ongoing until it is docketed for appellate review pursuant to
+      Article 66, UCMJ;
+
+      (G) Reasons for granting the relief requested;
+
+      (H) The jurisdictional basis for relief sought and the reasons why the relief
+      sought cannot be obtained during the ordinary course of appellate review;
+      and
+
+      (I) If necessary and authorized under Article 70, UCMJ, a request for
+      appointment of appellate counsel.
+#+end_quote
+The petition must include the case history, relevant facts and materials, issues, relief,
+any stay request, reasons for relief, jurisdiction, and any authorized counsel request.
+
+** Caption an extraordinary-relief petition in the required form
+:PROPERTIES:
+:RULE_ID: writ-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Rule 19(b)(3), p. 30
+:END:
+#+begin_quote
+The petition for extraordinary relief shall be captioned "In Re [name of Petitioner]."
+#+end_quote
+Use the caption “In Re [name of Petitioner].”
+
+** Serve an extraordinary-relief petition on every respondent
+:PROPERTIES:
+:RULE_ID: writ-service
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Rule 19(c), p. 30
+:END:
+#+begin_quote
+A petitioner for extraordinary relief shall serve a copy of the petition on all
+respondents, to include any military judge whose decision, judgment, or order is the
+subject of the petition.
+#+end_quote
+Serve every respondent, including the military judge whose action is challenged.
+
+** A respondent may answer a writ petition only when the Court authorizes it
+:PROPERTIES:
+:RULE_ID: writ-response-permission
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: respondent
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Rule 19(f)(1), p. 30
+:END:
+#+begin_quote
+The respondent may not file a response to a writ petition unless the Court issues an
+order directing the respondent to show cause or granting leave to file a response.
+#+end_quote
+A respondent cannot answer unless directed to show cause or granted leave.
+
+** A writ answer is due within 20 days and a reply within seven days, unless otherwise specified
+:PROPERTIES:
+:RULE_ID: writ-briefing-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Rule 19(f)(1), p. 30
+:END:
+#+begin_quote
+In such cases, unless otherwise specified, the respondent may file an answer within 20
+days of receipt of the order and the petitioner may file a reply to the answer within 7
+days of receipt of the answer.
+#+end_quote
+Unless the Court sets another schedule, the authorized answer is due in 20 days and
+the petitioner's reply in seven days.
+
+** Writ petitions must be electronically filed and served on named parties
+:PROPERTIES:
+:RULE_ID: writ-filing-and-service-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Rule 19.2(a)-(b), p. 31
+:END:
+#+begin_quote
+A Petition for Extraordinary Relief and supporting briefs shall be filed electronically
+in accordance with Rules 13.2 and 17.5. Counsel and the Petitioner pro se may, upon
+receiving permission from the Court, file the petition and supporting briefs in paper
+form. See Rules 13.4. When doing so, it shall be filed in an original and 2 copies.
+#+end_quote
+File writ petitions and supporting briefs electronically unless the Court permits paper
+filing; permitted paper filings require an original and two copies. The petition must also
+include the specified certificates of service on named respondents and interested parties.
+
+** Amicus briefs require invitation or leave of Court
+:PROPERTIES:
+:RULE_ID: amicus-leave
+:TOPIC: other
+:PROPOSED_TOPIC: amicus-briefs
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: amicus-brief
+:LOCATOR: Rule 22(a), p. 35
+:END:
+#+begin_quote
+A brief of an amicus curiae may be filed (1) by invitation of the Court; or (2) by
+motion for leave to file granted by the Court.
+#+end_quote
+An amicus may file only by invitation or after obtaining leave by motion.
+
+** Amicus counsel must be admitted or appear pro hac vice
+:PROPERTIES:
+:RULE_ID: amicus-counsel-qualification
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: amicus-brief
+:LOCATOR: Rule 22(b), p. 35
+:END:
+#+begin_quote
+Only an attorney admitted to practice as a member of the Bar of the Court or an
+attorney appearing pro hac vice may file an amicus curiae brief.
+#+end_quote
+Only admitted or pro hac vice attorneys may file an amicus brief.
+
+** An amicus motion must state the movant's interest, relevance, and party consent
+:PROPERTIES:
+:RULE_ID: amicus-motion-contents
+:TOPIC: other
+:PROPOSED_TOPIC: amicus-briefs
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Rule 22(c), p. 35
+:END:
+#+begin_quote
+All motions and briefs filed under Rule 22(a)(2) must contain a statement of the
+movant's interest and why the matters asserted are relevant to the disposition of the
+case.
+#+end_quote
+The motion must explain the applicant's interest and why the proposed material matters.
+
+** Amicus briefs are generally due within 10 days after the supported party's brief
+:PROPERTIES:
+:RULE_ID: amicus-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: amicus-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 22.2, p. 35
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, a brief of amicus curiae in support of a party
+shall be filed no later than 10 days after that party has filed its brief.
+#+end_quote
+Unless the Court orders otherwise, file an amicus brief within ten days after the
+supported party's brief.
+
+** Amicus briefs must follow the rules and show service on all parties
+:PROPERTIES:
+:RULE_ID: amicus-format-service
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: amicus-brief
+:LOCATOR: Rule 22.2, p. 35
+:END:
+#+begin_quote
+Briefs of amicus curiae must be filed in accordance with the Courts rules and in the
+approved format. Such briefs must indicate service on all parties.
+#+end_quote
+Amicus briefs follow the Court's filing format and must indicate service on all parties.
+
+** A motion must state the specific relief and grounds
+:PROPERTIES:
+:RULE_ID: motion-contents
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23(a), p. 36
+:END:
+#+begin_quote
+All motions, unless made during the course of a hearing, shall state with particularity
+the relief sought and the grounds therefor.
+#+end_quote
+Outside a hearing, explain precisely what relief is sought and why.
+
+** Statements attached for the Court's consideration must be sworn or declared under penalty of perjury
+:PROPERTIES:
+:RULE_ID: attached-statement-form
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23(b), p. 36
+:END:
+#+begin_quote
+If a party desires to attach a statement of a person to the record for consideration by
+the Court on any matter, such statement shall be made either as an affidavit or as an
+unsworn declaration under penalty of perjury pursuant to 28 U.S.C. § 1746.
+#+end_quote
+An attached person's statement must be an affidavit or a § 1746 declaration.
+
+** Documents in another language must include a certified English translation
+:PROPERTIES:
+:RULE_ID: foreign-document-translation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23(b), p. 36
+:END:
+#+begin_quote
+All documents containing language other than English shall have attached a certified
+English translation.
+#+end_quote
+Attach a certified English translation to every non-English document.
+
+** A motion opposition is due within seven days unless another rule controls
+:PROPERTIES:
+:RULE_ID: motion-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 23(c), p. 36
+:END:
+#+begin_quote
+Unless prescribed otherwise by Service Court rules, any opposition to a motion shall be
+filed within 7 days after receipt of the motion by the opposing party.
+#+end_quote
+Unless Service Court rules provide otherwise, oppose a motion within seven days after receipt.
+
+** Unauthorized pleadings require a motion for leave
+:PROPERTIES:
+:RULE_ID: unauthorized-pleading-leave
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Rule 23(d), p. 37
+:END:
+#+begin_quote
+Any pleading not authorized or required by these or Service Court rules shall be
+accompanied by a motion for leave to file such pleading.
+#+end_quote
+Include a leave motion with a pleading that the rules neither authorize nor require.
+
+** Do not consolidate multiple motions into one pleading unless the rules allow it
+:PROPERTIES:
+:RULE_ID: separate-motions
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23.2(a), p. 37
+:END:
+#+begin_quote
+Except as otherwise provided by these Rules, counsel shall not consolidate more than
+one motion into one pleading.
+#+end_quote
+File motions separately unless another rule permits consolidation.
+
+** A motion's title must identify a consent motion
+:PROPERTIES:
+:RULE_ID: consent-motion-title
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: opposing counsel consents to the requested relief
+:LOCATOR: Rule 23.2(b), p. 37
+:END:
+#+begin_quote
+If opposing counsel consents to the relief requested in the motion, the title of the
+motion shall begin with the words "Consent Motion."
+#+end_quote
+When opposing counsel consents, begin the motion title with “Consent Motion.”
+
+** Motions must follow the prescribed format and include a service certificate
+:PROPERTIES:
+:RULE_ID: motion-format-certificate
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23.2, p. 37
+:END:
+#+begin_quote
+Each motion should be formatted in accordance with Rule 17.1 and Appendix C. Each
+motion must include the certificate of service attestation prescribed by 13.6.
+#+end_quote
+Format motions under Rule 17.1 and Appendix C and include a Rule 13.6 service certificate.
+
+** A motion must include the action block unless it seeks a dispositive order
+:PROPERTIES:
+:RULE_ID: motion-action-block
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion does not seek an order remanding or otherwise disposing of the case
+:LOCATOR: Rule 23.2, p. 37
+:END:
+#+begin_quote
+Motions that do not seek an order that would remand or otherwise dispose of a case
+before the court should include the action block shown below.
+#+end_quote
+Include the prescribed action block on a non-dispositive motion.
+
+** File an original and enough motion copies for the parties and Court
+:PROPERTIES:
+:RULE_ID: motion-copy-count
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23.2, p. 37
+:END:
+#+begin_quote
+In addition to the original, the motion must be filed in sufficient copies to permit
+return of a signed copy to the moving party, all opposing parties, including civilian
+counsel, and any amicus curiae.
+#+end_quote
+File enough copies, beyond the original, for the signed motion to be returned to each
+listed participant.
+
+** Move to attach material outside the record
+:PROPERTIES:
+:RULE_ID: extra-record-document-motion
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 23.3(a), p. 38
+:END:
+#+begin_quote
+Except as provided in paragraph (b), a party who wants the Court to consider a
+document that is not contained in the contents of the record of trial as defined in
+R.C.M. 1112(b) shall file a motion to the Court.
+#+end_quote
+Move to have the Court consider a document outside the record, subject to the listed exceptions.
+
+** Explain the relevance of each newly cited authority in a supplemental-citation motion
+:PROPERTIES:
+:RULE_ID: supplemental-authority-motion
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Rule 23.4, p. 38
+:END:
+#+begin_quote
+In the event relevant new law has been issued or discovered by counsel subsequent to
+the submission of their brief, answer, or reply, counsel shall supplement their filings by
+bringing the citation of a relevant authority to the attention of the Court in a motion to
+cite supplemental authorities. Such motions will briefly explain the relevance of each
+newly cited authority to the issues before the Court.
+#+end_quote
+After discovering relevant new law, move to cite it and briefly explain its relevance.
+
+** Responses to extension motions are due within two business days
+:PROPERTIES:
+:RULE_ID: extension-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: response to a motion for extension of time
+:LOCATOR: Rule 23.7, p. 39
+:END:
+#+begin_quote
+Unless otherwise specified by the Court, responses to motions for extensions of time
+must be filed within 2 business days after receipt by the responding party.
+#+end_quote
+Respond to an extension motion within two business days unless the Court sets another time.
+
+** Responses to other motions are due within seven calendar days
+:PROPERTIES:
+:RULE_ID: other-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: not an extension motion or contemporaneous oral-argument motion
+:LOCATOR: Rule 23.7, p. 39
+:END:
+#+begin_quote
+Responses to all other motions, except for a response to a motion for oral argument filed
+contemporaneously with a brief, must be filed within 7 calendar days after receipt by
+the responding party.
+#+end_quote
+Respond to other motions within seven calendar days unless the specified oral-argument
+exception applies or the Court directs otherwise.
+
+** Extension motions must be filed at least five days before the filing deadline, except reply briefs
+:PROPERTIES:
+:RULE_ID: extension-motion-advance-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: extension motion other than for a reply brief
+:LOCATOR: Rule 24.1(a), p. 39
+:END:
+#+begin_quote
+Except for reply briefs, any motion for extension shall be requested at least 5 days
+prior to the filing being due.
+#+end_quote
+Move for an extension at least five days before the due date, except for reply briefs.
+
+** Request a reply-brief extension at least one business day before it is due
+:PROPERTIES:
+:RULE_ID: reply-extension-advance-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: extension for a reply brief
+:LOCATOR: Rule 24.1(a), p. 39
+:END:
+#+begin_quote
+Motions for extension of time to file reply briefs shall be requested at least 1 business
+day prior to the filing being due.
+#+end_quote
+Move for a reply-brief extension at least one business day before the deadline.
+
+** An extension request must identify its sequence and original and current due dates
+:PROPERTIES:
+:RULE_ID: extension-motion-identifiers
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 24.1(a), p. 39
+:END:
+#+begin_quote
+Each motion for extension of time shall note whether it is the first, second, third, or
+subsequent such motion in the case, and include the original and current due dates.
+#+end_quote
+State which extension request it is and provide the original and current deadlines.
+
+** The original deadline remains in force until an extension is granted
+:PROPERTIES:
+:RULE_ID: extension-deadline-remains
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 24.1(a), p. 39
+:END:
+#+begin_quote
+Until a motion for an extension of time has been granted, the original filing deadline
+remains in effect.
+#+end_quote
+Filing an extension motion does not change the deadline unless the Court grants it.
+
+** An extension motion must show particularized necessity and state its length
+:PROPERTIES:
+:RULE_ID: extension-motion-showing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 24.1(b), p. 39
+:END:
+#+begin_quote
+Except for those motions for an extension of time permitted by Rule 24.2 to be
+consolidated, all such motions require a particularized showing of necessity for the
+extension, and shall state the length of extension sought which, in any event, shall not
+exceed 30 days.
+#+end_quote
+An ordinary extension motion must explain the specific need and requested duration,
+which cannot exceed 30 days.
+
+** An out-of-time extension motion must be titled and served on the panel commissioner
+:PROPERTIES:
+:RULE_ID: out-of-time-extension-service
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 24.3, p. 40
+:END:
+#+begin_quote
+Any motion for extension of time not filed at least 5 days prior to the filing being due
+will be titled as a motion filed out of time. The proponent of such a motion shall, via
+email, serve a copy of the motion on the commissioner of the panel to which the case
+is assigned.
+#+end_quote
+Label a late extension motion as out of time and email it to the assigned panel commissioner.
+
+** An out-of-time extension motion must explain good cause for lateness
+:PROPERTIES:
+:RULE_ID: out-of-time-extension-cause
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 24.3, p. 40
+:END:
+#+begin_quote
+Good cause shall be shown as to why the filing was submitted out of time.
+#+end_quote
+Explain why the extension request itself was filed late.
+
+** An extension motion does not toll the deadline automatically
+:PROPERTIES:
+:RULE_ID: extension-does-not-toll
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 24.3, p. 40
+:END:
+#+begin_quote
+The filing of a motion for extension of time does not automatically toll the filing
+deadline, and counsel should not presume such motion will be granted by the Court.
+#+end_quote
+The deadline remains operative unless and until an extension is granted.
+
+** Move for oral argument within seven days after the government's answer
+:PROPERTIES:
+:RULE_ID: oral-argument-motion-deadline
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 25, p. 40
+:END:
+#+begin_quote
+The motion of a party for oral argument shall be made no later than 7 days after the
+filing of an answer to an appellant's brief.
+#+end_quote
+Move for oral argument no later than seven days after the answer to the appellant's brief.
+
+** An oral-argument motion must identify the issues for argument
+:PROPERTIES:
+:RULE_ID: oral-argument-issues
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 25, p. 40
+:END:
+#+begin_quote
+Such motion shall identify the issue(s) upon which counsel seek argument.
+#+end_quote
+Identify the issues counsel wants to argue.
+
+** Notify the Court of a conflicting court appearance within two days of the hearing notice
+:PROPERTIES:
+:RULE_ID: oral-argument-conflict-notice
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: the hearing calendar conflicts with counsel's appearance in another court
+:LOCATOR: Rule 25.1, p. 41
+:END:
+#+begin_quote
+If the Court's calendar conflicts with that of another Court in which said counsel is
+scheduled to appear, counsel shall so notify the Court, orally or in writing, within 2
+days after this Court's Notice of Hearing is issued.
+#+end_quote
+Notify the Court of the conflict within two days after its hearing notice.
+
+** A joint appendix is due at least ten days before oral argument
+:PROPERTIES:
+:RULE_ID: joint-appendix-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 25.2(a), p. 41
+:END:
+#+begin_quote
+In all cases in which this Court hears oral argument, no later than 10 days prior to the
+date of the oral argument or from the date of issuance of the notice of hearing,
+whichever is earlier, the parties shall file before this Court four printed copies of a
+Joint Appendix.
+#+end_quote
+For oral argument, the parties must file four printed joint-appendix copies by the earlier
+of ten days before argument or ten days after the hearing notice.
+
+** A joint appendix must contain the materials needed for argument and follow the required format
+:PROPERTIES:
+:RULE_ID: joint-appendix-content-format
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: Rule 25.2(b)-(c), pp. 41-42
+:END:
+#+begin_quote
+The Joint Appendix shall contain:
+
+       (1) The notice of hearing
+
+       (2) All briefs and required attachments filed in this case, including reply briefs.
+
+       (3) The promulgating order and the charge sheet(s).
+
+       (4) The index to the record of trial.
+
+       (5) Relevant portions of the pleadings, charges, and findings from the proceeding
+       below to assist the judges in resolving the issues addressed at oral argument.
+
+      (6) Other parts of the record of trial to which the parties wish to direct the Court's
+      attention to assist the judges in resolving the issues addressed at oral argument.
+
+      (7) Relevant extracts of UCMJ articles, rules, and regulations.
+#+end_quote
+Include the hearing notice, briefs and attachments, record index, relevant trial materials,
+and relevant law. The appendix must also use the specified paper, binding, contents, and
+pagination format.
+
+** If the parties cannot agree on the joint appendix, serve record designations within five days of its due date
+:PROPERTIES:
+:RULE_ID: joint-appendix-designations
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: parties do not agree on joint-appendix contents
+:LOCATOR: Rule 25.2(d), p. 42
+:END:
+#+begin_quote
+In the absence of agreement, the parties must, within 5 days of the Joint Appendix due
+date, serve on each other a designation of the parts of the record to be included in the
+Joint Appendix.
+#+end_quote
+Without agreement, serve the proposed record portions within five days after the appendix due date.
+
+** Each side ordinarily has 30 minutes for oral argument
+:PROPERTIES:
+:RULE_ID: oral-argument-time
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 30
+:UNIT: minutes
+:LOCATOR: Rule 25.3(a), p. 42
+:END:
+#+begin_quote
+Unless the Court specifies otherwise, each side will be allotted 30 minutes to present
+oral argument.
+#+end_quote
+Unless the Court orders otherwise, each side receives 30 minutes.
+
+** Additional argument time requires a motion showing good cause
+:PROPERTIES:
+:RULE_ID: additional-argument-time
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 25.3(a), p. 42
+:END:
+#+begin_quote
+Counsel desiring additional time shall show good cause by Motion for Leave to Exceed
+Time Limit for Oral Argument.
+#+end_quote
+Move for leave and show good cause to obtain extra argument time.
+
+** Only one counsel may argue for each party unless the Court grants leave
+:PROPERTIES:
+:RULE_ID: one-arguing-counsel
+:TOPIC: oral-argument
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: Rule 25.3(b), p. 42
+:END:
+#+begin_quote
+Only one counsel may present oral argument for each party. Any party wishing to
+deviate from this rule must obtain leave of the Court by motion.
+#+end_quote
+One counsel argues for each party unless the party obtains leave by motion.
+
+** Turn off electronic alert devices in the courtroom
+:PROPERTIES:
+:RULE_ID: courtroom-devices-off
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: Rule 25.3(b), p. 42
+:END:
+#+begin_quote
+Cellular telephones, watch alarms, and other similar devices, will be turned off.
+#+end_quote
+Turn off phones, watch alarms, and similar devices in the courtroom.
+
+** Recording devices are prohibited absent prior Court approval
+:PROPERTIES:
+:RULE_ID: courtroom-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 25.3(b), p. 42
+:END:
+#+begin_quote
+Recording devices (audio recording devices, cameras, video cameras, phone cameras,
+web cameras, and similar devices) are prohibited unless the Court grants prior approval.
+#+end_quote
+Do not use recording equipment in court without prior approval.
+
+** Supplemental authority before argument requires leave and must be filed five business days before argument
+:PROPERTIES:
+:RULE_ID: supplemental-authority-preargument
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 25.5(a), p. 43
+:END:
+#+begin_quote
+Supplemental citations of authority may be submitted electronically in accordance with
+Rule 13.2 and 13.3 by Motion for Leave to File no later than 5 business days prior to
+oral argument unless otherwise authorized by the Court.
+#+end_quote
+Move for leave to file supplemental authority at least five business days before argument,
+unless the Court authorizes another time.
+
+** A party may move within two business days after argument for a memorandum or supplemental authority
+:PROPERTIES:
+:RULE_ID: supplemental-authority-postargument
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: Rule 25.5(b), p. 43
+:END:
+#+begin_quote
+Within 2 business days following oral argument, counsel may submit a Motion for Leave
+to File a Memorandum of Argument or for a Motion for Leave to File a Supplemental
+Citation of Authority for any argument or citation made during the hearing that was
+not set forth in the brief filed prior to argument.
+#+end_quote
+Within two business days after argument, counsel may seek leave to file a memorandum
+or authority raised at argument but absent from the brief.
+
+** A party may suggest en banc consideration within the prescribed period
+:PROPERTIES:
+:RULE_ID: en-banc-suggestion-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 27(b), p. 44
+:END:
+#+begin_quote
+In cases being reviewed pursuant to Article 66, UCMJ, a suggestion for en bane
+consideration must be filed with the Court within 7 days after the United States files its
+answer to the assignments of error, or the appellant files a reply under Rule 18(d). In
+other proceedings, the suggestion must be filed with the party's initial pleading, or
+within 7 days after the response thereto is filed.
+#+end_quote
+Article 66 suggestions are due within seven days after the government's answer or
+appellant's reply; in other proceedings file with the initial pleading or within seven days
+after the response.
+
+** An en banc suggestion must state its specific basis and follow filing and service rules
+:PROPERTIES:
+:RULE_ID: en-banc-suggestion-contents
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 27.2(a)(1), p. 45
+:END:
+#+begin_quote
+A party's Suggestion for Consideration by the Court en bane will be filed in
+conformance with the requirements of Rules 13.1 and Rule 13.2 including the
+requirements for service. For cases filed under 17.2 the Court may direct submission
+of additional copies of any pleading by either party. The suggestion shall state with
+specificity the basis upon which the consideration or reconsideration en bane is
+requested.
+#+end_quote
+Comply with filing and service requirements and state specifically why en banc
+consideration or reconsideration is sought.
+
+** A response to an en banc suggestion is due within seven days
+:PROPERTIES:
+:RULE_ID: en-banc-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 27.3, p. 46
+:END:
+#+begin_quote
+The Court permits a party to file a response to a suggestion for consideration or
+reconsideration en bane. Such response shall be filed within 7 calendar days from the
+original suggestion.
+#+end_quote
+A party may respond within seven calendar days after the suggestion.
+
+** A reconsideration motion must state jurisdictional facts
+:PROPERTIES:
+:RULE_ID: reconsideration-deadline-and-contents
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 31(b)-(c), pp. 51-52
+:END:
+#+begin_quote
+A motion for reconsideration shall briefly and directly state the grounds for
+reconsideration, including a statement of facts showing jurisdiction in the Court.
+#+end_quote
+Briefly state the grounds and facts establishing the Court's jurisdiction.
+
+** A reconsideration motion is due within 30 days after receipt
+:PROPERTIES:
+:RULE_ID: reconsideration-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 31(b), p. 51
+:END:
+#+begin_quote
+within 30 days after receipt by counsel
+#+end_quote
+An appellant represented by counsel must move within 30 days after counsel receives
+the decision; an unrepresented appellant's period runs from the appellant's receipt.
+
+** A reply to a reconsideration motion is due within seven days
+:PROPERTIES:
+:RULE_ID: reconsideration-reply
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 31(c), p. 52
+:END:
+#+begin_quote
+A reply to the motion for reconsideration will be received by the Court only if filed
+within 7 days of receipt of a copy of the motion.
+#+end_quote
+The respondent may reply within seven days after receiving the motion.
+
+** A terminating-decision reconsideration motion must identify service, challenged portions, grounds, and other-court jurisdiction
+:PROPERTIES:
+:RULE_ID: terminating-reconsideration-contents
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 31.2(a), p. 52
+:END:
+#+begin_quote
+A motion for reconsideration must state the date on which the party was served with a
+copy of the Court's prior decision, which portions of the decision the moving party
+seeks to have reconsidered, the basis for reconsideration, and whether any other court
+has acquired jurisdiction over the case.
+#+end_quote
+For a terminating decision, identify the service date, challenged portions, grounds, and
+whether another court has acquired jurisdiction.
+
+** A motion to reconsider an interlocutory order must identify the order and other-court jurisdiction
+:PROPERTIES:
+:RULE_ID: interlocutory-reconsideration-contents
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 31.1, p. 52
+:END:
+#+begin_quote
+A motion for reconsideration must state with particularity the interlocutory order the
+moving party seeks to have reconsidered, and whether any other court has acquired
+jurisdiction over the case.
+#+end_quote
+Identify the interlocutory order precisely and state whether another court has jurisdiction.
+
+** Counsel must notify the Clerk promptly when a case is also pending in another court
+:PROPERTIES:
+:RULE_ID: parallel-case-notice
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 34.1(e), p. 55
+:END:
+#+begin_quote
+Appellate counsel shall promptly inform the Clerk of Court if a case that is presently
+before the Court is also pending before any other court.
+#+end_quote
+Tell the Clerk promptly if the same case is pending in another court.
+
+** Appeal from contempt requires a notice within 20 days and a concise statement of grounds
+:PROPERTIES:
+:RULE_ID: contempt-appeal-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 20
+:UNIT: days
+:LOCATOR: Rule 28(b)(1), p. 47
+:END:
+#+begin_quote
+   (1) Notice of Appeal. Any person found in contempt by a military judge or
+      military magistrate may appeal the punishment by filing a notice of appeal
+      with the Clerk of the Court within 20 days of being found in contempt. The
+      notice of appeal must:
+#+end_quote
+An individual found in contempt below may appeal by notice within 20 days; the notice
+must also include the information required by the subparagraphs that follow.
+
+** A contempt appeal notice must identify the appellant, participants, punishment, and requested stay
+:PROPERTIES:
+:RULE_ID: contempt-appeal-notice-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Rule 28(b)(1)(A)-(E), p. 47
+:END:
+#+begin_quote
+      (A) be titled In Re [Contempt-Appellant];
+
+      (B) specify the person taking the appeal;
+
+      (C) list the parties to the proceeding, the name of the judicial officer who
+      made the contempt finding, any alleged victims as defined under Article
+      6b, UCMJ, and the punishment awarded;
+
+      (D) list the names and addresses of counsel for all parties to the proceeding
+      and any alleged victims; and
+
+      (E) indicate whether the contempt-appellant requests a stay of unexecuted
+      punishment.
+#+end_quote
+The notice must use the specified caption and identify the appellant, proceeding
+participants, judicial officer, punishment, counsel and alleged victims, and requested stay.
+
+** A contempt appellant's brief is due within 30 days after service of the record
+:PROPERTIES:
+:RULE_ID: contempt-appellant-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 28(b)(4)(A), p. 47
+:END:
+#+begin_quote
+A contempt-appellant must file a brief in support of his or her appeal within 30 days
+of being served with a copy of the record under subsection (b)(2) of this rule.
+#+end_quote
+The contempt appellant must file a supporting brief within 30 days after service of the record.
+
+** Opposing counsel may respond to a contempt appeal within 20 days
+:PROPERTIES:
+:RULE_ID: contempt-appeal-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 20
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 28(b)(4)(A), p. 47
+:END:
+#+begin_quote
+Opposing counsel may respond within 20 days of receiving the contempt-appellant's
+brief.
+#+end_quote
+Opposing counsel may respond within 20 days after receiving the appellant's brief.
+
+** A petition for a new trial must state whether a separate supporting brief will be filed
+:PROPERTIES:
+:RULE_ID: new-trial-brief-notice
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Rule 21(c), p. 34
+:END:
+#+begin_quote
+A petition for new trial shall explicitly state whether the petitioner intends to file a
+separate brief in support of the petition.
+#+end_quote
+State in the petition whether a separate supporting brief is intended.
+
+** A new-trial supporting brief and answer are due within 30 days, with a seven-day reply
+:PROPERTIES:
+:RULE_ID: new-trial-briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 21(c), p. 34
+:END:
+#+begin_quote
+Unless the petition specifically states that the petitioner intends to file a supplemental
+brief, the petition shall be construed as incorporating a brief in support of the petition
+and the respondent may file an answer within 30 days after filing of the petition. If,
+alternatively, the petition indicates intent to file a separate brief in support of the
+petition, the petitioner shall have 30 days from filing the petition to file the brief in
+support of the petition and the respondent may file an answer within 30 days after filing
+of the brief. A reply may be filed no later than 7 days after the filing of the respondent's
+answer.
+#+end_quote
+If no separate brief is announced, the petition itself supports the request and the answer
+is due in 30 days. If a separate brief is announced, it and the answer are each due within
+30 days of the preceding filing; a reply may follow within seven days.
+
+** A new-trial petition in a pending case is filed with the Clerk and addressed to the Judge Advocate General
+:PROPERTIES:
+:RULE_ID: new-trial-petition-filing
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: petition-for-review
+:LOCATOR: Rule 21.1(a), p. 35
+:END:
+#+begin_quote
+In cases pending before this Court or the United States Court of Appeals for the Armed
+Forces, a Petition for New Trial under Article 73, UCMJ, should be addressed to the
+Judge Advocate General but filed with the Clerk of Court, who receives such petitions
+and acts in a ministerial capacity in referring the petition to the appropriate Court for
+action.
+#+end_quote
+For a pending case, address the petition to the Judge Advocate General and file it with
+the Clerk of Court.
+
+** A Rule 23 motion opposition is due in seven days, absent a different rule
+:PROPERTIES:
+:RULE_ID: motion-opposition-general
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 23(c), p. 36
+:END:
+#+begin_quote
+Unless prescribed otherwise by Service Court rules, any opposition to a motion shall be
+filed within 7 days after receipt of the motion by the opposing party.
+#+end_quote
+Unless Service Court rules prescribe otherwise, an opposition is due seven days after receipt.
+
+** Classified-case counsel must provide proof of security clearance before reviewing records
+:PROPERTIES:
+:RULE_ID: classified-clearance
+:TOPIC: other
+:PROPOSED_TOPIC: classified-material
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 6.12(a), p. 11
+:END:
+#+begin_quote
+Attorneys of record in appellate cases that deal with classified information must
+provide proof of an appropriate security clearance to the Deputy Clerk of Court for
+Court Operations and Security to review the classified information.
+#+end_quote
+Attorneys of record must provide proof of an appropriate clearance before they review
+classified information.
+
+** Counsel must not disclose sealed material without a granted motion
+:PROPERTIES:
+:RULE_ID: sealed-material-disclosure
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 6.11(a), p. 10
+:END:
+#+begin_quote
+Counsel shall not disclose any sealed material absent a motion granted by the Court.
+"Disclosure" includes photocopying, photographing, disseminating, releasing,
+manipulating, or communicating the contents of sealed materials in any way.
+#+end_quote
+Do not copy, share, communicate, or otherwise disclose sealed material without Court leave.
+
+** A motion to examine sealed material must identify it and explain why it was sealed
+:PROPERTIES:
+:RULE_ID: sealed-examination-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 6.9(a), p. 9
+:END:
+#+begin_quote
+A motion to examine sealed matters shall specify the matters to be reviewed (e.g.
+Appellate Exhibit XX) and the reasons why the matter was sealed in the first instance,
+if known.
+#+end_quote
+Identify the sealed materials sought and, if known, why they were sealed.
+
+** A motion to review privileged sealed material must document notice and explain why the privilege does not bar review
+:PROPERTIES:
+:RULE_ID: privileged-sealed-review
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 6.9(d), pp. 9-10
+:END:
+#+begin_quote
+In the case of a sealed exhibit that contains material that is colorably privileged under
+the military rules of evidence (e.g. matters sealed under Military Rule of Evidence [Mil.
+R. Evid.] 513 and 514), any motion to examine sealed matters shall:
+
+       (1) Contain a certification that:
+
+              (A) The privilege holder, or the guardian or authorized representative of the
+              privilege holder, has been provided notice and a copy of the motion to
+              examine sealed privileged materials; or
+
+              (B) Counsel has taken reasonable steps to provide notice to the privilege
+              holder, or the guardian or authorized representative of the privilege holder,
+              but has been unable to locate or provide notice to such person. In such an
+              instance, counsel shall detail the efforts undertaken to contact the privilege
+              holder.
+
+       (2) Include an explanation, with supporting affidavits or references to the record as
+       may be necessary, as to why the privilege:
+
+              (A) Has been waived;
+
+              (B) Does not exist; or
+
+              (C) Does not apply because of a recognized exception to the privilege.
+#+end_quote
+For a colorably privileged exhibit, document notice to the privilege holder or reasonable
+failed efforts and explain, with support, why the privilege is waived, absent, or inapplicable.
+
+** A party may move to correct a substantial error in the record
+:PROPERTIES:
+:RULE_ID: record-correction-motion
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 6(c), p. 7
+:END:
+#+begin_quote
+Any party may move the Court to correct any substantial error in the record of trial, to
+include correcting a transcription of a court-martial proceeding that is attached to the
+record of trial.
+#+end_quote
+A party may move to correct a substantial record error, including a transcript error.
+
+** A party seeking consideration of matter outside the record must move for it
+:PROPERTIES:
+:RULE_ID: outside-record-motion
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 6(b)(3), p. 7
+:END:
+#+begin_quote
+When, upon motion filed in compliance with Rule 23, the Court determines the matters
+are relevant and necessary to determine an issue before it
+#+end_quote
+To ask the Court to consider relevant and necessary matter outside the record, file a
+motion complying with Rule 23.
+
+** Article 62 government appeals require the prescribed notice and time details
+:PROPERTIES:
+:RULE_ID: article-62-notice
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Rule 20(b)(1), p. 32
+:END:
+#+begin_quote
+The Notice of Appeal must reflect the date and time of the military judge's ruling or
+order from which the appeal is taken and the date and time of service upon the military
+judge.
+#+end_quote
+An Article 62 notice must give the time and date of the challenged ruling and service on
+the military judge.
+
+** The United States' Article 62 brief is due within 20 days after filing the appeal
+:PROPERTIES:
+:RULE_ID: article-62-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:VALUE: 20
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: Article 62 UCMJ appeal
+:LOCATOR: Rule 20(c)(1)(A), p. 32
+:END:
+#+begin_quote
+Appellate government counsel shall have 20 days from the date the appeal is filed with
+the Court to file a supporting brief.
+#+end_quote
+Government appellate counsel's supporting brief is due within 20 days after the appeal is filed.
+
+** An appellee's answer in an Article 62 appeal is due within 20 days
+:PROPERTIES:
+:RULE_ID: article-62-answer-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 20
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: Article 62 UCMJ appeal
+:LOCATOR: Rule 20(c)(1)(B), p. 32
+:END:
+#+begin_quote
+Appellee shall have 20 days from the date the United States' brief is filed to file an
+answer.
+#+end_quote
+The appellee's answer is due within 20 days after the United States files its brief.
+
+** The United States may reply within seven days in an Article 62 appeal
+:PROPERTIES:
+:RULE_ID: article-62-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: Article 62 UCMJ appeal
+:LOCATOR: Rule 20(c)(1)(C), p. 32
+:END:
+#+begin_quote
+The United States shall have 7 days from the date Appellee's answer is filed to file a
+reply brief.
+#+end_quote
+The United States may file a reply within seven days after the answer.
+
+** An Article 56(d) government sentence appeal is due within 60 days
+:PROPERTIES:
+:RULE_ID: article-56d-appeal-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: Article 56(d) UCMJ appeal
+:LOCATOR: Rule 20(c)(2), p. 32
+:END:
+#+begin_quote
+an appeal under Article 56(d), UCMJ must be filed within 60 days
+#+end_quote
+File an Article 56(d) appeal within 60 days after the judgment is entered in the record.
+
+** An Article 62 appeal brief must include the required case, law, service, and record materials
+:PROPERTIES:
+:RULE_ID: article-62-brief-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:CONDITION: Article 62 UCMJ appeal
+:LOCATOR: Rule 20.3, pp. 33-34
+:END:
+#+begin_quote
+The appeal shall be accompanied by a brief on behalf of the United States, which shall
+include:
+
+       (1) a statement of the issue(s) appealed;
+
+       (2) a statement of jurisdiction;
+
+       (2) a statement of the case setting forth a concise chronology, a statement of facts of
+       the case material to the ruling appealed from, and any other pertinent information
+       regarding the proceedings;
+
+       (4) a direct and concise argument showing why relief should be granted and
+       including each issue and point of law presented, citing and quoting pertinent
+       authorities;
+
+       (5) a statement showing good cause why the appeal was not filed within the time
+       prescribed by J.R.A.P. R. 20(c)(l), if applicable;
+
+       (6) proof of service on the Defense Appellate Division (DAD) and civilian appellate
+       counsel, if any;
+
+       (7) an appendix containing a record of proceedings prepared in accordance with
+       R.C.M. 908(b)(5), or if the record has not been completed when the appeal is filed, a
+       summary of the evidence pursuant to R.C.M.908(b)(6); and
+
+       (8) an appendix, including certificate of notice of appeal showing the date and time of
+       the military judge's ruling and the date and time of service on the military judge.
+#+end_quote
+The supporting brief must set out the issues, jurisdiction, facts and argument, explain
+any late filing, show service, and include the required record and notice materials.
+
+** A consolidated initial-brief extension must satisfy the listed case restrictions and include case identifiers
+:PROPERTIES:
+:RULE_ID: consolidated-extension-contents
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: consolidated first request for extension for initial Article 66 briefs
+:LOCATOR: Rule 24.2(a)-(b), pp. 39-40
+:END:
+#+begin_quote
+Counsel for the appellant or for the government may consolidate cases within their
+first request for extension of time to file initial briefs in cases before this Court for
+appellate review under Article 66(b), UCMJ.
+#+end_quote
+Consolidation is available for the first initial-brief extension in qualifying Article 66(b)
+cases, subject to the rule's listed exclusions. The motion must use the prescribed email
+subject, list case names and ACMIS numbers, and be filed and served electronically.
+
+** A consolidated extension request must include division-chief approval and show workload necessity
+:PROPERTIES:
+:RULE_ID: consolidated-extension-necessity
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: consolidated extension of time
+:LOCATOR: Rule 24.2(d), p. 40
+:END:
+#+begin_quote
+A consolidated motion for enlargement of time to file must indicate that the Division
+Chief of Acting Division Chief of the Defense Appellate Division or the Government
+Appellate Division has determined the extension requested is necessary in the interest
+of justice due to the volume of the appellate workload then pending within the division.
+#+end_quote
+The request must report the division chief's determination that workload makes the
+extension necessary in the interest of justice.
+
+** A petitioner's motion for a stay must be brought to the Court's attention
+:PROPERTIES:
+:RULE_ID: writ-stay-request
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CONDITION: extraordinary-relief petition in an ongoing proceeding and a stay is requested
+:LOCATOR: Rule 19(b)(2)(F), p. 30
+:END:
+#+begin_quote
+In the case of a petition filed in the course of an ongoing proceeding, a statement of
+whether a stay of proceedings is requested.
+#+end_quote
+For a writ petition during an ongoing proceeding, state whether a stay is requested.
+
+** Writ petitions in ongoing proceedings receive priority
+:PROPERTIES:
+:RULE_ID: writ-priority
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: petition-for-writ
+:CONDITION: petition filed during an ongoing proceeding
+:LOCATOR: Rule 19.1, p. 31
+:END:
+#+begin_quote
+All writ petitions filed in the course of an ongoing proceeding, including those filed
+pursuant to Article 6b, UCMJ, will be given priority consideration by counsel as well as
+the Court.
+#+end_quote
+Counsel must give ongoing-proceeding writ petitions priority.
+
+** A law student may appear only with leave and under supervision
+:PROPERTIES:
+:RULE_ID: student-appearance-permission
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: case is not one in which a party is or may be subject to a death sentence
+:LOCATOR: Rule 9.4(a), p. 14
+:END:
+#+begin_quote
+With leave of this Court, an eligible law student acting under a supervising attorney
+may appear in a particular case, except a case in which any party is under or is
+potentially subject to a sentence of death, on behalf of any party, including the United
+States, provided that the student and supervising attorney comply with the provisions
+of this rule.
+#+end_quote
+With Court leave, an eligible student may appear under a supervising attorney, except
+in a death-sentence case.
+
+** A student appearance requires a written motion for leave
+:PROPERTIES:
+:RULE_ID: student-appearance-application
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Rule 9.4(d)(4), p. 15
+:END:
+#+begin_quote
+Before commencing student representation in any case under this rule, the supervising
+attorney shall file a motion for leave to allow student representation in such case.
+#+end_quote
+Before representation begins, the supervising attorney must file a motion for leave.
+
+** The party must consent in writing to student representation
+:PROPERTIES:
+:RULE_ID: student-written-consent
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 9.4(d)(1), p. 15
+:END:
+#+begin_quote
+The party on whose behalf the student appears must consent to the representation by
+that student in writing.
+#+end_quote
+The represented party's consent to student participation must be in writing.
+
+** The supervising attorney must approve and undertake supervision in writing
+:PROPERTIES:
+:RULE_ID: student-supervisor-consent
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 9.4(d)(2), p. 15
+:END:
+#+begin_quote
+The supervising attorney must indicate in writing approval of the appearance by the
+law student and consent to supervise the student.
+#+end_quote
+The supervising attorney must document approval and consent to supervise.
+
+** The student must have the dean's certification of good character and competence
+:PROPERTIES:
+:RULE_ID: student-dean-certification
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 9.4(d)(3), p. 15
+:END:
+#+begin_quote
+The law student must be certified by the dean of the student's law school as being of
+good character and competent legal ability.
+#+end_quote
+The dean must certify the law student's good character and competent legal ability.
+
+** Attach student approvals and serve the leave motion on opposing counsel
+:PROPERTIES:
+:RULE_ID: student-motion-attachments-service
+:TOPIC: other
+:PROPOSED_TOPIC: filing-and-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Rule 9.4(d)(4), p. 15
+:END:
+#+begin_quote
+The written consent, approval, and certification referred to above shall be attached to
+the motion. A copy of the motion shall be served on opposing counsel, but no answer will
+be allowed except with leave of the Court.
+#+end_quote
+Attach the party's consent, supervisor's approval, and dean's certification to the motion;
+serve opposing counsel. An answer is barred without leave.
+
+** The supervising attorney must attend student oral presentations
+:PROPERTIES:
+:RULE_ID: student-supervision
+:TOPIC: other
+:PROPOSED_TOPIC: counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 9.4(c)(5), p. 15
+:END:
+#+begin_quote
+appear with the student in any oral presentations before this Court;
+#+end_quote
+The supervisor must attend any oral presentation made by the student.
+
+** Student-prepared documents must also be signed by the supervising attorney
+:PROPERTIES:
+:RULE_ID: student-filing-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 9.4(e)(1), p. 15
+:END:
+#+begin_quote
+assist in the preparation of briefs and other documents to be filed in this Court, but
+such briefs or documents must also be signed by the supervising attorney;
+#+end_quote
+The supervising attorney must sign any brief or other document the student helps prepare.
+
+** Include the required authorities and attempt to state assignments of error neutrally
+:PROPERTIES:
+:RULE_ID: brief-citations-neutral-issues
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: Rule 17.1(c)-(d), p. 25
+:END:
+#+begin_quote
+Citations must conform to the style prescribed by the current editions of the U.S.
+Army Court of Appeals Citation Guide, the Judge Advocate General's School Military
+Citation Guide, and The Bluebook: A Uniform System of Citation, published and
+distributed by the Harvard Law Review Association. The Court will permit variations
+when the U.S. Court of Appeals for the Armed Forces requires a different form in papers
+submitted to that Court.
+#+end_quote
+Use the listed citation guides, subject to variations required by the Court of Appeals
+for the Armed Forces.
+
+** State assignments of error neutrally and reserve argument for the brief
+:PROPERTIES:
+:RULE_ID: neutral-assignments-of-error
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief
+:LOCATOR: Rule 17.1(d), p. 25
+:END:
+#+begin_quote
+Parties shall attempt to state all Assignments of Error in a neutral manner and save
+argument for the body of the briefs.
+#+end_quote
+State assignments neutrally and present argument in the body of the brief.
+
+** A pro forma merits pleading may be filed without conceding correctness or requesting relief
+:PROPERTIES:
+:RULE_ID: merits-pleading-permission
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: opening-brief
+:LOCATOR: Rule 17.4, p. 27
+:END:
+#+begin_quote
+In cases referred to the Court for review pursuant to Article 66, UCMJ, the appellant,
+without conceding the legal or factual correctness of the findings of guilty or the
+sentence, may file a pleading that does not assign error, does not raise error asserted
+personally by the appellant, and does not request specific relief.
+#+end_quote
+An Article 66 appellant may submit a merits pleading without assigning error, raising
+personal issues, seeking relief, or conceding the findings or sentence are correct.
+
+** Notify the Court within seven days if the government intends to brief a merits submission
+:PROPERTIES:
+:RULE_ID: merits-submission-government-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 17.4, p. 27
+:END:
+#+begin_quote
+The Court may proceed with its review and may issue a decision unless notified within
+7 days that the appellee intends to file a brief.
+#+end_quote
+The appellee must notify the Court within seven days of its intent to brief a merits
+submission, or the Court may decide the case without waiting.
+
+** If no accused brief is filed, the United States may brief within 30 days after its deadline expires
+:PROPERTIES:
+:RULE_ID: government-brief-without-accused-brief
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: accused files no brief
+:LOCATOR: Rule 18(d), p. 28
+:END:
+#+begin_quote
+If no brief is filed on behalf of an accused, a brief on behalf of the United States may
+be filed within 30 days after expiration of the time allowed for the filing of a brief on
+behalf of the accused.
+#+end_quote
+If the accused files no brief, the United States may file its brief within 30 days after
+the accused's briefing period ends.
+
+** A new-trial petitioner may reply within seven days after the answer
+:PROPERTIES:
+:RULE_ID: new-trial-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 21(c), p. 34
+:END:
+#+begin_quote
+A reply may be filed no later than 7 days after the filing of the respondent's answer.
+#+end_quote
+The petitioner may file a reply within seven days after the answer.
+
+** An amicus motion must address consent unless the movant is a victim
+:PROPERTIES:
+:RULE_ID: amicus-party-consent
+:TOPIC: other
+:PROPOSED_TOPIC: amicus-briefs
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:CONDITION: movant is not a victim under Article 6b
+:LOCATOR: Rule 22(c), p. 35
+:END:
+#+begin_quote
+Unless the movant is a victim of an offense as defined by Article 6b, UCMJ, the motion
+must also provide a statement as to whether the parties consent to the filing of the
+amicus curiae brief.
+#+end_quote
+Unless the movant is an Article 6b victim, state whether the parties consent to the amicus filing.
+
+** An amicus filing does not delay the hearing or disposition
+:PROPERTIES:
+:RULE_ID: amicus-no-delay
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: amicus-brief
+:LOCATOR: Rule 22.4, p. 36
+:END:
+#+begin_quote
+Neither the hearing nor the disposition of a case will be delayed pending action on a
+motion for leave to file an amicus curiae brief, or a motion of amicus curiae to participate
+in a hearing, or in order to await the filing .of an amicus curiae brief.
+#+end_quote
+The case proceeds on schedule while an amicus request or brief is pending.
+
+** Counsel must notify the panel commissioner if no response to a motion will be filed
+:PROPERTIES:
+:RULE_ID: no-response-notice
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opposition-brief
+:LOCATOR: Rule 23.7, p. 39
+:END:
+#+begin_quote
+With all motions, if opposing counsel know that he or she will not be filing a response,
+counsel shall inform the appropriate panel commissioner as soon as practicable.
+#+end_quote
+If no response will be filed, tell the panel commissioner as soon as practicable.
+
+** A motion to abate an appellant's case due to death must include death evidence
+:PROPERTIES:
+:RULE_ID: death-abatement-evidence
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-review
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: appellant dies while Article 66 review is pending
+:LOCATOR: Rule 23.6, p. 38
+:END:
+#+begin_quote
+In the case of an appellant who dies pending review under Article 66, UCMJ, such
+motion shall be accompanied by sufficient evidence of the appellant's death.
+#+end_quote
+An abatement motion in this situation must include sufficient proof of death.
+
+** Move promptly to reschedule oral argument and show good cause
+:PROPERTIES:
+:RULE_ID: oral-argument-rescheduling
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 25.1, p. 41
+:END:
+#+begin_quote
+Otherwise, a party desiring rescheduling shall file a Motion to (Postpone) (Expedite)
+(Advance) Oral Argument. Rescheduling is subject to a showing of good cause.
+#+end_quote
+To reschedule oral argument, file a motion identifying the requested change and show good cause.
+
+** A party must file additional copies of subsequent papers after en banc consideration is granted
+:PROPERTIES:
+:RULE_ID: en-banc-additional-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: en banc suggestion adopted; provide sufficient copies for every assigned judge and commissioner
+:LOCATOR: Rule 27.2(a)(3)(A), p. 45
+:END:
+#+begin_quote
+If the suggestion is adopted, each party must, within 7 days, file sufficient additional
+copies of its pleadings for each judge and commissioner assigned to the Court
+(including the Chief Judge's commissioner). All subsequent papers filed with the Court
+either by a party or an amicus curiae, must be filed in a like number of copies.
+#+end_quote
+Within seven days after adoption, each party files enough additional pleading copies
+for every assigned judge and commissioner; later papers use the same copy count.
 
 * Verification
