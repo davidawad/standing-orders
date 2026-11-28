@@ -1,0 +1,218 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mdb",
+  "robots": {
+    "url": "https://www.mdb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mdb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/judges-info/judge/[^/]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8826-nancy-v-alquist",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/nancy-v-alquist",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(Judge%20Alquist%20Hearing%20Protocol|NVA%20In%20Person%20Evidentiary%20Protocol|Chapter%2013%20Protocol%20for%20Judge%20Alquist|NVA%20courtcallpolicy_2020)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8827-thomas-j-catliota",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/thomas-j-catliota",
+      "read": {
+        "kind": "links",
+        "match": "^/files/NO_MATCH_FOR_CATLIOTA\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maria-ellena-chavez-ruark",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/maria-ellena-chavez-ruark",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(MCR_Joint%20Rule%2026%28f%29%20report%20-%20revised%202024.11.21|_Protocol%20for%20Videoconference%20Hearings%20-%20revised%202025.05.15|MCR_Protocol%20for%20In%20Person%20Hearings%20-%20revised%202025.09.30|_Protocol%20for%20Hybrid%20Hearings%20-%20revised%202025.05.15)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8829-michelle-m-harner",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/michelle-m-harner",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(Telephonic%20and%20Video%20Hearing%20%20Protocol|Evidentiary%20Protocol_Dec2023|Chapter%2013%20Protocol%20MMH%202-2025_|In-Person%20Hearing%20Notice%20Feb%205%202025|Virtual%20Evidentiary%20Protocol%20Revised%20October%202024v1|Revised%20Evidentiary%20Protocol_December%202023)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8832-david-eugene-rice",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/david-e-rice",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(DER%20Videoconference%20Protocols%2020250305|DER%20Chapter%2013%20Protocol_0|JR%20Evidentiary%20Protocol%202024)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8834-lori-s-simpson",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/lori-s-simpson",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(LSS%20Protocol%20for%20Videoconference%20Hearings%202024-11|LSS%20Protocol%20for%20In%20Person%20Hearings%202024-11|LSS%20Protocol%20for%20Hybrid%20Hearings%202024-11|LSS-Chapter-13-Protocol-2021-04-14)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8826-nancy-v-alquist",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/nancy-v-alquist",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mdb.uscourts.gov/judges-info/judge/nancy-v-alquist"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maria-ellena-chavez-ruark",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/maria-ellena-chavez-ruark",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mdb.uscourts.gov/judges-info/judge/maria-ellena-chavez-ruark"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8829-michelle-m-harner",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/michelle-m-harner",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mdb.uscourts.gov/judges-info/judge/michelle-m-harner"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8832-david-eugene-rice",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/david-e-rice",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mdb.uscourts.gov/judges-info/judge/david-e-rice"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8834-lori-s-simpson",
+      "url": "https://www.mdb.uscourts.gov/judges-info/judge/lori-s-simpson",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mdb.uscourts.gov/judges-info/judge/lori-s-simpson"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mdb.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(AO%2021-03%20Amended%20Complex%20chapter%2011%20Case%20Procedures|AO%2026-03%20Setting%20Procedures%20for%20Access%20and%20Management%20of%20Sealed%20Documents|AO%2026-06%20%20Governing%20the%20Possession%20and%20Use%20of%20Electronic%20Devices%20by%20the%20Public%20in%20the%20Bankruptcy%20Court|AO%2023-04%20Implementing%20eSR|20-05|20-07|12-05|05-05)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mdb.uscourts.gov/for-attorneys/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/files/(AO%2021-03%20Amended%20Complex%20chapter%2011%20Case%20Procedures|AO%2026-03%20Setting%20Procedures%20for%20Access%20and%20Management%20of%20Sealed%20Documents|AO%2026-06%20%20Governing%20the%20Possession%20and%20Use%20of%20Electronic%20Devices%20by%20the%20Public%20in%20the%20Bankruptcy%20Court|AO%2023-04%20Implementing%20eSR|20-05|20-07|12-05|05-05)\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.mdb.uscourts.gov/files/localrules.pdf",
+      "reason": "The Local Bankruptcy Rules are court rules rather than a standing or general order; judge pages state that the local rules govern."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AO%2026-02%20Setting%20Hours%20of%20Operations%20for%20Intake%202026-04-13%20.pdf",
+      "reason": "Administrative order about clerk-office operating hours, not case practice."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AO%2025-02%20Rescinding%20AO%2011-03%20as%20Superceded%20092054331075.pdf",
+      "reason": "Rescission notice, not a current practice order."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AO%2026-05%20Regarding%20BNC%20Service%20Interruption%20and%20rescinding%20AO%2026-04%20092056085901.pdf",
+      "reason": "Temporary Bankruptcy Noticing Center service interruption and rescission notice."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AO%2026-04%20Regarding%20Bankruptcy%20Noticing%20Center%20Service%20Interruption%20092056085901.pdf",
+      "reason": "Temporary service interruption notice expressly rescinded by AO 26-05."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/USDC%20SO%202026-04%20Final%20Signed%20CJR.pdf",
+      "reason": "District-court order on courthouse electronic devices; bankruptcy-specific implementing order AO 26-06 is collected from this court."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AO%2022-03.pdf",
+      "reason": "COVID-19 pandemic administrative order; temporary emergency procedures are not current standing practice."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/USBC%20AO%2020-12.pdf",
+      "reason": "Temporary COVID-19 clerk-office access and electronic document pilot."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AppealsManual4.pdf",
+      "reason": "Reference manual rather than a standing order or chambers procedure."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/RemovalManual.pdf",
+      "reason": "Reference manual rather than a standing order or chambers procedure."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/ATTY%20-%20withdrawreference.pdf",
+      "reason": "Reference form/instructions rather than a standing order or chambers procedure."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/LBFF_2022-02_0.pdf",
+      "reason": "Local form, not an order."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/FORMS-COS.pdf",
+      "reason": "Certificate-of-service form, not an order."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/ECF_Users_Manual_20261116.pdf",
+      "reason": "Filing-system user manual, not a court order."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/AO%2016-03%202026-11-16%20%20003%20.pdf",
+      "reason": "Order regarding deposits and investment of registry funds; financial administration, not case practice."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/02-02.pdf",
+      "reason": "Exempts Chapter 7 and Chapter 13 trustees from electronic public access fees; administrative fee policy, not practice requirements."
+    },
+    {
+      "url": "https://www.mdb.uscourts.gov/files/02-01.pdf",
+      "reason": "Establishes a registry of administrative orders; administrative recordkeeping, not case practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and exposes direct PDF links. /judges-info lists the six current judges; the page for each judge includes procedural requirements and links to judge-specific protocols. Those HTML judge pages are themselves collected as chambers rules; use the links recipe for their linked PDFs. Catliota’s page only gives contact information and no individual order. The court-wide Administrative Orders page is mirrored at /for-attorneys/administrative-orders. Judge portraits are historical and are not evidence of current service. Maria Ellena Chavez-Ruark is on the current list; her person id and courtroom number are not supplied by the court page. The vacancy notice for Lisa Yonka Stevens says she is a designate with swearing in anticipated in December 2026; she is not on the current judges list."
+}
