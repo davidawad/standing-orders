@@ -17,13 +17,244 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order requires joint status reports before fact and expert discovery closes and directs parties to file discovery-extension motions well in advance. It states how the court evaluates extensions and short-form discovery motions, including conferral, timing, exhibits, specificity, and overlength briefing. For significant ESI discovery, it recommends discussing protocols and allows the parties to consult Judge Oberg’s checklist.
 
 * Rules
+** Joint fact-discovery status report 28 days before cutoff
+:PROPERTIES:
+:RULE_ID: fact-discovery-status-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 28
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+No later than twenty-eight days before the close of fact discovery, the parties shall meet and confer and file a joint status report regarding any remaining fact discovery and stating whether the parties anticipate completing fact discovery within the deadline set by the scheduling order.
+#+end_quote
+At least 28 days before fact discovery closes, confer and file a joint report describing remaining fact discovery and whether it can be completed on schedule.
+
+** Joint expert-discovery status report 28 days before cutoff
+:PROPERTIES:
+:RULE_ID: expert-discovery-status-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 28
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+No later than twenty-eight days before the close of expert discovery, the parties shall meet and confer and file a joint status report regarding any remaining expert discovery and stating whether the parties anticipate completing expert discovery within the deadline set by the scheduling order.
+#+end_quote
+At least 28 days before expert discovery closes, confer and file a joint report describing remaining expert discovery and whether it can be completed on schedule.
+
+** File discovery-extension motions well in advance
+:PROPERTIES:
+:RULE_ID: extension-motion-advance
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+Any motion for extension of a discovery deadline should be filed well in advance of the deadline.
+#+end_quote
+File a motion to extend a discovery deadline well before that deadline.
+
+** Court considers whether an extension delays trial beyond three years
+:PROPERTIES:
+:RULE_ID: extension-trial-delay-factor
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: court
+:APPLIES_TO: motion-filing
+:VALUE: 36
+:UNIT: months
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+In ruling on motions for extensions of discovery deadlines, the court will consider whether the requested extensions will likely result in a trial more than three years after the case was filed.
+#+end_quote
+The court considers whether the requested extension is likely to push trial past three years after filing.
+
+** Extensions that push trial beyond three years are unlikely
+:PROPERTIES:
+:RULE_ID: extension-over-three-years-unlikely
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-filing
+:VALUE: 36
+:UNIT: months
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Extensions which would prolong the case beyond three years from filing are unlikely to be granted.
+#+end_quote
+An extension that would delay trial beyond three years after filing is unlikely to be granted.
+
+** Make reasonable efforts to resolve discovery disputes before seeking court assistance
+:PROPERTIES:
+:RULE_ID: discovery-motion-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 5(a), p. 2
+:END:
+#+begin_quote
+the requirement to make reasonable efforts to resolve a discovery dispute through meeting and conferring before seeking court assistance, see DUCivR 37-1(a);
+#+end_quote
+Before seeking court assistance with a discovery dispute, make reasonable efforts to resolve it through a conference.
+
+** File short-form discovery motion within 45 days of prompt written communication
+:PROPERTIES:
+:RULE_ID: short-form-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:VALUE: 45
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: unless the court grants an extension of time for good cause
+:LOCATOR: ¶ 5(b), p. 2
+:END:
+#+begin_quote
+the requirement that short form discovery motions must be filed no later than 45 days after the prompt written communication in section 37-1(a)(2) was sent to opposing counsel, unless the court grants an extension of time for good cause, see DUCivR 37-1(b)(2)(C);
+#+end_quote
+File a short-form discovery motion within 45 days after sending the prompt written communication, unless the court extends the time for good cause.
+
+** Attach disputed discovery request and response
+:PROPERTIES:
+:RULE_ID: short-form-motion-exhibits
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 5(c), p. 2
+:END:
+#+begin_quote
+the requirement to include as exhibits to the motion a copy of the disputed discovery request and any response, see DUCivR 37-1(b)(2)(B).
+#+end_quote
+Attach the disputed discovery request and any response as exhibits to the motion.
+
+** Failure to meet short-form requirements may result in automatic denial
+:PROPERTIES:
+:RULE_ID: short-form-motion-denial
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+Failure to meet these requirements may result in automatic denial of the motion.
+#+end_quote
+A short-form discovery motion that fails these requirements may be automatically denied.
+
+** Identify dispute and argue each discovery request or response
+:PROPERTIES:
+:RULE_ID: short-form-motion-specific-argument
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+In addition to these requirements, Judge Oberg requires short form discovery motions to identify with specificity the nature of the discovery dispute and to include substantive argument regarding each discovery request or response at issue.
+#+end_quote
+Identify the dispute specifically and provide substantive argument for every discovery request or response at issue.
+
+** Include overlength request in discovery motion or response
+:PROPERTIES:
+:RULE_ID: overlength-request-in-motion
+:TOPIC: page-limit
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+If a party believes overlength briefing is necessary, the party may file an overlength motion or response under Rule 37-1, and include in the overlength motion or response a request for overlength briefing.
+#+end_quote
+A party may request overlength briefing within its discovery motion or response.
+
+** No separate advance motion needed for overlength discovery motion
+:PROPERTIES:
+:RULE_ID: overlength-procedure-supersedes-separate-motion
+:TOPIC: page-limit
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+This procedure supersedes the general requirement of Rule 7-1(a)(6)(A) to file a separate motion for overlength briefing before filing an overlength motion.
+#+end_quote
+For an overlength discovery motion under this procedure, include the request in the filing instead of first filing a separate motion.
+
+** Reasonable overlength requests generally granted with equivalent briefing
+:PROPERTIES:
+:RULE_ID: overlength-briefing-generally-granted
+:TOPIC: page-limit
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Judge Oberg will generally grant reasonable requests for overlength briefing and allow equivalent briefing for the other party(ies).
+#+end_quote
+The court generally grants reasonable requests and allows the other parties equivalent briefing.
+
+** Discuss ESI protocols in significant ESI cases
+:PROPERTIES:
+:RULE_ID: esi-protocol-discussion
+:TOPIC: meet-and-confer
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 8, p. 3
+:END:
+#+begin_quote
+In any case likely to involve discovery of a significant amount of electronically stored information (ESI), the parties should meet and confer regarding ESI protocols.
+#+end_quote
+When substantial ESI discovery is likely, the parties should confer about ESI protocols.
+
+** Parties may use the ESI checklist to guide protocol discussion
+:PROPERTIES:
+:RULE_ID: esi-checklist-resource
+:TOPIC: meet-and-confer
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 8, p. 3
+:END:
+#+begin_quote
+their discussion, the parties may refer to the ESI checklist available on Judge Oberg’s Practices
+#+end_quote
+The parties may consult the ESI checklist when discussing protocols.
 
 * Verification
