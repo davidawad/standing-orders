@@ -1,0 +1,101 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nhb",
+  "robots": {
+    "url": "https://www.nhb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nhb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kimberly-bacher",
+      "url": "https://www.nhb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kimberly-bacher",
+      "url": "https://www.nhb.uscourts.gov/hearings",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kimberly-bacher",
+      "url": "https://www.nhb.uscourts.gov/hearings-zoom-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nhb.uscourts.gov/rules-and-forms",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nhb.uscourts.gov/sites/nhb/files/12-30-2025USBC-NHGeneralOrderLBRs.pdf",
+          "https://www.nhb.uscourts.gov/sites/nhb/files/NHBLocalRulesEffective05.01.2026.pdf",
+          "https://www.nhb.uscourts.gov/sites/nhb/files/USBC-NHGeneralOrderAO3015-4.pdf",
+          "https://www.nhb.uscourts.gov/sites/nhb/files/USBC-NHGeneral%20Order26-02.4-15-2026.pdf",
+          "https://www.nhb.uscourts.gov/sites/nhb/files/PDFs/NHBLocalRulesEffective12-01-2026.pdf",
+          "https://www.nhb.uscourts.gov/sites/nhb/files/PDFs/USBC-NHGeneral_Order26-03_11-02-2026.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nhb.uscourts.gov/hearings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nhb.uscourts.gov/hearings"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.nhb.uscourts.gov/sites/nhb/files/USBC-NHPublicNotice25-06.pdf",
+      "reason": "Clerk notice announcing the December 2025 local-rules adoption; not a practice order."
+    },
+    {
+      "url": "https://www.nhb.uscourts.gov/sites/nhb/files/USBC-NHPublicNotice26-01.pdf",
+      "reason": "Clerk notice announcing Administrative Order 3015-4; the signed general order is collected."
+    },
+    {
+      "url": "https://www.nhb.uscourts.gov/sites/nhb/files/26-2USBC-NHBPublicNotice.pdf",
+      "reason": "Clerk notice announcing General Order 26-02; the signed general order is collected."
+    },
+    {
+      "url": "https://www.nhb.uscourts.gov/sites/nhb/files/PDFs/NHBLocalRulesRedlineEffective12-01-2026.pdf",
+      "reason": "Redline version of the local rules; the adopted clean rules are collected."
+    },
+    {
+      "url": "https://www.nhb.uscourts.gov/sites/nhb/files/PDFs/NHBLocalBankruptcyFormsEffective12-01-2026.pdf",
+      "reason": "Local forms, not a standing or general order."
+    },
+    {
+      "url": "https://www.nhb.uscourts.gov/sites/nhb/files/PDFs/NHBLocalBankruptcyFormsEffective02-01-2026.pdf",
+      "reason": "Local forms, not a standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "DECIDED: Keep each judge named under Judges on the court's current page in the roster, including judges sitting by designation; their linked designation notices are the only NHB judge-specific documents. The Cary/Fagone notice ends September 14, 2026, while the page still lists them; Panos's notice covers two named cases until conclusion. No judge-specific standing orders were published on the checked NHB pages. The Rules and Forms page is a mixed index of local rules, general orders, forms, and clerk notices; its links are recorded manually to exclude notices and forms. General Order 26-03 and the attached local rules take effect December 1, 2026; refresh after that date to supersede current documents. The hearings page includes a rolling calendar; refresh its HTML when checking hearing procedures."
+}
