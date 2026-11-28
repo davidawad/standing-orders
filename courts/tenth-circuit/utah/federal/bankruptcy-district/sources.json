@@ -1,0 +1,76 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "utb",
+  "robots": {
+    "url": "https://www.utb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.utb.uscourts.gov/court-info/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-judge-peggy-hunt|judge-(?:michael-f-thomson|david-h-leigh|cathleen-d-parker|william-t-thurman|kevin-r-anderson))$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8981-kevin-r-anderson",
+      "url": "https://www.utb.uscourts.gov/policy-and-procedures",
+      "read": {"kind": "manual", "urls": ["https://www.utb.uscourts.gov/policy-and-procedures"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8984-william-t-thurman",
+      "url": "https://www.utb.uscourts.gov/policy-and-procedures",
+      "read": {"kind": "manual", "urls": ["https://www.utb.uscourts.gov/policy-and-procedures"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-peggy-hunt",
+      "url": "https://www.utb.uscourts.gov/policy-and-procedures",
+      "read": {"kind": "manual", "urls": ["https://www.utb.uscourts.gov/policy-and-procedures"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-thomson",
+      "url": "https://www.utb.uscourts.gov/policy-and-procedures",
+      "read": {"kind": "manual", "urls": ["https://www.utb.uscourts.gov/policy-and-procedures"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-leigh",
+      "url": "https://www.utb.uscourts.gov/policy-and-procedures",
+      "read": {"kind": "manual", "urls": ["https://www.utb.uscourts.gov/policy-and-procedures"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cathleen-parker",
+      "url": "https://www.utb.uscourts.gov/policy-and-procedures",
+      "read": {"kind": "manual", "urls": ["https://www.utb.uscourts.gov/policy-and-procedures"]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.utb.uscourts.gov/rules-orders-forms",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/utb/files/general-orders/(?:General%20Order%2024-001\\.pdf|General%20Order%2024-002\\.pdf|UTB-BK-GA-25-003\\.pdf|UTB-GO-26-001\\.pdf)$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.utb.uscourts.gov/rules-orders-forms?page=1",
+      "reason": "Archive page listing superseded local-rule adoptions, expired COVID and deadline orders, and unrelated administrative orders."
+    },
+    {
+      "url": "https://www.utb.uscourts.gov/rules-orders-forms?page=2",
+      "reason": "Older archive page of historical general orders, superseded or expired and not governing current practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Robots allows public paths and requests a 10-second crawl delay. The policy-and-procedures page consolidates all six judges' chambers procedures into one long HTML document; each judge's order is fetched from that page. The general-orders index is paginated; pages after the current index are historical archives. The site lists the 2026 amended-rules packet as General Order 26-001, while the linked PDF cover identifies District Court General Order 26-009; the packet states an effective date of December 1, 2026."
+}
