@@ -17,13 +17,224 @@
 :REVISED: 2017-01-24
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The optional fast track is available for civil cases by all-party agreement and court approval. It sets firm scheduling, discovery and motion limits, trial time, and a required settlement conference.
 
 * Rules
+** Obtain court approval and all-party agreement
+:PROPERTIES:
+:RULE_ID: fast-track-consent
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Opening paragraph
+:END:
+#+begin_quote
+With approval of the Court and agreement of all parties, civil cases may be made subject to the “fast track” procedure set forth herein.
+#+end_quote
+The track applies only with court approval and agreement of every party.
+
+** Select track by status conference or within seven days
+:PROPERTIES:
+:RULE_ID: fast-track-selection-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+Counsel and all parties are to agree to the selection of this procedure at or prior to the first status/scheduling conference, or within 7 days after a ruling on a motion to dismiss is entered.
+#+end_quote
+Agree by the first scheduling conference or within seven days after a motion to dismiss ruling.
+
+** Set firm trial date within about 180 days
+:PROPERTIES:
+:RULE_ID: fast-track-firm-trial-date
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 2
+:END:
+#+begin_quote
+Fast track cases will be assigned a “firm” trial date (jury or non-jury, in accordance with the particular case) approximately 180 days, or less as appropriate, from the date of the Court’s approval of the selection of the track.
+#+end_quote
+Fast track cases receive a firm trial date about 180 days or sooner after approval.
+
+** Limit discovery period to 150 days
+:PROPERTIES:
+:RULE_ID: fast-track-discovery-period
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.1
+:END:
+#+begin_quote
+Up to 150 days will be allowed for discovery, unless a shorter period is agreed to by the parties.
+#+end_quote
+Discovery lasts no more than 150 days unless the parties agree to a shorter period.
+
+** Limit scheduling extension to 14 days
+:PROPERTIES:
+:RULE_ID: fast-track-extension-limit
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.2
+:END:
+#+begin_quote
+Extensions are strongly discouraged, and in any event will be limited to one extension of the Scheduling Order deadlines not to exceed 14 days, absent a showing of compelling circumstances in favor of a longer extension.
+#+end_quote
+Extensions are discouraged and normally limited to one extension of no more than 14 days.
+
+** Limit deposition hours
+:PROPERTIES:
+:RULE_ID: fast-track-deposition-hours
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.1
+:END:
+#+begin_quote
+No more than 25 hours of depositions shall be permitted by any party. Depositions shall be limited to no more than 7 hours for each witness.
+#+end_quote
+A party may take no more than 25 hours of depositions, with seven hours per witness.
+
+** Limit interrogatories and admissions
+:PROPERTIES:
+:RULE_ID: fast-track-interrogatories-admissions
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.2
+:END:
+#+begin_quote
+Interrogatories and requests for admissions shall each be limited in number to 25.
+#+end_quote
+Each party is limited to 25 interrogatories and 25 requests for admission.
+
+** Limit requests for production
+:PROPERTIES:
+:RULE_ID: fast-track-production-requests
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.3
+:END:
+#+begin_quote
+Requests for production shall be limited in number to 30.
+#+end_quote
+A party may serve no more than 30 requests for production.
+
+** Produce documents within seven days
+:PROPERTIES:
+:RULE_ID: fast-track-production-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.3
+:END:
+#+begin_quote
+Documents are to be produced or inspection allowed within 7 days of the service of responses.
+#+end_quote
+Produce documents or permit inspection within seven days after responses.
+
+** Limit dispositive motion brief length
+:PROPERTIES:
+:RULE_ID: fast-track-motion-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Briefs in support of motions to dismiss and response briefs, are limited to 15 pages in length. Briefs in support of motions for summary judgment and Daubert motions, and response briefs, are limited to 25 pages in length.
+#+end_quote
+Motion to dismiss briefs have a 15-page limit; summary judgment and Daubert briefs have a 25-page limit.
+
+** Get leave for reply brief; five-page cap
+:PROPERTIES:
+:RULE_ID: fast-track-reply-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Reply briefs will not be allowed without leave of Court, and when allowed will be limited to 5 pages.
+#+end_quote
+A reply requires leave and, if allowed, may not exceed five pages.
+
+** File discovery motions before discovery closes
+:PROPERTIES:
+:RULE_ID: fast-track-discovery-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5
+:END:
+#+begin_quote
+Discovery motions must be filed no later than 30 days before the end of the discovery period.
+#+end_quote
+File discovery motions at least 30 days before discovery ends.
+
+** Limit expert witnesses
+:PROPERTIES:
+:RULE_ID: fast-track-expert-limit
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6
+:END:
+#+begin_quote
+Absent leave of Court, parties are limited to one expert witness; even when leave is granted, under no circumstances will a party be allowed to list more than two expert witnesses in cases subject to this track.
+#+end_quote
+One expert is allowed without leave; no more than two may be listed even with leave.
+
+** Limit trial presentation time
+:PROPERTIES:
+:RULE_ID: fast-track-trial-time-limit
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7
+:END:
+#+begin_quote
+all plaintiffs and all defendants will be limited to no more than twelve trial hours per side for the presentation of the case, with 3 hours per side reserved for rebuttal, as appropriate.
+#+end_quote
+Each side receives up to 12 hours, including three hours reserved for rebuttal, absent a different order for good cause.
+
+** Require judicial settlement conference
+:PROPERTIES:
+:RULE_ID: fast-track-settlement-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8
+:END:
+#+begin_quote
+A judicial settlement conference will be required for all cases which are subject to this track.
+#+end_quote
+Every fast track case must have a judicial settlement conference.
+
 
 * Verification
