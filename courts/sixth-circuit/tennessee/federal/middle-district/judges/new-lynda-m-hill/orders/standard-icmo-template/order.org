@@ -17,13 +17,142 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This standard case-management template imposes an in-person lead-counsel conference and joint statement procedure for discovery disputes, sets deadlines and limits for dispositive motions, requires two substantive settlement attempts, and prescribes detailed sealing-motion support. It also sets a seven-day advance requirement and content rules for deadline-modification motions.
+
 * Rules
+** Discovery disputes require an in-person meeting before court resolution
+:PROPERTIES:
+:RULE_ID: discovery-inperson-meeting
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § L.1, p. 4
+:END:
+#+begin_quote
+Discovery disputes may not be brought to the Court for resolution until lead counsel for all parties have conducted an in-person
+#+end_quote
+Lead counsel for all parties must meet in person and attempt resolution before seeking court intervention.
+
+** Discovery dispute requires joint conference motion and statement
+:PROPERTIES:
+:RULE_ID: discovery-joint-statement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 3
+:UNIT: pages
+:CONDITION: per affected party, per issue; file joint motion for conference promptly after failed in-person meeting
+:LOCATOR: § L.2-3, pp. 4-5
+:END:
+#+begin_quote
+The joint discovery dispute statement may be no more than three (3) pages2 per affected party, per issue.
+#+end_quote
+Promptly request a discovery conference by joint motion and file a statement meeting the listed content and page-limit requirements.
+
+** Dispositive-motion response due in 28 days
+:PROPERTIES:
+:RULE_ID: summary-judgment-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § M.2.b, p. 5
+:END:
+#+begin_quote
+Responses to motions for summary judgment must be filed
+#+end_quote
+File a summary-judgment response within 28 days after the motion.
+
+** Partial summary judgment requires leave and an efficiency justification
+:PROPERTIES:
+:RULE_ID: partial-summary-judgment-leave
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § M.2.d, p. 5
+:END:
+#+begin_quote
+Motions for partial summary judgment shall not be filed without leave of Court. Any party wanting to file a motion for partial summary judgment must first file a separate motion seeking leave to do so and must provide the basis for filing a partial summary judgment motion in terms of overall economy of time and expense for the parties, counsel, and the Court.
+#+end_quote
+First seek leave by separate motion explaining the overall economy of time and expense.
+
+** Parties must make at least two substantive settlement attempts
+:PROPERTIES:
+:RULE_ID: substantive-settlement-attempts
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:CONDITION: minimum two independent substantive attempts during case
+:LOCATOR: § N, p. 6
+:END:
+#+begin_quote
+The parties are encouraged to make settlement efforts throughout the pendency of this case and must make a minimum of two independent, substantive attempts at resolution.
+#+end_quote
+Make at least two independent, substantive settlement attempts during the case.
+
+** Joint settlement reports must describe actual resolution steps
+:PROPERTIES:
+:RULE_ID: settlement-report-steps
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § N.3, p. 6
+:END:
+#+begin_quote
+The parties’ joint reports must state the specific steps taken toward case resolution (e.g., that offers or demands were made and responded to, that counsel discussed the parties’ positions and specific next steps to promote case resolution, mediation occurred, etc.).
+#+end_quote
+Describe concrete settlement steps in each joint report, including offers, responses, discussion, and next steps.
+
+** Deadline-modification motions due seven days before earliest affected deadline
+:PROPERTIES:
+:RULE_ID: modification-motion-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § O, p. 7
+:END:
+#+begin_quote
+Any motion to modify the case management order or any case management deadline must be filed at least seven (7) days in advance of the earliest impacted deadline.
+#+end_quote
+File a modification motion at least seven days before the earliest affected deadline.
+
+** Sealing motion must show compelling, narrowly tailored reasons and analyze each document
+:PROPERTIES:
+:RULE_ID: sealing-particularized-showing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § P, p. 8
+:END:
+#+begin_quote
+The motion to seal, even if unopposed, must specifically analyze in detail, document by document, the propriety of secrecy, providing factual support and legal citations.
+#+end_quote
+Support a sealing request with factual and legal grounds analyzing each document separately and explaining why sealing is narrowly tailored.
 
 * Verification

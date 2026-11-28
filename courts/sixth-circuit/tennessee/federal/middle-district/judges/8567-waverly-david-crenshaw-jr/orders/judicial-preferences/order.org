@@ -17,13 +17,236 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+Judge Crenshaw prohibits written correspondence to the Court and directs counsel to use motions or other filings for requests or substantive information. Partial summary judgment requires prior leave, and oral argument is generally not held absent a separate request explaining its benefit. The preferences also address briefing, trial conduct and exhibits, jury submissions, emergency relief, and settlement efforts.
+
 * Rules
+** Written correspondence from counsel is prohibited
+:PROPERTIES:
+:RULE_ID: no-written-correspondence
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Written correspondence from counsel is prohibited.
+#+end_quote
+Do not send written correspondence to the Court.
+
+** Requests and substantive information must be filed, not sent to staff
+:PROPERTIES:
+:RULE_ID: court-requests-by-filing
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Requests for action by the Court and the submission of information to the Court should be made by motion or other appropriate filing.
+#+end_quote
+Use a motion or other appropriate filing for requests for court action or substantive information.
+
+** Partial summary judgment requires prior court permission
+:PROPERTIES:
+:RULE_ID: partial-summary-judgment-leave
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+A motion for partial summary judgment may be filed only after permission is granted by the Court.
+#+end_quote
+Obtain leave before filing a partial summary judgment motion.
+
+** Party seeking oral argument must file a separate explanatory motion
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:CONDITION: party believes oral argument would particularly benefit a motion
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+If a party believes oral argument would be of particular benefit on a motion, the party may file a separate motion that explains why oral argument should be scheduled.
+#+end_quote
+Oral argument is not typical; request it by separate motion explaining its benefit.
+
+** Requests to exceed page limits due at least three business days before filing
+:PROPERTIES:
+:RULE_ID: excess-pages-motion-deadline
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:CASE_TYPES: all
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: request for pages beyond Local Rule limits
+:LOCATOR: § 7, p. 1
+:END:
+#+begin_quote
+Any request for additional pages should be made by motion at least three business days before the document is due to be filed.
+#+end_quote
+Move for additional pages at least three business days before the filing is due.
+
+** Expert reports and CVs due 30 days before pretrial conference or evidentiary hearing
+:PROPERTIES:
+:RULE_ID: expert-report-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: all
+:VALUE: 30
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § 8, p. 1
+:END:
+#+begin_quote
+Counsel shall file expert reports and curriculum vitae to the Court at least 30 days before the final pretrial conference or any evidentiary hearing.
+#+end_quote
+File testifying experts' reports and CVs no later than 30 days before the final pretrial conference or evidentiary hearing.
+
+** Briefs must not incorporate authority or argument from another document
+:PROPERTIES:
+:RULE_ID: no-incorporation-by-reference
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: all
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+Counsel should never incorporate legal authority or factual argument from another document, including a prior brief or the brief of another party in the case.
+#+end_quote
+Include legal authorities and factual argument in the brief itself rather than incorporate another document.
+
+** Counsel may not join another party's motion without prior approval
+:PROPERTIES:
+:RULE_ID: party-specific-motions
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: § 10, p. 2
+:END:
+#+begin_quote
+Counsel should never incorporate or join the motion of another party. Unless the Court gives prior approval, each motion must explain how it applies to a specific party and how that party is entitled to relief.
+#+end_quote
+File party-specific motions explaining that party's entitlement to relief unless the Court approves otherwise.
+
+** Motions in limine should raise one legal issue each
+:PROPERTIES:
+:RULE_ID: limine-one-issue
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:LOCATOR: § 17, p. 3
+:END:
+#+begin_quote
+Counsel should raise one legal issue in a single motion in limine.
+#+end_quote
+Limit each motion in limine to one legal issue.
+
+** Trial exhibits must be numbered sequentially in whole numbers
+:PROPERTIES:
+:RULE_ID: exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: all
+:LOCATOR: § 18, p. 3
+:END:
+#+begin_quote
+Exhibits shall be numbered sequentially in whole numbers (no letters, no sub-numbers), without exception.
+#+end_quote
+Number exhibits consecutively using whole numbers, with no letters or sub-numbers.
+
+** Parties must confer and file joint proposed jury instructions
+:PROPERTIES:
+:RULE_ID: joint-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: all
+:LOCATOR: § 19, p. 3
+:END:
+#+begin_quote
+The parties are required to confer and file joint proposed jury instructions.
+#+end_quote
+Confer and submit joint proposed jury instructions.
+
+** Jury-instruction courtesy copies must be emailed in editable format by scheduling-order date
+:PROPERTIES:
+:RULE_ID: jury-instruction-copy
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: all
+:CONDITION: by the date in the scheduling order
+:LOCATOR: § 19, p. 3
+:END:
+#+begin_quote
+Also, courtesy copy of requests for jury instructions should be sent as an attachment in word-processing format (e.g. Microsoft Word or other compatible format) to melissa_seay@tnmd.uscourts.gov by the date set out in the scheduling order.
+#+end_quote
+Email the courtesy copy in an editable word-processing format by the scheduling-order deadline.
+
+** Counsel seeking injunctive relief must file a proposed order
+:PROPERTIES:
+:RULE_ID: injunction-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief proposed-order
+:CASE_TYPES: civil
+:CONDITION: request for injunctive relief
+:LOCATOR: § 24, p. 4
+:END:
+#+begin_quote
+Counsel requesting injunctive relief must file a proposed order.
+#+end_quote
+File a proposed order with a request for injunctive relief.
+
+** Parties must make two independent good-faith settlement attempts
+:PROPERTIES:
+:RULE_ID: settlement-attempts
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: § 26, p. 4
+:END:
+#+begin_quote
+All parties are required to engage in two good faith, independent attempts to resolve the case.
+#+end_quote
+Make two independent good-faith attempts to resolve the civil case; coordinate their timing and method with the Magistrate Judge.
 
 * Verification

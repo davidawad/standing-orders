@@ -17,13 +17,151 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This case-management template sets the parties' initial disclosure, ADR, discovery, and dispositive-motion schedule, with case-specific dates to be supplied in the entered order. It requires good-faith efforts to resolve discovery disputes before motions, provides 28-day responses and optional 14-day replies for dispositive motions, and requires leave for partial summary judgment. The form also calls for joint ADR reports and a case-resolution plan with two independent settlement attempts.
+
 * Rules
+** Initial disclosures due by conference or within 30 days after it
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: § E, p. 1
+:END:
+#+begin_quote
+The parties shall exchange initial disclosures pursuant to Fed.R.Civ.P. 26(a)(1) on or before [or “within 30 days of the initial case management conference”].
+#+end_quote
+Exchange Rule 26(a)(1) initial disclosures by the date set in the entered order, which may be within 30 days after the initial conference.
+
+** Case-resolution plan must include two independent settlement attempts
+:PROPERTIES:
+:RULE_ID: resolution-plan-settlement-attempts
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: § F, p. 1
+:END:
+#+begin_quote
+The parties shall develop a plan for resolution of the case that includes at least two independent attempts to resolve the case.
+#+end_quote
+Include at least two independent settlement attempts in the parties' case-resolution plan.
+
+** First settlement attempt due within 120 days of initial conference
+:PROPERTIES:
+:RULE_ID: first-settlement-attempt
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 120
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: § F, p. 1
+:END:
+#+begin_quote
+The first attempt shall occur no later than 120 days from the initial case management conference, and the second attempt shall occur before the deadline for filing dispositive motions.
+#+end_quote
+Complete the first settlement attempt no later than 120 days after the initial conference.
+
+** Parties must file an ADR report and update it before dispositive-motion deadline
+:PROPERTIES:
+:RULE_ID: adr-joint-reports
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: initial report by date set in order; updated report 60 days before dispositive-motion deadline
+:LOCATOR: § F, p. 1
+:END:
+#+begin_quote
+By no later than _______, the parties shall submit a joint report to advise the Court that the parties made a good faith effort to resolve the case. The joint report shall also state whether the parties request referral of the case for ADR. An updated joint report, including whether the parties request referral of the case for ADR, shall be filed no later than sixty (60) days in advance of the deadline for the filing of dispositive motions.
+#+end_quote
+File a joint report on settlement efforts and any ADR referral request by the order's date, then update it at least 60 days before dispositive motions are due.
+
+** Counsel must confer in good faith before discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-motion-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § G, p. 2
+:END:
+#+begin_quote
+No motions concerning discovery are to be filed until after counsel have spoken in a good faith effort to resolve any dispute(s).
+#+end_quote
+Counsel must speak in a good-faith effort to resolve a discovery dispute before filing a motion.
+
+** Dispositive-motion responses due within 28 days and capped at 25 pages
+:PROPERTIES:
+:RULE_ID: dispositive-response-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: supporting and opposing briefs limited to 25 pages
+:LOCATOR: § L, p. 3
+:END:
+#+begin_quote
+Responses to dispositive motions shall be filed within 28 days after the filing of the motion. Briefs or memoranda of law in support of or in opposition to a dispositive motion shall not exceed 25 pages.
+#+end_quote
+Responses are due within 28 days, and supporting and opposing briefs may not exceed 25 pages.
+
+** Optional dispositive-motion replies due within 14 days and capped at five pages
+:PROPERTIES:
+:RULE_ID: dispositive-reply-schedule
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:CONDITION: after response; reply limited to 5 pages
+:LOCATOR: § L, p. 3
+:END:
+#+begin_quote
+Optional replies may be filed within 14 days after the filing of the response and shall not exceed 5 pages.
+#+end_quote
+An optional reply is due within 14 days after the response and may not exceed five pages.
+
+** Partial summary judgment requires prior leave and a separate justification motion
+:PROPERTIES:
+:RULE_ID: form-partial-summary-judgment-leave
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § L, p. 3
+:END:
+#+begin_quote
+No motion for partial summary judgment shall be filed except upon leave of court. Any party wishing to file such a motion shall first file a separate motion that gives the justification for filing a partial summary judgment motion in terms of overall economy of time and expense for the parties, counsel and the Court.
+#+end_quote
+Obtain leave through a separate motion explaining the overall economy of time and expense before filing for partial summary judgment.
 
 * Verification

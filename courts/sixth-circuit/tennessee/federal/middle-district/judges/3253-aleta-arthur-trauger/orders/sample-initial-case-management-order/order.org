@@ -17,13 +17,97 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This sample case-management order sets initial disclosures, discovery, mediation reporting, and dispositive-motion deadlines. Discovery disputes require a good-faith conference and a telephone conference with Judge Trauger before a motion; dispositive-motion responses and replies have specified deadlines and briefs are capped at 25 pages. Partial summary judgment requires leave.
+
 * Rules
+** Initial disclosures due by date in order, usually 14 days after conference
+:PROPERTIES:
+:RULE_ID: initial-disclosures-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: usually 14 days from conference
+:LOCATOR: § E, p. 1
+:END:
+#+begin_quote
+pursuant to FED. R. CIV. P. 26(a)(1) on or before                             (usually 14 days from conference).
+#+end_quote
+Exchange Rule 26(a)(1) disclosures by the case-specific date, ordinarily 14 days from the conference.
+
+** Discovery motions require a good-faith conference and telephone call first
+:PROPERTIES:
+:RULE_ID: discovery-motion-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § F, p. 2
+:END:
+#+begin_quote
+No motions concerning discovery are to be filed until after the parties have conferred in good faith and, unable to resolve their differences, have scheduled and participated in a conference telephone call with Judge Trauger.
+#+end_quote
+Confer in good faith and, if unresolved, schedule and participate in a telephone conference with Judge Trauger before filing a discovery motion.
+
+** Dispositive-motion response due in 21 days and optional reply in 10 days
+:PROPERTIES:
+:RULE_ID: dispositive-motion-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: optional reply due 10 days after response
+:LOCATOR: § K, p. 3
+:END:
+#+begin_quote
+Responses to dispositive motions shall be filed within twenty one (21) days after the filing of the motion. Optional replies may be filed within ten (10) days after the filing of the response.
+#+end_quote
+Responses are due within 21 days and optional replies within 10 days after the response.
+
+** Dispositive briefs limited to 25 pages
+:PROPERTIES:
+:RULE_ID: dispositive-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § K, p. 3
+:END:
+#+begin_quote
+Briefs shall not exceed 25 pages.
+#+end_quote
+Dispositive-motion briefs are limited to 25 pages.
+
+** Partial summary judgment requires leave and a separate efficiency justification
+:PROPERTIES:
+:RULE_ID: partial-summary-judgment-leave
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § K, p. 3
+:END:
+#+begin_quote
+No motion for partial summary judgment shall be filed except upon leave of court. Any party wishing to file such a motion shall first file a separate motion that gives the justification for filing a partial summary judgment motion in terms of overall economy of time and expense for the parties, counsel and the court.
+#+end_quote
+Seek leave through a separate motion explaining overall time and expense efficiency before filing a partial summary judgment motion.
 
 * Verification
