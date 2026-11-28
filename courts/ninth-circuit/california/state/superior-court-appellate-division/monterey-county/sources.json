@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-monterey",
+  "robots": {
+    "url": "https://www.monterey.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.monterey.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.monterey.courts.ca.gov/general-information/local-rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.monterey.courts.ca.gov/system/files/local-rules/local-rules-court_7126.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The 2026 judicial assignments page assigns Pamela L. Butler as Presiding Judge of the Appellate Division and Andrew G. Liu and Jennifer J. O’Keefe to the division. Chapter 9 is the appellate rules chapter; no separate judge-specific appellate orders are linked."
+}
