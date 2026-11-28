@@ -1,0 +1,308 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wvsd",
+  "robots": {
+    "url": "https://www.wvsd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wvsd.uscourts.gov/judges-info/district-court-judges/frank-w-volk",
+      "read": {
+        "kind": "links",
+        "match": "^/judges-info/(?:district|magistrate)-court-judges/[^/]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.wvsd.uscourts.gov/judges-info/magistrate-court-judges/dwane-l-tinsley",
+      "read": {
+        "kind": "links",
+        "match": "^/judges-info/(?:district|magistrate)-court-judges/[^/]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wvsd.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "(?:\\.pdf$|^/court-info/local-rules-and-orders/land-condemnation-guidelines$)"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wvsd.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.wvsd\\.uscourts\\.gov/sites/wvsd/files/general-ordes/.+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/WVSDPettyOffenseCollateralSchedule10-19.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/13CJRAPlanOrder.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/SpeedyTrialPlan.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/AmendmentToSpeedyTrialPlan8-7-1987.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/OrderReviewofSpeedyTrialActPlan9-22-1987.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/2020-Approved-Jury-Plan.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/ConsolidatedEEOandEDRPlan12-2-2015.pdf",
+      "reason": "Administrative plan or historical order outside the court practice collection."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Charleston-MJ-Merit-Selection-Panel%20stamped.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/WVSD-PHV-Committee-Update-2026.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General%20Order%20for%20All%20Staff%20-%20July%206%20holiday%20stamped.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Holiday-Leave-2025-Amended.12.19.25_0.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General%20Order%20Respecting%20Appreciation%20and%20Holiday%20Leave%20-2025%20stamped.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Oct%202025%20Shutdown%20Order.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Local-Rules-Advisory-Committees.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General%20Order%20Respecting%20Carrying%20of%20Firearms%20in%20Court%20Facilities%20-%20docketed.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/GeneralOrderRespectingDayofMourning-President%20James%20Carter12-31-2024.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/PHV-Committee-Updates%209-25-24.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/MagistrateHuntingtonGeneralOrder1-10-24.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_3-3-23_6.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_12-5-22.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_6-6-22.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Docketed_General_Order_14_4-25-22.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_3-7-22.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_12-8-21.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_9-10-21.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/general_order_13_8-2-21.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/general_order_12_6-22-21.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_6-14-21.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_3-17-21.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General-Order-11_3-15-21.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_12-18-20.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_10_12-4-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Appointment-Judge-Mignault-PHV-Committee_9-24-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_9-21-20.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_9_9-18-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General-Order-8_7-24-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General-Order-7_6-25-20.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_4_6-25-20.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General-Order-6_5-22-20.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General-Order-5_4-14-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/GeneralOrderRePettyOffenseMatters_3-24-20.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Gen_Order_3_3-23-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_2_3-18-20.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General-Order-Continuing-Jury-Matters_March-13-2020.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Gen-Order-BK-Ref-Withdrawal_10-16-19.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Goodwin-Exemption-Order_1-2-19.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/18-mc-196%20Order_12-26-18.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_11-29-17.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/2-11-ad-11111_General_Order_05-09-2017.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_Regarding_Deposit_Investment_Registry_Funds_11-9-16.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_Re_Refund_Fees_8-5-15.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Order_Amendment_Local_Rules_11-18-13.pdf",
+      "reason": "Historical order; current procedure is in the published local rules or later order."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/General_Order_Plan_Admin_Oper_Dist_Bankr_Ct_Visiting_Atty_Fee_Non-Appropriated_Funds.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/OrderBankruptcyCourt_6-7-12.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/4-14-03GeneralOrderRePrivacyProtection.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Admin-Order-Berger-Civil-MJ-Referral_11-12-19.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/firststepact_2-4-19.pdf",
+      "reason": "Historical sentencing order for a closed or superseded statutory proceeding."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/StandingOrderRegardingInterimCJAVouchers_9-10-18.pdf",
+      "reason": "Administrative, appointment, facility, or expired emergency order, not a standing practice procedure."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/CJA-StandingOrderReCaseBudgeting_7-11-18.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/CJA-StandingOrderReInvestigators_7-11-18.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Standing_Order_In_Re_Assignment_and_Referral_of_Civil_Actions_and_Matters_to_Magistrate_Judges_1-4-16.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/StandingOrder-CJA_12-29-11.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/Standing_Order_Adoption_Stand_Proc_Pet_Seeking_Retroactive_Application_2011_Crack%20_Cocaine_10-7-11.pdf",
+      "reason": "Historical sentencing order for a closed or superseded statutory proceeding."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/StandingOrderCrackRetroactive_2-6-08.pdf",
+      "reason": "Historical sentencing order for a closed or superseded statutory proceeding."
+    },
+    {
+      "url": "https://www.wvsd.uscourts.gov/sites/wvsd/files/general-ordes/StandingOrderMealsforJurors_2-7-02.pdf",
+      "reason": "Administrative, historical, or matter-specific order outside current general practice procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge profiles link the current district and magistrate roster in the site navigation. Individual profiles were checked; none links to standing orders or chambers procedures. Case-number initials and courtroom designations are not stated on the profiles. The General Orders index retains historic and administrative PDFs, which are recorded in ignored. Respect the robots.txt crawl delay of 10 seconds."
+}
