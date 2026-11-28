@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-glenn",
+  "robots": {
+    "url": "https://www.glenn.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.glenn.courts.ca.gov/general-information/judicial-assignments",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.glenn.courts.ca.gov/divisions/appeals",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.glenn.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.glenn.courts.ca.gov/general-information/local-rules",
+      "reason": "The effective January 1, 2026 local rules were reviewed; they contain no Appellate Division rule or appellate-specific standing order. No separate courtwide standing-orders page is published."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judicial Assignments page names the two judges and one commissioner for the unified Superior Court, but does not identify an Appellate Division panel. The Appeals page gives general appellate information only. No stable appellate judge roster or judge-specific appellate practice pages are published; the roster remains empty."
+}
