@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-ventura",
+  "robots": {
+    "url": "https://ventura.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://ventura.courts.ca.gov/remote-appearances",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/c20_rules_and_procedures_20250101\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-derek-malan",
+      "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-baelly",
+      "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maureen-houska",
+      "url": "https://ventura.courts.ca.gov/remote-appearances",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/c20_rules_and_procedures_20250101\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-julia-snyder",
+      "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://ventura.courts.ca.gov/general-information/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://ventura.courts.ca.gov/system/files?file=general%2Fventura_county_rules_of_court.pdf",
+      "reason": "County-wide local rules, not a standing/general order or judge procedure; appellate filing instructions are covered by the court rules."
+    },
+    {
+      "url": "https://ventura.courts.ca.gov/general-information/administrative-orders",
+      "reason": "Listed administrative orders were screened; current entries concern administrative matters, and the Appellate Division calendar-time order 17.09 is administrative."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. Appellate judges are listed in a separate section of the judicial assignments page. The remote appearances page embeds courtroom rules links; Department 20 Rules and Procedures is published there for Judge Houska. The other checked appellate panel members have no separate procedure listed on the checked pages. robots.txt has no crawl delay."
+}
