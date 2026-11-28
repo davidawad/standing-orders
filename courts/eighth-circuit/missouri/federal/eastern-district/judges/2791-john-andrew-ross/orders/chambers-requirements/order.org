@@ -17,13 +17,378 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Ross’s requirements govern case scheduling, discovery, ADR, briefing, GenAI-assisted filings, and trial preparation. They require independent verification of GenAI content, protect confidential litigation information, and prescribe procedures for exhibits, jury instructions, and courtroom conduct.
 
 * Rules
+** Notify opposing counsel before seeking telephone conference
+:PROPERTIES:
+:RULE_ID: conference-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Scheduling and General Matters
+:END:
+#+begin_quote
+You must notify opposing counsel before seeking a telephone conference.
+#+end_quote
+Notify opposing counsel before asking chambers for a call.
+
+** Contact chambers for emergency motion hearing
+:PROPERTIES:
+:RULE_ID: emergency-hearing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Scheduling and General Matters
+:END:
+#+begin_quote
+If you have an emergency motion that needs a formal hearing on the record, you should call my chambers to schedule a hearing.
+#+end_quote
+Call chambers to arrange a formal emergency hearing.
+
+** Do not discuss substantive matters with chambers staff
+:PROPERTIES:
+:RULE_ID: no-substantive-staff-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Scheduling and General Matters
+:END:
+#+begin_quote
+Counsel may speak with the appropriate staff person regarding scheduling, logistics, procedural questions, and chambers preferences, but not about substantive issues.
+#+end_quote
+Staff communications may cover logistics and procedure, not merits.
+
+** Obtain prior approval for remote Rule 16 attendance
+:PROPERTIES:
+:RULE_ID: remote-rule16-approval
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: out-of-town counsel
+:LOCATOR: Rule 16 Conferences
+:END:
+#+begin_quote
+Out of town counsel may participate by zoom or phone with prior approval.
+#+end_quote
+Out-of-town counsel need prior approval for remote participation.
+
+** Come prepared to discuss facts and Rule 16 topics
+:PROPERTIES:
+:RULE_ID: rule16-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 16 Conferences
+:END:
+#+begin_quote
+At the Rule 16 conference, counsel should be prepared to discuss the facts of the case and all other matters set out in the Rule 16 Order, including settlement.
+#+end_quote
+Prepare to discuss the case and settlement.
+
+** Plan mediation date around discovery needs
+:PROPERTIES:
+:RULE_ID: adr-neutral-selection
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: Alternative Dispute Resolution
+:END:
+#+begin_quote
+counsel should consider what discovery they need
+#+end_quote
+When proposing a mediation date, account for the discovery needed for meaningful mediation.
+
+** Extend ADR deadlines only with court approval
+:PROPERTIES:
+:RULE_ID: adr-deadline-extension
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Alternative Dispute Resolution
+:END:
+#+begin_quote
+those deadlines are binding and may only be extended with the Court’s approval.
+#+end_quote
+Parties may not extend ADR deadlines without court approval.
+
+** Meet and confer and certify before filing discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-certification
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery Disputes
+:END:
+#+begin_quote
+Before filing any discovery-related motion, you must meet and confer with opposing counsel in an attempt to resolve the dispute, and your motion must contain a certification that you have done so.
+#+end_quote
+Attempt resolution and certify the conferral in any discovery motion.
+
+** Identify exhibits as referenced in brief when e-filing
+:PROPERTIES:
+:RULE_ID: exhibit-labeling
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Briefing Practices and Courtesy Copies
+:END:
+#+begin_quote
+When e-filing exhibits, you must label them as referenced in your brief
+#+end_quote
+Use the brief’s references to label e-filed exhibits.
+
+** Generate courtesy copies after e-filing and submit all pretrial materials
+:PROPERTIES:
+:RULE_ID: courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Briefing Practices and Courtesy Copies
+:END:
+#+begin_quote
+Parties shall also submit courtesy copies of all pretrial materials.
+#+end_quote
+Submit pretrial courtesy copies; make them after e-filing so ECF headers appear.
+
+** Independently verify GenAI-assisted filing contents
+:PROPERTIES:
+:RULE_ID: genai-accuracy-review
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Generative Artificial Intelligence
+:END:
+#+begin_quote
+all attorneys and pro se parties who sign any pleading, motion, or other paper are fully responsible for the accuracy and validity of its contents regardless of whether it was drafted with the assistance of GenAI.
+#+end_quote
+Signatories remain responsible for accuracy and must independently verify GenAI-assisted filings.
+
+** Do not disclose litigation confidences to retaining, training, or disclosing GenAI platforms
+:PROPERTIES:
+:RULE_ID: genai-confidentiality
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Generative Artificial Intelligence
+:END:
+#+begin_quote
+parties must avoid disclosing any confidential, sensitive, or proprietary information gained through litigation
+#+end_quote
+Do not disclose confidential litigation material to GenAI platforms that may retain, train on, or disclose it.
+
+** Prepare to argue limine motions at final pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-argument
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine
+:LOCATOR: Final Pretrial Conferences
+:END:
+#+begin_quote
+Counsel should be prepared at the final pretrial conference to argue any motions in limine
+#+end_quote
+Be ready to argue motions in limine at the final pretrial conference.
+
+** Schedule courtroom technology training before trial
+:PROPERTIES:
+:RULE_ID: courtroom-training
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Courtroom Technology
+:END:
+#+begin_quote
+Please call the Case Management Team in the Clerk’s office to schedule training before trial.
+#+end_quote
+Arrange training before trial; none is provided on trial day.
+
+** Confer with clerk before using computer with court presentation system
+:PROPERTIES:
+:RULE_ID: computer-compatibility
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Courtroom Technology
+:END:
+#+begin_quote
+If you intend to use your computer with the Court’s evidence presentation system, you must confer with the Clerk’s office before trial
+#+end_quote
+Check settings and connections with the Clerk before trial.
+
+** Assume first position on trial docket unless told otherwise
+:PROPERTIES:
+:RULE_ID: trial-docket-position
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Trial Settings
+:END:
+#+begin_quote
+If you have not heard otherwise, you should assume that your case is first on the trial docket.
+#+end_quote
+Prepare as though first on the docket absent other notice.
+
+** Submit neutral, agreed joint case statement before voir dire
+:PROPERTIES:
+:RULE_ID: voir-dire-case-statement
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Jurors and Voir Dire
+:END:
+#+begin_quote
+Before the case is called, counsel must supply the Court with a joint brief statement of the nature of the case to be read to panel members during voir dire.
+#+end_quote
+Counsel must agree on a neutral statement and provide it before the case is called.
+
+** Submit requested voir dire questions in writing and notify opposing counsel
+:PROPERTIES:
+:RULE_ID: voir-dire-questions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Jurors and Voir Dire
+:END:
+#+begin_quote
+If you want me to ask any specific questions that you prefer not to ask, please submit them to me in writing, with notice to opposing counsel.
+#+end_quote
+Give requested questions to the court in writing and notify opposing counsel.
+
+** Do not use voir dire for irrelevant questions, promises, or argument
+:PROPERTIES:
+:RULE_ID: voir-dire-limits
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Jurors and Voir Dire
+:END:
+#+begin_quote
+You may not ask unnecessary questions such as preferred sources of news, nor ask the jurors to make promises to you, make speeches, argue your case
+#+end_quote
+Voir dire must elicit relevant information; it is not for argument or promises.
+
+** Return jury lists to clerk after jury selection
+:PROPERTIES:
+:RULE_ID: jury-list-return
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Jurors and Voir Dire
+:END:
+#+begin_quote
+After the jury is selected, all copies of jury lists must be returned to the clerk.
+#+end_quote
+Return jury list copies after selection.
+
+** Do not raise preliminary trial issues when jury is ready
+:PROPERTIES:
+:RULE_ID: preliminary-matters
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: General Courtroom Rules
+:END:
+#+begin_quote
+Counsel will not be permitted to raise preliminary matters at the start of the trial day, when the jury is ready to proceed.
+#+end_quote
+Raise preliminary matters before trial begins.
+
+** Make trial presentations from lectern and state objections without argument
+:PROPERTIES:
+:RULE_ID: lectern-and-objections
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: General Courtroom Rules
+:END:
+#+begin_quote
+Voir dire, opening statements, examination of witnesses, and closing arguments must be made from the lectern.
+#+end_quote
+Use the lectern for those presentations; stand and state objection grounds without argument.
+
+** Pre-mark exhibits and show them to opposing counsel before witnesses
+:PROPERTIES:
+:RULE_ID: exhibit-preparation
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: General Courtroom Rules
+:END:
+#+begin_quote
+You must pre-mark all exhibits, as set out in the Case Management Order.
+#+end_quote
+Pre-mark exhibits under the CMO and show exhibits to opposing counsel before using them with witnesses.
+
+** Confer and file agreed and separate disputed jury-instruction packets
+:PROPERTIES:
+:RULE_ID: jury-instructions-packets
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: General Courtroom Rules
+:END:
+#+begin_quote
+Parties are required to meet and confer regarding jury instructions and file a joint packet of agreed-upon instructions and separate packets of disputed instructions.
+#+end_quote
+Confer and submit agreed instructions jointly, disputed instructions separately, plus clean electronic versions as directed.
+
+** Stand when jury enters and address others by last name and title
+:PROPERTIES:
+:RULE_ID: courtroom-courtesy
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Courtroom Decorum
+:END:
+#+begin_quote
+Please stand when the jury enters the courtroom and stand at all times when speaking.
+#+end_quote
+Stand at the stated times and address witnesses and opposing counsel by last name and title.
+
+** Do not signal views about testimony or rulings to jury
+:PROPERTIES:
+:RULE_ID: no-counsel-table-signaling
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Courtroom Decorum
+:END:
+#+begin_quote
+Persons seated at counsel table shall not make any verbal comments, facial expressions, laughter, or other expressions, verbal or non-verbal, to the jury
+#+end_quote
+Do not communicate views to the jury through comments or reactions.
 
 * Verification
