@@ -1,0 +1,116 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nhd",
+  "robots": {
+    "url": "https://www.nhd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nhd.uscourts.gov/orders",
+      "read": {
+        "kind": "links",
+        "match": "^/pdf/(orders|Orders)/(Standing Order - NextGen\\.pdf|ADM 1 21-15\\.pdf|ADM 1 25-7 Order re Sealed Documents\\.pdf)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nhd.uscourts.gov/rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "164-paul-j-barbadoro",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9373-andrea-k-johnstone",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1856-joseph-normand-laplante",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9374-daniel-j-lynch",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2097-steven-j-mcauliffe",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2100-landya-b-mccafferty",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-samantha-d-elliott",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-talesha-l-saint-marc",
+      "url": "https://www.nhd.uscourts.gov/court-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.nhd.uscourts.gov/orders",
+      "reason": "The other linked orders are administrative, historical designations, or temporary notices unrelated to continuing court practice; only current electronic-filing and sealed-filing procedures are collected."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court uses Drupal pages. Its Court Information page is the only public judge roster; it has no individual chambers pages or links. The Orders index is a mixed archive, so its link recipe matches the currently applicable NextGen ECF, highly sensitive information, and sealed-document procedures only. Clerk contact information and trial-period pages confirm case suffixes."
+}
