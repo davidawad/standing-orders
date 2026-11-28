@@ -17,13 +17,486 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The requirements cover magistrate jurisdiction, extensions, Rule 16 conferences, discovery disputes, ADR, expert testimony, jury selection, and courtroom practice. They specify how parties request conferences, handle jury instructions, and address objections. The order also sets courtroom decorum and prohibits unauthorized recording and social-media use.
 
 * Rules
+** Rule 16 usually follows responsive pleadings from all defendants
+:PROPERTIES:
+:RULE_ID: rule16-timing
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 6
+:END:
+#+begin_quote
+Civil cases are usually set for Rule 16 conferences after all defendants have answered or filed motions in response to the complaint.
+#+end_quote
+The usual Rule 16 timing is after all defendants respond.
+
+** A Rule 16 conference with a pro se party is in the courtroom and on the record
+:PROPERTIES:
+:RULE_ID: pro-se-rule16
+:TOPIC: pro-se
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 6
+:END:
+#+begin_quote
+When a party appears pro se, the Rule 16 conference is held in the courtroom, on the record.
+#+end_quote
+With a self-represented party, hold Rule 16 in the courtroom on the record.
+
+** Move for an earlier Rule 16 conference
+:PROPERTIES:
+:RULE_ID: earlier-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+If for some reason a party believes a conference should be sooner, that party should file a motion.
+#+end_quote
+A party seeking an earlier conference should file a motion.
+
+** Discuss mediation timing and account for discovery needs
+:PROPERTIES:
+:RULE_ID: adr-planning
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+Please be prepared to discuss the appropriate timing for referral to mediation at the Rule 16 conference. When setting a date for mediation in the proposed schedule, counsel should consider what discovery they need in order to conduct a meaningful mediation conference.
+#+end_quote
+Discuss timing at Rule 16 and consider discovery needs before scheduling mediation.
+
+** ADR deadlines may be extended only by court order
+:PROPERTIES:
+:RULE_ID: adr-extension
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+once the case has been referred to ADR, those deadlines are binding and may only be extended by court order.
+#+end_quote
+After referral, ADR deadlines bind and require a court order to extend.
+
+** The court may conduct all voir dire and then counsel should submit questions two business days before trial
+:PROPERTIES:
+:RULE_ID: court-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 11(a), p. 4
+:END:
+#+begin_quote
+In every case, the Court reserves the right to conduct the entire voir dire. In such cases, counsel will be advised to submit proposed voir dire questions to the Court no later than two business days before trial.
+#+end_quote
+If the court conducts voir dire, counsel should submit proposed questions at least two business days before trial.
+
+** Prepare to discuss the case facts and Rule 16 Order matters
+:PROPERTIES:
+:RULE_ID: rule-16-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+At the Rule 16 conference, the parties should be prepared to discuss the facts of the case and all other matters set out in the Rule 16 Order, including settlement.
+#+end_quote
+Parties should be prepared to address the facts and all Rule 16 Order matters, including settlement.
+
+** Discuss mediation timing at the Rule 16 conference
+:PROPERTIES:
+:RULE_ID: mediation-timing
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Please be prepared to discuss the appropriate timing for referral to mediation at the Rule 16 conference.
+#+end_quote
+Parties should be ready to discuss when to refer the case to mediation.
+
+** Consider necessary discovery when proposing a mediation date
+:PROPERTIES:
+:RULE_ID: mediation-date
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+When setting a date for mediation in the proposed schedule, counsel should consider what discovery they need in order to conduct a meaningful mediation conference.
+#+end_quote
+Counsel should account for necessary discovery when proposing a mediation date.
+
+** ADR deadlines may be extended only by court order
+:PROPERTIES:
+:RULE_ID: adr-deadlines
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Please note that once the case has been referred to ADR, those deadlines are binding and may only be extended by court order.
+#+end_quote
+ADR deadlines bind after referral and may be extended only by court order.
+
+** Prepare to discuss expected experts and disclosure timing at Rule 16
+:PROPERTIES:
+:RULE_ID: expert-planning
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 7(a), p. 2
+:END:
+#+begin_quote
+Be prepared at the Rule 16 conference to discuss the types of expert witnesses who are likely to testify in the case and whether (and when) the names and reports and/or depositions of the experts will be provided.
+#+end_quote
+Parties should be prepared to discuss likely experts and whether and when names, reports, or depositions will be provided.
+
+** Rule 26 disclosures apply absent a stipulation
+:PROPERTIES:
+:RULE_ID: expert-disclosure-default
+:TOPIC: other
+:PROPOSED_TOPIC: expert-disclosures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7(a), p. 2
+:END:
+#+begin_quote
+Parties are allowed to stipulate to different ways of disclosing expert opinions, but in the absence of a stipulation, the provisions of Rule 26 will be applied.
+#+end_quote
+Parties may stipulate to another method; otherwise Rule 26 applies.
+
+** Treating providers testifying from treatment notes need not prepare Rule 26 reports
+:PROPERTIES:
+:RULE_ID: treating-provider-reports
+:TOPIC: other
+:PROPOSED_TOPIC: expert-disclosures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: provider testifies to matters in treatment notes
+:LOCATOR: § 7(b), p. 2
+:END:
+#+begin_quote
+Treating health care providers who are testifying as to matters contained in their treatment notes will not be required to prepare reports or provide the other information required by Rule 26(a)(2)(B).
+#+end_quote
+Such treating providers need not prepare reports or supply the other information under Rule 26(a)(2)(B).
+
+** A treating provider may be required to report in some cases, including causation testimony
+:PROPERTIES:
+:RULE_ID: treating-provider-report-exception
+:TOPIC: other
+:PROPOSED_TOPIC: expert-disclosures
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 7(b), p. 2
+:END:
+#+begin_quote
+In some cases, providers may be required to prepare reports (for example, where the provider is testifying as to causation).
+#+end_quote
+The court may require reports in some cases, such as causation testimony.
+
+** Be prepared to argue motions in limine at the final pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-preparation
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Counsel should be prepared to argue any motions in limine, so that a ruling on such motions can be made in advance of trial.
+#+end_quote
+Counsel should be ready to argue motions in limine at the final pretrial conference for resolution before trial.
+
+** Stand when the jury enters and whenever speaking
+:PROPERTIES:
+:RULE_ID: courtroom-standing
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 10(b), p. 3
+:END:
+#+begin_quote
+Please stand when the jury enters the courtroom, and at all times when speaking.
+#+end_quote
+Stand when the jury enters and when speaking.
+
+** Limit voir dire questions to relevant jury-selection matters
+:PROPERTIES:
+:RULE_ID: voir-dire-limits
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: § 11(b), p. 3
+:END:
+#+begin_quote
+Counsel may then inquire into matters relevant to jury selection, but may not ask unnecessary questions in order to establish rapport, ask the jurors to make promises, make speeches, argue the case, or anything else that is not directly designed to elicit relevant information about the potential jurors.
+#+end_quote
+Counsel may ask relevant questions but may not use voir dire for rapport, promises, speeches, argument, or other irrelevant purposes.
+
+** The court may conduct all voir dire
+:PROPERTIES:
+:RULE_ID: court-conducts-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: voir-dire
+:LOCATOR: § 11(b), p. 3
+:END:
+#+begin_quote
+In every case, the Court reserves the right to conduct the entire voir dire.
+#+end_quote
+The court may conduct voir dire in its entirety.
+
+** Do not make cause challenges or juror-unacceptability statements in front of the panel
+:PROPERTIES:
+:RULE_ID: cause-challenges-outside-panel
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: § 11(c), p. 3
+:END:
+#+begin_quote
+No challenges for cause or statements that either the panel or any juror is unacceptable may be made in front of the jury panel.
+#+end_quote
+Cause challenges and statements that a juror is unacceptable must not be made in front of the panel.
+
+** Make peremptory challenges after cause challenges
+:PROPERTIES:
+:RULE_ID: challenge-sequence
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: § 11(c), p. 3
+:END:
+#+begin_quote
+After for cause challenges to jurors, the parties will make peremptory challenges.
+#+end_quote
+Peremptory challenges follow cause challenges.
+
+** Confer about instructions and jointly submit one electronic package when possible
+:PROPERTIES:
+:RULE_ID: joint-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 11(d), pp. 3-4
+:END:
+#+begin_quote
+Parties are required to meet and confer regarding jury instructions and whenever possible submit one package of jury instructions to the Court electronically on behalf of all the parties.
+#+end_quote
+Parties must confer and, whenever possible, submit one joint electronic package.
+
+** Use exhibits in opening only with opposing counsel's consent and advance notice to the court
+:PROPERTIES:
+:RULE_ID: opening-exhibits
+:TOPIC: trial-procedures
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12(a), p. 4
+:END:
+#+begin_quote
+Opening statements may include exhibits so long as counsel has consent from opposing counsel and advises the Court in advance.
+#+end_quote
+Opening exhibits require opposing counsel's consent and advance notice to the court.
+
+** Do not argue evidentiary objections in front of the jury
+:PROPERTIES:
+:RULE_ID: no-objection-argument-before-jury
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12(b), p. 4
+:END:
+#+begin_quote
+No evidentiary objections shall be argued in the presence of the jury.
+#+end_quote
+Evidentiary objections must not be argued before the jury.
+
+** State an objection's legal basis in one word or phrase, without elaboration
+:PROPERTIES:
+:RULE_ID: concise-objections
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12(b), p. 4
+:END:
+#+begin_quote
+Counsel must state the legal basis for the objection in a word (or at most, a phrase) without elaboration or argument (unless called to the bench).
+#+end_quote
+State the legal ground briefly and without argument unless called to the bench.
+
+** Recross is permitted only if redirect raises something new
+:PROPERTIES:
+:RULE_ID: recross-limitation
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12(c), p. 4
+:END:
+#+begin_quote
+Recross is not allowed as a matter of right. It is only allowed if something new is brought out in redirect.
+#+end_quote
+Recross is not a matter of right and is limited to new matters raised on redirect.
+
+** Notify opposing counsel and confirm availability before requesting an informal conference
+:PROPERTIES:
+:RULE_ID: informal-coordination
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Please notify opposing counsel and make sure counsel for
+#+end_quote
+Check opposing counsel’s availability before asking for an informal conference.
+
+** Request an agreed minor deadline extension by motion stating opposing counsel consents
+:PROPERTIES:
+:RULE_ID: consent-extension
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+filing a motion to extend the deadline and stating that opposing counsel
+#+end_quote
+Use a written motion and state opposing counsel consents.
+
+** Schedule an oath of admission by calling chambers
+:PROPERTIES:
+:RULE_ID: oath-of-admission
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+call my chambers to schedule a time for an Oath of Admission.
+#+end_quote
+A new attorney may call chambers to schedule an admission oath.
+
+** File an entry of appearance to represent a party or participate
+:PROPERTIES:
+:RULE_ID: entry-of-appearance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+you must be admitted to practice before this Court, and you must file an entry of appearance.
+#+end_quote
+Admission and an entry of appearance are required to represent a party or participate.
+
+** File proposed orders as PDFs and email a word-processing copy to the assigned clerk
+:PROPERTIES:
+:RULE_ID: proposed-order-submission
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Any proposed order or proposed judgment must be filed electronically as a pdf attachment to the motion or memorandum to which it pertains. Additionally, the proposed order or judgment must be emailed to my career law clerk, Melissa Cosgrove
+#+end_quote
+File the PDF with the related motion and email the Word-processing version to the clerk.
+
+** Schedule a video conference and send a joint one-page summary before a motion to compel
+:PROPERTIES:
+:RULE_ID: discovery-conference-before-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 1
+:UNIT: pages
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Before a motion to compel is filed, the parties are required to schedule a video conference with the Court and to send the Court a joint summary, no longer than one page, of the issues on which the parties seek the Court’s guidance.
+#+end_quote
+Arrange a court video conference and send a joint summary of no more than one page before filing a motion to compel.
+
+** File proposed jury instructions ten days before final pretrial; file objections five days before
+:PROPERTIES:
+:RULE_ID: instruction-deadlines
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 12(c), p. 4
+:END:
+#+begin_quote
+Parties shall submit proposed instructions not later than ten days before the final pretrial conference, and any objections to those instructions shall be submitted not later than five days before the final pretrial conference.
+#+end_quote
+File proposed instructions at least ten days before final pretrial and objections at least five days before.
+
+** Attorneys may use telephones only if they do not disrupt court
+:PROPERTIES:
+:RULE_ID: phone-use
+:TOPIC: trial-procedures
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 13(c), p. 4
+:END:
+#+begin_quote
+Attorneys may use their telephones in the courtroom only if they can do so in a manner which does not disrupt the court.
+#+end_quote
+Telephone use is permitted only when non-disruptive.
+
 
 * Verification
