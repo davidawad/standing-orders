@@ -1,6 +1,6 @@
 //! `so roster-fetch`: newest CourtListener `people-db-people` and `people-db-positions` bulk files (by key
-//! name, which ends in the export date) and FJC's `federal-judicial-service.csv`, into `.cache/roster/`.
-//! Downloads go through curl. `data/roster-sources.json` records URL, local name and SHA-256 of each.
+//! name, which ends in the export date) and FJC's `federal-judicial-service.csv` and `judges.csv`, into
+//! `.cache/roster/`. Downloads go through curl. `data/roster-sources.json` records URL, local name and SHA-256 of each.
 use crate::util::{fail, repo_root, sha256_file, write_json, Res};
 use serde_json::json;
 use std::path::Path;
@@ -8,6 +8,8 @@ use std::process::Command;
 
 const CL_BUCKET: &str = "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com";
 const FJC_SERVICE: &str = "https://www.fjc.gov/sites/default/files/history/federal-judicial-service.csv";
+/// FJC judges: maps `jid` (what CourtListener's `fjc_id` holds) to `nid` (what the service file keys on), and death dates.
+const FJC_JUDGES: &str = "https://www.fjc.gov/sites/default/files/history/judges.csv";
 const CL_TABLES: [&str; 2] = ["people-db-people", "people-db-positions"];
 
 fn curl(args: &[&str]) -> Res<Vec<u8>> {
@@ -72,10 +74,11 @@ pub fn main(args: &[String]) -> Res<()> {
             "sha256_bz2": sha_bz2, "sha256": sha256_file(&csv)?}));
         eprintln!("{table}: {key}");
     }
-    let fjc = cache.join("fjc-federal-judicial-service.csv");
-    download(FJC_SERVICE, &fjc)?;
-    sources.push(json!({"name": "fjc-federal-judicial-service", "url": FJC_SERVICE,
-        "file": ".cache/roster/fjc-federal-judicial-service.csv", "sha256": sha256_file(&fjc)?}));
+    for (name, url) in [("fjc-federal-judicial-service", FJC_SERVICE), ("fjc-judges", FJC_JUDGES)] {
+        let f = cache.join(format!("{name}.csv"));
+        download(url, &f)?;
+        sources.push(json!({"name": name, "url": url, "file": format!(".cache/roster/{name}.csv"), "sha256": sha256_file(&f)?}));
+    }
 
     let today = String::from_utf8_lossy(&Command::new("date").arg("-u").arg("+%F").output()
         .map_err(|e| fail(1, e.to_string()))?.stdout).trim().to_string();

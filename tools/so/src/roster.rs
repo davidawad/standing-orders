@@ -2,7 +2,8 @@
 //!
 //! A judge is a CourtListener person with an open position (no `date_termination`) of a judicial type at a
 //! court in `data/courts.json`. Dropped, with the reason in `data/roster.json` `excluded`: a person with a date
-//! of death, and a person whose FJC service record (joined on `fjc_id`) has no open commission. Rows that are
+//! of death (CourtListener or FJC), and a person whose FJC service record (`fjc_id` is FJC's `jid`) has no
+//! open commission. Rows that are
 //! an alias of another person (`is_alias_of_id`) count as that person.
 //!
 //! Generated fields are rewritten on every run; hand fields survive: in `judge.json` everything but `roster`,
@@ -32,6 +33,7 @@ pub struct Person {
 pub struct Fjc {
     pub open: bool,
     pub senior: bool,
+    pub dead: bool,
 }
 
 pub fn display_name(p: &Person) -> String {
@@ -94,18 +96,30 @@ fn people(p: &Path) -> Res<HashMap<String, Person>> {
     Ok(out)
 }
 
-fn fjc(p: &Path) -> Res<HashMap<String, Fjc>> {
-    let mut r = reader(p, false)?;
+/// FJC records keyed by `jid` (CourtListener's `fjc_id`): `judges.csv` maps jid to nid and gives the death
+/// year; `federal-judicial-service.csv` (keyed by nid) gives open commissions and senior status.
+fn fjc(service: &Path, judges: &Path) -> Res<HashMap<String, Fjc>> {
+    let mut r = reader(service, false)?;
     let h = r.headers().map_err(|e| fail(1, e.to_string()))?.clone();
     let (nid, term, senior) = (col(&h, "nid")?, col(&h, "Termination Date")?, col(&h, "Senior Status Date")?);
-    let mut out: HashMap<String, Fjc> = HashMap::new();
+    let mut by_nid: HashMap<String, Fjc> = HashMap::new();
     for rec in r.records() {
-        let rec = rec.map_err(|e| fail(1, format!("{}: {e}", p.display())))?;
-        let e = out.entry(rec.get(nid).unwrap_or("").trim().to_string()).or_default();
+        let rec = rec.map_err(|e| fail(1, format!("{}: {e}", service.display())))?;
+        let e = by_nid.entry(rec.get(nid).unwrap_or("").trim().to_string()).or_default();
         if rec.get(term).unwrap_or("").trim().is_empty() {
             e.open = true;
             e.senior |= !rec.get(senior).unwrap_or("").trim().is_empty();
         }
+    }
+    let mut r = reader(judges, false)?;
+    let h = r.headers().map_err(|e| fail(1, e.to_string()))?.clone();
+    let (nid, jid, death) = (col(&h, "nid")?, col(&h, "jid")?, col(&h, "Death Year")?);
+    let mut out = HashMap::new();
+    for rec in r.records() {
+        let rec = rec.map_err(|e| fail(1, format!("{}: {e}", judges.display())))?;
+        let mut f = by_nid.get(rec.get(nid).unwrap_or("").trim()).copied().unwrap_or_default();
+        f.dead = !rec.get(death).unwrap_or("").trim().is_empty();
+        out.insert(rec.get(jid).unwrap_or("").trim().to_string(), f);
     }
     Ok(out)
 }
@@ -144,8 +158,9 @@ pub fn exclusion(p: &Person, fjc: &HashMap<String, Fjc>) -> Option<&'static str>
     if !p.dod.is_empty() {
         return Some("deceased (CourtListener date_dod)");
     }
-    match fjc.get(&p.fjc_id) {
-        Some(f) if !p.fjc_id.is_empty() && !f.open => Some("no open FJC commission"),
+    match fjc.get(&p.fjc_id).filter(|_| !p.fjc_id.is_empty()) {
+        Some(f) if f.dead => Some("deceased (FJC death year)"),
+        Some(f) if !f.open => Some("no open FJC commission"),
         _ => None,
     }
 }
@@ -171,7 +186,7 @@ pub fn main(args: &[String]) -> Res<()> {
     let courts_doc = read_json(&root.join("data/courts.json"))?;
     let courts = courts_doc["courts"].as_object().cloned().ok_or_else(|| fail(1, "data/courts.json: no courts"))?;
     let people = people(&cache.join("people-db-people.csv"))?;
-    let fjc = fjc(&cache.join("fjc-federal-judicial-service.csv"))?;
+    let fjc = fjc(&cache.join("fjc-federal-judicial-service.csv"), &cache.join("fjc-judges.csv"))?;
     let pos = positions(&cache.join("people-db-positions.csv"), &courts)?;
     let sources = read_json(&root.join("data/roster-sources.json")).unwrap_or(Value::Null);
 
@@ -290,9 +305,14 @@ mod tests {
 
     #[test]
     fn excludes_dead_and_fjc_terminated_only() {
-        let fjc: HashMap<String, Fjc> = [("1".into(), Fjc { open: false, senior: false }), ("2".into(), Fjc { open: true, senior: true })].into();
+        let fjc: HashMap<String, Fjc> = [
+            ("1".into(), Fjc { open: false, ..Default::default() }),
+            ("2".into(), Fjc { open: true, senior: true, dead: false }),
+            ("3".into(), Fjc { open: true, senior: false, dead: true }),
+        ].into();
         assert!(exclusion(&person("2001-01-01", ""), &fjc).is_some());
         assert!(exclusion(&person("", "1"), &fjc).is_some());
+        assert!(exclusion(&person("", "3"), &fjc).is_some());
         assert!(exclusion(&person("", "2"), &fjc).is_none());
         assert!(exclusion(&person("", ""), &fjc).is_none());
     }
