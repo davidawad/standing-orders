@@ -17,13 +17,90 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The chart sets the procedure for relief-from-stay motions, including notice, ECF filing, hearing details, and extending the stay if notice is outside the prescribed period. Consent or agreed orders do not require hearing notice. It also provides hearing dates and prohibits recording remote proceedings.
 
 * Rules
+** Give at least 21 days but no more than 30 days notice
+:PROPERTIES:
+:RULE_ID: stay-motion-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-relief-from-stay
+:LOCATOR: Relief Motions
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:END:
+#+begin_quote
+Choose a date below that gives at least twenty (21) days notice but not more than thirty (30) days notice from the date of filing.
+#+end_quote
+Select a listed hearing date 21–30 days after filing.
+
+** File relief motion electronically with hearing information
+:PROPERTIES:
+:RULE_ID: stay-motion-file
+:TOPIC: other
+:PROPOSED_TOPIC: motion-practice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-relief-from-stay
+:LOCATOR: Relief Motions
+:END:
+#+begin_quote
+File your motion electronically through ECF: Bankruptcy>Motions>Relief from Stay. Be sure to include your hearing information (date, time and location).
+#+end_quote
+File through the specified ECF event and include the hearing date, time, and location.
+
+** Move to extend stay if the 30-day notice requirement is missed
+:PROPERTIES:
+:RULE_ID: extend-stay
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-relief-from-stay
+:LOCATOR: Relief Motions
+:PROPOSED_TOPIC: stay-extension
+:END:
+#+begin_quote
+If filed outside of thirty (30) day notice requirement, then you must file a motion to extend stay through ECF (Bankruptcy>Motions>Extend).
+#+end_quote
+If the motion is filed outside the stated notice period, file the specified motion to extend the stay and submit a proposed order.
+
+** Consent relief motion requires no hearing notice
+:PROPERTIES:
+:RULE_ID: consent-stay-no-hearing-notice
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: motion-for-relief-from-stay
+:LOCATOR: Relief Motions
+:END:
+#+begin_quote
+If a motion is filed with a consent/agreed order, no hearing notice is necessary.
+#+end_quote
+A consent or agreed order filed with the motion removes the need for hearing notice.
+
+** Do not record remote hearings
+:PROPERTIES:
+:RULE_ID: no-recording-black
+:TOPIC: other
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Remote Hearings
+:PROPOSED_TOPIC: hearing-recording
+:END:
+#+begin_quote
+Recording of a federal court proceeding held by video or teleconference is strictly prohibited.
+#+end_quote
+Participants may not record video or teleconference proceedings.
 
 * Verification
