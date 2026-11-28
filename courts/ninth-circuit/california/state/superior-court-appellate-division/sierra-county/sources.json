@@ -1,0 +1,14 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sierra",
+  "robots": {"url": "https://www.sierra.courts.ca.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.sierra.courts.ca.gov/general-information/judicial-profiles", "read": {"kind": "links", "match": "^/general-information/judicial-profiles/.*$"}},
+    {"role": "orders-index", "url": "https://www.sierra.courts.ca.gov/forms-filing", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/ra020.pdf", "reason": "Statewide remote appearance form, not a local standing order."}
+  ],
+  "needs_browser": false,
+  "quirks": "The court's home page identifies the presiding and assistant presiding judges. Assistant Presiding Judge Jason LaChance was sworn in as a judge in 2026. The Judicial Profiles page links biographies but no chamber rules; forms-and-filings has no standing-order index."
+}
