@@ -1,0 +1,92 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "me",
+  "robots": {
+    "url": "https://www.courts.maine.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.maine.gov/courts/sjc/justices.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.maine.gov/rules/index.html",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.maine.gov/rules/text/mr_civ_p_120_standing_order_2023-03-09.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.maine.gov/adminorders/index.html",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.maine.gov/adminorders/so-mrecs.pdf",
+          "https://www.courts.maine.gov/adminorders/jb-05-11.pdf",
+          "https://www.courts.maine.gov/adminorders/jb-05-20.pdf",
+          "https://www.courts.maine.gov/adminorders/so-private-images.pdf",
+          "https://www.courts.maine.gov/adminorders/jb-20-03.pdf",
+          "https://www.courts.maine.gov/adminorders/jb-20-04.pdf",
+          "https://www.courts.maine.gov/adminorders/jb-21-05.pdf",
+          "https://www.courts.maine.gov/adminorders/jb-22-01.pdf",
+          "https://www.courts.maine.gov/adminorders/so-access-juror.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.maine.gov/rules/text/mrecs.pdf",
+      "reason": "The complete Maine Rules of Electronic Court Systems are court rules; the current application orders are recorded from the Administrative Orders page."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-civ-p-120.pdf",
+      "reason": "Duplicate listing of the current Standing Order Regarding Motions for Findings of Fact and Conclusions of Law, fetched from the Court Rules page."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-jb-07-29-25.pdf",
+      "reason": "Oxford County venue transfer, limited to trial-court matters in one county."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-jb-07-01.pdf",
+      "reason": "Business and Consumer Docket venue transfer; docket-specific trial-court procedure."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-jb-08-01.pdf",
+      "reason": "Regional grand-jury procedure, limited to criminal trial-court administration."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-jb-20-02.pdf",
+      "reason": "Establishes a trial-court family-law magistrate pilot project."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-small-claims.pdf",
+      "reason": "Small-claims trial-court procedure, outside Supreme Judicial Court appellate practice."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-jb-21-01.pdf",
+      "reason": "Court operating-hours delegation, administrative rather than case practice."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-sfs-evals.pdf",
+      "reason": "Access to State Forensic Service records, a specialized trial-court records procedure."
+    },
+    {
+      "url": "https://www.courts.maine.gov/adminorders/so-ucd-initial-assignment-of-counsel.pdf",
+      "reason": "Criminal trial-court counsel assignment; retained in the source recipe because it is a standing order, while not relevant to Law Court appeals."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site has no robots.txt (both www and apex URLs return 404). The Supreme Court Justices page lists biographies and courthouse contact addresses but no chambers rules, individual practice documents, case-number initials, or courtroom numbers. Current justices have no individually published orders; court-wide practice documents are linked from Court Rules and Administrative Orders. The order indexes contain mixed statewide, trial-court, administrative, and historical material; sources use a manual URL list to keep refreshes to the court-wide practice orders collected here. Fetch uses its default two-second delay."
+}
