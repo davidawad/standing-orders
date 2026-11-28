@@ -3,7 +3,7 @@
 # Prints one finding per line, `SO-E<nnn> <file>: <what> -- fix: <how>`, then VERIFY OK <unit> or exits 1.
 #   survey:<court> | refresh:<court>: write-set; roster.json (every sitting judge confirmed on the court's site, and
 #     with orders or a confirmed none_published); sources.json; every order folder's header, hashes and text.
-#   extract:<order> | verify:<order>: not yet (the quote check lands with the first extract wave).
+#   extract:<order> | verify:<order>: tools/verify-order.sh (write-set, frozen header, tools/bend/check.bend).
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
 unit=${1:-}; [ -n "$unit" ] || { echo "usage: tools/standing-orders verify <unit>" >&2; exit 2; }
@@ -16,7 +16,7 @@ sha() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1;
 isdate() { [[ "$1" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; }
 case "$kind" in
   survey|refresh) ;;
-  extract|verify) echo "verify: $kind units are not gated yet; nothing landed under them" >&2; exit 2 ;;
+  extract|verify) exec "$(dirname "$0")/verify-order.sh" "$kind" "$id" ;;
   *) echo "SO-E003 bad unit $unit -- fix: survey:<court>" >&2; exit 2 ;;
 esac
 path=$(jq -r --arg a "$id" '.courts[$a].path // empty' data/courts.json)
