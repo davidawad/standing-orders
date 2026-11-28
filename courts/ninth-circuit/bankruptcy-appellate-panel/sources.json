@@ -1,0 +1,19 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "bap9",
+  "robots": {"url": "https://www.bap9.uscourts.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.bap9.uscourts.gov/about/", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.bap9.uscourts.gov/about/", "read": {"kind": "links", "match": "Signed%20Amended%20Order%20Continuing%20the%20BAP%20Feb%202015\\.pdf$"}},
+    {"role": "orders-index", "url": "https://www.bap9.uscourts.gov/rules/", "read": {"kind": "links", "match": "/datastore/bap/2015/06/18/baprules\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.bap9.uscourts.gov/filing/", "read": {"kind": "links", "match": "/datastore/bap/2015/02/02/GENORD_cmecf_Feb_2015\\.pdf$"}},
+    {"role": "orders-index", "url": "https://www.bap9.uscourts.gov/appeal-process/", "read": {"kind": "links", "match": "/datastore/uploads/2026%20Litigants%20Manual\\.pdf$"}}
+  ],
+  "ignored": [
+    {"url": "https://www.bap9.uscourts.gov/rules/", "reason": "Proposed 2026 BAP rule revisions are proposed amendments, not an adopted practice order."},
+    {"url": "https://www.bap9.uscourts.gov/filing/", "reason": "The Electronic Filing Guide explains PDF technical requirements; it does not establish court procedure."},
+    {"url": "https://www.bap9.uscourts.gov/appeal-process/", "reason": "The pro se information PDF and linked blank forms are explanatory materials or forms, not independent practice orders."}
+  ],
+  "needs_browser": false,
+  "quirks": "The About page is the BAP's only judges page; it listed six members on 2026-11-28 and has no individual judge or chambers pages. The BAP uses bankruptcy judges from home districts, but only BAP-specific orders are listed here. Case initials and service rank are not published on the BAP pages. The four collected direct PDF links are on About, Rules, Filing, and Appeal Process."
+}
