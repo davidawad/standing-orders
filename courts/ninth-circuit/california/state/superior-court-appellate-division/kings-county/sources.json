@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-kings",
+  "robots": {
+    "url": "https://www.kings.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kings.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.kings.courts.ca.gov/divisions/appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kings.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Appellate Division is described on the Appeals and Local Rules pages. The court does not publish an Appellate Division panel roster or judge-specific procedures; current case assignments are not listed as standing orders."
+}
