@@ -18,13 +18,987 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The General Rules govern civil and criminal cases, and the Civil and Criminal Rules add subject-specific requirements. The rules cover filing and service, sealed documents, motions, discovery, trial preparation, sentencing, and counsel’s duties. Some requirements allow case-specific modification by court order.
 
 * Rules
+** Format filed papers
+:PROPERTIES:
+:RULE_ID: papers-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5(a)(1)-(2), p. 3
+:END:
+
+#+begin_quote
+Pleadings and other papers must be formatted for reproduction on 8-½” x 11” paper. The text must be double-spaced, but quotations more than two lines long may be indented and single-spaced. Headings and footnotes may be single-spaced. Margins must be at least 1” on all four sides.
+#+end_quote
+Use letter-sized paper, double-spaced text, margins of at least one inch, and plain Roman-style type at least 12 points. The rule has exceptions for quotations, headings, footnotes, and court forms.
+** Sign filings and list counsel or pro se contact details
+:PROPERTIES:
+:RULE_ID: papers-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5(a)(3)-(4), p. 3
+:END:
+
+#+begin_quote
+For filings by represented parties, at least one attorney appearing in the action shall sign each document filed. In addition, there shall be included directly beneath the signature line the typed or printed name, address, and telephone number of all attorneys of record representing that party.
+#+end_quote
+A represented party’s filing needs an appearing attorney’s signature and contact details for all counsel of record. A pro se party must personally sign and provide their own contact details.
+** File electronically unless exempted or excused
+:PROPERTIES:
+:RULE_ID: papers-ecf-required
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5(b)(2), p. 3
+:END:
+
+#+begin_quote
+All pleadings and other papers must be filed by electronic means unless exempted by law or the Electronic Case Filing Procedures or excused by the Court.
+#+end_quote
+File papers electronically unless law, the ECF procedures, or a court order provides an exception.
+** Do not share attorney ECF passwords
+:PROPERTIES:
+:RULE_ID: ecf-password-restriction
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5(b)(4)-(5), p. 4
+:END:
+
+#+begin_quote
+No attorney shall knowingly permit, or cause to permit, his/her password to be utilized by anyone other than an authorized member or employee of his/her law firm.
+#+end_quote
+An attorney must not knowingly permit unauthorized use of the attorney’s ECF password; a person also must not knowingly use another attorney’s password without firm authorization.
+** Serve filed papers on all persons entitled to notice
+:PROPERTIES:
+:RULE_ID: papers-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5(d)(2), pp. 4-5
+:END:
+
+#+begin_quote
+The filing party shall serve the pleadings or other documents upon all persons entitled to notice or service in accordance with the applicable Rules.
+#+end_quote
+The filing party must serve everyone entitled to notice under the applicable rules.
+** Electronic service is complete on transmission
+:PROPERTIES:
+:RULE_ID: ecf-service-complete
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5(d)(3)-(6), p. 5
+:END:
+
+#+begin_quote
+Service by electronic means is complete on transmission.
+#+end_quote
+ECF service is complete on transmission, but is ineffective if the serving party learns it did not reach the recipient.
+** File an entire document under seal, not only portions
+:PROPERTIES:
+:RULE_ID: seal-whole-document
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5.2(a), p. 5
+:END:
+
+#+begin_quote
+Portions of a document cannot be filed or placed under seal - only the entire document may be sealed.
+#+end_quote
+A party may seal an entire document under this rule, not selected portions.
+** Move to seal with nonconfidential identification, grounds, alternatives, and duration
+:PROPERTIES:
+:RULE_ID: seal-motion-content
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: General L.R. 5.2(b)(2), p. 5
+:END:
+
+#+begin_quote
+To obtain a sealing order, a party must file an unsealed written motion containing:
+
+       (A) A generic, non-confidential identification of the document to be sealed;
+
+       (B) The basis upon which the party seeks the order, including the reasons
+       why alternatives to sealing are inadequate; and
+
+       (C) The duration for which sealing is requested.
+#+end_quote
+The unsealed motion must identify the document generically, explain why alternatives are inadequate, state the grounds, and specify the requested duration.
+** File proposed unsealed order and sealed document with sealing motion
+:PROPERTIES:
+:RULE_ID: seal-motion-attachments
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: General L.R. 5.2(b)(2), p. 6
+:END:
+
+#+begin_quote
+The moving party also must attach to the motion a proposed unsealed order granting the motion and setting forth the basis for the Court’s action. The moving party also must file, in camera and under seal, the document proposed to be sealed.
+#+end_quote
+Attach a proposed unsealed order and file the proposed sealed document in camera under seal.
+** Label sealed documents and obtain court order before unsealing
+:PROPERTIES:
+:RULE_ID: seal-document-marking
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5.2(a), (b)(1), p. 5
+:END:
+
+#+begin_quote
+Any sealed document must be filed and conspicuously labeled “SEALED.”
+#+end_quote
+Mark sealed filings conspicuously. Do not disclose or unseal them except by court order or as the rule permits.
+** Court approval is required to extend sealing
+:PROPERTIES:
+:RULE_ID: seal-extension
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 5.2(b)(6), p. 6
+:END:
+
+#+begin_quote
+No order to seal will be extended except upon a subsequent order of the Court obtained in accordance with this Rule.
+#+end_quote
+Sealing does not extend automatically; obtain a further court order under the rule.
+** Present requests for court action by motion
+:PROPERTIES:
+:RULE_ID: court-action-motion
+:TOPIC: other
+:PROPOSED_TOPIC: court-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: General L.R. 7, p. 8
+:END:
+
+#+begin_quote
+A request for Court action must be presented by motion and may not be presented by informal means such as a letter.
+#+end_quote
+Requests for court action must be made by motion, not by an informal letter.
+** Only one attorney may examine or cross-examine a witness
+:PROPERTIES:
+:RULE_ID: one-attorney-witness-examination
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: General L.R. 43, p. 8
+:END:
+
+#+begin_quote
+Unless otherwise ordered, only one attorney for each party may examine or cross-examine a witness.
+#+end_quote
+Absent a court order, one attorney per party may examine or cross-examine each witness.
+** Keep juror questionnaires confidential and use them only for jury selection
+:PROPERTIES:
+:RULE_ID: juror-questionnaire-confidentiality
+:TOPIC: other
+:PROPOSED_TOPIC: jury-selection
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: General L.R. 47(b), p. 9
+:END:
+
+#+begin_quote
+The information contained in the questionnaires is to be used for purposes of jury selection only. Only counsel, employees of counsel, and the parties are authorized to view juror information. Absent a Court order, this information shall not be disclosed to others and shall be destroyed after jury selection is complete.
+#+end_quote
+Only counsel, counsel’s employees, and the parties may see questionnaire information, which cannot be used for other purposes or disclosed and must be destroyed after jury selection absent court order.
+** Do not contact prospective or seated jurors without leave
+:PROPERTIES:
+:RULE_ID: juror-contact
+:TOPIC: other
+:PROPOSED_TOPIC: jury-selection
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: General L.R. 47(e), p. 10
+:END:
+
+#+begin_quote
+Parties, attorneys, and the agents or employees of parties or attorneys may not approach, interview, or communicate with a venire member or juror before, during, or after trial, except with leave of Court.
+#+end_quote
+Juror contact requires leave, notice to the opponent, and good cause; the court controls permitted contact.
+** Submit proposed written jury instructions before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: General L.R. 51, p. 10
+:END:
+
+#+begin_quote
+The parties must submit any proposed written jury instructions and, if required, a written form of verdict before the commencement of trial on a schedule established by the trial Judge.
+#+end_quote
+Submit proposed instructions and any required verdict form by the judge’s pretrial schedule.
+** File civil cover sheet with each civil action or removal notice
+:PROPERTIES:
+:RULE_ID: civil-cover-sheet
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 3(a), p. 30
+:END:
+
+#+begin_quote
+A Civil Cover Sheet (AO Form JS 44) must accompany each civil action or notice of removal presented for filing.
+#+end_quote
+File AO Form JS 44 with each new civil action and notice of removal.
+** File proof of service or waiver within 7 days
+:PROPERTIES:
+:RULE_ID: civil-service-proof
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: service-of-process
+:VALUE: 7
+:UNIT: days
+:CONDITION: after service or receipt of waiver
+:LOCATOR: Civil L.R. 4(a)(1)-(2), p. 30
+:END:
+
+#+begin_quote
+If service is completed by summons, the party or person making service shall file proof thereof within seven (7) days of the date of service.
+#+end_quote
+File proof within seven days after service; if service is waived, the plaintiff files the waiver within seven days after receipt.
+** Report service efforts if service or waiver is not completed within 45 days
+:PROPERTIES:
+:RULE_ID: civil-service-status-notice
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: service-of-process
+:VALUE: 45
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: Civil L.R. 4(a)(3), p. 30
+:END:
+
+#+begin_quote
+If within forty-five (45) days after the filing of the Complaint, Plaintiff has neither completed service by summons nor received a waiver of service, Plaintiff shall file a notice describing the action taken by Plaintiff to complete service and the results of those efforts.
+#+end_quote
+If service or a waiver is still outstanding 45 days after the complaint is filed, file a notice describing efforts and results.
+** File only relevant discovery with a motion and notify the clerk when discovery is served
+:PROPERTIES:
+:RULE_ID: civil-discovery-filing-notice
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 5(a)-(b), p. 31
+:END:
+
+#+begin_quote
+If discovery materials are germane to any motion or response, only the relevant portions of the material shall be filed with the motion or response.
+#+end_quote
+File only relevant discovery excerpts with a motion and contemporaneously notify the clerk of the date and nature of discovery served.
+** State the legal basis for each civil motion and file supporting brief and evidence
+:PROPERTIES:
+:RULE_ID: civil-motion-basis-and-support
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 7(a)-(b), pp. 31-32
+:END:
+
+#+begin_quote
+Every motion must state the statute, rule, or legal or equitable principle pursuant to which it is made.
+#+end_quote
+State the legal basis of every motion. Motions under Rules 12(b) or 56 must be supported by a brief, and supporting materials should be filed with the motion.
+** Oppose most civil motions within 14 days and reply within 7 days
+:PROPERTIES:
+:RULE_ID: civil-motion-briefing-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:LOCATOR: Civil L.R. 7(c)-(d), p. 32
+:END:
+
+#+begin_quote
+within fourteen (14) days of service of the motion.
+#+end_quote
+For motions other than Rule 56 motions, the response is due in 14 days and any reply in 7 days after service of the response, absent a different court order.
+** Observe civil brief page limits or obtain leave first
+:PROPERTIES:
+:RULE_ID: civil-brief-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: Civil L.R. 7(e), p. 32
+:END:
+
+#+begin_quote
+Principal briefs in support of, or in opposition to, any motion must not exceed thirty (30) pages, and reply briefs must not exceed fifteen (15) pages.
+#+end_quote
+Principal motion briefs are limited to 30 pages and replies to 15 pages; obtain leave before filing longer briefs.
+** Submit courtesy copy when motion exhibits exceed 50 pages
+:PROPERTIES:
+:RULE_ID: civil-motion-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 50
+:UNIT: pages
+:LOCATOR: Civil L.R. 7(g), pp. 32-33
+:END:
+
+#+begin_quote
+If a party’s exhibits in support of, or in opposition to, a motion exceed fifty (50) pages in the aggregate, that party must submit a courtesy copy to chambers.
+#+end_quote
+Submit a PACER-printed courtesy copy to chambers when a party’s motion exhibits exceed 50 pages.
+** Support summary-judgment facts with pinpoint citations and evidence
+:PROPERTIES:
+:RULE_ID: summary-judgment-factual-support
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 56(a), p. 45
+:END:
+
+#+begin_quote
+The movant must file a brief that includes: (1) all facts relied upon, each supported by a specific, pinpoint citation to the record; and (2) argument supported by legal authority as appropriate.
+#+end_quote
+The summary-judgment movant must cite record support for each fact and file the evidence relied upon.
+** Respond to summary judgment within 28 days with pinpoint facts and evidence
+:PROPERTIES:
+:RULE_ID: summary-judgment-response
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:LOCATOR: Civil L.R. 56(b), p. 45
+:END:
+
+#+begin_quote
+twenty-eight (28) days of service of the motion.
+#+end_quote
+The response is due in 28 days absent a different order and must cite each relied-on fact, challenge asserted facts, and include the evidence relied upon.
+** File summary-judgment reply within 14 days
+:PROPERTIES:
+:RULE_ID: summary-judgment-reply
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:CONDITION: after service of response
+:LOCATOR: Civil L.R. 56(c), p. 45
+:END:
+
+#+begin_quote
+Unless the Court orders otherwise, any reply must be filed within fourteen (14) days of service of the non-movant’s response.
+#+end_quote
+The reply is due within 14 days after service of the response unless the court orders otherwise.
+** Confer in good faith before a civil discovery motion
+:PROPERTIES:
+:RULE_ID: civil-discovery-motion-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 37, p. 43
+:END:
+
+#+begin_quote
+All motions to compel disclosure or discovery pursuant to Fed. R. Civ. P. 26-37 must be accompanied by a written certification by the movant that, after the movant in good faith has conferred or attempted to confer with the person or party failing to make disclosure or discovery in an effort to obtain it without Court action, the parties are unable to reach an accord.
+#+end_quote
+Certify a good-faith conference or attempted conference and that the parties could not resolve the dispute; list the dates, times, and participants.
+** Limit interrogatories to 25 absent agreement or leave
+:PROPERTIES:
+:RULE_ID: civil-interrogatory-limit
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: maximum 25 interrogatories per party; no expansion by subparts
+:LOCATOR: Civil L.R. 33(a), p. 42
+:END:
+
+#+begin_quote
+Any party may serve upon any other party no more than twenty-five (25) written interrogatories. The twenty-five (25) permissible interrogatories may not be expanded by the creative use of subparts.
+#+end_quote
+No more than 25 interrogatories may be served, counting subparts; more require written agreement or court order after seeking agreement.
+** File joint pretrial document 7 days before final pretrial conference
+:PROPERTIES:
+:RULE_ID: joint-pretrial-document-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 7
+:UNIT: days
+:CONDITION: before final pretrial conference
+:LOCATOR: Civil L.R. 16(c)(1), p. 36
+:END:
+
+#+begin_quote
+Unless otherwise ordered, the parties must file a joint pretrial document seven (7) days before the final pretrial conference.
+#+end_quote
+File the signed joint pretrial document seven days before the conference and confer in good faith to settle and stipulate to undisputed matters.
+** File a verified bill of costs within 14 days after judgment
+:PROPERTIES:
+:RULE_ID: costs-bill-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: taxation-of-costs
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CONDITION: after judgment or disposition of timely Rule 50(b) or 59 motion
+:LOCATOR: Civil L.R. 54(a)(1), p. 44
+:END:
+
+#+begin_quote
+No later than fourteen (14) days after entry of judgment, a party seeking costs must file a verified bill of costs, using forms available from the Clerk.
+#+end_quote
+A party seeking costs must file a verified bill within 14 days after judgment, or after resolution of a timely Rule 50(b) or 59 motion.
+** File objections to bill of costs within 14 days
+:PROPERTIES:
+:RULE_ID: costs-objection-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: taxation-of-costs
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CONDITION: after service of bill of costs
+:LOCATOR: Civil L.R. 54(a)(3), p. 44
+:END:
+
+#+begin_quote
+Any party opposing taxation of costs must file its objections within fourteen (14) days of service of the bill of costs.
+#+end_quote
+Object to taxation within 14 days after service of the bill; the claimant’s response is due in seven days.
+** Return withdrawn files and exhibits within 7 days
+:PROPERTIES:
+:RULE_ID: court-file-return
+:TOPIC: other
+:PROPOSED_TOPIC: court-records
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: General L.R. 79(d), p. 17
+:END:
+
+#+begin_quote
+The party must return the Court file, exhibit, document, or transcript within seven (7) days (unless the Judge by order sets a different time), in the same condition and order in which it was received.
+#+end_quote
+A party may withdraw court materials only by motion and written order, and must return them in the same condition within seven days unless the order sets another time.
+** Withdraw trial exhibits and discovery within 14 days after conclusion
+:PROPERTIES:
+:RULE_ID: evidence-withdrawal-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:LOCATOR: General L.R. 79(f)(1), p. 18
+:END:
+
+#+begin_quote
+Within fourteen (14) days after a trial is concluded (whether by verdict, mistrial, settlement, or otherwise), the offering party must withdraw all exhibits in the Clerk’s custody and give the Clerk a receipt for the exhibits.
+#+end_quote
+The offering party must withdraw trial exhibits within 14 days after trial; discovery materials must be withdrawn within 14 days after case conclusion.
+** Retain and preserve withdrawn exhibits for one year
+:PROPERTIES:
+:RULE_ID: evidence-retention
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 12
+:UNIT: months
+:CONDITION: after judgment becomes final
+:LOCATOR: General L.R. 79(f)(3), p. 18
+:END:
+
+#+begin_quote
+A party must retain exhibits and discovery material withdrawn from the Clerk’s custody for at least one (1) year after the judgment is final;
+#+end_quote
+Retain withdrawn materials for at least one year after final judgment, preserve their condition, and make them available to opponents at reasonable times and places.
+** Do not photograph, record, or broadcast inside courthouse without permission
+:PROPERTIES:
+:RULE_ID: courthouse-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 83.1(a), p. 19
+:END:
+
+#+begin_quote
+No one may take any interior photographs of, make any recordings in, or make any broadcasts from any courthouse without first obtaining permission from the Court.
+#+end_quote
+Courthouse photography, recording, and broadcasting require court permission, except for ceremonial proceedings.
+** Parties generally must appear through admitted counsel
+:PROPERTIES:
+:RULE_ID: appearance-through-counsel
+:TOPIC: other
+:PROPOSED_TOPIC: court-appearances
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General L.R. 83.2, p. 19
+:END:
+
+#+begin_quote
+Unless appearing pro se or through counsel under General Local Rule 83.3(f) or (g), all parties to proceedings in this Court must appear by an attorney admitted to practice in this Court. Only natural persons may appear pro se.
+#+end_quote
+Parties must appear through admitted counsel unless an applicable exception allows self-representation; only natural persons may proceed pro se.
+** File criminal motions within 14 days after arraignment
+:PROPERTIES:
+:RULE_ID: criminal-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:CONDITION: after arraignment on indictment
+:LOCATOR: Criminal L.R. 12(a)(1), p. 60
+:END:
+
+#+begin_quote
+Absent a Court order, all motions raising any issue described in Fed. R. Crim. P. 12(b)(3) must be filed within fourteen (14) days after arraignment on an indictment.
+#+end_quote
+File Rule 12(b)(3) motions within 14 days after arraignment unless the court orders otherwise.
+** Criminal motion responses and replies are due within 7 days
+:PROPERTIES:
+:RULE_ID: criminal-motion-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 7
+:UNIT: days
+:CONDITION: after service of motion or response
+:LOCATOR: Criminal L.R. 12(a)(3)-(4), p. 60
+:END:
+
+#+begin_quote
+Absent a Court order, the non-movant has seven (7) days from the date the motion is served to file a memorandum or other materials in response to any such motion.
+#+end_quote
+Absent a different order, responses and replies in criminal motion practice are each due within seven days after service of the preceding paper.
+** Support criminal continuance with ends-of-justice facts and defendant declaration
+:PROPERTIES:
+:RULE_ID: criminal-continuance-support
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 12(a)(2), p. 60
+:END:
+
+#+begin_quote
+Unless excused by the Court in an individual case, a motion to continue the trial setting of a criminal case must state facts demonstrating that the ends of justice served by a continuance outweigh the best interests of the public and the Defendant in a speedy trial, see 18 U.S.C. § 3161(h)(7)(A), or that for some other reason the continuance will not violate the Speedy Trial Act.
+#+end_quote
+The motion must show why the continuance is consistent with the Speedy Trial Act. If the defendant moves, include a declaration confirming advice, understanding of excluded time, and consent.
+** Give notice before relying on entrapment defense
+:PROPERTIES:
+:RULE_ID: criminal-entrapment-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 12.5, p. 62
+:END:
+
+#+begin_quote
+If a Defendant intends to rely upon the defense of entrapment at the time of the alleged crime, he/she shall, within the time provided for the filing of pretrial motions or at such later time as ordered by the Court, notify the attorney for the government in writing of such intention and file a copy of such notice with the Clerk.
+#+end_quote
+Give written notice to the government and file a copy with the clerk within the pretrial-motion period or later time set by the court.
+** File criminal disclosure statement at first appearance and update it
+:PROPERTIES:
+:RULE_ID: criminal-disclosure-statement
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 12.4(a)-(b), pp. 61-62
+:END:
+
+#+begin_quote
+A non-governmental party or amici must file the Disclosure Statement at the time of the first appearance of the party or amicus.
+#+end_quote
+Non-governmental parties and amici file the required ownership and law-firm disclosure at first appearance and promptly supplement changes. The government files required organizational-victim disclosures within 14 days after indictment or information.
+** Presentence positions due 14 days before sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-position-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:CONDITION: before sentencing hearing
+:LOCATOR: Criminal L.R. 32(b)(4), p. 68
+:END:
+
+#+begin_quote
+Fourteen (14) days before the sentencing hearing, counsel for the Defendant and the government shall each file a written pleading entitled, “Position of the (United States) (Defendant) with Respect to Sentencing Factors.”
+#+end_quote
+Each side must file its position 14 days before sentencing, identifying disputed PSR facts or factors and certifying good-faith consultation with opposing counsel and probation.
+** Confer about sentencing hearing length and witnesses 10 days before hearing
+:PROPERTIES:
+:RULE_ID: sentencing-hearing-conference
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: sentencing-hearing
+:CASE_TYPES: criminal
+:VALUE: 10
+:UNIT: days
+:CONDITION: before sentencing hearing
+:LOCATOR: Criminal L.R. 32(b)(5), p. 68
+:END:
+
+#+begin_quote
+Counsel for the parties shall confer no later than ten (10) days prior to the scheduled sentencing hearing with respect to the anticipated length of the hearing and the number of witnesses to be called.
+#+end_quote
+Counsel must confer at least 10 days before sentencing; a party anticipating more than 30 minutes must file a witness and time estimate at least 7 days before.
+** File downward-departure motion at least 24 hours before sentencing
+:PROPERTIES:
+:RULE_ID: downward-departure-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:VALUE: 24
+:UNIT: hours
+:CONDITION: before sentencing hearing
+:LOCATOR: Criminal L.R. 32(c), p. 69
+:END:
+
+#+begin_quote
+Any motion for downward departure pursuant to U.S.S.G. § 5K1.1 shall be filed no later than twenty-four (24) hours before the sentencing hearing.
+#+end_quote
+File a § 5K1.1 motion at least 24 hours before sentencing and state the recommended departure amount.
+** Keep presentence reports confidential absent court order
+:PROPERTIES:
+:RULE_ID: psr-confidentiality
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 32(d), p. 69
+:END:
+
+#+begin_quote
+Confidential records of this Court maintained by the Probation Office, including presentence investigation reports and probation supervision records, may not be disclosed except upon written petition to the Court establishing with particularity the need for specified information contained in such records. No disclosure shall be made except upon Court order.
+#+end_quote
+Do not disclose confidential probation records without a written, particularized petition and court order; the report’s subject and counsel retain their right to review it.
+** Schedule criminal sentencing no earlier than 75 days after plea or verdict
+:PROPERTIES:
+:RULE_ID: sentencing-earliest-date
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-hearing
+:CASE_TYPES: criminal
+:VALUE: 75
+:UNIT: days
+:CONDITION: after guilty plea or guilty verdict
+:LOCATOR: Criminal L.R. 32(a), p. 66
+:END:
+
+#+begin_quote
+The sentencing hearing shall be scheduled no earlier than seventy-five (75) days following entry of a guilty plea or nolo contendere plea or a verdict of guilty, except as otherwise agreed to by the parties or ordered by the Court.
+#+end_quote
+Sentencing is scheduled no earlier than 75 days after plea or verdict unless the parties agree otherwise or the court orders otherwise.
+** File civil motion reply within 7 days
+:PROPERTIES:
+:RULE_ID: civil-motion-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:CONDITION: after service of non-movant response
+:LOCATOR: Civil L.R. 7(d), p. 32
+:END:
+
+#+begin_quote
+any reply in support
+of a motion, except a motion under Fed. R. Civ. P. 56, must be filed within seven
+(7) days of service of the non-movant’s response.
+#+end_quote
+For motions other than Rule 56 motions, the reply is due within seven days after service of the response unless the court orders otherwise.
+
+** Include ESI handling issues in discovery plan
+:PROPERTIES:
+:RULE_ID: esi-discovery-plan
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 26(a), p. 39
+:END:
+
+#+begin_quote
+The parties’ discovery plan must indicate whether they anticipate any party will be required to disclose or be requested to produce electronically stored information.
+#+end_quote
+If ESI is anticipated, address its accessibility and burden, production format, preservation, privilege claims, and related issues in the discovery plan.
+
+** Meet and confer before final pretrial conference to try to settle
+:PROPERTIES:
+:RULE_ID: civil-pretrial-settlement-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 16(c)(2), p. 36
+:END:
+
+#+begin_quote
+The parties are required to confer and make a good faith effort to settle the case prior to the final pretrial conference.
+#+end_quote
+Before final pretrial conference, confer in good faith about settlement and stipulations that may save trial time.
+
+** Prepare a criminal evidentiary-hearing motion with issues, facts, and time estimate
+:PROPERTIES:
+:RULE_ID: criminal-evidentiary-hearing-motion
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 12(b), p. 60
+:END:
+
+#+begin_quote
+If a motion seeks an evidentiary hearing, the movant must provide in the motion a short, plain statement of the principal legal issue or issues at stake and specific grounds for relief in the motion and, after a conference with the non-movant, provide a description of the material disputed facts that the movant claims require an evidentiary hearing.
+#+end_quote
+State the legal issues and grounds, confer with the opponent, describe disputed facts requiring evidence, and estimate hearing time.
+
+** Government must provide initial criminal discovery at arraignment
+:PROPERTIES:
+:RULE_ID: criminal-initial-disclosures
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-discovery
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 16(b)(1), pp. 63-64
+:END:
+
+#+begin_quote
+At arraignment, or on a date otherwise set by the Court for good cause shown, the government shall tender to Defendant the following:
+#+end_quote
+At arraignment, the government must provide discoverable Rule 16(a) information and notice of intended use, favorable Brady material, Giglio inducements, and the other listed materials.
+
+** Government must provide additional information within 3 days after conviction
+:PROPERTIES:
+:RULE_ID: criminal-postconviction-disclosures
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-discovery
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:CONDITION: after conviction
+:LOCATOR: Criminal L.R. 16(e), p. 65
+:END:
+
+#+begin_quote
+Within three (3) days of conviction, the government shall provide to the Defendant any additional information that has been provided to the Probation Office in compliance with paragraph (b)(3) of this Rule.
+#+end_quote
+Provide the defendant the additional information supplied to probation within three days of conviction.
+
+** Set sentencing no earlier than 35 days after PSR disclosure
+:PROPERTIES:
+:RULE_ID: psr-disclosure-before-sentencing
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: sentencing-hearing
+:CASE_TYPES: criminal
+:VALUE: 35
+:UNIT: days
+:CONDITION: before scheduled sentencing hearing unless defendant waives or court orders otherwise
+:LOCATOR: Criminal L.R. 32(b)(2), p. 67
+:END:
+
+#+begin_quote
+The PSR, including guideline calculations, shall be completed and posted to CM/ECF for retrieval by the parties at least thirty-five (35) days prior to the scheduled sentencing hearing, unless the period is waived by the Defendant or the Court orders otherwise.
+#+end_quote
+The PSR and guideline calculations must be available at least 35 days before sentencing unless waived by the defendant or altered by court order.
+
+** Confer about disputed sentencing facts before filing positions
+:PROPERTIES:
+:RULE_ID: sentencing-fact-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 32(b)(3), p. 67
+:END:
+
+#+begin_quote
+If a party reasonably disputes sentencing factors or facts material to sentencing, or seeks the inclusion of factors or facts material to sentencing in the PSR, it is the obligation of the complaining party to seek administrative resolution of such factors or facts through contact with opposing counsel and the Probation Office prior to filing their positions with respect to sentencing factors.
+#+end_quote
+Seek resolution with opposing counsel and probation before filing sentencing positions; an unresolved dispute may require a presentence conference.
+
+** File a sealed-hearing motion before hearing or orally if written motion impracticable
+:PROPERTIES:
+:RULE_ID: criminal-sealed-hearing-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 49.2(a), p. 72
+:END:
+
+#+begin_quote
+A party seeking a sealed hearing must move the Court in writing prior to the hearing, or orally at the hearing, when a written motion is not practicable.
+#+end_quote
+Request a sealed hearing in advance in writing, or orally at the hearing when a written motion is impracticable; supporting papers follow General L.R. 5.2.
+
+** A party may not serve more than 25 interrogatories without agreement or leave
+:PROPERTIES:
+:RULE_ID: interrogatory-expansion-permission
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Civil L.R. 33(a)(3), p. 42
+:END:
+
+#+begin_quote
+More than twenty-five (25) interrogatories may be served on a party only if that party agrees in writing or the Court so orders.
+#+end_quote
+Seek the other party’s agreement before moving for permission to serve additional interrogatories.
+
+** Counsel may not serve as surety in a criminal case
+:PROPERTIES:
+:RULE_ID: criminal-bond-surety-conflict
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-bonds
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 46(b), p. 71
+:END:
+
+#+begin_quote
+An attorney in a case, the attorney’s spouse or employee, a party to a case, and the party’s spouse may not act as a surety on a bond or other undertaking in a criminal case.
+#+end_quote
+Counsel, their spouse or employee, parties, and a party’s spouse cannot serve as criminal bond sureties.
+
+** Retained counsel must timely advise defendant of appeal rights and file appeal if requested
+:PROPERTIES:
+:RULE_ID: criminal-counsel-appeal-duty
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-appeals
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 44(a)(2), p. 70
+:END:
+
+#+begin_quote
+If requested to do so by the Defendant, counsel shall file a timely notice of appeal.
+#+end_quote
+After conviction, retained counsel must advise the defendant of appeal and counsel rights, and file a timely notice if asked.
+
+** Appointed counsel continues through appeal unless relieved
+:PROPERTIES:
+:RULE_ID: appointed-counsel-appeal-duty
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-appeals
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: criminal
+:LOCATOR: Criminal L.R. 44(b)(2), p. 70
+:END:
+
+#+begin_quote
+If requested to do so by the Defendant, counsel shall file a timely notice of appeal, and he/she shall continue to represent the Defendant unless he/she is relieved of that responsibility by Court order.
+#+end_quote
+Appointed counsel must file a timely appeal if requested and continue representation unless the court relieves counsel.
 
 * Verification

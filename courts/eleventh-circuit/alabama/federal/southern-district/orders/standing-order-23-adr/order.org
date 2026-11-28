@@ -18,13 +18,304 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The ADR Plan allows a judge to refer eligible civil cases to mediation and lets parties choose a neutral before the court does. Parties may object to referral for good cause, must submit materials and attend as specified, and remain responsible for fees and confidentiality. Mediation does not stay the case schedule absent a separate court order.
 
 * Rules
+** Party may object to mediation referral within 10 days
+:PROPERTIES:
+:RULE_ID: adr-objection-deadline
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 10
+:UNIT: days
+:CONDITION: after referral notice or order
+:LOCATOR: Plan § IV.A.3, p. 4
+:END:
+
+#+begin_quote
+A party may object to the referral to mediation by the Court by filing a written request for reconsideration, for good cause shown, within ten (10) days of the date of the Court’s order.
+#+end_quote
+A party may seek reconsideration for good cause within 10 days after the referral order.
+** Mediation stays pending an objection ruling
+:PROPERTIES:
+:RULE_ID: adr-objection-stay
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.3, p. 4
+:END:
+
+#+begin_quote
+Mediation processes will be stayed pending decision on the request for reconsideration, unless otherwise ordered by the Court.
+#+end_quote
+Mediation is stayed while a timely objection is pending unless the court orders otherwise.
+** Select and notify the court of a mediator within 10 days
+:PROPERTIES:
+:RULE_ID: adr-select-mediator
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 10
+:UNIT: days
+:CONDITION: after referral notice or order
+:LOCATOR: Plan § IV.A.4(a), p. 4
+:END:
+
+#+begin_quote
+The parties must, within ten (10) days of the date of the Court’s notice of referral to mediation, notify the Court of the name of the person selected by the parties to serve as mediator and file the written agreement of the selected mediator.
+#+end_quote
+Within 10 days after notice of referral, notify the court of the selected mediator and file the mediator’s written agreement to follow the Plan.
+** Court selects mediator if parties do not timely agree or notify
+:PROPERTIES:
+:RULE_ID: adr-court-selects-mediator
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: settlement-conference
+:VALUE: 10
+:UNIT: days
+:CONDITION: after referral notice or order
+:LOCATOR: Plan § IV.A.4(b)(i), p. 4
+:END:
+
+#+begin_quote
+If the parties fail to agree on a mediator within the ten (10) day time period, or fail to notify the Court within the ten (10) day time period, the Court will select a mediator from the Federal Court Panel.
+#+end_quote
+The court selects a mediator if parties do not agree and notify the court within 10 days.
+** Set mediation conference within 30 days after mediator notice
+:PROPERTIES:
+:RULE_ID: adr-conference-scheduling
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:CONDITION: after referral notice or order
+:LOCATOR: Plan § IV.A.4(b)(ii), p. 4
+:END:
+
+#+begin_quote
+The mediator will then contact all of the parties and arrange a mediation conference at a time no more than thirty (30) days from the date of the Court’s notice naming the mediator.
+#+end_quote
+The mediator must arrange a conference no later than 30 days after notice naming the mediator.
+** Mediation does not stay proceedings
+:PROPERTIES:
+:RULE_ID: adr-no-stay
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.5, p. 5
+:END:
+
+#+begin_quote
+Upon the entry of an order directing mediation, proceedings in the dispute in mediation will not be stayed.
+#+end_quote
+The case continues during mediation unless the court separately orders a stay.
+** Submit mediation materials at least 5 days before conference
+:PROPERTIES:
+:RULE_ID: adr-materials-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: days
+:CONDITION: before mediation conference
+:LOCATOR: Plan § IV.A.7(a), p. 5
+:END:
+
+#+begin_quote
+At least five (5) days before the mediation conference, the parties must submit to the mediator:
+#+end_quote
+At least five days before mediation, send the mediator relevant pleadings and motions, a short confidential memorandum on each party’s legal and factual positions, and any other beneficial materials.
+** Counsel and parties must attend mediation with settlement authority
+:PROPERTIES:
+:RULE_ID: adr-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.8, p. 5
+:END:
+
+#+begin_quote
+The attorney primarily responsible for each party’s case and who is expected to try the case for that party, must personally attend the mediation conference and must be prepared and authorized to discuss all relevant issues, including settlement. The parties must be present.
+#+end_quote
+Trial counsel and the parties must attend; representatives for entities or insurers must have full settlement authority.
+** Limit mediation attendance to parties and representatives absent consent
+:PROPERTIES:
+:RULE_ID: adr-private-attendees
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.8, p. 5
+:END:
+
+#+begin_quote
+Persons other than the parties and their representatives may attend only with the permission of all parties and with the consent of the mediator.
+#+end_quote
+Other people may attend only if all parties permit it and the mediator consents.
+** Identify material the party considers confidential
+:PROPERTIES:
+:RULE_ID: adr-identify-confidential-material
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.7(b), p. 5
+:END:
+
+#+begin_quote
+The parties shall be responsible for identifying any documents or communications that they deem confidential which should not be communicated to other parties.
+#+end_quote
+Tell the mediator which documents or communications should remain confidential from other parties.
+** Protect mediation confidentiality
+:PROPERTIES:
+:RULE_ID: adr-confidentiality
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.11, p. 6
+:END:
+
+#+begin_quote
+The parties and the mediator may not disclose information regarding the terms of the settlement to the Court or to third persons unless otherwise agreed by the parties.
+#+end_quote
+Parties and the mediator may not disclose settlement terms to the court or others unless the parties agree.
+** Pay mediation fees within 30 days and object within 10 days
+:PROPERTIES:
+:RULE_ID: adr-fees-and-objection
+:TOPIC: other
+:PROPOSED_TOPIC: mediation-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Plan § IV.A.13(c), p. 8
+:END:
+
+#+begin_quote
+The parties shall pay their respective share of mediation fees and expenses within thirty (30) days of receipt of the statement from the mediator.
+#+end_quote
+Each party must pay its share within 30 days after the mediator’s statement. A party must object to the statement within 10 days of receipt.
+** Other ADR requires party agreement
+:PROPERTIES:
+:RULE_ID: adr-other-processes
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.B, p. 9
+:END:
+
+#+begin_quote
+Parties may employ any form of ADR upon which they mutually agree. Parties are free to utilize a single ADR process or a combination of ADR processes.
+#+end_quote
+Parties may use other agreed ADR processes; court resources may be used upon all parties’ written request and agreement.
+** Report failed attendance to the court
+:PROPERTIES:
+:RULE_ID: adr-attendance-sanction
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.8, p. 5
+:END:
+
+#+begin_quote
+Failure of a party or necessary representative to attend the mediation conference shall be reported by the mediator to the Court.
+#+end_quote
+The mediator reports a required participant’s failure to attend, and the court may impose sanctions.
+
+** Only the parties and their representatives may attend privately held mediation
+:PROPERTIES:
+:RULE_ID: adr-private-session
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.8, p. 5
+:END:
+
+#+begin_quote
+Mediation sessions will be private.
+#+end_quote
+Only parties and representatives may attend unless all parties permit another attendee and the mediator consents.
+
+** Keep caucus information confidential when the party designates it
+:PROPERTIES:
+:RULE_ID: adr-caucus-confidentiality
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.10(b), p. 6
+:END:
+
+#+begin_quote
+The mediator must not disclose to any other party to the mediation any information disclosed by a party during a caucus which that party indicates to the mediator should be treated as confidential.
+#+end_quote
+The mediator must honor the party’s confidentiality designation for caucus information.
+
+** Submit a signed settlement summary when settlement is reached
+:PROPERTIES:
+:RULE_ID: adr-settlement-summary
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.10(f)(i), p. 7
+:END:
+
+#+begin_quote
+a representative of one of the parties will prepare a written summary reflecting the general terms of the settlement agreement until finaldocuments and releases are prepared.
+#+end_quote
+The parties and counsel, when present, must sign the summary; the mediator reports resolution and identifies any further filing and its date.
+
+** No record is made of mediation
+:PROPERTIES:
+:RULE_ID: adr-no-record
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.12, p. 8
+:END:
+
+#+begin_quote
+No record will be made of the mediation proceedings except as provided above.
+#+end_quote
+The mediation is not recorded except for the reports and agreement documents specified in the Plan.
+
+** Share mediation expenses equally unless the parties or court decide otherwise
+:PROPERTIES:
+:RULE_ID: adr-expense-allocation
+:TOPIC: other
+:PROPOSED_TOPIC: mediation-fees
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Plan § IV.A.13(a)-(b), p. 8
+:END:
+
+#+begin_quote
+All other expenses of mediation, including necessary travel and other expenses of the mediator, the expenses of any witnesses called by tha mediator, and the cost of any evidence or expert advice produced at the direct request of the mediator, will be borne equally by the parties unless otherwise agreed by the parties or directed by the Court.
+#+end_quote
+Unless agreed otherwise or ordered, parties share mediation expenses and mediator fees equally. The party producing a witness pays that witness’s expenses.
 
 * Verification

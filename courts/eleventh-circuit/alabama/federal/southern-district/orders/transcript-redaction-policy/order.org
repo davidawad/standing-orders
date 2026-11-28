@@ -18,13 +18,204 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Transcripts are restricted at first, then available after 90 days; parties must review designated transcript portions for personal identifiers. A party has 21 days to give notice of intent to redact and, if seeking redaction, must identify page and line locations. The reporter files the redacted transcript within 31 days, while disputes about other redactions require a court motion.
 
 * Rules
+** Transcript is inspection-only for first 90 days
+:PROPERTIES:
+:RULE_ID: transcript-initial-restriction
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 90
+:UNIT: days
+:LOCATOR: (1), p. 1
+:END:
+
+#+begin_quote
+A transcript provided to a court by a court reporter will be available at the clerk’s office for inspection only, for a period of 90 days after it is delivered to the clerk.
+#+end_quote
+For the first 90 days after delivery, a transcript is available at the clerk’s office for inspection only.
+** Notify court of intent to request redaction within 21 days
+:PROPERTIES:
+:RULE_ID: transcript-redaction-notice-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:VALUE: 21
+:UNIT: days
+:CONDITION: after official transcript filing
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+Within twenty-one (21) calendar days of the filing of the official transcript in CM/ECF by the court reporter, each party must inform the court, by filing a notice of redaction with the clerk, of his or her intent to direct the redaction of personal data identifiers from the transcript of the court proceeding, as required by Federal Rule of Criminal Procedure 49.1 and Federal Rule of Civil Procedure 5.2.
+#+end_quote
+Each party must file a notice of intent to redact within 21 calendar days after the official transcript is filed.
+** Identify requested redactions by page and line within 21 days
+:PROPERTIES:
+:RULE_ID: transcript-redaction-details-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 21
+:UNIT: days
+:CONDITION: after official transcript filing
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+If redaction is requested, a party is to submit to the court reporter, within 21 calendar days of the filing of the transcript in CM/ECF, or longer if a court so orders, a statement indicating precisely where the personal data identifiers to be redacted appear in the transcript. The requesting party must identify the requested redactions by page and line number.
+#+end_quote
+Send the reporter a precise redaction statement with page and line numbers within 21 calendar days, unless the court extends the time.
+** Reporter files redacted transcript within 31 days
+:PROPERTIES:
+:RULE_ID: transcript-redacted-version-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 31
+:UNIT: days
+:CONDITION: after official transcript filing
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+The court reporter must, within 31 calendar days of the filing of the transcript in CM/ECF, or longer if the court so orders, perform the requested redactions, and electronically file a redacted version of the transcript.
+#+end_quote
+The reporter must file the redacted transcript within 31 calendar days, unless the court extends the deadline.
+** Move for redactions outside listed identifiers
+:PROPERTIES:
+:RULE_ID: transcript-additional-redactions-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+In that event, the party must file a written motion to the court delineating the precise redactions sought and the grounds for the request.
+#+end_quote
+A party seeking redactions beyond the specified personal identifiers must move in writing and state the precise redactions and grounds; the transcript remains offline until the court rules.
+** Counsel must review assigned transcript portions
+:PROPERTIES:
+:RULE_ID: transcript-review-duty
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Redaction Procedure, pp. 1-2
+:END:
+
+#+begin_quote
+Unless otherwise ordered by the court, the attorney must review the following portions of the transcript:
+#+end_quote
+Counsel must review the party’s opening and closing statements, statements, witness testimony, sentencing proceedings, and any other portion ordered by the court.
+** No notice means no redaction is assumed
+:PROPERTIES:
+:RULE_ID: transcript-no-notice-default
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+If no such notice is filed within the allotted time, the court will assume no redaction of personal data identifiers is necessary, and the unredacted transcript will be made remotely electronically available to the public after 90 calendar days.
+#+end_quote
+If no timely notice is filed, the court assumes no personal-identifier redactions are needed and releases the unredacted transcript online after 90 days.
+** Extensions are not routinely granted
+:PROPERTIES:
+:RULE_ID: transcript-deadline-extension-default
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Policy Notes, p. 3
+:END:
+
+#+begin_quote
+Extensions of time to comply with the deadlines prescribed in this policy will not be routinely granted, due to the potential for delay of appellate proceedings if redaction procedures extend beyond 31 days.
+#+end_quote
+The court does not routinely extend the policy deadlines.
+** Transcript becomes publicly available after 90 days
+:PROPERTIES:
+:RULE_ID: transcript-public-access
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 90
+:UNIT: days
+:CONDITION: after transcript delivery to clerk
+:LOCATOR: (3), p. 1
+:END:
+
+#+begin_quote
+After the 90-day period has ended, the filed transcript will be available for inspection and copying in the clerk’s office and for download from the court’s CM/ECF system through the judiciary’s PACER system.
+#+end_quote
+After 90 days, the transcript is available for inspection and copying at the clerk’s office and through PACER.
+
+** A party may purchase a transcript during the 90-day period
+:PROPERTIES:
+:RULE_ID: transcript-purchase-window
+:TOPIC: other
+:PROPOSED_TOPIC: transcript-access
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 90
+:UNIT: days
+:CONDITION: after transcript delivery to clerk
+:LOCATOR: (2), p. 1
+:END:
+
+#+begin_quote
+During the 90-day period, a copy of the transcript may be obtained from the court reporter at the rate established by the Judicial Conference.
+#+end_quote
+During the initial 90-day period, parties may obtain a copy from the reporter at the Judicial Conference rate.
+
+** Additional redaction requests require a motion and ruling before online release
+:PROPERTIES:
+:RULE_ID: transcript-extra-redaction-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+In that event, the party must file a written motion to the court delineating the precise redactions sought and the grounds for the request.
+#+end_quote
+For information beyond listed personal identifiers, file a written motion stating the exact redactions and grounds; the transcript is not released online until the court rules.
+
+** Standby counsel must conduct transcript review for pro se defendant
+:PROPERTIES:
+:RULE_ID: transcript-standby-counsel-review
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Redaction Procedure, p. 2
+:END:
+
+#+begin_quote
+An attorney serving as “standby” counsel appointed to assist a pro se defendant in his or her defense in a criminal case must review the same portions of the transcript as if the pro se defendant were his or her client.
+#+end_quote
+Standby counsel must review the same transcript portions that counsel would review for a represented client.
 
 * Verification
