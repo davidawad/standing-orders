@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gasb",
+  "robots": {
+    "url": "https://www.gasb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gasb.uscourts.gov/",
+      "read": {"kind": "links", "match": "^/(judges-info|content)/"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8774-susan-d-barrett",
+      "url": "https://www.gasb.uscourts.gov/judges-info/judge-example",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8775-edward-j-coleman-iii",
+      "url": "https://www.gasb.uscourts.gov/content/edward-j-coleman-iii",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8776-michele-jinhyun-kim",
+      "url": "https://www.gasb.uscourts.gov/content/michele-j-kim",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gasb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.gasb.uscourts.gov/sites/gasb/files/FINAL%202026-1%20Admin%20Order%20BNC%20Outage%20signed.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/2025-1%20General%20Order.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/2024-3%20General%20Order%20Final_flattened.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/General%20Order%20No.%202024-2%20-Final.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/General%20Order%202024-1.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/GO-2022.1-Neg-Ntc-Procedures-08252022-EJC-SIGNED.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/SBRA%20of%202019_General%20Order%20w%20Interim%20Rules_Feb12_2020.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/GO2017-4.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/GO2017-3.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/GO2017-2.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/GO2017-1.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GO2015-5.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GO2015-4.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GO2015-2.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GenOrder2015-1_MailMx.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GeneralOrder2013_1_Feb2013.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GenOrder2010-2.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/go_2009-1_Nov2009.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GeneralOrder2008-3.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GeneralOrder2008-2.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/GenOrder2007-7.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/go2007-3.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/go2007-1.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/2003-1.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/1997-3.pdf",
+          "https://www.gasb.uscourts.gov/sites/gasb/files/general-ordes/1995-5.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/FINAL%202025-2%20Admin%20Order%20Government%20Shutdown.pdf", "reason": "Temporary shutdown continuance deadlines ended December 1, 2025."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/2025-1%20Admin%20Order.pdf", "reason": "Temporary shutdown continuance deadlines ended November 3, 2025."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/Wilson%20Acting%20Clerk%2020230701.pdf", "reason": "Clerk appointment, not a practice order."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/Order%20Setting%20Expiration%20Date%20for%20Administrative%20Order%202020-2_EJC_April%2027%202023.pdf", "reason": "Administrative order expiration notice, not a standing practice order."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/Order%20Extending%20Adminstrative%20Order%202020-2.pdf", "reason": "Temporary COVID-19 order; its limited procedures are superseded by the current electronic filing procedures in General Order 2024-3."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/AdminOrder2020-2.pdf", "reason": "Temporary COVID-19 modification of superseded General Order 2016-2."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/AmendedAdminOrder2020-1.pdf", "reason": "Temporary COVID-19 meeting and deadline adjustment, no longer current."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/AdminOrder2018-3.pdf", "reason": "Temporary continuance during a lapse in federal funding, not a standing practice order."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/GenOrder2016-1_CRIS.pdf", "reason": "Registry fund investment administration, outside the practice procedures covered by this survey."},
+    {"url": "https://www.gasb.uscourts.gov/sites/gasb/files/GenOrder2016-1-HurricaneMatthew.pdf", "reason": "Temporary courthouse access disruption, not a standing practice order."}
+  ],
+  "needs_browser": false,
+  "quirks": "The home page is the current judges list; the linked judge pages contain contact details but no posted chambers procedures. General Orders is a mixed HTML index of active practice orders, administrative notices, and older orders; the vacated-orders page identifies superseded orders. The index's directly linked PDFs require a manually curated URL list. The robots policy requests a 10-second crawl delay. The court's division/case-number PDF lists SDB, MJK, and EJC judge initials."
+}
