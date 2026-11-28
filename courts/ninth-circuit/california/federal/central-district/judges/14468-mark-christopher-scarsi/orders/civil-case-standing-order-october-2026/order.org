@@ -17,13 +17,563 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Counsel and unrepresented litigants must follow the Court’s procedures for service, appearances, discovery, motions, pleadings, settlements, and filings. The order sets requirements for motion scheduling and briefing, summary judgment practice, sealing, and AI disclosure. It also provides special filing procedures for pro se parties and service requirements.
 
 * Rules
+
+** Plaintiff must promptly serve complaint
+:PROPERTIES:
+:RULE_ID: prompt-service-complaint
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: § 1, p. 2
+:END:
+#+begin_quote
+The plaintiff shall promptly serve the complaint in accordance with Federal Rule of Civil Procedure 4 and file proof of service pursuant to Local Rule 4(l). Rule 4(m) requires the summons and complaint to be served within 90 days.
+#+end_quote
+Plaintiff must serve promptly, comply with Rule 4, and file proof of service.
+** Lead counsel attends; only counsel of record may appear
+:PROPERTIES:
+:RULE_ID: lead-counsel-attendance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+Lead trial counsel shall attend any motion hearing and any scheduling, pretrial, or settlement conference set by the Court. The Court does not permit special appearances; only counsel of record may appear at any proceeding.
+#+end_quote
+Lead trial counsel must attend the listed proceedings, and special appearances are not allowed.
+** In-person appearances; no remote appearance
+:PROPERTIES:
+:RULE_ID: in-person-hearings
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+The Court expects counsel to appear in person at any hearing. The Court does not permit remote appearances.
+#+end_quote
+Counsel must appear in person; remote appearances are prohibited.
+** Request substitute counsel or continuance by Wednesday
+:PROPERTIES:
+:RULE_ID: hearing-counsel-change-request
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CONDITION: good cause prevents lead counsel appearing
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+A party whose lead counsel cannot appear at a hearing for good cause may request leave to appear by non-lead counsel, an order advancing the hearing, or an order continuing the hearing no longer than one week. Such a request must be made by the Wednesday before the subject hearing and be supported by a declaration demonstrating good cause.
+#+end_quote
+A supported request may seek substitute counsel or a change of no more than one week, and is due by the prior Wednesday.
+** Opposition to ex parte application due within 24 hours
+:PROPERTIES:
+:RULE_ID: exparte-opposition-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: ex-parte-application
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 3, p. 3
+:END:
+#+begin_quote
+Oppositions to ex parte applications must be filed within 24 hours of the filing of the application, subject to Rule 6(a)(2).
+#+end_quote
+An opposition is due within 24 hours, subject to Rule 6(a)(2).
+** No ex parte replies
+:PROPERTIES:
+:RULE_ID: exparte-no-reply
+:TOPIC: ex-parte-and-emergency
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 3, p. 3
+:END:
+#+begin_quote
+No replies in support of ex parte applications are authorized.
+#+end_quote
+No reply supporting an ex parte application may be filed.
+** Give advance telephone and email notice of ex parte application
+:PROPERTIES:
+:RULE_ID: exparte-advance-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 3, p. 3
+:END:
+#+begin_quote
+Counsel for the applicant must provide advance notice of the application by telephone and email to all other parties.
+#+end_quote
+Applicant’s counsel must notify all other parties in advance by phone and email.
+** Continuance request requires detailed declaration and proposed order
+:PROPERTIES:
+:RULE_ID: continuance-support
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4, p. 3
+:END:
+#+begin_quote
+Counsel requesting a continuance must electronically file any application or stipulation with a proposed order and a detailed declaration of counsel providing the grounds for the requested continuance or extension of time.
+#+end_quote
+A continuance request must include a proposed order and counsel’s detailed declaration of grounds.
+** Schedule modification requests due at least seven days ahead
+:PROPERTIES:
+:RULE_ID: schedule-change-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 4, p. 4
+:END:
+#+begin_quote
+counsel shall not submit requests for a schedule modification fewer than seven calendar days prior to the earliest date subject to the request.
+#+end_quote
+Submit a schedule modification request at least seven calendar days before the earliest affected date.
+** Removed actions must refile state-court documents
+:PROPERTIES:
+:RULE_ID: removed-case-refiling
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+All documents filed in state court, including documents appended to the complaint, answers, and motions, must be re-filed in this Court as a supplement to the notice of removal.
+#+end_quote
+Re-file all state court documents as a supplement to the notice of removal.
+** Removed form pleading replaced within 30 days
+:PROPERTIES:
+:RULE_ID: removed-form-pleading
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+the party or parties utilizing the form pleading must file an appropriate pleading with this Court within 30 days of receipt of the Notice of Removal.
+#+end_quote
+A party relying on a form pleading in removed action must file a compliant pleading within 30 days.
+** Identify and serve fictitious defendants within 90 days of removal
+:PROPERTIES:
+:RULE_ID: fictitious-defendants-service
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:VALUE: 90
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: diversity action removed to this Court with fictitiously named defendants
+:LOCATOR: § 7, p. 5
+:END:
+#+begin_quote
+Plaintiff is expected to ascertain the identity of, and serve, any fictitiously named defendant, within 90 days of the removal of the action to this Court.
+#+end_quote
+In diversity cases with fictitious defendants, plaintiff should identify and serve them within 90 days of removal.
+** Mark discovery filings as discovery matters
+:PROPERTIES:
+:RULE_ID: discovery-caption
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 8.A, p. 5
+:END:
+#+begin_quote
+All discovery-related documents must include the words "DISCOVERY MATTER" in the caption to ensure proper routing.
+#+end_quote
+Include “DISCOVERY MATTER” in the caption of each discovery filing.
+** Begin discovery before scheduling conference
+:PROPERTIES:
+:RULE_ID: early-discovery
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8.B, p. 6
+:END:
+#+begin_quote
+Unless there is a likelihood that, upon motion by a party, the Court would order that any or all discovery is premature, counsel should begin to conduct discovery actively before the Scheduling Conference.
+#+end_quote
+The parties should begin discovery before the Scheduling Conference unless discovery is likely to be found premature.
+** Set ordinary motion hearings Monday at 9 a.m.
+:PROPERTIES:
+:RULE_ID: motion-hearing-time
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9.A, p. 6
+:END:
+#+begin_quote
+Except for motions set for hearing at a pretrial conference, parties must set motions for hearing on a Monday at 9:00 a.m.
+#+end_quote
+Set motion hearings on Monday at 9 a.m., except motions heard at a pretrial conference.
+** Motion briefing schedule for hearings 35 to 70 days after filing
+:PROPERTIES:
+:RULE_ID: motion-briefing-35-70
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § 9.B, p. 7
+:END:
+#+begin_quote
+Any motion that is filed and set for a hearing between 35 and 70 days from the date of the filing of the motion: (i) any opposition must be filed no later than 14 days after the filing of the motion; and (ii) any reply must be filed no later than 21 days after the filing of the motion.
+#+end_quote
+For a hearing 35–70 days after filing, opposition is due 14 days after filing and reply 21 days after filing.
+** Motion briefing schedule for hearings more than 70 days after filing
+:PROPERTIES:
+:RULE_ID: motion-briefing-over-70
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § 9.B, p. 7
+:END:
+#+begin_quote
+Any motion that is filed and set for a hearing more than 70 days from the date of the filing of the motion: (i) any opposition must be filed no later than 21 days after the filing of the motion; and (ii) any reply must be filed no later than 35 days after the filing of the motion.
+#+end_quote
+For a hearing more than 70 days after filing, opposition is due 21 days after filing and reply 35 days after filing.
+** Prefiling conference declaration states method
+:PROPERTIES:
+:RULE_ID: prefiling-conference-method
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9.C, p. 7
+:END:
+#+begin_quote
+the declaration must state whether the conference took place in person, by telephone, or via video conference.
+#+end_quote
+The Local Rule 7-3 declaration must state how counsel conferred.
+** No surreply or supplemental brief without leave
+:PROPERTIES:
+:RULE_ID: no-surreply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9.D, p. 8
+:END:
+#+begin_quote
+No supplemental brief or surreply shall be filed without prior leave of Court.
+#+end_quote
+Obtain leave before filing a supplemental brief or surreply.
+** Reply briefs limited to 3,000 words or 10 pages
+:PROPERTIES:
+:RULE_ID: reply-length
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 3000
+:UNIT: words
+:LOCATOR: § 9.D, p. 8
+:END:
+#+begin_quote
+Reply briefs may not exceed 3,000 words, excluding indices and exhibits. A handwritten or typewritten reply brief may not exceed 10 pages, excluding indices and exhibits.
+#+end_quote
+Replies are limited to 3,000 words, or 10 pages for handwritten or typewritten briefs.
+** Electronically filed documents must be searchable with selectable text
+:PROPERTIES:
+:RULE_ID: searchable-pdfs
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 9.D, p. 8
+:END:
+#+begin_quote
+Further, all documents shall be filed in a format so that text can be selected, copied, and pasted directly from the document.
+#+end_quote
+File searchable documents with selectable, copyable text.
+** No chambers paper copies
+:PROPERTIES:
+:RULE_ID: no-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 9.E, p. 8
+:END:
+#+begin_quote
+Chambers copies are not required. Unless subject to Local Rule 5-4.2, paper copies of any documents delivered to the Court will be refused or destroyed and not considered.
+#+end_quote
+Do not deliver paper copies to chambers, except as provided by Local Rule 5-4.2.
+** Summary judgment motion due 35 days before hearing
+:PROPERTIES:
+:RULE_ID: summary-judgment-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 35
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 10.C, p. 10
+:END:
+#+begin_quote
+A party moving for summary judgment must file the motion at least 35 days before the hearing.
+#+end_quote
+File a summary judgment motion at least 35 days before its hearing.
+** No evidence beyond items supporting separate statement facts
+:PROPERTIES:
+:RULE_ID: summary-judgment-evidence-limit
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § 10.C.ii, p. 11
+:END:
+#+begin_quote
+No party shall submit evidence other than the specific items of evidence or testimony necessary to support or controvert a proposed statement of undisputed fact.
+#+end_quote
+Limit summary judgment evidence to items needed to support or controvert proposed undisputed facts.
+** Summary judgment evidentiary objections filed separately with brief
+:PROPERTIES:
+:RULE_ID: evidentiary-objections
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § 10.C.iii, p. 12
+:END:
+#+begin_quote
+Evidentiary objections to a declaration submitted in connection with a motion or other matter shall be made in writing and served and filed at the same time as, but separately from, the opposition or reply papers.
+#+end_quote
+Serve and file written objections with the opposition or reply, as a separate document.
+** File serially numbered amended pleadings with redline
+:PROPERTIES:
+:RULE_ID: amended-pleading-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 13, p. 16
+:END:
+#+begin_quote
+Every amended pleading shall be serially numbered to differentiate the pleading from prior pleadings, e.g. First Amended Complaint, Second Amended Counterclaim, Third Amended Crossclaim, etc. Counsel shall attach as an appendix to all amended pleadings a "redline" version of the amended pleading showing all additions and deletions of material from the most recent prior pleading.
+#+end_quote
+Number each amended pleading in sequence and attach a redline against the prior version.
+** Settle and dismiss within 45 days after notice
+:PROPERTIES:
+:RULE_ID: settlement-completion
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 45
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 14, p. 16
+:END:
+#+begin_quote
+The Court expects the parties to complete the settlement and either voluntarily dismiss the case or stipulate to judgment within 45 days of filing a notice of settlement.
+#+end_quote
+Complete settlement and dismiss or stipulate to judgment within 45 days after notice.
+** Disclose generative AI use in filing declaration
+:PROPERTIES:
+:RULE_ID: ai-use-disclosure
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 15, p. 17
+:END:
+#+begin_quote
+Any party to this proceeding that uses a generative artificial intelligence platform (e.g., ChatGPT, Claude, Gemini, Copilot, Harvey, Protégé, and CoCounsel) (“Generative AI”) in connection with a filing in this matter must attach to the subject filing a separate declaration disclosing the use of Generative AI and certifying that the filer, in the exercise of the filer’s independent legal judgment, has reviewed and verified the content of the filing as accurate and in compliance with Federal Rule of Civil Procedure 11.
+#+end_quote
+Attach a declaration disclosing generative AI use and certifying independent review and verification.
+** Serve initial order on parties
+:PROPERTIES:
+:RULE_ID: serve-order
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 17, p. 18
+:END:
+#+begin_quote
+If this case was initiated in this Court, plaintiff(s) shall immediately serve this Order on all parties, including any new parties to the action. If this case was removed from state court, the removing defendant(s) shall serve this Order on all other parties.
+#+end_quote
+Plaintiff serves in an original action; removing defendants serve in a removed action.
+** Serve paper service recipients same day and file proof within 24 hours
+:PROPERTIES:
+:RULE_ID: paper-service
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 17, p. 18
+:END:
+#+begin_quote
+Any document that is electronically filed shall be served by mail that same day on any party or attorney who is not permitted or has not consented to electronic service, with a proof of service to be filed within 24 hours.
+#+end_quote
+Mail the document the filing day to recipients without e-service and file proof within 24 hours.
+
+** Ex parte relief requires irreparable prejudice and no fault
+:PROPERTIES:
+:RULE_ID: exparte-extraordinary-showing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+Such applications must be supported by “evidence... that the moving party’s case will be irreparably prejudiced if the underlying motion is heard according to regularly noticed motion procedures,” and a showing “that the moving party is without fault in creating the crisis that requires ex parte relief, or that the crisis occurred as a result of excusable neglect.”
+#+end_quote
+Support an ex parte request with the required irreparable-prejudice and no-fault or excusable-neglect showings.
+** TRO or injunction application must include compliant proof of service
+:PROPERTIES:
+:RULE_ID: emergency-service-proof
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 5, p. 4
+:END:
+#+begin_quote
+The application shall include a proof of service which complies with the Court’s requirements for ex parte applications or a separate request for service to be excused.
+#+end_quote
+Include compliant proof of service or separately ask to excuse service.
+** Court waits 24 hours after service before ruling on emergency relief
+:PROPERTIES:
+:RULE_ID: emergency-ruling-delay
+:TOPIC: ex-parte-and-emergency
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: ex-parte-application
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § 5, p. 4
+:END:
+#+begin_quote
+The Court will not rule on any application for such relief for at least 24 hours after the party subject to the requested order has been served unless service is excused.
+#+end_quote
+The Court waits at least 24 hours after service unless service is excused.
+** Call deputy clerk within 30 minutes after filing emergency papers
+:PROPERTIES:
+:RULE_ID: emergency-clerk-call
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:VALUE: 30
+:UNIT: minutes
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 5, p. 4
+:END:
+#+begin_quote
+Counsel shall call the Courtroom Deputy Clerk no later than 30 minutes after filing the documents.
+#+end_quote
+Call the deputy clerk within 30 minutes after filing.
+** Notice interested parties with first appearance
+:PROPERTIES:
+:RULE_ID: interested-parties-notice
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+Counsel shall file with their first appearance a notice of interested parties in accordance with Local Rule 7.1-1.
+#+end_quote
+File a notice of interested parties with the first appearance.
+** Motion for leave to amend states effects and proposed changes
+:PROPERTIES:
+:RULE_ID: motion-amend-detail
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 10.B, p. 10
+:END:
+#+begin_quote
+All motions for leave to amend pleadings shall: (1) state the effect of the amendment and (2) identify the page and line numbers and wording of any proposed change or addition of material.
+#+end_quote
+Describe the amendment’s effect and identify each proposed change by page, line, and wording.
+** Use redline and serial numbering for leave-to-amend motions
+:PROPERTIES:
+:RULE_ID: motion-amend-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 10.B, p. 10
+:END:
+#+begin_quote
+The proposed amended pleading shall be serially numbered to differentiate it from previously amended pleadings. In addition to the requirements of Local Rule 15, counsel shall attach as an appendix to the moving papers a "redline" version of the proposed amended pleading showing all additions and deletions of material.
+#+end_quote
+Number the proposed pleading in sequence and attach a redline.
+** Pro se email is for filing only and not communicating with chambers
+:PROPERTIES:
+:RULE_ID: prose-email-limits
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 16, p. 17
+:END:
+#+begin_quote
+Pro se/self-represented parties may use the chambers email solely to present documents for filing. The chambers email is not to be used in any way to communicate with the Judge or Clerk.
+#+end_quote
+Self-represented parties may use chambers email only to file documents.
+** Self-represented email filing due date and subject line
+:PROPERTIES:
+:RULE_ID: prose-email-filing
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 16, p. 17
+:END:
+#+begin_quote
+The document shall be emailed as a PDF document to mcs_chambers@cacd.uscourts.gov no later than the date it is due. The Court will deem the date the document is emailed as the filed or lodged date. The subject line of the email shall contain: (i) the case number, (ii) case name, and (iii) "Pro Se Filing" to ensure it will be filed/lodged properly.
+#+end_quote
+Email a compliant PDF by its due date and include the required identifiers in the subject.
 
 * Verification
