@@ -1,0 +1,183 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca8",
+  "robots": {
+    "url": "https://www.ca8.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca8.uscourts.gov/active-and-senior-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judge-[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ca8.uscourts.gov/rules-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ca8.uscourts.gov/sites/ca8/files/planECA.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca8.uscourts.gov/rules-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ca8.uscourts.gov/sites/ca8/files/planECA.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "127-morris-sheppard-arnold",
+      "url": "https://www.ca8.uscourts.gov/judge-arnold",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "257-william-duane-benton",
+      "url": "https://www.ca8.uscourts.gov/judge-benton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "686-steven-m-colloton",
+      "url": "https://www.ca8.uscourts.gov/judge-colloton",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8578-leonard-steven-grasz",
+      "url": "https://www.ca8.uscourts.gov/judge-grasz",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1299-raymond-w-gruender",
+      "url": "https://www.ca8.uscourts.gov/judge-gruender",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1738-jane-louise-kelly",
+      "url": "https://www.ca8.uscourts.gov/judge-kelly",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8594-jonathan-allen-kobes",
+      "url": "https://www.ca8.uscourts.gov/judge-kobes",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1959-james-b-loken",
+      "url": "https://www.ca8.uscourts.gov/judge-loken",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2945-bobby-e-shepherd",
+      "url": "https://www.ca8.uscourts.gov/judge-shepherd",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3014-lavenski-r-smith",
+      "url": "https://www.ca8.uscourts.gov/judge-lavenski-r-smith",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8638-david-ryan-stras",
+      "url": "https://www.ca8.uscourts.gov/judge-stras",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1003-ralph-r-erickson",
+      "url": "https://www.ca8.uscourts.gov/judge-erickson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-justin-d-smith",
+      "url": "https://www.ca8.uscourts.gov/judge-justin-d-smith",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-m-traynor",
+      "url": "https://www.ca8.uscourts.gov/judge-traynor",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.ca8.uscourts.gov/sites/ca8/files/Eighth%20Circuit%20Local%20Rules%206.17.24.pdf",
+      "reason": "Local rules, not an order; linked from Rules & Procedures."
+    },
+    {
+      "url": "https://ecf.ca8.uscourts.gov/newrules/coa/cjaplan.pdf",
+      "reason": "Administrative CJA plan, skipped per survey instructions."
+    },
+    {
+      "url": "https://ecf.ca8.uscourts.gov/newrules/coa/Plan_V_Revision.pdf",
+      "reason": "Administrative amendment to CJA plan, skipped per survey instructions."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current roster is Active and Senior Judges. The separate Appeal Judge (Author) page is stale for senior judges. Judge profile pages contain no personal standing or practice orders; Rules & Procedures links the courtwide Plan to Expedite Criminal Appeals. robots.txt requires a 10-second crawl delay."
+}
