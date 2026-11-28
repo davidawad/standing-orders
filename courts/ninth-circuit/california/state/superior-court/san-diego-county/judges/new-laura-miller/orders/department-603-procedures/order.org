@@ -17,13 +17,288 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+Department 603 sets detailed requirements for trial readiness, trial scheduling, briefs, exhibits, motions in limine, witnesses, expert evidence, and filings. Parties must submit trial materials on time, meet and confer to resolve issues, and provide exhibits in the required format. Trial documents must be delivered directly to the department by appointment; the courtroom clerk may not be emailed without judicial authorization.
 * Rules
+** Inform the department immediately if the matter settles before trial
+:PROPERTIES:
+:RULE_ID: notify-settlement
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: matter settles before trial date
+:LOCATOR: Trial/Evidentiary Hearings, p. 1
+:END:
+#+begin_quote
+please inform the department clerk immediately.
+#+end_quote
+Notify the clerk promptly if the case settles before trial.
+
+** Raise trial time concerns at the TRC or ex parte
+:PROPERTIES:
+:RULE_ID: trial-time-concern
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CONDITION: trial cannot be completed in the time set
+:LOCATOR: Trial/Evidentiary Hearings, p. 1
+:END:
+#+begin_quote
+appear ex parte as soon as possible.
+#+end_quote
+Raise trial time concerns at the TRC or by prompt ex parte appearance.
+
+** Meet and confer before trial and present written stipulations
+:PROPERTIES:
+:RULE_ID: trial-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Trial/Evidentiary Hearings, p. 1
+:END:
+#+begin_quote
+Between now and the date of trial, counsel shall meet and confer and settle as many issues as possible, presenting a written stipulation at trial.
+#+end_quote
+Resolve issues through a pretrial meet and confer and present written stipulations at trial.
+
+** Appear in person for trial unless an exception is granted for good cause
+:PROPERTIES:
+:RULE_ID: trial-personal-appearance
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: exception may be requested for good cause at TRC
+:LOCATOR: Trial/Evidentiary Hearings, p. 1
+:END:
+#+begin_quote
+All parties, counsel and witnesses are expected to appear in person for trial. A party, counsel or witnesses may request an exception for good cause at the TRC.
+#+end_quote
+Parties, counsel, and witnesses must appear in person unless an exception is requested for good cause at the TRC.
+
+** Exchange trial briefs and file trial materials at least five court days before trial
+:PROPERTIES:
+:RULE_ID: trial-materials-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Briefs, p. 2
+:END:
+#+begin_quote
+five court days in advance of the scheduled trial
+#+end_quote
+File trial briefs, exhibits, exhibit lists, and witness lists at least five court days before trial unless the court orders otherwise.
+
+** Upload the judge's exhibits through the Electronic Evidence Portal
+:PROPERTIES:
+:RULE_ID: judge-exhibits-upload
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits, p. 2
+:END:
+#+begin_quote
+All exhibits for the Judge’s use shall be uploaded using the Electronic Evidence Portal.
+#+end_quote
+Upload exhibits for the judge through the portal.
+
+** Pre-mark and tab exhibits using the assigned party labels and page numbers
+:PROPERTIES:
+:RULE_ID: exhibit-marking
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits, p. 2
+:END:
+#+begin_quote
+All exhibits should be pre-marked and tabbed as: Petitioner - numbers; Respondent letters.
+#+end_quote
+Pre-mark and tab petitioner's exhibits with numbers and respondent's exhibits with letters; follow the order's additional number ranges and page identification requirements.
+
+** Provide three copies of exhibit lists
+:PROPERTIES:
+:RULE_ID: exhibit-list-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: copies
+:LOCATOR: Exhibits, p. 3
+:END:
+#+begin_quote
+Three (3) copies are to be provided – for the court, the court clerk, and the court reporter (if one is obtained by the parties).
+#+end_quote
+Provide exhibit-list copies for the court, clerk, and any court reporter.
+
+** Supply exhibit binders to the court and opposing party and make them available to witnesses
+:PROPERTIES:
+:RULE_ID: exhibit-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits, p. 3
+:END:
+#+begin_quote
+party/counsel and must have binders available to any witnesses
+#+end_quote
+Provide exhibit binders to the clerk and opposing counsel, upload the judge's copy, and make binders available to witnesses.
+
+** Compile exhibits exceeding fifty pages in binders no thicker than two inches
+:PROPERTIES:
+:RULE_ID: exhibit-binder-size
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: more than 50 exhibit pages
+:LOCATOR: Exhibits, p. 3
+:END:
+#+begin_quote
+If there are more than 50 pages of exhibits
+#+end_quote
+Use three-ring binders for more than fifty exhibit pages; each binder should not exceed two inches.
+
+** Meet and confer in advance about evidence admissibility
+:PROPERTIES:
+:RULE_ID: exhibit-admissibility-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits, p. 4
+:END:
+#+begin_quote
+Please meet and confer in advance as to the admissibility of evidence.
+#+end_quote
+Confer in advance about the admissibility of evidence.
+
+** File motions in limine on the TSC or TRC schedule, or at least five court days before trial
+:PROPERTIES:
+:RULE_ID: limine-motion-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: absent a schedule set at TSC/TRC, unless court orders otherwise
+:LOCATOR: In Limine Motions, p. 4
+:END:
+#+begin_quote
+the motions must filed and served no later than five court days
+#+end_quote
+Follow the TSC/TRC schedule or file and serve motions in limine five court days before trial or the evidentiary hearing.
+
+** File and serve motions in limine oppositions two court days before trial
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: In Limine Motions, p. 4
+:END:
+#+begin_quote
+Opposition to in limine motions must be filed and served no later than two court days
+#+end_quote
+File and serve oppositions no later than two court days before trial.
+
+** Meet and confer experts and provide a side-by-side comparison
+:PROPERTIES:
+:RULE_ID: expert-comparison
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Experts, p. 4
+:END:
+#+begin_quote
+Experts must meet and confer prior to the trial.
+#+end_quote
+Experts must confer and give the court a comparison identifying differences, reasons, and agreements.
+
+** Notify the court at the TRC if a child wishes to address it
+:PROPERTIES:
+:RULE_ID: child-testimony-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Child testimony, p. 5
+:END:
+#+begin_quote
+Advise the court at the TRC whether a child wishes to address the court.
+#+end_quote
+Tell the court at the TRC if a child wishes to address it.
+
+** File interpreter requests three to four weeks before the hearing when possible
+:PROPERTIES:
+:RULE_ID: interpreter-request-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: file 3–4 weeks in advance to avoid possible unavailability
+:LOCATOR: Court Interpreters, p. 5
+:END:
+#+begin_quote
+If an interpreter is needed for a party or witness, please complete and file the Interpreter Request/Cancellation Form (SDSC ADM-348) as soon as possible.
+#+end_quote
+Complete and file the required interpreter form as soon as possible; the order advises filing three to four weeks ahead.
+
+** Deliver trial documents directly to Department 603 by appointment
+:PROPERTIES:
+:RULE_ID: trial-documents-delivery
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Filing, p. 5
+:END:
+#+begin_quote
+Do not e-file trial documents.
+#+end_quote
+Deliver these trial documents directly to the department rather than e-filing.
+
+** Do not email the courtroom clerk without prior judicial authorization
+:PROPERTIES:
+:RULE_ID: no-clerk-email
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Filing, p. 6
+:END:
+#+begin_quote
+Do not email the courtroom clerk for any purpose without first obtaining
+#+end_quote
+Obtain the judge's authorization before emailing the courtroom clerk.
 
 * Verification
