@@ -1,0 +1,70 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "michctapp",
+  "robots": {
+    "url": "https://www.courts.michigan.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/judges/current-judges/first-district-judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/judges/current-judges/second-district-judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/judges/current-judges/third-district-judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/judges/current-judges/fourth-district-judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/clerks-office/internal-operating-procedures/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.michigan.gov/4a4532/siteassets/court-administration/policiesprocedures/coa/coa-clerk-iops.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The site serves an empty JavaScript application shell to plain HTML clients. The official Episerver JSON API exposes the four district judge pages and the Clerk’s Office IOP index; judge names and bios are in page content blocks, not links. The current district pages list 24 judges. The Clerk’s Office IOP page links one court-wide PDF, revised 2026-08-24. No per-judge orders or case-number judge initials are published on the checked pages.",
+  "ignored": [
+    {
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/",
+      "reason": "Court landing page links to the Clerk’s Office and judge directory but does not list separate standing orders."
+    },
+    {
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/judges/current-judges/",
+      "reason": "Directory page links to the four district judge listings; names are listed on those pages."
+    },
+    {
+      "url": "https://www.courts.michigan.gov/courts/court-of-appeals/clerks-office/",
+      "reason": "Clerk’s Office index links to the Internal Operating Procedures page, recorded as the court-orders-index."
+    }
+  ]
+}
