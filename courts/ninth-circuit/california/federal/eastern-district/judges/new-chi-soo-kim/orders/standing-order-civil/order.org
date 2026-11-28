@@ -17,13 +17,753 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Non-discovery civil motions have fixed hearing and briefing procedures, while discovery
+disputes use separate page limits and an informal conference option. The order establishes
+cross-motion deadlines, remote appearance standards, settlement participation and statement
+requirements, and special rules for Social Security and prisoner cases. Proposed orders and
+deposition transcripts have submission requirements, and email to chambers is limited to
+authorized purposes.
 
 * Rules
+** Non-discovery civil motions are heard Tuesdays in person; dates are not reserved
+:PROPERTIES:
+:RULE_ID: non-discovery-calendar
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: excludes Social Security, prisoner, and administrative relief matters
+:LOCATOR: I.A
+:END:
+#+begin_quote
+The following applies to non-discovery civil law and motion. This does not apply to
+Social Security cases (Local Rule 206 and Section IV below apply); prisoner cases
+(Local Rule 230(l) applies to all motions in prisoner cases except motions to dismiss
+for lack of prosecution and Section V below apply); or motions for administrative
+relief (Local Rule 233 applies). Civil law and motion is heard on Tuesdays at 10:00 a.m. in person in
+Courtroom 25. Motion dates are not reserved. If the hearing date conflicts with the
+Court’s calendar, the Court will reschedule the hearing.
+#+end_quote
+Non-discovery civil motions are heard in person Tuesdays at 10 a.m. Dates are not reserved; the court reschedules conflicts. This section excludes the listed case and motion categories.
+
+** Limit non-cross motion briefs to 20 pages and replies to 10
+:PROPERTIES:
+:RULE_ID: civil-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 20
+:UNIT: pages
+:CONDITION: except cross motions for summary judgment; replies maximum 10 pages
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Besides cross motions for summary judgment (see Section I.C), all other
+motions and oppositions are limited to 20 pages, and replies are limited to
+10 pages.
+#+end_quote
+Other motions and oppositions are capped at 20 pages, with replies capped at 10.
+
+** Request leave at least seven days before filing for expanded pages, supplemental brief, or sur-reply
+:PROPERTIES:
+:RULE_ID: expanded-brief-leave
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: rare instances and good cause; request in writing
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Only in rare instances and for good cause shown will requests to
+expand these page limits or to file a supplemental brief or sur-reply be granted.
+Any such requests must be filed in writing at least seven (7) days before the
+filing.
+#+end_quote
+Seek written leave at least seven days before filing; relief is granted only rarely for good cause.
+
+** Over-limit briefs and unapproved supplements or sur-replies will not be considered
+:PROPERTIES:
+:RULE_ID: unauthorized-briefs
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Pages that exceed the page limits, supplemental briefs, or sur-replies filed
+without prior leave of court will not be considered.
+#+end_quote
+The court will not consider excess pages or unauthorized supplements and sur-replies.
+
+** Use at least 12-point type, double spacing, and internally paginate multipage exhibits
+:PROPERTIES:
+:RULE_ID: civil-brief-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 12
+:UNIT: points
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Briefs must be submitted using
+a minimum of 12 point font for all text, including footnotes, and must be double-
+spaced. Multi-page exhibits must be internally paginated, with the pagination for
+each exhibit beginning at one (1) (for example, Exh. A-1, Exh. A-2, etc.).
+#+end_quote
+Use at least 12-point text including footnotes, double-space briefs, and restart pagination at one for each multipage exhibit.
+
+** Summary judgment movant files numbered table of undisputed facts and opponent reproduces and responds
+:PROPERTIES:
+:RULE_ID: summary-judgment-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Local Rule 260 applies to motions for
+summary judgment, and requires the moving party to submit a Statement of
+Undisputed Facts. The Statement of Undisputed Facts shall be submitted as an
+attachment in a numbered table format following the example below. The
+opposing party shall reproduce and respond to the moving party’s Statement of
+Undisputed Facts in a numbered table format, and shall submit its response as
+an attachment.
+#+end_quote
+File undisputed facts as a numbered table attachment; the opponent reproduces the table, responds, and attaches it.
+
+** Confer at least 28 days before dispositive deadline about cross motions
+:PROPERTIES:
+:RULE_ID: cross-motion-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 28
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: before dispositive motions filing deadline
+:LOCATOR: I.C
+:END:
+#+begin_quote
+At least 28 days before the dispositive motions filing deadline, the parties must
+meet and confer to determine whether they intend to file cross motions for
+summary judgment.
+#+end_quote
+The parties must discuss whether they intend cross motions at least 28 days before the dispositive motion deadline.
+
+** Follow the four-brief cross-motion schedule and page limits
+:PROPERTIES:
+:RULE_ID: cross-motion-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: I.C.1-4
+:END:
+#+begin_quote
+Only four briefs shall be filed for cross motions for summary judgment using the following schedule and page limits:
+Plaintiff’s opening motion and brief (20 pages maximum) shall be filed at least
+21 days before the dispositive motions filing deadline;
+Defendant’s opposition and cross motion for summary judgment (30 pages
+maximum) shall be filed no later than 14 days after Plaintiff’s opening motion was filed;
+Plaintiff’s reply and opposition (30 pages maximum) shall be filed no later
+than 14 days after Defendant’s opposition and cross motion was filed; and
+Defendant’s reply (10 pages maximum) shall be filed no later than 14 days
+after Plaintiff’s reply and opposition was filed.
+#+end_quote
+Only four briefs are filed: plaintiff opens at least 21 days before the deadline (20 pages); defendant responds and cross-moves within 14 days (30 pages); plaintiff replies/opposes within 14 days (30 pages); defendant replies within 14 days (10 pages).
+
+** Remote appearance requests for initial scheduling conferences generally allowed for people outside Sacramento region
+:PROPERTIES:
+:RULE_ID: remote-initial-scheduling
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CONDITION: counsel or pro se party outside Sacramento region
+:LOCATOR: I.D
+:END:
+#+begin_quote
+For Initial Scheduling Conferences, requests for a remote appearance are generally
+permitted when counsel or a pro se party are located outside the Sacramento region.
+#+end_quote
+Remote requests for initial scheduling conferences are generally permitted for counsel or self-represented parties outside the Sacramento region.
+
+** Other remote appearance requests disfavored absent hardship; scheduling conflicts insufficient
+:PROPERTIES:
+:RULE_ID: remote-hardship
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: hardship required except for initial scheduling conferences
+:LOCATOR: I.D
+:END:
+#+begin_quote
+Except for Initial Scheduling
+Conferences, requests for a remote appearance are generally disfavored absent
+a showing of hardship (for example, a pro se party without means to travel to the
+courthouse, health concerns, a substantial increase in litigation costs for out-of-
+state travel by counsel where no counsel is located in California, etc.).
+Scheduling conflicts are insufficient.
+#+end_quote
+Outside initial scheduling conferences, show hardship; a scheduling conflict alone is not enough.
+
+** File remote request seven days ahead after courtesy notice and state basis; if granted all parties appear by video
+:PROPERTIES:
+:RULE_ID: remote-request-procedure
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: written request after courtesy notice; if granted, all appear remotely by video, no hybrid
+:LOCATOR: I.D
+:END:
+#+begin_quote
+A request for a remote appearance must be
+filed in writing at least 7 days before the proceeding, only after providing
+courtesy notice to other parties, and must include the basis for the request. If a
+request for a remote appearance is granted, all parties will appear remotely by
+video using the Zoom platform; there are no hybrid proceedings.
+#+end_quote
+File a written request with its basis at least seven days ahead after notifying other parties; if granted, everyone appears by Zoom, with no hybrid format.
+
+** Keep video and audio on; do not use appearance-altering tools or effects
+:PROPERTIES:
+:RULE_ID: remote-video-integrity
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.D
+:END:
+#+begin_quote
+During the remote
+appearance, the individual’s video and audio must be turned on and functioning.
+Virtual backgrounds, avatars, digital twins, or the use of any tool or artificial
+intelligence (AI) to alter an individual’s appearance or voice are prohibited.
+#+end_quote
+Remote participants must have working video and audio and may not use virtual backgrounds, avatars, digital twins, or appearance- or voice-altering tools.
+
+** Requesting oral argument for attorney with under five years' experience at least ten days ahead results in hearing
+:PROPERTIES:
+:RULE_ID: junior-attorney-argument
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: written request states attorney with under five years' practice will argue
+:LOCATOR: I.E
+:END:
+#+begin_quote
+If a written
+request for oral argument is filed at least 10 days before the scheduled hearing
+and states that an attorney with less than five (5) years of experience as a
+practitioner will present oral argument, the Court will hold a hearing.
+#+end_quote
+The court will hold a hearing when this written request is filed at least ten days beforehand and identifies the less-experienced arguing attorney.
+
+** For represented discovery matters, confer in person, by phone, or video
+:PROPERTIES:
+:RULE_ID: discovery-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: all parties raising matter represented by counsel; written-only communications insufficient
+:LOCATOR: II.A
+:END:
+#+begin_quote
+For discovery matters where all parties raising the discovery matter are represented by counsel, the requirement to confer under Local Rule 251 and for Informal Discovery Resolution (see Section II.C below) must be done through communication that occurs in-person, by phone, or by video. Written communication alone does not satisfy the requirement to confer where all parties raising the discovery matter are represented by counsel.
+#+end_quote
+When all parties raising a discovery matter are represented, meet-and-confer must be live, not written only.
+
+** Discovery statement, affidavit, motion, opposition, and reply page limits
+:PROPERTIES:
+:RULE_ID: discovery-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter motion-brief opposition-brief reply-memorandum
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The Joint Statement re Discovery Disagreement under Local Rule 251(c) is limited to 20 pages, excluding exhibits. If an affidavit is filed instead of a Joint Statement as provided under Local Rule 251(d), the affidavit is limited to 15 pages, excluding exhibits. For motions under Local Rule 251(e), the motion and opposition are limited to 20 pages, and the reply is limited to 10 pages, excluding exhibits.
+#+end_quote
+Local Rule 251(c) joint statements are limited to 20 pages; (d) affidavits to 15; (e) motions and oppositions to 20 and replies to 10, all excluding exhibits.
+
+** Seek written good-cause leave seven days before deadline for expanded discovery briefing; excess pages without leave disregarded
+:PROPERTIES:
+:RULE_ID: discovery-page-leave
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter motion-brief opposition-brief reply-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: rare instances, good cause, written request; excess pages without leave not considered
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Only in rare instances and for good cause shown will requests to expand these page limits be granted. Any such requests must be filed in writing at least seven (7) days before the filing deadline. Pages that exceed the page limits without prior leave of court will not be considered.
+#+end_quote
+Seek written leave at least seven days before the deadline, showing good cause; unapproved overlength pages are not considered.
+
+** Format discovery briefs and affidavits in 12-point double-spaced text and internally paginate exhibits
+:PROPERTIES:
+:RULE_ID: discovery-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter motion-brief
+:VALUE: 12
+:UNIT: points
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The Joint Statement, affidavit, or brief must be submitted using a minimum of
+12 point font for all text, including footnotes, and must be double-spaced. Multi-
+page exhibits must be internally paginated, with the pagination for each exhibit
+beginning at one (1) (for example, Exh. A-1, Exh. A-2, etc.).
+#+end_quote
+Use 12-point text including footnotes, double-space the filing, and restart each exhibit's pagination at one.
+
+** Joint statement exhibits discouraged for party communications; affidavit may include communications for stated purposes
+:PROPERTIES:
+:RULE_ID: discovery-communications-exhibits
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: communications exhibits discouraged with joint statement; permitted with LR 251(d) affidavit to show cooperation efforts, joint statement preparation, or response/failure
+:LOCATOR: II.B
+:END:
+#+begin_quote
+For the Joint
+Statement, parties are discouraged from submitting exhibits of communications
+between the parties regarding the discovery matter (for example, emails between
+counsel). For the Local Rule 251(d) affidavit, the party submitting the affidavit may
+submit exhibits of communications between the parties to demonstrate efforts
+made to secure the cooperation of the other party, the preparation or execution of
+the Joint Statement, or the other party’s response or failure to respond.
+#+end_quote
+Avoid attaching party communications to joint statements; such communications may accompany a Rule 251(d) affidavit for the specified purposes.
+
+** Informal discovery resolution by court order or party agreement; confer in good faith first
+:PROPERTIES:
+:RULE_ID: informal-discovery
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: court order in appropriate case or agreement; first try good-faith resolution
+:LOCATOR: II.C
+:END:
+#+begin_quote
+Upon order of the Court in an appropriate case
+or by agreement of the parties, Judge Kim will resolve discovery disputes outside
+the formal Local Rule 251 procedures by conducting an informal telephonic
+conference. A party with a discovery dispute shall first confer with the opposing party in a
+good faith effort to resolve the dispute without court action.
+#+end_quote
+The informal procedure is available by order or agreement; first make a good-faith effort to resolve the dispute with the opponent.
+
+** Request informal conference after conferral and offer availability in next 3 to 14 days
+:PROPERTIES:
+:RULE_ID: informal-conference-request
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:CONDITION: after conferring; provide all parties' available dates and times
+:LOCATOR: II.C
+:END:
+#+begin_quote
+If such efforts fail, the prospective moving party may contact Judge Kim’s Courtroom Deputy, Alexandra Waldrop, at (916) 930-4187 or awaldrop@caed.uscourts.gov, to request an informal telephonic conference with Judge Kim. The prospective moving party, after having conferred with the opposing party, shall provide the dates and times in the next three (3) to fourteen (14) days when all concerned parties are available for a telephonic conference.
+#+end_quote
+After unsuccessful conferral, request the conference from the deputy and provide common availability in the next three to fourteen days.
+
+** File a two-page joint discovery letter by 10 a.m. PT two business days before conference
+:PROPERTIES:
+:RULE_ID: informal-letter
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 2
+:UNIT: pages
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: by 10 a.m. PT two business days before; unless court sets another deadline; minimum 12-point font, may be single spaced
+:LOCATOR: II.C
+:END:
+#+begin_quote
+Unless a different deadline is set by the Court, by 10:00 a.m. PT two business days before the telephonic conference, the parties shall file a joint letter briefly summarizing the discovery dispute and the parties’ meet and confer efforts. The joint letter brief is limited to two (2) pages; must use a minimum of 12 point font for all text; and may be single spaced.
+#+end_quote
+File the two-page joint summary by 10 a.m. Pacific two business days beforehand; it must use 12-point type and may be single-spaced.
+
+** Attachments to informal letter discouraged and limited to five pages
+:PROPERTIES:
+:RULE_ID: informal-letter-attachments
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:CONDITION: attachments discouraged; overlength pages not considered
+:LOCATOR: II.C
+:END:
+#+begin_quote
+Parties are discouraged from submitting exhibits or attachments. If any exhibits or attachments are submitted, they are limited to five (5) pages. Pages that exceed the page limits will not be considered.
+#+end_quote
+Avoid attachments; if provided, they may not exceed five pages and excess pages will not be considered.
+
+** Court may issue ruling and retains sanctions authority during discovery conferences
+:PROPERTIES:
+:RULE_ID: discovery-conference-ruling-sanctions
+:TOPIC: discovery-disputes
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C
+:END:
+#+begin_quote
+After or during the telephonic conference, the Court may issue an order ruling on
+the issues presented. Parties are cautioned that the Court will maintain the power
+to issue monetary and other sanctions during telephonic conferences, including
+for failures to meet and confer in good faith or for abuse of the discovery process.
+#+end_quote
+The court may rule during or after the call and may impose sanctions for bad-faith conferral or discovery abuse.
+
+** Named parties attend settlement conference unless approved waiver or authorized entity representative
+:PROPERTIES:
+:RULE_ID: settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: non-prisoner cases; waiver requested 7 days ahead naming fully authorized attendee and granted, or entity representative fully authorized
+:LOCATOR: III.C
+:END:
+#+begin_quote
+At the settlement conference, in non-prisoner cases, the
+attendance of the named parties is required unless (1) a waiver of appearance
+is requested by the party at least seven (7) days before the settlement
+conference that also identifies an individual who will attend and is fully
+authorized to settle the matter, and this waiver of appearance is granted by the
+Court; or (2) the party is an entity or organization, and an individual who is fully
+authorized to settle the matter for the entity or organization will attend.
+#+end_quote
+Named parties must attend unless the court grants a timely waiver naming an authorized substitute or an authorized entity representative attends.
+
+** Insurer representative attends or remains available by phone throughout settlement conference
+:PROPERTIES:
+:RULE_ID: insurer-settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: insured party; representative fully authorized to settle
+:LOCATOR: III.C
+:END:
+#+begin_quote
+For insured parties, a representative of the insurer who is fully
+authorized to settle the matter must either be present or be available by phone during the
+entire settlement conference.
+#+end_quote
+An insured party's fully authorized insurer representative must attend or be available by phone for the entire conference.
+
+** Settlement statement due seven days before conference at 5 p.m. PT; email chambers, do not docket statement, docket notice
+:PROPERTIES:
+:RULE_ID: settlement-statement-submission
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: by 5 p.m. Pacific; email chambers, do not file statement; file Notice of Submission under LR 270(d)
+:LOCATOR: III.E
+:END:
+#+begin_quote
+Parties must submit to chambers a
+written settlement conference statement seven (7) days prior to the date of the
+settlement conference by 5:00 p.m. PT. Parties shall email their settlement
+conference statements to CSKorders@caed.uscourts.gov, and should not file the
+statement on the docket. Parties should file a Notice of Submission of Settlement
+Conference Statement on the docket pursuant to Local Rule 270(d). Parties are
+encouraged to share their settlement conference statement with the opposing
+party, but are also invited to submit a confidential statement to Judge Kim.
+#+end_quote
+Email chambers the statement seven days before by 5 p.m. Pacific, do not docket it, and docket a notice of submission; sharing with the opponent is encouraged and confidential submission is allowed.
+
+** Include listed information in settlement statement and internally paginate multipage exhibits
+:PROPERTIES:
+:RULE_ID: settlement-statement-contents
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: III.E
+:END:
+#+begin_quote
+The settlement conference statement shall include the following: a brief
+summary of the facts, legal claims, relief sought, and defenses; a summary of
+court proceedings to date and upcoming court proceedings, including summary
+judgment deadlines and whether there is a scheduled trial date; discovery status;
+an estimate of the cost and time needed to complete fact and expert discovery,
+pretrial preparation, and trial; any settlement discussions (informal or formal)
+that have already occurred; any related cases or other cases involving the same or
+similar parties; any impediments to settlement, including any restitution owed;
+any other information the party thinks would help facilitate settlement; and a
+phone number at which counsel can be reached. Multi-page exhibits must be
+internally paginated, with the pagination for each exhibit beginning at one (1).
+#+end_quote
+Cover the listed facts, claims, case posture, discovery, cost, negotiations, related cases, impediments, helpful information, and counsel phone; restart each multipage exhibit at page one.
+
+** Contact deputy before deadline about oversized electronic settlement exhibits; submit visual images as JPG, PNG, or TIFF
+:PROPERTIES:
+:RULE_ID: settlement-electronic-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: contact deputy before statement deadline for voluminous video/audio/electronic materials; photographs and visual images in JPG, PNG, or TIFF
+:LOCATOR: III.F-G
+:END:
+#+begin_quote
+If a party intends to submit video,
+audio, or other electronic exhibits that may be too large to submit by email, please
+contact Judge Kim’s Courtroom Deputy before the deadline for the settlement
+conference statement for instructions on submission. Pursuant to Local Rule 138(l), all
+photographs and other visual images must be submitted electronically in JPG,
+PNG, or TIFF format.
+#+end_quote
+Get submission instructions from the deputy before the statement deadline for oversized media; submit photos and other visual images electronically as JPG, PNG, or TIFF.
+
+** Social Security summary judgment briefs use 25/30/15 page limits and 12-point double-spaced format
+:PROPERTIES:
+:RULE_ID: social-security-briefs
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: Social Security case; Local Rules 230 and 260 do not apply; dates governed by Social Security scheduling order; minimum 12-point font and double spaced
+:LOCATOR: IV
+:END:
+#+begin_quote
+Local Rules 230 and 260 do not apply to
+motions for summary judgment in Social Security cases. The deadlines for filing the
+administrative record and summary judgment briefs are set forth in the Scheduling
+Order for Social Security Cases. In addition, Plaintiff’s motion for summary judgment
+is limited to 25 pages; the Commissioner’s opposition and cross-motion for
+summary judgment is limited to 30 pages; and Plaintiff’s optional reply brief is
+limited to 15 pages. All briefs must use a minimum of 12 point font, double-spaced.
+#+end_quote
+Use the special scheduling order and stated page limits for Social Security summary judgment briefing; format briefs in 12-point type and double-space.
+
+** Prisoner motions follow Local Rule 230(l) and page, font, spacing, and exhibit pagination requirements
+:PROPERTIES:
+:RULE_ID: prisoner-motions
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: prisoner cases except motions to dismiss for lack of prosecution; motions and oppositions 20 pages, replies 10; leave requests in writing 7 days before filing, rare/good cause; 12-point double-spaced; exhibits paginated from one
+:LOCATOR: V
+:END:
+#+begin_quote
+Local Rule 230(l) applies to all motions in prisoner cases except motions
+to dismiss for lack of prosecution. In addition, all motions and oppositions in
+prisoner cases are limited to 20 pages, and replies are limited to 10 pages. Only in
+rare instances and for good cause shown will requests to expand these page limits.
+Any such requests must be filed in writing at least seven (7) days before the filing. The pages of motions filed that exceed the page limits without prior leave of court will not
+be considered. Typed briefs must be submitted using a minimum of 12 point font
+for all text, including footnotes, and must be double-spaced. Multi-page exhibits must
+be internally paginated, with the pagination for each exhibit beginning at one (1).
+#+end_quote
+Prisoner cases use Local Rule 230(l), with the stated exception and page limits; written good-cause leave, 12-point double spacing, and exhibit pagination rules apply.
+
+** Email required proposed orders in Word with subject containing proposed order and case number
+:PROPERTIES:
+:RULE_ID: proposed-order-email
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: VII.A
+:END:
+#+begin_quote
+in addition to filing proposed
+orders in CM/ECF, counsel shall also submit the proposed order accompanying
+any application, request, stipulation, or motion in Microsoft Word format by email
+to CSKorders@caed.uscourts.gov. The email subject line must contain the words
+"proposed order" and the case number.
+#+end_quote
+File proposed orders in CM/ECF and email them in Word; include “proposed order” and the case number in the subject.
+
+** Attach only cited deposition excerpts; email full courtesy transcript with specified subject
+:PROPERTIES:
+:RULE_ID: deposition-transcripts
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief settlement-conference
+:CONDITION: cite or reference deposition; attach only relevant excerpts to filing; do not docket entire transcript; email complete transcript to chambers with case number, deposition transcript, and deponent surname in subject
+:LOCATOR: VII.B
+:END:
+#+begin_quote
+If a party makes reference to or cites a deposition in a filing or a
+settlement conference statement, the party must simultaneously attach as an exhibit
+only the excerpts of the relevant portion of the deposition transcript referenced or
+cited. Entire deposition transcripts should not be filed through CM/ECF. Under Local
+Rule 133(j), parties are required to submit a courtesy copy of the entire deposition transcript either as a hard copy to the Clerk of Court or as an electronic copy by email to chambers. Counsel is instructed to comply with
+this requirement by submitting the deposition transcript as an electronic copy
+only by email to CSKorders@caed.uscourts.gov. The email subject line must
+contain the case number, the words “deposition transcript,” and the last name of
+the deponent.
+#+end_quote
+Attach only cited excerpts to the filing, never docket the whole transcript, and email the complete transcript with the required subject identifiers.
+
+** Limit email to judge or staff to purposes authorized by standing orders, other orders, or local rules
+:PROPERTIES:
+:RULE_ID: email-limits
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except communications authorized by standing orders, judge's orders, or local rules
+:LOCATOR: VII.C
+:END:
+#+begin_quote
+Parties, including parties proceeding without an
+attorney, should refrain from emailing Judge Kim or her staff except as provided
+for in these standing orders (for example, to submit proposed orders or
+settlement conference statements, request a settlement conference or an
+informal discovery conference, etc.), Judge Kim’s orders, or the Local Rules. Judge Kim and her staff will not otherwise respond to email communications.
+#+end_quote
+Do not email the judge or staff outside the authorized procedures; other emails will not receive a response.
+
+** Request settlement conference with desired time frame and format
+:PROPERTIES:
+:RULE_ID: settlement-scheduling
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: III.B
+:END:
+#+begin_quote
+If parties are interested in a settlement conference, please contact
+Judge Kim’s Courtroom Deputy, Alexandra Waldrop, at (916) 930-4187 or
+awaldrop@caed.uscourts.gov. Parties should communicate the specific time
+frame when they would like the settlement conference held and whether the
+parties are requesting an in-person or Zoom settlement conference.
+#+end_quote
+Contact the courtroom deputy with the desired time frame and whether the parties prefer an in-person or Zoom conference.
+
+** Settlement conference is in person or all-remote Zoom by party preference, with working audio/video and no altered appearances
+:PROPERTIES:
+:RULE_ID: settlement-appearance-format
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: if held by Zoom, all parties appear remotely; no hybrid format; audio/video on; virtual backgrounds, avatars, digital twins and appearance/voice alteration prohibited
+:LOCATOR: III.A
+:END:
+#+begin_quote
+Settlement conferences are held
+either in-person or by Zoom based on the preference of the parties. If a
+settlement conference is held by Zoom, all parties will appear remotely by video
+using the Zoom platform; there are no hybrid settlement conferences. During the
+remote appearance, the individual’s video and audio must be turned on and
+functioning. Virtual backgrounds, avatars, digital twins, or the use of any tool or
+artificial intelligence (AI) to alter an individual’s appearance or voice are
+prohibited.
+#+end_quote
+The parties choose in-person or all-remote Zoom; remote participants must have working video and audio and may not alter appearances.
+
+** Court may hold preconference call separately with each side's counsel when possible
+:PROPERTIES:
+:RULE_ID: settlement-preconference-call
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: settlement-conference
+:CONDITION: non-prisoner cases, when possible
+:LOCATOR: III.D
+:END:
+#+begin_quote
+When possible in
+non-prisoner cases, Judge Kim will separately call counsel for each party before
+the settlement conference.
+#+end_quote
+In non-prisoner cases, the judge may speak separately with each party's counsel before the conference.
+
+** Court may decide motions without oral argument absent qualifying junior-attorney request
+:PROPERTIES:
+:RULE_ID: motion-without-argument
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:LOCATOR: I.E
+:END:
+#+begin_quote
+The Court may otherwise find it appropriate in some situations to submit a motion without oral argument.
+#+end_quote
+Outside the specified junior-attorney request procedure, the court may decide a motion without oral argument.
+
+** Informal discovery request must give availability three to fourteen days ahead and court sets conference by minute order
+:PROPERTIES:
+:RULE_ID: discovery-conference-setting
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:CONDITION: after conferring; court issues minute order and dial-in instructions
+:LOCATOR: II.C
+:END:
+#+begin_quote
+The Court will then issue a minute order
+with the time and date of the telephonic conference, and provide dial-in
+instructions.
+#+end_quote
+After receiving availability, the court sets the conference and provides dial-in instructions by minute order.
 
 * Verification
