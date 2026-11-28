@@ -227,7 +227,7 @@ Gate `standing-orders verify` on an order:
   reproduces `text.txt` byte for byte;
 - every quote is found in `text.txt` after normalization (whitespace
   collapsed, end-of-line hyphenation joined, curly quotes and dashes
-  folded, page-number lines removed). This is the anti-fabrication check;
+  folded, page-number lines and pleading-paper margin line numbers removed). This is the anti-fabrication check;
 - every `TOPIC`, `APPLIES_TO`, `ANCHOR` is in the vocabulary; `VALUE`
   needs `UNIT`, `ANCHOR` needs `RELATION`;
 - `VERIFIED_BY` is from a different model family than `EXTRACTED_BY`, and

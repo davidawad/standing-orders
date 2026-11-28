@@ -34,12 +34,29 @@ def page_number(+s: String) -> Bool:
   +t = String.trim(s)
   Bool.and(Bool.not(String.is_empty(t)), digits.only(t))
 
+# pleading paper: pdftotext keeps the margin line number (1-28) at the start of each line; drop a leading one- or
+# two-digit number followed by two or more spaces (a section number such as "2." or "2.1" keeps its dot and stays).
+def lead_digits(s: String) -> Nat:
+  match s:
+    case SNil{}:
+      0n
+    case SCon{h, t}:
+      U.pick(Nat, Char.is_digit(h), 1n+lead_digits(t), 0n)
+
+def strip_lineno.k(+s: String, +k: Nat) -> String:
+  +rest = String.drop(s, k)
+  U.pick(String, Bool.and(Bool.and(Nat.is_le(1n, k), Nat.is_le(k, 2n)), String.starts_with(rest, "  ")), String.trim(rest), s)
+
+def strip_lineno(+s: String) -> String:
+  +t = String.trim(s)
+  strip_lineno.k(t, lead_digits(t))
+
 def drop_pages(ls: List<&2, String>) -> List<&2, String>:
   match ls:
     case Nil{}:
       Nil{}
     case Con{+h, t}:
-      keep(Bool.not(page_number(h)), String.trim(h), drop_pages(t))
+      keep(Bool.not(page_number(h)), strip_lineno(h), drop_pages(t))
 
 def starts_lower(s: String) -> Bool:
   match s:
@@ -89,6 +106,9 @@ def squash(s: String, sp: Bool) -> String:
 
 def norm(s: String) -> String:
   String.trim(squash(join_lines(drop_pages(String.lines(s))), True{}))
+
+def t.lineno() -> {norm(" 4   time and the first\n 5   three hours. 2.1  ADR Judge") == "time and the first three hours. 2.1 ADR Judge" : String}:
+  {==}
 
 def t.norm() -> {norm("Courtesy copies of plead-\n   ings, marked\n 4 \n as \u{201C}such\u{201D}.") == "Courtesy copies of pleadings, marked as \"such\"." : String}:
   {==}
