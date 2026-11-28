@@ -1,0 +1,145 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nmid",
+  "robots": {
+    "url": "https://www.nmid.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nmid.uscourts.gov/useful-links",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9405-heather-l-kennedy",
+      "url": "https://www.nmid.uscourts.gov/contact-us",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10257-ramona-v-manglona",
+      "url": "https://www.nmid.uscourts.gov/contact-us",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500002.pdf",
+          "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500003.pdf",
+          "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500004.pdf",
+          "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400002.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=2",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=3",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=4",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=5",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1700004.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=6",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=7",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=8",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=9",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=10",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.nmid.uscourts.gov/generalorders",
+      "reason": "The full paginated index was reviewed; administrative appointments, jury plans, fee schedules, temporary closures, and superseded orders were skipped. Current practice orders are listed manually on their index pages."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/local-and-federal-rules",
+      "reason": "The page links the court's general local rules, which are maintained separately from standing and general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The official Judges link on Useful Links resolves to Contact Us, which lists Chief Judge Ramona V. Manglona and Clerk of Court/Magistrate Judge Heather L. Kennedy; there are no separate chambers procedure pages. Case numbers on the court's own orders do not append judge initials. The General Orders index has 11 pages and mixes standing practice with temporary closure, fee, appointment, jury-plan, and administrative orders; it was manually reviewed, and current practice PDFs are enumerated by URL for refresh. GO 24-00002 supersedes the prior HSD order GO 21-00002."
+}
