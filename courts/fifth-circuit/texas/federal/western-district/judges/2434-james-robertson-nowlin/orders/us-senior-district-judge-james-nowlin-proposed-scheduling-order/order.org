@@ -17,13 +17,86 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This form scheduling order sets deadlines for ADR, settlement offers, pleadings, experts, discovery, and dispositive motions. It requires timely Rule 702 objections, limits dispositive briefing, and requires trial counsel and settlement representatives to attend the final status conference.
+
 * Rules
+** Keep settlement offers private and retain them
+:PROPERTIES:
+:RULE_ID: settlement-offers-private
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+All offers of settlement are to be private, not filed, and the Court is not to be advised of the same.
+#+end_quote
+Do not file settlement offers or advise the court of them; retain the offers and responses.
+
+** Move on Rule 702 expert objections within 14 days of the report or deposition, whichever is later
+:PROPERTIES:
+:RULE_ID: rule-702-objection-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+An objection to the reliability of an expert’s proposed testimony under Federal Rule of Evidence 702 shall be made by motion, specifically stating the basis for the objection and identifying the objectionable testimony, within fourteen (14) days of receipt of the written report of the expert’s proposed testimony or within fourteen (14) days of the expert’s deposition, if a deposition is taken, whichever is later.
+#+end_quote
+The motion must identify the testimony and basis and be filed within the specified 14-day period.
+
+** Limit dispositive motions to ten pages
+:PROPERTIES:
+:RULE_ID: dispositive-motion-length
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: ¶ 7, p. 3
+:END:
+#+begin_quote
+All dispositive motions shall be filed and served on all other parties on or before __________________________________ and shall be limited to ten (10) pages in length.
+#+end_quote
+Dispositive motions must not exceed ten pages.
+
+** File responses within 14 days and replies within seven days
+:PROPERTIES:
+:RULE_ID: dispositive-motion-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:LOCATOR: ¶ 7, p. 3
+:END:
+#+begin_quote
+Responses shall be filed and served on all other parties within fourteen (14) days of the service of the motion and shall be limited to ten (10) pages in length. Any replies shall be filed and served on all other parties within seven (7) days of the service of the response and shall be limited to five (5) pages in length, but the Court need not wait for the reply before ruling on the motion.
+#+end_quote
+Responses are due within 14 days and ten pages; replies are due within seven days and five pages.
+
+** Obtain leave for more than one summary judgment motion
+:PROPERTIES:
+:RULE_ID: summary-judgment-motion-count
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 7, p. 3
+:END:
+#+begin_quote
+Unless otherwise directed by the Court, a party may file no more than one motion for summary judgment, without first obtaining leave of court for good cause.
+#+end_quote
+A party may file only one summary judgment motion without leave for good cause.
 
 * Verification
