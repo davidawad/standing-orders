@@ -17,13 +17,233 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Dumitru expects counsel to use filings for requests for court action
+and to copy all parties on correspondence. His preferences limit motions
+and briefs per party, require timely extension requests, and set expectations
+for settlement, in limine motions, exhibits, and counsel availability at trial.
 
 * Rules
+** Copy all parties on correspondence to the court
+:PROPERTIES:
+:RULE_ID: court-correspondence-copy-parties
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:MODIFIES: Fed. R. Civ. P. 5; Fed. R. Crim. P. 49
+:LOCATOR: § 2.A
+:END:
+#+begin_quote
+However, if a party sends any correspondence, including email, to the Court, the party must simultaneously provide copies to all other parties as is required by Rule 5 of the Federal Rules of Civil Procedure and Rule 49 of the Federal Rules of Criminal Procedure.
+#+end_quote
+Send all other parties a copy at the same time as any correspondence to the court.
+
+** Do not use correspondence to replace or augment filings
+:PROPERTIES:
+:RULE_ID: correspondence-not-substitute-for-filing
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:MODIFIES: Fed. R. Civ. P. 7; Fed. R. Crim. P. 47; Local Rule 7.1
+:LOCATOR: § 2.A
+:END:
+#+begin_quote
+Written correspondence should not replace or augment pleadings, motions, or other papers that may be filed with the Court under Rule 7 of the Federal Rules of Civil Procedure, Federal Rule of Criminal Procedure 47, and Local Rule 7.1.
+#+end_quote
+Use formal filings rather than correspondence to replace or supplement pleadings, motions, or other papers.
+
+** Do not contact opposing parties' expert witnesses
+:PROPERTIES:
+:RULE_ID: no-contact-opposing-expert
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4.B
+:END:
+#+begin_quote
+Counsel should not contact expert witnesses engaged by opposing counsel or parties.
+#+end_quote
+Do not contact an expert retained by opposing counsel or a party.
+
+** Complete discovery and related motion practice by the scheduling-order deadline
+:PROPERTIES:
+:RULE_ID: discovery-and-motions-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:LOCATOR: § 4.A
+:END:
+#+begin_quote
+Any discovery-related motion practice must be fully completed by the discovery deadline.
+#+end_quote
+Finish discovery-related motions by the discovery deadline; the court will not resolve disputes arising after that date.
+
+** Limit each party to one dispositive motion at each stage
+:PROPERTIES:
+:RULE_ID: one-dispositive-motion-per-stage
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: matters not implicating subject-matter jurisdiction
+:LOCATOR: § 5.A
+:END:
+#+begin_quote
+Generally, for all matters not implicating the Court's subject matter jurisdiction, each party will be permitted to file only one dispositive motion at each stage of litigation (i.e., one motion to dismiss and one motion for summary judgment per party).
+#+end_quote
+Generally, each party may file only one dispositive motion at each stage, such as one dismissal motion and one summary-judgment motion.
+
+** Limit each party to one supporting memorandum per motion and one response to each opposing motion
+:PROPERTIES:
+:RULE_ID: briefs-per-motion-limit
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § 5.A
+:END:
+#+begin_quote
+Additionally, each party is entitled to file only one supporting memorandum per motion and only one response to each opposing party's motion.
+#+end_quote
+File one supporting memorandum per motion and one response to each opposing party’s motion.
+
+** Support oral-argument requests with a motion and a memorandum of no more than five pages
+:PROPERTIES:
+:RULE_ID: oral-argument-motion-pages
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: § 5.B
+:END:
+#+begin_quote
+If a party believes oral argument on a motion would be particularly useful, the party may file a separate motion and a supporting memorandum of no more than five pages that explains why oral argument should be scheduled.
+#+end_quote
+Request oral argument by separate motion with a supporting memorandum of at most five pages explaining its usefulness.
+
+** Request excess pages before the brief is due
+:PROPERTIES:
+:RULE_ID: excess-pages-request-timing
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:MODIFIES: Local Rule 7.1(b)
+:LOCATOR: § 5.C
+:END:
+#+begin_quote
+A motion to exceed the page limitation should rarely be necessary and should only be made before the brief is due for filing.
+#+end_quote
+If seeking excess pages, move before the brief’s filing deadline.
+
+** Limit a necessary reply brief to ten pages
+:PROPERTIES:
+:RULE_ID: reply-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:VALUE: 10
+:UNIT: pages
+:MODIFIES: Local Rule 7.1(c)
+:LOCATOR: § 5.D
+:END:
+#+begin_quote
+that reply shall not exceed ten pages.
+#+end_quote
+Any necessary reply brief must be no longer than ten pages.
+
+** Inform the court promptly upon settlement and dismiss within 30 days or before trial
+:PROPERTIES:
+:RULE_ID: settlement-notice-dismissal
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:MODIFIES: E.D. Tenn. L.R. 68.1
+:LOCATOR: § 6.B
+:END:
+#+begin_quote
+The parties must submit a stipulation of dismissal or an agreed order of dismissal within 30 days or the trial date, whichever is sooner, unless otherwise directed by the Court.
+#+end_quote
+Promptly notify the court after settlement and file a dismissal stipulation or agreed dismissal order within 30 days or before trial, whichever comes first.
+
+** Raise all in limine issues in one motion and one supporting brief of at most 25 pages
+:PROPERTIES:
+:RULE_ID: single-motion-in-limine
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § 7.B
+:END:
+#+begin_quote
+The parties are limited to raising all in limine issues in a single motion that lists all issues and a single supporting brief that is no more than 25 pages long.
+#+end_quote
+Combine all in limine issues in one motion with one supporting brief no longer than 25 pages.
+
+** Examine witnesses from the lectern and stand if physically able
+:PROPERTIES:
+:RULE_ID: lectern-and-standing
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: if physically able
+:LOCATOR: § 7.E
+:END:
+#+begin_quote
+Counsel must examine witnesses from the lectern and are to stand if physically able.
+#+end_quote
+Examine witnesses from the lectern and stand when able.
+
+** Use one attorney to examine each witness and make objections during that testimony
+:PROPERTIES:
+:RULE_ID: one-attorney-per-witness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 7.L
+:END:
+#+begin_quote
+Only one attorney for a party may conduct examination and raise objections during the testimony of any given witness.
+#+end_quote
+Only one attorney for a party may examine a given witness and make objections during that testimony.
+
+** Remain reachable within five minutes during jury deliberations
+:PROPERTIES:
+:RULE_ID: counsel-return-deliberations
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: minutes
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: § 7.S
+:END:
+#+begin_quote
+Counsel should be in a position to report to the courthouse within five minutes of notification by mobile telephone.
+#+end_quote
+Provide the deputy with a mobile number, answer the call, and be able to return within five minutes.
 
 * Verification

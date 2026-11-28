@@ -17,13 +17,196 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This scheduling form sets mediation, discovery, motion, pretrial, and trial
+deadlines. It requires coordinated electronic-discovery planning, specific
+expert and pretrial disclosures, and joint trial materials. Parties must meet
+the assigned deadlines and seek an order to change dates.
 
 * Rules
+** Notify the court whether mediation may resolve the case 15 weeks before trial
+:PROPERTIES:
+:RULE_ID: mediation-status-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 15
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 4(b), p. 1
+:END:
+#+begin_quote
+They will notify the Court on or before 15 weeks prior to trial as to whether they think the Federal Court Mediation Program can aid in resolving this case.
+#+end_quote
+Notify the court by 15 weeks before trial whether mediation may help resolve the case.
+
+** Confer and cooperatively address electronic discovery
+:PROPERTIES:
+:RULE_ID: electronic-discovery-planning
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 5(b), p. 1
+:END:
+#+begin_quote
+The parties are directed to confer and cooperatively address all issues relating to ESI
+#+end_quote
+Confer and cooperate on ESI issues, including privilege and work-product claims.
+
+** Complete expert disclosures and rebuttal disclosures by the stated deadlines
+:PROPERTIES:
+:RULE_ID: expert-disclosure-deadlines
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 5(d), p. 2
+:END:
+#+begin_quote
+Plaintiff(s) shall disclose rebuttal expert testimony, if any, no later than 30 days after Defendant’s expert disclosure.
+#+end_quote
+Disclose plaintiff rebuttal expert testimony no later than 30 days after the defendant’s expert disclosure; exchange other expert disclosures by 21 and 17 weeks before trial.
+
+** Complete discovery and discovery motion practice 13 weeks before trial
+:PROPERTIES:
+:RULE_ID: discovery-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:VALUE: 13
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 5(f), p. 2
+:END:
+#+begin_quote
+All discovery, including the taking of depositions “for evidence,” and any discovery-related motion practice, shall be completed no later than 13 weeks before trial.
+#+end_quote
+Complete discovery and discovery-related motion practice by 13 weeks before trial.
+
+** Serve discovery early enough for responses and objections before cutoff
+:PROPERTIES:
+:RULE_ID: discovery-request-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:LOCATOR: § 5(f), p. 2
+:END:
+#+begin_quote
+This means that discovery should be served sufficiently in advance of the discovery deadline so that responses will be due and objections addressed prior to the discovery deadline.
+#+end_quote
+Serve discovery early enough to receive responses and address objections before the cutoff.
+
+** File dispositive motions no later than 11 weeks before trial
+:PROPERTIES:
+:RULE_ID: dispositive-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 11
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 6(b), p. 3
+:END:
+#+begin_quote
+All dispositive motions under Fed. R. Civ. P. 12 and all motions for summary judgment pursuant to Fed. R. Civ. P. 56 shall be filed as soon as possible, but no later than 11 weeks before trial.
+#+end_quote
+File dispositive motions as soon as possible and no later than 11 weeks before trial.
+
+** File motions in limine four weeks before trial and observe page limits
+:PROPERTIES:
+:RULE_ID: motions-in-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 4
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 6(c), p. 3
+:END:
+#+begin_quote
+Any motions in limine must be filed no later than 4 weeks before trial.
+#+end_quote
+File motions in limine at least four weeks before trial; each party is limited to one motion, one supporting brief of at most 25 pages, and one response brief of at most 25 pages.
+
+** File joint proposed jury instructions and verdict materials three weeks before trial
+:PROPERTIES:
+:RULE_ID: joint-jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 6(d), p. 3
+:END:
+#+begin_quote
+The jointly proposed jury instructions, verdict form(s), and jury interrogator(ies), and any separately submitted proposals for disputed items, shall be filed in the record no later than 3 weeks before trial.
+#+end_quote
+File the joint instructions, verdict forms, interrogatories, and any competing proposals by three weeks before trial.
+
+** Email trial counsel’s preliminary materials to chambers in Word format
+:PROPERTIES:
+:RULE_ID: trial-materials-word-email
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 6(d), p. 4
+:END:
+#+begin_quote
+Each party shall also email copies of these documents in Microsoft Word format to the Court at dumitru_chambers@tned.uscourts.gov.
+#+end_quote
+Email the jury instructions, verdict forms, interrogatories, and disputed proposals to chambers in Word format.
+
+** Prepare the final pretrial order by the final pretrial conference
+:PROPERTIES:
+:RULE_ID: final-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § 7
+:END:
+#+begin_quote
+The parties shall prepare and submit a final pretrial order to the Court on or before the date of the final pretrial conference.
+#+end_quote
+Prepare and submit the final pretrial order by the conference date.
+
+** Counsel must attend at 9:00 a.m. for preliminary matters
+:PROPERTIES:
+:RULE_ID: counsel-present-pretrial
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 8, p. 4
+:END:
+#+begin_quote
+Counsel shall be present at 9:00 a.m. to take up any preliminary matters which may require the Court's attention.
+#+end_quote
+Counsel must appear at 9:00 a.m. for preliminary matters and be ready to begin trial at 9:30 a.m.
 
 * Verification
