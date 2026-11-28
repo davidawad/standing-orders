@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "scotus",
+  "robots": {
+    "url": "https://www.supremecourt.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 1
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.supremecourt.gov/about/biographies.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.supremecourt.gov/filingandrules/rules_guidance.aspx",
+      "read": {
+        "kind": "links",
+        "match": "(2026RulesoftheCourt_WEB\\.pdf|Electronic%20Filing%20Guidelines.*\\.pdf|PaidCasesGuide2026\\.pdf|IFPGuide2026\\.pdf|AmicusGuide2026\\.pdf|GuidanceOnScheduling2026\\.pdf|Guide%20for%20Counsel%202024\\.pdf|BookletFormatSpecificChart2026\\.pdf|deliveryofdocuments\\.aspx|waiver\\.pdf|Argument%20Form\\.pdf)$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.supremecourt.gov/filingandrules/2026_Rules_Revisions.pdf",
+      "reason": "Explanatory summary of revisions; the current Rules of the Supreme Court are collected directly."
+    },
+    {
+      "url": "https://www.supremecourt.gov/ctrules/scannedrules.aspx",
+      "reason": "Historical rules index, not current practice requirements."
+    },
+    {
+      "url": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
+      "reason": "Current term index contains case-specific miscellaneous orders and order lists, not courtwide standing or general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court has one Current Members page and no individual chambers pages or initials in its case numbers. It publishes central court rules and filing guidance instead of judge-specific procedures. The Rules and Guidance page lists direct files; its file links and annual editions change, so refresh requires reviewing that index manually. The Current Members page includes retired Justices Anthony M. Kennedy and Stephen G. Breyer after the nine current members. The Rules Revisions PDF explains amendments but is not itself operative guidance."
+}
