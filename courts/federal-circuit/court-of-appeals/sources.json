@@ -1,0 +1,59 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cafc",
+  "robots": {
+    "url": "https://www.cafc.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.cafc.uscourts.gov/home/the-court/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judges",
+      "url": "https://www.cafc.uscourts.gov/home/the-court/judges/judge-biographies/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cafc.uscourts.gov/home/rules-procedures-forms/federal-local-rules-of-appellate-procedure/",
+      "read": {"kind": "links", "match": "FederalCircuitRulesofPractice\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cafc.uscourts.gov/home/rules-procedures-forms/internal-operating-procedures/",
+      "read": {"kind": "links", "match": "InternalOperatingProcedures\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cafc.uscourts.gov/home/case-information/electronic-filing-information/electronic-filing-procedures/",
+      "read": {"kind": "links", "match": "^/wp-content/uploads/ElectronicFilingProcedures\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cafc.uscourts.gov/home/case-information/mediation/",
+      "read": {"kind": "links", "match": "MediationGuidelines\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.cafc.uscourts.gov/home/oral-argument/attending-oral-arguments/",
+      "read": {"kind": "links", "match": "OralArgumentGuide\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.cafc.uscourts.gov/home/the-court/administrative-orders/",
+      "read": {"kind": "links", "match": "AdministrativeOrder-HSDProcedures-01132021\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.cafc.uscourts.gov/home/the-court/administrative-orders/", "reason": "Administrative Order 2024-02 concerns courthouse security; Administrative Order 2021-11 concerns the Advisory Council, neither establishes filing or case practice."},
+    {"url": "https://www.cafc.uscourts.gov/home/case-information/mediation/", "reason": "Mediation FAQ and mediator forms are informational or forms, not a standing practice order."},
+    {"url": "https://www.cafc.uscourts.gov/home/oral-argument/attending-oral-arguments/", "reason": "Internet terms and video argument instructions are facility/system use material, not general standing practice requirements."}
+  ],
+  "needs_browser": false,
+  "quirks": "WordPress pages link to PDFs directly, often both as an anchor and an iframe; match the actual linked PDF path. Judge biographies use accordion entries, not per-judge pages. The court lists all 18 sitting circuit judges there; no individual chambers orders were published on the judges or biography pages. The non-www host redirects to www.cafc.uscourts.gov."
+}
