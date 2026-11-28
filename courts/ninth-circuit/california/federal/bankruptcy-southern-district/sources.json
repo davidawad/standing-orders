@@ -1,0 +1,87 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "casb",
+  "robots": {
+    "url": "https://www.casb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.casb.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-judge-christopher-b-latham|judge-j-barrett-marum)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8724-christopher-b-latham",
+      "url": "https://www.casb.uscourts.gov/content/chief-judge-christopher-b-latham",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.casb.uscourts.gov/content/chief-judge-christopher-b-latham"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-j-barrett-marum",
+      "url": "https://www.casb.uscourts.gov/content/judge-j-barrett-marum",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/casb/files/(?:Zoom_Hybrid%20Hearing%20Procedures|Courtroom%20Procedures_4\\.3\\.26)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.casb.uscourts.gov/rules_procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.casb.uscourts.gov/sites/casb/files/2025_LBR_and_AdminProc_2025-12-01_R2.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.casb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/General%20Order%20210_2025-11-18.pdf",
+          "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/2026_LBR_Only_2026-12-01_GO211pages_2026-10-29.pdf",
+          "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/General%20Order%20173-G_2026-11-06_R1.pdf"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/General%20Order%20209_2025-10-30_seal.pdf",
+      "reason": "December 1, 2025 local-rule amendments are incorporated into the current Local Rules and Administrative Procedures document."
+    },
+    {
+      "url": "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/General_Order_208_2025-10-17_0.pdf",
+      "reason": "Temporary plan for operating during an absence of appropriations; it does not establish ongoing practice procedures."
+    },
+    {
+      "url": "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/General%20Order%20207_2024-11-01%20%28002%29.pdf",
+      "reason": "December 1, 2024 local-rule amendments are superseded by the current Local Rules and Administrative Procedures document."
+    },
+    {
+      "url": "https://casb-admin.jdc.ao.dcn/sites/casb/files/CASB_AdminOrder_26-1_2026-10-28.pdf",
+      "reason": "The index identifies this as an administrative order, outside standing-order collection scope."
+    },
+    {
+      "url": "https://www.casb.uscourts.gov/sites/casb/files/documents/general-orders/Marum%20J.%20Barrett%20-CA-S-%20Appointment%20Order.pdf",
+      "reason": "Appointment order, not an ongoing practice requirement."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal. Judge pages expose collapsible tabs in the static HTML, so no browser is needed. Judge Latham's telephonic appearance instructions are HTML on his judge page; Judge Marum's guidelines are direct PDF links. The General Orders index contains old local-rule amendments and administrative orders as well as active orders; use the explicit current URLs above. robots.txt permits the public paths and sets a 10-second crawl delay."
+}
