@@ -1,0 +1,50 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-fresno",
+  "robots": {
+    "url": "https://www.fresno.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.fresno.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.fresno.courts.ca.gov/forms-filing/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.fresno.courts.ca.gov/_pdfs/rules/July%202020%20Traffic%20Standing%20Order%20Rev%2007.01.20%20signed.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.fresno.courts.ca.gov/system/files/local-rules/july-2026-master-printing-document.pdf",
+      "reason": "Current local rules, baseline rules rather than standing or judge-specific order."
+    },
+    {
+      "url": "https://www.fresno.courts.ca.gov/system/files/local-rules/local-rules-070126-publication.pdf",
+      "reason": "List of new/revised local rules, not a standing order."
+    },
+    {
+      "url": "https://www.fresno.courts.ca.gov/system/files/local-rules/order-rescinding-civil-standing-order-dated-062807.pdf",
+      "reason": "Rescission notice for the 2007 civil standing order; it is not an operative practice order."
+    },
+    {
+      "url": "https://www.fresno.courts.ca.gov/system/files/forms-and-filings/order-vacating-standing-order-re-assignment-cases-pc-1170126j.pdf",
+      "reason": "Vacates the former assignment order; not an operative practice order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judicial Assignments page has multiple tables by courthouse. Entries labelled Retired Judges, Pro Tems/Ret. Judges, Closed, or Pro Tems are not sitting roster entries. Irene Luna is listed in Departments 30 and 97A. The only current standing-order PDF found on the Local Rules page is Traffic Standing Order No. 20-0701. The assignment page links no individual chambers pages; no judge-specific standing orders were found. Several scanned PDFs cause pdfinfo to emit a syntax warning during fetch."
+}
