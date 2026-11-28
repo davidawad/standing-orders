@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-eldorado",
+  "robots": {
+    "url": "https://www.eldorado.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.eldorado.courts.ca.gov/general-information/judicial-assignments",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.eldorado.courts.ca.gov/divisions/appeals-division",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.eldorado.courts.ca.gov/general-information/local-rules-information-services",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.eldorado.courts.ca.gov/general-information/standing-orders",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.eldorado.courts.ca.gov/general-information/local-rules-information-services",
+      "reason": "The current local-rules index and Rule 8 appellate procedures were reviewed; no named assigned Appellate Division roster or judge-specific practice documents are listed."
+    },
+    {
+      "url": "https://www.eldorado.courts.ca.gov/general-information/standing-orders",
+      "reason": "The county standing-orders index was reviewed; it contains no Appellate Division-specific standing order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judicial assignments page lists departments and assignments but names no Appellate Division panel members. The Appeals page describes the process and provides appellate resources but no judge roster or judge-specific practice links. The appellate roster remains empty because no stable assignment list is published."
+}
