@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-lake",
+  "robots": {
+    "url": "https://lake.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://lake.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://lake.courts.ca.gov/divisions",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://lake.courts.ca.gov/forms-filings",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The checked public site does not provide an Appellate Division panel roster or judge-specific practices. The homepage identifies the presiding judge for the trial court; appeals are handled under statewide rules and the court local rules PDF."
+}
