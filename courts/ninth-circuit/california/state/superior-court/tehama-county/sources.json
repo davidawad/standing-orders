@@ -1,0 +1,56 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-tehama",
+  "robots": {
+    "url": "https://www.tehama.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tehama.courts.ca.gov/general-information/court-calendars",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tehama.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/forms-and-filings/standing-order-2026-(?:05|06|07|08|09|10|13)-.*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tehama.courts.ca.gov/system/files/forms-and-filings/standing-order-2026-01-rescission-2025-standing-orders-remediated-10-27-26-wh.pdf",
+      "reason": "Rescinds prior orders; not a current practice order."
+    },
+    {
+      "url": "https://www.tehama.courts.ca.gov/system/files/forms-and-filings/standing-order-2026-02-revised-expenditure-authoriztion-remediated-10-27-26-wh.pdf",
+      "reason": "Administrative expenditure authorization."
+    },
+    {
+      "url": "https://www.tehama.courts.ca.gov/system/files/forms-and-filings/standing-order-2026-03-delegation-authority-clerks-approve-fee-waiver-applications-remediated-10-27-26-wh.pdf",
+      "reason": "Internal delegation of clerk authority."
+    },
+    {
+      "url": "https://www.tehama.courts.ca.gov/system/files/forms-and-filings/standing-order-2026-04-assessing-fee-official-reporter-remediated-10-27-26-wh.pdf",
+      "reason": "Fee schedule/administrative assessment."
+    },
+    {
+      "url": "https://www.tehama.courts.ca.gov/system/files/forms-and-filings/standing-order-2026-11-statewide-civil-fee-schedule-remediated-10-27-26-wh.pdf",
+      "reason": "Fee schedule."
+    },
+    {
+      "url": "https://www.tehama.courts.ca.gov/system/files/forms-and-filings/standing-order-2026-12-destruction-court-reporting-notes-remediated-10-27-26-wh.pdf",
+      "reason": "Administrative record retention."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Court calendars name the four judges and Commissioner Boening; no stable individual chambers pages are linked. The local-rules page links numbered 2026 standing orders; rescission, internal delegation, fee schedules and records retention orders are noted as ignored."
+}
