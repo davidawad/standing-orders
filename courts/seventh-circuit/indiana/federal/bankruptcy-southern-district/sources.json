@@ -1,0 +1,87 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "insb",
+  "robots": {
+    "url": "https://www.insb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.insb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.insb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/insb/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8803-james-m-carr",
+      "url": "https://www.insb.uscourts.gov/content/judge-james-m-carr",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/insb/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8804-jeffrey-j-graham",
+      "url": "https://www.insb.uscourts.gov/content/chief-judge-jeffrey-j-graham",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/insb/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8805-andrea-k-mccord",
+      "url": "https://www.insb.uscourts.gov/content/judge-andrea-k-mccord",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/insb/files/.*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/23-0003.pdf",
+      "reason": "appoints the local rules committee; administrative membership order"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/22-0005.pdf",
+      "reason": "administrative order about status and maintenance of general orders"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/22-0002.pdf",
+      "reason": "refund procedure for erroneous Pay.gov payments; payment administration"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/20-0010.pdf",
+      "reason": "installment fee payment schedule; fee administration"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/18-0001.pdf",
+      "reason": "refunds fees; fee administration"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/16-0004.pdf",
+      "reason": "deposit and investment of registry funds; registry administration"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/120006.pdf",
+      "reason": "interim local rule amendment now incorporated into local rules"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages serve server-rendered HTML. The court judges directory lists Graham, Carr and McCord; Moberly retired from this bankruptcy court and was recalled for magistrate duties. The September 2026 appointees are still judge-designates and had not joined the bench as of this survey. Judge profiles contain procedure text and link additional notices. The General Orders page lists current orders; non-practice administrative orders are in ignored. Honor robots.txt Crawl-delay: 10; set FETCH_DELAY=10."
+}
