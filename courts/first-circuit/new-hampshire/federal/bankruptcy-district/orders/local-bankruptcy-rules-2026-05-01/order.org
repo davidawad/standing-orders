@@ -17,13 +17,107 @@
 :REVISED: 2026-05-01
 :STATUS: current
 :SUPERSEDES: nhb/orders/local-rules-adoption-2025
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These local bankruptcy rules set procedures for petitions, electronic filing, motions, hearings, and case administration in the District of New Hampshire. They prescribe filing formats, service and objection deadlines, and remote hearing procedures.
 
 * Rules
+** Petition format
+:PROPERTIES:
+:RULE_ID: petition-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: LBR 1002-1(a)
+:END:
+#+begin_quote
+A petition commencing a case shall conform substantially to the most recent version of the applicable Official Bankruptcy Form
+#+end_quote
+Petitions must substantially conform to the latest applicable Official Bankruptcy Form.
+
+** Non-individual petition authorization
+:PROPERTIES:
+:RULE_ID: entity-petition-authorization
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CONDITION: non-individual debtor
+:LOCATOR: LBR 1002-1(c)-(d)
+:END:
+#+begin_quote
+A petition filed by a debtor or other party that is not an individual shall include a copy of the corporate resolution or certificate of vote permitting the filing by or on behalf of that debtor or other party.
+#+end_quote
+Non-individual petitioners must attach filing authorization. Partnerships, corporations, trusts, and limited liability companies must have an attorney sign the petition.
+
+** Motions and hearing notices must be served fourteen days in advance
+:PROPERTIES:
+:RULE_ID: motion-service-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 9013-1(d)
+:END:
+#+begin_quote
+Unless the Bankruptcy Rules or LBRs provide otherwise, the motion and notice of hearing must be served at least fourteen (14) days prior to the hearing date.
+#+end_quote
+Unless another rule provides otherwise, a motion and its hearing notice must be served at least fourteen days before the hearing.
+
+** Objections seeking a hearing must be filed seven days in advance
+:PROPERTIES:
+:RULE_ID: objection-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 9013-1(g)(1)
+:END:
+#+begin_quote
+A party who objects to a motion and wants it called by the court must file a written objection no later than seven (7) days prior to the scheduled hearing date.
+#+end_quote
+A party seeking a hearing on an objection must file a written objection at least seven days before the scheduled hearing.
+
+** Electronic filing is required unless an exception applies
+:PROPERTIES:
+:RULE_ID: electronic-filing-required
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except pro se filings and proofs of claim by non-registered creditors
+:LOCATOR: LBR 5005-4(b)-(c)
+:END:
+#+begin_quote
+Unless otherwise excepted in subsection (c) below, all papers shall be filed electronically using CM/ECF.
+#+end_quote
+Papers must be filed through CM/ECF unless the filer or document falls within an enumerated exception.
+
+** Only parties and counsel may appear remotely
+:PROPERTIES:
+:RULE_ID: zoom-appearance-limit
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: LBR 9074-2(a)
+:END:
+#+begin_quote
+Only parties and their counsel may appear for hearings using Zoom for Government. Members of the public must observe in person.
+#+end_quote
+Only parties and counsel may attend remotely; members of the public must observe in person.
 
 * Verification
