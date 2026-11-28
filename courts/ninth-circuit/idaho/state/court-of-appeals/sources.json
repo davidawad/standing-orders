@@ -1,0 +1,88 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "idahoctapp",
+  "robots": {
+    "url": "https://isc.idaho.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://isc.idaho.gov/about-the-courts/ica-judges",
+      "read": {
+        "kind": "links",
+        "match": "/about-the-courts/ica-judges/[^/]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://isc.idaho.gov/about-the-courts/ica-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://isc.idaho.gov/administrative/orders-reports",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://isc.idaho.gov/cases-opinions/attending-court",
+      "read": {
+        "kind": "links",
+        "match": "/uploads/Administrative_Orders_PDFs/[^/]*Building_and_Grounds_Security[^/]*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-p-tribe",
+      "url": "https://isc.idaho.gov/about-the-courts/ica-judges/michael-p-tribe",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jessica-m-lorello",
+      "url": "https://isc.idaho.gov/about-the-courts/ica-judges/jessica-m-lorello",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-theodore-j-fleming",
+      "url": "https://isc.idaho.gov/about-the-courts/ica-judges/Theodore-J-Fleming",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gene-a-petty",
+      "url": "https://isc.idaho.gov/about-the-courts/ica-judges/hon-gene-a-petty",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://isc.idaho.gov/rules-procedure/iar",
+      "reason": "Idaho Appellate Rules are statewide rules, not court-specific standing orders."
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The current judges page lists four judges and links to individual profiles. Profiles provide chambers contact details but no linked standing orders or case initials. The Court of Appeals procedures page is explanatory. The Administrative Orders & Reports archive is an interactive, explicitly non-exhaustive search interface with no static order links; the current building and grounds security order is directly linked from Attending Court. Refreshing the archive requires interactive search."
+}
