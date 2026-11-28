@@ -1,0 +1,77 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calctapp",
+  "robots": {
+    "url": "https://appellate.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://appellate.courts.ca.gov/district-courts/1dca/justices",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6325-kathleen-m-banke",
+      "url": "https://appellate.courts.ca.gov/district-courts/1dca/bio/kathleen-m-banke",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://appellate.courts.ca.gov/district-courts/2dca/justices/former-justices",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/1dca/rules-forms-filing/local-rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/1dca/rules-forms-filing/practices-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/2dca/rules-forms-filing/local-rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/1dca/rules-forms-filing/local-rules-orders",
+      "reason": "First District local rules and orders belong to the separately tracked calctapp1d court."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/1dca/rules-forms-filing/practices-procedures",
+      "reason": "First District practices and procedures belong to the separately tracked calctapp1d court; reviewed for Judge Banke and none are judge-specific."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/2dca/rules-forms-filing/local-rules-orders",
+      "reason": "Second District local rules and orders belong to the separately tracked calctapp2d court."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The umbrella California Courts of Appeal site links six district courts; each district has its own CourtListener court id and survey. The three seeded umbrella-roster entries map to the First and Second Districts: Banke remains on the First District justices page; Chaney and Grimes are on the Second District former-justices page. District-specific local rules and orders are recorded by those district units, not this umbrella unit. The checked index pages expose links in server-rendered HTML."
+}
