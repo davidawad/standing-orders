@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "so.order/1",
+  "title": "the JSON so parse makes of an order.org",
+  "type": "object",
+  "required": ["header", "rules"],
+  "properties": {
+    "header": {
+      "type": "object",
+      "required": ["ORDER_ID", "KIND", "COURT_ID", "ISSUED_BY", "CASE_TYPES", "URL", "LINKED_FROM", "RETRIEVED", "CHECKED", "SHA256", "TEXT_SHA256", "STATUS"],
+      "properties": {
+        "KIND": {"enum": ["chambers-rules", "standing-order", "general-order", "practice-standard", "model-order", "form", "guideline", "notice"]},
+        "CASE_TYPES": {"type": "array", "items": {"enum": ["civil", "criminal", "bankruptcy", "appellate", "all"]}},
+        "ISSUED_BY": {"type": "array", "items": {"type": "string"}},
+        "STATUS": {"enum": ["current", "superseded", "withdrawn"]},
+        "SHA256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "TEXT_SHA256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "EFFECTIVE": {"type": "string"},
+        "NO_RULES": {"type": "string"}
+      }
+    },
+    "summary": {"type": "string"},
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["RULE_ID", "TOPIC", "MODALITY", "SUBJECT", "APPLIES_TO", "LOCATOR", "quote", "title"],
+        "properties": {
+          "title": {"type": "string"},
+          "MODALITY": {"enum": ["requires", "prohibits", "permits", "default", "informs"]},
+          "SUBJECT": {"enum": ["parties", "counsel", "movant", "respondent", "court", "chambers"]},
+          "APPLIES_TO": {"type": "array", "items": {"type": "string"}},
+          "UNIT": {"enum": ["pages", "words", "lines", "points", "days", "court-days", "hours", "minutes", "weeks", "months", "copies"]},
+          "RELATION": {"enum": ["before", "after", "within"]},
+          "quote": {"type": "string", "minLength": 1},
+          "explanation": {"type": "string"}
+        },
+        "dependentRequired": {"VALUE": ["UNIT"], "ANCHOR": ["RELATION"]}
+      }
+    },
+    "verification": {"type": "array", "items": {"type": "object", "required": ["RULE_ID", "verdict"], "properties": {"verdict": {"enum": ["agree", "disagree", "missing"]}, "note": {"type": "string"}}}}
+  }
+}

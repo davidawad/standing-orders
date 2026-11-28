@@ -1,10 +1,56 @@
 # Agent operating protocol
 
-Read PLAN.md first. Phases 0-1 (scaffold, roster) are done; wave 1 (one unit per court in `data/worklist.json`) is next.
+You are one of many agents working this repo at once. Read
+docs/SYSTEM.md (the design, 5 minutes) before anything else. Formats are
+in docs/SCHEMA.md; a finished order is in docs/examples/order.org.
 
-- Generated files: `data/courts.json` (vendored from formbook), `data/roster-sources.json`, `data/roster.json`, `data/worklist.json`, and the `roster` key of every `judge.json` plus the court metadata keys of every `court.json`. Do not hand-edit them; rerun `just roster`. Every other key in those files is a hand field and survives regeneration.
-- Never delete a judge folder. A judge who left gets `"status": "left"` with the page that shows it in `notes`.
-- Sources: public court websites and free dockets only. No PACER fee documents. Check robots.txt and honor any crawl-delay.
+## If you are using the data (answering a question about a judge)
+
+```sh
+so where "<court, judge name, CourtListener id, or case number>"
+so profile <court> <judge> --doctype <id> --case-type civil   # local, no network
+so check <judge>                                              # re-fetch that judge's sources; exit 10 = changed
+```
+
+Quote the rule text and give the source URL. If `so check` exits 10, answer
+from the live document, say the stored copy is stale, and if you can, do the
+refresh (below) and open a PR.
+
+## If you are doing a unit of work
+
+```sh
+so worklist --ready          # or: just contribute pick
+so claim <unit>              # atomic: creates branch unit/<unit>; non-zero = taken, pick another
+so context <unit>            # your whole task: state, write-set, recipe, quirks, vocabulary, example, size, verify command
+# ... do the work, inside the write-set only ...
+so verify <unit>             # must exit 0; errors are SO-E<nnn> file:line: what -- fix: how
+just contribute submit <unit>
+```
+
+Unit kinds (docs/SYSTEM.md, "Units"): `survey:<court>`, `extract:<order>`,
+`verify:<order>`, `refresh:<court>`. `so context` is the brief; do what it says.
+
+## Rules
+
+- Write only inside your unit's write-set. `so verify` rejects anything else,
+  and generated files (`judge.org`, `data/index.json`, `data/status.json`,
+  `data/worklist.json`, `STATUS.md`, `text.txt`) are never hand-edited.
+- Every rule needs a verbatim quote from `text.txt`. Paraphrase in the
+  explanation, never in the quote. If a passage says two things, write two rules.
+- Use the vocabulary. No topic fits: `TOPIC: other` plus `PROPOSED_TOPIC`.
+  Don't invent ids.
+- `EFFECTIVE` only as the document states it. Never from PDF metadata or guesswork.
+- A verify unit must be a different model family from the order's `EXTRACTED_BY`.
+  Read the original, not just the extract. Mark every rule agree, disagree or
+  missing.
+- Sources: public court websites and free dockets only. No PACER fee
+  documents. Follow `sources.json` robots and crawl delay; one court host per unit.
+- Never delete a judge or order. A departed judge gets `status: left` with
+  evidence; a replaced order gets `STATUS: superseded`, and the new one
+  `SUPERSEDES` it.
+- Leave the next agent better off: put site quirks in `sources.json`
+  `quirks`, and make the recipe mechanical (`read.kind: links`) when the
+  site allows it.
 - No new Python. Shell, or Rust in `tools/so`.
-- One court per unit: do not edit another court's folder or shared files unless the work is about them.
-- If a decision is only David's, stop and end with `BLOCKED: <question>`.
+- Never set `REVIEWED_BY`. Only a human attorney does that.
+- Blocked on a decision only a human can make: stop, and end with `BLOCKED: <question>`.

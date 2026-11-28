@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "so.sources/1",
+  "title": "courts/<path>/sources.json: the fetch recipe for one court",
+  "type": "object",
+  "required": ["schema", "court_id", "robots", "pages", "needs_browser"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "so.sources/1"},
+    "court_id": {"type": "string"},
+    "robots": {
+      "type": "object",
+      "required": ["url", "checked", "allows"],
+      "properties": {"url": {"type": "string"}, "checked": {"type": "string"}, "allows": {"type": "boolean"}, "crawl_delay_s": {"type": "number"}}
+    },
+    "pages": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["role", "url", "read"],
+        "additionalProperties": false,
+        "properties": {
+          "role": {"enum": ["judges", "orders-index", "court-orders-index", "judge-page"]},
+          "judge": {"type": "string", "description": "judge id, for role judge-page"},
+          "url": {"type": "string", "format": "uri"},
+          "read": {
+            "type": "object",
+            "required": ["kind"],
+            "properties": {
+              "kind": {"enum": ["links", "manual"]},
+              "match": {"type": "string", "description": "regex over href values"},
+              "issuer": {"type": "object", "description": "how a matched link maps to a judge: from path-segment|link-text|section-heading, with index and map (chambers-slug)"},
+              "urls": {"type": "array", "items": {"type": "string", "format": "uri"}}
+            }
+          }
+        }
+      }
+    },
+    "chambers_slugs": {"type": "object", "additionalProperties": {"type": "string"}, "description": "site's per-judge slug -> judge id"},
+    "ignored": {"type": "array", "items": {"type": "object", "required": ["url", "reason"]}},
+    "needs_browser": {"type": "boolean"},
+    "quirks": {"type": "string"}
+  }
+}

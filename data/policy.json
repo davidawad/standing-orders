@@ -1,0 +1,26 @@
+{
+  "_comment": "Policy knobs read by so. Change by PR.",
+  "schema": "so.policy/1",
+  "stale_after_days": 30,
+  "crawl": {
+    "default_delay_s": 2,
+    "user_agent": "standing-orders (+https://gitlab.com/davidawad/standing-orders)",
+    "respect_robots": true
+  },
+  "text_extract": {
+    "pdf": "pdftotext -layout -enc UTF-8",
+    "html": "pandoc -f html -t plain --wrap=none"
+  },
+  "model_tiers": {
+    "survey": "standard",
+    "extract": "strong",
+    "verify": "standard-other-family",
+    "refresh": "standard"
+  },
+  "quote_normalization": [
+    "collapse-whitespace",
+    "join-eol-hyphenation",
+    "fold-quotes-and-dashes",
+    "drop-page-number-lines"
+  ]
+}
