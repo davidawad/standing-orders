@@ -17,13 +17,249 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order establishes civil case management and trial procedures, including discovery, dispositive motion practice, settlement, pretrial submissions, witness disclosure, and courtroom conduct.
 
 * Rules
+** Joint discovery plan filed after discovery conference
+:PROPERTIES:
+:RULE_ID: joint-discovery-plan
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: A.2, p. 1
+:END:
+#+begin_quote
+Following the discovery conference, the parties shall file the discovery plan required by Fed. R. Civ. P. 26(f).
+#+end_quote
+File the required joint discovery plan after the discovery conference.
+** Initial disclosures due fourteen days after conference
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: A.3, p. 2
+:END:
+#+begin_quote
+the parties shall make the disclosures required by Fed. R. Civ. P. 26(a)(1) within fourteen (14) days after the discovery conference.
+#+end_quote
+Make initial disclosures within fourteen days after the conference.
+** Discovery requests timed for responses before cutoff
+:PROPERTIES:
+:RULE_ID: discovery-request
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D, p. 3
+:END:
+#+begin_quote
+Discovery requests must be made at such time that responses thereto are due before the discovery deadline.
+#+end_quote
+Serve requests early enough for responses before the cutoff.
+** Motions decided on papers absent hearing
+:PROPERTIES:
+:RULE_ID: paper-motion-practice
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: E.1, p. 4
+:END:
+#+begin_quote
+all motions shall be submitted without oral argument on the memoranda filed with the Clerk
+#+end_quote
+Motions are decided on the papers absent court order or a granted hearing request.
+** Summary judgment movant attaches facts statement
+:PROPERTIES:
+:RULE_ID: summary-judgment-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: E.3.a, p. 4
+:END:
+#+begin_quote
+Counsel must attach as the first attachment to every opening brief in support of a motion for summary judgment a document entitled AProposed Undisputed Facts,
+#+end_quote
+Attach a separately numbered proposed undisputed facts statement to the opening brief.
+** Summary judgment opposition includes facts response
+:PROPERTIES:
+:RULE_ID: summary-judgment-response
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: E.3.b, p. 4
+:END:
+#+begin_quote
+Counsel must attached to every brief in opposition to a motion for summary judgment a document entitled AResponse to Proposed Undisputed Facts.
+#+end_quote
+Attach a response that admits or denies each proposed fact and lists disputed issues.
+** Briefs limited to twenty pages
+:PROPERTIES:
+:RULE_ID: brief-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: F, p. 5
+:END:
+#+begin_quote
+Briefs and/or memoranda in support of or in opposition to any motion shall not exceed twenty pages unless a party first obtains leave of court.
+#+end_quote
+Obtain leave before filing a brief exceeding twenty pages.
+** Margins and minimum font sizes
+:PROPERTIES:
+:RULE_ID: brief-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: F, p. 5
+:END:
+#+begin_quote
+Main body of text in at least 12-point font and footnotes in at least 10-point font.
+#+end_quote
+Use one-inch margins, 12-point body text, and footnotes at least 10-point.
+** Settlement conference letter due five business days in advance
+:PROPERTIES:
+:RULE_ID: settlement-letter
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: G.2, p. 5
+:END:
+#+begin_quote
+Each counsel must prepare and submit a detailed ex parte letter no longer than five (5) pages to the Court five (5) business days prior to the conference
+#+end_quote
+Submit a confidential ex parte settlement letter of no more than five pages five business days before the conference.
+** Joint final pretrial order emailed five business days before conference
+:PROPERTIES:
+:RULE_ID: pretrial-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: H, p. 5
+:END:
+#+begin_quote
+At least five (5) business days prior to the Final Pretrial Conference, counsel shall submit the jointly prepared Final Pretrial Order by email to bowman_chambers@ohsd.uscourts.gov.
+#+end_quote
+Email the joint final pretrial order at least five business days before the conference.
+** Joint statement of case emailed three business days before trial
+:PROPERTIES:
+:RULE_ID: case-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: H, p. 5
+:END:
+#+begin_quote
+Counsel shall email the statement to Chambers at bowman_chambers@ohsd.uscourts.gov three (3) business days before trial.
+#+end_quote
+Email the joint jury statement three business days before trial.
+** Lay witnesses disclosed thirty days before discovery cutoff
+:PROPERTIES:
+:RULE_ID: lay-witnesses
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: I.1, p. 6
+:END:
+#+begin_quote
+Each party shall disclose to opposing counsel the names of all lay witnesses at least thirty (30) days before the discovery deadline
+#+end_quote
+Disclose lay witness names at least thirty days before discovery closes.
+** Deadlines are firm
+:PROPERTIES:
+:RULE_ID: firm-deadlines
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: J, p. 6
+:END:
+#+begin_quote
+All deadlines set forth in the Calendar Order, the Final Pretrial Order, and any other Order issued by this Court are firm deadlines.
+#+end_quote
+Comply with court-set deadlines absent prior approval for a later filing.
+** Attorney fee application due forty-five days after judgment
+:PROPERTIES:
+:RULE_ID: fee-application
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 45
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: K, p. 6
+:END:
+#+begin_quote
+counsel shall have forty-five (45) days from the date of judgment to submit his/her fee application.
+#+end_quote
+Submit the fee application within 45 days after judgment.
+** No argument between counsel
+:PROPERTIES:
+:RULE_ID: no-colloquy
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II, p. 8
+:END:
+#+begin_quote
+Colloquy or argument between counsel shall not be permitted. All remarks shall be addressed to the Court.
+#+end_quote
+Address remarks to the Court.
+** Counsel may not repeat court voir dire question
+:PROPERTIES:
+:RULE_ID: voir-dire
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: II, p. 9
+:END:
+#+begin_quote
+they may not repeat a question in the same or any other form already put to the panel by the Court. 5
+#+end_quote
+Supplemental voir dire may not repeat the Court’s questions.
 
 * Verification
