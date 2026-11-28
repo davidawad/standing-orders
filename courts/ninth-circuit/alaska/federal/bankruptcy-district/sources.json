@@ -1,0 +1,45 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "akb",
+  "robots": {
+    "url": "https://www.akb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.akb.uscourts.gov/judges-info/judge-example",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8663-gary-a-spraker",
+      "url": "https://www.akb.uscourts.gov/available-hearing-dates-judge-spraker",
+      "read": {
+        "kind": "links",
+        "match": "Notice%20Re%20Calendar%20Request%20Procedure\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.akb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "General%20Order%202024-1\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.akb.uscourts.gov/sites/akb/files/forms/LBF%207%20-%20Calendar%20Request%2007-25.doc",
+      "reason": "Current referenced AK LBF 7 is a form, not a standing order; the legacy .doc format is not supported by standing-orders fetch."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Court contact information identifies Chief Judge Gary Spraker; his judge profile has no stable outbound order links. The available-hearing-dates page links the current calendar procedure notice. The form index links AK LBF 7 as legacy .doc. Case numbers do not append judge initials. General Orders lists older rules-amendment orders and administrative orders; current General Order 2024-1 embeds the complete LBR amendments effective December 1, 2024."
+}
