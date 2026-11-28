@@ -1,0 +1,91 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vtd",
+  "robots": {
+    "url": "https://www.vtd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vtd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtd.uscourts.gov/chief-judge-christina-reiss",
+          "https://www.vtd.uscourts.gov/district-judge-geoffrey-w-crawford",
+          "https://www.vtd.uscourts.gov/district-judge-william-k-sessions-iii",
+          "https://www.vtd.uscourts.gov/magistrate-judge-kevin-j-doyle",
+          "https://www.vtd.uscourts.gov/district-judge-mary-kay-lanthier"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2695-christina-clair-reiss",
+      "url": "https://www.vtd.uscourts.gov/chief-judge-christina-reiss",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "759-geoffrey-william-crawford",
+      "url": "https://www.vtd.uscourts.gov/district-judge-geoffrey-w-crawford",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "2908-william-k-sessions-iii",
+      "url": "https://www.vtd.uscourts.gov/district-judge-william-k-sessions-iii",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "15335-kevin-j-doyle",
+      "url": "https://www.vtd.uscourts.gov/magistrate-judge-kevin-j-doyle",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-kay-lanthier",
+      "url": "https://www.vtd.uscourts.gov/district-judge-mary-kay-lanthier",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtd.uscourts.gov/General-Order",
+      "read": {
+        "kind": "links",
+        "match": "(?:65-OrderofReference\\.USBC|GeneralOrder117\\.CrimPTO|GeneralOrder%23128\\.SealedDocs|GeneralOrder%23131\\.CaseAssignPlan)"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtd.uscourts.gov/trial-preparation-procedures",
+      "read": {
+        "kind": "links",
+        "match": "(?:jury-selection-procedure-(?:civil|criminal)-hon-william-k-sessions-iii|JURY%20SELECTION%20PROCEDURE%20Criminal\\.pdf|Civil%20jury%20selection%20procedure\\.pdf|VoirDireMemo\\.pdf)"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtd.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vtd.uscourts.gov/change-plea-procedures",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.vtd.uscourts.gov/district-judge-william-k-sessions-iii", "reason": "Court navigation still lists Judge Sessions, but this judge profile currently returns HTTP 404; shared jury-selection procedures were checked separately."},
+    {"url": "https://www.vtd.uscourts.gov/trial-preparation-procedures", "reason": "Juror forms and general jury administration material were reviewed and skipped; the current Crawford and Sessions jury-selection procedures and the voir-dire memorandum were fetched."},
+    {"url": "https://www.vtd.uscourts.gov/General-Order", "reason": "Archived, superseded, administrative, fee, facilities, bankruptcy-designation, and unrelated orders were reviewed and skipped; current practice orders 117, 128, 131 and the amended bankruptcy standing order of reference were fetched."},
+    {"url": "https://www.vtd.uscourts.gov/court-info/local-rules-and-orders", "reason": "Local rules are the base rules rather than judge-specific or standing orders; current practice revisions and referenced standing orders are separately indexed."},
+    {"url": "https://www.vtd.uscourts.gov/change-plea-procedures", "reason": "The page contains general attorney guidance without a separate order document."}
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges navigation lists five sitting judges. The Sessions profile link returns HTTP 404 despite remaining in navigation; his civil and criminal jury-selection procedures are instead linked from Trial Preparation Procedures. Crawford's two jury-selection procedures and the Sessions procedures are plain links. General Order #131 is the latest case-assignment plan listed on the General Orders page (2026-11-23). General Order #128 and #131 PDFs are image-only to the pinned pdftotext extractor; their served originals are preserved. Court pages state no courtroom, case initials or service details beyond judge titles; leave these fields empty unless a later court document states them."
+}
