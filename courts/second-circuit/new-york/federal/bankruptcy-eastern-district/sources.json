@@ -1,0 +1,238 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nyeb",
+  "robots": {
+    "url": "https://www.nyeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nyeb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-jil-mazer-marino|judge-(elizabeth-s-stong|louis-scarcella|sheryl-p-giugliano|james-t-bentley|alice-j-byowitz))$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nyeb.uscourts.gov/rules-and-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nyeb.uscourts.gov/judges-procedures",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_684.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_676.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_645_0.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_558.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_557.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_565.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_538.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_559.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_686.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_679.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_613.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_533.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_733.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_541.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Chpt_11_Individual_Checklist.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Chapter%2011%20Checklist%20(Non-Individual)%20rev%2012.1.20.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Chapter_11_case_management_order.pdf",
+          "https://www.nyeb.uscourts.gov/content/chief-judge-jil-mazer-marino",
+          "https://www.nyeb.uscourts.gov/content/judge-louis-scarcella",
+          "https://www.nyeb.uscourts.gov/content/judge-elizabeth-s-stong",
+          "https://www.nyeb.uscourts.gov/content/judge-sheryl-p-giugliano",
+          "https://www.nyeb.uscourts.gov/content/judge-james-t-bentley",
+          "https://www.nyeb.uscourts.gov/content/judge-alice-j-byowitz",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Relief-From-Stay-Order.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Conditional-Relief-From-Stay-Order.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Relief-From-Stay-In-Rem-Relief-Order.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Final-Compensation-Order.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Order-Scheduling-Confirm-Hearing-Sub-V-Plan.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Form-Order-2004-JB.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/JMM-Request-Adjournment.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Notice_of_Hearing_JMM.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Notice_of_Hearing_Chpt13_Conf_Cal_JMM.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Certificate_of_No_Objection_LAS.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Bankruptcy_Rule_2004_Examination_LAS.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Order_Awarding_Interim-Final_Compensation_Reimbursement_Expenses_Capter_11_Case-SPG.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Order_Granting_Conditional_Relief_Automatic_Stay-SPG-3-11-26.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Order_Granting_In_Re_%20Relief_Automatic_Stay-SPG.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Order_Granting_Relief_Automatic_Stay-SPG.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Order_Scheduling_Confirmation_Hearing_Case_Filed_under_Subchapter_V-SPG.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Joint-Pre-Trial-Order-SPG.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Case-Management-Scheduling-Order-SPG.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Certificate-No-Objection-SPG.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nyeb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_684.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_676.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_645_0.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_558.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_557.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_565.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_538.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_559.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_686.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_679.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_613.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_533.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_733.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/ord_541.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Chpt_11_Individual_Checklist.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Chapter%2011%20Checklist%20(Non-Individual)%20rev%2012.1.20.pdf",
+          "https://www.nyeb.uscourts.gov/sites/nyeb/files/Chapter_11_case_management_order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14446-jil-mazer-marino",
+      "url": "https://www.nyeb.uscourts.gov/content/chief-judge-jil-mazer-marino",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/nyeb/files/(JMM-.*|Notice_.*_JMM\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8896-louis-a-scarcella",
+      "url": "https://www.nyeb.uscourts.gov/content/judge-louis-scarcella",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/nyeb/files/(Certificate_of_No_Objection_LAS|Bankruptcy_Rule_2004_Examination_LAS)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8897-elizabeth-snow-stong",
+      "url": "https://www.nyeb.uscourts.gov/content/judge-elizabeth-s-stong",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nyeb.uscourts.gov/content/judge-elizabeth-s-stong"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sheryl-p-giugliano",
+      "url": "https://www.nyeb.uscourts.gov/content/judge-sheryl-p-giugliano",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/nyeb/files/.*-SPG\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-james-t-bentley",
+      "url": "https://www.nyeb.uscourts.gov/content/judge-james-t-bentley",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nyeb.uscourts.gov/content/judge-james-t-bentley"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alice-j-byowitz",
+      "url": "https://www.nyeb.uscourts.gov/content/judge-alice-j-byowitz",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nyeb.uscourts.gov/content/judge-alice-j-byowitz"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "jil-mazer-marino": "14446-jil-mazer-marino",
+    "elizabeth-s-stong": "8897-elizabeth-snow-stong",
+    "louis-scarcella": "8896-louis-a-scarcella",
+    "sheryl-p-giugliano": "new-sheryl-p-giugliano",
+    "james-t-bentley": "new-james-t-bentley",
+    "alice-j-byowitz": "new-alice-j-byowitz"
+  },
+  "ignored": [
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_691.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Coronavirus/Covid-19 Pandemic, Temporary Suspension of “Wet” Signature Requirement for Pro Se Parties."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_690.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Coronavirus/Covid-19 Pandemic, Supplemental Restrictions on Visitors to United States Courthouses in the Eastern District of New York."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_689.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Restrictions on Visitors to Courthouses."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_687_0.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Appointment of Alan S. Trust as Chief United States Bankruptcy Judge."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_685.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Amendments to Local Bankruptcy Rules."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_682.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Adoption of Amended Chapter 13 Plan."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_672_0.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_671_0.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_670.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_669.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_668.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_667.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_666.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Term Extension of Carla E. Craig as Chief United States Bankruptcy Judge."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_665_0.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Abrogating Administrative Order #480."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/general-ordes/ord_663_0.pdf",
+      "reason": "Administrative or superseding appointment/notice order; skipped for standing practice. Listed as Order Directing Notice to Clients."
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/b_425a_0.pdf",
+      "reason": "Official national bankruptcy form linked as a reference; not a judge-issued standing order."
+    },
+    {
+      "url": "https://www.nyeb.uscourts.gov/sites/nyeb/files/Judges_Uniform_Procedures.pdf",
+      "reason": "Printable PDF duplicate of the HTML Judges’ Procedures page, which is stored as the court-level practice standard."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. Judges-information is the current roster (six judges); older Judges’ Procedures content still names former Chief Judge Trust and Judge Lord. Judge pages are stable HTML with practice text and direct PDF template links. ECF preset links on the court’s pages expose the case initials. Courtroom numbers are listed on /chambers-directory. robots.txt specifies a 10-second crawl delay; set FETCH_DELAY=10. General Orders index mixes administrative appointments/notices and practice materials; the listed ignored links were checked and excluded."
+}
