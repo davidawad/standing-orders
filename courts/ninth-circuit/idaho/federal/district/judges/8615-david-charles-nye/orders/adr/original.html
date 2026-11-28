@@ -1,0 +1,1566 @@
+
+
+<!doctype html>
+<html lang="en" class="dark-mode">
+<head>
+		<title>U.S. Courts, District of Idaho</title>
+	
+	
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <meta name="generator" content="">	
+
+	<meta name="google" value="notranslate">
+	<meta http-equiv="Content-Language" content="en" />	
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>	
+	<meta http-equiv="Expires" content="Mon, 06 Jan 1990 00:00:01 GMT" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="cache-control" value="no-cache, no-store, must-revalidate" />
+	<meta http-equiv="Content-Style-Type" content="text/css" />
+	<meta http-equiv="Content-Script-Type" content="text/javascript" />
+	<meta name="keywords" content="" />
+	<meta name="description" content="" />	
+	
+	<link runat="server" rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+    <link runat="server" rel="icon" href="/favicon.ico" type="image/ico" />
+
+
+    <!-- manifest meta -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" href="/shared/img/favicon180.png" sizes="180x180">
+    <link rel="icon" href="/shared/img/favicon32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/shared/img/favicon16.png" sizes="16x16" type="image/png">
+
+    <!-- Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- bootstrap icons -->
+    
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- chosen css -->
+    <link rel="stylesheet" href="/shared/plugins/chosen_v1.8.7/chosen.min.css">
+
+    <!-- date range picker -->
+    <link rel="stylesheet" href="/shared/plugins/daterangepicker/daterangepicker.css">
+
+    <!-- swiper carousel css -->
+    <link rel="stylesheet" href="/shared/plugins/swiper-7.3.1/swiper-bundle.min.css">
+
+    <!-- simple lightbox css -->
+    <link rel="stylesheet" href="/shared/plugins/simplelightbox/simple-lightbox.min.css">
+
+    <!-- app tour css -->
+    <link rel="stylesheet" href="/shared/plugins/Product-Tour-Plugin-jQuery/lib.css">
+
+    <!-- style css for this template -->
+    <link href="/shared/scss/style.css" rel="stylesheet">
+    <link href="/shared/css/court_style.css" rel="stylesheet">
+	
+	<script src="/shared/plugins/jquery/jquery-3.6.1.min.js"></script>
+	
+
+	
+	
+
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-61183216-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+	
+		gtag('config', 'UA-61183216-1');
+	</script>		
+	
+	
+	
+	<script type="text/javascript">
+		$(document).ready(function() {
+		
+			/*
+			Toast Messages
+			
+			*/
+			
+			/*
+			$("a.launcher").hover(function() {
+				console.log("a hover");
+			});
+			
+			$(".launcher").click(function() {
+				console.log("launcher click");
+			});
+			
+			$(".launcher").on("click", function() {
+		        console.log("A launcher link was clicked!");
+		    });
+			*/
+			
+			$.setMsgSuccess = function(message){
+				$("#msgToast").attr("class", "toast msgSuccess");
+				$("#toast-icon").attr("class", "bi bi-check-circle-fill");
+				$("#toast-header-text").html("Success");
+				$("#toast-header-sub-text").html("");
+				$("#toast-body").html(message);
+			};
+			$.setMsgInfo = function(message){
+				$("#msgToast").attr("class", "toast msgInfo");
+				$("#toast-icon").attr("class", "bi bi-info-circle-fill");
+				$("#toast-header-text").html("Information");
+				$("#toast-header-sub-text").html("");
+				$("#toast-body").html(message);
+			};
+			$.setMsgWarning = function(message){
+				$("#msgToast").attr("class", "toast msgWarning");
+				$("#toast-icon").attr("class", "bi bi-exclamation-triangle-fill");
+				$("#toast-header-text").html("Warning");
+				$("#toast-header-sub-text").html("");
+				$("#toast-body").html(message);
+			};
+			$.setMsgError = function(message){
+				$("#msgToast").attr("class", "toast msgError");
+				$("#toast-icon").attr("class", "bi bi-exclamation-triangle-fill");
+				$("#toast-header-text").html("Error");
+				$("#toast-header-sub-text").html("");
+				$("#toast-body").html(message);
+			};
+			
+			
+			/*
+			Full screen modal windows		
+			
+			*/
+			$.showWarning = function(message){
+				$("#message").html(message);
+				$("#messagePanel .content").css("background-color", "#eee"); //* White */
+				$("#messagePanel .content").css("color", "#222"); //* Off White */
+				$("#messagePanel").fadeIn(500);
+				$("#messagePanel").delay(2500).fadeOut(2000);
+			};
+			$.showInfo = function(message){
+				$("#message").html(message);
+				$("#messagePanel .content").css("background-color", "#5280BF"); //* Blue */
+				$("#messagePanel .content").css("color", "#eee"); //* Off White */
+				$("#messagePanel").fadeIn(500);
+				$("#messagePanel").delay(2500).fadeOut(2000);
+			};
+			$.showError = function(message){
+				$("#message").html(message);
+				$("#messagePanel .content").css("background-color", "#ef4c3c"); //* Red */
+				$("#messagePanel .content").css("color", "#eee"); //* Off White */
+				$("#messagePanel").fadeIn(500);
+				$("#messagePanel").delay(2500).fadeOut(2000);
+			};
+			
+			
+			
+			
+			
+		
+		
+		
+			$('a.slideshow').fancybox({
+				openEffect 		: 'elastic',
+	   			closeEffect 	: 'elastic',
+				prevEffect		: 'fade',
+				nextEffect		: 'fade',
+				autoPlay		: true,
+				playSpeed		: 4000,
+				helpers			: {
+					title		: { type : 'inside' },
+					buttons		: {}
+				}
+			});
+			
+			$('a.solo_picture').fancybox({
+				openEffect		: 'elastic',
+				closeEffect		: 'elastic',
+				helpers			: {
+	   				title 		: { type : 'inside' }
+				}
+			});
+			
+			
+			$('a.launcher').fancybox({
+				maxWidth		: 800,
+				padding			: 4,
+				width			: '100%',
+				height			: 'auto',
+				type			: 'ajax',
+				autoSize		: false,
+				autoScale		: false,
+				openEffect		: 'fade',
+				closeEffect		: 'fade'
+				/*
+				,beforeShow: function() {
+			        console.log('FancyBox is about to open!', this.element);
+			    }
+				*/
+				/* minHeight		: 230 */
+			});
+	
+			
+			$('a.text_launcher').fancybox({
+				helpers			: {
+					title		: { type : 'inside' },
+					buttons		: {}
+				},
+				openEffect		: 'elastic',
+				closeEffect		: 'elastic'
+			});
+					
+			$('a.message').fancybox({
+				maxWidth		: 800,
+				maxHeight		: 520,
+				type			: 'iframe',
+				autoSize		: true,
+				openEffect		: 'fade',
+				closeEffect		: 'fade'
+				/*
+				onComplete		: function () {
+					$.fancybox.update();
+				}
+				*/
+				
+			});	
+			
+			
+			$('a.xmessage').fancybox({
+				width				: 600,
+				height				: 630,
+				type				: 'iframe',
+				fitToView			: false,
+				autoSize			: false,
+				openEffect			: 'elastic',
+				closeEffect			: 'elastic',
+				scrolling			: 'no' // optional to avoid scrollbars inside fancybox
+				
+			});
+	
+						
+			$('a.iframe').fancybox({
+				/* maxWidth		: 650, */
+				type			: 'iframe',
+				autoSize		: true,
+				openEffect		: 'fade',
+				closeEffect		: 'fade',
+				/* minHeight		: 230 */
+	
+				/*
+				maxWidth	: 800,
+				maxHeight	: 600,
+				fitToView	: false,
+				width		: '70%',
+				height		: '70%',
+				autoSize	: false,
+				closeClick	: false,
+				openEffect	: 'none',
+				closeEffect	: 'none'
+				*/
+			});
+	
+		});
+	</script>
+
+	<script type="text/javascript">
+		$(document).ready(function() {
+		
+		    // Add every domain that should NOT trigger the "leaving site" prompt
+		    var localDomains = [
+		        'uscourts.gov',
+		        '10.160.9.15'
+		    ];
+		
+		    function isLocalHost(hostname) {
+		        hostname = hostname.toLowerCase();
+		        return localDomains.some(function(domain) {
+		            // Exact match or any subdomain (www.uscourts.gov, pacer.uscourts.gov, etc.)
+		            return hostname === domain ||
+		                   hostname.slice(-(domain.length + 1)) === '.' + domain;
+		        });
+		    }
+		
+		    $('a[href]').each(function() {
+		        var url = $(this).attr('href');
+		
+		        // Only look at absolute URLs (http://, https://, or //)
+		        if (!/^(https?:)?\/\//i.test(url)) {
+		            return;
+		        }
+		
+		        // this.hostname is parsed by the browser from the href
+		        if (isLocalHost(this.hostname)) {
+		            $(this).addClass('local');
+		        } else {
+		            $(this).addClass('external');
+		        }
+		    });
+		
+		    $('body').on('click', 'a.external', function(e) {
+		        e.preventDefault();
+		        fancyConfirm($(this).attr('href'));
+		    });
+		});
+		
+		
+		function fancyConfirm(DaURL) {
+			jQuery.fancybox({
+				'modal' : true,
+				'padding' : 4,
+				'content' : '<div class="container-fluid"><section id="" class="module" style="max-width:500px;"><div class="row"><div class="col-12 p-0"><div class="card border-0"><div class="card-header blue"><div class="row align-items-center"><div class="col"><h5 title="" class="">You are now leaving our site...</h5></div><div class="col-auto"></div></div></div><div class="card-body"><img src="/shared/img/US_Courts_Idaho_Seal_sm.png" align="absmiddle" style="float:left; padding:0px 20px 20px 0px;">You are about to leave the website of U.S. Courts, District of Idaho and view an external website.  The content of the site you are about to enter does not necessarily reflect the opinions, standards or policy of U.S. Courts. Any questions or comments concerning this external site should be directed to the site owner.<br><br>Click Continue to proceed or Cancel to stay on this site.<br><br><div style="text-align:center;"><img src="/shared/img/btn_cancel.png" id="fancyConfirm_cancel" border="0" align="absmiddle" style="cursor: pointer;">&nbsp;&nbsp;&nbsp;<img src="/shared/img/btn_continue.png" id="fancyConfirm_ok" border="0" align="absmiddle" style="cursor: pointer;"></div></div></div></div></div></section></div>',
+				'beforeShow' : function() {
+					jQuery("#fancyConfirm_cancel").click(function() {
+						$.fancybox.close();
+					});
+					jQuery("#fancyConfirm_ok").click(function() {
+						window.open(DaURL);
+						$.fancybox.close();
+					});
+				}
+			});
+		}
+		
+	</script>
+		
+	
+		
+	
+	
+	
+	
+
+</head>
+
+<body class="d-flex flex-column h-100 sidebar-pushcontent sidebar-filled" data-sidebarstyle="sidebar-pushcontent">
+
+
+
+
+
+
+	
+	
+	<div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3 mb-5" style="z-index:2000;">
+	    <div class="toast" id="msgToast">
+	        <div id="toast-header" class="toast-header">
+	            <strong class="me-auto"><i id="toast-icon" class=""></i> <span id="toast-header-text"></span></strong>
+	            <small id="toast-header-sub-text"></small>
+	            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+	        </div>
+	        <div id="toast-body" class="toast-body"></div>
+	    </div>
+	</div>
+
+	
+	
+	<div id="messagePanel" class="messagePanel" style="z-index:2000;">
+		<div class="col-md-2 col-xs-1"></div>
+		<div class="content col-md-8 col-xs-10">
+			<div class="d-flex justify-content-center align-items-center">
+				<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" class="img-fluid me-2" border="0" style="height:70px;">
+				<div id="message" class="message"></div>
+			</div>
+		</div>
+		<div class="col-md-2 col-xs-1"></div>
+	</div>
+
+
+
+    <!-- page loader -->
+    <div class="container-fluid h-100 position-fixed loader-wrap bg-blur">
+        <div class="row justify-content-center h-100">
+            <div class="col-auto align-self-center text-center px-5 leaf">
+                <h2 class="mb-1">U.S. Courts</h2>
+                <h2 class="mb-1"><b class="fw-bold">District of Idaho</b></h2>
+                
+                <div class="logo-square animated mb-4">
+                    <div class="icon-logo">
+                        <img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+                    </div>
+                </div>
+                
+                
+                <p class="text-secondary small">Preparing Website</p>
+
+                <div class="dotslaoder">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+                <br>
+            </div>
+        </div>
+    </div>
+    <!-- page loader ends -->
+	
+
+	
+	
+
+
+	<!-- Header -->
+	<header class="header">
+	
+	
+		<!-- Fixed navbar -->
+		<nav class="navbar fixed-top" style="background-color:#336699;">
+			
+			
+			<div class="container-fluid">
+				<h5 class="d-sm-none"><a href="https://www.id.uscourts.gov"><img src="/shared/img/US_Courts_Idaho_Seal_Float.png" class="" style="height:40px;"></a> U.S. Courts, District of Idaho</h5>
+				<h4 class="d-none d-sm-block d-md-none"><a href="https://www.id.uscourts.gov"><img src="/shared/img/US_Courts_Idaho_Seal_Float.png" class="" style="height:40px;"></a> U.S. Courts, District of Idaho</h4>
+				<h4 class="d-none d-md-block d-lg-none"><a href="https://www.id.uscourts.gov"><img src="/shared/img/US_Courts_Idaho_Seal_Float.png" class="" style="height:40px;"></a> U.S. District Court, District of Idaho</h4>
+				<h4 class="d-none d-lg-block"><a href="https://www.id.uscourts.gov" title="/district/judges/nye/ADR.cfm"><img src="/shared/img/US_Courts_Idaho_Seal_Float.png" class="" style="height:50px;"></a> United States District Court, District of Idaho</h4>
+				
+				<div class="ms-auto">
+					<div class="row">
+						<div class="col-auto">
+							
+						</div>		
+					</div>		
+				</div>		
+				
+			</div>
+			
+			
+			<div class="container-fluid">
+				
+				
+				<button class="btn btn-link menu-btn me-2" type="button">
+					<i class="bi bi-list fs-4"></i><div class="d-inline d-lg-none hamburger-text">Menu</div>
+				</button>
+				
+				
+				<div class="header-title align-self-center d-none d-md-block">
+					<h5 class="mb-0"><a href="/district/" title="district">District Court</a></h5>
+					
+				</div>
+				
+				
+				<div class="search-header d-none d-xl-block ms-0 ms-xl-3">
+					
+					
+				</div>
+				
+				<div class="ms-auto">
+					<div class="row">
+						<div class="col-auto">
+							
+							
+							
+							 
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+						</div>
+						
+						<div class="col-auto align-self-center">
+						
+							<div class="d-none d-lg-block">
+								
+								
+								<div id="" class="mb-0">
+									<ul class="nav nav-fill">
+											
+										
+										<li class="nav-item">
+											<a class="nav-link" href="https://www.id.uscourts.gov/clerks/" target="" title="Clerks Office">
+												<div class="row gx-1 justify-content-center align-items-center">
+													<div class="col-auto">
+													
+														<figure class="avatar avatar-20 coverimg rounded-circle">
+															<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+														</figure>
+													
+													</div>
+													<div class="col-auto">
+														<div class="col align-self-center">Clerks</div>
+														
+													</div>
+												</div>
+											</a>
+										</li>
+										
+										<li class="nav-item">
+											<a class="nav-link" href="https://www.id.uscourts.gov/bankruptcy/" target="" title="Bankruptcy Court">
+												<div class="row gx-1 justify-content-center align-items-center">
+													<div class="col-auto">
+													
+														<figure class="avatar avatar-20 coverimg rounded-circle">
+															<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+														</figure>
+													
+													</div>
+													<div class="col-auto">
+														<div class="col align-self-center">Bankruptcy</div>
+														
+													</div>
+												</div>
+											</a>
+										</li>
+										
+										<li class="nav-item">
+											<a class="nav-link" href="https://www.id.uscourts.gov/jury/" target="" title="Jury Duty">
+												<div class="row gx-1 justify-content-center align-items-center">
+													<div class="col-auto">
+													
+														<figure class="avatar avatar-20 coverimg rounded-circle">
+															<img src="/shared/img/scales_200.png" alt="" />
+														</figure>
+													
+													</div>
+													<div class="col-auto">
+														<div class="col align-self-center">Jury</div>
+														
+													</div>
+												</div>
+											</a>
+										</li>
+										
+										<li class="nav-item">
+											<a class="nav-link" href="https://www.id.uscourts.gov/probation/" target="" title="US Probation & Pretrial">
+												<div class="row gx-1 justify-content-center align-items-center">
+													<div class="col-auto">
+													
+														<figure class="avatar avatar-20 coverimg rounded-circle">
+															<img src="/shared/img/US_Probation_Idaho_Seal_Float.png" alt="" />
+														</figure>
+													
+													</div>
+													<div class="col-auto">
+														<div class="col align-self-center">Probation & Pretrial</div>
+														
+													</div>
+												</div>
+											</a>
+										</li>
+												
+										
+									</ul>
+								</div>
+								
+							
+							</div>
+						
+						
+						
+							<div class="dropdown d-lg-none">
+								<a class="dd-arrow-none dropdown-toggle" id="userprofiledd" data-bs-toggle="dropdown" aria-expanded="false" role="button">
+									<div class="row">
+										<div class="col-auto align-self-center">
+											<span class="d-lg-none quick-links-text">Quick Links</span>
+											<i class="bi bi-chevron-down small d-lg-none vm"></i>
+											<figure class="avatar avatar-30 rounded-circle d-none d-lg-block coverimg vm">
+												<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" id="userphotoonboarding2" />
+											</figure>
+										</div>
+										<div class="col ps-0 align-self-center d-none d-lg-block">
+											<p class="mb-0">
+												<span class="text-dark username">Quick Links</span><br>
+												
+											</p>
+										</div>
+										<div class="col ps-0 align-self-center d-none d-lg-block">
+											<i class="bi bi-chevron-down small vm"></i>
+										</div>
+									</div>
+								</a>
+							
+								<div class="dropdown-menu dropdown-menu-end w-250" aria-labelledby="userprofiledd">
+							
+						
+								
+								
+								
+									<div>
+										<a class="dropdown-item" href="https://www.id.uscourts.gov/clerks/" target="">
+											<div class="row g-0">
+												
+													<figure class="avatar avatar-30 coverimg rounded-circle me-2">
+														<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+													</figure>
+												
+												<div class="col align-self-center">Clerks</div>
+											</div>
+										</a>
+									</div>
+									
+									<div>
+										<a class="dropdown-item" href="https://www.id.uscourts.gov/bankruptcy/" target="">
+											<div class="row g-0">
+												
+													<figure class="avatar avatar-30 coverimg rounded-circle me-2">
+														<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+													</figure>
+												
+												<div class="col align-self-center">Bankruptcy</div>
+											</div>
+										</a>
+									</div>
+									
+									<div>
+										<a class="dropdown-item" href="https://www.id.uscourts.gov/jury/" target="">
+											<div class="row g-0">
+												
+													<figure class="avatar avatar-30 coverimg rounded-circle me-2">
+														<img src="/shared/img/scales_200.png" alt="" />
+													</figure>
+												
+												<div class="col align-self-center">Jury</div>
+											</div>
+										</a>
+									</div>
+									
+									<div>
+										<a class="dropdown-item" href="https://www.id.uscourts.gov/probation/" target="">
+											<div class="row g-0">
+												
+													<figure class="avatar avatar-30 coverimg rounded-circle me-2">
+														<img src="/shared/img/US_Probation_Idaho_Seal_Float.png" alt="" />
+													</figure>
+												
+												<div class="col align-self-center">Probation & Pretrial</div>
+											</div>
+										</a>
+									</div>
+									
+								
+								
+							</div>
+							
+							
+						
+							
+							
+							
+							
+							
+							
+							
+						</div>
+					</div>	
+				</div>			
+			</div>				
+		</nav>
+		
+		
+		
+		
+	</header>
+	<!-- Header ends -->
+					
+							
+
+ 
+ <!-- Sidebar -->
+ 	<div id="curLinkID" value="260" class="d-none"></div>
+    <div class="sidebar-wrap">
+        <div class="sidebar">
+            <div class="container">
+               
+				
+				 <!-- user menu navigation -->
+                <div class="row mb-4">
+                    <div class="col-12 px-0">
+                        <ul class="nav nav-pills">
+						
+							
+						
+						
+						
+								
+
+							<li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" data-bs-display="static" href="#" id="243" role="button" aria-expanded="false" title="Chief District Judge Amanda K. Brailsford 243~0">
+                                    <div class="avatar avatar-30 icon"><i class="bi bi-bank"></i></div>
+                                    <div class="col">Chief Judge Brailsford</div>
+                                    <div class="arrow"><i class="bi bi-chevron-down plus"></i> <i class="bi bi-chevron-up minus"></i></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/General_Information.cfm?lni=244" id="244" title="General Information 244~1048" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">General Information</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="https://ecf.idd.uscourts.gov/cgi-bin/PublicCalendar.pl?lni=245" id="245" title="District Court Calendar 245~1049" target="_blank">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">District Court Calendar</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Case_Assignment.cfm?lni=246" id="246" title="Case Assignment 246~1050" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Case Assignment</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Scheduling_Conferences.cfm?lni=247" id="247" title="Scheduling Conferences 247~1051" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Scheduling Conferences</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Discovery_Disputes.cfm?lni=248" id="248" title="Discovery Disputes 248~1052" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Discovery Disputes</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/ADR.cfm?lni=249" id="249" title="ADR 249~1053" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">ADR</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Motion_Practice.cfm?lni=250" id="250" title="Motion Practice 250~1054" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Motion Practice</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Trial_Procedures.cfm?lni=251" id="251" title="Trial Procedures 251~1055" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Trial Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Criminal_Procedures.cfm?lni=252" id="252" title="Criminal Procedures 252~1056" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Criminal Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/brailsford/Contact_Chambers.cfm?lni=253" id="253" title="Contact Chambers 253~1057" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Contact Chambers</div>
+                                        </a>
+                                    </li>
+									
+									
+								</ul>
+                            </li>	
+						
+							
+								
+
+							<li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" data-bs-display="static" href="#" id="254" role="button" aria-expanded="false" title="Chief District Judge David C. Nye 254~0">
+                                    <div class="avatar avatar-30 icon"><i class="bi bi-bank"></i></div>
+                                    <div class="col">Judge Nye</div>
+                                    <div class="arrow"><i class="bi bi-chevron-down plus"></i> <i class="bi bi-chevron-up minus"></i></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/General_Information.cfm?lni=255" id="255" title="General Information 255~843" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">General Information</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="https://ecf.idd.uscourts.gov/cgi-bin/PublicCalendar.pl?lni=256" id="256" title="District Court Calendar 256~849" target="_blank">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">District Court Calendar</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Case_Assignment.cfm?lni=257" id="257" title="Case Assignment 257~851" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Case Assignment</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Scheduling_Conferences.cfm?lni=258" id="258" title="Scheduling Conferences 258~852" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Scheduling Conferences</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Discovery_Disputes.cfm?lni=259" id="259" title="Discovery Disputes 259~853" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Discovery Disputes</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/ADR.cfm?lni=260" id="260" title="ADR 260~854" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">ADR</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Trial_Procedures.cfm?lni=261" id="261" title="Trial Procedures 261~856" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Trial Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Motion_Practice.cfm?lni=262" id="262" title="Motion Practice 262~855" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Motion Practice</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Criminal_Procedures.cfm?lni=263" id="263" title="Criminal Procedures 263~857" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Criminal Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/nye/Contact_Chambers.cfm?lni=264" id="264" title="Contact Chambers 264~850" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Contact Chambers</div>
+                                        </a>
+                                    </li>
+									
+									
+								</ul>
+                            </li>	
+						
+							
+								
+
+							<li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" data-bs-display="static" href="#" id="265" role="button" aria-expanded="false" title="Judge B. Lynn Winmill 265~0">
+                                    <div class="avatar avatar-30 icon"><i class="bi bi-bank"></i></div>
+                                    <div class="col">Judge Winmill</div>
+                                    <div class="arrow"><i class="bi bi-chevron-down plus"></i> <i class="bi bi-chevron-up minus"></i></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/General_Information.cfm?lni=266" id="266" title="General Information 266~459" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">General Information</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="https://ecf.idd.uscourts.gov/cgi-bin/PublicCalendar.pl?lni=267" id="267" title="District Court Calendar 267~689" target="_blank">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">District Court Calendar</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Case_Assignment.cfm?lni=268" id="268" title="Case Assignment 268~647" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Case Assignment</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Scheduling_Conferences.cfm?lni=269" id="269" title="Scheduling Conferences 269~648" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Scheduling Conferences</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Discovery_Disputes.cfm?lni=270" id="270" title="Discovery Disputes 270~649" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Discovery Disputes</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/ADR.cfm?lni=271" id="271" title="ADR 271~650" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">ADR</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Motion_Practice.cfm?lni=272" id="272" title="Motion Practice 272~651" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Motion Practice</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Trial_Procedures.cfm?lni=273" id="273" title="Trial Procedures 273~652" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Trial Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Criminal_Procedures.cfm?lni=274" id="274" title="Criminal Procedures 274~653" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Criminal Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/winmill/Contact_Chambers.cfm?lni=275" id="275" title="Contact Chambers 275~471" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Contact Chambers</div>
+                                        </a>
+                                    </li>
+									
+									
+								</ul>
+                            </li>	
+						
+							
+								
+
+							<li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" data-bs-display="static" href="#" id="276" role="button" aria-expanded="false" title="Judge Raymond E. Patricco 276~0">
+                                    <div class="avatar avatar-30 icon"><i class="bi bi-bank"></i></div>
+                                    <div class="col">Chief Judge Patricco</div>
+                                    <div class="arrow"><i class="bi bi-chevron-down plus"></i> <i class="bi bi-chevron-up minus"></i></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/General_Information.cfm?lni=277" id="277" title="General Information 277~998" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">General Information</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Case_Assignment.cfm?lni=278" id="278" title="Case Assignment 278~999" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Case Assignment</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Scheduling_Conferences.cfm?lni=279" id="279" title="Scheduling Conferences 279~1000" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Scheduling Conferences</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Discovery_Disputes.cfm?lni=280" id="280" title="Discovery Disputes 280~1001" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Discovery Disputes</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/ADR.cfm?lni=281" id="281" title="ADR 281~1002" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">ADR</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Motion_Practice.cfm?lni=282" id="282" title="Motion Practice 282~1003" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Motion Practice</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Trial_Procedures.cfm?lni=283" id="283" title="Trial Procedures 283~1004" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Trial Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Criminal_Procedures.cfm?lni=284" id="284" title="Criminal Procedures 284~1005" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Criminal Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/patricco/Contact_Chambers.cfm?lni=285" id="285" title="Contact Chambers 285~1006" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Contact Chambers</div>
+                                        </a>
+                                    </li>
+									
+									
+								</ul>
+                            </li>	
+						
+							
+								
+
+							<li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" data-bs-display="static" href="#" id="286" role="button" aria-expanded="false" title="Judge Debora K. Grasham 286~0">
+                                    <div class="avatar avatar-30 icon"><i class="bi bi-bank"></i></div>
+                                    <div class="col">Judge Grasham</div>
+                                    <div class="arrow"><i class="bi bi-chevron-down plus"></i> <i class="bi bi-chevron-up minus"></i></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/General_Information.cfm?lni=287" id="287" title="General Information 287~1020" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">General Information</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Case_Assignment.cfm?lni=288" id="288" title="Case Assignment 288~1021" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Case Assignment</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Scheduling_Conferences.cfm?lni=289" id="289" title="Scheduling Conferences 289~1022" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Scheduling Conferences</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Discovery_Disputes.cfm?lni=290" id="290" title="Discovery Disputes 290~1023" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Discovery Disputes</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/ADR.cfm?lni=291" id="291" title="ADR 291~1024" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">ADR</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Motion_Practices.cfm?lni=292" id="292" title="Motion Practices 292~1025" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Motion Practices</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Trial_Procedures.cfm?lni=293" id="293" title="Trial Procedures 293~1026" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Trial Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Criminal_Procedures.cfm?lni=294" id="294" title="Criminal Procedures 294~1027" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Criminal Procedures</div>
+                                        </a>
+                                    </li>
+									
+									<li>
+                                        <a class="dropdown-item nav-link" href="/district/judges/grasham/Contact_Chambers.cfm?lni=295" id="295" title="Contact Chambers 295~1028" target="">
+											<div class="avatar avatar-30 icon"><i class="bi bi-bank"></i>
+                                            </div>
+                                            <div class="col align-self-center">Contact Chambers</div>
+                                        </a>
+                                    </li>
+									
+									
+								</ul>
+                            </li>	
+						
+							
+								<li class="nav-item">
+									<a class="nav-link" aria-current="page" href="/district/?lni=340" id="340" title="Back to District Court Pages 340~0">
+										<div class="avatar avatar-30 icon"><i class="bi bi-backspace"></i></div>
+										<div class="col">Back to District Court</div>
+										
+									</a>
+								</li>
+								
+						
+	
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Sidebar ends -->
+
+
+
+
+	<!-- Begin page content -->
+	<main class="main mainheight">
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+		
+		
+		
+
+		
+		<div class="container-fluid">
+		
+		
+			
+			
+
+			
+			
+			<section id="" class="module w-100">
+				<div class="row mt-4">
+					<div class="col-12">
+						<div class="card border-0">
+							
+							
+							<div class="card-header ">
+								<div class="row">
+									<div class="col">
+										
+										<h5 title="1121"><i class=""></i> General ADR Practices</h5>
+										
+										
+									</div>
+									<div class="col-auto">
+										
+									</div>
+								</div>
+							</div>
+							<div class="card-body">
+			
+			
+
+			<div class="DIV_Content_Picture_Frame float-start pe-3"><a href="/content/pictures/2808_large.jpg?{ts '2026-11-28 01:04:07'}" class="solo_picture" title=""><img src="/content/pictures/2808_Medium.jpg?{ts '2026-11-28 01:04:07'}" border="0" align="absmiddle"></a></div>									
+										
+										<a name="General ADR Practices"></a>
+										<p>The Court encourages the use of all ADR options available and recommends the use of the Court&rsquo;s mediation program. Counsel will be expected to have discussed ADR with their client(s) prior to the Rule 16 scheduling conference and to report at that conference on their client&rsquo;s willingness to participate in ADR, as well as which form is preferable.</p>
+
+<p>The Court will discuss ADR options during the scheduling conference, and order ADR if agreed to by all parties.</p>
+
+<p><strong>ADR Options: </strong></p>
+
+<ul>
+	<li>
+		Mediation
+	</li>
+	<li>
+		Judicially assisted settlement conference
+	</li>
+	<li>
+		Arbitration&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	</li>
+</ul>
+
+<p><strong>ADR Plan:</strong>&nbsp; If the parties are asked to submit an ADR Plan, the plan shall include the specific ADR option selected, the name of the ADR provider and the date by which the ADR option will be completed. The ADR plan is electronically filed.</p>
+
+<p style="text-align:justify"><strong>Settlement Conference:</strong> The parties may request a settlement conference supervised by a magistrate judge at any time, so long as there is sufficient time prior to the trial date. When all parties agree to a judicially supervised settlement conference, it will be set on a mutually agreeable date, and a settlement conference order will issue. A confidential settlement brochure is due in chambers one week before the conference and it should address the points set forth in the Court&rsquo;s settlement conference order. Settlement brochures are destroyed by the Court at the end of the settlement conference to maintain confidentiality and to ensure that they are not placed in the Court file.</p>
+
+<p style="text-align:justify"><strong>Mediation:</strong> If the parties&nbsp;choose to engage in mediation, the parties should select a mediator through mutual agreement. A Mediation Status Report is due within ten (10) days of the conclusion of the ADR process, and should be submitted by the Mediator to the Court&rsquo;s ADR Coordinator. &nbsp;</p>
+
+<p style="text-align:justify"><strong>Arbitration:</strong> The Court will only refer a case to arbitration if the parties stipulate to the referral.</p>
+
+
+							</div>	
+						
+						</div>
+					</div>
+				</div>
+			</section><!-- End Module -->
+		
+			
+			
+
+			
+			
+			<section id="" class="module w-100">
+				<div class="row mt-4">
+					<div class="col-12">
+						<div class="card border-0">
+							
+							
+							<div class="card-header ">
+								<div class="row">
+									<div class="col">
+										
+										<h5 title="1122"><i class=""></i> ADR Coordinator</h5>
+										
+										
+									</div>
+									<div class="col-auto">
+										
+									</div>
+								</div>
+							</div>
+							<div class="card-body">
+			
+			
+
+			
+								
+									<div style="border:0px solid blue; padding: 5px 0px 5px 0px;">
+									
+									
+									
+										
+										<a href="mailto:adr@id.uscourts.gov" target="_blank"><img src="/shared/img/icons/icon_email_24.png" alt="" border="0" align="absmiddle"></a>
+										
+										
+										<a href="mailto:adr@id.uscourts.gov" target="_blank">Email ADR Coordinator</a>
+										
+									
+									
+									
+										
+									</div>
+								
+							</div>	
+						
+						</div>
+					</div>
+				</div>
+			</section><!-- End Module -->
+		
+			
+			
+
+			
+			
+			<section id="" class="module w-100">
+				<div class="row mt-4">
+					<div class="col-12">
+						<div class="card border-0">
+							
+							
+							<div class="card-header ">
+								<div class="row">
+									<div class="col">
+										
+										<h5 title="1124"><i class=""></i> Applicable Rules - ADR</h5>
+										
+										
+									</div>
+									<div class="col-auto">
+										
+									</div>
+								</div>
+							</div>
+							<div class="card-body">
+			
+			
+
+												
+										
+										<a name="Applicable Rules - ADR"></a>
+										<p>Alternative Dispute Resolution:&nbsp; <a class="launcher" href="https://www.id.uscourts.gov/Content_Fetcher/index.cfml/District_Local_Rule_Civ_16.4_4279.htm?Content_ID=4279" target="_blank" title="District Local Rule 16.4">Dist. Idaho L. Rule 16.4</a></p>
+
+<p>&nbsp;</p>
+
+
+							</div>	
+						
+						</div>
+					</div>
+				</div>
+			</section><!-- End Module -->
+		
+		</div>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+
+
+	
+
+
+
+	</main>
+
+	
+
+   <!-- footer -->
+    <footer class="footer">
+ 
+	    <div class="footer-faq container-fluid p-4 text-center" data-aos="">
+			<h2>Questions?</h2>
+			<p>View our list of frequently asked questions for Attorneys, Jurors, Clerk's Office, CVB Citations and more...</p>
+			
+			<a class="btn-link" href="/jury/jury_faqs.cfm"><div class="btn btn-primary" title="FAQ for Jurors"><i class="bi bi-question-circle"></i> Juror FAQ</div></a>
+			
+			<a class="btn-link" href="/bankruptcy/FAQs.cfm"><div class="btn btn-primary" title="FAQ for Bankruptcy Court"><i class="bi bi-question-circle"></i> Bankruptcy FAQ</div></a>
+			<a class="btn-link" href="/district/FAQs.cfm"><div class="btn btn-primary" title="FAQ for District Court"><i class="bi bi-question-circle"></i> District FAQ</div></a>
+			<a class="btn-link" href="/probation/Facts_And_FAQs.cfm"><div class="btn btn-primary" title="FAQ for Probation & Pretrial"><i class="bi bi-question-circle"></i> Probation FAQ</div></a>
+		</div>
+ 
+			
+			
+			
+			
+			
+		</div>
+
+		
+	    <div class="container-fluid text-center p-4">
+           
+            <ul class="nav justify-content-center small">
+                <li class="nav-item"><a class="nav-link" href="/clerks/contact/">Contact us</a></li>
+                <li class="nav-item"><span title="49.12.234.90">|</span></li>
+                <li class="nav-item"><a class="nav-link" target="_blank" href="https://www.uscourts.gov/glossary">Glossary of Legal Terms</a></li>
+                <li class="nav-item">|</li>
+                <li class="nav-item"><a class="nav-link launcher" href="/content_fetcher/?content_id=2100">Privacy Policy</a></li>
+            </ul>
+        </div>
+		
+    </footer>
+    <!-- footer ends -->
+
+	
+	
+	<!-- footer -->
+	<div class="footer2" style="height:80px; z-index:1; flex-shrink: 0;"></div>
+	<!-- footer ends --> 
+	<!-- footer sticky bottom -->
+	<footer class="footer-sticky">
+		<div class="container">
+			<ul class="nav nav-pills nav-justified">
+
+				
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/clerks">
+						<span>
+							<figure class="avatar avatar-30 coverimg rounded-circle vm">
+								<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+							</figure>
+							<div class="nav-text">Clerks</div>
+						</span>
+					</a>
+				</li>
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/bankruptcy">
+						<span>
+							<figure class="avatar avatar-30 coverimg rounded-circle vm">
+								<img src="/shared/img/US_Courts_Idaho_Seal_Float.png" alt="" />
+							</figure>
+							<div class="nav-text">Bankruptcy</div>
+						</span>
+					</a>
+				</li>
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/jury">
+                       
+						<span>
+							<figure class="avatar avatar-30 coverimg rounded-circle vm">
+								<img src="/shared/img/scales_200.png" alt="" />
+							</figure>
+							<div class="nav-text">Jury</div>
+						</span>
+                    </a>
+				</li>
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/probation">
+						<span>
+							<figure class="avatar avatar-30 coverimg rounded-circle vm">
+								<img src="/shared/img/US_Probation_Idaho_Seal_Float.png" alt="" />
+							</figure>
+							<div class="nav-text">Probation</div>
+						</span>
+					</a>
+				</li>
+				
+
+	
+	
+			</ul>
+		</div>
+	</footer>
+	<!-- footer sticky bottom ends -->
+
+    <!-- Required jquery and libraries -->
+   
+    <script src="/shared/js/popper.min.js"></script>
+    <script src="/shared/plugins/bootstrap-5/dist/js/bootstrap.bundle.js"></script>
+
+    <!-- Customized jquery file  -->
+    <script src="/shared/js/main.js"></script>
+    <script src="/shared/js/color-scheme.js"></script>
+	
+	
+	<script type="text/javascript" src="/shared/plugins/fancybox/jquery.mousewheel-3.0.6.pack.js"></script>
+	<script type="text/javascript" src="/shared/plugins/fancybox/jquery.fancybox-2.1.5.pack.js?v=2.1.5"></script>
+	<link rel="stylesheet" type="text/css" href="/shared/plugins/fancybox/jquery.fancybox-2.1.5.css?v=2.1.5" media="screen" />
+	
+ 	<link rel="stylesheet" href="/shared/plugins/fancybox/helpers/jquery.fancybox-1.0.5-buttons.css?v=2.1.5" type="text/css" media="screen" />
+	<script type="text/javascript" src="/shared/plugins/fancybox/helpers/jquery.fancybox-1.0.5-buttons.js?v=2.1.5"></script>
+	<script type="text/javascript" src="/shared/plugins/fancybox/helpers/jquery.fancybox-1.0.6-media.js?v=1.0.0"></script>
+	
+	
+
+    <!-- PWA app service registration and works -->
+    
+
+    <!-- date range picker -->
+    <script src="/shared/plugins/momentjs/moment.min.js"></script>
+    <script src="/shared/plugins/daterangepicker/daterangepicker.js"></script>
+
+    <!-- chosen script -->
+    <script src="/shared/plugins/chosen_v1.8.7/chosen.jquery.min.js"></script>
+
+    <!-- Chart js script -->
+    <script src="/shared/plugins/chart-js-3.3.1/chart.min.js"></script>
+
+    <!-- Progress circle js script -->
+    <script src="/shared/plugins/progressbar-js/progressbar.min.js"></script>
+
+    <!-- swiper js script -->
+    <script src="/shared/plugins/swiper-7.3.1/swiper-bundle.min.js"></script>
+
+    <!-- Simple lightbox script -->
+    <script src="/shared/plugins/simplelightbox/simple-lightbox.jquery.min.js"></script>
+
+    <!-- app tour script-->
+    
+
+    <!-- page level script here -->
+    <script src="/shared/js/header-title.js"></script>
+    
+	
+	<!-- jQuery Validation script -->
+    <script src="/shared/plugins/jquery-validation/jquery.validate.min.js"></script>
+	
+	<!-- Customized Court file  -->
+    <script src="/shared/js/court.js"></script>
+    
+
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden-"true">
+	<div class="modal-dialog modal-lg modal-dialog-scrollable">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title">Modal title</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+					
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+				
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+
+</body>
+
+</html> 
