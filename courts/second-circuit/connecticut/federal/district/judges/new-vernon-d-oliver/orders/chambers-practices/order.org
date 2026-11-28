@@ -17,13 +17,322 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Oliver provides rules on courtesy copies, filing format, extension motions, case scheduling, discovery, dispositive-motion conferences, trial preparation, and AI-assisted filings. He also gives procedures for settlement referrals and criminal matters.
+
 
 * Rules
+** Case inquiries through docket; no informal letters
+:PROPERTIES:
+:RULE_ID: letters
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Pretrial Preferences
+:END:
+#+begin_quote
+Judge Oliver prefers parties and their counsel to communicate case-related inquiries through the docket, rather than through phone calls or emails to chambers, regardless of the nature of the inquiry. To that end, Judge Oliver does not accept informal letters or communications from litigants (or from others, pertaining to any case), and asks that the Clerk’s Office return such submissions to the sender, without review thereof.
+#+end_quote
+Use docket communications; informal case communications are returned.
+
+** Courtesy copy for counseled civil filing over 25 pages
+:PROPERTIES:
+:RULE_ID: large-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+ :CONDITION: Civil case with represented party; filing exceeds 25 pages
+:LOCATOR: Chambers copies for civil case filings by counsel in excess of 25 pages
+:END:
+#+begin_quote
+For any case in which a party is represented by counsel, counsel must promptly mail or deliver to chambers a single courtesy hard copy of any filing, including exhibits, attachments, or supporting memoranda of law, if the filing (taken together with those exhibits, attachments, or memoranda) exceeds 25 pages in length.
+#+end_quote
+Provide one hard copy promptly for covered filings over 25 pages.
+
+** Copies printed from docket and tabbed
+:PROPERTIES:
+:RULE_ID: copy-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Chambers copies
+:END:
+#+begin_quote
+All chambers copies should be printed from the docket and should bear the ECF header of the Court’s electronic filing system. All chambers copies must be properly ordered and tabbed.
+#+end_quote
+Print from docket with ECF header, ordered and tabbed.
+
+** Submit searchable PDF documents
+:PROPERTIES:
+:RULE_ID: pdf-ocr
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Formatting of Motions and Memoranda of Law
+:END:
+#+begin_quote
+memoranda of law and other documents filed electronically should be submitted in PDF format and be text searchable via Optical Character Recognition (OCR) technology.
+#+end_quote
+File electronically in searchable PDF format.
+
+** Extension motions in criminal cases report state matters
+:PROPERTIES:
+:RULE_ID: criminal-extension-info
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :CONDITION: Criminal case
+:LOCATOR: Motions for Extension of Time
+:END:
+#+begin_quote
+At any point, when filing a motion for extension of time or a motion for continuance in criminal cases, Judge Oliver requires parties to indicate the following: (1) any pending state criminal cases involving the defendant, (2) the nature of the charges in the pending state criminal case, (3) the date of the next state court proceeding and whether it is scheduled for sentencing , and (4) whether there are any identified victims in a state proceeding.
+#+end_quote
+Disclose pending state charges, next proceeding and victims; state if there are no pending cases.
+
+** Extension motion three business days early and state required points
+:PROPERTIES:
+:RULE_ID: extension-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+ :VALUE: 3
+:UNIT: days
+:LOCATOR: Motions for Extension of Time
+:END:
+#+begin_quote
+Judge Oliver requires that any motions for extension of time be filed strictly in accordance with D. Conn. Local Rule 7(b), which requires that any motion be filed at least three business days in advance of the due date; that it reflect the opposing party’s position on the motion; that it indicate the number of motions for extension of time the movant has previously filed with respect to the same time limitation; and that it establish particularized good cause for the extension request.
+#+end_quote
+File three business days early and state opposing position, prior requests and particularized good cause.
+
+** Expedited extension decision requires copy and cover letter
+:PROPERTIES:
+:RULE_ID: expedited-extension
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions for Extension of Time
+:END:
+#+begin_quote
+If counsel requires an expedited decision on a motion to extend time, he or she must supply Judge Oliver’s chambers with a courtesy copy of the motion and a cover letter explaining the need for an expedited decision.
+#+end_quote
+Provide chambers the motion and explanatory cover letter.
+
+** Joint statement may request settlement referral
+:PROPERTIES:
+:RULE_ID: settlement-referral
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Settlement
+:END:
+#+begin_quote
+Should the parties wish at any time to be referred to a Magistrate Judge for mediation, they need only so indicate to the Court by filing a joint statement making such a request (which may be as short as a single sentence), or by filing a statement by one party representing in good faith that counsel for all parties have conferred and agree that such a referral would be appropriate.
+#+end_quote
+Request referral jointly or make a good-faith representation of agreement.
+
+** Propose discovery close within twelve months of Rule 26(f) report
+:PROPERTIES:
+:RULE_ID: discovery-period
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 26(f) Reports
+:END:
+#+begin_quote
+Generally, Judge Oliver prefers that the parties propose a schedule that will allow for the close of all discovery within twelve months from the date of the filing of the Rule 26(f) Report.
+#+end_quote
+Propose a discovery schedule within twelve months.
+
+** Explain discovery beyond twelve months
+:PROPERTIES:
+:RULE_ID: extended-discovery
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 26(f) Reports
+:END:
+#+begin_quote
+If the parties believe that more than twelve months is required to complete discovery, then they should explain why additional time is needed.
+#+end_quote
+Explain why if more time is requested.
+
+** State actual deadlines in Rule 26(f) report
+:PROPERTIES:
+:RULE_ID: actual-deadlines
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 26(f) Reports
+:END:
+#+begin_quote
+Rule 26(f) Reports must include actual deadline dates, even if such deadlines are tied to earlier events in a case.
+#+end_quote
+Use actual dates in the report.
+
+** Dismissal motion does not stay discovery without approved stay motion
+:PROPERTIES:
+:RULE_ID: discovery-stay
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+The filing of a motion to dismiss shall not result in a stay of discovery or extend the time for completing discovery absent extraordinary circumstances and the filing and approval of a motion to stay discovery.
+#+end_quote
+Discovery continues unless extraordinary circumstances and an approved stay motion.
+
+** Interim deadlines may be amended by agreement if discovery completion unaffected
+:PROPERTIES:
+:RULE_ID: interim-deadlines
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+All interim discovery deadlines may be amended by agreement of the parties without the Court’s approval provided those amendments do not delay the deadline for completion of all discovery.
+#+end_quote
+Parties may agree to interim changes if completion date is unaffected.
+
+** Request prefiling conference for dispositive motions
+:PROPERTIES:
+:RULE_ID: prefiling-conference
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :CONDITION: Not bankruptcy appeal, social security appeal, habeas, or pro se case
+:LOCATOR: Dispositive Motions
+:END:
+#+begin_quote
+In all cases except bankruptcy appeals, social security appeals, habeas cases, or cases in which a party is proceeding pro se, Judge Oliver requires parties to request a pre-filing conference before filing motions to dismiss, for judgment on the pleadings, or for summary judgment.
+#+end_quote
+Request a conference before listed dispositive motions, subject to stated exceptions.
+
+** Prefiling letter motion at most three pages; response within five business days
+:PROPERTIES:
+:RULE_ID: prefiling-letters
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 3
+:UNIT: pages
+:LOCATOR: Dispositive Motions
+:END:
+#+begin_quote
+To request a pre-filing conference, the moving party shall file and serve a detailed letter motion of no more than three (3) pages in length setting forth the basis for the anticipated motion and a proposed briefing schedule. All parties served with a pre-filing conference letter shall serve and file a letter response of no more than three (3) pages within five (5) business days from service of the moving party’s letter.
+#+end_quote
+File concise request and responses on the stated schedule.
+
+** Summary judgment prefiling letter includes preliminary Rule 56(a)(1) statement
+:PROPERTIES:
+:RULE_ID: summary-prefiling
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+ :CONDITION: Proposed Rule 56 motion
+:LOCATOR: Dispositive Motions
+:END:
+#+begin_quote
+If the motion is for summary judgment under Rule 56, the moving party’s pre-filing conference letter must also include a preliminary copy of the Local Rule 56(a)1 Statement of Undisputed Facts.
+#+end_quote
+Include preliminary statement with the conference request.
+
+** Rescheduling motion identifies three available dates
+:PROPERTIES:
+:RULE_ID: reschedule-dates
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 3
+:UNIT: days
+:LOCATOR: Requests to Reschedule
+:END:
+#+begin_quote
+Requests to reschedule scheduled court proceedings, including telephonic conferences, should be made by motion. Counsel should identify three (3) alternative dates on which counsel for all parties are available.
+#+end_quote
+Move to reschedule and provide three dates available to all counsel.
+
+** TRO ex parte relief requires extraordinary circumstances
+:PROPERTIES:
+:RULE_ID: tro-exparte
+:TOPIC: ex-parte-and-emergency
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Special Proceedings
+:END:
+#+begin_quote
+Judge Oliver will not grant ex parte relief on motions for temporary restraining orders unless the movant can demonstrate extraordinary circumstances.
+#+end_quote
+Ex parte TRO relief requires extraordinary circumstances.
+
+** Final plea agreement to deputy three business days before hearing
+:PROPERTIES:
+:RULE_ID: plea-agreement
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+ :VALUE: 3
+:UNIT: days
+:LOCATOR: Change of Plea Hearings
+:END:
+#+begin_quote
+Counsel are directed to have a final copy of the written plea agreement emailed to the Courtroom Deputy at least three business days before the hearing date.
+#+end_quote
+Email the final agreement to the deputy at least three business days before hearing.
+
+** Verify AI-generated legal research and avoid hallucinations
+:PROPERTIES:
+:RULE_ID: ai-research
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :PROPOSED_TOPIC: artificial-intelligence
+:LOCATOR: Policy on AI Research
+:END:
+#+begin_quote
+attorneys and pro se litigants alike should exercise great caution in submitting any AI-generated language in filings before the Court. Use of AI without verification of the accuracy of the information it generates–like any other shoddy research method from other sources or tools–implicates Federal Rule of Civil Procedure 11, the central purpose of which is to deter baseless filings in district court and thus to streamline the administration and procedure of the federal courts.
+#+end_quote
+Verify AI-generated legal statements before filing; Rule 11 applies to pro se filings.
+
+** No remote public access to in-person proceedings
+:PROPERTIES:
+:RULE_ID: no-broadcast
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Broadcasting In-Person Proceedings
+:END:
+#+begin_quote
+Judge Oliver does not allow remote public access to in-person proceedings, and the Court will not provide links or dial-in information to broadcasts of such proceedings.
+#+end_quote
+In-person proceedings are not broadcast remotely.
+
 
 * Verification
