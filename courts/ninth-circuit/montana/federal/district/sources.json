@@ -1,0 +1,201 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mtd",
+  "robots": {
+    "url": "https://www.mtd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mtd.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/(?:chief-judge-brian-morris-chambers|hon-[a-z0-9-]+-chambers|hon-william-w-mercer)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.mtd.uscourts.gov/standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mtd/files/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2315-brian-matthew-morris",
+      "url": "https://www.mtd.uscourts.gov/chief-judge-brian-morris-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-w-mercer",
+      "url": "https://www.mtd.uscourts.gov/hon-william-w-mercer",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kathleen-s-lane",
+      "url": "https://www.mtd.uscourts.gov/hon-kathleen-s-lane-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2278-donald-w-molloy",
+      "url": "https://www.mtd.uscourts.gov/hon-donald-w-molloy-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "616-dana-lewis-christensen",
+      "url": "https://www.mtd.uscourts.gov/hon-dana-l-christensen-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3395-susan-pamela-watters",
+      "url": "https://www.mtd.uscourts.gov/hon-susan-p-watters-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9354-john-t-johnston",
+      "url": "https://www.mtd.uscourts.gov/hon-john-t-johnston-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9351-timothy-j-cavan",
+      "url": "https://www.mtd.uscourts.gov/hon-timothy-j-cavan-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9352-kathleen-l-desoto-chambers",
+      "url": "https://www.mtd.uscourts.gov/hon-kathleen-l-desoto-chambers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/AdminOrder_01182012.pdf",
+      "reason": "Administrative order; not a standing or general practice order."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-43.pdf",
+      "reason": "Courthouse firearms and security policy; administrative security procedure."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-42.pdf",
+      "reason": "Adoption of local-rule amendments, not a separate ongoing standing-order practice requirement."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/LocalRules_12012025.pdf",
+      "reason": "Local rules compilation, not an order; governed by the rules vocabulary outside this survey."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-40.pdf",
+      "reason": "Participation of senior judges in court governance; internal administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-35.pdf",
+      "reason": "Attorney admission fee schedule."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-34.pdf",
+      "reason": "Transcript rate fee schedule."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-31.pdf",
+      "reason": "Magistrate judge reappointment; appointment administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/BMM-16%20re%20centralized%20admin%20structure.pdf",
+      "reason": "Internal court administrative structure."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/Standing%20Order%2012%20re%20Retention%20and%20Disposition.pdf",
+      "reason": "Court records retention and disposition administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/BMM-6%20Prison%20Electronic%20Filing%20Project.pdf",
+      "reason": "Administrative pilot project; not a current general filing procedure."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/BMM-5%20re%20appointment%20of%20agent%20for%20service.pdf",
+      "reason": "Appointment of an administrative service agent."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO%20BMM-3%20re%20on-call%20jury%20system.pdf",
+      "reason": "Jury-system administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO%20BMM-2%20re%20Attorney%20Admission%20Fund.pdf",
+      "reason": "Attorney admission fund administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/DLC-49%20In%20re%20Amendments%20to%20Local%20Rules%20of%20Procedure.pdf",
+      "reason": "Adoption of local-rule amendments, not a separate ongoing standing-order practice requirement."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/DLC-44%20Order%20of%20Appointment%20re%20Judge%20DeSoto.pdf",
+      "reason": "Judicial appointment order."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO%20DLC-35.pdf",
+      "reason": "Selection of lawyer representatives to the Judicial Conference; internal court administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO%20DLC-26.pdf",
+      "reason": "Courtroom naming order; facilities administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO%20DLC-1.pdf",
+      "reason": "Protect Act reporting requirements; internal reporting administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO%20DWM-33.pdf",
+      "reason": "Security-alert screening exemptions; courthouse security administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/SO_BMM-21.pdf",
+      "reason": "Magistrate judge reappointment order; appointment administration."
+    },
+    {
+      "url": "https://www.mtd.uscourts.gov/sites/mtd/files/privacy_policy.pdf",
+      "reason": "Website privacy notice, not a court practice order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges page links to nine biographical chambers pages; those pages have no document links. No judge-specific chambers orders were linked for any of the nine sitting judges; the standing-orders index lists court-wide orders separately. The standing-orders page is a plain-PDF index mixing practice orders and the administrative items listed in ignored. Some linked PDFs are image-only; the pinned pdftotext extractor yields empty text for those originals."
+}
