@@ -17,13 +17,78 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This pilot project order sets the submission steps for criminal under-seal requests. It requires proposed-order instructions for denied applications, specified emailed materials, and particularized justification for sealing.
 
 * Rules
+** Include a specific disposition option in the proposed order if sealing is denied
+:PROPERTIES:
+:RULE_ID: wu-seal-denial-option
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Requests to Seal Documents Only, ¶ 3
+:END:
+#+begin_quote
+Indicate which of the three following actions will be taken if the application is denied:
+(1) Counsel will publically file the document(s) for consideration by the Court;
+(2) Attorney will retrieve the chambers copy of the document(s); or
+(3) Clerk will destroy the chambers copy of the document(s).
+#+end_quote
+State whether counsel will publicly file the document, retrieve the chambers copy, or have the clerk destroy it if the request is denied.
+
+** Email the application, proposed order, and sealed document to chambers
+:PROPERTIES:
+:RULE_ID: wu-seal-email-package
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Requests to Seal Documents Only, ¶ 4
+:END:
+#+begin_quote
+After electronically filing the application and proof of service, send an e-mail to GW_Chambers@cacd.uscourts.gov with an attachment containing (1) an Adobe PDF version of the application to seal and declaration giving notice or a proof of service; (2) a Word or WP version of the proposed order (including the proposed action to be taken if the application is denied (see 3., above)); and (3) an Adobe PDF of the document(s) to be filed under seal with a caption page clearly marked "UNDER SEAL." The subject line of the e-mail should have the case number, plus the words "UNDER SEAL REQUEST".
+#+end_quote
+Email chambers the required PDF and Word/WP materials, clearly mark the document UNDER SEAL, and use the case number plus “UNDER SEAL REQUEST” in the subject line.
+
+** Explain why sealing outweighs public access and identify confidential portions
+:PROPERTIES:
+:RULE_ID: wu-seal-justification
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Other Important Information Regarding Applications to File Under Seal, ¶¶ 1-2
+:END:
+#+begin_quote
+All applications must provide reason(s) as to why the parties’ interest to file the document(s) under seal outweighs the public’s right to access.
+
+All applications must indicate which portions of the documents to be filed under seal are confidential.
+#+end_quote
+Explain why the interest in sealing outweighs public access and specify the confidential portions.
+
+** Add a protective-order justification within 48 hours when required
+:PROPERTIES:
+:RULE_ID: wu-seal-protective-order-addendum
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: application relies only on a protective order
+:LOCATOR: Other Important Information Regarding Applications to File Under Seal, ¶ 3
+:END:
+#+begin_quote
+If a party submits an application to file under seal pursuant to a protective order only (i.e., no other reason is given), the application will be denied unless the Court receives within 48 hours from the notice of filing a document providing (1) the reasons the document should be filed under seal; and (2) the portions within the document that are confidential.
+#+end_quote
+When relying only on a protective order, submit within 48 hours after the filing notice an addendum stating the reasons for sealing and identifying confidential portions.
 
 * Verification
