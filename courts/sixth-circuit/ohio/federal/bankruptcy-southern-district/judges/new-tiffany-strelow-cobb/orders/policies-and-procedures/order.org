@@ -17,13 +17,523 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+Judge Cobb's policies cover communications, motion evidence, proposed orders, hearings, exhibits, mediation, and filings. The procedures state when parties may request continuances or remote attendance, what evidentiary support motions require, and specific requirements for proposed orders and case-related filings.
 * Rules
+
+** Identify case and related filing or hearing in chamber email subject
+:PROPERTIES:
+:RULE_ID: chambers-email-subject
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+In all e-mails to the Chambers’ E-Mail Address, the subject line shall include, in the following order: the case name, case/adversary proceeding number, and if applicable, the specific filing and/or date of the hearing to which your communication relates.
+#+end_quote
+Put the case name and case or adversary number first in the subject, followed by the filing or hearing date when applicable.
+
+** Do not seek legal advice or merits discussion from chambers staff
+:PROPERTIES:
+:RULE_ID: no-legal-advice-from-staff
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.B, p. 1
+:END:
+#+begin_quote
+All Chambers’ staff are prohibited from giving legal advice or otherwise discussing the merits of a particular matter.
+#+end_quote
+Chambers staff cannot give legal advice or discuss a matter's merits.
+
+** Fully consensual continuance request may be emailed; otherwise file a motion
+:PROPERTIES:
+:RULE_ID: continuance-consent-or-motion
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.C, p. 1
+:END:
+#+begin_quote
+Otherwise, all requests for continuance that are not fully consensual must be made by motion.
+#+end_quote
+An agreed continuance request may be emailed if it states all affected parties consent. A contested request must be made by motion.
+
+** For exigent continuance, email while promptly seeking consent or filing motion
+:PROPERTIES:
+:RULE_ID: exigent-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: exigent circumstances
+:LOCATOR: § I.C, p. 1
+:END:
+#+begin_quote
+If an exigent circumstance arises (e.g. hospitalization prior to a hearing), a party may notify Chambers via Chambers’ E-Mail Address in conjunction with prompt efforts 1) to obtain all party consent, or 2) to file a motion to continue.
+#+end_quote
+In an exigency, notify chambers by email while promptly seeking consent or filing a motion.
+
+** Contested continuance can be decided on motion or virtual conference
+:PROPERTIES:
+:RULE_ID: contested-continuance-decision
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § I.C, p. 1
+:END:
+#+begin_quote
+Judge Cobb may rule on a contested continuance request on the motion alone, without waiting for response or objection, and/or may schedule a virtual conference to decide whether cause exists.
+#+end_quote
+The Court may decide a contested request on the motion alone or set a virtual conference.
+
+** Ask chambers about proposed-order status if time-sensitive or older than 14 days
+:PROPERTIES:
+:RULE_ID: proposed-order-status-inquiry
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: order is time-sensitive or has been uploaded more than 14 days
+:LOCATOR: § I.D, p. 1
+:END:
+#+begin_quote
+A party may contact Chambers via Chambers’ E-Mail Address to ask for the status of entry of an already uploaded, proposed order if the entry of the order is time-sensitive or if the order has not been entered for longer than 14 days after it has been uploaded.
+#+end_quote
+Ask chambers about a proposed order only if entry is time-sensitive or it has remained unentered for more than 14 days.
+
+** Seek informal discovery conference after exhausting extrajudicial resolution
+:PROPERTIES:
+:RULE_ID: informal-discovery-conference
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: extrajudicial means exhausted
+:LOCATOR: § I.E, p. 1
+:END:
+#+begin_quote
+Local Bankruptcy Rule (“LBR”) 7026-1, which permits any party to seek an informal telephone conference with Judge Cobb by calling Chambers to arrange for such conference in lieu of filing a motion under applicable discovery rules, provided that extrajudicial means for the resolution of the dispute have been exhausted.
+#+end_quote
+After exhausting extrajudicial resolution efforts, a party may ask chambers by phone or email to arrange an informal conference instead of filing a discovery motion.
+
+** Use court forms and include required supporting information for specified lien motions
+:PROPERTIES:
+:RULE_ID: lien-motion-forms-and-support
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: motions to avoid judicial liens, security interests, or determine lien wholly unsecured
+:LOCATOR: § II.A, p. 2
+:END:
+#+begin_quote
+Movants shall use the form motions, notices, certificates of service, and related orders for the following: 1) a Motion to Avoid Judicial Lien on Real Property Pursuant to 11 U.S.C. § 522(f)(1)(A); 2) a Motion to Avoid Nonpossessory, Nonpurchase-money Security Interest in Exempt Property of Debtor Pursuant to 11 U.S.C. § 522(f)(1)(B); and 3) a Motion for Determination that Mortgage/Lien is Wholly Unsecured and Void.
+#+end_quote
+Use the court's applicable forms for these lien motions even if unopposed, and include the forms' supporting information and exhibits.
+
+** Do not direct state official to release lien in avoidance order
+:PROPERTIES:
+:RULE_ID: lien-order-no-release-directive
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CONDITION: proposed order granting lien-avoidance motion
+:LOCATOR: § II.A, p. 2
+:END:
+#+begin_quote
+Judge Cobb will not sign a proposed order granting a motion to avoid a lien that includes a directive “ordering” a state court, clerk of courts, or county recorder to release the applicable lien.
+#+end_quote
+An order may state it can be submitted as evidence of release, but may not direct a state official to release the lien.
+
+** In rem and residence-security motions require evidence of secured status, balances, value, and intended action
+:PROPERTIES:
+:RULE_ID: in-rem-motion-evidence
+:TOPIC: other
+:PROPOSED_TOPIC: evidentiary-support
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: motion to pursue in rem remedies or approve agreement re principal residence security interest
+:LOCATOR: § II.B, pp. 2–3
+:END:
+#+begin_quote
+Motions to pursue in rem remedies (e.g. motions for relief from stay to exercise remedies against collateral) and motions for approval of any agreement regarding the security interest in debtor’s principal residence, even if uncontested, must be accompanied by a declaration or other competent evidence of movant’s secured status
+#+end_quote
+Support these motions with competent proof of secured status, current debt and arrears, per diem interest, collateral values at petition and motion dates, and the specific intended remedy. Opposing parties should support protection and valuation assertions with exhibits.
+
+** Declaration must be sworn by person with knowledge
+:PROPERTIES:
+:RULE_ID: declaration-personal-knowledge
+:TOPIC: other
+:PROPOSED_TOPIC: evidentiary-support
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.B, p. 3
+:END:
+#+begin_quote
+If the supporting documentation includes a declaration, it must be signed and certified under penalty of perjury by a person with knowledge of the facts.
+#+end_quote
+Any declaration used as support must be signed under penalty of perjury by someone with personal knowledge.
+
+** Notify chambers promptly after filing stay-extension or imposition motion
+:PROPERTIES:
+:RULE_ID: stay-motion-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 3
+:END:
+#+begin_quote
+Promptly after filing a motion to extend or impose the automatic stay pursuant to 11 U.S.C. § 362(c)(3) or (c)(4), movant shall notify Chambers of the filing
+#+end_quote
+Email chambers promptly after filing a motion to extend or impose the automatic stay.
+
+** Critical vendor motion may identify categories instead of vendors by name
+:PROPERTIES:
+:RULE_ID: critical-vendor-categories
+:TOPIC: other
+:PROPOSED_TOPIC: critical-vendors
+:MODALITY: permits
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: § II.D, p. 3
+:END:
+#+begin_quote
+Judge Cobb does not require a movant to identify critical vendors by name.
+#+end_quote
+Debtors may identify vendor categories or characteristics and support the existence and claims of critical vendors with a declaration; separate requirements to provide a vendor list remain applicable.
+
+** Contact chambers promptly to schedule first-day Chapter 11 hearing
+:PROPERTIES:
+:RULE_ID: first-day-hearing-contact
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CONDITION: Chapter 11 or Subchapter V first-day hearing
+:LOCATOR: § II.E, p. 3
+:END:
+#+begin_quote
+To obtain a “first-day” hearing, proposed counsel for the debtor(s) promptly shall contact Chambers via the Chambers’ E-Mail Address and shall include their preferred date(s) and time(s) for such hearing.
+#+end_quote
+Proposed debtor's counsel must promptly ask chambers for a first-day hearing and include preferred dates and times.
+
+** Email first-day proposed orders to chambers in Word format
+:PROPERTIES:
+:RULE_ID: first-day-orders-word
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: proposed-order
+:CONDITION: Chapter 11 first-day motions
+:LOCATOR: § II.E, p. 3
+:END:
+#+begin_quote
+after filing such motions, debtors shall provide courtesy copies of all proposed first-day orders in WORD format via email to Chambers Brian_Gifford@ohsb.uscourts.gov and Abby_Swartz@ohsb.uscourts.gov.
+#+end_quote
+After filing first-day motions, send Word copies of all proposed orders to both law clerks.
+
+** Address subchapter V trustee compensation promptly and provide for fees in financing orders
+:PROPERTIES:
+:RULE_ID: subchapter-v-trustee-compensation
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: proposed-order
+:CONDITION: Subchapter V case
+:LOCATOR: § II.E, pp. 3–4
+:END:
+#+begin_quote
+Subchapter V debtors are expected to address compensation of subchapter V trustees promptly upon the filing of the case.
+#+end_quote
+Address trustee compensation promptly; cash-collateral and DIP orders and budgets should provide for allowed trustee fees and expenses.
+
+** Confer with examinee about Rule 2004 logistics when practicable
+:PROPERTIES:
+:RULE_ID: rule-2004-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: when practicable
+:LOCATOR: § II.F, p. 4
+:END:
+#+begin_quote
+When practicable, a party seeking Rule 2004 discovery should attempt to confer with the entity to be examined or its counsel to arrange for a mutually agreeable date, time, place and scope of examination or production.
+#+end_quote
+When practicable, confer about the date, time, place, and scope before seeking Rule 2004 discovery.
+
+** Use subpoena to compel nondebtor's Rule 2004 attendance or production
+:PROPERTIES:
+:RULE_ID: rule-2004-subpoena
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: examination of person other than debtor
+:LOCATOR: § II.F, p. 4
+:END:
+#+begin_quote
+If Judge Cobb approves a Rule 2004 examination of a person other than the debtor, the attendance of the person for examination and/or the directive to the person for the production of documents must be compelled by subpoena, issued and served pursuant to Federal Rule of Bankruptcy Procedure 9016 and Federal Rule of Civil Procedure 45 as incorporated therein.
+#+end_quote
+Use a subpoena issued and served under the cited rules to compel a nondebtor's attendance or document production.
+
+** Uncontested motion still requires evidence to satisfy burden
+:PROPERTIES:
+:RULE_ID: uncontested-motion-evidence
+:TOPIC: other
+:PROPOSED_TOPIC: evidentiary-support
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: motion or application is uncontested
+:LOCATOR: § II.H, p. 4
+:END:
+#+begin_quote
+If a motion or application is uncontested, the moving party nonetheless bears the burden of satisfying its evidentiary burden, whether through unopposed declaration or affidavit, verified averments in the pleadings, testimony and/or exhibits.
+#+end_quote
+An uncontested request still requires competent evidence for its burden; evidence may be required to establish cause or support findings.
+
+** Amended filing identifies changes by redline or opening paragraph
+:PROPERTIES:
+:RULE_ID: amended-filing-identification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: excludes amended Chapter 13 plans and schedules of assets and financial affairs
+:LOCATOR: § III.A, p. 4
+:END:
+#+begin_quote
+For any amended filing, the filer shall either include a redline as an exhibit to the amended filing and/or include in the first paragraph a statement as to what specifically has been amended.
+#+end_quote
+For covered amended filings, identify the changes by redline or a statement in the first paragraph.
+
+** Witness declarations may be offered as direct testimony if witness is available for cross
+:PROPERTIES:
+:RULE_ID: witness-declarations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § III.B, p. 5
+:END:
+#+begin_quote
+parties may file witness declarations in advance of a hearing and may seek the introduction of such declaration as direct testimony, subject to objection and provided that the declarant is available for cross-examination.
+#+end_quote
+Parties may seek to use advance declarations as direct testimony, subject to objection and the declarant's availability for cross-examination.
+
+** Use court sample certificate of service and comply with Rule 7004 when applicable
+:PROPERTIES:
+:RULE_ID: certificate-of-service-form
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.C, p. 5
+:END:
+#+begin_quote
+Parties are directed to use the Sample Certificate of Service provided on the United States Bankruptcy Court for the Southern District of Ohio website.
+#+end_quote
+Use the court's sample certificate and comply with Rule 7004 when applicable.
+
+** Use sample notice in LBR 9013-1
+:PROPERTIES:
+:RULE_ID: sample-notice
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.D, p. 5
+:END:
+#+begin_quote
+Parties are directed to use the sample Notice contained within LBR 9013-1
+#+end_quote
+Use the notice form in Local Bankruptcy Rule 9013-1.
+
+** Proposed order matches requested relief and findings supported by evidence
+:PROPERTIES:
+:RULE_ID: proposed-order-relief-and-findings
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: § III.E, p. 5
+:END:
+#+begin_quote
+A proposed, uploaded order must mirror the relief requested in the underlying motion or application and shall only include proposed findings of fact established by competent evidence.
+#+end_quote
+Limit the order to requested relief and include only factual findings supported by competent evidence. Uncontested supported allegations may be accepted as true; other facts should be identified as allegations not objected to.
+
+** Proposed order directs exhibit retrieval within one month after final nonappealable order
+:PROPERTIES:
+:RULE_ID: retrieve-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:VALUE: 1
+:UNIT: months
+:ANCHOR: filing-of-answer
+:RELATION: after
+:CONDITION: exhibits were filed, lodged, admitted, or provided to Court/chambers
+:LOCATOR: § III.E, p. 5; § IV.B, p. 6
+:END:
+#+begin_quote
+all Exhibits shall be retrieved by the party who provided them without further order no later than one month after the order has become a final non-appealable order
+#+end_quote
+Require the providing party to retrieve exhibits within one month after the order becomes final and nonappealable; the Court may dispose of unclaimed exhibits.
+
+** Upload pro hac vice proposed order with motion and inquire about status as needed
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CONDITION: pro hac vice motion
+:LOCATOR: § III.F, pp. 5–6
+:END:
+#+begin_quote
+Attorneys filing a motion for admission pro hac vice are encouraged to upload the proposed order contemporaneously with the pro hac filing.
+#+end_quote
+The Court encourages a contemporaneous proposed order and allows status follow-up by email. Written motions are preferred before hearing, though oral motions may be granted at hearing subject to fee payment.
+
+** Double-space most filings in 10–12 point font
+:PROPERTIES:
+:RULE_ID: filing-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: exceptions for Chapter 13 plans, trustee applications, certain local forms, notices, and certificates of service
+:LOCATOR: § III.H, p. 6
+:END:
+#+begin_quote
+except for Chapter 13 plans, trustee applications, certain local forms, notices and certificates of service, filings must be double-spaced, with appropriate side margins and font size 10-12.
+#+end_quote
+Most filings must be double-spaced with proper side margins and 10–12 point font, subject to stated exceptions.
+
+** Witnesses and questioners appear in courtroom absent compelling good cause
+:PROPERTIES:
+:RULE_ID: live-witness-testimony
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: absent good cause under Fed. R. Civ. P. 43(a)
+:LOCATOR: § IV.A, p. 6
+:END:
+#+begin_quote
+absent a showing of good cause in compelling circumstances sufficient to satisfy Federal Rule of Civil Procedure 43(a) as incorporated by Federal Rule of Bankruptcy Procedure 9017, witness testimony must be taken in open court.
+#+end_quote
+Witness testimony and any participant questioning the witness must occur in open court unless compelling circumstances establish good cause.
+
+** Provide two exhibit sets for Judge Cobb and law clerk
+:PROPERTIES:
+:RULE_ID: two-exhibit-sets
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § IV.B, p. 6
+:END:
+#+begin_quote
+LBR Form 7016-1, which requires two sets of exhibits for the Court, i.e. one set for Judge Cobb and one set for her law clerk.
+#+end_quote
+Provide one exhibit set for the judge and one for the law clerk.
+
+** Report settlement to chambers by email before hearing when possible
+:PROPERTIES:
+:RULE_ID: settlement-report
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: settlement reached before hearing begins
+:LOCATOR: § V, p. 7
+:END:
+#+begin_quote
+If prior to the start of a hearing, settlements shall be reported to Chambers using the Chambers’ E-Mail Address.
+#+end_quote
+Email chambers about settlements reached before the hearing; the Court accepts settlement reports through the hearing.
+
+** Follow court mediation program process and required forms
+:PROPERTIES:
+:RULE_ID: mediation-program
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § VI, p. 7
+:END:
+#+begin_quote
+Compliance with the process set forth in the Mediation Program is required.
+#+end_quote
+Any matter is eligible for mediation and any party may request referral. The program's mediator application, scheduling notice, and mediator report forms are mandatory.
+
+** File pretrial statement when required by pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-statement
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CONDITION: Court issues order governing pretrial and trial procedures
+:LOCATOR: § VII.A, p. 7
+:END:
+#+begin_quote
+When Judge Cobb issues an order governing pretrial and trial procedures, that order will comply with LBR 7016-1 and will include a directive to the parties to file a pretrial statement.
+#+end_quote
+When ordered, parties must file a pretrial statement under the governing order and local rule.
+
+** Joint pretrial statement preferred in adversary proceeding
+:PROPERTIES:
+:RULE_ID: joint-pretrial-statement
+:TOPIC: joint-filings
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CONDITION: adversary proceeding
+:LOCATOR: § VII.B, p. 7
+:END:
+#+begin_quote
+Judge Cobb strongly prefers that parties in an adversary proceeding prepare a JOINT Pretrial Statement, although this is not required.
+#+end_quote
+The parties are strongly encouraged to prepare a joint pretrial statement, but it is not mandatory.
+
+** Upload proposed order for relief promptly after involuntary petition answer deadline passes
+:PROPERTIES:
+:RULE_ID: involuntary-petition-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: proposed-order
+:CONDITION: answer deadline passed and no answer filed
+:LOCATOR: § VIII, p. 7
+:END:
+#+begin_quote
+After the deadline to answer an involuntary petition has passed, and absent the filing of an answer, the petitioning creditors promptly shall upload a proposed Order for Relief.
+#+end_quote
+If no answer is filed by the deadline, petitioning creditors must promptly upload a proposed order for relief.
 
 * Verification
