@@ -1,0 +1,70 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "alsb",
+  "robots": {
+    "url": "https://www.alsb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.alsb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "links",
+        "match": "^/(judge-henry-callaway|chief-judge-jerry-oldshue)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8671-henry-a-callaway-iii",
+      "url": "https://www.alsb.uscourts.gov/judge-henry-callaway",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8672-jerry-c-oldshue-jr",
+      "url": "https://www.alsb.uscourts.gov/chief-judge-jerry-oldshue",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alsb.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/alsb/files/(Administrative%20order%202026-03|Administrative%20order%202024-02|Admin%20order%202019-10|Administrative%20order%202025-01|AO%202025-06|Adminstrative%20order%202026-06|Administrative%20order%202026-05|Administrative%20order%202025-03)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alsb.uscourts.gov/requesting-file-document-under-seal",
+      "read": {
+        "kind": "links",
+        "match": "/sites/alsb/files/Admin%20order%202019-10\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alsb.uscourts.gov/chapter-11-standing-order-and-monthly-report-forms",
+      "read": {
+        "kind": "links",
+        "match": "/sites/alsb/files/Revised%20Chapter%2011%20Standing%20Order.*\\.doc$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.alsb.uscourts.gov/local-rules-0",
+      "reason": "Local rules index; checked for court practice materials, but it lists local-rules PDFs rather than standing or general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The chambers-information page is the court\u2019s judges index and links to the two current judge profiles; the profiles contain biographies and staff contacts but no individual procedures or orders. Robots requests a 10-second crawl delay. The Chapter 11 Standing Order link is a legacy .doc: tools/standing-orders fetch rejects this format (SO-E405), so its exact served original.doc is retained and text.txt was generated with LibreOffice. The court\u2019s administrative-orders page lists historical orders as well as current ones; the recipe matches the active practice orders collected here. Most administrative-order PDFs in this survey are image scans: the pinned pdftotext output is only form feeds, so later extraction may need OCR review."
+}
