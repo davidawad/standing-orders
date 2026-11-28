@@ -1,0 +1,37 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-stanislaus",
+  "robots": {
+    "url": "https://www.stanislaus.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.stanislaus.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.stanislaus.courts.ca.gov/general-information/local-rules-fee-and-bail-schedules",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/local-rules/local-rules_-effective-07012026\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.stanislaus.courts.ca.gov/system/files/local-rules/proposed-changes-local-rules_-effective-01012027.pdf",
+      "reason": "Proposed rules are not yet effective; the linked current rules are effective July 1, 2026."
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Judicial Assignments is a table effective 2026-09-01 and gives a department for each judge; the local-rules PDF has an older judge roster, so the assignments page controls current roster. Commissioners and the closed/TBD departments are not judges and are omitted. The current court sources do not publish judge-specific standing-order pages; the local-rules index publishes only current/proposed local rules and administrative fee/bail schedules."
+}
