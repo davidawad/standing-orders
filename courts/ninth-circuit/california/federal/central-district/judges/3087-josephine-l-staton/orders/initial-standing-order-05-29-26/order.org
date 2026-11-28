@@ -17,13 +17,209 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This initial civil order sets service and removed-case requirements, discovery and sealing procedures, and motion practice rules. It also establishes briefing, summary-judgment, AI disclosure, chambers-copy, and party-notice requirements.
 
 * Rules
+** Review and follow the judge's published procedures and notices
+:PROPERTIES:
+:RULE_ID: initial-review-procedures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The parties and counsel are ORDERED to review and comply with those procedures and notices, which may be accessed at: https://apps.cacd.uscourts.gov/Jps/honorable-josephine-l-staton
+#+end_quote
+All parties and counsel must review and follow the procedures and notices posted on the judge's procedures page.
+
+** Serve the complaint promptly and file proof of service
+:PROPERTIES:
+:RULE_ID: initial-complaint-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+The plaintiff shall promptly serve the complaint in accordance with Rule 4 and file the proofs of service. Although Rule 4(m) allows 90 days for service of the summons and complaint, the Court expects service to be effectuated more promptly. The Court will require plaintiffs to show good cause to extend the service deadline beyond 90 days.
+#+end_quote
+Promptly serve the complaint under Rule 4 and file proof. Extending service beyond 90 days requires good cause.
+
+** Allow 24 hours after service before emergency-relief rulings
+:PROPERTIES:
+:RULE_ID: emergency-relief-response-period
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+The Court will not rule on any application for such relief for at least twenty-four (24) hours after the party subject to the requested order has been served, unless service is excused. Such party may file opposing or responding papers in the interim.
+#+end_quote
+The Court waits at least 24 hours after service before ruling on emergency or provisional relief unless service is excused, giving the affected party time to respond.
+
+** Refile state-court papers and renotice pending motions after removal
+:PROPERTIES:
+:RULE_ID: removed-case-refiling-staton
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal motion-brief
+:CONDITION: case removed from state court
+:LOCATOR: § 4, pp. 2-3
+:END:
+#+begin_quote
+All documents filed in state court, including documents appended to the complaint, answers, and motions, must be refiled in this Court as a supplement to the notice of removal.
+
+If a motion was pending in state court before the case was removed, it must be re-noticed for hearing in accordance with Local Rule 6-1.
+#+end_quote
+Refiling removed-case state court papers as a supplement to the notice is required; renotice motions pending at removal under Local Rule 6-1.
+
+** File a conforming pleading within 30 days when a removed pleading is only a checked-box form
+:PROPERTIES:
+:RULE_ID: removed-form-pleading
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint answer
+:VALUE: 30
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: removed action uses a form pleading consisting only of checked boxes
+:LOCATOR: § 4, p. 3
+:END:
+#+begin_quote
+If the complaint, answer, or any similar pleading in an action that is removed to this Court consists of only a form pleading in which boxes are checked, the party or parties utilizing the form pleading must file an appropriate pleading with this Court within thirty (30) days of the filing of the Notice of Removal.
+#+end_quote
+In a removed action with a checked-box form pleading, file a conforming pleading within 30 days after the removal notice.
+
+** Identify and substitute Doe defendants by the applicable deadline
+:PROPERTIES:
+:RULE_ID: doe-defendant-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:VALUE: 90
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § 5, p. 3
+:END:
+#+begin_quote
+Generally, in conformity with Federal Rule of Civil Procedure 15(c)(1)(C), real parties in interest shall be identified and substituted for “Doe” defendants within the 90-day time limit set forth set forth in Rule 4(m). Where the Court issues a scheduling order that sets an earlier deadline for the filing of motions to add parties or amend pleadings, that deadline must be met.
+#+end_quote
+Identify and substitute real parties for Doe defendants by the Rule 4(m) deadline, or an earlier scheduling-order deadline; later substitution requires good cause.
+
+** Confer before motions and provide detailed discovery-motion support
+:PROPERTIES:
+:RULE_ID: motion-conference-requirements
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 8(b), p. 5
+:END:
+#+begin_quote
+Counsel must comply with Local Rule 7-3, which requires counsel to engage in a pre-filing conference “to discuss thoroughly . . . the substance of the contemplated motion and any potential resolution.”
+
+Parties shall not proffer evidence other than the specific items of evidence or testimony in support of or in opposition to a motion.
+#+end_quote
+Confer thoroughly before filing motions. Support motion briefing with the specific relevant evidence or testimony, authenticating evidence when required.
+
+** Limit reply briefs to 4,200 words and do not file supplemental briefs without leave
+:PROPERTIES:
+:RULE_ID: reply-word-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:VALUE: 4200
+:UNIT: words
+:LOCATOR: § 8(c), p. 5
+:END:
+#+begin_quote
+The Court imposes an additional limitation on reply briefs, limiting those to 4,200 words rather than 7,000 words. Only in rare instances and for good cause shown will the Court grant an application to extend these page limitations. No supplemental briefs may be filed without prior leave of court.
+#+end_quote
+Reply briefs are limited to 4,200 words. Supplemental briefs require prior leave, and extensions are rare and require good cause.
+
+** Disclose generative AI use in a separate declaration
+:PROPERTIES:
+:RULE_ID: generative-ai-declaration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8(f), p. 6
+:END:
+#+begin_quote
+Any party who uses any form of generative artificial intelligence to generate any portion of a brief, pleading, or other filing must attach to the filing a separate declaration disclosing the use of artificial intelligence and certifying that the filer has reviewed the source material and verified that the artificially generated content is accurate and complies with the filer’s Rule 11 obligations.
+#+end_quote
+A party using generative AI for any portion of a filing must attach a declaration disclosing the use and certifying accuracy, source review, and Rule 11 compliance.
+
+** Attach a redline and identify the changes in motions to amend
+:PROPERTIES:
+:RULE_ID: amendment-motion-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9(b), p. 6
+:END:
+#+begin_quote
+Counsel shall attach as an appendix to the moving papers a “redlined” version of the proposed amended pleading indicating all additions and deletions of material. All motions to amend pleadings shall: (1) state the effect of the amendment and (2) identify the page and line number(s) and wording of any proposed change or addition of material.
+#+end_quote
+Attach a redlined proposed pleading; explain the amendment's effect and identify the page, line, and wording of each proposed change.
+
+** File no more than one summary-judgment motion and use the required fact statement formats
+:PROPERTIES:
+:RULE_ID: summary-judgment-procedure
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § 9(c), pp. 6-8
+:END:
+#+begin_quote
+A party may file only one summary judgment motion in a case.
+
+The opposing party’s Statement of Genuine Disputes of Material Fact (required by Local Rule 56-2) must be in two columns and track the movant’s Statement of Uncontroverted Facts exactly as prepared, but must combine the moving party’s fact statements and the supporting evidence into one column.
+#+end_quote
+Each party may file one summary-judgment motion. Use the order's required statement formats, cite supporting evidence, and file evidentiary objections separately in the prescribed two-column format.
+
+** File required motions on Fridays and deliver required chambers copies by noon the next day
+:PROPERTIES:
+:RULE_ID: motion-hearing-and-chambers-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum ex-parte-application
+:VALUE: 1
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: §§ 8(a), 10, pp. 4, 9
+:END:
+#+begin_quote
+This Court hears motions on Fridays, beginning at 10:30 a.m.
+
+Plaintiff’s counsel or plaintiff (if appearing on his or her own behalf) shall immediately serve this Order on all parties, including any new parties to the action. If this case was removed from state court, the removing defendant(s) shall serve this Order on all other parties.
+#+end_quote
+Motions are heard Fridays at 10:30 a.m. Plaintiff must immediately serve the order on all parties, including new parties; removing defendants serve it on all other parties.
 
 * Verification
