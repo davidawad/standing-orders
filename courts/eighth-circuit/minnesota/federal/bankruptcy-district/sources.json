@@ -1,0 +1,101 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mnb",
+  "robots": {
+    "url": "https://www.mnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mnb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "/(content/(chief-judge-katherine-constantine|judge-william-j-fisher|judge-shon-hastings|judge-laura-l-kulm-ask)|judges/judge_bruggeman)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8847-katherine-a-constantine",
+      "url": "https://www.mnb.uscourts.gov/content/chief-judge-katherine-constantine",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mnb.uscourts.gov/content/chief-judge-katherine-constantine",
+          "https://www.mnb.uscourts.gov/sites/mnb/files/Motion-to-Value-Guidelines.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8848-william-j-fisher",
+      "url": "https://www.mnb.uscourts.gov/content/judge-william-j-fisher",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mnb.uscourts.gov/content/judge-william-j-fisher",
+          "https://www.mnb.uscourts.gov/sites/mnb/files/Motion-to-Value-Guidelines.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mychal-bruggeman",
+      "url": "https://www.mnb.uscourts.gov/judges/judge_bruggeman",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mnb.uscourts.gov/judges/judge_bruggeman"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shon-hastings",
+      "url": "https://www.mnb.uscourts.gov/content/judge-shon-hastings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mnb.uscourts.gov/content/judge-shon-hastings"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-laura-l-kulm-ask",
+      "url": "https://www.mnb.uscourts.gov/content/judge-laura-l-kulm-ask",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mnb.uscourts.gov/content/judge-laura-l-kulm-ask"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mnb.uscourts.gov/en-banc-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mnb.uscourts.gov/content/local-rules",
+      "reason": "Local Rules are an independent ruleset, not a standing or general order."
+    },
+    {
+      "url": "https://www.mnb.uscourts.gov/judges-calendars",
+      "reason": "Lists hearing calendars; the judges are confirmed, and profile pages are linked from the court homepage."
+    },
+    {
+      "url": "https://www.mnb.uscourts.gov/sites/mnb/files/",
+      "reason": "Judge Bruggeman's linked order templates are forms, not procedural requirements."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court uses Drupal pages. Judge-specific procedures are embedded in each profile page; their page URL is the order artifact. The en banc and standing orders index links directly to current PDFs. robots.txt requests a 10-second crawl delay; set FETCH_DELAY=10. Judge Bruggeman's order templates are forms and are not collected."
+}
