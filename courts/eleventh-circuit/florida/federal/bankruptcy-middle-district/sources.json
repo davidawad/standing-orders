@@ -1,0 +1,183 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "flmb",
+  "robots": {
+    "url": "https://www.flmb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.flmb.uscourts.gov/judges/",
+      "read": {
+        "kind": "links",
+        "match": "^(robson|Geyer|vaughan|colton|delano|mcewen|rivera|brown|burgess|funk)/$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-grace-e-robson",
+      "url": "https://www.flmb.uscourts.gov/judges/robson/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flmb.uscourts.gov/Orlando/robson/Judge_Robson_Hearing_Procedures.pdf?id=1",
+          "https://www.flmb.uscourts.gov/Orlando/Robson/Judge_Robson_Practice_Pointers.pdf",
+          "https://www.flmb.uscourts.gov/orlando/Hearings_on_Discovery_Disputes_in_Jax_and_Orl.pdf",
+          "https://www.flmb.uscourts.gov/proguide/documents/Procedure/Telephonic_Appearances.pdf?id=1"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tiffany-geyer",
+      "url": "https://www.flmb.uscourts.gov/judges/Geyer/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:\\.\\./\\.\\./orlando/geyer/Judge_Geyer_Hearing_Procedures\\.pdf|/orlando/AppearanceNoticeFinal\\.pdf\\?id=1)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8749-lori-virginia-vaughan",
+      "url": "https://www.flmb.uscourts.gov/judges/vaughan/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:\\.\\./\\.\\./orlando/vaughan/Judge_Vaughan_Hearing_Procedures\\.pdf|/orlando/vaughan/InPersonTrialNotice\\.pdf\\?id=3)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8743-roberta-a-colton",
+      "url": "https://www.flmb.uscourts.gov/judges/colton/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:http://www\\.flmb\\.uscourts\\.gov/judges/colton/documents/JudgeColtonNewCh13HearingProcedures\\.pdf\\?id=1|http://www\\.flmb\\.uscourts\\.gov/judges/colton/documents/Judge_Colton_Hearing_Procedures\\.pdf\\?id=1|http://www\\.flmb\\.uscourts\\.gov/judges/colton/documents/MeetandConferGuidlines\\.pdf|https://www\\.flmb\\.uscourts\\.gov/proguide/documents/Samples/Sample_Motion_to_Extend_or_Impose_Stay\\.pdf\\?id=1)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8744-caryl-e-delano",
+      "url": "https://www.flmb.uscourts.gov/judges/delano/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:\\.\\./\\.\\./tampa/delano/exhibits\\.pdf|\\.\\./tampa/delano/Judge_Delano_Procedures_Governing_Court_Appearances\\.pdf|\\.\\./tampa/delano/ft_myers_attorneys\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8748-catherine-peek-mcewen",
+      "url": "https://www.flmb.uscourts.gov/judges/mcewen/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:\\.\\./tampa/mcewen/Judge_McEwen_Hearing_Procedures\\.pdf|\\.\\./tampa/mcewen/MotionstoExtendorImposetheAutomaticStay\\.pdf|\\.\\./tampa/mcewen/expedited_emergency_treatment_motions\\.pdf\\?id=1|\\.\\./tampa/mcewen/proposed_forms_of_orders\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-luis-e-rivera-ii",
+      "url": "https://www.flmb.uscourts.gov/judges/rivera/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:\\.\\./\\.\\./judges/tampa/rivera/2_26_mp_2_FMR_Temporary_Standing_Order_Zoom_Hearings\\.pdf|\\.\\./\\.\\./judges/tampa/rivera/Judge_Rivera_Hearing_Procedures\\.pdf|\\.\\./\\.\\./judges/tampa/rivera/Memo_FTM_Attorneys_re_Zoom_07_15_26\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jacob-a-brown",
+      "url": "https://www.flmb.uscourts.gov/judges/brown/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/jacksonville/brown/AIMemo_Brown\\.pdf\\?id=1|/jacksonville/brown/Judge_Brown_Remote_Access\\.pdf|http://www\\.flmb\\.uscourts\\.gov/jacksonville/InPersonTrialNotice\\.pdf\\?id=3)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jason-a-burgess",
+      "url": "https://www.flmb.uscourts.gov/judges/burgess/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/jacksonville/burgess/Judge_Burgess_Hearing_Procedures\\.pdf\\?id=1|/jacksonville/burgess/RequirementsforTrialsBeforeJudgeBurgess\\.pdf\\?id=1)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8745-jerry-a-funk",
+      "url": "https://www.flmb.uscourts.gov/judges/funk/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://pacer.flmb.uscourts.gov/administrativeorders/search.asp",
+      "read": {
+        "kind": "links",
+        "match": "^(?:DataFileOrder\\.asp\\?FileID=103|DataFileOrder\\.asp\\?FileID=115|DataFileOrder\\.asp\\?FileID=119|DataFileOrder\\.asp\\?FileID=121|DataFileOrder\\.asp\\?FileID=122|DataFileOrder\\.asp\\?FileID=123|DataFileOrder\\.asp\\?FileID=127)$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "robson": "new-grace-e-robson",
+    "Geyer": "new-tiffany-geyer",
+    "vaughan": "8749-lori-virginia-vaughan",
+    "colton": "8743-roberta-a-colton",
+    "delano": "8744-caryl-e-delano",
+    "mcewen": "8748-catherine-peek-mcewen",
+    "rivera": "new-luis-e-rivera-ii",
+    "brown": "new-jacob-a-brown",
+    "burgess": "new-jason-a-burgess",
+    "funk": "8745-jerry-a-funk"
+  },
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.flmb.uscourts.gov/judges/jennemann/",
+      "reason": "Retired judge memorial page; roster records judge as left."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/judges/briskman/",
+      "reason": "Retired judge memorial page; roster records judge as left."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/judges/jackson/",
+      "reason": "Retired judge memorial page; roster records judge as left."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/judges/williamson/",
+      "reason": "Memorial page for departed judge; roster records judge as left."
+    },
+    {
+      "url": "https://pacer.flmb.uscourts.gov/administrativeorders/archive.asp",
+      "reason": "Archive of superseded and historical administrative orders."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/localrules/",
+      "reason": "Local Rules are separately codified rules, not standing or general orders."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/Orlando/Robson/Final_Order_on_Cash_Collateral.pdf",
+      "reason": "Sample order form; not a standing procedure."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/Orlando/Robson/In_Person_Trial_Order_Adversary.pdf",
+      "reason": "Sample order form; governing trial procedures are collected separately."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/Orlando/Robson/In_Person_Trial_Order_Main_BK_Case.pdf",
+      "reason": "Sample order form; governing trial procedures are collected separately."
+    },
+    {
+      "url": "https://www.flmb.uscourts.gov/judges/tampa/mcewen/Best_Practices_Proposed_Orders.pdf",
+      "reason": "Educational practice article; proposed orders guidelines are collected separately."
+    },
+    {
+      "url": "https://pacer.flmb.uscourts.gov/administrativeorders/DataFileOrder.asp?FileID=33",
+      "reason": "Attorney-fee schedule; excluded administrative fee schedule."
+    }
+  ],
+  "quirks": "The public site exposes current judges on /judges/ and static per-judge pages. Judge links use mixed capitalization (Geyer); order links mix /judges/tampa/... and /tampa/... paths. Per-judge resource pages contain many examples, articles, and blank forms; their recipes list only practice requirements and standing procedures. The administrative-orders index is hosted on pacer.flmb.uscourts.gov and serves public PDFs without a PACER fee. The CourtListener roster was stale: four departures and five additions were reconciled against the live judges page."
+}
