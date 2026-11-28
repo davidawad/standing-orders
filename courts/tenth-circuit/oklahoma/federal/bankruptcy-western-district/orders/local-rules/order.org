@@ -17,13 +17,139 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Local Rules govern filing, signatures, motions, service, and proposed orders in bankruptcy cases and proceedings. They generally require electronic filing, limit motions to one request for relief, set briefing limits and service deadlines, and assign service of orders to the prevailing party.
 
 * Rules
+** File documents electronically except for listed exceptions
+:PROPERTIES:
+:RULE_ID: local-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 5005-1.A, p. 32
+:END:
+#+begin_quote
+All Documents submitted to the Clerk for filing, regardless of where or when the case or proceeding was originally commenced, shall be filed electronically pursuant to these Local Rules and the ECF Guidelines, annexed hereto as Appendix A. The foregoing shall not apply to (1) Documents filed by a pro se party; (2) proofs of claim or interest filed by the claimant or interest holder not represented by an attorney; or (3) reaffirmation agreements if neither party to the agreement is represented by counsel.
+#+end_quote
+File documents electronically, except for the listed pro se, unrepresented claim, and unrepresented reaffirmation filings.
+
+** Redact personal identifiers with a method that permanently removes the data
+:PROPERTIES:
+:RULE_ID: local-privacy-redaction
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 5005-1.E, p. 33
+:END:
+#+begin_quote
+A party filing a Document shall redact the following personal data identifiers appearing in any Document filed with the Court: names of minor children (use minors’ initials); all but the last four digits of any bank, savings or similar financial account numbers; all but the last four digits of any social security number; and all birth date information except the year. Filers shall use a redaction method that permanently removes information from the Document (i.e., Adobe Acrobat’s Redact Tool).
+#+end_quote
+Redact minor names, all but the last four account and Social Security digits, and birth-date information other than the year using a tool that permanently removes the data.
+
+** Each motion generally requests only one form of relief
+:PROPERTIES:
+:RULE_ID: local-single-relief-motion
+:TOPIC: other
+:PROPOSED_TOPIC: motion-request-bundling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: except court-authorized limited exceptions
+:LOCATOR: L.R. 9013-1.B, p. 55
+:END:
+#+begin_quote
+Unless otherwise provided by the Court, motions containing multiple requests for relief will not be permitted except for certain limited exceptions authorized by Paragraph 7 of the ECF Guidelines.
+#+end_quote
+File separate motions for separate requests for relief unless an authorized exception applies.
+
+** Limit opening motion briefs to 20 pages and replies to five pages
+:PROPERTIES:
+:RULE_ID: local-motion-brief-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief reply-memorandum
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: L.R. 9013-1.C, p. 55
+:END:
+#+begin_quote
+No brief longer than twenty (20) typewritten pages may be submitted without prior permission of the Court. Briefs exceeding fifteen (15) pages in length shall be accompanied by a table of contents showing headings or subheadings and by a table of authorities cited. Reply briefs are optional and not encouraged. A reply to a new matter raised in the response may be filed within five (5) days after the response is filed. Reply briefs shall not reargue the points and authorities included in the opening brief and shall be limited to five (5) typewritten pages in length.
+#+end_quote
+Obtain prior permission to file a brief over 20 pages; briefs over 15 pages need contents and authorities tables. A reply to new matter is due within five days and is limited to five pages.
+
+** Serve non-ECF recipients within two days and file service certificate within three days
+:PROPERTIES:
+:RULE_ID: local-motion-service-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: motion-service-deadline
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 2
+:UNIT: days
+:CONDITION: recipient is not a Registered Participant or is entitled to service under Bankruptcy Rules 9014(b) or 7004
+:LOCATOR: L.R. 9013-1.J.2, p. 57
+:END:
+#+begin_quote
+If the party entitled to notice or service is not a Registered Participant in the ECF System, or the party is entitled to service pursuant to Bankruptcy Rules 9014(b) and 7004, when a request for relief is filed, a filestamped copy of the request for relief shall be served by the movant upon all such parties entitled to receive notice thereof within two (2) days of the filing date. Movant shall file a certificate or affidavit of service within three (3) days after filing the request for relief in compliance with Local Rules 5005-1.D and 9007-1.D (which may be included in the request for relief).
+#+end_quote
+Serve the file-stamped motion within two days and file the service certificate or affidavit within three days after filing.
+
+** Upload unopposed-motion proposed order within 30 days after response deadline
+:PROPERTIES:
+:RULE_ID: local-unopposed-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:VALUE: 30
+:UNIT: days
+:LOCATOR: L.R. 9013-1.L.1, pp. 57–58
+:END:
+#+begin_quote
+If no objection or other response to a request for relief has been filed by the deadline for such filing, a proposed order should be uploaded to the Court’s ECF System within thirty (30) days after expiration of the deadline to file an objection or other response to a request for relief.
+#+end_quote
+Upload a proposed order within 30 days after the response deadline expires, and include the rule's required findings, relief description, service certification, and other provisions.
+
+** Prevailing party serves order and files service certificate
+:PROPERTIES:
+:RULE_ID: local-order-service
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-order-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 9013-1.L.3, p. 58
+:END:
+#+begin_quote
+Unless otherwise ordered by the court and except for orders dismissing a bankruptcy case, it is the duty of the prevailing party to serve all parties in interest entitled to notice of an order with a filestamped copy of the order electronically, or by mail, and file an appropriate certificate or affidavit of service in compliance with Local Rule 9007-1.D.
+#+end_quote
+Unless the Court orders otherwise, the prevailing party must serve the order on all parties entitled to notice and file a service certificate or affidavit.
+
+** Submit post-hearing proposed orders within 10 business days
+:PROPERTIES:
+:RULE_ID: local-post-hearing-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:VALUE: 10
+:UNIT: court-days
+:LOCATOR: L.R. 9013-1.L.4, p. 58
+:END:
+#+begin_quote
+All other proposed orders required to be submitted after a hearing must be submitted by the prevailing party within ten (10) business days after the announcement by the Court of its decision, unless a different deadline is set by the Court.
+#+end_quote
+The prevailing party must submit other post-hearing proposed orders within 10 business days after the Court announces its decision, unless the Court sets another deadline.
 
 * Verification
