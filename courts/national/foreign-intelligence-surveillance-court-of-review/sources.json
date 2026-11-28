@@ -1,0 +1,25 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fiscr",
+  "robots": {
+    "url": "https://www.fisc.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.fisc.uscourts.gov/fiscr_membership",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.fisc.uscourts.gov/FISCR",
+      "read": {"kind": "links", "match": "Rules%20of%20Procedure\\.pdf$"}
+    }
+  ],
+  "ignored": [],
+  "needs_browser": false,
+  "quirks": "The current membership page lists the three designated FISCR judges but does not link individual chambers pages. No individual judge procedures or case-number initials are published. The FISCR landing page links the consolidated Rules of Procedure PDF, updated through May 2018; no separate general-orders index was found. robots.txt allows these pages and sets Crawl-delay: 10 seconds."
+}
