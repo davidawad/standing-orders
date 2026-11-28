@@ -17,13 +17,299 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Chambers Guidelines set deadlines and procedures for remote appearances, withdrawals, continuances, hearing-calendar items, and § 362 motions. Remote appearances require a timely request and court approval; consensual continuances likewise take effect only when approved. The guidelines also describe trustee filings and attendance in Chapter 13 confirmation matters.
 
 * Rules
+** Comply with applicable hearing procedures before scheduled hearing
+:PROPERTIES:
+:RULE_ID: hearing-procedure-compliance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: Hearing Calendar, p. 1
+:END:
+#+begin_quote
+Parties must comply with SC LBR 9013-2, if applicable, prior to any scheduled hearing.
+#+end_quote
+Before any scheduled hearing, parties must comply with Local Bankruptcy Rule 9013-2 when it applies.
+
+** Request remote appearance through CM/ECF event
+:PROPERTIES:
+:RULE_ID: remote-appearance-request-method
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: Telephonic/Videoconference Participation, p. 1
+:END:
+#+begin_quote
+CM/ECF users must request to participate by telephone or videoconference by filing the “Request to Appear Remotely” event in CM/ECF (except as permitted by SC LBR 5005-4(c)).
+#+end_quote
+CM/ECF users request telephone or video participation through the specified event, subject to the stated rule exception.
+
+** Remote appearance request due no later than two business days before hearing
+:PROPERTIES:
+:RULE_ID: remote-appearance-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: business days
+:CASE_TYPES: bankruptcy
+:LOCATOR: Telephonic/Videoconference Participation, p. 1
+:END:
+#+begin_quote
+Such requests should be made as soon as possible, but no later than two (2) business days before the date of the hearing.
+#+end_quote
+Make a remote appearance request promptly and no later than two business days before the hearing.
+
+** EDSS remote request explains participation, evidence, and opposing-party consent
+:PROPERTIES:
+:RULE_ID: edss-remote-request-details
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: request made through EDSS
+:CASE_TYPES: bankruptcy
+:LOCATOR: Telephonic/Videoconference Participation, p. 1
+:END:
+#+begin_quote
+If a request is permitted and made via EDSS, it must include an explanation for the remote appearance request, the extent of the party or counsel’s participation at the hearing, whether evidence or testimony will be presented, and should advise that all opposing counsel/parties consent.
+#+end_quote
+An EDSS request explains why remote appearance is sought, the expected participation and evidence, and whether opposing counsel or parties consent.
+
+** Parties should attend in person unless remote appearance is approved
+:PROPERTIES:
+:RULE_ID: in-person-hearing-unless-approved
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: Telephonic/Videoconference Participation, p. 1
+:END:
+#+begin_quote
+Counsel and parties should anticipate attending the hearing in person unless the Court approves the request for remote appearance.
+#+end_quote
+Plan to attend in person unless the Court approves remote appearance.
+
+** Withdraw pleading without consent only before response or objection
+:PROPERTIES:
+:RULE_ID: withdrawal-before-response
+:TOPIC: other
+:PROPOSED_TOPIC: withdrawal-of-filing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: no response or objection has been filed
+:LOCATOR: Withdrawal, p. 1
+:END:
+#+begin_quote
+A proponent may withdraw a pleading before a response or objection is filed by using the “Withdrawal of Document” or the “Withdrawal from the Court Calendar” event in CM/ECF.
+#+end_quote
+Before any response or objection is filed, a proponent may withdraw using either specified CM/ECF event.
+
+** After a response or objection, withdraw only with all responding parties’ consent
+:PROPERTIES:
+:RULE_ID: withdrawal-after-response
+:TOPIC: other
+:PROPOSED_TOPIC: withdrawal-of-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: response or objection filed
+:LOCATOR: Withdrawal, p. 1
+:END:
+#+begin_quote
+If a response or objection is filed, withdrawal shall be made only with the consent of all responding parties, and the “Withdrawal from the Court Calendar” event in CM/ECF shall be used.
+#+end_quote
+After a response or objection, obtain consent from all responding parties and use the calendar-withdrawal event.
+
+** Consensual withdrawal of contested matter due by 10:00 a.m. business day before hearing
+:PROPERTIES:
+:RULE_ID: contested-matter-withdrawal-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: no later than 10:00 a.m. on preceding business day
+:CASE_TYPES: bankruptcy
+:LOCATOR: Withdrawal, p. 1
+:END:
+#+begin_quote
+The consensual withdrawal of a contested matter may be made by the proponent no later than 10:00 a.m. on the business day prior to the hearing.
+#+end_quote
+The proponent must complete a consensual contested-matter withdrawal by 10:00 a.m. on the preceding business day.
+
+** Consensual continuance request due by 10:00 a.m. business day before hearing and state date and reason
+:PROPERTIES:
+:RULE_ID: consensual-continuance-request
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: no later than 10:00 a.m. on preceding business day; propose available date and time and specific reason
+:CASE_TYPES: bankruptcy
+:LOCATOR: Continuance, p. 1
+:END:
+#+begin_quote
+A consensual continuance request may be made using the “Request for Continuance” event in CM/ECF. The request must be made as soon as possible and no later than 10:00 a.m. on the business day prior to the hearing, propose a date and time for the continued hearing from the dates available on the published calendar, and state the specific reason for the request.
+#+end_quote
+Submit the CM/ECF request promptly, no later than 10:00 a.m. the preceding business day, with a specific reason and an available proposed date and time.
+
+** Continuance is not effective until court order
+:PROPERTIES:
+:RULE_ID: continuance-effective-on-order
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: Continuance, p. 1
+:END:
+#+begin_quote
+Continuances are not effective until granted by Court order.
+#+end_quote
+A continuance request does not change the hearing date unless the Court grants it.
+
+** Nonconsensual continuance requires a filed and served written motion
+:PROPERTIES:
+:RULE_ID: contested-continuance-motion
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Continuance, p. 1
+:END:
+#+begin_quote
+Absent the consent of all parties in interest, a written motion requesting a continuance must be filed and served.
+#+end_quote
+Without unanimous consent of parties in interest, request a continuance by written motion and serve it.
+
+** Continuance motion reports consultation, reason, consent, proposed date, and counsel availability
+:PROPERTIES:
+:RULE_ID: continuance-motion-contents
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Continuance, p. 1
+:END:
+#+begin_quote
+The motion must report the movant’s good faith effort to consult with all
+#+end_quote
+The motion must report the movant’s good-faith effort to consult all opposing counsel.
+
+** Settlements and default or consent order requests due by 10:00 a.m. business day before hearing
+:PROPERTIES:
+:RULE_ID: settlement-and-consent-order-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: no later than 10:00 a.m. on preceding business day
+:CASE_TYPES: bankruptcy
+:LOCATOR: Other Calendar Management Deadlines, p. 2
+:END:
+#+begin_quote
+Settlements and requests for entry of orders by default or consent should be received by the Court as soon as possible but no later than 10:00 a.m. on the business day prior to the scheduled hearing.
+#+end_quote
+Submit settlements and default or consent order requests promptly and no later than 10:00 a.m. on the prior business day.
+
+** File no-response certification by 10:00 a.m. prior business day to remove § 362 motion from calendar
+:PROPERTIES:
+:RULE_ID: 362-no-response-certification-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-relief-from-stay
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: no timely response; no later than 10:00 a.m. on preceding business day
+:CASE_TYPES: bankruptcy
+:LOCATOR: Default of Motion for Relief from Stay, p. 2
+:END:
+#+begin_quote
+If no response to a request for relief pursuant to § 362 is timely filed, the movant may file the CM/ECF event “Certification of No Response and Request for 362 Default Order.” For removal from the calendar, the Certification must be filed no later than 10:00 a.m. on the business day prior to the hearing.
+#+end_quote
+If no timely response is filed, the movant may file the specified certification event; to remove the hearing from the calendar, file it by 10:00 a.m. on the preceding business day.
+
+** § 362 settlement-default filing specifies missed payments
+:PROPERTIES:
+:RULE_ID: 362-settlement-default-details
+:TOPIC: other
+:PROPOSED_TOPIC: default-relief
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-relief-from-stay
+:CASE_TYPES: bankruptcy
+:LOCATOR: Default of § 362 Settlement Order, p. 2
+:END:
+#+begin_quote
+In the event of default under the terms of a settlement order, a party may file the CM/ECF event “Default of 362 Settlement Order” and state the details of the default, including with specificity the payments that have not been received since entry of the settlement order.
+#+end_quote
+When reporting default under a § 362 settlement order, use the specified event and identify specifically each payment not received.
+
+** Trustee files confirmation recommendations after objection period and through hearing
+:PROPERTIES:
+:RULE_ID: chapter-13-trustee-recommendations
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: Chapter 13 Confirmation Hearings, p. 2
+:END:
+#+begin_quote
+The trustee shall file any recommendation or request on the CM/ECF docket beginning at the time the applicable objection period for any matter has passed and continuing to the date of the hearing, including making recommendations on the hearing record.
+#+end_quote
+The Chapter 13 trustee files recommendations and requests on the docket after the applicable objection period and through the hearing date.
+
+** Agreed Chapter 13 dispositions recorded and approved by judge
+:PROPERTIES:
+:RULE_ID: chapter-13-agreed-disposition
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: Chapter 13 Confirmation Hearings, p. 2
+:END:
+#+begin_quote
+Settlements, trustee recommendations, and other agreed-upon dispositions shall be noted on the Court’s record and approved by the judge at the appropriate time.
+#+end_quote
+Record agreed settlements, trustee recommendations, and other dispositions, which require judicial approval.
 
 * Verification
