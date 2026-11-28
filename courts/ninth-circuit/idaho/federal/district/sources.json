@@ -1,0 +1,124 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "idd",
+  "robots": {
+    "url": "https://www.id.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.id.uscourts.gov/district/judges/welcome.cfm?lni=422",
+      "read": {
+        "kind": "links",
+        "match": "^/district/judges/(welcome\\.cfm|[a-z-]+/)(\\?lni=[0-9]+)?$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amanda-k-brailsford",
+      "url": "https://www.id.uscourts.gov/district/judges/brailsford/",
+      "read": {
+        "kind": "links",
+        "match": "^/district/judges/brailsford/[^\"]+\\.cfm\\?lni=[0-9]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8615-david-charles-nye",
+      "url": "https://www.id.uscourts.gov/district/judges/nye/",
+      "read": {
+        "kind": "links",
+        "match": "^/district/judges/nye/[^\"]+\\.cfm\\?lni=[0-9]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3514-barry-lynn-winmill",
+      "url": "https://www.id.uscourts.gov/district/judges/winmill/",
+      "read": {
+        "kind": "links",
+        "match": "^/district/judges/winmill/[^\"]+\\.cfm\\?lni=[0-9]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-raymond-e-patricco",
+      "url": "https://www.id.uscourts.gov/district/judges/patricco/",
+      "read": {
+        "kind": "links",
+        "match": "^/district/judges/patricco/[^\"]+\\.cfm\\?lni=[0-9]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-debora-k-grasham",
+      "url": "https://www.id.uscourts.gov/district/judges/grasham/",
+      "read": {
+        "kind": "links",
+        "match": "^/district/judges/grasham/[^\"]+\\.cfm\\?lni=[0-9]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9218-candy-dale",
+      "url": "https://www.id.uscourts.gov/district/judges/dale/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.id.uscourts.gov/district/judges/General_Orders.cfm?lni=234",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Mediation_Program_Procedures_4303.pdf?Content_ID=4303",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_457_Re_Civil_Case_Assignment_4443.pdf?Content_ID=4443",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_458_Re_Social_Security_Case_Assignment_4444.pdf?Content_ID=4444",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Re_Master_Sealed_Event_4346.pdf?Content_ID=4346",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Renewal_of_General_Order_363_4130.pdf?Content_ID=4130",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Sealed_Filings_Related_to_Cooperation_in_Criminal__4122.pdf?Content_ID=4122",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Revised_Criminal_Process_Order_4050.pdf?Content_ID=4050",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Due_Process_Protections_Act_3714.pdf?Content_ID=3714",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Removing_sealed_documents_4513.pdf?Content_ID=4513",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Electronic_Case_Filing_3728.pdf?Content_ID=3728",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Disclosure_and_Discovery_-_Pro_Se_Prisoners_3171.pdf?Content_ID=3171",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Procedural_Rules_for_Prisoner_Civil_Case_3170.pdf?Content_ID=3170",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_467_Re_Court_Operations_During_Lapse_in_Appropr_4549.pdf?Content_ID=4549",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_464_Re_Court_Operations_During_Lapse_in_Appropr_4514.pdf?Content_ID=4514",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_465_Re_Staying_of_Civil_Cases_w_US_Attorney_4516.pdf?Content_ID=4516",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Updated_Court_Operations_During_the_COVID-19_Pande_4010.pdf?Content_ID=4010",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Fax_Filing_3729.pdf?Content_ID=3729",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Filings_Pursuant_to_Bailk_Reform_Act_3421.pdf?Content_ID=3421",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Extending_Time_to_File_Indictment_3639.pdf?Content_ID=3639",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Contemporaneous_Hearings_for_Immigration_Pleas_and_3349.pdf?Content_ID=3349",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Atty_Admission_Pro_Hac_Vice_-_ECF_Mandatory_1514.pdf?Content_ID=1514"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "brailsford": "new-amanda-k-brailsford",
+    "nye": "8615-david-charles-nye",
+    "winmill": "3514-barry-lynn-winmill",
+    "patricco": "new-raymond-e-patricco",
+    "grasham": "new-debora-k-grasham",
+    "dale": "9218-candy-dale"
+  },
+  "ignored": [
+    {
+      "url": "https://www.id.uscourts.gov/district/judges/dale/",
+      "reason": "The direct chambers path currently redirects to the court's not-found page; the court's judges index has no Dale page, so no standing orders could be fetched."
+    },
+    {
+      "url": "https://www.id.uscourts.gov/district/judges/General_Orders.cfm?lni=234",
+      "reason": "Administrative, historical, and unrelated orders in the index were skipped; fetched every current courtwide procedure relevant to case assignment, mediation, criminal procedure, filing, sealing, and prisoner litigation."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site serves server-rendered HTML with LNI query parameters. Judge practice pages are direct HTML subpages of each judge's section. District General Orders are grouped by category and distinguish current orders from historical or superseded entries. The old Candy Dale chambers route is gone; the court's 2022 recall-status release confirms she continued to receive cases, but the current judges index does not provide a Dale practice page. The site has no robots.txt content at the checked URL; downloads used a conservative 2-second delay."
+}
