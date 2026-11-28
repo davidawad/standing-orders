@@ -1,0 +1,76 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca6",
+  "robots": {
+    "url": "https://www.ca6.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca6.uscourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca6.uscourts.gov/rules-and-procedures",
+      "read": {
+        "kind": "links",
+        "match": "/(Full%20Rules%20w%20FRAP_0|Appendix|BriefsAppChecklist|Briefs%20Checklist|Guidelines%20for%20Audio%20and%20Video%20Files_|6CA%20Introduction%20to%20Brief%20QC%20Program%20%28002%29|Electronic_Device|TranscriptPolicy)\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/BapLocalRules_12.1.26.pdf",
+      "reason": "Bankruptcy Appellate Panel rules are for the separate BAP, not Sixth Circuit appeals."
+    },
+    {
+      "url": "http://www.uscourts.gov/rules-policies/current-rules-practice-procedure",
+      "reason": "Federal rules are external baseline rules, not a court-issued order."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/NOTICE.pdf",
+      "reason": "Rules Advisory Committee notice, not a practice rule or order."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/SecurityProcedures.pdf",
+      "reason": "Building access/security information, not case practice."
+    },
+    {
+      "url": "https://www.supremecourt.gov/filingandrules/rules_guidance.aspx",
+      "reason": "Supreme Court rules are external to this court."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/2023%20COA%20CJA%20Plan_7.13.2023.pdf",
+      "reason": "CJA administration plan, excluded as administrative."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/electronic_case_filing/Guide2.pdf",
+      "reason": "Transcript ordering and production guide, not a standing order or court practice rule."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/filing-without-attorney",
+      "reason": "General self-represented litigant information page; no separate order."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/NDA%20tutorial_0.pdf",
+      "reason": "Court reporter docket activity tutorial, not case practice."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/EcfAdministrativeOrderNo.08-01.pdf",
+      "reason": "Administrative electronic filing order; excluded as administrative."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/rules_procedures/AdministrativeOrder13-01.pdf",
+      "reason": "Administrative order; excluded as administrative."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judges page is a plain roster table and provides no judge profile or chambers-rules links. It lists sitting circuit judges only. The Rules and Procedures page groups court-issued filing and practice PDFs with unrelated guides and administrative items; the recipe matches the practice documents collected here. The HTML uses nested anchors around detail-page and PDF links. Case initials and courtroom numbers are not published on these pages."
+}
