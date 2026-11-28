@@ -1,0 +1,74 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ncwb",
+  "robots": {
+    "url": "https://www.ncwb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ncwb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8869-laura-t-beyer",
+      "url": "https://www.ncwb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8870-george-r-hodges",
+      "url": "https://www.ncwb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ashley-austin-edwards",
+      "url": "https://www.ncwb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ncwb.uscourts.gov/court-procedures",
+      "read": {
+        "kind": "links",
+        "match": "/(ch11_cash_collateral_guidelines|Proposed%20Order%20Instructions%20-%20For%20Atty%5B55%5D|Ch13Plandocketevnt2018|guidelines_for_compensation|Ch%2015%20case%20atty%20case%20opening|ch13_dschg_aty|ch13_dschg_tr|Redact_Restrict%20Public%20Access%20-%20Website\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ncwb.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "/(AO1110|AO1088)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ncwb.uscourts.gov/scheduling-hearings",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [],
+  "quirks": "The shared Chambers Information page lists the sitting judges and provides no judge-specific order links. Court Procedures links court-wide filing and case-management guidelines; the administrative-order index is explicitly partial and includes only orders with direct impact on overall case administration. The published AO PDFs use numbered filenames; newer PACER-exemption orders and case-assignment AO 1102 are not practice rules and were skipped. Robots requests a 10-second crawl delay; set FETCH_DELAY=10 when fetching."
+}
