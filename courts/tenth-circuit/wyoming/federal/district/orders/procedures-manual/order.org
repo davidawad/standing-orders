@@ -17,13 +17,280 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The manual governs CM/ECF filing, service, signatures, restricted documents, and docket procedures in civil and criminal cases. It sets ECF timing, size, credential, service, and proposed-order requirements and describes paper filing exceptions. Parties remain responsible for legibility, privacy redactions, and service on parties who do not use ECF.
 
 * Rules
+** Electronic filing generally required
+:PROPERTIES:
+:RULE_ID: ecf-pdf-requirement
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.B, p. 2
+:END:
+#+begin_quote
+Unless otherwise permitted by these administrative procedures, by local rule, or by a general order of the Court, all new civil and criminal cases filed on or after June 1, 2006, shall be e-filed cases. Documents shall be filed electronically in a PDF format using the CM/ECF system found at https://ecf.wyd.uscourts.gov.
+#+end_quote
+File documents electronically as PDFs unless an exception applies.
+
+** Pro se parties do not use ECF
+:PROPERTIES:
+:RULE_ID: pro-se-no-ecf
+:TOPIC: pro-se
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D.iii, p. 2
+:END:
+#+begin_quote
+Pro Se parties may not use ECF to file documents. All documents excluding initiating documents may be conventionally filed or e-mailed to wydnewcase@wyd.uscourts.gov and must have an original signature.
+#+end_quote
+Pro se parties file conventionally or by the designated email with an original signature.
+
+** Sealed and in-camera documents filed conventionally
+:PROPERTIES:
+:RULE_ID: sealed-documents-conventional
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D.vii, p. 3
+:END:
+#+begin_quote
+Any document sought to be filed under seal or submitted for In Camera Review shall be filed conventionally.
+#+end_quote
+File sealed and in-camera documents conventionally.
+
+** ECF PDF size limits
+:PROPERTIES:
+:RULE_ID: ecf-size-limits
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.E.ii, p. 3
+:END:
+#+begin_quote
+The size limit for each PDF file/document filed in ECF is eighty (80) megabytes. The maximum merge document size is one hundred fifty (150) megabytes.
+#+end_quote
+Individual files may not exceed 80 MB and merged files 150 MB.
+
+** Restrict ECF credential use
+:PROPERTIES:
+:RULE_ID: password-use-restrictions
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II.F.iii.a, p. 5
+:END:
+#+begin_quote
+No attorney shall permit or cause to permit his or her PACER login/password to be used by anyone other than a person whom the attorney has authorized to file on the attorney’s behalf.
+#+end_quote
+Do not allow unauthorized use of filing credentials.
+
+** Attorney responsibility for filings
+:PROPERTIES:
+:RULE_ID: attorney-filing-responsibility
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II.F.iii.b, p. 5
+:END:
+#+begin_quote
+An attorney is responsible for all documents filed using his or her login/password and is subject to sanctions under Fed. R. Civ. P. 11.
+#+end_quote
+The attorney is responsible for documents filed under the attorney’s credentials.
+
+** Update contact information
+:PROPERTIES:
+:RULE_ID: update-pacer-address
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II.F.iii.d, p. 5
+:END:
+#+begin_quote
+An attorney who’s physical or e-mail address changes shall, within ten days, update contact information via PACER.
+#+end_quote
+Update contact information within ten days after an address change.
+
+** ECF deadline is midnight Mountain Time
+:PROPERTIES:
+:RULE_ID: filing-time-midnight-mountain
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.G.i, p. 6
+:END:
+#+begin_quote
+A document will be deemed timely filed in ECF if it is filed prior to 12:00 am midnight (Mountain Time) on its due date, unless otherwise specified by the Court.
+#+end_quote
+File by midnight Mountain Time unless the court orders otherwise.
+
+** Filer-side problems do not excuse late filing
+:PROPERTIES:
+:RULE_ID: filing-system-failure-excuse
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.G.ii, p. 6
+:END:
+#+begin_quote
+Problems on the filer’s end, such as broadband/DSL/5G net access line problems, problems with the filer’s Internet Service Provider, or hardware/software problems, will not constitute a technical failure under these procedures, nor excuse an untimely filing.
+#+end_quote
+Filer-side technical problems do not excuse an untimely filing.
+
+** Complaint service follows Rule 4
+:PROPERTIES:
+:RULE_ID: complaint-service-rule-4
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: III.B, p. 10
+:END:
+#+begin_quote
+A party may not serve a Complaint electronically. Service must be in accordance with Fed. R. Civ. P. 4.
+#+end_quote
+Do not serve a complaint electronically; follow Rule 4.
+
+** No counsel substitution without written order
+:PROPERTIES:
+:RULE_ID: counsel-substitution-approval
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.D.iii, p. 10
+:END:
+#+begin_quote
+There shall be no substitution of counsel without prior approval of the Court by written order.
+#+end_quote
+Obtain written approval before substitution.
+
+** Proposed order with non-dispositive motions
+:PROPERTIES:
+:RULE_ID: proposed-order-nondispositive-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: III.F, p. 11
+:END:
+#+begin_quote
+A proposed order shall be submitted with all non-dispositive motions.
+#+end_quote
+Submit a proposed order with each non-dispositive motion.
+
+** NEF serves ECF participants
+:PROPERTIES:
+:RULE_ID: nef-service
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.G.ii, p. 11
+:END:
+#+begin_quote
+The NEF shall constitute service of the document.
+#+end_quote
+The ECF notice constitutes service.
+
+** Paper service on non-ECF parties
+:PROPERTIES:
+:RULE_ID: paper-service-non-ecf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.G.iv, p. 11
+:END:
+#+begin_quote
+Filers are required to serve paper copies of any electronically filed pleading, document, or proposed order on parties not registered for ECF in accordance with the Federal Rules.
+#+end_quote
+Serve paper copies on parties not registered for ECF.
+
+** File trial documents in ECF
+:PROPERTIES:
+:RULE_ID: trial-document-electronic-filing
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.J, p. 13
+:END:
+#+begin_quote
+Trial documents such as proposed jury instructions, exhibit lists, and proposed voir dire questions shall be electronically filed in ECF so that their filing can be part of the official record.
+#+end_quote
+File trial documents electronically for the official record.
+
+** No compound pleadings
+:PROPERTIES:
+:RULE_ID: separate-docket-entries
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.K.iii, p. 13
+:END:
+#+begin_quote
+Compound Pleadings are not allowed. Each pleading needs to be filed as a separate entry. For example: a motion and memorandum should be filed as stand-alone pleadings and not combined into one event.
+#+end_quote
+File each pleading separately.
+
+** Retain signed source documents
+:PROPERTIES:
+:RULE_ID: paper-retention-signed-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.K.iii, p. 9
+:END:
+#+begin_quote
+Documents (a) that are electronically filed and (b) that require signatures, other than or in addition to that of the filer (e.g., affidavits), must be maintained in paper form by the filer until two years after all time periods for appeal expire and all appeals are final.
+#+end_quote
+Retain paper originals through the appeal-retention period.
+
+** Confirm multiple signatures
+:PROPERTIES:
+:RULE_ID: multiple-signature-authorization
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.J.v, p. 8
+:END:
+#+begin_quote
+When a stipulation or other document (e.g., a joint motion or joint exhibit list) requires two or more signatures: filer shall confirm that the content of the document is acceptable to all signatories by obtaining a (1) written, (2) e- mailed, or (3) facsimile authorization from counsel;
+#+end_quote
+Obtain written, email, or fax authorization from each signatory’s counsel.
+
+** Obtain ink signatures from non-attorneys
+:PROPERTIES:
+:RULE_ID: nonattorney-ink-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.J.vi, p. 8
+:END:
+#+begin_quote
+If a document requires a signature other than that of the filer (e.g., an affidavit), the filer must obtain the ink signature of the signatory on the paper document.
+#+end_quote
+Obtain and retain an ink-signed original for non-attorney signatories.
+
 
 * Verification
