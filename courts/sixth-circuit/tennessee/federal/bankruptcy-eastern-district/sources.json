@@ -1,0 +1,95 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "tneb",
+  "robots": {
+    "url": "https://www.tneb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tneb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/content/hon-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8953-suzanne-h-bauknight",
+      "url": "https://www.tneb.uscourts.gov/content/hon-suzanne-h-bauknight",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tneb/files/(sample_pretrial_order_updated_october_2025_0\\.docx|guidance_on_bifurcated_%26_unbundled_services_in_chapter_7_cases\\.pdf|Telephonic%20Appearance%20Requirements%202024\\.Bauknight\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8956-nicholas-w-whittenburg",
+      "url": "https://www.tneb.uscourts.gov/content/hon-nicholas-w-whittenburg",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tneb/files/InfoTeleHearing-Teams\\.NWW__0\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rachel-ralston-mancl",
+      "url": "https://www.tneb.uscourts.gov/content/hon-rachel-ralston-mancl",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tneb/files/(telephonic%20participation\\.pdf|Service%20of%20Chapter%2013%20Plans%20for%20Cases%20mlc%20march%202025\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tneb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/tneb/files/(Gen\\.%20Order%202024-(03|05).*\\.pdf|General%20Order%202025-01\\.pdf|General%20Order%202026-(02|05|06|07).*\\.pdf)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.tneb.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tneb.uscourts.gov/sites/tneb/files/Amended%20General%20Order%202026-04%20re%20ECF%201.9%20upgrade.pdf",
+      "reason": "Temporary alternative filing during the October 2026 ECF upgrade; the temporary period has ended."
+    },
+    {
+      "url": "https://www.tneb.uscourts.gov/sites/tneb/files/General%20Order%202026-04%20In%20re%20ECF%201.9%20upgrade.pdf",
+      "reason": "Original temporary alternative filing order, superseded by the amended order and expired after the October 2026 upgrade."
+    },
+    {
+      "url": "https://www.tneb.uscourts.gov/sites/tneb/files/General%20Order%202026-03%20BNC%20Interruption%20Final.pdf",
+      "reason": "Temporary BNC interruption order; later General Order 2026-05 restored service and ended temporary procedures."
+    },
+    {
+      "url": "https://www.tneb.uscourts.gov/file/general-order-2026-01-lbr-attachmentpdf",
+      "reason": "Proposed local-rule amendments, not an issued order."
+    },
+    {
+      "url": "https://www.tneb.uscourts.gov/sites/tneb/files/General%20Order%202024-04%2C%20In%20Re%20Proposed%20Amendments%20to%20Local%20Rules%20%28Combined%29.pdf",
+      "reason": "Proposed local-rule amendments, not an issued order."
+    },
+    {
+      "url": "https://www.tneb.uscourts.gov/sites/tneb/files/local_rules/TNEB_Local_Rules.pdf",
+      "reason": "Consolidated local rules, not a standing or general order; amendments and the December 1, 2026 replacement are collected from the General Orders index."
+    },
+    {
+      "url": "https://www.tneb.uscourts.gov/sites/tneb/files/Notice_of_Local_Rules_Committee_2026.pdf",
+      "reason": "Rules committee notice, not a standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal court site. The homepage is the court-maintained judges index and lists the sitting judges; Judge pages link directly to PDF/DOCX procedures and forms. robots.txt specifies a 10-second crawl delay. General Order 2026-06 amends and replaces previous practice rules effective 2026-12-01, except General Orders 2024-03, 2026-02, and 2026-05; those exceptions are retained."
+}
