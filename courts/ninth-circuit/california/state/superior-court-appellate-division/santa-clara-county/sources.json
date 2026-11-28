@@ -1,0 +1,19 @@
+{
+  "schema":"standing-orders.sources/1",
+  "court_id":"calappdeptsuper-santaclara",
+  "robots":{"url":"https://santaclara.courts.ca.gov/robots.txt","checked":"2026-11-28","allows":true,"crawl_delay_s":0},
+  "pages":[
+    {"role":"judges","url":"https://santaclara.courts.ca.gov/divisions/appellate-division","read":{"kind":"manual","urls":[]}},
+    {"role":"orders-index","url":"https://santaclara.courts.ca.gov/divisions/appellate-division","read":{"kind":"links","match":"^/system/files/rules/appellate_1\\.pdf$"}},
+    {"role":"court-orders-index","url":"https://santaclara.courts.ca.gov/general-information/local-rules-court","read":{"kind":"links","match":"^/system/files/general/(standing-order-use-recording-devices-courthouse-facilities\\.pdf|expressive-activity-order\\.pdf|code-professionalism\\.pdf|resolution-and-general-order-re-mandatory-electronic-filing\\.pdf)$"}}
+  ],
+  "ignored":[
+    {"url":"https://santaclara.courts.ca.gov/system/files/rules/appellate_1.pdf","reason":"Current local appellate procedural rules, not a standing order; the related pages list no judge-specific orders."},
+    {"url":"https://santaclara.courts.ca.gov/system/files/general/standing-order-re-temporary-judges-fjcc-081823.pdf","reason":"Temporary judge assignment policy for trial calendars, not appellate panel practice."},
+    {"url":"https://santaclara.courts.ca.gov/system/files/general/standing-orderon-fees-stated-traffic-notices03-12-19.pdf","reason":"Traffic citation fee order, not appellate panel practice."},
+    {"url":"https://santaclara.courts.ca.gov/system/files/general/general-order-re-operation-electronic-recording-equipment-declaration-rebecca-j-fleming-11-14-24.pdf","reason":"Order for specified trial proceedings involving fundamental liberty interests, not appellate panel practice."},
+    {"url":"https://santaclara.courts.ca.gov/system/files/general/recission-general-order-re-er.pdf","reason":"Order rescinds an earlier general order and carries no present procedural requirements."}
+  ],
+  "needs_browser":false,
+  "quirks":"The appellate panel is listed on the Appellate Division page and sits in Dept. 66 at the Family Justice Center Courthouse. It links the current local appellate rules; no judge-specific practice orders are published there. The local-rules page contains court-wide orders; only general court conduct/e-filing rules apply to appeals."
+}
