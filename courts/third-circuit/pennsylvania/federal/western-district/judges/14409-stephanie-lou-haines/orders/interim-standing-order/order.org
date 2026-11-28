@@ -17,13 +17,233 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The interim order requires requests to the Court by motion and limits staff communications to administrative matters. It sets procedures for telephone conferences, routine and Rule 12 motions, briefing, oral argument, and discovery disputes.
 
 * Rules
+** Communicate with the Court by motion, not correspondence
+:PROPERTIES:
+:RULE_ID: motion-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: A, p. 1
+:END:
+#+begin_quote
+Communications with the Court shall be in the form of motions (rather than letters to Chambers), accompanied by proposed orders specifying the relief requested.
+#+end_quote
+Requests to the Court must be made by motion with a proposed order; counsel may not send correspondence unless Judge Haines requests or approves it.
+
+** Limit law clerk communications to administrative matters
+:PROPERTIES:
+:RULE_ID: staff-admin-only
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: B, p. 1
+:END:
+#+begin_quote
+Parties may communicate with law clerks concerning administrative matters, but not the merits of a case.
+#+end_quote
+Parties may ask law clerks about administration, including case status, but not merits.
+
+** Request telephone participation at least two days before a conference
+:PROPERTIES:
+:RULE_ID: telephone-conference-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: C, p. 1
+:END:
+#+begin_quote
+Attorneys and parties shall fax a request to participate by telephone to (814) 691-6001 at least two (2) days prior to the scheduled conference.
+#+end_quote
+Each attorney and party seeking telephone participation must fax a request at least two days before the conference; settlement and final pretrial conferences are not telephonic unless ordered otherwise.
+
+** Initiate permitted telephone conferences after all parties are connected
+:PROPERTIES:
+:RULE_ID: telephone-conference-initiation
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: C, p. 1
+:END:
+#+begin_quote
+When a telephone conference is permitted, counsel shall initiate the conference by calling chambers at (814) 691-6297 only after all parties are on the line.
+#+end_quote
+Counsel must wait until all parties are connected before calling chambers to begin the conference.
+
+** Include required information and party positions in motions
+:PROPERTIES:
+:RULE_ID: motion-content-and-conferral
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: D, p. 1
+:END:
+#+begin_quote
+A motion should consist of a document setting forth, in a short and plain statement, the specific relief sought, the factual and legal grounds for the relief sought, and shall affirmatively state whether the motion has been discussed with all other parties and their position as to the relief sought.
+#+end_quote
+A motion must state the requested relief and its factual and legal grounds, and report whether the other parties were consulted and their positions.
+
+** Accompany each motion with a separate proposed order
+:PROPERTIES:
+:RULE_ID: motion-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: D, p. 1
+:END:
+#+begin_quote
+Each and every motion shall be accompanied by a separate proposed Order of Court.
+#+end_quote
+Every motion must include a separate proposed order specifying the relief requested.
+
+** Respond to dispositive and nondispositive motions on the usual schedule
+:PROPERTIES:
+:RULE_ID: response-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:LOCATOR: D, p. 1
+:END:
+#+begin_quote
+Parties are generally given twenty-one (21) days to file a response to a dispositive motion and fourteen (14) days to respond to a non-dispositive motion, unless otherwise ordered by the Court.
+#+end_quote
+Responses are generally due within 21 days for dispositive motions and 14 days for nondispositive motions, unless the Court orders otherwise.
+
+** File dispositive motion replies within seven days
+:PROPERTIES:
+:RULE_ID: dispositive-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:LOCATOR: D, p. 2
+:END:
+#+begin_quote
+Replies to a dispositive motion should be filed within seven (7) days.
+#+end_quote
+A reply to a dispositive motion is due within seven days.
+
+** Do not file replies to nondispositive motions without leave
+:PROPERTIES:
+:RULE_ID: no-nondispositive-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: civil
+:CONDITION: unless leave of court is granted
+:LOCATOR: D, p. 2
+:END:
+#+begin_quote
+No replies are permitted to non-dispositive motions except by leave of court.
+#+end_quote
+A reply to a nondispositive motion requires leave of Court.
+
+** Confer before routine motions and include available dates for continuances
+:PROPERTIES:
+:RULE_ID: routine-motion-conferral-and-dates
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: E, p. 2
+:END:
+#+begin_quote
+For routine motions (including motions for leave to amend the pleadings, extensions of time, or continuances), counsel for movant must confer with opposing counsel to obtain consent, and state in the motion whether consent was obtained.
+#+end_quote
+For routine motions, movant’s counsel must seek consent and report whether it was obtained; continuance motions must provide at least two proposed dates and times when all counsel are available.
+
+** Confer before filing a civil Rule 12 motion
+:PROPERTIES:
+:RULE_ID: rule-12-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:CONDITION: party elects to file a Rule 12 motion
+:LOCATOR: F, p. 2
+:END:
+#+begin_quote
+In a civil case, if a party elects to file a Rule 12 motion, counsel for the movant shall meet and confer with opposing counsel before filing the motion to determine if any purported defects with the complaint can be cured.
+#+end_quote
+Before filing a civil Rule 12 motion, movant’s counsel must discuss whether the alleged pleading defects can be cured.
+
+** Include a good-faith conference certificate with a motion to dismiss
+:PROPERTIES:
+:RULE_ID: motion-to-dismiss-certificate
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: F, p. 2
+:END:
+#+begin_quote
+Any motion to dismiss must come with a certificate stating that the movant has made a good faith effort to confer with opposing counsel to determine whether the identified pleading deficiencies may be cured by amendment.
+#+end_quote
+A civil motion to dismiss must include a certificate describing good-faith conferral about curing pleading deficiencies.
+
+** Keep motion briefs within 25 pages
+:PROPERTIES:
+:RULE_ID: brief-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: G, p. 2
+:END:
+#+begin_quote
+Briefs shall not exceed 25 pages, excluding tables.
+#+end_quote
+Briefs are limited to 25 pages, excluding tables.
+
+** Contact chambers before filing discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-conference-first
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+No discovery related motions are to be filed until after the conference.
+#+end_quote
+After good-faith conferral, contact chambers to schedule a telephonic conference before filing a discovery motion.
 
 * Verification

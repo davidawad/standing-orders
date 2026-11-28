@@ -17,13 +17,157 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The initial scheduling order places civil cases under Local Rule 16.1 and sets the case-specific deadlines for pleadings, disclosures, discovery, experts, ADR, and motions. Parties must confer with clients about settlement authority, submit a proposed final scheduling order before the post-discovery conference, and follow the order’s motion, ADR, clawback, and discovery dispute procedures.
 
 * Rules
+** Confer with clients about settlement authority before status conferences
+:PROPERTIES:
+:RULE_ID: client-settlement-authority-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: opening paragraph, p. 1
+:END:
+#+begin_quote
+counsel shall confer with their clients prior to the Post-Discovery Status Conference, or any other status conference, in order to obtain authority for the purpose of participating in settlement negotiations to be conducted by the Court.
+#+end_quote
+Counsel must confer with clients before status conferences to obtain settlement authority.
+
+** Serve discovery requests in time for responses before discovery closes
+:PROPERTIES:
+:RULE_ID: discovery-service-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:LOCATOR: A.5, p. 1
+:END:
+#+begin_quote
+All interrogatories, notices of deposition, requests for admissions and requests for production shall be served within sufficient time to allow responses to be completed and filed prior to the close of discovery.
+#+end_quote
+Serve discovery requests early enough for responses to be completed and filed before discovery closes.
+
+** Submit a proposed final scheduling order seven days before the post-discovery conference
+:PROPERTIES:
+:RULE_ID: proposed-final-scheduling-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: A.8, p. 2
+:END:
+#+begin_quote
+Seven days prior to the date of the Post Discovery Status Conference, counsel and unrepresented parties are jointly responsible for submitting to the Court a proposed Final Scheduling Order
+#+end_quote
+Counsel and unrepresented parties jointly submit the proposed final scheduling order seven days before the post-discovery status conference, with the listed motion, pretrial, and trial dates.
+
+** Provide settlement authority at ADR when insurance may cover the claims
+:PROPERTIES:
+:RULE_ID: adr-insurer-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:CONDITION: insurance proceeds could cover any part of a settlement or verdict
+:LOCATOR: ADR, p. 3
+:END:
+#+begin_quote
+A representative of any insurance carrier which may be responsible, in whole or in part, for any portion of the claims alleged and who has full, unilateral settlement authority must attend any ADR proceeding in person if insurance proceeds could cover any portion of a settlement or verdict.
+#+end_quote
+An insurer representative with full unilateral settlement authority must attend ADR in person when insurance may cover any part of a settlement or verdict.
+
+** Notify receiving parties promptly about inadvertent privileged disclosure
+:PROPERTIES:
+:RULE_ID: clawback-notice
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Clawback (a), p. 3
+:END:
+#+begin_quote
+The producing party shall promptly notify all receiving parties of the inadvertent production of any privileged or trial preparation material.
+#+end_quote
+A producing party must promptly notify all recipients after inadvertently producing privileged or work product material.
+
+** Retrieve and sequester inadvertently disclosed privileged material
+:PROPERTIES:
+:RULE_ID: clawback-sequester
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Clawback (b), p. 3
+:END:
+#+begin_quote
+Upon receiving notice of such inadvertent production, any receiving party shall immediately retrieve all copies of the inadvertently disclosed material and sequester such material pending a resolution of the producing party’s claim either by the Court or by agreement of the parties.
+#+end_quote
+After notice, receiving parties must retrieve and sequester all copies until the claim is resolved.
+
+** Move to resolve a privilege claim within 30 days
+:PROPERTIES:
+:RULE_ID: clawback-resolution-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: Clawback (c), p. 3
+:END:
+#+begin_quote
+If the parties cannot agree as to the claim of privilege or protected status, the producing party shall move the Court for a resolution within 30 days of the notice set forth in subparagraph (a).
+#+end_quote
+If the parties cannot agree, a motion for resolution must be made within 30 days of notice; a receiving party’s motion is subject to the same limit.
+
+** Confer in good faith before seeking court intervention in discovery disputes
+:PROPERTIES:
+:RULE_ID: discovery-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Procedure Governing Discovery Disputes, p. 4
+:END:
+#+begin_quote
+In the event a dispute arises over a discovery request, all counsel are required to confer in good faith in an effort to resolve the issue without court intervention.
+#+end_quote
+Counsel must attempt in good faith to resolve a discovery dispute before involving the Court.
+
+** Contact chambers before filing a discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-conference-before-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Procedure Governing Discovery Disputes, p. 4
+:END:
+#+begin_quote
+No discovery related motions are to be filed until after the conference.
+#+end_quote
+After unsuccessful informal resolution, contact chambers for a telephonic conference before filing a discovery motion.
 
 * Verification
