@@ -17,13 +17,212 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This ANDA scheduling order sets patent disclosure, discovery, expert, claim-construction, dispositive-motion, and pretrial deadlines. It specifies early disclosure obligations, dispute procedures, claim-construction briefing, and trial preparation for ANDA cases.
 
 * Rules
+** Initial disclosures due within five days
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+within five (5) days of the date this Order is entered by
+#+end_quote
+Serve initial disclosures within five days after entry of the order.
+** Submit protective-order proposal within ten days
+:PROPERTIES:
+:RULE_ID: protective-order
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+counsel should confer and attempt to reach an agreement on a proposed form of order and submit it to the Court within ten (10) days
+#+end_quote
+Confer and submit an agreed protective-order proposal within ten days.
+** Electronically file redacted sealed document within seven days
+:PROPERTIES:
+:RULE_ID: redacted-sealed-documents
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+a redacted version of any sealed document must be filed electronically within seven (7) days of the filing of the sealed document.
+#+end_quote
+File the redacted version electronically within seven days.
+** Provide two double-sided courtesy copies
+:PROPERTIES:
+:RULE_ID: courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: copies
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+The parties shall provide to the Court two (2) courtesy copies
+#+end_quote
+Provide two double-sided courtesy copies of briefs and supporting papers.
+** Include limine requests in pretrial order
+:PROPERTIES:
+:RULE_ID: limine-pretrial-order
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Motions in Limine
+:END:
+#+begin_quote
+Motions in limine shall not be separately filed. All in limine requests and responses thereto shall be set forth in the proposed pretrial order.
+#+end_quote
+Include requests and responses in the pretrial order, not separate filings.
+** Limit each side to three limine requests
+:PROPERTIES:
+:RULE_ID: limine-limit
+:TOPIC: motions-in-limine
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 3
+:UNIT: copies
+:LOCATOR: Motions in Limine
+:END:
+#+begin_quote
+Each SIDE shall be limited to three (3) in limine requests
+#+end_quote
+Each side may make up to three limine requests unless permitted otherwise.
+** File proposed final pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Pretrial Conference
+:END:
+#+begin_quote
+the parties shall file a joint proposed final pretrial order
+#+end_quote
+File the joint proposed final pretrial order by the specified pretrial deadline.
+** Applications by written motion
+:PROPERTIES:
+:RULE_ID: written-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Applications by Motion
+:END:
+#+begin_quote
+any application to the Court shall be by written motion
+#+end_quote
+Submit applications to the court by written motion.
+** Identify accused products and patents
+:PROPERTIES:
+:RULE_ID: disclose-accused-products
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+Plaintiff shall identify the accused product(s) [or method(s)] and asserted patent(s).
+#+end_quote
+By the date set in the scheduling order, the plaintiff identifies accused products and asserted patents.
+** Serve infringement contentions
+:PROPERTIES:
+:RULE_ID: anda-infringement-contentions
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7(c)
+:END:
+#+begin_quote
+Plaintiff shall provide its final infringement contentions.
+#+end_quote
+The plaintiff must provide final infringement contentions by the designated date.
+** Serve invalidity contentions
+:PROPERTIES:
+:RULE_ID: anda-invalidity-contentions
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7(d)
+:END:
+#+begin_quote
+Defendant shall provide its final invalidity contentions.
+#+end_quote
+The defendant must provide final invalidity contentions by the designated date.
+** Serve claim construction briefs
+:PROPERTIES:
+:RULE_ID: claim-construction-briefing
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: ¶ 12
+:END:
+#+begin_quote
+Plaintiff shall serve, but not file, its opening brief, not to exceed 20 pages
+#+end_quote
+Serve, but do not file, claim-construction briefs subject to the listed party-specific page limits.
+** Limit discovery letters to three pages
+:PROPERTIES:
+:RULE_ID: dispute-letter-three-pages
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: ¶ 8(g)
+:END:
+#+begin_quote
+a letter not to exceed three (3) pages in 12-point font
+#+end_quote
+Discovery dispute letters are limited to three pages and must use 12-point font.
+** Provide pretrial-order courtesy copies
+:PROPERTIES:
+:RULE_ID: pretrial-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 2
+:UNIT: copies
+:LOCATOR: Pretrial Conference
+:END:
+#+begin_quote
+The parties shall provide the Court two (2) double-sided courtesy copies of the joint proposed final pretrial order
+#+end_quote
+Provide two double-sided courtesy copies with a table of contents and numbered paragraphs.
 
 * Verification
