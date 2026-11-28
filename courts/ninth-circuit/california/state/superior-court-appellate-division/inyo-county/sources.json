@@ -1,0 +1,40 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-inyo",
+  "robots": {
+    "url": "https://www.inyo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.inyo.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.inyo.courts.ca.gov/views/news",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.inyo.courts.ca.gov/news/standing-order-re-use-recording-and-photography-devices-courthouse-facilities"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.inyo.courts.ca.gov/forms-filings/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The homepage lists both sitting judges but the site has no separate judicial officers or chambers pages. The news index contains courtwide standing orders; local rules are posted on the Local Rules page. No judge-specific orders were linked from the checked pages."
+}
