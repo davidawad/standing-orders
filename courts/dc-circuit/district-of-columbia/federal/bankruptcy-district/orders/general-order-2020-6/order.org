@@ -17,13 +17,199 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: dcb/orders/general-order-2020-01
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order adopts SBRA-related interim Bankruptcy Rules, including the CARES Act revision to Interim Rule 1020, effective April 22, 2020. The attached rules address debtor designations, supplemental schedules, reporting, plan filings and elections, and other bankruptcy procedures; the preexisting federal and local rules continue except where inconsistent.
 
 * Rules
+** Identify chapter 11 debtor status
+:PROPERTIES:
+:RULE_ID: chapter-11-status-designation
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: Interim Rule 1020(a), p. 4
+:END:
+#+begin_quote
+In a voluntary chapter 11 case, the debtor shall state in the petition whether the debtor is a small business debtor or a debtor as defined in § 1182(1) of the Code and, if the latter, whether the debtor elects to have subchapter V of chapter 11 apply.
+#+end_quote
+A voluntary chapter 11 debtor must state the debtor’s small-business or § 1182(1) status in the petition and state whether it elects subchapter V when applicable.
+** File chapter 11 status statement in involuntary cases
+:PROPERTIES:
+:RULE_ID: involuntary-chapter-11-status
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :CONDITION: within 14 days after order for relief
+:LOCATOR: Interim Rule 1020(a), p. 4
+:END:
+#+begin_quote
+In an involuntary chapter 11 case, the debtor shall file within 14 days after entry of the order for relief a statement as to whether the debtor is a small business debtor or a debtor as defined in § 1182(1) of the Code and, if the latter, whether the debtor elects to have subchapter V of chapter 11 apply.
+#+end_quote
+In an involuntary case, the debtor must file the status and election statement within 14 days after the order for relief.
+** Object to debtor designation by deadline
+:PROPERTIES:
+:RULE_ID: objection-to-debtor-designation
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :CONDITION: by later of 30 days after § 341 meeting or amended statement
+:LOCATOR: Interim Rule 1020(b), p. 5
+:END:
+#+begin_quote
+The United States trustee or a party in interest may file an objection to the debtor’s statement under subdivision (a) no later than 30 days after the conclusion of the meeting of creditors held under § 341(a) of the Code, or within 30 days after any amendment to the statement, whichever is later.
+#+end_quote
+The United States trustee or a party in interest may object by the later of 30 days after the § 341 meeting or 30 days after an amended statement.
+** Serve status objection or determination request on listed entities
+:PROPERTIES:
+:RULE_ID: serve-status-objection
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 1020(c), p. 5
+:END:
+#+begin_quote
+Any objection or request for a determination under this rule shall be governed by Rule 9014 and served on: the debtor; the debtor’s attorney; the United States trustee; the trustee; the creditors included on the list filed under Rule 1007(d) or, if a committee has been appointed under § 1102(a)(3), the committee or its authorized agent; and any other entity as the court directs.
+#+end_quote
+Serve a designation objection or determination request on each listed recipient under Rule 9014.
+** Report acquired property on supplemental schedule
+:PROPERTIES:
+:RULE_ID: supplemental-schedule-property
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :CONDITION: within 14 days after learning of covered property
+:LOCATOR: Interim Rule 1007(h), pp. 2-3
+:END:
+#+begin_quote
+If, as provided by § 541(a)(5) of the Code, the debtor acquires or becomes entitled to acquire any interest in property, the debtor shall within 14 days after the information comes to the debtor’s knowledge or within such further time the court may allow, file a supplemental schedule in the chapter 7 liquidation case, chapter 11 reorganization case, chapter 12 family farmer’s debt adjustment case, or chapter 13 individual debt adjustment case.
+#+end_quote
+A debtor must file a supplemental schedule within 14 days after learning of covered after-acquired property, unless the court allows more time.
+** Claim exemptions for reported property
+:PROPERTIES:
+:RULE_ID: supplemental-schedule-exemptions
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 1007(h), p. 2
+:END:
+#+begin_quote
+If any of the property required to be reported under this subdivision is claimed by the debtor as exempt, the debtor shall claim the exemptions in the supplemental schedule.
+#+end_quote
+Claim any exemption for the reported property in the supplemental schedule.
+** File required small-business monthly reports
+:PROPERTIES:
+:RULE_ID: small-business-monthly-reports
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 2015(a)(6), pp. 11-12
+:END:
+#+begin_quote
+in a chapter 11 small business case, unless the court, for cause, sets another reporting interval, file and transmit to the United States trustee for each calendar month after the order for relief, on the appropriate Official Form, the report required by § 308.
+#+end_quote
+In a chapter 11 small-business case, file and transmit the required monthly report to the United States trustee unless the court sets another interval.
+** Distribute no sub-$15 payment absent authorization
+:PROPERTIES:
+:RULE_ID: minimum-trustee-distribution
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 3010(b), p. 15
+:END:
+#+begin_quote
+In a case under subchapter V of chapter 11, chapter 12, or chapter 13, no payment in an amount less than $15 shall be distributed by the trustee to any creditor unless authorized by local rule or order of the court.
+#+end_quote
+In covered cases, a trustee may not distribute less than $15 to a creditor without local-rule or court-order authorization.
+** Make secured creditor election in writing unless at hearing
+:PROPERTIES:
+:RULE_ID: secured-creditor-election-format
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 3014, pp. 17-18
+:END:
+#+begin_quote
+The election shall be in writing and signed unless made at the hearing on the disclosure statement.
+#+end_quote
+A secured creditor’s election must be signed and in writing unless made at the disclosure-statement hearing.
+** Date and identify proposed plans
+:PROPERTIES:
+:RULE_ID: plan-identification
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 3016(a), p. 19
+:END:
+#+begin_quote
+Every proposed plan and any modification thereof shall be dated and, in a chapter 11 case, identified with the name of the entity or entities submitting or filing it.
+#+end_quote
+Date every proposed plan and modification; in chapter 11 cases, identify its submitting or filing entity.
+** File disclosure statement with plan or by court-set time
+:PROPERTIES:
+:RULE_ID: disclosure-statement-filing
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 3016(b), p. 19
+:END:
+#+begin_quote
+In a chapter 9 or 11 case, a disclosure statement, if required under § 1125 of the Code, or evidence showing compliance with § 1126(b) shall be filed with the plan or within a time fixed by the court, unless the plan is intended to provide adequate information under § 1125(f)(1).
+#+end_quote
+File the required disclosure statement or compliance evidence with the plan or by the court’s deadline, subject to the stated adequate-information exception.
+** Identify plan intended to provide adequate information
+:PROPERTIES:
+:RULE_ID: adequate-information-plan-designation
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Interim Rule 3016(b), p. 19
+:END:
+#+begin_quote
+If the plan is intended to provide adequate information under § 1125(f)(1), it shall be so designated, and Rule 3017.1 shall apply as if the plan is a disclosure statement.
+#+end_quote
+Designate a plan intended to provide adequate information under § 1125(f)(1).
+** File plan modification request with proposed modification
+:PROPERTIES:
+:RULE_ID: plan-modification-filing
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Interim Rule 3019(b), p. 26
+:END:
+#+begin_quote
+a request to modify the plan under § 1127(e) of the Code is governed by Rule 9014. The request shall identify the proponent and shall be filed together with the proposed modification.
+#+end_quote
+An individual debtor’s post-confirmation modification request must identify the proponent and include the proposed modification.
 
 * Verification
