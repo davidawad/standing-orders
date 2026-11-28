@@ -17,13 +17,351 @@
 :REVISED: 2017-09-13
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+Civil litigants must follow the local rules and ECF manual. The rules specify how to contact chambers, reserve hearings, submit motion papers, handle argument and evidence objections, submit proposed orders and courtesy copies, and seek sealed or non-noticed relief. They also set pretrial filing, motions-in-limine, and trial procedures.
 * Rules
+** Follow the local rules and ECF manual
+:PROPERTIES:
+:RULE_ID: follow-local-rules
+:TOPIC: other
+:PROPOSED_TOPIC: compliance-with-rules
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 1, introductory paragraph
+:END:
+#+begin_quote
+Except as set forth below, counsel and pro se litigants are expected to comply with the Local Rules for the Southern District of California and the Electronic Case Filing Administrative Policies and Procedures Manual (“ECF Manual”).
+#+end_quote
+Civil litigants must follow the local rules and ECF manual except where these chambers rules provide otherwise.
+
+** Call chambers for scheduling and calendaring only, not legal advice or merits discussion
+:PROPERTIES:
+:RULE_ID: chamber-calls
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 1, Communication with Chambers
+:END:
+#+begin_quote
+Telephone calls to chambers are permitted for matters such as scheduling and calendaring. Court personnel are prohibited from giving legal advice or discussing the merits of a case.
+#+end_quote
+Calls may address scheduling and calendaring; court personnel cannot give legal advice or discuss the merits.
+
+** Obtain all hearing dates by calling chambers
+:PROPERTIES:
+:RULE_ID: obtain-hearing-date
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:MODIFIES: CivLR 7.1(b)
+:LOCATOR: p. 1, Hearing Dates
+:END:
+#+begin_quote
+Pursuant to Civil Local Rule 7.1(b), all hearing dates must be obtained by calling chambers.
+#+end_quote
+All hearing dates must be obtained by telephone from chambers.
+
+** File and serve motion papers within three court days of obtaining a date
+:PROPERTIES:
+:RULE_ID: file-motion-after-date
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: p. 1, Hearing Dates
+:END:
+#+begin_quote
+Motion papers must be filed and served within three (3) court days of obtaining the hearing date.
+#+end_quote
+The moving party must file and serve motion papers within three court days after obtaining the date.
+
+** Include the no-oral-argument notice-page language
+:PROPERTIES:
+:RULE_ID: no-argument-caption
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: unless otherwise instructed by the Court
+:LOCATOR: p. 1, Oral Argument
+:END:
+#+begin_quote
+Unless otherwise instructed by the Court, parties filing motions with the Court shall include the following language on the caption page of the notice of motion, directly under the hearing date: “PER CHAMBERS, NO ORAL ARGUMENT UNLESS REQUESTED BY THE COURT.”
+#+end_quote
+Unless the Court directs otherwise, the notice of motion must include the specified language under the hearing date.
+
+** Request oral argument by separate filing explaining its usefulness
+:PROPERTIES:
+:RULE_ID: request-oral-argument
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 1, Oral Argument
+:END:
+#+begin_quote
+Any party may request oral argument by filing a separate request that explains why oral argument would be helpful.
+#+end_quote
+A party may seek oral argument through a separate explanatory request.
+
+** Nonmoving party request for argument on summary judgment is granted
+:PROPERTIES:
+:RULE_ID: summary-judgment-argument
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CONDITION: non-moving party requests oral argument on summary judgment motion
+:LOCATOR: p. 1, Oral Argument
+:END:
+#+begin_quote
+Additionally, if requested by a non-moving party on a motion for summary judgment, oral argument will be granted.
+#+end_quote
+The Court grants oral argument when requested by a nonmoving party on summary judgment.
+
+** Separate statements of fact require leave
+:PROPERTIES:
+:RULE_ID: separate-facts-leave
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: unless leave of Court has been granted
+:LOCATOR: p. 2, Separate Statements of Fact
+:END:
+#+begin_quote
+Separate Statements of Fact must not be filed unless leave of Court has been granted.
+#+end_quote
+Do not file separate statements of fact without leave.
+
+** Put evidentiary objections in the responsive brief
+:PROPERTIES:
+:RULE_ID: objections-in-briefs
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:LOCATOR: p. 2, Objections
+:END:
+#+begin_quote
+Objections to evidence submitted in support of a motion must be contained within the opposition brief. Similarly, objections to evidence submitted in support of an opposition must be contained within the reply brief.
+#+end_quote
+Include objections to motion evidence in the opposition and objections to opposition evidence in the reply.
+
+** Sur-reply responses to reply objections are limited to five pages
+:PROPERTIES:
+:RULE_ID: objection-surreply-limit
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: reply-memorandum
+:VALUE: 5
+:UNIT: pages
+:CONDITION: response to objections in reply brief
+:LOCATOR: p. 2, Objections
+:END:
+#+begin_quote
+Responses to objections contained in a reply brief may be made in a sur-reply brief that does not exceed five pages.
+#+end_quote
+A sur-reply may respond to reply objections and may not exceed five pages.
+
+** Do not file separate evidence objections
+:PROPERTIES:
+:RULE_ID: no-separate-objections
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 2, Objections
+:END:
+#+begin_quote
+Any separately filed objections shall be stricken and will not be considered by the Court.
+#+end_quote
+Separately filed objections will be stricken and disregarded.
+
+** Submit required proposed orders in editable format by email, not ECF
+:PROPERTIES:
+:RULE_ID: proposed-order-submission
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: joint motions, stipulations, applications, or requests; not noticed motions
+:LOCATOR: p. 2, Proposed Orders
+:END:
+#+begin_quote
+Proposed orders must be submitted in Word or WordPerfect format simultaneously with the filing of all joint motions/stipulations and applications/requests. Proposed orders are not required for noticed motions. The proposed order should not contain the name and law firm information of the filing party. The proposed order should not be electronically filed but, instead, should be emailed to efile_Moskowitz@casd.uscourts.gov.
+#+end_quote
+Required proposed orders accompany the specified filings in Word or WordPerfect, omit filing-party identity, and are emailed rather than filed electronically.
+
+** Deliver copies of filings over 20 pages within 24 hours
+:PROPERTIES:
+:RULE_ID: long-filing-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: filing exceeds 20 pages including attachments and exhibits
+:LOCATOR: p. 2, Courtesy Copies
+:END:
+#+begin_quote
+Courtesy copies of filings that exceed 20 pages in length, including attachments and exhibits, shall, within 24 hours after filing, be mailed or hand-delivered to chambers.
+#+end_quote
+Mail or hand-deliver a courtesy copy within 24 hours when the complete filing exceeds 20 pages.
+
+** Hand-deliver urgent courtesy copies on filing day
+:PROPERTIES:
+:RULE_ID: urgent-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing is urgent
+:LOCATOR: p. 2, Courtesy Copies
+:END:
+#+begin_quote
+If the filing is of an urgent nature, a courtesy copy of the filing must be hand-delivered to chambers on the same day as filing.
+#+end_quote
+Urgent filings require same-day hand delivery of the courtesy copy.
+
+** Tab exhibits when a filing has more than three exhibits
+:PROPERTIES:
+:RULE_ID: tab-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: copies
+:CONDITION: filing has more than three exhibits
+:LOCATOR: p. 2, Courtesy Copies
+:END:
+#+begin_quote
+If a filing has more than three (3) exhibits the exhibits must be tabbed.
+#+end_quote
+Tab exhibits when a filing contains more than three.
+
+** Obtain leave before filing a sur-reply
+:PROPERTIES:
+:RULE_ID: surreply-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:CONDITION: unless leave of Court has been granted
+:LOCATOR: p. 2, Sur-replies
+:END:
+#+begin_quote
+Sur-replies may not be filed unless leave of Court has been granted.
+#+end_quote
+Sur-replies require leave.
+
+** Serve non-noticed applications on all parties
+:PROPERTIES:
+:RULE_ID: serve-ex-parte-application
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: p. 3, Non-noticed Applications
+:END:
+#+begin_quote
+The application must be served on all parties.
+#+end_quote
+An application filed without a hearing date must be served on every party.
+
+** Give specific reasons for sealing relief and meet and confer when feasible
+:PROPERTIES:
+:RULE_ID: sealing-reasons
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 3, Motions to File Documents Under Seal
+:END:
+#+begin_quote
+A party seeking to file a document under seal (or with restricted access) must provide specific reasons why such relief is appropriate. The fact that the document has been designated “confidential” or a similar designation pursuant to a protective order is not a sufficient reason in and of itself.
+#+end_quote
+The sealing request must explain the need; a confidentiality designation alone is insufficient.
+
+** Meet and confer before a sealing motion based on another party’s designation when feasible
+:PROPERTIES:
+:RULE_ID: seal-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion relies on another party's confidentiality designation and meet-and-confer is feasible
+:LOCATOR: p. 3, Motions to File Documents Under Seal
+:END:
+#+begin_quote
+If the moving party seeks to file documents under seal based on another party’s designation of the documents as “confidential,” before filing the motion, the moving party must, if feasible, meet and confer with the other party as to which documents that party contends should be filed under seal.
+#+end_quote
+Before filing, the moving party must confer when feasible about which designated documents warrant sealing.
+
+** Lodge and email the joint proposed pretrial order at least seven days before conference
+:PROPERTIES:
+:RULE_ID: pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: p. 3, Pretrial Order
+:END:
+#+begin_quote
+At least seven days prior to the pretrial conference, the parties shall lodge a joint proposed pretrial order with chambers and email a copy of the proposed pretrial order to efile_Moskowitz@casd.uscourts.gov.
+#+end_quote
+The parties must lodge and email the joint proposed pretrial order at least seven days before the conference.
+
+** File contentions memoranda only for bench trials
+:PROPERTIES:
+:RULE_ID: contentions-bench-trial
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: bench trial
+:LOCATOR: p. 3, Pretrial Order
+:END:
+#+begin_quote
+Memoranda of Contentions of Fact and Law do not need to be filed unless the trial is a bench trial.
+#+end_quote
+Contentions memoranda are unnecessary except in bench trials.
+
+** Each side is typically allowed five motions in limine of five pages each
+:PROPERTIES:
+:RULE_ID: motions-in-limine-limit
+:TOPIC: motions-in-limine
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: p. 3, Motions in Limine
+:END:
+#+begin_quote
+Typically, each side will be permitted to file 5 motions in limine limited to 5 pages each.
+#+end_quote
+The usual allowance is five motions per side, each no longer than five pages.
 
 * Verification

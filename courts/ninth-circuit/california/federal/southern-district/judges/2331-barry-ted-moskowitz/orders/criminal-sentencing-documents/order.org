@@ -17,13 +17,92 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+In criminal cases, a party may submit no more than five sentencing letters without good-cause authorization. Letters to the Court must be filed at least five days before sentencing and use at least 14-point type; excess letters may instead be sent to probation or summarized in a sentencing memorandum. Noncompliant letters are stricken and not reviewed.
 * Rules
+** Limit sentencing letters submitted to the Court to five absent authorization
+:PROPERTIES:
+:RULE_ID: sentencing-letter-limit
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 5
+:UNIT: copies
+:CONDITION: unless authorized by the court for good cause shown
+:LOCATOR: lines 10-13
+:END:
+#+begin_quote
+IT IS HEREBY ORDERED that no party in a criminal case shall submit more than five (5) letters regarding sentencing unless authorized by the court for good cause shown.
+#+end_quote
+Parties may submit at most five sentencing letters absent good-cause authorization.
+
+** File Court letters at least five days before sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-letter-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 5
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: lines 17-19
+:END:
+#+begin_quote
+Any letters submitted to the court must be filed no later than five (5) days prior to sentencing
+#+end_quote
+Letters submitted to the Court must be filed at least five days before sentencing.
+
+** Type sentencing letters submitted to the Court in at least 14-point font
+:PROPERTIES:
+:RULE_ID: sentencing-letter-font
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 14
+:UNIT: points
+:LOCATOR: lines 17-19
+:END:
+#+begin_quote
+and must be typed in at least 14-point font.
+#+end_quote
+Court-submitted letters must use type no smaller than 14 points.
+
+** Excess letters may go to probation or be summarized in sentencing memorandum
+:PROPERTIES:
+:RULE_ID: excess-letter-options
+:TOPIC: sentencing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CONDITION: letters exceed the amount authorized by the order
+:LOCATOR: lines 14-17
+:END:
+#+begin_quote
+Additional letters may be submitted to the probation officer who is preparing the presentence report for summarization in the report. Counsel may also submit to the court as part of a sentencing memorandum a brief summary of letters in excess of the amount authorized by this order.
+#+end_quote
+Excess letters may be sent to the presentence-report probation officer for summarization or briefly summarized in a sentencing memorandum.
+
+** Violating letters are stricken and unavailable for Court review
+:PROPERTIES:
+:RULE_ID: strike-violating-letters
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:LOCATOR: lines 19-22
+:END:
+#+begin_quote
+The Court shall strike from the record any letters filed or submitted in violation of this order and they shall not be made available to the court for review.
+#+end_quote
+The Court strikes noncompliant letters and does not review them.
 
 * Verification
