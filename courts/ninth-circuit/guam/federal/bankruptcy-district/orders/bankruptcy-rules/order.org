@@ -17,13 +17,167 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These local rules supplement the Federal Rules of Bankruptcy Procedure and govern all bankruptcy cases and adversary proceedings in the District of Guam. They impose local filing, service, notice, and plan procedures, including requirements for petitions, case-opening documents, creditor matrices, and Chapter 13 plans. Noncompliance may lead to dismissal or other sanctions.
 
 * Rules
+** Include a payment option with every voluntary petition
+:PROPERTIES:
+:RULE_ID: voluntary-petition-fee-option
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-petition-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: BKLR 1005-1, p. 4
+:END:
+#+begin_quote
+Every voluntary petition submitted to the Clerk of Court for filing shall be accompanied by one of the following payment options: i) full payment of the applicable filing fee; ii) an application for waiver of the filing fee (Official Form B103B), if debtor qualifies; or iii) an application to pay the filing fee in installments (Official Form B103A).
+#+end_quote
+A voluntary petition must include full payment, a qualifying fee-waiver application, or an installment application.
+
+** File missing case-opening documents within 14 days or seek an extension
+:PROPERTIES:
+:RULE_ID: case-opening-documents-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:VALUE: 14
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: BKLR 1007-1(a)(2)–(3), p. 5
+:END:
+#+begin_quote
+failure to file the missing schedules or statement within 14 days after the date the petition was filed, or some later date as the court directs, may result in dismissal of the case without further notice
+#+end_quote
+File the required schedules and statements within 14 days after the petition or timely move for an extension.
+
+** Submit payment advices to the trustee by the earlier deadline
+:PROPERTIES:
+:RULE_ID: payment-advices-submission
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: BKLR 1007-1(b)(2), p. 5
+:END:
+#+begin_quote
+The copies of payment advices or other evidence of payment described in § 521(a)(1)(B)(iv) must be submitted to the trustee in a case under chapter 7, 12, or 13, or the Office of the United States Trustee in a case under chapter 11, not later than 7 days before the date first set for the first meeting of creditors under § 341, or 45 days after the date of the filing of the petition, whichever is earlier.
+#+end_quote
+Send the required payment records to the appropriate trustee no later than the earlier of those deadlines.
+
+** Upload a creditor matrix immediately after electronic petition filing
+:PROPERTIES:
+:RULE_ID: electronic-creditor-matrix
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: BKLR 1007-2(c)(1), p. 6
+:END:
+#+begin_quote
+A person electronically filing a voluntary petition must upload the mailing matrix immediately after filing the petition. An image of the matrix must also be included with the petition.
+#+end_quote
+Upload the electronic matrix immediately after filing and include its image with the petition.
+
+** Verify that the creditor matrix lists scheduled entities
+:PROPERTIES:
+:RULE_ID: verify-creditor-matrix
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: BKLR 1007-2(d), p. 6
+:END:
+#+begin_quote
+The mailing matrix must be accompanied by the debtor’s verification that all entities included on Schedules D, E, F, G, and H have been listed in the mailing matrix, using a form that substantially conforms to the local form
+#+end_quote
+File the debtor's verification with the matrix.
+
+** Serve added creditors when amending schedules
+:PROPERTIES:
+:RULE_ID: serve-added-creditors
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-and-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: BKLR 1009-1(c), pp. 6–7
+:END:
+#+begin_quote
+Whenever Schedule D, E, F, G, or H is amended to add a creditor or party in interest, the debtor must serve a copy of the notice of commencement of the bankruptcy case, the meeting of creditors, and any deadlines set by the court upon all added entities.
+#+end_quote
+Serve the case notice, creditors' meeting notice, and court deadlines on all newly added entities and file proof of service.
+
+** Appear at the creditors' meeting
+:PROPERTIES:
+:RULE_ID: attend-creditors-meeting
+:TOPIC: other
+:PROPOSED_TOPIC: creditors-meeting
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: BKLR 2003-1(b)(1), p. 11
+:END:
+#+begin_quote
+The trustee or United States Trustee shall request dismissal of the case for failure of the debtor, joint debtor or designated responsible individual to attend on two or more occasions the meeting of creditors
+#+end_quote
+The debtor and any designated responsible individual must attend; repeated failures may trigger dismissal.
+
+** Follow the local procedure to employ a professional
+:PROPERTIES:
+:RULE_ID: professional-employment-application
+:TOPIC: other
+:PROPOSED_TOPIC: employment-of-professionals
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: BKLR 2014-1, p. 13
+:END:
+#+begin_quote
+A request for an order of employment may be made by filing an application substantially conforming to the local form (Application to Employ Professional [GUB 2014-1]).
+#+end_quote
+Use the local application and obtain the required trustee approval or notice, or set a hearing if the application is opposed.
+
+** Serve Chapter 13 plan and amended plan on affected parties
+:PROPERTIES:
+:RULE_ID: chapter-13-plan-service
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-and-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: BKLR 3015-1(g), p. 27
+:END:
+#+begin_quote
+The debtor shall serve the plan and any amended plan on the trustee, each lienholder, and any other party holding an interest in the subject property.
+#+end_quote
+Serve the plan on the trustee, lienholders, and other interested parties; use summons-and-complaint service for lien-avoidance or collateral-valuation requests.
+
+** File Chapter 13 plan objections 14 days before confirmation hearing
+:PROPERTIES:
+:RULE_ID: chapter-13-plan-objection-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: BKLR 3015-3(a), p. 30
+:END:
+#+begin_quote
+A party objecting to confirmation of a chapter 13 plan or a plan motion must file an objection substantially conforming to the local form [GUB 3015-3Obj] 14 days before the date of the confirmation hearing or continued confirmation hearing.
+#+end_quote
+File the plan objection at least 14 days before the confirmation hearing.
 
 * Verification
