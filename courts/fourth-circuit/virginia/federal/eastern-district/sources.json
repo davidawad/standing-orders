@@ -1,0 +1,113 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vaed",
+  "robots": {
+    "url": "https://www.vaed.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vaed.uscourts.gov/court-info/court-locations",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaed.uscourts.gov/Richmond",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaed.uscourts.gov/alexandria",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaed.uscourts.gov/node/64",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaed.uscourts.gov/Newport%20News",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vaed.uscourts.gov/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%20Case%20Assignment%20Signed%20CJL%2011.09.2026.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%20-%20procedures%20adopted%20on%209-25-25.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%2011302021%20BK.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Amended%20Standing%20Order%207-12-21.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Second%20Amended%20HSD%20Standing%20Order%204142021.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order_09092019.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Transportation%20Order.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/MagistrateJudgeAssignmentsOrder.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Revised%20Standing%20Order%20Pro%20Se%20Prisoner.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%20On%20Interim%20CJA%20Vouchers.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/11.15.23%20Standing%20Order%20re%20Amendment%20821.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/AlexStandingOrders.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%20-%20Amendment%20821%20Norf%20NN.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%20SSA%20Judge%20Speight.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Revised%20Standing%20Order%20in%20SS%20Cases.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Standing%20Order%20re%20Gov%27t%20Briefs_SLS.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/9.1.26_Local%20Civil%20Civil%20Rule%207%28E%29%20and%20Artificial%20Intelligence%20Standing%20Order_MHL.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/DJN%20Standing%20Order%20-%20Local%20Rule%207.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/RCY%207E%20Standing%20Order.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/SLS%20Standing%20Order%207E.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vaed.uscourts.gov/node/56",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Division%20Specific%20Copies%20Alexandria%20101822.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Division%20Specific%20Copies%20NorNN_042925.pdf",
+          "https://www.vaed.uscourts.gov/sites/vaed/files/Division%20Specific%20Copies%20Richmond_033123.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vaed.uscourts.gov/covid-19",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.vaed.uscourts.gov/covid-19",
+      "reason": "Historical COVID-19 orders page was checked; its linked orders concern superseded pandemic operations, masking, vaccinations, naturalization operations, temporary ticket dockets, or facility entry."
+    },
+    {
+      "url": "https://www.vaed.uscourts.gov/standing-orders",
+      "reason": "Administrative items on the index were read and skipped: CJA plans/appointments, bankruptcy reference/administration, forfeiture collateral schedule, and general courthouse operations."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal location pages list the sitting judges by division; Norfolk and Newport News are shown together in /node/64. The central standing-orders index mixes districtwide, division-specific, and judge-specific orders; the CM/ECF resources page links the current division courtesy-copy PDFs. Judge-elect appointments are excluded until their stated service dates."
+}
