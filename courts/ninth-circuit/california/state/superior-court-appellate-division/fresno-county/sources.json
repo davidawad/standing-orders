@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-fresno",
+  "robots": {
+    "url": "https://www.fresno.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.fresno.courts.ca.gov/general-information/judicial-assignments",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.fresno.courts.ca.gov/divisions/appeals",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.fresno.courts.ca.gov/forms-filing/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.fresno.courts.ca.gov/forms-filing/local-rules",
+      "reason": "The July 2026 local rules and linked standing-order list were checked. Rule 4.2 covers appeals; listed standing orders concern traffic or rescinded/vacated trial-court orders, with none for the Appellate Division."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judicial assignments page lists trial departments but no named Appellate Division panel. The Appeals page and local Rule 4.2 describe appellate procedure without naming assigned judges or linking to judge-specific practice documents. No stable appellate roster is published, so the roster remains empty."
+}
