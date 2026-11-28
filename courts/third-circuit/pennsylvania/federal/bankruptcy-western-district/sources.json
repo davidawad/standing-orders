@@ -1,0 +1,111 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "pawb",
+  "robots": {
+    "url": "https://www.pawb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.pawb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/judge-[a-z-]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pawb.uscourts.gov/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pawb.uscourts.gov/sites/default/files/staorders/so26-218.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/staorders/so26-213.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/staorders/so22-231.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/staorders/so22-219.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/staorders/so21-207.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/staorders/so20-221.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/genorders/go2015-5.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/genorders/go2013-4.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/adminorders/ordAdm2005-3.pdf",
+          "https://www.pawb.uscourts.gov/sites/default/files/genorders/go1992-2.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8941-carlota-m-bohm",
+      "url": "https://www.pawb.uscourts.gov/content/judge-carlota-bohm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pawb.uscourts.gov/procedures-1"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8942-jeffery-a-deller",
+      "url": "https://www.pawb.uscourts.gov/content/judge-jeffery-deller",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pawb.uscourts.gov/procedures-0"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8943-gregory-l-taddonio",
+      "url": "https://www.pawb.uscourts.gov/content/chief-judge-gregory-l-taddonio",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pawb.uscourts.gov/procedures-2"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-c-melaragno",
+      "url": "https://www.pawb.uscourts.gov/content/judge-john-c-melaragno",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pawb.uscourts.gov/node/1075"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.pawb.uscourts.gov/sites/default/files/staorders/so26-217.pdf",
+      "reason": "Bankruptcy Noticing Center interruption order replaced by Standing Order 26-218."
+    },
+    {
+      "url": "https://www.pawb.uscourts.gov/sites/default/files/staorders/so26-205.pdf",
+      "reason": "Adopts revised local rules; the rules themselves govern practice and are maintained outside standing orders."
+    },
+    {
+      "url": "https://www.pawb.uscourts.gov/sites/default/files/staorders/so24-206.pdf",
+      "reason": "Transcript fee rate increase; administrative fee schedule."
+    },
+    {
+      "url": "https://www.pawb.uscourts.gov/sites/default/files/staorders/so19-216.pdf",
+      "reason": "Employment Dispute Resolution Plan concerns internal employment matters."
+    },
+    {
+      "url": "https://www.pawb.uscourts.gov/sites/default/files/staorders/so16-207.pdf",
+      "reason": "Deposit and investment of registry funds; administrative finance."
+    },
+    {
+      "url": "https://www.pawb.uscourts.gov/sites/default/files/genorders/go1991-1.pdf",
+      "reason": "Legacy administrative order outside current practice index scope."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge biographies link to separate procedure pages; procedure pages are direct HTML except Agresti, whose general procedures are a PDF. Standing Orders index mixes current operational rules with fee, registry, internal employment, and superseded orders. Robots.txt requests a 10-second crawl delay. Judge Agresti is absent from the current Judges’ Info listing; Judge Melaragno is listed and was added. Judge Böhm remains listed despite the pending retirement notice and phased reassignment."
+}
