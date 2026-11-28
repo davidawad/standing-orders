@@ -1,0 +1,200 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "arb",
+  "robots": {
+    "url": "https://www.azb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.azb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "/content/(chief-judge|judge|honorable)-[^\"?]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.azb.uscourts.gov/procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-eddward-p-ballinger-jr",
+          "https://www.azb.uscourts.gov/content/judge-redfield-t-baum-recalled",
+          "https://www.azb.uscourts.gov/content/judge-daniel-p-collins",
+          "https://www.azb.uscourts.gov/content/judge-scott-h-gan",
+          "https://www.azb.uscourts.gov/content/judge-brenda-k-martin",
+          "https://www.azb.uscourts.gov/content/judge-paul-sala",
+          "https://www.azb.uscourts.gov/content/chief-judge-madeleine-c-wanslee",
+          "https://www.azb.uscourts.gov/content/judge-brenda-moody-whinery"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.azb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2026-7%20RE%20BNC%20and%20emergency%20rules.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2026-6.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO%2026-4%20with%20PLAN5.15_.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2026-3%20Seal%20Document%20Management%2004292026%20v2%20%28002%29.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2026-1%20Chapter%207%20Attorney%20Requirements.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2025-3%20re%202084-4%20technical%20amendments%20to%20conform%20with%20FRBP%20Amendments%20v2.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2025-1%20Prohibition%20of%20Covert%20Recording%20Devices.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/Amended%20GO%2023-4_Amending%20Local%20Rules%20and%20MMM%20Procedures_10-23-2023.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2023-3%20Final.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO_23-2_MMM_Program_For_Chapters_7_11_12_13_FINAL.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO22-2.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO_20-4_Second_Amended_Restrictions_on_Visitors_FINAL.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO_20-6_Adoption_of_Amended_Interim_1020_FINAL.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO_20-5_Signature_on_Electronic_Filing_FINAL.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/GO_20-1_Adoption_of_Interim_Bk_Rules_SBRA_2019_FINAL.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General_Order_19-3_Dismissal_Filing_Fees_4-15-19.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2018-1%20re%20Amended%20Local%20Rules%20V2.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General_Order_17-2_Flat_Fee_Amounts.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General_Order_17-1_re_2084_Amended_Local_Rules_V4.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/General_Order_16-2.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/Genord62.pdf",
+          "https://www.azb.uscourts.gov/sites/azb/files/Genord55.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8676-eddward-p-ballinger-jr",
+      "url": "https://www.azb.uscourts.gov/content/judge-eddward-p-ballinger-jr",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-eddward-p-ballinger-jr"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8677-redfield-t-baum-sr",
+      "url": "https://www.azb.uscourts.gov/content/judge-redfield-t-baum-recalled",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-redfield-t-baum-recalled"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8678-daniel-p-collins",
+      "url": "https://www.azb.uscourts.gov/content/judge-daniel-p-collins",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-daniel-p-collins"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8679-scott-h-gan",
+      "url": "https://www.azb.uscourts.gov/content/judge-scott-h-gan",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-scott-h-gan"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8680-brenda-kay-martin",
+      "url": "https://www.azb.uscourts.gov/content/judge-brenda-k-martin",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-brenda-k-martin"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8682-paul-sala",
+      "url": "https://www.azb.uscourts.gov/content/judge-paul-sala",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-paul-sala"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8683-madeleine-c-wanslee",
+      "url": "https://www.azb.uscourts.gov/content/chief-judge-madeleine-c-wanslee",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/chief-judge-madeleine-c-wanslee"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8684-brenda-moody-whinery",
+      "url": "https://www.azb.uscourts.gov/content/judge-brenda-moody-whinery",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.azb.uscourts.gov/content/judge-brenda-moody-whinery"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judges are listed on /judges-info and their procedures are published as inline HTML on the /content/* pages linked from /procedures. Judge initials are not present as case-number suffixes on these pages, so case_initials remains empty. The General Orders index has a long archive-like list labeled currently in effect; this recipe tracks the active practice orders fetched in this survey. Court host requests must observe a 10-second crawl delay. The General Orders page distinguishes \u201cCurrently in Effect\u201d from \u201cArchived General Orders\u201d; the recipe covers currently listed orders about case deadlines, filings, rules, courtroom conduct, and mediation. Employment policy, general court administration, appointments, rescission-only items, and the archived original of GO 20-4 are skipped.",
+  "ignored": [
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2026-5%20Ninth%20Circuit%20EDR%20Policy.pdf",
+      "reason": "Employment dispute resolution policy, not bankruptcy case practice."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2026-2.pdf",
+      "reason": "Rescission-only order; no continuing practice procedure."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2025-18.pdf",
+      "reason": "Court operations and organization, not case practice."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/General%20Order%2023-1.pdf",
+      "reason": "Appointment to Volunteer Lawyers Program."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/GO_20-4_Restrictions_on_Visitors_FINAL_SIGNED.pdf",
+      "reason": "Original version is archived and superseded by the second amended GO 20-4."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/CLERK_3409-20221123145658.pdf",
+      "reason": "Archived historical order, not currently effective."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/GO_106_Chapter_13_Attorney_Fees.pdf",
+      "reason": "Archived General Order; preserved as a withdrawn historical artifact."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/GO_105_AMEND_LR1006-1.pdf",
+      "reason": "Archived General Order; preserved as a withdrawn historical artifact."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/GO_104.pdf",
+      "reason": "Archived General Order; preserved as a withdrawn historical artifact."
+    },
+    {
+      "url": "https://www.azb.uscourts.gov/sites/azb/files/EWH_CH13_Standing_Order.pdf",
+      "reason": "Archived standing order; preserved as a withdrawn historical artifact."
+    }
+  ]
+}
