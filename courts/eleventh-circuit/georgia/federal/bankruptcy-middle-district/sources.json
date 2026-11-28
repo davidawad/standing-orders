@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gamb",
+  "robots": {
+    "url": "https://www.gamb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gamb.uscourts.gov/USCourts/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/USCourts/content/(chief-judge|judge)-[^#]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8761-austin-e-carter",
+      "url": "https://www.gamb.uscourts.gov/USCourts/content/chief-judge-austin-e-carter",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8762-john-t-laney-iii",
+      "url": "https://www.gamb.uscourts.gov/USCourts/content/judge-john-t-laney-iii",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-m-matson",
+      "url": "https://www.gamb.uscourts.gov/USCourts/content/judge-robert-m-matson",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gamb.uscourts.gov/USCourts/local-rules-and-clerks-instructions",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.gamb.uscourts.gov/USCourts/sites/default/files/local_rules/Local_Rules_Oct_2026.pdf",
+          "https://www.gamb.uscourts.gov/USCourts/sites/default/files/local_rules/Clerks_Instructions_Sep_2025.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gamb.uscourts.gov/USCourts/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.gamb.uscourts.gov/USCourts/sites/default/files/orders/2026-02%20Procedures%20for%20Access%20and%20Management%20of%20Sealed%20Documents.pdf",
+          "https://www.gamb.uscourts.gov/USCourts/sites/default/files/orders/146_admin_order.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.gamb.uscourts.gov/USCourts/sites/default/files/orders/2026-01%20Order%20on%20Proposed%20Local%20Rule%207041-1%20and%20Amended%20Local%20Rule%209019-1.pdf",
+      "reason": "Proposal for local rule amendments, not an operative order."
+    },
+    {
+      "url": "https://www.gamb.uscourts.gov/USCourts/sites/default/files/orders/2026-04.BNC%20Outage.pdf",
+      "reason": "Temporary bankruptcy noticing center service outage notice."
+    },
+    {
+      "url": "https://www.gamb.uscourts.gov/USCourts/sites/default/files/orders/GAMB%20Admin%20Order%202026-03%20Order%20on%20Bankruptcy%20Noticing%20Center%20Service%20Interruption.pdf",
+      "reason": "Temporary bankruptcy noticing center service interruption notice."
+    },
+    {
+      "url": "https://www.gamb.uscourts.gov/USCourts/sites/default/files/orders/judge_matson_order.pdf",
+      "reason": "Eleventh Circuit appointment order, not a practice order; used to confirm Judge Matson's appointment."
+    },
+    {
+      "url": "https://www.gamb.uscourts.gov/USCourts/sites/default/files/local_rules/2019_sbra_interim.pdf",
+      "reason": "Older interim SBRA rules; the October 2026 Local Rules include the current small business debtor provisions."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site uses Drupal pages with repeated navigation links. Judge pages contain contact and teleconference information but no linked chambers procedures. Use manual URL lists on the indexes so archived and temporary administrative notices are not treated as current orders."
+}
