@@ -17,13 +17,360 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local rules cover filing, service, creditor meetings, claims, Chapter 13 plans, stay relief, motion practice, hearings, and document form. They impose specific duties on debtors and counsel, including filing a complete mailing matrix, attending and preparing for the § 341 meeting, conferring before discovery disputes, using required plan forms, and providing timely responses. Motions generally require written filing, service, and a proposed order; page, font, response, and reply limits apply.
 
 * Rules
+** Include required parties in the bankruptcy mailing list
+:PROPERTIES:
+:RULE_ID: complete-mailing-list
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1007-2(b)-(e), pp. 5-6
+:END:
+#+begin_quote
+In a case under Chapter 11, the debtor must include on the mailing list federal and state governmental representatives who are responsible for collecting taxes from the debtor and any regulatory agency with jurisdiction over the debtor.
+#+end_quote
+The mailing list must also include domestic support creditors, omit minor children’s names and confidential information, and provide an alternative address for a party with a protected address.
+
+** File a verified amended statement for an incorrect Social Security number
+:PROPERTIES:
+:RULE_ID: correct-social-security-number
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1007-5, p. 5
+:END:
+#+begin_quote
+When an error is made regarding the debtor's social security number, the debtor must file an amended verified statement with the full, correct, and unredacted social security number.
+#+end_quote
+Notify creditors and trustees of the corrected number and file a certificate of service that omits the full number; amend the petition if its last four digits were wrong.
+
+** File a venue objection within 21 days after the first § 341 meeting date
+:PROPERTIES:
+:RULE_ID: venue-objection-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 21
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1014-2, p. 6
+:END:
+#+begin_quote
+An objection to venue, if any, must be filed within 21 days of the date first set for the meeting of creditors.
+#+end_quote
+File any venue objection within the stated period.
+
+** Attend the § 341 meeting in person unless an alternative is approved
+:PROPERTIES:
+:RULE_ID: debtor-341-appearance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2003-1(b)(1)-(2), pp. 9-10
+:END:
+#+begin_quote
+A debtor who is an individual must appear in person at the § 341 meeting of creditors.
+#+end_quote
+Joint debtors must both appear; a non-individual debtor must send a designated representative. Request alternative appearance by motion at least seven days in advance if the trustee will not approve it.
+
+** Provide the trustee the debtor's latest filed federal tax return before the meeting
+:PROPERTIES:
+:RULE_ID: tax-return-before-341
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: hearing
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2003-1(d)(2), p. 11
+:END:
+#+begin_quote
+At least seven (7) days before the date first set for the § 341 meeting of creditors, the debtor must provide to the trustee a copy of the debtor’s federal income tax return, including attachments, for the most recent tax year ending immediately before the commencement of the case and for which a return was filed.
+#+end_quote
+A tax transcript or statement that no return exists may be provided instead.
+
+** Bring identification, Social Security number evidence, and signed petition papers to the § 341 meeting
+:PROPERTIES:
+:RULE_ID: documents-at-341
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2003-1(d)(1), (3), pp. 10-11
+:END:
+#+begin_quote
+Every individual debtor must bring to the § 341 meeting of creditors:
+#+end_quote
+Bring government-issued photo identification, Social Security number evidence or a statement that it does not exist, and the petition and schedules bearing actual signatures when filed electronically.
+
+** Request a § 341 meeting continuance from the trustee at least seven days in advance
+:PROPERTIES:
+:RULE_ID: request-341-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2003-1(c)(1), p. 10
+:END:
+#+begin_quote
+A party must first direct a request for a continuance to the chapter trustee, as
+             applicable, and in a Chapter 11 case to the United State trustee, at least 7 days
+             before the scheduled meeting.
+#+end_quote
+Seek the trustee’s approval first; a court motion is allowed only if the trustee unfairly denied the request.
+
+** Confer in good faith before scheduling a Rule 2004 examination
+:PROPERTIES:
+:RULE_ID: confer-rule-2004
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2004-1(a), p. 11
+:END:
+#+begin_quote
+Parties must confer in good faith in an attempt to reach an agreeable time, place, and date for the examination.
+#+end_quote
+Try to agree on the examination’s time, place, and date.
+
+** Confer and communicate in writing before raising a Rule 2004 dispute
+:PROPERTIES:
+:RULE_ID: resolve-rule-2004-dispute
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2004-1(b)(1), p. 11
+:END:
+#+begin_quote
+Before contacting the Court concerning a dispute over the holding or scheduling of a Rule 2004 examination, the parties must confer, or make a reasonable effort to confer, and communicate in writing with opposing counsel in a sincere effort to resolve the dispute.
+#+end_quote
+If the dispute remains, the parties may request an informal discovery conference through the courtroom deputy.
+
+** Pay reasonable copying costs for Rule 2004 documents
+:PROPERTIES:
+:RULE_ID: pay-rule-2004-copy-costs
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2004-1(c), p. 12
+:END:
+#+begin_quote
+A party in interest requesting copies of documents that were produced for inspection under
+         Fed. R. Bankr. P. 2004 must pay the actual and/or reasonable costs of copying.
+#+end_quote
+The requesting party bears the actual or reasonable copying expense.
+
+** File a supplemental affidavit when material employment information changes
+:PROPERTIES:
+:RULE_ID: professional-supplemental-affidavit
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2014-1(b), p. 12
+:END:
+#+begin_quote
+Promptly after a professional learns of additional material information relating to the professional’s employment, the professional must file a supplemental affidavit that discloses the additional information.
+#+end_quote
+Disclose material new employment information promptly by supplemental affidavit.
+
+** Obtain court approval before withdrawing as counsel
+:PROPERTIES:
+:RULE_ID: attorney-withdrawal-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2091-1(b)(1), p. 13
+:END:
+#+begin_quote
+An attorney who has entered an appearance in any bankruptcy case or adversary proceeding may not withdraw the appearance or have it stricken from the record, except by order on a motion.
+#+end_quote
+Move for leave and make reasonable efforts to give the client the specified notice about withdrawal and upcoming obligations.
+
+** File separate proofs of claim for separate obligations
+:PROPERTIES:
+:RULE_ID: separate-proofs-of-claim
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 3001-1(a), p. 14
+:END:
+#+begin_quote
+Only one obligation shall be denoted in each proof of claim. Creditors with more than
+         one obligation owed in a case shall file a separate proof of claim for each obligation.
+#+end_quote
+Use a separate proof of claim for each distinct obligation.
+
+** Notify the clerk in writing of a claimant address change
+:PROPERTIES:
+:RULE_ID: claimant-address-change
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 3001-1(d), p. 14
+:END:
+#+begin_quote
+A claimant must notify the Clerk in writing of a change in address.
+#+end_quote
+Send the clerk written notice when the claimant’s address changes.
+
+** Use the court's model Chapter 13 plan
+:PROPERTIES:
+:RULE_ID: local-model-plan
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 3015-1(a), p. 16
+:END:
+#+begin_quote
+A Chapter 13 plan, including an amended plan, must conform to the Court’s model plan.
+#+end_quote
+Use the model plan for original and amended Chapter 13 plans.
+
+** Make direct adequate-protection payments only if current and not paying through the trustee
+:PROPERTIES:
+:RULE_ID: direct-adequate-protection-eligibility
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 3015-1(b)(1), p. 16
+:END:
+#+begin_quote
+Only debtors who are current, or substantially current, as of the petition filing date or conversion date on an obligation to a secured creditor and/or a creditor specified in 11 U.S.C. § 1326(a)(1) and who do not propose to pay the secured creditor through the Chapter 13 trustee, may make pre-confirmation adequate protection payments directly to the secured creditor.
+#+end_quote
+Direct pre-confirmation adequate-protection payments are limited to debtors meeting both conditions.
+
+** Confer before stay-relief hearings
+:PROPERTIES:
+:RULE_ID: confer-stay-relief
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-relief-from-stay
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 4001-1(a)(2), p. 19
+:END:
+#+begin_quote
+The parties shall confer with respect to the issues raised by the motion in advance of any preliminary or final hearing for the purpose of determining whether a consensual order may be entered and/or for the purpose of stipulating relevant facts for the final hearing.
+#+end_quote
+Confer before the hearing to explore a consensual order and stipulate relevant facts.
+
+** File a motion to extend the stay within seven days of the petition
+:PROPERTIES:
+:RULE_ID: extend-automatic-stay-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 4001-1(c), p. 19
+:END:
+#+begin_quote
+A motion to extend the automatic stay beyond the 30th day of a case under § 362(c)(3)(B),
+         must be filed within 7 days of the petition date.
+#+end_quote
+File the motion within seven days after the petition date.
+
+** Identify and justify specified provisions in a cash-collateral or financing motion
+:PROPERTIES:
+:RULE_ID: identify-financing-provisions
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 4001-2(b), pp. 19-20
+:END:
+#+begin_quote
+A motion for cash collateral or financing must: (a) recite whether the proposed form of order and/or underlying cash collateral stipulation or loan agreement contains any provision of the type indicated below, (b) identify the location of any such provision in the proposed form of order, cash collateral stipulation and/or loan agreement, and (c) justify the inclusion of such provision:
+#+end_quote
+Identify the listed extraordinary provisions in the motion and proposed papers, state where each appears, and justify its inclusion.
+
+** Summarize essential financing terms in a cash-collateral motion
+:PROPERTIES:
+:RULE_ID: financing-essential-terms
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 4001-2(c), p. 20
+:END:
+#+begin_quote
+All motions shall also provide a summary of the essential terms of the proposed use of cash
+         collateral and/or financing
+#+end_quote
+Summarize key terms such as borrowing limits, interest, maturity, defaults, use-of-funds limits, and protections.
+
+** Notify the clerk in writing when the debtor's address changes
+:PROPERTIES:
+:RULE_ID: debtor-address-change
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 4002-1(b), p. 21
+:END:
+#+begin_quote
+Until a case is closed, the debtor must notify the Clerk in writing of any change in the debtor’s address.
+#+end_quote
+Keep the court informed of address changes until case closure.
+
+** Provide proof of insurance within 72 hours of a secured creditor's request
+:PROPERTIES:
+:RULE_ID: insurance-proof-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:VALUE: 72
+:UNIT: hours
+:CONDITION: after written request from secured creditor
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 4070-1, p. 21
+:END:
+#+begin_quote
+If a debtor is obligated to keep secured property insured, upon the written request of a secured creditor, the debtor must provide proof of insurance coverage within 72 hours of the request.
+#+end_quote
+Provide the requested proof within 72 hours.
 
 * Verification
