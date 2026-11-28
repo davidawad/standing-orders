@@ -17,13 +17,232 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This standing order governs civil case management, service, filings,
+discovery, motions, hearings, and trial. It sets communication and filing
+requirements, sealing procedures, motion practice deadlines, and procedures
+for emergency relief and specialized cases.
 * Rules
+** Serve this order and serve non-electronic filers by mail
+:PROPERTIES:
+:RULE_ID: serve-standing-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § I.A, p. 2
+:END:
+#+begin_quote
+Counsel for the plaintiff must immediately serve this Order on all parties, including any new parties to the action. If this case was removed from state court, the defendant who removed the case must serve this Order on all other parties.
+#+end_quote
+Plaintiff's counsel, or the removing defendant, must immediately serve the order on all parties.
+
+** Serve non-electronic parties and file proof within 24 hours
+:PROPERTIES:
+:RULE_ID: mail-service-proof
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: mail same day; proof of service within 24 hours; recipient not permitted or not consenting to electronic service
+:LOCATOR: § I.A, p. 2
+:END:
+#+begin_quote
+Any document that is e-filed shall be served by mail that same day on any party or attorney who is not permitted or has not consented to electronic service, with a proof of service to be filed within 24 hours.
+#+end_quote
+Mail e-filed documents the same day to non-electronic recipients and file proof of service within 24 hours.
+
+** Contact the CRD by email and copy all parties
+:PROPERTIES:
+:RULE_ID: crd-email-copies
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § I.E, p. 3
+:END:
+#+begin_quote
+The preferred method of communication with the CRD is by email at SRM_chambers@cacd.uscourts.gov. Counsel must copy all parties on any such email.
+#+end_quote
+Use the listed email for appropriate CRD inquiries and copy all parties.
+
+** Serve complaint within 90 days
+:PROPERTIES:
+:RULE_ID: service-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:VALUE: 90
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: § II.A, p. 4
+:END:
+#+begin_quote
+Any defendant(s), including “DOE” or fictitiously named defendant(s), not served within 90 days after the case is filed shall be dismissed pursuant to Fed. R. Civ. P. 4(m) and by operation of this Order without further notice, unless plaintiff requests and justifies the need for additional time in the joint report and the Court grants an extension.
+#+end_quote
+Serve all defendants within 90 days of filing or obtain an extension; otherwise unserved defendants are dismissed.
+
+** File all papers electronically in searchable PDF
+:PROPERTIES:
+:RULE_ID: searchable-pdf-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § III.A, p. 5
+:END:
+#+begin_quote
+counsel shall electronically file (“e-file”) all filings. Items that do not require the Court’s signature shall be e-filed in text searchable portable document format (PDF).
+#+end_quote
+Counsel must e-file all filings, with non-signature items in searchable PDF format.
+
+** E-file proposed orders as searchable PDF attachments
+:PROPERTIES:
+:RULE_ID: proposed-order-pdf
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: § III.A, p. 5
+:END:
+#+begin_quote
+Proposed orders shall be e-filed in text searchable PDF format as an attachment to the main documents.
+#+end_quote
+File proposed orders as searchable PDF attachments to the main filing.
+
+** Lodge proposed order with requested relief and rationale
+:PROPERTIES:
+:RULE_ID: lodge-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § III.C.1, p. 6
+:END:
+#+begin_quote
+Each party filing or opposing a motion or seeking the determination of any matter shall serve and lodge a proposed order setting forth the relief or action sought and a brief statement of the rationale for the decision with appropriate citations.
+#+end_quote
+Serve and lodge a proposed order with the relief sought, rationale, and supporting citations.
+
+** No chambers copies unless ordered or for TRO ex parte application
+:PROPERTIES:
+:RULE_ID: chambers-copy-default
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: unless specifically ordered or submitted with an ex parte TRO application
+:LOCATOR: § III.D.1, p. 7
+:END:
+#+begin_quote
+The parties must not provide chambers copies unless specifically ordered by the court, or in case of an ex parte application for a temporary restraining order (TRO).
+#+end_quote
+Do not provide chambers copies unless the court orders them or the filing is an ex parte TRO application.
+
+** Meet and confer at least seven days before sealing application
+:PROPERTIES:
+:RULE_ID: sealing-meet-confer
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: in person or by telephone
+:LOCATOR: § III.E.4, p. 9
+:END:
+#+begin_quote
+Counsel is ordered to meet and confer in person or by telephone at least seven calendar days before the filing of an application in which the basis for the requested sealing is stated to determine if they can agree on the proposed under seal filing.
+#+end_quote
+Confer in person or by telephone at least seven calendar days before filing a sealing application.
+
+** Discovery motions go first to magistrate judge
+:PROPERTIES:
+:RULE_ID: magistrate-discovery-referral
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:LOCATOR: § V.A, p. 10
+:END:
+#+begin_quote
+All discovery matters are referred to the assigned United States Magistrate Judge.
+#+end_quote
+Bring discovery matters before the assigned magistrate judge.
+
+** File motions in limine 28 days before FPTC; oppositions 14 days before
+:PROPERTIES:
+:RULE_ID: civil-limine-deadlines
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: opposition due 14 days before FPTC
+:LOCATOR: § VIII.D, pp. 15-16
+:END:
+#+begin_quote
+Motions in limine are heard at the date and time of the Final Pretrial Conference and shall be e-filed twenty-eight (28) calendar days before the Final Pretrial Conference.
+#+end_quote
+File motions in limine 28 calendar days before the FPTC; the order separately sets oppositions due 14 days before it.
+
+** Limit motions in limine to five per party
+:PROPERTIES:
+:RULE_ID: civil-limine-cap
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:CONDITION: no more than five per party absent leave of Court
+:LOCATOR: § VIII.D, p. 15
+:END:
+#+begin_quote
+Unless leave of Court is granted, each party is limited to five motions in limine.
+#+end_quote
+Each party may file at most five motions in limine without leave.
+
+** Class certification motion due within 120 days
+:PROPERTIES:
+:RULE_ID: civil-class-deadline
+:TOPIC: class-and-complex
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 120
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:CONDITION: putative class action
+:LOCATOR: § XI.A, p. 21
+:END:
+#+begin_quote
+A motion for class certification must be filed not later than 120 days from the date initially set for the scheduling conference, unless the Court orders otherwise.
+#+end_quote
+File the class certification motion within 120 days after the initially scheduled conference unless the Court orders otherwise.
 
 * Verification

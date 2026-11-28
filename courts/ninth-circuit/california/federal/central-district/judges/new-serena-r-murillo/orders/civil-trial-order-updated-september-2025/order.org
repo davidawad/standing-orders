@@ -17,13 +17,212 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This order sets pretrial and trial procedures, document schedules, and
+courtroom requirements for civil cases. It requires lead trial counsel to
+attend the final pretrial conference, sets filing deadlines, and limits
+motions in limine and their briefing. It also specifies jury-instruction,
+trial-conduct, exhibit, and witness-list procedures.
 * Rules
+** Lead trial counsel must attend the FPTC
+:PROPERTIES:
+:RULE_ID: lead-counsel-fptc
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: § I.B, p. 3
+:END:
+#+begin_quote
+Each party appearing in this action must be represented at the FPTC by lead trial counsel.
+#+end_quote
+Each appearing party must have its lead trial counsel attend the final pretrial conference.
+
+** File and email proposed FPTCO 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: fptco-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § I.B, p. 3
+:END:
+#+begin_quote
+A proposed Final Pretrial Conference Order (“Proposed FPTCO”) shall be filed and emailed to Chambers at least fourteen (14) days before the FPTC. A template for the Proposed FPTCO is available on Judge Murillo’s webpage. The parties must use this template.
+#+end_quote
+File and email the proposed FPTCO at least 14 days before the conference using the court's template.
+
+** Meet and confer 40 days before FPTC
+:PROPERTIES:
+:RULE_ID: fptc-meet-and-confer
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 40
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: in person
+:LOCATOR: § II, p. 4
+:END:
+#+begin_quote
+Pursuant to Local Rule 16-2, lead trial counsel for each party are required to meet and confer in person forty (40) days in advance to prepare for the FPTC.
+#+end_quote
+Lead trial counsel for each party must meet in person 40 days before the final pretrial conference to prepare for it.
+
+** File first-round pretrial documents 28 days before FPTC
+:PROPERTIES:
+:RULE_ID: first-round-pretrial-documents
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.A, p. 4
+:END:
+#+begin_quote
+At least twenty-eight (28) days before the FPTC:
+o Motions in Limine
+o Memoranda of Contentions of Fact and Law
+o Witness list
+o Joint Exhibit list
+o Joint Status Report Regarding Settlement
+#+end_quote
+File the listed first-round pretrial documents at least 28 days before the FPTC.
+
+** Motions in limine: no replies and ten-page limit
+:PROPERTIES:
+:RULE_ID: limine-briefing-limits
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: § II.B.1, p. 5
+:END:
+#+begin_quote
+There shall be no replies. Motions in limine and oppositions must not exceed ten (10) pages in length.
+#+end_quote
+No reply briefs are allowed on motions in limine, and each motion and opposition is limited to ten pages.
+
+** Meet and confer before filing motions in limine
+:PROPERTIES:
+:RULE_ID: limine-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:LOCATOR: § II.B.1, p. 5
+:END:
+#+begin_quote
+Before filing a motion in limine, the parties must meet and confer to determine whether the opposing party intends to introduce the disputed evidence and attempt to reach an agreement that would obviate the need for the motion.
+#+end_quote
+Before filing, confer about whether the opposing party plans to offer the evidence and whether agreement can avoid the motion.
+
+** Limit each party to five motions in limine
+:PROPERTIES:
+:RULE_ID: limine-motion-cap
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:CONDITION: no more than five per party absent leave of Court
+:LOCATOR: § II.B.1, p. 5
+:END:
+#+begin_quote
+No party may file more than five (5) motions in limine without seeking leave from the Court to do so.
+#+end_quote
+A party may file no more than five motions in limine without leave.
+
+** Witness lists due 28 days before FPTC
+:PROPERTIES:
+:RULE_ID: witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:CASE_TYPES: civil
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.B.2, p. 6
+:END:
+#+begin_quote
+Witness lists shall be filed and emailed to Chambers twenty-eight (28) days before the FPTC.
+#+end_quote
+File and email witness lists to chambers 28 days before the FPTC.
+
+** Amended witness and exhibit lists due Friday noon before trial
+:PROPERTIES:
+:RULE_ID: amended-lists-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: civil
+:CONDITION: by 12:00 p.m. on the Friday before trial
+:LOCATOR: § II.B.2-3, p. 6
+:END:
+#+begin_quote
+Any Amended Witness List must be filed and emailed to Chambers by 12:00 p.m. (noon) on the Friday before trial.
+#+end_quote
+File and email amended witness lists by noon on the Friday before trial. The order sets the same deadline for amended joint exhibit lists.
+
+** Jury instructions and verdict forms due 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: jury-materials-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: jury trial
+:LOCATOR: §§ II.A, II.B.4-5, pp. 4, 6-9
+:END:
+#+begin_quote
+Joint Proposed Jury Instructions shall be filed and emailed to Chambers no later than fourteen (14) days prior to the FPTC.
+#+end_quote
+For jury trials, file and email proposed instructions by 14 days before the FPTC; verdict forms are also due then.
+
+** No speaking objections before jury
+:PROPERTIES:
+:RULE_ID: no-speaking-objections
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § VII.C, p. 15
+:END:
+#+begin_quote
+Counsel must not make speaking objections before the jury or otherwise make speeches, restate testimony, or attempt to guide a witness.
+#+end_quote
+Counsel may not make speaking objections before the jury, restate testimony, or guide witnesses.
 
 * Verification

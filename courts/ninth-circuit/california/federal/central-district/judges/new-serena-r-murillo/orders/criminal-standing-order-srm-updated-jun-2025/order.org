@@ -17,13 +17,181 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This standing order sets criminal filing, discovery, motion, trial, and
+sentencing procedures. It specifies caption and filing formats, requires
+meet-and-confer efforts for discovery and motions, sets briefing and trial
+submission deadlines, and establishes courtroom conduct requirements.
 * Rules
+** Caption filings with affected defendants and case milestone dates
+:PROPERTIES:
+:RULE_ID: criminal-caption-requirements
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § A.1(a), p. 2
+:END:
+#+begin_quote
+The captioned title of every filing shall contain: (a) the name of the first-listed defendant as well as the name(s) and number(s) (in the order listed in the Indictment) of the particular defendant(s) to whom the filing applies, unless the document applies to all defendants; (b) the individual defendant’s registration number when applicable to the relief requested (e.g., requests for transfer, medical requests); and (c) the milestone dates for Indictment, Final Pretrial Conference (“FPTC”), Trial, and Last Day of the speedy trial period.
+#+end_quote
+Include the affected defendants and required milestone dates in every filing's caption.
+
+** Docket filings only against the defendants to whom they pertain
+:PROPERTIES:
+:RULE_ID: defendant-specific-docketing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § A.1(b), p. 2
+:END:
+#+begin_quote
+All parties shall docket items only as to the particular defendant(s) to whom the item pertains, rather than all defendants, unless the item pertains to all.
+#+end_quote
+Docket each item against only the defendant or defendants it concerns, unless it concerns all defendants.
+
+** Use 14-point Times New Roman and match footnote font
+:PROPERTIES:
+:RULE_ID: criminal-font
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: points
+:LOCATOR: § A.1(c), p. 3
+:END:
+#+begin_quote
+Times New Roman font must be no less than fourteen (14) point. Footnotes shall be in the same font and the same size as the text in the body of the document.
+#+end_quote
+Use at least 14-point Times New Roman, with footnotes in the same font and size as the body.
+
+** File attachments as separately docketed entries
+:PROPERTIES:
+:RULE_ID: criminal-attachments
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § A.1(d), p. 3
+:END:
+#+begin_quote
+Each declaration, exhibit, or other attachment accompanying a document must be filed as a separately docketed attachment to the main docket entry with a clear description
+#+end_quote
+File each declaration, exhibit, or attachment separately under the main filing with a clear description.
+
+** Meet and confer before discovery motions
+:PROPERTIES:
+:RULE_ID: criminal-discovery-meet-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: § B.2(b), p. 5
+:END:
+#+begin_quote
+Counsel shall meet and confer to resolve discovery disputes informally prior to filing a motion to compel discovery.
+#+end_quote
+Counsel must confer informally to resolve a discovery dispute before moving to compel.
+
+** Pretrial motions: 7,000-word limit; replies 3,000 words
+:PROPERTIES:
+:RULE_ID: criminal-motion-word-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: criminal
+:VALUE: 7000
+:UNIT: words
+:CONDITION: opening and opposition memoranda; replies limited to 3000 words
+:LOCATOR: § B.4(b), p. 7
+:END:
+#+begin_quote
+Memoranda of points and authorities in support of or in opposition to motions (besides motions in limine) shall not exceed 7,000 words. Replies shall not exceed 3,000 words.
+#+end_quote
+For pretrial motions other than motions in limine, opening and opposition memoranda are limited to 7,000 words and replies to 3,000 words.
+
+** Criminal motion briefing schedule
+:PROPERTIES:
+:RULE_ID: criminal-briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § B.4(d), p. 8
+:END:
+#+begin_quote
+motions shall be filed three (3) weeks prior to the hearing; oppositions or notices of non-opposition shall be filed two (2) weeks prior to the hearing; and replies, if any, shall be filed one (1) week prior to the hearing.
+#+end_quote
+File motions three weeks before hearing, oppositions two weeks before, and any replies one week before.
+
+** Motions in limine: five per side; no replies; ten-page limit
+:PROPERTIES:
+:RULE_ID: criminal-limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: criminal
+:CONDITION: at most five per side absent leave; no replies unless ordered; each motion and opposition limited to 10 pages
+:LOCATOR: § B.5(c)-(d), p. 10
+:END:
+#+begin_quote
+Each side is limited to five (5) motions in limine unless the Court grants leave to file additional motions.
+#+end_quote
+Each side may file at most five motions in limine without leave; replies are barred unless ordered and briefs are limited to ten pages.
+
+** File and email pretrial materials one week before FPTC
+:PROPERTIES:
+:RULE_ID: criminal-fptc-materials
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: government must file and email listed materials to chambers
+:LOCATOR: § C, p. 10
+:END:
+#+begin_quote
+No later than one (1) week before the FPTC, the government shall file and email the documents described below in Microsoft Word format to SRM_Chambers@cacd.uscourts.gov:
+#+end_quote
+The government must file and email the listed trial materials in Word format no later than one week before the FPTC.
+
+** Presentence report objections due within 14 days
+:PROPERTIES:
+:RULE_ID: psr-objection-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:CONDITION: within 14 days after receipt of the presentence report
+:LOCATOR: § F.1, p. 22
+:END:
+#+begin_quote
+Any objections to presentence reports must adhere to the requirements of Fed. R. Crim. P. 32(f) and shall be filed within fourteen (14) days of receipt of the presentence report.
+#+end_quote
+File objections to the presentence report within 14 days after receiving it.
 
 * Verification
