@@ -1,0 +1,16 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-shasta",
+  "robots": {"url": "https://shasta.courts.ca.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://shasta.courts.ca.gov/general-information/judicial-assignments", "read": {"kind": "links", "match": "^/system/files.*judicialassignments\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://shasta.courts.ca.gov/general-information/court-appearance-rules", "read": {"kind": "manual", "urls": ["https://shasta.courts.ca.gov/general-information/court-appearance-rules"]}},
+    {"role": "orders-index", "url": "https://shasta.courts.ca.gov/general-information/local-rules-court", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://shasta.courts.ca.gov/general-information/news-notices", "reason": "News and temporary administrative notices, including expired emergency closure orders."},
+    {"url": "https://shasta.courts.ca.gov/general-information/pro-tem-judge-training", "reason": "Administrative training program."}
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments page links the current department schedule PDF; the PDF names all 11 judges and two commissioners. No separate judge-specific procedures are linked. Court Appearance Rules is HTML."
+}
