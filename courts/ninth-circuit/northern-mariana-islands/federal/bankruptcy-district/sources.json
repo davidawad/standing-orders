@@ -1,0 +1,798 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nmib",
+  "robots": {
+    "url": "https://www.nmid.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nmid.uscourts.gov/contact-us",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ramona-manglona",
+      "url": "https://www.nmid.uscourts.gov/contact-us",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-heather-kennedy",
+      "url": "https://www.nmid.uscourts.gov/contact-us",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nmid.uscourts.gov/local-and-federal-rules",
+      "read": {
+        "kind": "links",
+        "match": "/sites/nmid/files/documents/localrules/LBKR[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=3",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=4",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=5",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=6",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=7",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nmid.uscourts.gov/generalorders?page=8",
+      "read": {
+        "kind": "links",
+        "match": "(?:https?://www\\.nmid\\.uscourts\\.gov)?/sites/nmid/files/general-orders/go[0-9]+\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site is Drupal. The official Judges link resolves to Contact Us, which lists Chief Judge Ramona V. Manglona and Clerk of Court/Magistrate Judge Heather L. Kennedy; there is no separate bankruptcy judge because the District Court exercises bankruptcy jurisdiction. No individual chambers procedures are published on the site. The general-orders index spans nine pages and mixes procedural orders with administrative, superseded and historical orders; its PDF hrefs are plain links and the ignored URLs record reviewed out-of-scope entries. The Local Bankruptcy Rules PDF is linked from Local and Federal Rules. robots.txt sets Crawl-delay: 10; set FETCH_DELAY=10 for fetch. The current general orders expressly supersede GO 22-00002 and GO 21-00002; those predecessor PDFs are retained with superseded status.",
+  "ignored": [
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0000001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0100001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0100002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0200001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0300001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0300002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0400001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0400002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0400003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0500001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0500002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0600001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0600002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0700001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0800001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0800002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0900001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go0900002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1000001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1100001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1100002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1100003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1200001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1200003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1200004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1300007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1400001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1400002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1400003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1400004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500010.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500011.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500012.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500013.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1500014.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1600001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1600002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1600003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1600004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1600005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1700001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1700002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1700003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1700005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800010.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800011.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800012.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800013.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1800014.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900010.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900011.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go1900012.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000010.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000011.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000012.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000013.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000014.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000015.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2000016.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2100009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2200001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2200003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2200005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2200006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2200007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300010.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2300011.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2400009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2500009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600008.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600009.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600010.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600011.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600012.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600013.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600014.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600015.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600016.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go2600017.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9500003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9500004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9500005.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9500006.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9500007.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9600001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9600002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9800001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9800002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9800003.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9800004.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9900001.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    },
+    {
+      "url": "https://www.nmid.uscourts.gov/sites/nmid/files/general-orders/go9900002.pdf",
+      "reason": "Historical, superseded, administrative, or outside the bankruptcy practice scope; general-orders pages mix these with currently relevant procedures."
+    }
+  ]
+}
