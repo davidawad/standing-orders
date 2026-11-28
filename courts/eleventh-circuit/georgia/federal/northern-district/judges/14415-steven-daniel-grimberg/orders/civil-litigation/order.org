@@ -17,13 +17,547 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This standing order sets Judge Grimberg's civil case, discovery, motion, and trial procedures. It addresses communications, case management, discovery disputes, dispositive motions, sealing, and trial submissions, and includes additional requirements for pro se parties.
 
 * Rules
+** Copy opposing counsel on emails to Chambers
+:PROPERTIES:
+:RULE_ID: copy-opposing-counsel
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.a, p. 4
+:END:
+#+begin_quote
+Email is our much-favored form of communication. It avoids ex parte communications (because you should always copy co- and opposing counsel on your emails)
+#+end_quote
+When emailing Chambers, copy co-counsel and opposing counsel to avoid ex parte communication.
+
+** Identify the case and docket item in email communications
+:PROPERTIES:
+:RULE_ID: chambers-email-identifiers
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.a, p. 4
+:END:
+#+begin_quote
+Please always include the style of the case and case number in the subject line of your email, and if you are referring to a motion or other docket entry, please reference the title of that item and ECF number.
+#+end_quote
+Include the case style and number in the subject, and identify any referenced docket item by title and ECF number.
+
+** Respond to scheduling emails within 24 hours
+:PROPERTIES:
+:RULE_ID: scheduling-email-response
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: Chambers emails to confirm availability for scheduling
+:LOCATOR: § I.a, p. 4
+:END:
+#+begin_quote
+Please return the courtesy by responding to the email within 24 hours. If you fail to do so, the conference or hearing will be scheduled without further notice.
+#+end_quote
+Respond to availability requests within 24 hours or the conference or hearing may be set without further notice.
+
+** Do not provide courtesy copies unless requested
+:PROPERTIES:
+:RULE_ID: no-unsolicited-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.b, p. 5
+:END:
+#+begin_quote
+Courtesy copies of filings should not be provided to the Court unless requested.
+#+end_quote
+Do not send courtesy copies of filings unless the Court requests them.
+
+** File a Certificate of Interested Persons at first appearance
+:PROPERTIES:
+:RULE_ID: cip-first-appearance
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.b, pp. 6-7
+:END:
+#+begin_quote
+Each party must file a certificate of interested persons and corporate disclosure statement (CIP) at the time of first appearance, using the current version of the form provided in the Court’s Local Rules.
+#+end_quote
+Each party must file the current CIP and corporate disclosure statement when it first appears.
+
+** Respond to each pleading allegation separately in an answer
+:PROPERTIES:
+:RULE_ID: answer-copy-allegations
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answer
+:LOCATOR: § II.c, p. 8
+:END:
+#+begin_quote
+you must copy into your answer the paragraph of the pleading to which you are responding
+#+end_quote
+Copy each paragraph being answered and place the response immediately after it.
+
+** Admit or deny each averment without evasive denials
+:PROPERTIES:
+:RULE_ID: answer-admit-deny
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answer
+:LOCATOR: § II.c, p. 8
+:END:
+#+begin_quote
+A responsive pleading must admit or deny each of the averments of the adverse party’s pleading.
+#+end_quote
+Respond to every averment with an admission or denial.
+
+** Combine a motion and its supporting brief in one docket document
+:PROPERTIES:
+:RULE_ID: combined-motion-brief
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.d, p. 8
+:END:
+#+begin_quote
+Rather, you should consolidate your motion and brief into one document, and file it on the docket as a motion.
+#+end_quote
+File the motion and supporting brief together as one motion document.
+
+** Answer an amended complaint or renew a Rule 12 motion within 14 days of the court's order
+:PROPERTIES:
+:RULE_ID: amended-complaint-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answer motion-brief
+:LOCATOR: § II.e, p. 9
+:END:
+#+begin_quote
+The defendant-movant must answer the amended complaint or file a renewed motion to dismiss (or similar motion under Fed. R. Civ. P. 12) within 14 days of the court’s order.
+#+end_quote
+After the court's order on a properly filed amended complaint, the defendant-movant must answer or renew its Rule 12 motion within 14 days.
+
+** Obtain leave or all opposing parties' consent before filing a second amended complaint
+:PROPERTIES:
+:RULE_ID: second-amended-complaint-leave
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: § II.e, p. 9
+:END:
+#+begin_quote
+The plaintiff may not file a second amended complaint without leave of court or the consent of all opposing parties.
+#+end_quote
+A second amended complaint requires court leave or consent from every opposing party.
+
+** File a separate motion for temporary restraining or preliminary injunctive relief
+:PROPERTIES:
+:RULE_ID: separate-injunction-motion
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.f, p. 10
+:END:
+#+begin_quote
+Any request for a temporary restraining order or for preliminary injunctive relief must be made by separate motion.
+#+end_quote
+Request this relief in a separate motion rather than only in a complaint or other pleading.
+
+** Label electronically filed exhibits and attachments by their content
+:PROPERTIES:
+:RULE_ID: label-electronic-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.g, p. 11
+:END:
+#+begin_quote
+You should make every effort to label all electronically uploaded exhibits and attachments according to their content.
+#+end_quote
+Use descriptive labels for uploaded exhibits and attachments.
+
+** Do not rely on exhibits or attachments that are not cited in the submission
+:PROPERTIES:
+:RULE_ID: cite-attached-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.g, p. 11
+:END:
+#+begin_quote
+Exhibits or attachments that are not referenced and relied on in the body of your submission will not be considered.
+#+end_quote
+Reference and rely on an exhibit in the filing body for the Court to consider it.
+
+** Do not submit a proposed order unless requested, except with an ex parte TRO motion
+:PROPERTIES:
+:RULE_ID: proposed-order-only-if-requested
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: except for a proposed order accompanying a motion for an ex parte temporary restraining order
+:LOCATOR: § II.h, p. 11
+:END:
+#+begin_quote
+For this reason, you generally need not prepare and file a proposed order unless we request one. One exception to this is motions seeking ex parte temporary restraining orders (as referenced above).
+#+end_quote
+Generally omit proposed orders unless the Court requests one; include one with an ex parte TRO motion.
+
+** Do not stipulate to an extension that the Court has not approved
+:PROPERTIES:
+:RULE_ID: no-unapproved-extension-stipulations
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.i, p. 12
+:END:
+#+begin_quote
+You may not stipulate to an extension of time that I have not approved, except those explicitly allowed elsewhere in this Standing Order.
+#+end_quote
+The parties cannot extend deadlines by an unapproved stipulation unless the order expressly allows it.
+
+** Title non-discovery extension motions with opposition status and prior-extension count
+:PROPERTIES:
+:RULE_ID: extension-motion-title-details
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: requesting an extension of a non-discovery deadline
+:LOCATOR: § II.i, p. 12
+:END:
+#+begin_quote
+If you are seeking an extension of time for any non-discovery related deadline, please file a motion and indicate in the title of the motion whether it is opposed or unopposed. The title of the motion should also indicate how many previous extensions of the same deadline have been sought and received, if any
+#+end_quote
+State in the title whether the motion is opposed and how many extensions of that deadline have previously been sought and received.
+
+** Seek page-limit enlargement at least two business days before filing
+:PROPERTIES:
+:RULE_ID: page-limit-extension-deadline
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CONDITION: requesting additional pages for a brief or objections to a Report and Recommendation
+:LOCATOR: § II.j, pp. 12-13
+:END:
+#+begin_quote
+If you are seeking an enlargement of the page limit on a brief or objections to a Report and Recommendation, you must file a motion requesting same at least two business days in advance of the filing deadline explaining the circumstances necessitating additional pages.
+#+end_quote
+File a motion explaining the need at least two business days before the filing deadline.
+
+** File a standalone motion to request oral argument
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.l, p. 14
+:END:
+#+begin_quote
+you are welcome to request oral argument by filing a standalone motion requesting same, ideally at the same time as the underlying motion or response thereto.
+#+end_quote
+Request oral argument through a separate motion, preferably filed with the underlying motion or response.
+
+** Without a Blue Card, file a motion and proposed order before bringing electronic equipment
+:PROPERTIES:
+:RULE_ID: courthouse-equipment-motion
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: person lacks an Attorney Identification Card and wishes to bring electronic equipment for a scheduled hearing or trial
+:LOCATOR: § II.m, p. 15
+:END:
+#+begin_quote
+Without a Blue Card, you must file a motion and proposed order if you would like to bring any electronic equipment into the courthouse for a scheduled hearing or trial, including cell phones, laptop computers, electronic tablets, cords, or cables.
+#+end_quote
+File a motion and proposed order when you lack a Blue Card and need to bring electronic equipment.
+
+** File the equipment motion and proposed order at least two business days before the hearing or trial
+:PROPERTIES:
+:RULE_ID: courthouse-equipment-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:CONDITION: person lacks an Attorney Identification Card and seeks to bring electronic equipment
+:LOCATOR: § II.m, p. 15
+:END:
+#+begin_quote
+The motion and accompanying order should be filed at least two business days prior to the hearing or trial
+#+end_quote
+File the request at least two business days before the scheduled hearing or trial.
+
+** Notify Chambers immediately of a tentative settlement
+:PROPERTIES:
+:RULE_ID: notice-tentative-settlement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: settlement is tentative or agreed in principle but not fully documented
+:LOCATOR: § II.o, p. 16
+:END:
+#+begin_quote
+If you reach a tentative settlement or agree to a settlement in principle but have not yet completed all steps necessary to document the settlement, please notify Chambers immediately.
+#+end_quote
+Promptly notify Chambers of a tentative or in-principle settlement, by docket notice or email.
+
+** Confer in good faith before raising a discovery dispute
+:PROPERTIES:
+:RULE_ID: discovery-good-faith-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § III.f, p. 21
+:END:
+#+begin_quote
+You must confer with the opposing party in good faith before bringing discovery disputes to my attention.
+#+end_quote
+Confer in good faith with the opposing party before asking the Court to resolve a discovery dispute.
+
+** Do not file discovery-related motions against a party except unopposed, consent, or joint motions
+:PROPERTIES:
+:RULE_ID: no-discovery-motions
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: except unopposed, consent, or joint motions
+:LOCATOR: § III.f, p. 21
+:END:
+#+begin_quote
+The filing of discovery-related motions against a party to the litigation (except for unopposed, consent, or joint motions) is prohibited. This prohibition includes motions for discovery-related sanctions.
+#+end_quote
+For disputes with a party, use the Court's email-and-conference procedure instead of a discovery motion, unless the motion is unopposed, consent, or joint.
+
+** Copy all parties on a discovery-dispute email and keep the statement to three pages absent complexity
+:PROPERTIES:
+:RULE_ID: discovery-statement-format
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: issues are not complex or numerous
+:LOCATOR: § III.f, p. 21
+:END:
+#+begin_quote
+Instead, please email Chambers a statement outlining your position and request a conference with the Court. All parties must be copied on such emails. Unless the issues are complex or numerous, the statement should not exceed 3 pages
+#+end_quote
+Email Chambers a concise position statement requesting a conference, copying all parties; keep it to three pages unless the dispute is complex or numerous.
+
+** Send any opposing discovery statement no later than 24 hours before the conference
+:PROPERTIES:
+:RULE_ID: discovery-response-timing
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:LOCATOR: § III.f, pp. 21-22
+:END:
+#+begin_quote
+The opposing party may email a responding statement, subject to the same limitations, no later than 24 hours before a scheduled conference on the matter or as I otherwise direct.
+#+end_quote
+The opposing party may send a similarly limited response by 24 hours before the conference unless the Court directs otherwise.
+
+** File discovery-period extension or reopening motions before the period expires absent extraordinary circumstances
+:PROPERTIES:
+:RULE_ID: discovery-extension-before-expiration
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.g, p. 24
+:END:
+#+begin_quote
+Absent extraordinary circumstances, requests or motions for extension of discovery must be filed prior to the expiration of the existing discovery period.
+#+end_quote
+Seek an extension before the existing discovery period ends unless extraordinary circumstances excuse delay.
+
+** Disclose initial expert witnesses at least 60 days before discovery closes and rebuttal experts within 30 days thereafter
+:PROPERTIES:
+:RULE_ID: expert-disclosure-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.i, p. 27
+:END:
+#+begin_quote
+Absent explicit deadlines provided in the scheduling order, expert witnesses must be disclosed at least 60 days prior to the close of the discovery period, and rebuttal experts must be disclosed within 30 days of the initial expert disclosure.
+#+end_quote
+Unless the scheduling order sets other deadlines, disclose experts 60 days before discovery closes and rebuttal experts within 30 days of initial disclosure.
+
+** Do not file successive summary-judgment motions without prior permission
+:PROPERTIES:
+:RULE_ID: no-successive-summary-judgment
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: except a later immunity motion or a Rule 12 motion converted by the Court
+:LOCATOR: § IV.a, p. 27
+:END:
+#+begin_quote
+The filing of piecemeal or successive motions for summary judgment by a single party is prohibited, absent prior permission.
+#+end_quote
+A party may not file successive summary-judgment motions without leave, subject to the stated immunity and converted-motion exceptions.
+
+** Limit opening statements of undisputed material facts to 25 pages absent prior permission
+:PROPERTIES:
+:RULE_ID: smf-page-limit
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § IV.c, p. 28
+:END:
+#+begin_quote
+Opening SMFs are each limited to 25 pages absent prior permission of the Court.
+#+end_quote
+Each opening statement of material facts is limited to 25 pages unless the Court grants prior permission.
+
+** File a written response to every summary-judgment motion
+:PROPERTIES:
+:RULE_ID: summary-judgment-response-required
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: § IV.d, p. 28
+:END:
+#+begin_quote
+I require a written response to all motions for summary judgment. If you do not wish to contest it, then say so, but a written response is required.
+#+end_quote
+Respond in writing to every summary-judgment motion, even if the motion is not opposed.
+
+** File the consolidated proposed pretrial order within 30 days after the later of discovery close or dispositive-motion rulings
+:PROPERTIES:
+:RULE_ID: proposed-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § V.a, p. 29
+:END:
+#+begin_quote
+A consolidated proposed pretrial order must be filed by the parties within 30 days after the close of discovery or a ruling on all remaining dispositive motions, whichever is later.
+#+end_quote
+The parties must jointly file the proposed pretrial order within 30 days after the later trigger.
+
+** Do not reserve the right to supplement trial witness or exhibit lists
+:PROPERTIES:
+:RULE_ID: no-reserving-pretrial-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § V.a, p. 29
+:END:
+#+begin_quote
+In listing witnesses and exhibits in the proposed pretrial order, a party may not reserve the right to supplement the list and may not adopt another party’s list by reference.
+#+end_quote
+Identify each party's witnesses and exhibits in its pretrial-order list without reservation or adoption by reference.
+
+** Keep pleadings and papers free of factual or legal errors regardless of AI use
+:PROPERTIES:
+:RULE_ID: ai-filing-responsibility
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § V.c, p. 30
+:END:
+#+begin_quote
+You can use whatever AI tools you like, but only human beings will be held responsible for the outcome. So, if a pleading or paper that is filed in a case contains factual or legal errors, the party and lawyers who filed it will be held responsible.
+#+end_quote
+The filing party and its lawyers remain responsible for errors in filed materials even when AI tools were used.
+
+** Pro se litigants must provide the Clerk with an original of each post-complaint filing
+:PROPERTIES:
+:RULE_ID: pro-se-original-copies
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party appears without counsel
+:LOCATOR: Appendix A, pp. 33-34
+:END:
+#+begin_quote
+A pro se litigant is required to (1) provide the Clerk with an original of any further pleadings or other papers filed after the Complaint
+#+end_quote
+Pro se litigants must provide the Clerk an original of each filing after the complaint.
+
+** Pro se litigants must serve post-complaint papers on the opposing party or counsel
+:PROPERTIES:
+:RULE_ID: pro-se-serve-papers
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party appears without counsel
+:LOCATOR: Appendix A, p. 33
+:END:
+#+begin_quote
+serve on the opposing party or party’s counsel, by mail or hand delivery, a copy of every additional pleading or other paper described in Fed. R. Civ. P. 5.
+#+end_quote
+Serve a copy of each covered paper by mail or hand delivery on the opposing party or counsel.
+
+** Pro se litigants must include a certificate of service stating the service date
+:PROPERTIES:
+:RULE_ID: pro-se-certificate-service
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party appears without counsel
+:LOCATOR: Appendix A, p. 34
+:END:
+#+begin_quote
+Each pleading or paper described in Fed. R. Civ. P. 5 shall include a certificate stating the date on which an accurate copy of that document was served.
+#+end_quote
+Include a certificate stating when the accurate copy was served.
+
+** Pro se litigants must keep the Court advised of current contact information
+:PROPERTIES:
+:RULE_ID: pro-se-update-contact
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party appears without counsel
+:LOCATOR: Appendix A, p. 34
+:END:
+#+begin_quote
+Pro se litigants are further REQUIRED to keep the Court advised of their current address at all times during the pendency of the lawsuit.
+#+end_quote
+Keep the Court informed of a current address while the action is pending.
 
 * Verification
