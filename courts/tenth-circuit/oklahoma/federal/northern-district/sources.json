@@ -1,0 +1,159 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "oknd",
+  "robots": {
+    "url": "https://www.oknd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.oknd.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.oknd\\.uscourts\\.gov/(judge-[a-z]+|[a-z]{3}|magistrate-judge-[a-z-]+)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-f-heil-iii",
+      "url": "https://www.oknd.uscourts.gov/judge-heil",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/JFH%20Northern%20District%20Chambers%20Rules.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sara-e-hill",
+      "url": "https://www.oknd.uscourts.gov/judge-hill",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/Chambers%20Rules%20-%20SEH.v7.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-d-russell",
+      "url": "https://www.oknd.uscourts.gov/judge-russell",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/Individual%20Rules%20of%20Practice%20Criminal%2008.05.2024.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/Individual%20Rules%20of%20Practice%20Civil%2003.02.2026.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1758-terence-c-kern",
+      "url": "https://www.oknd.uscourts.gov/tck",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/TCK-Pre%20Trial%20Conference%20Rules.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "957-claire-eagan",
+      "url": "https://www.oknd.uscourts.gov/cve",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/cve-trial-rules"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1127-gregory-kent-frizzell",
+      "url": "https://www.oknd.uscourts.gov/gkf",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/judges-information/Judge%20Frizzell%20Chamber%20Rules%202026.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9483-jodi-f-jayne",
+      "url": "https://www.oknd.uscourts.gov/jfj",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/Judge%20Jodi%20F%20Jayne%20Trial%20Rules.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14423-christine-d-little",
+      "url": "https://www.oknd.uscourts.gov/cdl",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/Rules%20of%20Practice%20for%20Civil%20Cases%20June%2017%202025.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-e-huntsman",
+      "url": "https://www.oknd.uscourts.gov/magistrate-judge-susan-e-huntsman",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/judges-information/Judge_Huntsman_Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-t-steele",
+      "url": "https://www.oknd.uscourts.gov/mts",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/MTS%20-%20Pretrial%20and%20Trial%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9482-paul-j-cleary",
+      "url": "https://www.oknd.uscourts.gov/pjc",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oknd.uscourts.gov/court-info/local-rules-and-orders/oknd-general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go07.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go05.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2026go01.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go17.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go15.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2025go11.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2024go10.pdf",
+          "https://www.oknd.uscourts.gov/sites/default/files/general-orders/2021go01.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "DECIDED: Individual judge pages link directly to practice PDFs or HTML. The general-orders index is a long table of mixed order types; its recipe lists only current orders governing filing, local rules, case division, bankruptcy appeals, sealing, and sensitive documents. The home page links the general-orders index."
+}
