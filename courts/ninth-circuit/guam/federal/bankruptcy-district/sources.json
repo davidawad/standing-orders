@@ -1,0 +1,64 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gub",
+  "robots": {
+    "url": "https://www.gud.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gud.uscourts.gov/judicial-officers",
+      "read": {
+        "kind": "links",
+        "match": "^/content/hon-[^\"]+"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10097-frances-tydingco-gatewood",
+      "url": "https://www.gud.uscourts.gov/content/hon-frances-tydingco-gatewood-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gud.uscourts.gov/bankruptcy-division",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.gud.uscourts.gov/sites/gud/files/BK%20RULES%20FINAL%20rev%2011-20-2023.pdf",
+          "https://www.gud.uscourts.gov/sites/gud/files/general-ordes/general_order_20-0016.pdf",
+          "https://www.gud.uscourts.gov/sites/gud/files/general-ordes/general_order_19-0028_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gud.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.gud.uscourts.gov/sites/gud/files/general-ordes/general_order_20-0016.pdf",
+          "https://www.gud.uscourts.gov/sites/gud/files/general-ordes/general_order_19-0028_0.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.gud.uscourts.gov/sites/gud/files/general-ordes/General%20Order%2026-0037%20-%20Typhoon%20Champi%20Reopening.pdf",
+      "reason": "Temporary courthouse reopening order, not a bankruptcy practice requirement."
+    },
+    {
+      "url": "https://www.gud.uscourts.gov/sites/gud/files/general-ordes/General%20Order%2026-0036%20-%20Typhoon%20Champi%20Closure.pdf",
+      "reason": "Temporary courthouse closure order, not a bankruptcy practice requirement."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court's Bankruptcy Division page says the District Court's Chief Judge is its sole bankruptcy judge. It links the current local Bankruptcy Rules and two interim bankruptcy rule orders. The general-orders index mixes court-wide and temporary district orders with bankruptcy materials; follow the Bankruptcy Division page's explicitly listed bankruptcy documents. The server's robots.txt requires a 10-second crawl delay."
+}
