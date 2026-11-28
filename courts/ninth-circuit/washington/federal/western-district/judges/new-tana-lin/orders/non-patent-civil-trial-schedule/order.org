@@ -17,13 +17,80 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This schedule template sets default civil trial deadlines and requires approximately 120 days between dispositive motions and trial. It also lists discovery, settlement, motion in limine, and pretrial filing dates.
 
 * Rules
+** Keep 120 days between dispositive deadline and trial
+:PROPERTIES:
+:RULE_ID: dispositive-trial-gap
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+ :VALUE: 120
+:UNIT: days
+:LOCATOR: Note before schedule
+:END:
+#+begin_quote
+the Court requires approximately 120 days between the deadline for filing dispositive motions and the trial date.
+#+end_quote
+Allow approximately 120 days between dispositive motions and trial.
+** File discovery motions six months before trial
+:PROPERTIES:
+:RULE_ID: discovery-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+ :VALUE: 6
+:UNIT: months
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Schedule
+:END:
+#+begin_quote
+All motions related to discovery must be filed by
+#+end_quote
+File discovery motions by six months before trial.
+** Complete discovery five months before trial
+:PROPERTIES:
+:RULE_ID: discovery-completion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+ :VALUE: 5
+:UNIT: months
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Schedule
+:END:
+#+begin_quote
+Discovery completed by
+#+end_quote
+Complete discovery by five months before trial.
+** File motions in limine 35 days before trial
+:PROPERTIES:
+:RULE_ID: mil-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+ :VALUE: 35
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Schedule
+:END:
+#+begin_quote
+All motions in limine must be filed by
+#+end_quote
+File motions in limine by 35 days before trial.
 
 * Verification
