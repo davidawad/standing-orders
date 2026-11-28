@@ -17,13 +17,327 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The guidelines require most parties to file Supreme Court papers through the Judiciary’s electronic filing system and set registration, service, document-format, and confidentiality procedures. Filers must use searchable PDFs, observe file-size limits, and correct rejected submissions within the stated period. Separate procedures apply to sealed filings and the Appellate Mediation Program.
 
 * Rules
+** Electronic filing is mandatory for most parties; self-represented litigants may opt in
+:PROPERTIES:
+:RULE_ID: efiling-mandatory
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.1, p. 7
+:END:
+#+begin_quote
+electronic filing (efiling) shall be mandatory for all parties except for self-represented litigants, incarcerated individuals, and attorneys granted a waiver in accordance with Article X, Rule 3(c). However, self-represented litigants may electronically file documents in accordance with Article X, Rule 3(b) but are not required to do so.
+#+end_quote
+Parties generally must e-file, except self-represented litigants, incarcerated people, and attorneys with a waiver; self-represented litigants may choose to e-file.
+
+** Registered users maintain a valid working email address
+:PROPERTIES:
+:RULE_ID: registered-user-email
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.2.3.1, p. 7
+:END:
+#+begin_quote
+It is the responsibility of every Registered User to have a valid, working email address.
+#+end_quote
+Each registered user is responsible for maintaining a working email address.
+
+** Attorneys with e-filing waiver attach waiver order to manually filed papers
+:PROPERTIES:
+:RULE_ID: waiver-order-with-manual-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: attorney has a waiver from mandatory e-filing
+:LOCATOR: § 2.3.1, p. 8
+:END:
+#+begin_quote
+Attorneys who are granted a waiver of using the EFS in accordance with Article X, Rule 3(c) shall file a copy of the Supreme Court order granting the waiver with all papers filed manually with the clerk’s office.
+#+end_quote
+An attorney filing on paper under a waiver must include the Supreme Court’s waiver order with every manually filed paper.
+
+** Registered users consent to electronic service through the EFS
+:PROPERTIES:
+:RULE_ID: efs-service-consent
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.3.2, p. 8
+:END:
+#+begin_quote
+Registered Users are deemed to consent to receive electronic service of all documents through the EFS upon the initiation of a case and/or upon submission of an entry of appearance in a matter.
+#+end_quote
+Registered users are deemed to consent to EFS service when a case is initiated or they enter an appearance.
+
+** Attorneys enter appearance and add themselves as case service contacts
+:PROPERTIES:
+:RULE_ID: case-service-contacts
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2.4.1, pp. 8-9
+:END:
+#+begin_quote
+Registered Users must also add themselves to the case “Service Contacts” list on each case in the EFS.
+#+end_quote
+Attorneys must enter an appearance in each case and add themselves to that case’s service contacts to receive electronic service.
+
+** E-notice is informational and not official notice
+:PROPERTIES:
+:RULE_ID: enotify-not-official-notice
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-notice
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4.1, p. 10
+:END:
+#+begin_quote
+An eNotify message is for informational purposes only and does not constitute official notice from the court, is not entered into the court record, and shall not be relied upon by recipients for any official purpose.
+#+end_quote
+Do not rely on an eNotify message as official court notice.
+
+** E-file documents as searchable, complete PDF or PDF-A files
+:PROPERTIES:
+:RULE_ID: searchable-pdf-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.3, p. 10
+:END:
+#+begin_quote
+All documents must be filed in a searchable portable document format (PDF or PDF-A) and completed in full.
+#+end_quote
+Each filed document must be a complete, searchable PDF or PDF-A.
+
+** E-filed document must be properly oriented and not a fillable PDF
+:PROPERTIES:
+:RULE_ID: pdf-orientation-and-fillable
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: §§ 5.3, 7.11.3.5-.7, pp. 10, 26-27
+:END:
+#+begin_quote
+Fillable PDFs will not be accepted as the EFS does not support them. The documents must be in the correct orientation.
+#+end_quote
+The EFS does not accept fillable PDFs; documents must be oriented correctly.
+
+** Single filing and envelope size limits
+:PROPERTIES:
+:RULE_ID: efiling-size-limits
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: no more than 35 megabytes per filing and 50 megabytes per envelope
+:LOCATOR: § 5.2, p. 10
+:END:
+#+begin_quote
+A single filing should not be greater than thirty-five (35) megabytes per filing and fifty (50) megabytes per envelope.
+#+end_quote
+A filing may not exceed 35 MB, and an envelope may not exceed 50 MB; oversized documents are divided into parts under section 7.10.
+
+** Filing names must be specific and no longer than one hundred characters
+:PROPERTIES:
+:RULE_ID: filing-name-limit
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: name limited to 100 characters
+:LOCATOR: § 5.4, p. 10
+:END:
+#+begin_quote
+All documents shall be labeled with specificity. For example, Appellant [Name] Rule 12A Statement of the Case. Document names cannot exceed 100 characters.
+#+end_quote
+Use a specific document name and keep it within 100 characters.
+
+** Emergency filing marked in document and comments field
+:PROPERTIES:
+:RULE_ID: emergency-filing-identification
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 7.5, p. 24
+:END:
+#+begin_quote
+Filers seeking emergency treatment of a filing shall make that clear in the body of the filing and indicate in the “Comments to Court” field that the filing is an emergency matter.
+#+end_quote
+Identify an emergency in both the filing body and the EFS “Comments to Court” field.
+
+** Papers in sealed cases must be filed manually
+:PROPERTIES:
+:RULE_ID: sealed-case-manual-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: case is sealed
+:LOCATOR: § 7.6, p. 24
+:END:
+#+begin_quote
+The EFS is not available for filing papers into a sealed case. Papers in sealed cases must be filed manually in hardcopy with the clerk’s office.
+#+end_quote
+File papers in sealed cases in hard copy with the clerk, not through the EFS.
+
+** Sealed documents filed separately and designated confidential
+:PROPERTIES:
+:RULE_ID: sealed-document-efiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.7, p. 24
+:END:
+#+begin_quote
+Sealed documents or documents filed conditionally under seal shall be filed as a separate PDF and designated as “Confidential” in the “Security” field.
+#+end_quote
+Submit each sealed or conditionally sealed document as its own PDF and mark it “Confidential” in the security field.
+
+** Registered users redact nonpublic and personal identifying information
+:PROPERTIES:
+:RULE_ID: redact-nonpublic-information
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.11.2.1, p. 26
+:END:
+#+begin_quote
+It is the responsibility of Registered Users to ensure that non-public information or personal identifying information is appropriately redacted prior to filing and that a document deemed in its entirety to be non-public information is appropriately checked as “Confidential” when filing using the EFS.
+#+end_quote
+Registered users must redact nonpublic and personal identifying information before filing, or mark a wholly nonpublic document confidential.
+
+** File redacted version as lead document and confidential version as attachment
+:PROPERTIES:
+:RULE_ID: redacted-and-unredacted-copies
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing a redacted document
+:LOCATOR: § 7.11.2.2, p. 26
+:END:
+#+begin_quote
+When filing a redacted document, Registered Users shall file the redacted version of the document as the lead document with the non-redacted version as an attachment marked “Confidential.”
+#+end_quote
+Make the redacted version the lead document and attach the unredacted version marked confidential.
+
+** Rejected filing corrected and resubmitted within ten days
+:PROPERTIES:
+:RULE_ID: rejected-filing-resubmission-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: § 7.11.4, p. 28
+:END:
+#+begin_quote
+A rejected filing shall be corrected and resubmitted within ten (10) days from service of notice of the rejection.
+#+end_quote
+Correct and resubmit a rejected filing within 10 days after service of the rejection notice.
+
+** Appellate mediation statement due within twenty days of eligibility notice
+:PROPERTIES:
+:RULE_ID: mediation-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 20
+:UNIT: days
+:CONDITION: within 20 days after the Notice of Eligibility
+:LOCATOR: § 8.3, p. 29
+:END:
+#+begin_quote
+All parties to eligible cases will be required to complete a Mediation Statement within twenty (20) days from the date of the Notice of Eligibility.
+#+end_quote
+All parties in eligible appellate mediation cases must complete the mediation statement within 20 days after the eligibility notice.
+
+** Part I mediation form e-filed and served on opposing counsel
+:PROPERTIES:
+:RULE_ID: mediation-part-one-service
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 1
+:UNIT: copies
+:LOCATOR: § 8.4, p. 29
+:END:
+#+begin_quote
+All parties must complete Part I of the Mediation Statement. All parties must efile Part I to the Appellate Mediation Program and eserve one (1) copy to all opposing counsel.
+#+end_quote
+Each party completes Part I, e-files it in the mediation case, and e-serves one copy on all opposing counsel.
+
+** Part II mediation statement is confidential and not sent to opposing parties
+:PROPERTIES:
+:RULE_ID: mediation-part-two-confidential
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8.5, p. 30
+:END:
+#+begin_quote
+Fully complete Part II inclusive of the confidentiality and negotiation authorization section. Attach copies of the relevant orders, memoranda, and opinions from which this appeal has been taken. Part II is for the use of the mediator only. Do NOT send a copy of Part II to opposing parties.
+#+end_quote
+Complete Part II with its authorization section and relevant decisions and memoranda; file it confidentially for the mediator and do not send it to opposing parties.
+
+** Confidential mediator memorandum filed after mediation is scheduled
+:PROPERTIES:
+:RULE_ID: mediation-confidential-memorandum
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: after case is scheduled for mediation
+:LOCATOR: § 8.7, p. 31
+:END:
+#+begin_quote
+After your case is scheduled for mediation, you must file a confidential memorandum that you wish the mediator to review.
+#+end_quote
+After scheduling, file any memorandum for the mediator as confidential in the Appellate Mediation Program.
+
+** Rejected mediation-program filing resubmitted within ten days
+:PROPERTIES:
+:RULE_ID: mediation-rejected-filing-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: § 8.14, p. 32
+:END:
+#+begin_quote
+A rejected filing shall be corrected and resubmitted within ten (10) days from service of notice of the rejection.
+#+end_quote
+Correct and resubmit a rejected mediation-program filing within 10 days after the rejection notice is served.
 
 * Verification
