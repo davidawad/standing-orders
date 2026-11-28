@@ -1,0 +1,45 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "del",
+  "robots": {
+    "url": "https://courts.delaware.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://courts.delaware.gov/supreme/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://courts.delaware.gov/supreme/",
+      "read": {
+        "kind": "links",
+        "match": "download\\.aspx\\?id=95508$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://courts.delaware.gov/forms/download.aspx?id=117538",
+      "reason": "The Supreme Court Internal Operating Procedures describe internal court operations and expressly state that litigants' procedures are in the Court Rules and statutes."
+    },
+    {
+      "url": "https://courts.delaware.gov/rules/",
+      "reason": "The page publishes the consolidated Supreme Court Rules and historical rule-amendment orders, not standing or general orders supplementing practice."
+    },
+    {
+      "url": "https://courts.delaware.gov/opinions/index.aspx?ag=Supreme+Court",
+      "reason": "This is the opinions and case-specific orders archive, not a standing or general order index."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Supreme Court justices page contains all five current justices and links to their biographies; it exposes no individual chambers rules or preferences. The courtwide Most Common Brief Deficiencies PDF is linked from the Supreme Court homepage and the attorney information page. The robots.txt endpoint returned a generic Request Rejected page to this pod, while the court pages and PDF were reachable; no robots directives were exposed. FETCH_DELAY=2 was used for the fetch."
+}
