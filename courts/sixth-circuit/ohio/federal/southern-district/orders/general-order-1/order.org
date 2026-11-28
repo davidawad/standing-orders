@@ -17,13 +17,216 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets case-management, discovery, motion, and trial procedures for civil cases before the listed Dayton judges. It requires early Rule 26(f) planning and timely disclosures, sets discovery and motion practices, and specifies pretrial and trial submissions.
 
 * Rules
+** Rule 26(f) conference scheduled before preliminary pretrial conference
+:PROPERTIES:
+:RULE_ID: 26f-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: all
+:LOCATOR: Case Management § 1.1, p. 4
+:END:
+#+begin_quote
+Either before or immediately upon receipt of notice of the preliminary pretrial conference, all counsel and pro se litigants shall agree on a date for the conference required by Fed. R. Civ. P. 26(f).
+#+end_quote
+Counsel and self-represented litigants must agree on a date for the Rule 26(f) conference before or immediately upon receiving the preliminary pretrial notice.
+** Rule 26(f) report filed seven days before conference
+:PROPERTIES:
+:RULE_ID: 26f-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: all
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Case Management § 1.2, p. 4
+:END:
+#+begin_quote
+The parties shall file the written report required by Fed. R. Civ. P. 26(f) not later than seven days before the preliminary pretrial conference.
+#+end_quote
+File the Rule 26(f) report at least seven days before the preliminary pretrial conference.
+** Initial disclosures within fourteen days after Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: initial-disclosures-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: all
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: Case Management § 1.3, p. 4
+:END:
+#+begin_quote
+Unless otherwise agreed in the Fed. R. Civ. P. 26(f) report, the parties shall make the disclosures required by Fed. R. Civ. P. 26(a)(1) not later fourteen days after the parties’ case management conference.
+#+end_quote
+Unless the Rule 26(f) report provides otherwise, parties make initial disclosures within fourteen days after their conference.
+** Counsel must plan ESI issues and address them in Rule 26(f) report
+:PROPERTIES:
+:RULE_ID: esi-planning
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: all
+:LOCATOR: Discovery § 1, p. 10
+:END:
+#+begin_quote
+Counsel must become familiar with their clients’ systems for storage and retrieval of ESI and should be prepared at the time of the Fed. R. Civ. P. 26(f) conference to discuss relevant issues with opposing counsel, including litigation holds, methods of searching, difficulties of access to archival material and associated costs, agreed “clawback” provisions for inadvertently disclosed privileged material, and so forth.
+#+end_quote
+Counsel must understand client ESI systems and be ready to discuss ESI issues at the Rule 26(f) conference.
+** Complete discovery by cutoff, including serving requests in time for responses
+:PROPERTIES:
+:RULE_ID: discovery-cutoff-completion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Discovery § 2, p. 10
+:END:
+#+begin_quote
+The deadline requires completion of requested discovery, not its initiation. For example, interrogatories and requests for production must be served sufficiently in advance of the discovery cut-off that the responding party will have the full amount of time to respond provided by the Federal Rules of Civil Procedure.
+#+end_quote
+Discovery must be completed by the cutoff; serve requests early enough to allow the full response period.
+** Exhaust informal efforts before discovery dispute request
+:PROPERTIES:
+:RULE_ID: discovery-dispute-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: all
+:LOCATOR: Discovery § 3, p. 10
+:END:
+#+begin_quote
+Counsel have an obligation to exhaust among themselves all extrajudicial means for resolving discovery disputes.
+#+end_quote
+Counsel must try all extrajudicial ways to resolve a discovery dispute before seeking court intervention.
+** Memoranda limited to twenty pages absent leave
+:PROPERTIES:
+:RULE_ID: memorandum-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: all
+:LOCATOR: Motion Practice § 2, p. 11
+:END:
+#+begin_quote
+Memoranda in support of or in opposition to any motion shall not exceed twenty pages without first obtaining leave of Court
+#+end_quote
+Supporting and opposing memoranda may not exceed twenty pages without leave.
+** Motions decided on filed papers unless hearing required or granted
+:PROPERTIES:
+:RULE_ID: motions-on-papers
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Motion Practice § 1, p. 11
+:END:
+#+begin_quote
+All motions will be submitted for decision on the filed papers unless the motion requires by law a noticed hearing or the Court has granted a hearing on motion or sua sponte.
+#+end_quote
+The court generally decides motions on the papers unless a hearing is required or granted.
+** Motion to extend time includes consultation and opposing counsel reaction
+:PROPERTIES:
+:RULE_ID: extension-consultation
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Motion Practice § 4, p. 11
+:END:
+#+begin_quote
+any motion for any extension of time must be accompanied by a representation that the moving party has consulted with opposing counsel and a statement of opposing counsel’s reaction
+#+end_quote
+A motion for extension must report consultation with opposing counsel and counsel’s reaction.
+** Trial briefs filed one week before trial
+:PROPERTIES:
+:RULE_ID: trial-brief-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief
+:CASE_TYPES: all
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Practice § 3, p. 15
+:END:
+#+begin_quote
+Trial briefs, if desired by counsel or ordered by the Court, must be filed and served not later than one week prior to the commencement of trial.
+#+end_quote
+Any trial brief counsel elects to file, or the court orders, is due at least one week before trial.
+** Motions in limine filed ten days before final pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Trial Practice § 4, p. 15
+:END:
+#+begin_quote
+Unless otherwise ordered, all motions in limine, directed to the presentation of evidence at trial, must be filed not later than ten days prior to the final pretrial conference.
+#+end_quote
+File motions in limine at least ten days before the final pretrial conference.
+** Proposed jury instructions filed one week before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: all
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial Practice § 6, p. 15
+:END:
+#+begin_quote
+Proposed jury instructions and verdict forms must be filed not later than one week prior to the commencement of trial.
+#+end_quote
+File proposed jury instructions and verdict forms at least one week before trial.
+** Counsel must be available before trial sessions
+:PROPERTIES:
+:RULE_ID: counsel-availability
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: all
+:LOCATOR: Trial Practice § 7.2, p. 16
+:END:
+#+begin_quote
+It is expected that the parties and all counsel will be available at least 15-20 minutes prior to the beginning of the morning and afternoon sessions.
+#+end_quote
+Parties and counsel should be available 15 to 20 minutes before morning and afternoon trial sessions.
 
 * Verification
