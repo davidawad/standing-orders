@@ -1,0 +1,117 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mich",
+  "robots": {
+    "url": "https://www.courts.michigan.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.michigan.gov/4a7fd0/siteassets/forms/msc/other-msc-forms-and-guides/mcr-7.300-iops_2023revisions_clean.pdf",
+          "https://www.courts.michigan.gov/48f685/siteassets/news-releases/guide-for-counsel.pdf",
+          "https://www.courts.michigan.gov/4a0175/siteassets/forms/msc/other-msc-forms-and-guides/courtroom-etiquette-and-conduct_2020.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/administrative-orders/aos-responsive-html5.zip/index.html",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/administrative-orders/aos-responsive-html5.zip/AOs/Administrative_Orders/AO_No._2014-23_%E2%80%94_E-filing_System_for_the_Michigan_Supreme_Court_and_the_Michigan_Court_of_Appeals.htm?rhtocid=_208"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-megan-k-cavanagh",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-megan-k.-cavanagh",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4804-brian-k-zahra",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-brian-k.-zahra",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4763-richard-h-bernstein",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-richard-bernstein",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-elizabeth-m-welch",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-elizabeth-m.-welch",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kyra-h-bolden",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-kyra-h.-bolden",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kimberly-a-thomas",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-kimberly-a.-thomas",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-noah-p-hood",
+      "url": "https://www.courts.michigan.gov/courts/supreme-court/justices/justice-noah-p.-hood",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/administrative-orders/aos-responsive-html5.zip/",
+      "reason": "The administrative orders index includes appointments, commissions, internal administration, and orders for other courts; this recipe records only court-wide practice materials relevant to Supreme Court filings."
+    },
+    {
+      "url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/administrative-orders/aos-responsive-html5.zip/AOs/Administrative_Orders/AO_No._2019-6_%E2%80%94_Briefs_Formatted_for_Optimized_Reading_on_Electronic_Displays.htm?rhtocid=_236",
+      "reason": "The order states its two-year pilot expired in 2021; the court home page separately says e-briefs continue to be accepted pending rule changes, so the expired pilot order is not recorded as current."
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The Michigan Courts site renders its pages through a JavaScript application; the justice directory and Supreme Court landing page have no readable server-rendered body. The directory lists the seven current justices and links biography pages, but no justice publishes individual chambers rules or procedures. The three court-wide clerk practice guides are linked from the Supreme Court landing page; the administrative orders archive is a large static HTML index, so only AO 2014-23's current Supreme Court e-filing provisions are listed."
+}
