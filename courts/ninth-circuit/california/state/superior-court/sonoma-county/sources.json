@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sonoma",
+  "robots": {
+    "url": "https://sonoma.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://sonoma.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://sonoma.courts.ca.gov/general-information/notices-standing-orders-and-press-releases",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/news/(?:flstandingorder001|general-order-re-cameras-courthouse-5-27-2025|standingordervacated001)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://sonoma.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments lists the current judicial officers with courtrooms but no individual chamber links or case initials. The live Notices, Standing Orders and Press Releases index links the current personal-recording order, courthouse-camera general order and 2026 standing-order-vacated notice; archived or administrative news items are excluded."
+}
