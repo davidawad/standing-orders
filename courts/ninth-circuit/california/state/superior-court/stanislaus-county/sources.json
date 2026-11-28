@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-stanislaus",
+  "robots": {
+    "url": "https://www.stanislaus.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.stanislaus.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.stanislaus.courts.ca.gov/general-information/local-rules-fee-and-bail-schedules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.stanislaus.courts.ca.gov/divisions/civil/filing-requirements-and-fees",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.stanislaus.courts.ca.gov/divisions/civil/filing-requirements-and-fees"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.stanislaus.courts.ca.gov/general-information/news-events",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments gives the current department roster (effective 2026-09-01) and has no stable judge-specific rules links. Filing Requirements and Fees reproduces the text of active Standing Order SSC-6-12 but does not link the signed original; the court HTML page was fetched and preserved. Local Rules are separately linked and not treated as individual standing orders."
+}
