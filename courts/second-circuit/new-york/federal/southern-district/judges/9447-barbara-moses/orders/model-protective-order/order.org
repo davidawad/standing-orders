@@ -17,13 +17,219 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order restricts disclosure and use of designated discovery, governs designation disputes and privileged material, and requires return or destruction of confidential material after litigation.
 
 * Rules
+** Use confidential material only as allowed by order
+:PROPERTIES:
+:RULE_ID: confidential-use
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+shall not disclose such Confidential Discovery Material to anyone else except as expressly permitted hereunder.
+#+end_quote
+Do not disclose protected discovery except as the order permits.
+
+** Designate only qualifying confidential portions
+:PROPERTIES:
+:RULE_ID: confidential-designation
+:TOPIC: protective-orders
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The person producing Discovery Material may designate as “Confidential” any portion thereof that contains non-public business, commercial, financial, or personal information,
+#+end_quote
+Limit designation to reasonably separable sensitive material.
+
+** Mark confidential material; designate deposition testimony within five business days
+:PROPERTIES:
+:RULE_ID: mark-confidential
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Deposition testimony may be designated as “Confidential” either on the record during the deposition or in writing within five (5) business days of receipt of the transcript.
+#+end_quote
+Mark documents clearly; designate deposition testimony on the record or within five business days.
+
+** Replace late-designated documents within two business days
+:PROPERTIES:
+:RULE_ID: replacement-confidential-documents
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: days
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+the producing person shall provide each other party with replacement versions of such Discovery Material that bears the “Confidential” designation within two (2) business days of providing such notice.
+#+end_quote
+Provide properly marked replacements within two business days after notice.
+
+** Limit disclosure to authorized recipients
+:PROPERTIES:
+:RULE_ID: confidential-recipients
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+No person subject to this Order, other than the producing person, shall disclose any Confidential Discovery Material to any other person whomsoever, except to:
+#+end_quote
+Disclose only to persons in the order’s authorized categories.
+
+** Provide order and obtain NDA before disclosure to witnesses or experts
+:PROPERTIES:
+:RULE_ID: witness-expert-nda
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+Prior to the disclosure of any Confidential Discovery Material to any person referred to in subparagraphs 5(d) or 5(e) above, such person shall be provided by counsel with a copy of this Protective Order and shall sign a Non-Disclosure Agreement
+#+end_quote
+Give witnesses or experts the order and obtain their signed NDA before disclosure.
+
+** Retain signed NDAs and produce on specified occasions
+:PROPERTIES:
+:RULE_ID: nda-retention
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+hold it in escrow, and produce it to opposing counsel either
+#+end_quote
+Keep signed NDAs and produce by testimony or case conclusion, whichever comes first.
+
+** Submit confidentiality objections or requests with particularity and jointly seek Court call
+:PROPERTIES:
+:RULE_ID: designation-challenge
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+serve upon the designating person and all other parties a written notice stating with particularity the grounds of the objection or request. If agreement cannot be reached promptly, counsel for all affected persons shall request a joint telephone call with the Court to obtain a ruling.
+#+end_quote
+Give particularized written notice and jointly request a Court call if unresolved.
+
+** Confidential designation creates no sealing presumption
+:PROPERTIES:
+:RULE_ID: no-sealing-presumption
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+there is no presumption that such Confidential Discovery Material will be filed with the Court under seal.
+#+end_quote
+Follow the assigned judge’s sealing practices; designation alone does not justify sealing.
+
+** Take precautions against unauthorized or inadvertent disclosure
+:PROPERTIES:
+:RULE_ID: protective-precautions
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+Each person who has access to Confidential Discovery Material shall take all due precautions to prevent the unauthorized or inadvertent disclosure of such material.
+#+end_quote
+Protect confidential material from unauthorized or accidental disclosure.
+
+** Return or destroy inadvertently disclosed privileged information within five business days
+:PROPERTIES:
+:RULE_ID: inadvertent-return
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:LOCATOR: ¶ 12
+:END:
+#+begin_quote
+all receiving persons shall, within five (5) business days, return or destroy all copies of the Inadvertently Disclosed Information, and provide a certification of counsel that all such information has been returned or destroyed.
+#+end_quote
+Return or destroy the material and certify this within five business days.
+
+** Produce privilege log within five business days of return/destruction notice
+:PROPERTIES:
+:RULE_ID: privilege-log-deadline
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:LOCATOR: ¶ 13
+:END:
+#+begin_quote
+Within five (5) business days of the notification that such Inadvertently Disclosed Information has been returned or destroyed, the disclosing person shall produce a privilege log with respect to the Inadvertently Disclosed Information.
+#+end_quote
+The disclosing person must provide a privilege log within five business days.
+
+** File motion to compel inadvertent material under seal
+:PROPERTIES:
+:RULE_ID: inadvertent-motion-seal
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 14
+:END:
+#+begin_quote
+that motion shall be filed under seal, and shall not assert as a ground for entering such an order the mere fact of the inadvertent production.
+#+end_quote
+File any motion to compel under seal and do not rely solely on the inadvertence.
+
+** Return or destroy confidential discovery within thirty days after final disposition
+:PROPERTIES:
+:RULE_ID: return-discovery
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 15
+:END:
+#+begin_quote
+Within 30 days of the final disposition of this action, all Confidential Discovery Material and all copies thereof, shall be promptly returned to the producing person, or, upon permission of the producing person, destroyed.
+#+end_quote
+Return materials or destroy them with producer permission within 30 days.
 
 * Verification
