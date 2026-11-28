@@ -1,0 +1,946 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nysd",
+  "robots": {
+    "url": "https://www.nysd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nysd.uscourts.gov/judges/district-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/hon-[^/]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.nysd.uscourts.gov/judges/magistrate-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/hon-[^/]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "45-ronnie-abrams",
+      "url": "https://www.nysd.uscourts.gov/hon-ronnie-abrams",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "260-richard-m-berman",
+      "url": "https://www.nysd.uscourts.gov/hon-richard-m-berman",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "385-vincent-louis-briccetti",
+      "url": "https://www.nysd.uscourts.gov/hon-vincent-l-briccetti",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "401-vernon-speede-broderick",
+      "url": "https://www.nysd.uscourts.gov/hon-vernon-s-broderick",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "450-naomi-reice-buchwald",
+      "url": "https://www.nysd.uscourts.gov/hon-naomi-reice-buchwald",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "532-valerie-elaine-caproni",
+      "url": "https://www.nysd.uscourts.gov/hon-valerie-e-caproni",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "552-andrew-lamar-carter-jr",
+      "url": "https://www.nysd.uscourts.gov/hon-andrew-l-carter-jr",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "567-p-kevin-castel",
+      "url": "https://www.nysd.uscourts.gov/hon-p-kevin-castel",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jessica-g-l-clarke",
+      "url": "https://www.nysd.uscourts.gov/hon-jessica-g-l-clarke",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "733-denise-cote",
+      "url": "https://www.nysd.uscourts.gov/hon-denise-l-cote",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15332-john-peter-cronan",
+      "url": "https://www.nysd.uscourts.gov/hon-john-p-cronan",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "766-paul-austin-crotty",
+      "url": "https://www.nysd.uscourts.gov/hon-paul-crotty",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "794-george-b-daniels",
+      "url": "https://www.nysd.uscourts.gov/hon-george-b-daniels",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "997-paul-adam-engelmayer",
+      "url": "https://www.nysd.uscourts.gov/hon-paul-engelmayer",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1025-katherine-polk-failla",
+      "url": "https://www.nysd.uscourts.gov/hon-katherine-polk-failla",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1136-jesse-matthew-furman",
+      "url": "https://www.nysd.uscourts.gov/hon-jesse-m-furman",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1152-paul-g-gardephe",
+      "url": "https://www.nysd.uscourts.gov/hon-paul-g-gardephe",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-margaret-m-garnett",
+      "url": "https://www.nysd.uscourts.gov/hon-margaret-m-garnett",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14466-philip-morgan-halpern",
+      "url": "https://www.nysd.uscourts.gov/hon-philip-m-halpern",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dale-e-ho",
+      "url": "https://www.nysd.uscourts.gov/hon-dale-e-ho",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1702-lewis-a-kaplan",
+      "url": "https://www.nysd.uscourts.gov/hon-lewis-kaplan",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1703-kenneth-m-karas",
+      "url": "https://www.nysd.uscourts.gov/hon-kenneth-m-karas",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1807-john-george-koeltl",
+      "url": "https://www.nysd.uscourts.gov/hon-john-g-koeltl",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14461-lewis-jeffrey-liman",
+      "url": "https://www.nysd.uscourts.gov/hon-lewis-j-liman",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2045-victor-marrero",
+      "url": "https://www.nysd.uscourts.gov/hon-victor-marrero",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2174-colleen-mcmahon",
+      "url": "https://www.nysd.uscourts.gov/hon-colleen-mcmahon",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2463-james-paul-oetken",
+      "url": "https://www.nysd.uscourts.gov/hon-j-paul-oetken",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2623-loretta-a-preska",
+      "url": "https://www.nysd.uscourts.gov/hon-loretta-preska",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2652-jed-saul-rakoff",
+      "url": "https://www.nysd.uscourts.gov/hon-jed-s-rakoff",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2655-edgardo-ramos",
+      "url": "https://www.nysd.uscourts.gov/hon-edgardo-ramos",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-h-rearden",
+      "url": "https://www.nysd.uscourts.gov/hon-jennifer-h-rearden",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-l-rochon",
+      "url": "https://www.nysd.uscourts.gov/hon-jennifer-l-rochon",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2768-nelson-stephen-roman",
+      "url": "https://www.nysd.uscourts.gov/hon-nelson-s-roman",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2867-lorna-gail-schofield",
+      "url": "https://www.nysd.uscourts.gov/hon-lorna-g-schofield",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2900-cathy-seibel",
+      "url": "https://www.nysd.uscourts.gov/hon-cathy-seibel",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3081-louis-lee-stanton",
+      "url": "https://www.nysd.uscourts.gov/hon-louis-l-stanton",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3095-sidney-h-stein",
+      "url": "https://www.nysd.uscourts.gov/hon-sidney-h-stein",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-arun-subramanian",
+      "url": "https://www.nysd.uscourts.gov/hon-arun-subramanian",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3144-laura-taylor-swain",
+      "url": "https://www.nysd.uscourts.gov/hon-laura-taylor-swain",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3243-analisa-nadine-torres",
+      "url": "https://www.nysd.uscourts.gov/hon-analisa-torres",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeannette-a-vargas",
+      "url": "https://www.nysd.uscourts.gov/hon-jeannette-vargas",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-kay-vyskocil",
+      "url": "https://www.nysd.uscourts.gov/hon-mary-kay-vyskocil",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3539-kimba-maureen-wood",
+      "url": "https://www.nysd.uscourts.gov/hon-kimba-m-wood",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3549-gregory-howard-woods-iii",
+      "url": "https://www.nysd.uscourts.gov/hon-gregory-h-woods",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9437-stewart-d-aaron",
+      "url": "https://www.nysd.uscourts.gov/hon-stewart-d-aaron",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kim-p-berg",
+      "url": "https://www.nysd.uscourts.gov/hon-kim-p-berg",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9438-sarah-l-cave",
+      "url": "https://www.nysd.uscourts.gov/hon-sarah-l-cave",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-valerie-figueredo",
+      "url": "https://www.nysd.uscourts.gov/hon-valerie-figueredo",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9444-gabriel-w-gorenstein",
+      "url": "https://www.nysd.uscourts.gov/hon-gabriel-w-gorenstein",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gary-r-jones",
+      "url": "https://www.nysd.uscourts.gov/hon-gary-r-jones",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14426-andrew-e-krause",
+      "url": "https://www.nysd.uscourts.gov/hon-andrew-e-krause",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9445-robert-w-lehrburger",
+      "url": "https://www.nysd.uscourts.gov/hon-robert-w-lehrburger",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9446-judith-c-mccarthy",
+      "url": "https://www.nysd.uscourts.gov/hon-judith-c-mccarthy",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9447-barbara-moses",
+      "url": "https://www.nysd.uscourts.gov/hon-barbara-moses",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9448-sarah-netburn",
+      "url": "https://www.nysd.uscourts.gov/hon-sarah-netburn",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9449-katharine-h-parker",
+      "url": "https://www.nysd.uscourts.gov/hon-katharine-h-parker",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-victoria-reznik",
+      "url": "https://www.nysd.uscourts.gov/hon-victoria-reznik",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-henry-j-ricardo",
+      "url": "https://www.nysd.uscourts.gov/hon-henry-j-ricardo",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gary-stein",
+      "url": "https://www.nysd.uscourts.gov/hon-gary-stein",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robyn-f-tarnofsky",
+      "url": "https://www.nysd.uscourts.gov/hon-robyn-f-tarnofsky",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9452-ona-t-wang",
+      "url": "https://www.nysd.uscourts.gov/hon-ona-t-wang",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-e-willis",
+      "url": "https://www.nysd.uscourts.gov/hon-jennifer-e-willis",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/practice_documents/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nysd.uscourts.gov/rules",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/pdf/.*\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "ronnie-abrams": "45-ronnie-abrams",
+    "richard-m-berman": "260-richard-m-berman",
+    "vincent-l-briccetti": "385-vincent-louis-briccetti",
+    "vernon-s-broderick": "401-vernon-speede-broderick",
+    "naomi-reice-buchwald": "450-naomi-reice-buchwald",
+    "valerie-e-caproni": "532-valerie-elaine-caproni",
+    "andrew-l-carter-jr": "552-andrew-lamar-carter-jr",
+    "p-kevin-castel": "567-p-kevin-castel",
+    "jessica-g-l-clarke": "new-jessica-g-l-clarke",
+    "denise-l-cote": "733-denise-cote",
+    "john-p-cronan": "15332-john-peter-cronan",
+    "paul-crotty": "766-paul-austin-crotty",
+    "george-b-daniels": "794-george-b-daniels",
+    "paul-engelmayer": "997-paul-adam-engelmayer",
+    "katherine-polk-failla": "1025-katherine-polk-failla",
+    "jesse-m-furman": "1136-jesse-matthew-furman",
+    "paul-g-gardephe": "1152-paul-g-gardephe",
+    "margaret-m-garnett": "new-margaret-m-garnett",
+    "philip-m-halpern": "14466-philip-morgan-halpern",
+    "dale-e-ho": "new-dale-e-ho",
+    "lewis-kaplan": "1702-lewis-a-kaplan",
+    "kenneth-m-karas": "1703-kenneth-m-karas",
+    "john-g-koeltl": "1807-john-george-koeltl",
+    "lewis-j-liman": "14461-lewis-jeffrey-liman",
+    "victor-marrero": "2045-victor-marrero",
+    "colleen-mcmahon": "2174-colleen-mcmahon",
+    "j-paul-oetken": "2463-james-paul-oetken",
+    "loretta-preska": "2623-loretta-a-preska",
+    "jed-s-rakoff": "2652-jed-saul-rakoff",
+    "edgardo-ramos": "2655-edgardo-ramos",
+    "jennifer-h-rearden": "new-jennifer-h-rearden",
+    "jennifer-l-rochon": "new-jennifer-l-rochon",
+    "nelson-s-roman": "2768-nelson-stephen-roman",
+    "lorna-g-schofield": "2867-lorna-gail-schofield",
+    "cathy-seibel": "2900-cathy-seibel",
+    "louis-l-stanton": "3081-louis-lee-stanton",
+    "sidney-h-stein": "3095-sidney-h-stein",
+    "arun-subramanian": "new-arun-subramanian",
+    "laura-taylor-swain": "3144-laura-taylor-swain",
+    "analisa-torres": "3243-analisa-nadine-torres",
+    "jeannette-vargas": "new-jeannette-a-vargas",
+    "mary-kay-vyskocil": "new-mary-kay-vyskocil",
+    "kimba-m-wood": "3539-kimba-maureen-wood",
+    "gregory-h-woods": "3549-gregory-howard-woods-iii",
+    "stewart-d-aaron": "9437-stewart-d-aaron",
+    "kim-p-berg": "new-kim-p-berg",
+    "sarah-l-cave": "9438-sarah-l-cave",
+    "valerie-figueredo": "new-valerie-figueredo",
+    "gabriel-w-gorenstein": "9444-gabriel-w-gorenstein",
+    "gary-r-jones": "new-gary-r-jones",
+    "andrew-e-krause": "14426-andrew-e-krause",
+    "robert-w-lehrburger": "9445-robert-w-lehrburger",
+    "judith-c-mccarthy": "9446-judith-c-mccarthy",
+    "barbara-moses": "9447-barbara-moses",
+    "sarah-netburn": "9448-sarah-netburn",
+    "katharine-h-parker": "9449-katharine-h-parker",
+    "victoria-reznik": "new-victoria-reznik",
+    "henry-j-ricardo": "new-henry-j-ricardo",
+    "gary-stein": "new-gary-stein",
+    "robyn-f-tarnofsky": "new-robyn-f-tarnofsky",
+    "ona-t-wang": "9452-ona-t-wang",
+    "jennifer-e-willis": "new-jennifer-e-willis"
+  },
+  "ignored": [
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/RA%20Abrams%20Intern%20Hiring%20Website%20Update_2027.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/RA%20Abrams%20Law%20Clerk%20Hiring%20Update%202025.04.17.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/VB%20Briccetti%20Website%20Clerkship%20Posting.May%202026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/VSB%20Broderick%20Hiring%20Post%202025.05.19%20Clean.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/NRB%20Buchwald%20Law%20Clerk%20Hiring%20Information%2012.10.20.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JGLC%20Clarke%20Law%20Clerk%20and%20Intern%20Hiring%20Info%208-19-26.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JPC%20Cronan%20Law%20Clerk%20Hiring%20Information%20-%20Revised%203.14.2025_Clean_For%20Filing.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JPC%20Cronan%20Intern%20and%20Extern%20Hiring%20Information%202026%2011%2020.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/PAE%20Engelmayer%2012.18.25%20Summer%20Intern%20Hiring.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/PAE%20Engelmayer%20Law%20Clerk%20Hiring%20Information%209.18.25.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/KPF%20Failla%20Law%20Clerk%20Hiring%20Information%204.13.2026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/KPF%20Failla%20Intern%20Hiring%20Information%2010.16.26.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JMF%20Furman%20Law%20Clerk%20and%20Internship%20Hiring%20Info%206%2022%2026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/PGG%20Gardephe%20Law%20Clerk%20%26%20Intern%20Hiring%20Information%2009%2022%2026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/MMG%20Garnett%20Law%20Clerk%20Hiring%20Information%20-%202026.11.09.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/MMG%20Garnett%20Summer%20Intern%20Hiring%20Information.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/PMH%20Halpern%20Law%20Clerk%20Hiring%20Information%20rev%203.21.25.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/DEH%20Ho%20Law%20Clerk%20and%20Intern%20Hiring%20Notice%20-%20Oct%202026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/LAK%20Kaplan%20Law%20Clerk%20Hiring%20Information%202026-04-15.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/KMK%20Karas%2028-29%20Clerkship%20Posting.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/KMK%20Karas%20Summer%20Intern%20Hiring%20Information%20-%20updated%202.13.26.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JGK%20Koeltl%20Law%20Clerk%20Hiring%20Information%2007232021.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/LJL%20Liman%20Law%20Clerk%20and%20Intern%20Hiring%20Information%2011132026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/CM%20McMahon%20Law%20Clerk%20Hiring%20Information_0.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/jpoInternHiringInformation.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/jpoLawClerkHiringInformation.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/LAP%20Preska%20Law%20Clerk%20hiring%20information%202025_0.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JSR%20Rakoff%20Law%20Clerk%20and%20Intern%20Hiring%20Information_rev%27d%202026.01.28.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/erLawClerkHiringInformation.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JHR%20Rearden%20Law%20Clerk%20Hiring%20Notice%2010%205%202026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JLR%20Rochon%20Law%20Clerk%20%26%20Intern%20Position%20Information%20-%20March%2017%2C%202026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/LGS%20Schofield%20HR%20Intern%20Hiring%20information%20to%20Post%20on%20SDNY%20%28updated%203.17.2025%29.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/LGS%20Schofield%20HR%20Law%20Clerk%20Hiring%20Information%20to%20Post%20on%20SDNYOSCAR%20%28updated%202025.3.17%29.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/CS%20Seibel%20Law%20Clerk%20Hiring%20Information%20032725.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/llsLawClerkHiringInformation.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/SHS%20Stein%202026%20Law%20Clerk%20Filled%20Hiring%20Notice.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/AT%20Torres%20Law%20Clerk%20Hiring%20Information%202026.06.22.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JAV%20Vargas%20Law%20Clerk%20Intern%20Hiring%20October%202026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/MKV%20Vyskocil%20Law%20Clerk%20Hiring%20Information%20June%202021.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/KMW%20Law%20Clerk%20Hiring%20Information%20-%20April%201%2C%202021.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/GHW%20Woods%20Internship%20Hiring%20Info%202026%2010%2013.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/SDA%20Aaron%202024-12-30%20Law%20Clerk%20Hiring%20Information%20Update.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/GWG%20law%20clerk%20and%20intern%20hiring%20information.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/RWL%20Lehrburger%20Law%20Clerk%20%26%20Intern%20Posting%20March%202025.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/jcmLawClerkHiringInformation_0.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/BCM%20Moses%20Law%20Clerk%20Hiring%20Information%204.8.25.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/sn%20Netburn%20SummerInternInformation.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/HJR%20Ricardo%20Law%20Clerk%20and%20Intern%20Hiring%20Information%203%202%202026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/GS%20Stein%20Law%20Clerk%20and%20Intern%20Hiring%20Information_2.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/practice_documents/JW%20Willis%20Law%20Clerk%20and%20Internship%20Hiring%20Info%2005042026.pdf",
+      "reason": "court judge page lists a hiring or informational document, not a standing practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/Standing-Order-Disputed-Ownership-of-Funds-2nd-amended.pdf",
+      "reason": "not a current court-wide practice order (administrative or informational)"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/ProBonoFundOrder.pdf",
+      "reason": "not a current court-wide practice order (administrative or informational)"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/13mc440.pdf",
+      "reason": "not a current court-wide practice order (administrative or informational)"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/13mc439.pdf",
+      "reason": "not a current court-wide practice order (administrative or informational)"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/Section%201983%20Plan%20White%20Paper.pdf",
+      "reason": "not a current court-wide practice order (administrative or informational)"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/1983%20Revised%20Plan%20and%20Exhibits.6.10.14.pdf",
+      "reason": "not a current court-wide practice order (administrative or informational)"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2025-12/Notice%20to%20Bar%20-%20Updated%20Procedures%20for%20Immigration-Related%20Habeas%20Corpus%20Petitions.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2026-10/Press%20Advisory%20102826_1.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2018-06/Fillable%20Form%20for%20Electronic%20Devices%20General%20Purpose%20.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/local_rules/2026-01-02%20-%20EDNY%20and%20SDNY%20Joint%20Local%20Rules%20As%20Amended.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/local_rules/2026-2-12%20SDNY%20Rules%20for%20the%20Division%20of%20Business.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2019-02/Searching_For_Standing_Orders_in_CM.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2025-06/Notice%20to%20Bar%20-%202025%20Amended%20SO%20Highly%20Sensitive%20Documents%20FINAL.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/local_rules/2024-%20June%20-%20Plan%20for%20Administration%20of%20Funds.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/Standing-Order-Disputed-Ownership-of-Funds-2nd-amended.pdf",
+      "reason": "administrative, internal management, or informational; not a practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/ProBonoFundOrder.pdf",
+      "reason": "administrative, internal management, or informational; not a practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2020-10/Employment Discovery Order.10.1.2015.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/13mc440.pdf",
+      "reason": "administrative, internal management, or informational; not a practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/13mc439.pdf",
+      "reason": "administrative, internal management, or informational; not a practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/Section%201983%20Plan%20White%20Paper.pdf",
+      "reason": "administrative, internal management, or informational; not a practice order"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/pdf/1983%20Revised%20Plan%20and%20Exhibits.6.10.14.pdf",
+      "reason": "listed on rules page but outside standing practice orders scope"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judge directories link to stable individual pages with direct PDF practice-document links. Judge Alvin K. Hellerstein remains on the district roster page despite the court's October 2026 passing advisory; that stale listing is not treated as a sitting judge. Gary R. Jones’s judge page has no published practice documents; his page and the magistrate roster were checked. The /rules page lists current court-wide standing and practice orders among older administrative entries."
+}
