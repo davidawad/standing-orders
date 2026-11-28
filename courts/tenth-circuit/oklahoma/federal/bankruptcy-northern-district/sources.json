@@ -1,0 +1,60 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "oknb",
+  "robots": {
+    "url": "https://www.oknb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.oknb.uscourts.gov/court-directory",
+      "read": {
+        "kind": "links",
+        "match": "^/content/honorable-paul-r-thomas-chief-judge$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-r-thomas",
+      "url": "https://www.oknb.uscourts.gov/content/honorable-paul-r-thomas-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oknb.uscourts.gov/general-orders-all",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oknb.uscourts.gov/sites/oknb/files/26-GO-02.pdf",
+          "https://www.oknb.uscourts.gov/sites/oknb/files/26-GO-04%20.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oknb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.oknb.uscourts.gov/sites/oknb/files/Local%20Rules.pdf",
+      "reason": "Local rules compilation; not an independently issued standing or general order."
+    },
+    {
+      "url": "https://www.oknb.uscourts.gov/general-orders-all",
+      "reason": "Administrative, court-closure, holiday, appointment, historical superseded, or expired general orders are not current practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal archive general-orders-all lists current and historical general orders in one table; review titles and status to isolate current practice orders. Judge Thomas is the only judge listed in the court directory. Judge-specific orders are not linked from his biography; refresh also checks the court-wide general orders index. The host robots.txt sets Crawl-delay: 10 seconds."
+}
