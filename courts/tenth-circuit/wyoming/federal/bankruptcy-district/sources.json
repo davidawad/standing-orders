@@ -1,0 +1,16 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wyb",
+  "robots": {"url": "https://www.wyb.uscourts.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 10},
+  "pages": [
+    {"role": "judges", "url": "https://www.wyb.uscourts.gov/judges-info", "read": {"kind": "links", "match": "^/content/judge-[a-z-]+$"}},
+    {"role": "judge-page", "judge": "9010-cathleen-d-parker", "url": "https://www.wyb.uscourts.gov/content/judge-cathleen-d-parker", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.wyb.uscourts.gov/court-info/local-rules-and-orders", "read": {"kind": "manual", "urls": ["https://www.wyb.uscourts.gov/sites/wyb/files/local-rules-20120701-order.pdf", "https://www.wyb.uscourts.gov/sites/wyb/files/local-rules.pdf", "https://www.wyb.uscourts.gov/sites/wyb/files/General%20Order%2014-02_0.pdf", "https://www.wyb.uscourts.gov/sites/wyb/files/Gen%20Ord%202022-01.pdf"]}}
+  ],
+  "ignored": [
+    {"url": "https://www.wyb.uscourts.gov/sites/wyb/files/local-rules-redline-20120701.pdf", "reason": "Redline copy of the local rules; current rules PDF is collected."},
+    {"url": "https://www.wyb.uscourts.gov/sites/wyb/files/stamped%20order.pdf", "reason": "Administrative Order 2021-1; unrelated to standing or practice orders."}
+  ],
+  "needs_browser": false,
+  "quirks": "The judge information page lists only Judge Cathleen D. Parker; Judge Peter J. McNiff is no longer listed. General orders page also serves local rules PDFs. Site robots requests a 10-second crawl delay; use FETCH_DELAY=10. Parker's judge page publishes no separate chambers procedures."
+}
