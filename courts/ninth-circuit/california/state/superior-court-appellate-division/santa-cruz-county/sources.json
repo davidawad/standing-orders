@@ -1,0 +1,16 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-santacruz",
+  "robots": {"url": "https://www.santacruz.courts.ca.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.santacruz.courts.ca.gov/general-information/judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.santacruz.courts.ca.gov/forms-filing/local-rules", "read": {"kind": "links", "match": "^/system/files/(evidence-submission-february-2022\\.pdf|video-evidence-presentation-courtroom-002\\.pdf)$"}}
+  ],
+  "ignored": [
+    {"url": "https://www.santacruz.courts.ca.gov/system/files/general/2026-immigration-enforcement-policy.pdf", "reason": "Administrative policy, not a practice order governing cases."},
+    {"url": "https://www.santacruz.courts.ca.gov/system/files?file=general/lactation-policy-revised-1225.pdf", "reason": "Workplace administrative policy."},
+    {"url": "https://www.santacruz.courts.ca.gov/general-information/temporary-judge-program", "reason": "Temporary judge program administration."}
+  ],
+  "needs_browser": false,
+  "quirks": "Current assignments are grouped by courthouse on one page, with no individual chambers pages linked. Evidence and courtroom video presentation guidelines are plain PDF links on the Local Rules page."
+}
