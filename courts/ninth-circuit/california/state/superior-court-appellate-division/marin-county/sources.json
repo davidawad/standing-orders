@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-marin",
+  "robots": {
+    "url": "https://www.marin.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.marin.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.marin.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.marin.courts.ca.gov/system/files/local-rules/12-appellate-rules-final-2026_0.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments identifies Judge Sheila Lichtblau as Supervising Appellate Judge; the court does not publish an appellate panel roster or separate judge-specific standing-orders page. Appellate rules are published as a dedicated PDF from the Local Rules page. Checked the assignment and local-rules pages; no additional appellate-specific orders were linked."
+}
