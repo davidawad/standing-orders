@@ -236,8 +236,7 @@ Gate `standing-orders verify` on an order:
   folded, page-number lines and pleading-paper margin line numbers removed). This is the anti-fabrication check;
 - every `TOPIC`, `APPLIES_TO`, `ANCHOR` is in the vocabulary; `VALUE`
   needs `UNIT`, `ANCHOR` needs `RELATION`;
-- `VERIFIED_BY` is from a different model family than `EXTRACTED_BY`, and
-  `* Verification` lists every `RULE_ID` as `agree`, `disagree: <why>` or
+- `* Verification` lists every `RULE_ID` as `agree`, `disagree: <why>` or
   `missing: <passage>`. Any disagree or missing keeps the order below
   `cross-verified` until an extract unit resolves it.
 

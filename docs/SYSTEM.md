@@ -62,7 +62,7 @@ Each layer reads only the layers below it, and each has one validator.
 | 2 | Recipe | `courts/<path>/sources.json` | survey units | `standing-orders lint sources`, `standing-orders refresh --dry-run` |
 | 3 | Artifact | `.../orders/<slug>/original.<ext>`, `text.txt` | `standing-orders fetch`, `standing-orders extract-text` | sha256 + reproducible extract |
 | 4 | Claim | `.../orders/<slug>/order.org` (header, Summary, Rules) | survey (header), extract unit (rules) | `standing-orders verify` (quote check, vocab, required fields) |
-| 5 | Judgment | `order.org` `* Verification` section | verify unit (a different model family from the extractor) | `standing-orders verify` |
+| 5 | Judgment | `order.org` `* Verification` section | verify unit | `standing-orders verify` |
 | 6 | Composition | none on disk: `standing-orders profile` | computed | precedence rules below |
 | 7 | Views | `judges/<id>/judge.org`, `data/index.json`, `data/status.json`, `data/worklist.json`, `STATUS.md` | `standing-orders views` on master only | `standing-orders views --check` |
 | 8 | Operation | units, claims, pods, the skill, contributions | agents | `standing-orders verify <unit>` |
@@ -95,7 +95,7 @@ Freshness, separate from the lifecycle: an order is `fresh` if `:CHECKED:` is wi
 |---|---|---|---|---|
 | survey | `survey:<court>` | court is `seeded` | `sources.json`, `roster.json`, order folders' `original.*`, `text.txt`, `order.org` header | standard (browsing, judgment about pages) |
 | extract | `extract:<order id>` | order `fetched`, not extracted, no byte-identical extracted twin (else `standing-orders extract --reuse`, no agent) | that `order.org`'s `* Summary` and `* Rules`, `:EXTRACTED_BY:` | strong |
-| verify | `verify:<order id>` | order `quote-checked` | that `order.org`'s `* Verification`, `:VERIFIED_BY:` | standard, different family from `:EXTRACTED_BY:` |
+| verify | `verify:<order id>` | order `quote-checked` | that `order.org`'s `* Verification`, `:VERIFIED_BY:` | standard |
 | refresh | `refresh:<court>` | the mechanical `standing-orders refresh <court>` found a diff | the changed order folders, `sources.json`, `roster.json` | standard |
 
 Ready units are pipelined, not waved: a court's extract units are ready the

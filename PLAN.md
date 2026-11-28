@@ -40,7 +40,7 @@ order of work and where it stands.
 ### Phase 2b: the rest of the tower
 
 1. Gates and briefs for `extract:<order>` and `verify:<order>`: the order.org rules parser, the quote
-   check with the normalization in `data/policy.json`, the vocabulary checks, and the cross-family check,
+   check with the normalization in `data/policy.json`, and the vocabulary checks,
    all in Bend. These are needed before the first extract wave, not before the surveys.
 2. For consumers: `profile` (rules for a judge, a doctype and a case type, with precedence and conflicts)
    and `check` (re-hash a judge's sources).
@@ -78,9 +78,8 @@ Gate defects found by running it at scale, all fixed:
   contiguous passage, and SUBJECT gained the party roles (petitioner, appellant, debtor, ...).
 
 Still open:
-- **Verification.** It needs a model family other than the extractor's (Codex, OpenAI). The Claude pools
-  are reserved for interactive use, so the candidate is pi (DeepSeek V4.1 Flash, metered OpenRouter); its
-  spend is awaiting approval.
+- **Verification** runs on Codex too (David, 2026-11-28): an independent re-read of each original, no
+  model-family rule.
 - **Sites that refuse every pod** (for example mc.mil, courts.nh.gov, the Puerto Rico and E.D.N.Y. sites,
   nycourts.gov). They need a non-datacenter network; listed in STATUS.md as not surveyed.
 - **California Superior Court and its appellate division.** They are 58 county courts each, and the split

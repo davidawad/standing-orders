@@ -50,8 +50,7 @@ else cat <<BRIEF
 
 ## Task
 
-Check another model's reading. You must be a different model family from each order's \`:EXTRACTED_BY:\` (an
-OpenAI model's extraction is verified by an Anthropic model, and the other way round). For each order above, read
+Check the extraction independently: re-read each order above from scratch (read
 the original document (\`original.*\`), not only \`text.txt\`. Under \`* Verification\`, write one line per rule:
 \`- <RULE_ID>: agree\` when its quote, properties and explanation are right, or \`- <RULE_ID>: disagree -- <what is
 wrong>\`. For each requirement the document states that no rule covers: \`- missing: <the passage, section, page>\`.

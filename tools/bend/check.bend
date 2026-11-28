@@ -298,8 +298,6 @@ def report(+mode: String, +file: String, +text: String, +lines: List<&2, List<&2
     ++ rules(ctx, rs, [])
     ++ when(String.eq(mode, "verify"),
          when(String.is_empty(vb), find("SO-E005", file, "1", ":VERIFIED_BY: empty", "set :VERIFIED_BY: <harness>/<model> <date>"))
-         ++ when(Bool.and(Bool.not(String.is_empty(vb)), String.eq(family(vb), family(eb))),
-              find("SO-E150", file, "1", "the verifier's model family (" ++ family(vb) ++ ") is the extractor's", "verify with a different model family"))
          ++ verdicts(file, ids(rs), vs) ++ unjudged(file, ids(rs), vids(vs)))
 
 def count.fail(ls: List<&2, String>) -> U32:
