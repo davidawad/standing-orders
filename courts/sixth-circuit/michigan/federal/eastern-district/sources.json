@@ -1,0 +1,401 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mied",
+  "robots": {
+    "url": "https://www.mied.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mied.uscourts.gov/judges/district",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/district\\?id=[0-9]+$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/magistrate\\?id=[0-9]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mied.uscourts.gov/attorneys/localrules",
+      "read": {
+        "kind": "links",
+        "match": "^/pdffiles/ModelESIDiscoveryOrderAndRule26fChecklist\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14476-kimberly-g-altman",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate?id=54",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/magistrate?id=54"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "258-terrence-george-berg",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=37",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=37"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "335-paul-d-borman",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=15",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=15"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "646-robert-hardy-cleland",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=12",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=12"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "913-gershwin-allen-drain",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=36",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=36"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "973-nancy-garlock-edmunds",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=13",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=13"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1120-bernard-a-friedman",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=9",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=9"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1232-mark-allan-goldsmith",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=33",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=33"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9308-david-r-grand",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate?id=35",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/magistrate?id=35"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15342-jonathan-jc-grey",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=26",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=26"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1509-denise-page-hood",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=14",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=14"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14473-curtis-ivy-jr",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate?id=55",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/magistrate?id=55"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1874-david-m-lawson",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=20",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=20"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1904-matthew-frederick-leitman",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=45",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=45"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1923-judith-ellen-levy",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=44",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=44"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1983-thomas-lamson-ludington",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=21",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=21"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2235-laurie-jill-michelson",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=34",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=34"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9311-patricia-t-morris",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate?id=47",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/magistrate?id=47"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2362-stephen-j-murphy-iii",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=31",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=31"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2505-linda-vivienne-parker",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=46",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=46"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9312-anthony-p-patti",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate?id=51",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/magistrate?id=51"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9313-elizabeth-a-stafford",
+      "url": "https://www.mied.uscourts.gov/judges/magistrate?id=50",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/magistrate?id=50"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3090-george-caram-steeh-iii",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=18",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=18"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-k-declercq",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=59",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=59"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-f-kay-behm",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=57",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=57"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shalina-d-kumar",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=56",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=56"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-c-martin",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=61",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brandy-r-mcmillion",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=58",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=58"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-j-white",
+      "url": "https://www.mied.uscourts.gov/judges/district?id=60",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mied.uscourts.gov/judges/district?id=60"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-028.pdf",
+      "reason": "Criminal case reassignment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-022.pdf",
+      "reason": "Bay City case reassignment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-019_AMENDED.pdf",
+      "reason": "Civil case reassignment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-015.pdf",
+      "reason": "CJA counsel fees and services; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-014.pdf",
+      "reason": "Advisory committee appointment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-010.pdf",
+      "reason": "Court ombudswoman appointment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-009.pdf",
+      "reason": "Civil case reassignment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-008.pdf",
+      "reason": "Bankruptcy chief judge appointment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-007.pdf",
+      "reason": "Bankruptcy jury trials; outside this district court survey scope."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26-AO-006.pdf",
+      "reason": "Criminal case reassignment; administrative only."
+    },
+    {
+      "url": "https://www.mied.uscourts.gov/pdffiles/26AO001.pdf",
+      "reason": "Juror parking reimbursement; administrative only."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judge profile pages render practice guidelines inline in server HTML; the Print Guideline links are presentation copies of those sections. The robots.txt URL redirects to the court CMS not-found page with no directives, so the fetch tool default 2-second delay is recorded. The local-rules index includes extensive archived amendments and administrative orders; current 2026 administrative items were reviewed and ignored as listed."
+}
