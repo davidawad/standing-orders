@@ -17,13 +17,173 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Mediation must occur on the schedule set by a case directive or, if none sets a date, at least two weeks before the term of court. Trial counsel and parties or insurer representatives with full settlement authority attend in person, and counsel promptly reports the mediation date and outcome. The order requires completed discovery, good-faith negotiation, confidentiality, and immediate written notice of participation problems.
 
 * Rules
+** Complete mediation by the date set in the case directive or two weeks before the court term
+:PROPERTIES:
+:RULE_ID: mediation-completion-deadline-harwell
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: if no deadline appears in a scheduling order, mediation order, or other court directive
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+If a Conference and Scheduling Order has been issued in this case, mediation must be conducted in accordance with the dates outlined in said document. If your case does not have a specific deadline outlined in a scheduling order, mediation order or any other form of court directive, mediation must be completed no later than two weeks prior to the beginning of the term of court.
+#+end_quote
+Use the date in a case directive; if none sets a deadline, complete mediation at least two weeks before the court term.
+
+** Promptly report mediation date, settlement status, and whether trial is necessary
+:PROPERTIES:
+:RULE_ID: mediation-outcome-report-harwell
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CONDITION: promptly after mediation
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Upon completion of the mediation, counsel shall advise the court promptly in writing only that the mediation has occurred, the date of the mediation, whether the case was settled in whole or in part, and whether a trial is necessary.
+#+end_quote
+Promptly report in writing that mediation occurred, its date, settlement status, and whether trial is needed.
+
+** Trial counsel and parties or insurer representatives with full settlement authority attend in person
+:PROPERTIES:
+:RULE_ID: mediation-attendance-in-person-harwell
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: attorneys primarily responsible for trial and parties or insurer representatives with full settlement authority; excused only for good cause
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Attorneys primarily responsible for handling the trial, parties and/or insurer representatives with full settlement authority1 are ORDERED to be present in person and will be excused only for good cause shown.
+#+end_quote
+Trial counsel and parties or insurer representatives with full settlement authority must attend in person unless excused for good cause.
+
+** Excused attendees remain available by telephone unless otherwise ordered
+:PROPERTIES:
+:RULE_ID: mediation-excused-attendee-telephone
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: person excused from in-person attendance
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Every person who is excused from attending in person must be available to participate by telephone, unless otherwise ordered.
+#+end_quote
+An attendee excused from appearing in person remains available by telephone unless the court orders otherwise.
+
+** Participate in a mutual, good-faith effort to negotiate settlement
+:PROPERTIES:
+:RULE_ID: mediation-good-faith-negotiation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+At the mediation, primary trial counsel, along with parties and/or their insurer representatives, should be prepared to participate in a mutual, good faith effort to negotiate a fair and reasonable settlement.
+#+end_quote
+Trial counsel and participating parties or insurer representatives should be prepared to negotiate in good faith.
+
+** Complete all necessary discovery before mediation
+:PROPERTIES:
+:RULE_ID: mediation-discovery-completion
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+All necessary discovery must be completed prior to mediation.
+#+end_quote
+Complete all necessary discovery before mediation.
+
+** Lack of discovery or settlement authority does not excuse attendance or participation
+:PROPERTIES:
+:RULE_ID: mediation-no-discovery-or-authority-excuse
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Lack of discovery or settlement authority is no excuse for failure to appear and/or participate.
+#+end_quote
+Neither incomplete discovery nor lack of settlement authority excuses appearance or participation.
+
+** Mediation communications are confidential and settlement discussions are inadmissible and not disclosed to the presiding judge
+:PROPERTIES:
+:RULE_ID: mediation-confidentiality-harwell
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: except as allowed by Local Rule 26.05(F)
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Communications made in connection with or during the mediation are confidential and protected by Federal Rules of Evidence 408, Local Rule 16.08(C) DSC, and Federal Rule of Civil Procedure 68.
+#+end_quote
+Mediation communications are confidential and protected under the cited rules.
+
+** Immediately advise the court in writing of reasons a covered person should not participate
+:PROPERTIES:
+:RULE_ID: mediation-participation-problem-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CONDITION: if any reason exists why a person, party, or counsel should not participate
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+If any reason exists why any person, party or counsel subject to this Order should not participate in this mediation, the court is to be advised of these reasons in writing immediately.
+#+end_quote
+Immediately notify the court in writing of any reason a covered person should not participate.
+
+** Counsel notify parties and insurer representatives and ensure their presence
+:PROPERTIES:
+:RULE_ID: mediation-attendee-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Counsel are responsible for notifying and ensuring the presence of parties and/or insurer representatives as described above.
+#+end_quote
+Counsel must notify and ensure the attendance of parties or insurer representatives.
 
 * Verification

@@ -17,13 +17,312 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order sets an expedited process for ERISA benefit cases. The parties answer specialized interrogatories, address preemption and complete a joint stipulation, then submit memoranda for judgment on the administrative record. It displaces the ordinary Rule 26(a), (d), and (f) procedures and any earlier scheduling order.
 
 * Rules
+** Plaintiff serves responses to specialized interrogatories within fifteen days
+:PROPERTIES:
+:RULE_ID: plaintiff-erisa-interrogatory-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 15
+:UNIT: days
+:CONDITION: from date of order
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Within fifteen (15) days from the date of this order, Plaintiff is required to respond to the attached Specialized Interrogatories.
+#+end_quote
+Plaintiff serves responses to the specialized interrogatories within 15 days after the order.
+
+** Defendant serves interrogatory responses within thirty days after receiving plaintiff's responses
+:PROPERTIES:
+:RULE_ID: defendant-erisa-interrogatory-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:CONDITION: after receiving Plaintiff's Responses
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Defendant is required to respond to the same interrogatories within thirty (30) days after receiving Plaintiff’s Responses.
+#+end_quote
+Defendant serves its interrogatory responses within 30 days after receiving plaintiff's responses.
+
+** Serve interrogatory responses on opposing counsel and do not file them
+:PROPERTIES:
+:RULE_ID: erisa-interrogatory-service-not-filing
+:TOPIC: other
+:PROPOSED_TOPIC: erisa-case-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+The responses to the interrogatories are to be served on opposing counsel and are not to be filed with the court.
+#+end_quote
+Serve the responses on opposing counsel without filing them.
+
+** Confer and file joint stipulation when all claims are ERISA-preempted
+:PROPERTIES:
+:RULE_ID: erisa-joint-stipulation-conference
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 15
+:UNIT: days
+:CONDITION: all claims agreed preempted; conference within 15 days after Defendant serves interrogatory responses; file stipulation within 15 days after conference
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+If the parties agree that all of the claims in the case are preempted by ERISA, then within fifteen (15) days after Defendant serves its Responses to the attached Specialized Interrogatories, the parties are required to confer and to discuss the issues raised by the attached Joint Stipulation Instructions for ERISA Cases.
+#+end_quote
+If all claims are agreed to be preempted, confer within 15 days after defendant's responses to discuss the joint-stipulation instructions.
+
+** Notify the court in writing of the scheduled joint-stipulation conference date
+:PROPERTIES:
+:RULE_ID: erisa-conference-date-notice
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The parties are required to notify the court in writing of the date scheduled for the Joint Stipulation conference
+#+end_quote
+Notify the court in writing of the scheduled conference date.
+
+** File the executed joint stipulation within fifteen days after the conference
+:PROPERTIES:
+:RULE_ID: erisa-joint-stipulation-filing-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 15
+:UNIT: days
+:CONDITION: after the parties' conference
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+to file a fully executed Joint Stipulation within fifteen (15) days after the parties’ conference.
+#+end_quote
+File a fully executed joint stipulation within 15 days after the conference.
+
+** File a preemption motion and memorandum within fifteen days if preemption is disputed
+:PROPERTIES:
+:RULE_ID: erisa-preemption-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: days
+:CONDITION: a party contends some or all claims are not preempted; after Defendant serves interrogatory responses
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, pp. 1-2
+:END:
+#+begin_quote
+the party asserting ERISA preemption shall file, within fifteen (15) days after Defendant serves its Responses to the attached Specialized ERISA Interrogatories, a written motion and memorandum setting forth the grounds and legal basis on which the party asserts the claims are preempted by ERISA.
+#+end_quote
+When preemption is disputed, the party asserting it files a motion and memorandum within 15 days after defendant's interrogatory responses.
+
+** Use Local Rule 7.00 for preemption-motion briefing
+:PROPERTIES:
+:RULE_ID: erisa-preemption-motion-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+The form of the memorandum and the time and manner for filing any response or reply memoranda shall be governed by the provisions of Local Rule 7.00.
+#+end_quote
+The memorandum form and response/reply timing and manner follow Local Rule 7.00.
+
+** Complete the joint-stipulation conference within fifteen days after a preemption ruling
+:PROPERTIES:
+:RULE_ID: erisa-post-ruling-conference-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 15
+:UNIT: days
+:CONDITION: court finds some or all claims preempted; after ruling
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+If the Court finds that some or all of the claims are preempted by ERISA, then within fifteen (15) days after such ruling, the parties are required to complete the Joint Stipulation conference outlined in Paragraph 3 above.
+#+end_quote
+If the court finds preemption, complete the joint-stipulation conference within 15 days after the ruling.
+
+** Propose how to proceed with any non-ERISA claims
+:PROPERTIES:
+:RULE_ID: erisa-non-erisa-claims-proposal
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CONDITION: court finds some but not all claims preempted
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+If the court finds that some but not all of the claims are preempted by ERISA, then the parties are to propose in the Joint Stipulation how the court should proceed with any non-ERISA claims.
+#+end_quote
+If only some claims are preempted, the joint stipulation proposes how to proceed with the remaining claims.
+
+** Submit merits memoranda within twenty days after filing the joint stipulation
+:PROPERTIES:
+:RULE_ID: erisa-merits-memoranda-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: days
+:CONDITION: after filing of Joint Stipulation
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Within twenty (20) days of the filing of the Joint Stipulation, the parties are required to submit memoranda in support of judgment with respect to all benefits claims governed by ERISA.
+#+end_quote
+Submit memoranda supporting judgment on ERISA benefits claims within 20 days after filing the joint stipulation.
+
+** Optional reply memoranda are due five days after the merits memoranda
+:PROPERTIES:
+:RULE_ID: erisa-merits-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:VALUE: 5
+:UNIT: days
+:CONDITION: after merits memoranda
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Each party shall have five (5) days thereafter to file an optional reply.
+#+end_quote
+Each party may file an optional reply within five days thereafter.
+
+** Format merits memoranda under Local Rule 7.05 and cite consecutively numbered attachment pages
+:PROPERTIES:
+:RULE_ID: erisa-merits-memoranda-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+These memoranda should follow the form of Local Rule 7.05. All references in memoranda shall be to the consecutively-numbered page of the attachments to the Joint Stipulation.
+#+end_quote
+Use Local Rule 7.05 format and cite the consecutively numbered pages attached to the joint stipulation.
+
+** Court may hold a hearing or decide ERISA benefit issues on the record without one
+:PROPERTIES:
+:RULE_ID: erisa-hearing-or-record-decision
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+In its discretion, the court may order a hearing. Unless so ordered, the court will decide the ERISA benefit issues upon the record before it without a hearing.
+#+end_quote
+The court may order a hearing; otherwise it decides the benefits issues on the record.
+
+** Do not file summary-judgment motions for the ERISA benefit issues
+:PROPERTIES:
+:RULE_ID: erisa-no-summary-judgment-motion
+:TOPIC: summary-judgment
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Motions for summary judgment need not be filed.
+#+end_quote
+Summary-judgment motions are unnecessary under this procedure.
+
+** Object within fifteen days if a party opposes disposition on the joint stipulation
+:PROPERTIES:
+:RULE_ID: erisa-joint-stipulation-objection-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: days
+:CONDITION: objecting to disposition on Joint Stipulation; from date of order
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Any party objecting to the court disposing of the case on the Joint Stipulation must file an objection within fifteen (15) days of the date of this Order.
+#+end_quote
+File an objection within 15 days after the order if opposing disposition on the joint stipulation.
+
+** Follow this order instead of ordinary Rule 26(a), (d), and (f) procedures
+:PROPERTIES:
+:RULE_ID: erisa-procedure-supersedes-rule-26
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The procedures set forth in this order are intended to supersede and replace the requirements generally applicable under Rules 26(a), (d), and (f) of the Federal Rules of Civil Procedure.
+#+end_quote
+This order replaces the generally applicable Rule 26(a), (d), and (f) requirements.
+
+** This order supersedes any earlier scheduling order
+:PROPERTIES:
+:RULE_ID: erisa-supersedes-prior-scheduling-order
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+This order supersedes any earlier entered scheduling order.
+#+end_quote
+This specialized order replaces an earlier entered scheduling order.
 
 * Verification
