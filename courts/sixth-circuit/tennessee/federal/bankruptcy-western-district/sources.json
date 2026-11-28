@@ -1,0 +1,167 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "tnwb",
+  "robots": {
+    "url": "https://www.tnwb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tnwb.uscourts.gov/tnw/Chambers.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^judge(?:Latta|Croom|Hagan|Barnett)\\.aspx$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8960-jimmy-l-croom",
+      "url": "https://www.tnwb.uscourts.gov/tnw/judgeCroom.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.tnwb.uscourts.gov/tnw/judgeCroom.aspx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8964-jennie-d-latta",
+      "url": "https://www.tnwb.uscourts.gov/tnw/judgeLatta.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.tnwb.uscourts.gov/tnw/judgeLatta.aspx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14445-martha-ruthie-hagan",
+      "url": "https://www.tnwb.uscourts.gov/tnw/judgeHagan.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.tnwb.uscourts.gov/tnw/judgeHagan.aspx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-denise-e-barnett",
+      "url": "https://www.tnwb.uscourts.gov/tnw/judgeBarnett.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.tnwb.uscourts.gov/tnw/judgeBarnett.aspx",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/WDTN%20Style%20Guide_4_13_2026.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Consent%20order%20sample.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Order%20Granting%20Relief%20from%20the%20Automatic%20Stay%20re%20SAMPLE_.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Service_of_process.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Sample%20Order%20-%20Granting%20Motion%20to%20Avoid%20Lien%20that%20Impairs%20Exempt%20Property.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Form%20order%20granting%20motion%20for%20turnover.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/BK-Motion-Extend-Stay-Mandatory.docx",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Proof%20of%20Service.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/judgeBarnett/Default%20Judgment%20Sample%20Pleadings.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tnwb.uscourts.gov/tnw/Orders.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.tnwb.uscourts.gov/PDFs/BK/General Order No. 26-0002_10_14_2026.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/Standing Order 24-0001.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/General Order No. 23-0001 Final.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/20-0002Amended General OrderSigned_Stamped.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/generalorder200001.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/20-0004.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/20-0005.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/stand020003.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/Standing_Order_17_0001.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/Standing Order 17-0002 Local Rules.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/17-0003.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/09-0007.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/12_0004.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/12_0003.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/05-0005.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/20_0009Omisc.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/Genorder200003.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/Admin%20Order%2008-0006.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/05-0004.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/95-28.pdf",
+          "https://www.tnwb.uscourts.gov/PDFs/BK/03-0002.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is ASP.NET under /tnw. Chambers.aspx lists all four sitting bankruptcy judges. Croom, Latta, and Hagan pages contain guidance in HTML but link no judge-authored practice document; Barnett’s page links the style guide and practice templates listed in the manual recipe. Orders.aspx mixes active practice orders with administrative and obsolete material, so the recipe manually enumerates practice documents rather than treating every listing as current.",
+  "ignored": [
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/General%20Order%20No.%2026-0003.pdf",
+      "reason": "Temporary bankruptcy noticing center service interruption and deadline extension notice, not a standing practice order."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/news/2026-03%20Order%20Appointing%20the%20Hon.%20Jimmy%20L.%20Croom%20as%20Chief%20Judge%20of%20the%20U.S.%20Bankruptcy%20Court%20for%20the%20WDTN.pdf",
+      "reason": "Administrative appointment of chief judge."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/General%20Order%20No.%202025-06.pdf",
+      "reason": "Administrative order establishing chief judge term of service."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/General%20Order%20No.%202025-07.pdf",
+      "reason": "Administrative appointment of chief judge."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/AdminOrder2021-15.pdf",
+      "reason": "Administrative order establishing chief judge term of service."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/Admin%20Orders%202021_16.pdf",
+      "reason": "Administrative appointment of chief judge."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/general_order_20_0004.pdf",
+      "reason": "Pandemic-era courthouse entrance protocol; not a standing order on case practice and retained outside the selected current practices."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/General%20Order%2020-0001.pdf",
+      "reason": "Older unamended hearings order listed alongside the later amended hearings order fetched as hearings-procedure."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/General%20Order%2020-0002.pdf",
+      "reason": "Original meetings of creditors order listed alongside the fetched amended order."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/Standing%20_Order_rule_1020.pdf",
+      "reason": "CARES Act interim rule amendment; temporary legislation-specific order."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/08-0004.pdf",
+      "reason": "Court building weapons restriction, a facility security rule rather than case practice."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/08-0005.pdf",
+      "reason": "Order rescinding interim rules, historical replacement notice rather than current case practice."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/09-0006.pdf",
+      "reason": "Older interim rule and Official Form 22A amendment; later amendments are separately listed."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/10-0004.pdf",
+      "reason": "Older interim rule deadline amendment; later amendments are separately listed."
+    },
+    {
+      "url": "https://www.tnwb.uscourts.gov/PDFs/BK/General%20Order%2016_0002.pdf",
+      "reason": "Registry fund deposit and investment administration."
+    }
+  ]
+}
