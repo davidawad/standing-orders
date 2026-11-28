@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "bap6",
+  "robots": {
+    "url": "https://www.ca6.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca6.uscourts.gov/bap/bankruptcy-appellate-panel-judges",
+      "read": {"kind": "links", "match": "BAP\\.Judges.*\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca6.uscourts.gov/bankruptcy-appellate-panel",
+      "read": {"kind": "links", "match": "/(bk_appearance|bap_brief2|General%20Information%20Regarding%20BAP%20Appeals|Motion%20Practice%20Guidelines|Oral%20Argument%20Guidelines|BapLocalRules_12\\.1\\.26|Mediation%20Information)\\.pdf$"}
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/bap/Participating%20Districts.pdf",
+      "reason": "Lists the districts participating in the BAP; it is not a practice order or judge-specific procedure."
+    },
+    {
+      "url": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/bap/BAPReg_0.pdf",
+      "reason": "Regulates selection and appointment of BAP judges; it does not prescribe appellate case practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal BAP landing page lists direct PDF links for the BAP's general information, motion practice, oral argument, local rules, mediation information, and forms; its markup nests links. The BAP judges page links a dated PDF roster. Fetch delay is 10 seconds per robots.txt. The linked local rules PDF is labeled 'As Amended December 1, 2026'; the source does not state an EFFECTIVE date in the document header."
+}
