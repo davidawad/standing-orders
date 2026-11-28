@@ -1,0 +1,125 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ind",
+  "robots": {
+    "url": "https://www.in.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.in.gov/courts/supreme/about/",
+      "read": {
+        "kind": "links",
+        "match": "^/courts/supreme/justices/[^/?]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4321-mark-s-massa",
+      "url": "https://www.in.gov/courts/supreme/justices/mark-massa",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4347-loretta-h-rush",
+      "url": "https://www.in.gov/courts/supreme/justices/loretta-rush",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-geoffrey-g-slaughter",
+      "url": "https://www.in.gov/courts/supreme/justices/geoffrey-slaughter",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-m-goff",
+      "url": "https://www.in.gov/courts/supreme/justices/christopher-goff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-derek-r-molter",
+      "url": "https://www.in.gov/courts/supreme/justices/derek-molter",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.in.gov/courts/supreme/arguments/instructions",
+      "read": {
+        "kind": "links",
+        "match": "^/dA/(213e7061d6/sc-remote-oa-instructions|a4422cd070/order-other-2013-49s00-1301-ms-61)\\.pdf\\?language_id=1$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.in.gov/courts/public-records/orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.in.gov/courts/public-records/orders/other",
+      "read": {
+        "kind": "links",
+        "match": "^/dA/5b6101e136/order-other-2025-25S-MS-271\\.pdf\\?language_id=1$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.in.gov/courts/public-records/orders/rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.in.gov/courts/public-records/orders/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.in.gov/courts/public-records/orders/discipline",
+      "reason": "attorney discipline decisions, not orders governing court practice"
+    },
+    {
+      "url": "https://www.in.gov/courts/public-records/orders/judges",
+      "reason": "judge appointment orders are administrative"
+    },
+    {
+      "url": "https://www.in.gov/courts/public-records/orders/rules",
+      "reason": "formal rule amendment orders are general rulemaking, not judge or court practice standards"
+    },
+    {
+      "url": "https://www.in.gov/courts/public-records/orders/local-rules",
+      "reason": "approvals of county and district local rules do not govern Supreme Court appellate practice"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Indiana Judicial Branch migrated to DotCMS paths under www.in.gov; https://courts.in.gov redirects and has no robots.txt. robots.txt at www.in.gov has no disallow or crawl-delay directives. The Supreme Court about page lists the five current justices and links stable justice biographies. No justice-specific standing orders were linked from those profiles. The Oral Argument Instructions page contains HTML procedures and direct PDF links for remote arguments and the 2013 media/device order. The Supreme Court Orders index mixes case-specific and administrative orders; its Other Orders page must be manually checked for practice orders (including the 2025 oral-argument attendee standards)."
+}
