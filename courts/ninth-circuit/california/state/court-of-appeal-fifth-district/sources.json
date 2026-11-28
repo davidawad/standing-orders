@@ -1,0 +1,118 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calctapp5d",
+  "robots": {
+    "url": "https://appellate.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/justices",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/5dca/bio/[a-z-]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/rules-forms-filing/practices-procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/5dca/rules-forms-filing/local-rules-orders$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/rules-forms-filing/local-rules-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/local-rules/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/order-regarding-revisions-local-rule-2-adopts-mediation-program-civil-appeals-june-14",
+      "read": {
+        "kind": "links",
+        "match": "5dca-mo061411\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/5dca/rules-forms-filing/practices-procedures$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/rules-forms-filing",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/5dca/rules-forms-filing/electronic-filing$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/rules-forms-filing/local-rules-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/5dca/publication/writ-information-sheet$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/writ-information-sheet",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/district-courts/5dca/publication/writ-information-sheet"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/administrative-order-march-10-2023",
+      "reason": "Administrative order; outside the practice requirements covered by this survey."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/administrative-order-march-14-2022",
+      "reason": "Administrative order; outside the practice requirements covered by this survey."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/emergency-order-april-20-2020",
+      "reason": "Expired COVID-19 emergency order."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/emergency-order-april-16-2020",
+      "reason": "Expired COVID-19 emergency order."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/judicial-council-emergency-order-april-15-2020",
+      "reason": "Expired COVID-19 emergency order."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/emergency-order-april-13-2020",
+      "reason": "Expired COVID-19 emergency order."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/emergency-order-march-23-2020",
+      "reason": "Expired COVID-19 emergency order."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/judicial-council-emergency-order-march-23-2020",
+      "reason": "Expired COVID-19 emergency order."
+    },
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/5dca/publication/emergency-order-march-17-2020",
+      "reason": "Expired COVID-19 emergency order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The justices page links to biographical pages, not chambers rules; all four types of page checked showed no justice-specific orders. Local Rules & Orders is a current HTML page and links the 2025 transcript order directly. The 2011 mediation order is linked through a publication page; its PDF is image-only to pdftotext (4 pages, no extracted text), so a later extractor will need visual reading or OCR. The court page also lists historical administrative and COVID-19 emergency orders, excluded as noted in ignored."
+}
