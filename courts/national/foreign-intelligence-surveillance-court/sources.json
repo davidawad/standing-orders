@@ -1,0 +1,112 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fisc",
+  "robots": {
+    "url": "https://www.fisc.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.fisc.uscourts.gov/current-membership-foreign-intelligence-surveillance-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.fisc.uscourts.gov/rules-procedure",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/FISC%20Rules%20of%20Procedure\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.fisc.uscourts.gov/public-filings",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=1",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=2",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=3",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=4",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=5",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=6",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=7",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=8",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=9",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=10",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=11",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=12",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=13",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=14",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=15",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=16",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    },
+    {
+      "url": "https://www.fisc.uscourts.gov/public-filings?page=17",
+      "reason": "This page lists case-specific filings, not a court-wide standing or general orders index; the court-wide Rules of Procedure are published separately on /rules-procedure."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judges page is the Current Membership page and lists the 11 judges designated to the FISC. The court publishes no individual chambers pages or procedures; each judge was checked against the membership page, Rules of Procedure page, and the 18 pages of the Public Filings index. The court-wide Rules of Procedure PDF is linked on /rules-procedure. The public-filings index is paginated and contains case-specific records; no additional generally applicable standing/general order was identified. robots.txt sets Crawl-delay: 10; wait at least 10 seconds between requests."
+}
