@@ -17,13 +17,173 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The model scheduling order sets discovery, expert, motion, briefing, and trial deadlines and warns that extensions are granted only in exceptional situations. A deadline extension that may affect trial requires a signed client-consent form. The accompanying notice requires written ECF motions to modify scheduling deadlines and specifies their contents and timing.
 
 * Rules
+** Discovery and trial deadline extensions granted only in exceptional situations
+:PROPERTIES:
+:RULE_ID: exceptional-scheduling-extension
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Scheduling Order, p. 1
+:END:
+#+begin_quote
+requests to extend the discovery and trial deadlines will be granted only in exceptional situations.
+#+end_quote
+Requests to extend discovery or trial deadlines are granted only in exceptional situations.
+
+** Trial-impacting deadline request accompanied by signed client consent
+:PROPERTIES:
+:RULE_ID: client-consent-for-trial-extension
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: requested extension may impact trial date
+:LOCATOR: Scheduling Order, p. 1
+:END:
+#+begin_quote
+any request to extend a deadline that may impact the trial date must be accompanied by a Client Consent Form, a copy of which is attached hereto.
+#+end_quote
+Include a signed client-consent form with an extension request that may affect the trial date.
+
+** Serve discovery requests early enough for responses by discovery deadline
+:PROPERTIES:
+:RULE_ID: discovery-response-by-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Scheduling Order, p. 2
+:END:
+#+begin_quote
+The parties shall serve all discovery requests in time for the responses thereto to be made by this deadline.
+#+end_quote
+Serve discovery requests early enough that responses are due by the discovery completion deadline.
+
+** File scheduling-order modification motion in CM/ECF, not by informal communication
+:PROPERTIES:
+:RULE_ID: written-ecf-modification-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Special Notice, Modification of the Scheduling Order, p. 3
+:END:
+#+begin_quote
+Requests for modification of the formal Scheduling Order must be made in a written motion filed in CM/ECF and not by email, fax or telephone.
+#+end_quote
+Request a scheduling-order modification through a written CM/ECF motion, not email, fax, or telephone.
+
+** Scheduling-order modification motion includes signed Client Consent Form
+:PROPERTIES:
+:RULE_ID: modification-motion-client-consent
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Special Notice, Modification of the Scheduling Order, p. 3
+:END:
+#+begin_quote
+If, however, it becomes necessary to seek a modification, such motion must be accompanied by a signed Client Consent Form (Attachment B).
+#+end_quote
+Accompany a modification motion with the signed Client Consent Form.
+
+** Extension motion identifies existing deadline, prior extensions, requested period, impact, reason, diligence, and opposition
+:PROPERTIES:
+:RULE_ID: extension-motion-required-information
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Special Notice, Modification of the Scheduling Order, p. 3
+:END:
+#+begin_quote
+In addition, the motion for an extension must be made in compliance with Local Civil Rule 6.01 addressing the following:
+
+(1) Date of the current deadline;
+(2) Whether the deadline has been previously extended;
+(3) The number of additional days requested and the proposed new deadline;
+(4) Whether the extension would affect other deadlines;
+(5) The reasons for the requested extension;
+(6) The extent to which the parties have diligently pursued discovery during the originally specified period. This showing requires a specification of the discovery (including deposition by witness name and date) which has been completed and the depositions including witness name) and other discovery which remain to be completed.
+(7) Whether opposing counsel consents to or opposes the extension.
+#+end_quote
+The motion provides the current and proposed deadlines, extension history, effects, reasons, detailed discovery diligence, and opposing counsel’s position.
+
+** Seek modification sufficiently before deadline for Court to rule
+:PROPERTIES:
+:RULE_ID: extension-motion-advance-filing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: absent extraordinary circumstances
+:LOCATOR: Special Notice, Modification of the Scheduling Order, p. 3
+:END:
+#+begin_quote
+Absent extraordinary circumstances, requests should be made sufficiently in advance to allow the court time to rule on the motion before the deadline passes.
+#+end_quote
+File the request early enough for the Court to rule before the deadline, absent extraordinary circumstances.
+
+** Counsel do not contact chambers about whether extension was granted
+:PROPERTIES:
+:RULE_ID: no-extension-status-call
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Special Notice, Modification of the Scheduling Order, p. 3
+:END:
+#+begin_quote
+Do not call chambers to determine if the extension has been granted.
+#+end_quote
+Check the CM/ECF docket for the Court’s ruling; do not call chambers.
+
+** Case-related communications with Court must be written and filed on docket
+:PROPERTIES:
+:RULE_ID: case-communications-filed
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Special Notice, Communications with Chambers, p. 3
+:END:
+#+begin_quote
+All communications with the court must be in writing and filed in the CM/ECF docket.
+#+end_quote
+Put case-related communications in writing and file them on the CM/ECF docket.
+
+** Counsel do not call Judge Anderson on case-related matters
+:PROPERTIES:
+:RULE_ID: no-case-related-calls
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Special Notice, Communications with Chambers, p. 3
+:END:
+#+begin_quote
+It is never appropriate for counsel to call Judge Anderson on a case-related matter
+#+end_quote
+Counsel may not telephone Judge Anderson about case matters.
 
 * Verification

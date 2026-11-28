@@ -17,13 +17,256 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The criminal standing order sets deadlines and procedures for continuances, voir dire, juror strikes, jury instructions, exhibit exchange, and motions in limine. Continuance motions must include the defendant’s consent and counsel’s consultation with the AUSA. The order requires advance coordination and service for trial materials.
 
 * Rules
+** Continuance motion states reason under Speedy Trial Act
+:PROPERTIES:
+:RULE_ID: continuance-motion-reason
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Motions to Continue that are filed before a scheduled pretrial conference shall state a reason for the continuance in accordance with 18 U.S.C. § 3161(h)(7)(B).
+#+end_quote
+Before a scheduled pretrial conference, a continuance motion states the reason consistent with the cited statute.
+
+** Defense continuance motion includes counsel’s advice and defendant’s signed consent
+:PROPERTIES:
+:RULE_ID: defense-continuance-client-consent
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1(1)-(2), p. 1
+:END:
+#+begin_quote
+language that defense counsel has specifically advised his client that by requesting this continuance, or consenting thereto, the defendant has agreed to continue his case;
+
+(2) the defendant’s signature agreeing to a continuance of his case; and
+#+end_quote
+Defense counsel’s motion and proposed order must state that counsel advised the defendant of the continuance and include the defendant’s signature agreeing to it.
+
+** Defense counsel consults assigned AUSA and states whether AUSA consents
+:PROPERTIES:
+:RULE_ID: continuance-aua-consultation
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1(3), p. 1
+:END:
+#+begin_quote
+language that defense counsel has consulted with the Assistant United States Attorney (“AUSA”) assigned to the case and whether the AUSA consents.
+#+end_quote
+The defense filing states counsel consulted the assigned AUSA and reports the AUSA’s position.
+
+** Voir dire requests emailed to chambers at least seven calendar days before jury selection
+:PROPERTIES:
+:RULE_ID: voir-dire-submission-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: calendar days before jury selection
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2, p. 2
+:END:
+#+begin_quote
+At least seven (7) calendar days before jury selection, all voir dire requests must be emailed to chambers at janderson_ecf@scd.uscourts.gov.
+#+end_quote
+Email all voir dire requests to chambers at least seven calendar days before jury selection.
+
+** Parties confer on voir dire requests and submit agreed requests jointly
+:PROPERTIES:
+:RULE_ID: joint-voir-dire-requests
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2, p. 2
+:END:
+#+begin_quote
+Prior to submitting any voir dire requests, the parties must confer and determine if they can agree on these requests. If so, the agreed upon requests must be submitted as joint submissions.
+#+end_quote
+Before submitting voir dire requests, confer to determine agreement and file agreed requests jointly.
+
+** Joint strikes for cause filed by noon two business days before jury selection
+:PROPERTIES:
+:RULE_ID: joint-strikes-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: by noon; business days before jury selection
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+Joint Strikes for Cause must be filed with the Court no later than noon two (2) business days prior to jury selection.
+#+end_quote
+File joint strikes for cause by noon two business days before jury selection.
+
+** Defense selects one jury-selection spokesperson when multiple defendants are tried
+:PROPERTIES:
+:RULE_ID: defense-jury-spokesperson
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: voir-dire
+:CASE_TYPES: criminal
+:CONDITION: trial involves more than one defendant
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+In trials involving more than one defendant, the defense must select one spokesperson for the purpose of jury selection.
+#+end_quote
+When multiple defendants are tried together, the defense chooses one spokesperson for jury selection.
+
+** Defendants jointly receive ten peremptory challenges in noncapital felony cases
+:PROPERTIES:
+:RULE_ID: noncapital-peremptory-challenges
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: defendant
+:APPLIES_TO: voir-dire
+:CASE_TYPES: criminal
+:CONDITION: non-capital felony case; defendants exercise ten challenges jointly
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+Pursuant to Fed. R. Crim. P. 24(b)(2), the defendant or defendants jointly have ten (10) peremptory challenges in non-capital felony cases.
+#+end_quote
+In noncapital felony trials, defendants jointly have ten peremptory challenges.
+
+** Proposed jury instructions submitted at least seven days before trial
+:PROPERTIES:
+:RULE_ID: criminal-jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+All proposed jury instructions shall be submitted for the Court’s review at least seven (7) days before trial.
+#+end_quote
+Submit proposed jury instructions for the Court’s review at least seven days before trial.
+
+** Government serves its proposed jury instructions on opposing counsel
+:PROPERTIES:
+:RULE_ID: government-jury-instructions-service
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Copies of the government’s proposed jury instructions shall be served on opposing counsel.
+#+end_quote
+The Government serves copies of its proposed instructions on opposing counsel.
+
+** Defense jury instructions held in camera until testimony concludes
+:PROPERTIES:
+:RULE_ID: defense-jury-instructions-in-camera
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:CONDITION: defense proposed instructions
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Proposed jury instructions from the defense are to be held in camera until all testimony is concluded.
+#+end_quote
+Defense proposed instructions remain in camera until testimony ends.
+
+** Counsel meet to mark and exchange trial exhibits ten calendar days before trial
+:PROPERTIES:
+:RULE_ID: criminal-exhibits-meet-mark-exchange
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: calendar days
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+No later than ten (10) calendar days before the trial date, in accordance with Fed. R. Crim. P. 16, the attorneys for each side must meet for the purpose of agreeing and marking all exhibits to be used at trial and, where possible, agree on the admissibility of trial exhibits.
+#+end_quote
+Counsel meet at least ten calendar days before trial to agree on and mark exhibits and, where possible, their admissibility.
+
+** Notify Court of exhibit objection at least four days before trial
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-objection-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 4
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 5, p. 3
+:END:
+#+begin_quote
+the opposing party must notify the Court at least four (4) days prior to trial by e-mailing chambers at janderson_ecf@scd.uscourts.gov.
+#+end_quote
+If an exhibit is disputed, notify the Court by email at least four days before trial.
+
+** Motions in limine due seven calendar days before trial
+:PROPERTIES:
+:RULE_ID: criminal-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: calendar days
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 3
+:END:
+#+begin_quote
+All motions in limine are due no later seven (7) calendar days before trial.
+#+end_quote
+File motions in limine no later than seven calendar days before trial.
 
 * Verification
