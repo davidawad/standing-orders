@@ -17,13 +17,205 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The proposed scheduling order sets case deadlines that parties must fill in for their case, including mediation, settlement offers, pleadings amendments, expert disclosures, discovery, and dispositive motions. It also sets briefing page limits and provides for court-set dispositive-motion hearings and a separate trial order.
 
 * Rules
+** Mediation and report
+:PROPERTIES:
+:RULE_ID: mediation-and-report
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+The parties must mediate this case on or before date and file a report in accordance with Rule 88 after the mediation is completed.
+#+end_quote
+The parties must mediate by the case-specific date entered in the order and file a Rule 88 report after mediation.
+
+** Written settlement offer and response
+:PROPERTIES:
+:RULE_ID: written-settlement-offer
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The parties asserting claims for relief shall submit a written offer of settlement to opposing parties by ______________ and each opposing party shall respond, in writing, by _______________________.
+#+end_quote
+Claimants must submit written settlement offers by the date specified in the completed order, and opposing parties must respond in writing by the specified response date.
+
+** Deadline for motions to amend or join parties
+:PROPERTIES:
+:RULE_ID: pleadings-amendment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+The parties shall file all motions to amend or supplement pleadings or to join additional parties by _______________________.
+#+end_quote
+All motions to amend or supplement pleadings or join parties must be filed by the date entered in the order.
+
+** Expert designations and rebuttal disclosures
+:PROPERTIES:
+:RULE_ID: expert-designations
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+All parties asserting claims for relief shall file their designation of testifying experts and shall serve on all parties, but not file, the materials required by Fed. R. Civ. P. 26(a)(2)(B) by _______________. Parties resisting claims for relief shall file their designation testifying experts and shall serve on all parties, but not file the materials required by Fed. R. Civ. P. 26(a)(2)(B) by ___________________.
+#+end_quote
+Claimants and parties resisting claims must meet their respective expert designation dates; Rule 26(a)(2)(B) materials are served but not filed.
+
+** Rebuttal expert designation within fourteen days
+:PROPERTIES:
+:RULE_ID: rebuttal-expert-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+All designations of rebuttal experts shall be designated within fourteen (14) days of receipt of the report of the opposing expert.
+#+end_quote
+Rebuttal experts must be designated within 14 days after receipt of the opposing expert's report.
+
+** Expert reliability objections
+:PROPERTIES:
+:RULE_ID: expert-reliability-objection
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 5, pp. 1-2
+:END:
+#+begin_quote
+An objection to the reliability of an expert's proposed testimony under Federal Rule of Evidence 702 shall be made by motion, specifically stating the basis for the objection and identifying the objectionable testimony, within thirty (30) days of receipt of the written report of the expert's proposed testimony, or within thirty (30) days of the expert's deposition, if a deposition is taken, whichever is later.
+#+end_quote
+A Rule 702 reliability objection must be raised by motion identifying the basis and challenged testimony within 30 days of the report or deposition, whichever is later.
+
+** Complete discovery by cutoff
+:PROPERTIES:
+:RULE_ID: discovery-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+The parties shall complete all discovery on or before ___________________.
+#+end_quote
+All discovery must be completed by the date set in the order.
+
+** Post-deadline discovery
+:PROPERTIES:
+:RULE_ID: post-deadline-discovery
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: discovery continues by agreement after the deadline
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Counsel may by agreement continue discovery beyond the deadline, but there will be no intervention by the Court except in extraordinary circumstances, and no trial setting will be vacated because of information obtained in post-deadline discovery.
+#+end_quote
+Counsel may agree to continue discovery after the cutoff, but court intervention is limited to extraordinary circumstances and post-deadline information will not vacate the trial setting.
+
+** Dispositive-motion and response page limits
+:PROPERTIES:
+:RULE_ID: dispositive-motion-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Dispositive motions as defined in Local Rule CV-7(c) and responses to dispositive motions shall be limited to twenty (20) pages in length.
+#+end_quote
+Dispositive motions and responses are limited to 20 pages.
+
+** Reply page limit
+:PROPERTIES:
+:RULE_ID: dispositive-reply-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: reply-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Replies, if any, shall be limited to ten (10) pages in length in accordance with Local Rule CV-7(e).
+#+end_quote
+Any reply is limited to 10 pages.
+
+** Set trial date if no dispositive motions
+:PROPERTIES:
+:RULE_ID: trial-date-contact
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: parties elect not to file dispositive motions
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+If parties elect not to file dispositive motions, they must contact the courtroom deputy on or before this deadline in order to set a trial date.
+#+end_quote
+If no dispositive motions will be filed, the parties must contact the courtroom deputy by the dispositive-motion deadline to set trial.
+
+** Court sets hearing date on dispositive motions
+:PROPERTIES:
+:RULE_ID: dispositive-hearing-setting
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+The hearing on dispositive motions will be set by the Court for a date after the deadline for responses and replies.
+#+end_quote
+The Court sets dispositive-motion hearings after response and reply deadlines.
+
+** Trial set by separate order
+:PROPERTIES:
+:RULE_ID: trial-separate-order
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+The Court will set the case for trial by separate order.
+#+end_quote
+The Court will set trial in a separate order.
 
 * Verification
