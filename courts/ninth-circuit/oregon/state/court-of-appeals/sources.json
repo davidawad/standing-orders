@@ -1,0 +1,50 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "orctapp",
+  "robots": {
+    "url": "https://www.courts.oregon.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.oregon.gov/courts/appellate/coa/Pages/judges.aspx",
+      "read": {
+        "kind": "links",
+        "match": "/courts/Pages/bio\\.aspx\\?person=[0-9]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.oregon.gov/courts/appellate/rules/Pages/default.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.oregon.gov/courts/appellate/rules/Documents/NoticeRegardingCourtImpositionOfSanctionsForSubmissionOfFabricatedAuthorityProducedByAI.pdf"
+        ]
+      }
+    },
+    {"role": "judge-page", "judge": "new-ryan-oconnor", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=183", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-megan-jacquot", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=186", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "8195-darleen-ortega", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=178", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-robyn-aoyagi", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=187", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-scott-shorr", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=185", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-james-egan", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=175", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-steven-powers", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=188", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-ramon-pagan", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=184", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-jacqueline-kamins", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=179", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-kristina-hellman", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=177", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-anna-joyce", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=180", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-erin-lagesen", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=181", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-douglas-tookey", "url": "https://www.courts.oregon.gov/courts/Pages/bio.aspx?person=182", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://www.courts.oregon.gov/courts/appellate/rules/Pages/orap.aspx", "reason": "Joint statewide Oregon Rules of Appellate Procedure, rather than court or judge standing orders."},
+    {"url": "https://www.courts.oregon.gov/courts/appellate/rules/Documents/2024-03-20_StandardsOfReviewCOMBINED.pdf", "reason": "Reference guide to standards of review, not a practice order."},
+    {"url": "https://cdm17027.contentdm.oclc.org/digital/collection/p17027coll17", "reason": "The court links to this external Orders of Interest archive; it is a case-order collection, not a standing practice order listing, and the host returned a Cloudflare 403 to this pod."}
+  ],
+  "needs_browser": true,
+  "quirks": "The judges page lists all 13 sitting judges and links each biography. Biography content is loaded from a SharePoint list by JavaScript, but biographies provide no separate chambers-order links. The court-wide rules page links the AI fabricated-authority notice directly; the ORAPs are joint rules for both appellate courts. Court of Appeals Orders of Interest is an external ContentDM archive, not a standing-order index."
+}
