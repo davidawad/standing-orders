@@ -1,0 +1,125 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ianb",
+  "robots": {
+    "url": "https://www.ianb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ianb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/[^/?]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8778-thad-j-collins",
+      "url": "https://www.ianb.uscourts.gov/judge/thad-j-collins-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10167-paul-j-kilburg",
+      "url": "https://www.ianb.uscourts.gov/judge/paul-j-kilburg",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ianb.uscourts.gov/judicial-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ianb.uscourts.gov/superseded-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ianb.uscourts.gov/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "2023%20Local%20Rules.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ianb.uscourts.gov/chapter-12-and-13-administrative-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ianb.uscourts.gov/chapter-12-and-13-administrative-procedures"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ianb.uscourts.gov/administrative-procedures-ecf",
+      "read": {
+        "kind": "links",
+        "match": "ECFAdminProcedures.*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/AdministrativeOrder26-08HolidayHoursofOperation2026.pdf", "reason": "Administrative order setting holiday hours."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/StandingOrder25-02_0.pdf", "reason": "Court-closure order for dates in 2025 and 2026; dates have passed."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Admin%20Order%2024-03.pdf", "reason": "Court-closure order for dates in 2024; dates have passed."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Admin%20Order%2024-02%20%28signed%29.pdf", "reason": "Administrative order vacating the temporary COVID-19 order 20-08."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Adm%20Order%2023-03.pdf", "reason": "Court-closure order for dates in 2023; dates have passed."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Order%20re%20Amended%20Local%20Rules.pdf", "reason": "2022 local-rule adoption is superseded by the 2024 local rules; the related vacating order is administrative."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Iowa%20Northern%20District%20Court%20-%20Admin%20Order%2020-AO-0010-P_0.pdf", "reason": "Temporary COVID-19 mask requirement; expired operational order."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Admin_Order_20-03.pdf", "reason": "Original-signature order superseded by order 23-01."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_09-13.pdf", "reason": "Vacating order; the superseded-orders index identifies the affected orders."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_09-11.pdf", "reason": "Vacating order 09-07."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_08-09.pdf", "reason": "Vacating order 08-08."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/AdmOrd121.pdf", "reason": "Administrative PACER-fee exemption."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/AdmOrd119.pdf", "reason": "Administrative PACER-fee exemption."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/AdmOrd107.pdf", "reason": "Administrative records-transfer procedure."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing%20Order%2025-01.pdf", "reason": "Superseded by order 26-03, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2024-01%20%286-6-24%29.pdf", "reason": "Superseded by order 25-01, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2023-02.pdf", "reason": "Superseded by order 24-01, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2022-02.pdf", "reason": "Superseded by order 23-02, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Order%2020-08.pdf", "reason": "Vacated by order 24-02, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Order%2020-07.pdf", "reason": "Vacated by order 22-07, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2020-04%20%28signed%29.pdf", "reason": "Superseded by order 22-02, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO20_02.pdf", "reason": "Superseded by order 20-08, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO20_01.pdf", "reason": "Vacated by order 22-07, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2019_02.pdf", "reason": "Superseded by order 20-04, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2017-01.pdf", "reason": "Superseded by order 19-02, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO16_01.pdf", "reason": "Superseded by order 16-04, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO11-03.pdf", "reason": "Superseded by order 16-01, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_10-03.pdf", "reason": "Superseded by order 12-03, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_09-12.pdf", "reason": "Superseded by order 12-03, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_09-07.pdf", "reason": "Vacated by order 09-11, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_09-04.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_08-03.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_07-04.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO%2007-01.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_24.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_04.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_23.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_14.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_13.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/Standing_Order_07.pdf", "reason": "Vacated by order 09-13, as stated on the superseded-orders page."},
+    {"url": "https://www.ianb.uscourts.gov/sites/ianb/files/SO20_02.pdf", "reason": "Superseded by order 20-08, as stated on the superseded-orders page."}
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal 7 and robots.txt sets a 10-second crawl delay. Judges' Information says the court has one full-time bankruptcy judge and links only Collins; the older Kilburg profile remains online, while a court history records his retirement. Current and superseded judicial orders are listed on separate pages. Most historical PDF orders are scanned images and pdftotext produces no text. No judge case initials or courtroom number were stated on the checked judge page."
+}
