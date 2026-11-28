@@ -1,0 +1,43 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca7",
+  "robots": {
+    "url": "https://www.ca7.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca7.uscourts.gov/pages/LandingPage.php?page=judges-of-the-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca7.uscourts.gov/pages/LandingPage.php?page=general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ca7.uscourts.gov/assets/pdf/General_Order_24-001.pdf",
+          "https://www.ca7.uscourts.gov/assets/pdf/HSD_Final_Order_1-19-2021.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca7.uscourts.gov/pages/LandingPage.php?page=operating-procedures",
+      "reason": "Seventh Circuit Operating Procedures states these are for internal operations and litigants acquire no rights under them."
+    },
+    {
+      "url": "https://www.ca7.uscourts.gov/pages/LandingPage.php?page=general-orders",
+      "reason": "Historical general-order entries concern rescinded COVID-19 measures, courthouse administration, attorney admission fees, and other non-current administrative matters; the current filing procedure is General Order 24-001."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current site is PHP landing pages; the judges page lists active and senior circuit judges with status and chambers city but no individual chambers pages or linked standing orders. General Orders is an archive; General Order 24-001 (highly sensitive document filing procedures) supersedes General Order 21-001, also recorded here. Other archived entries concern rescinded COVID-19 measures, courthouse administration, attorney admission fees, and other non-current administrative matters. robots.txt sets Crawl-delay: 10; honor it on every request. The site disallows /rule-procedures/, so use the public /pages/LandingPage.php routes."
+}
