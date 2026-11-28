@@ -1,0 +1,147 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ohnb",
+  "robots": {
+    "url": "https://www.ohnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ohnb.uscourts.gov/judges-info",
+      "read": {"kind": "links", "match": "^/content/judge-[a-z0-9-]+$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohnb.uscourts.gov/memoranda-all",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/hybrid-procedure.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/judge-krstevski-koch-hybrid-procedures.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/public-memorandum-judge-pattons-self-calendaring-hearing-docket-dates-youngstown-all-matters.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/public-memorandum-judge-patton-self-calendaring-hearing-docket-dates-canton-chapters-11-and-12.pdf"
+      ]}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohnb.uscourts.gov/memoranda-jpg",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/notice-change-phone-number-telephonic-hearings-judge-john-p-gustafson-toledo-and-canton-21224.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/canton-transition-ch-13cantonjudge-gustafson-1032022.pdf"
+      ]}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohnb.uscourts.gov/memoranda-jps",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/memorandum-10-27-26.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/memo-notice-change-phone-number-chief-judge-price-smith.pdf"
+      ]}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohnb.uscourts.gov/memoranda-maw",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/notice-change-phone-number-telephonic-hearings-judge-mary-ann-whipple-toledo-and-canton-2824.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8913-john-p-gustafson",
+      "url": "https://www.ohnb.uscourts.gov/content/judge-john-p-gustafson",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/notice-change-phone-number-telephonic-hearings-judge-john-p-gustafson-toledo-and-canton-21224.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/canton-transition-ch-13cantonjudge-gustafson-1032022.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8914-arthur-i-harris",
+      "url": "https://www.ohnb.uscourts.gov/content/judge-arthur-i-harris-recall",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-suzana-krstevski-koch",
+      "url": "https://www.ohnb.uscourts.gov/content/judge-suzana-krstevski-koch",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/skkfile2/judge-kochs-general-practices-and-procedures-2026.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/skkfile2/appendix-judge-kochs-general-practices-and-procedures-court-memoranda-2026.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/skkfile1/person-hearings-122024.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/skkfile1/judge-koch-memo-motions-do-not-require-lr-9013-1-notice.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/judge-krstevski-koch-hybrid-procedures.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8916-alan-m-koschik",
+      "url": "https://www.ohnb.uscourts.gov/content/judge-alan-m-koschik",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/docket-information-amk/notice-re-revised-person-hearing-procedures-11-26-2024.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/docket-information-amk/relief-stay-memorandum-courts-website-oct-2026-dec-2026.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/docket-information-amk/relief-stay-memorandum-courts-website-jan-2027-mar-2027.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "14449-tiiara-na-patton",
+      "url": "https://www.ohnb.uscourts.gov/content/judge-tiiara-na-patton",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/public-document-judge-patton-s-general-practices-and-procedures-final-toc.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/public-memorandum-judge-pattons-self-calendaring-hearing-docket-dates-youngstown-all-matters.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/public-memorandum-judge-pattons-procedures-appearing-zoom-video-communications-effective-august-21.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/public-memorandum-judge-patton-self-calendaring-hearing-docket-dates-canton-chapters-11-and-12.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8917-jessica-e-price-smith",
+      "url": "https://www.ohnb.uscourts.gov/content/chief-judge-jessica-e-price-smith",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/memorandum-10-27-26.pdf",
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/memo-notice-change-phone-number-chief-judge-price-smith.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8918-mary-ann-whipple",
+      "url": "https://www.ohnb.uscourts.gov/content/judge-mary-ann-whipple",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/sites/default/files/memoranda/notice-change-phone-number-telephonic-hearings-judge-mary-ann-whipple-toledo-and-canton-2824.pdf"
+      ]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ohnb.uscourts.gov/judges-info/general-orders",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohnb.uscourts.gov/rules-and-procedures",
+      "read": {"kind": "manual", "urls": [
+        "https://www.ohnb.uscourts.gov/content/hearing-scheduling-guidelines"
+      ]}
+    }
+  ],
+  "chambers_slugs": {
+    "john-p-gustafson": "8913-john-p-gustafson",
+    "arthur-i-harris": "8914-arthur-i-harris",
+    "suzana-krstevski-koch": "new-suzana-krstevski-koch",
+    "alan-m-koschik": "8916-alan-m-koschik",
+    "tiiara-na-patton": "14449-tiiara-na-patton",
+    "jessica-e-price-smith": "8917-jessica-e-price-smith",
+    "mary-ann-whipple": "8918-mary-ann-whipple"
+  },
+  "ignored": [
+    {"url": "https://www.ohnb.uscourts.gov/judges-info/administrative-orders", "reason": "Reviewed; entries concern administrative and case-specific matters rather than current standing practice rules."},
+    {"url": "https://www.ohnb.uscourts.gov/judges-info/general-orders", "reason": "Reviewed all listed entries; current entries are appointments, court administration, registry funds, health protocols, or older terminated and temporary procedures."},
+    {"url": "https://www.ohnb.uscourts.gov/memoranda-all", "reason": "Older docket schedules and notices were superseded by current schedules; historical transition notices and archived documents were not current standing procedures."},
+    {"url": "https://www.ohnb.uscourts.gov/memoranda-jpg", "reason": "Reviewed judge-specific memoranda; older notices and transition materials retained only where still relevant."},
+    {"url": "https://www.ohnb.uscourts.gov/memoranda-jps", "reason": "Older motion docket schedules were superseded by the October 2026 to March 2027 schedule."},
+    {"url": "https://www.ohnb.uscourts.gov/memoranda-maw", "reason": "Reviewed judge-specific memoranda; historical or technical notices not governing current practice were skipped."},
+    {"url": "https://www.ohnb.uscourts.gov/content/judge-arthur-i-harris-recall", "reason": "Page lists no current direct orders; the current hybrid-hearing notice is listed on the court memoranda index."}
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site; judge pages and memorandum indexes are static HTML, but some judge pages group orders in tabs or index tables. Most PDF links are direct. The all-judge memoranda index includes superseded schedules, archived notices, and older transition procedures; use the manually curated URLs above. Robots requests a 10-second crawl delay. Case initials and courtroom numbers were not published on the reviewed pages, so leave them empty."
+}
