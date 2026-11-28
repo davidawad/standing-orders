@@ -132,6 +132,9 @@
       "read": {
         "kind": "manual",
         "urls": [
+          "https://www.nysb.uscourts.gov/sites/default/files/pdf/Guidelines_for_Fee_Applications.pdf",
+          "https://www.nysb.uscourts.gov/sites/default/files/pdf/Procedures_for_Monthly_Compensation.pdf",
+          "https://www.nysb.uscourts.gov/student-loan-mediation-litigation-program",
           "https://www.nysb.uscourts.gov/sites/default/files/ProcGuidelinesforFilingReqforOrdersSetLastDateforFilingProofsofClaim.pdf",
           "https://www.nysb.uscourts.gov/sites/default/files/pdf/Guidelines_for_Reaffirmation_Agreements.pdf",
           "https://www.nysb.uscourts.gov/sites/default/files/3018-2-guidelines.pdf",
@@ -149,5 +152,27 @@
     }
   ],
   "needs_browser": false,
-  "quirks": "The judges-info page is the court roster. Each current judge page contains its Chambers Rules inline, except Judge Torrance, whose page has no Chambers Rules. The procedural-guidelines index mixes standing practice materials with administrative, obsolete and time-limited orders; its fetch recipe is manual. Honor robots.txt crawl-delay of 10 seconds."
+  "quirks": "The judges-info page is the court roster. Each current judge page contains its Chambers Rules inline, except Judge Torrance, whose page has no Chambers Rules. The procedural-guidelines index mixes standing practice materials with administrative, obsolete and time-limited orders; its fetch recipe is manual. Honor robots.txt crawl-delay of 10 seconds.",
+  "ignored": [
+    {
+      "url": "https://www.nysb.uscourts.gov/sites/default/files/m680.pdf",
+      "reason": "Temporary Bankruptcy Noticing Center service-interruption order; time-limited event, not ongoing practice."
+    },
+    {
+      "url": "https://www.nysb.uscourts.gov/sites/default/files/m679.pdf",
+      "reason": "Temporary Bankruptcy Noticing Center service-interruption order; time-limited event, not ongoing practice."
+    },
+    {
+      "url": "https://www.nysb.uscourts.gov/sites/default/files/m678.pdf",
+      "reason": "Temporary Bankruptcy Noticing Center service-interruption order; time-limited event, not ongoing practice."
+    },
+    {
+      "url": "https://www.nysb.uscourts.gov/sites/default/files/m672.pdf",
+      "reason": "Annual court holidays order; administrative calendar, not practice requirements."
+    },
+    {
+      "url": "https://www.nysb.uscourts.gov/sites/default/files/m677.pdf",
+      "reason": "Recall appointment/order documents Judge Garrity\u2019s service dates; recorded in roster service and not procedural rules."
+    }
+  ]
 }
