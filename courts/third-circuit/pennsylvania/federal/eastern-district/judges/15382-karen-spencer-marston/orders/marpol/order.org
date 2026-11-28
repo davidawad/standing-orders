@@ -17,13 +17,299 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Marston directs counsel to route routine communications through chambers or the deputy clerk, avoid ex parte contacts, and follow her ECF procedures. Her civil practices set requirements for discovery, motion briefing, sealing, pretrial submissions, and trial materials. Parties using generative AI must also follow the separate standing order requiring disclosure and verification.
 
 * Rules
+** Routine written correspondence copied to opponents; no lawyer copies to Court
+:PROPERTIES:
+:RULE_ID: marston-routine-correspondence
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: routine administrative or procedural correspondence
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Letters may be submitted to the Court via e-mail, but such communications should be limited to routine matters for which no opposition is anticipated or required. Responsive letters should only be submitted at the Court’s request. Counsel shall not send copies of correspondence among and between counsel to the Court.
+#+end_quote
+Limit letters to routine unopposed matters, send responsive letters only if requested, and do not copy the Court on correspondence between counsel.
+
+** No ex parte communication about substantive matters
+:PROPERTIES:
+:RULE_ID: marston-no-ex-parte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Telephone Conferences, p. 2
+:END:
+#+begin_quote
+Under no circumstances may any party or counsel communicate ex parte with any Chambers personnel concerning substantive matters.
+#+end_quote
+Parties and counsel may not communicate ex parte with Chambers about substantive matters.
+
+** Conference or proceeding not recorded without approval
+:PROPERTIES:
+:RULE_ID: marston-no-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Telephone Conferences, p. 1
+:END:
+#+begin_quote
+Counsel and parties are prohibited from recording any conferences or proceedings, including via any artificial intelligence tool.
+#+end_quote
+Do not record a conference or proceeding, including with an AI tool.
+
+** Pro hac vice opposition filed within three business days
+:PROPERTIES:
+:RULE_ID: marston-pro-hac-vice-opposition
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: court-days
+:LOCATOR: I.D, p. 2
+:END:
+#+begin_quote
+If any counsel opposes the motion, they must file their opposition papers within three (3) business days of the motion’s filing.
+#+end_quote
+File opposition to a pro hac vice motion within three business days.
+
+** Pro se filing discloses attorney's substantive assistance and scope
+:PROPERTIES:
+:RULE_ID: limited-assistance-disclosure
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant received substantive attorney assistance
+:LOCATOR: I.F, p. 4
+:END:
+#+begin_quote
+Pro se litigants who are not being formally represented by lawyers, but have received substantive assistance (i.e. help, guidance, direction or the like with the development of strategy or tactics, drafted pleadings, motions or briefs, etc.) from an attorney for any material filed with the Court shall, in the filed material, identify the attorney, the attorney’s contribution to the filing, and the scope of the attorney’s limited representation.
+#+end_quote
+Identify the assisting attorney, the attorney’s contribution, and the scope of limited representation in the filing.
+
+** Affirmative defenses require good-faith basis
+:PROPERTIES:
+:RULE_ID: no-prophylactic-defenses
+:TOPIC: other
+:PROPOSED_TOPIC: affirmative-defenses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: answer
+:LOCATOR: II.A.1, p. 4
+:END:
+#+begin_quote
+Parties may not assert affirmative defenses prophylactically.
+#+end_quote
+Do not plead affirmative defenses without a good-faith basis.
+
+** Rule 26(f) joint status report due seven days before Rule 16 conference
+:PROPERTIES:
+:RULE_ID: marston-rule26f-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: II.A.2, p. 5
+:END:
+#+begin_quote
+A joint status report pursuant to Fed. R. Civ. P. 26(f) is due at least seven (7) days prior to the Rule 16 conference and must be submitted to the Court via e-mail.
+#+end_quote
+Submit the joint Rule 26(f) status report by e-mail at least seven days before the Rule 16 conference.
+
+** Continuance or extension requested at least seven days in advance or supported by good cause
+:PROPERTIES:
+:RULE_ID: marston-extension-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:LOCATOR: II.A.3, p. 6
+:END:
+#+begin_quote
+Any such request for an extension or continuance must be made at least seven (7) days before the applicable deadline or include a showing of good cause as to why the party making the request could not comply with that requirement.
+#+end_quote
+Request an extension at least seven days before the deadline or show good cause for not doing so.
+
+** TRO petitioner gives notice and serves petition and proposed order absent emergency
+:PROPERTIES:
+:RULE_ID: tro-notice-and-service
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: ex-parte-application
+:CONDITION: unless nature of emergency precludes notice
+:LOCATOR: II.A.4, pp. 6-7
+:END:
+#+begin_quote
+Except in cases where the nature of the emergency precludes it, Judge Marston requires the petitioner to notify the respondent of the nature of the request for a Temporary Restraining Order and to serve the petition and proposed Order upon the respondent.
+#+end_quote
+Unless the emergency prevents notice, notify the respondent of the TRO request and serve the petition and proposed order.
+
+** Sealing motion's proposed order includes public-interest language
+:PROPERTIES:
+:RULE_ID: sealing-order-language
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: II.A.8, p. 8
+:END:
+#+begin_quote
+When submitting a proposed order for the Court’s approval, the order must contain the following language: “The Court retains the right to allow disclosure of any subject covered by this stipulation or to modify this stipulation at any time in the interest of justice.”
+#+end_quote
+Include the specified language preserving the Court’s ability to disclose or modify the sealing arrangement in the proposed order.
+
+** Reply and sur-reply briefs filed and served within seven days
+:PROPERTIES:
+:RULE_ID: marston-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:VALUE: 7
+:UNIT: days
+:LOCATOR: II.B.4, p. 10
+:END:
+#+begin_quote
+They must be filed and served within seven (7) days of service of the brief to which the reply or sur-reply responds unless the Court sets a different schedule.
+#+end_quote
+File and serve a reply or sur-reply within seven days of the brief it answers, unless the Court sets another schedule.
+
+** Opening briefs limited to twenty-five pages
+:PROPERTIES:
+:RULE_ID: marston-opening-brief-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: II.B.5, p. 10
+:END:
+#+begin_quote
+Opening briefs in support of and in opposition to a motion shall not exceed twenty-five (25) double-spaced pages.
+#+end_quote
+Opening briefs supporting or opposing a motion are limited to 25 double-spaced pages.
+
+** Request to exceed page limit made four days before filing due date
+:PROPERTIES:
+:RULE_ID: page-limit-exception-deadline
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:VALUE: 4
+:UNIT: days
+:LOCATOR: II.B.5, p. 10
+:END:
+#+begin_quote
+Any request to exceed an applicable page limit must be made at least four (4) days before the filing is due and may be made through a letter e-mailed to Chambers.
+#+end_quote
+Request permission to exceed a page limit at least four days before the filing is due.
+
+** Discovery dispute motion includes proposed order and brief of no more than five pages
+:PROPERTIES:
+:RULE_ID: marston-discovery-motion-contents
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: pages
+:CONDITION: good-faith efforts did not resolve dispute
+:LOCATOR: II.C.2, p. 12
+:END:
+#+begin_quote
+However, if the parties remain unable to resolve a dispute despite making a good faith effort, counsel for the aggrieved party shall file with the Court a motion in conformity with Local Civil Rule 26.1(b), with a form of order and short brief, not to exceed five (5) pages (not including exhibits), describing the dispute.
+#+end_quote
+After a good-faith effort to resolve a dispute, file a compliant motion with a form of order and brief no longer than five pages excluding exhibits.
+
+** Privilege log identifies each withheld e-mail and basis
+:PROPERTIES:
+:RULE_ID: privilege-log-email-detail
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: privilege asserted over multiple e-mails
+:LOCATOR: II.C.3, p. 12
+:END:
+#+begin_quote
+For claims of privilege covering multiple e-mails, the party asserting privilege must describe the specific e-mails that are being withheld, as opposed to only the e-mail at the top of the e-mail string, and the basis for withholding each e-mail.
+#+end_quote
+Describe each withheld e-mail and the basis for withholding it, rather than listing only the top message in a thread.
+
+** Pretrial memorandum due seven days before final pretrial conference
+:PROPERTIES:
+:RULE_ID: marston-pretrial-memorandum-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: II.E, p. 13
+:END:
+#+begin_quote
+At least seven (7) days prior to the final pretrial conference date, the parties shall prepare pretrial memoranda and describe in detail the substance of the testimony of each witness.
+#+end_quote
+Prepare the pretrial memorandum at least seven days before the final pretrial conference and describe each witness’s expected testimony in detail.
+
+** Civil voir dire questions submitted ten days before trial
+:PROPERTIES:
+:RULE_ID: marston-voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: III.F.4, p. 15
+:END:
+#+begin_quote
+Counsel may submit a set of voir dire questions in writing ten (10) days before the trial date.
+#+end_quote
+Counsel may submit written voir dire questions ten days before trial.
+
+** Motions in limine briefing limited to five pages and no more than five motions absent leave
+:PROPERTIES:
+:RULE_ID: marston-limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: III.F.7, p. 16
+:END:
+#+begin_quote
+Any brief or memorandum filed in support of or in opposition to a motion in limine must be limited to five (5) pages of double-spaced 12-point font.
+
+Absent leave of court, a party shall not file more than five (5) motions in limine.
+#+end_quote
+Limit supporting or opposing briefs to five pages; absent leave, a party may file no more than five motions in limine.
 
 * Verification
