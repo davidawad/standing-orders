@@ -1,0 +1,62 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-amador",
+  "robots": {
+    "url": "https://amador.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://amador.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://amador.courts.ca.gov/forms-local-rules/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://amador.courts.ca.gov/forms-local-rules/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-renee-day",
+      "url": "https://amador.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-js-hermanson",
+      "url": "https://amador.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://amador.courts.ca.gov/system/files/local-rules/2025-01-01_local-rules-court.pdf",
+      "reason": "County local rules are not a standalone standing/general order; the current page also lists a future 2027 proposed revision."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. Judicial Officers page identifies Presiding Judge Renee C. Day, Assistant Presiding Judge J.S. Hermanson, and Commissioner Grace Pak; this superior-court judge survey records the two judges, not the commissioner. Local rules page links rules but no separately published standing orders. robots.txt has no crawl delay."
+}
