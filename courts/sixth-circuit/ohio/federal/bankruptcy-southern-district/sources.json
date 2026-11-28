@@ -1,0 +1,162 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ohsb",
+  "robots": {
+    "url": "https://www.ohsb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ohsb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-beth-buchanan|judge-[a-z0-9-]+)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohsb.uscourts.gov/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8919-beth-a-buchanan",
+      "url": "https://www.ohsb.uscourts.gov/content/chief-judge-beth-buchanan",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Policies%20and%20Procedures%20for%20Website_Rev%20March%202026%20with%20TOC.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8921-john-e-hoffman-jr",
+      "url": "https://www.ohsb.uscourts.gov/content/judge-john-e-hoffman-jr",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Hoffman%20Policies%20and%20Procedures_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mina-nami-khorrami",
+      "url": "https://www.ohsb.uscourts.gov/content/judge-mina-nami-khorrami",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/POLICIES%20AND%20PROCEDURES%20-%202026-05-26%20protected.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tiffany-strelow-cobb",
+      "url": "https://www.ohsb.uscourts.gov/content/judge-tiffany-strelow-cobb",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Policies%20and%20Procedures%20Before%20Hon.%20Tiffany%20Strelow%20Cobb%20%2811.2.2026%29_0.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Virtual%20and%20Hybrid%20Attendance.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tyson-a-crist",
+      "url": "https://www.ohsb.uscourts.gov/content/judge-tyson-crist",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Interim%20Practices%20and%20Procedures%20-%20Judge%20Crist%20%284-16-26%29_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ohsb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/69-1%20Adoption%20of%20Interim%20Bankruptcy%20Rule%201020.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/68-1%20Order%20Regarding%20Bankruptcy%20Noticing%20Center%20Service%20Disruption%20and%20Bankruptcy%20Rules%20Emergency.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/67-3%20Vacating%20General%20Order%2067-2.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/66-1%20Procedures%20for%20Access%20and%20Management%20of%20Electronically%20Sealed%20Documents.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General-Order-63-1.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General-Order-62-1.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General-Order-30-7.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General-Order-56-2.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General-Order-61-1.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/49-2%20Procedures%20for%20Requesting%2C%20Filing%20and%20Management%20of%20Highly%20Sensitive%20Documents.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_12-4_0.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_48-2.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_17.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_11.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_46-1.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_48-1_0.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_50-1.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_22-3.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_33-1.pdf",
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/general-orders/General_Order_04.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohsb.uscourts.gov/mediation-program",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Mediation-Procedures-2021.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohsb.uscourts.gov/mortgage-modification-mediation-program",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/MMM%20Program%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ohsb.uscourts.gov/complex-chapter-11-cases",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Procedures%20for%20Complex%20Chapter%2011%20Cases.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tiffany-strelow-cobb",
+      "url": "https://www.ohsb.uscourts.gov/content/judge-strelow-cobb-policy-regarding-virtual-and-hybrid-attendance",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ohsb.uscourts.gov/sites/ohsb/files/local_rules/Virtual%20and%20Hybrid%20Attendance.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ohsb.uscourts.gov/archived-general-orders",
+      "reason": "Historical general orders are listed separately; the live General Orders page was used for current and ongoing practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge pages embed policy PDFs in iframes; use the manual PDF URLs. The court's general-order detail pages all say the order is archived, even for entries on the live General Orders index; use the live index to select orders. Drupal /file/<id> pages are HTML wrappers; use the linked /sites/ohsb/files PDF URL. robots.txt sets Crawl-delay: 10, so set FETCH_DELAY=10 when fetching. Courtwide orders that govern ongoing filings, case management, mediation, e-filing, notice, sealing, or courtroom practice are listed manually; one-time reassignments and administrative items are ignored."
+}
