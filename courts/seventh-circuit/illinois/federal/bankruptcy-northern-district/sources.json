@@ -1,0 +1,150 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ilnb",
+  "robots": {
+    "url": "https://www.ilnb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ilnb.uscourts.gov/judges-hearing-locations",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-jacqueline-p-cox|judge-timothy-barnes|judge-david-d-d-cleary|judge-david-h-decelles|judge-daniel-r-fine|judge-nancy-peterman|judge-michael-b-slade|judge-deborah-l-thorne|judge-thomas-m-lynch)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-timothy-barnes",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-david-d-cleary",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/chief-judge-jacqueline-p-cox",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-thomas-m-lynch",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-deborah-l-thorne",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-david-h-decelles",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-daniel-r-fine",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-nancy-peterman",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilnb.uscourts.gov/content/judge-michael-b-slade",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ilnb/files/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ilnb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Ch13_Pre-conf_Adequate_Protection_Payments.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/08-02.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/10-01.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-13-01-ThirdAmended.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-17-02.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-22-01.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-22-04.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-25-01-UnpaidFilingFees.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-26-03-AssignmentofEasternDivCases.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-26-04-BNCServiceInterruption.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-26-05-BNCRulesEmergency.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Filing_of_Payment_Advices_Pursuant.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ilnb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Ch13_Pre-conf_Adequate_Protection_Payments.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/08-02.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/10-01.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-13-01-ThirdAmended.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-17-02.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-22-01.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-22-04.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-25-01-UnpaidFilingFees.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-26-03-AssignmentofEasternDivCases.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-26-04-BNCServiceInterruption.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Gen-Ord-26-05-BNCRulesEmergency.pdf",
+          "https://www.ilnb.uscourts.gov/sites/ilnb/files/general-orders/Filing_of_Payment_Advices_Pursuant.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ilnb.uscourts.gov/court-info/local-rules-and-orders/administrative-orders",
+      "reason": "Administrative orders index reviewed; items there cover appointments, case reassignments, court operations and holidays, not standing practice orders."
+    },
+    {
+      "url": "https://www.ilnb.uscourts.gov/judge-baer-calendar",
+      "reason": "Judge Baer retired in March 2026; calendar page contains no standing procedures or orders."
+    },
+    {
+      "url": "https://www.ilnb.uscourts.gov/judges-info",
+      "reason": "The court’s Judges Info page is empty; the hearing locations page and current judge pages provide the roster."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judge pages are static Drupal HTML with direct PDF attachments and procedure text embedded on the page; the page itself and linked PDFs are recorded for refresh. The general-orders index links to detail pages, so the recipe lists the selected direct PDF URLs. The judges-hearing-locations table was last updated 2026-02-23 and still listed Janet S. Baer after her March 2026 retirement; the court’s appointment release states that DeCelles succeeds her. Shell requests to robots.txt receive a WAF rejection and the robots file could not be read in this pod; standing-orders fetch retrieved public court files with its 2-second delay."
+}
