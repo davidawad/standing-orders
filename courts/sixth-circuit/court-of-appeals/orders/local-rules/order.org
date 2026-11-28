@@ -17,13 +17,145 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local rules require electronic filing by attorneys, establish appendix and briefing requirements, and govern sealed filings, service, privacy redactions, and deadlines. Attorneys must use PDF filings, designate relevant electronic record materials, and redact personal information. Technical failures may extend a deadline only with the specified evidence of failed attempts.
 
 * Rules
+** Attorneys must file documents electronically unless an exception applies
+:PROPERTIES:
+:RULE_ID: mandatory-electronic-filing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-procedure
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 3.1, p. 134
+:END:
+#+begin_quote
+Except as otherwise required by the Sixth Circuit Rules or by order of the court, all documents submitted by attorneys in cases filed with the Sixth Circuit must be filed electronically, using the Electronic Case Filing (ECF) system.
+#+end_quote
+Attorneys must use ECF unless a rule or court order provides otherwise.
+
+** Submit electronic documents as PDF
+:PROPERTIES:
+:RULE_ID: electronic-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 3.2, p. 134
+:END:
+#+begin_quote
+All electronically filed documents must be in PDF form and must conform to all technical requirements established by the Judicial Conference or the court. Whenever possible, documents must be in Native PDF form and not created by scanning.
+#+end_quote
+Use PDF and, when possible, native PDF rather than scanned documents.
+
+** Do not file an appendix when one is not required
+:PROPERTIES:
+:RULE_ID: appendix-not-required
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-procedure
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 5.2, p. 135
+:END:
+#+begin_quote
+Except as provided in 6 Cir. R. 30(a), appendices to briefs are no longer required. The clerk will not accept an appendix for filing in cases where it is not required.
+#+end_quote
+Do not file an appendix unless the rules require one.
+
+** Designate referenced electronic record documents in principal brief
+:PROPERTIES:
+:RULE_ID: brief-record-designation
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief
+:LOCATOR: ECF Guide § 5.3, p. 135
+:END:
+#+begin_quote
+each party must include in its principal brief a designation of relevant district court documents; see 6 Cir. R. 30(g)(1). The designation must include for each document the record entry number from the district court docket and a description of the document.
+#+end_quote
+List each referenced district-court document by docket entry number and description in the principal brief.
+
+** Cite specifically to record items in briefs
+:PROPERTIES:
+:RULE_ID: brief-specific-record-citations
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 6.2, p. 135
+:END:
+#+begin_quote
+Each brief will cite with specificity those parts of the record to which reference is made. Citation shall be to the record item being referred to and to the page of the appendix, if there is an appendix.
+#+end_quote
+Cite the specific record item and appendix page when one exists.
+
+** Continue sealing documents sealed below
+:PROPERTIES:
+:RULE_ID: seal-status-continues
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 7.2, p. 135
+:END:
+#+begin_quote
+Documents filed under seal in the court from which an appeal is taken shall continue to be filed under seal on appeal to this court. Documents filed under seal shall comply with all filing requirements of the court that originally ordered or otherwise authorized the documents to be filed under seal.
+#+end_quote
+Keep below-sealed documents sealed on appeal and follow the original sealing requirements.
+
+** Redact personal identifiers in filed documents
+:PROPERTIES:
+:RULE_ID: privacy-redactions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 12, p. 138
+:END:
+#+begin_quote
+registered attorneys must redact all documents, including briefs, consistent with the privacy policy of the Judicial Conference of the United States. Required redactions include social security numbers and taxpayer identification numbers (the filer shall include only the last four digits of a social security or tax identification number), birth dates (use year of birth only), minors' names (initials may be used), and financial account numbers
+#+end_quote
+Redact specified identifiers from all filings, including briefs.
+
+** Electronic filing does not change filing deadlines
+:PROPERTIES:
+:RULE_ID: ecf-deadlines
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 13.1, p. 138
+:END:
+#+begin_quote
+Filing documents electronically does not in any way alter any filing deadlines. Where a specific time of day deadline is set by court order or stipulation, the electronic filing must be completed by that time.
+#+end_quote
+Meet the applicable deadline even when filing electronically.
+
+** Document two failed attempts to qualify for technical-failure extension
+:PROPERTIES:
+:RULE_ID: technical-failure-declaration
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ECF Guide § 13.2, p. 138
+:END:
+#+begin_quote
+Such delayed filings must be accompanied by a declaration or affidavit attesting to the filer's failed attempts to file electronically at least two times after 12:00 noon separated by at least one hour on each day of delay because of such technical failure.
+#+end_quote
+A delayed filing based on qualifying site failure must include the required declaration or affidavit.
 
 * Verification
