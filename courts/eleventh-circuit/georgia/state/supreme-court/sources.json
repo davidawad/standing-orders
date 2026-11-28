@@ -1,0 +1,137 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ga",
+  "robots": {
+    "url": "https://www.gasupreme.us/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gasupreme.us/court-information/biographies/",
+      "read": {
+        "kind": "links",
+        "match": "^/court-information/biographies/justice-[a-z0-9-]+/$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasupreme.us/rules/",
+      "read": {
+        "kind": "links",
+        "match": "^/wp-content/uploads/2026/(07/SupremeCourtRules_eff-July-2-2026|01/QUICK-REFERENCE-RULES)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gasupreme.us/sced/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gasupreme.us/rules/amendments-to-rules/",
+      "read": {
+        "kind": "links",
+        "match": "^/wp-content/uploads/2026/11/SupCtRules4_19_36-ISSUED\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nels-s-d-peterson",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-nels-s-d-peterson/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sarah-hawkins-warren",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-sarah-hawkins-warren/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-charles-j-bethel",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-charles-j-bethel/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-j-ellington",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-john-j-ellington/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-carla-wong-mcmillian",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-carla-wong-mcmillian/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shawn-ellen-lagrua",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-shawn-ellen-lagrua/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-verda-m-colvin",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-verda-m-colvin/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-andrew-a-pinson",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-andrew-a-pinson/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-benjamin-a-land",
+      "url": "https://www.gasupreme.us/court-information/biographies/justice-benjamin-a-land/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.gasupreme.us/2026-administrative-orders/",
+      "reason": "Reviewed; its other linked materials are appointments, administrative notices, or rules for courts other than this court."
+    },
+    {
+      "url": "https://www.gasupreme.us/other-court-rules/",
+      "reason": "Reviewed; it links rules for other Georgia courts, not Supreme Court of Georgia orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The nine sitting justices have individual biography pages, but these contain no chambers rules or justice-specific practice procedures. Current filing requirements are published court-wide in the Supreme Court Rules, Quick Reference, and SCED e-filing instructions. The court-orders index mixes Supreme Court rule amendments with other courts’ rules and administrative/appointment orders; the recipe matches only the current and forthcoming Supreme Court Rules documents."
+}
