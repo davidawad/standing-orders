@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-mono",
+  "robots": {
+    "url": "https://www.mono.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mono.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mono.courts.ca.gov/general-information/other-superior-courts-local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mono.courts.ca.gov/system/files/local-rules/mono-court-local-rules-07012024.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The local rules page links the current posted Local Rules PDF; the publicly available page checked did not identify a standing appellate panel or individual appellate-division orders. The court home page is the only valid public entry point found for locating judicial assignments."
+}
