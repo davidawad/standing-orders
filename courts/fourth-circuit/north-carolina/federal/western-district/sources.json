@@ -1,0 +1,226 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ncwd",
+  "robots": {
+    "url": "https://www.ncwd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ncwd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(?:chief-judge-martin-reidinger|judge-kenneth-d-bell|judge-max-o-cogburn-jr|judge-matthew-e-orso|judge-susan-c-rodriguez|senior-judge-graham-c-mullen|senior-judge-richard-l-voorhees|senior-judge-frank-d-whitney|judge-david-c-keesler|judge-mark-t-odulio|judge-w-carleton-metcalf)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ncwd.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/general-orders/(?:20210722091935360\\.pdf|AI%20Standing%20Order\\.pdf|ECFStandingOrderAuthorizingElectronicFiling\\.pdf|Mandatory_and_Discretionary_Conditions_Order_9\\-30\\-2021\\.pdf|NCW\\-Special_Conditions_Order\\-9\\-28\\-2022\\.pdf|Order\\-1\\-05mc11\\.pdf|Revised%20Administrative%20Procedures%20Order%20December%202022%20\\.pdf|Sex_Offender_Conditions_Order_1\\-11\\-2021\\.pdf|Standard%20Arraignment%20Order%20AVL\\.pdf|Standard%20Arraignment%20Order%20CLT\\.pdf|Standard%20Criminal%20Discovery%20Order\\.pdf|Standing%20Order%20Re%20Sealed%20Document%20Management\\.pdf|Standing%20Order%20of%20Instructions\\-Pro%20Se%20Litigants\\.pdf|Standing_Order_3\\-21mc5\\.pdf|Title11\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2692-martin-karl-reidinger",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:AsbestosPretrialOrderCaseManagementPlan\\.pdf|AsbestosPropOrd_Pathology\\.pdf|Asbestos_StdOrder_July2013\\.pdf|ReidingerPTO_1\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3330-richard-lesley-voorhees",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:Voorhees_PTO_March_2016\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3456-frank-dearmon-whitney",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:Crim_Standing_Order_FW\\.pdf|ISO\\.pdf|StandingOrderGoverningCalendaringofHearingsandTrials\\.pdf|StandingOrderGoverningCivilCaseManagement\\.pdf|StandingOrderGoverningJurySelectionandInstructioninCivilCases_1\\.pdf|StandingOrderonProtocolforDiscoveryofElectronicallyStoredInformationinCivilCases\\.pdf|StandingProtectiveOrderforCivilCases\\.pdf|whitneyform\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "665-max-oliver-cogburn-jr",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:StandardCaseManagementPlan\\.MOC_\\.2026Final\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8546-kenneth-davis-bell-sr",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:Bell%20Standard%20CMO%20Sept%202023%20Final_\\.pdf|StandingOrderGoverningJurySelectionandInstructionCivil_0\\.pdf|bell\\-arraignment\\-order0822\\.pdf|bell\\-order\\-requiring\\-isc\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9364-david-c-keesler",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:PretrialOrderAndCaseManagement\\-Keesler\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9365-william-c-metcalf",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:MetcalfPTO\\.pdf|WCM%20Standing%20Order%20Production%20and%20Protective\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-t-odulio",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:Final_Odulio%20Pretrial%20Order%20and%20Case%20Management%20Plan%20\\-%20October%202026%20\\-MTO\\.pdf|Standing%20Order%20Discovery%20Dispute\\-MTO\\.pdf|Standing%20Order%20JSC\\-MTO\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-e-orso",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:2026\\.06\\.22%20Revised%20MEO%20Standard%20CMO%20Final\\.pdf|MEO%20Jury%20Standing%20Order\\.pdf|MEO%20Standing%20Order%20Regarding%20Criminal%20Cases%2012\\-18\\-25\\.pdf|MEO%20Standing%20Order%20Regarding%20Initial%20Settlement%20Conference%20updated%201\\-8\\-26\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-c-rodriguez",
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judges-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/judge_orders/(?:Rodriguez%20Scheduling%20Order%20Template%20March%202026%20FINAL%20\\-%20DO%20NOT%20EDIT_0\\.pdf|Standing%20Order%20Governming%20Criminal%20Cases\\.pdf|Standing%20Order%20for%20Referral%20SCR\\.pdf|Standing%20Protective%20Order%20\\-%20SCR\\.pdf)$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages expose direct PDF links. The judges-orders index is grouped by judge and serves the current judge-specific forms and standing orders; general orders are on a separate index. robots.txt requests a 10-second crawl delay. The judges-orders index groups links by judge; judge-page selectors apply per-judge href allowlists to that index. The district site also lists bankruptcy judges, but bankruptcy matters and their chambers orders belong to the separate U.S. Bankruptcy Court for the Western District of North Carolina (ncwb.uscourts.gov), outside this one-host ncwd unit.",
+  "ignored": [
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/Approved-NCW-JuryPlan-112025%20%28002%29.pdf",
+      "reason": "Administrative jury plan."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/FINAL%20Prisoner%20Allocation%20Order%207-29-26.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/3-25mc164-Assignment%20of%20Social%20Security%20Cases.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/orderashevillecases.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/FINAL%20CLT%20Allocation%20Order%207-29-26.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/FINAL%20MJ%20CR-CV%20Allocation%20Order%207-29-26.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/3-25mc165-In%20the%20Matter%20of%20Distribution%20of%20State%20Death%20Penalty%20Habeas%20Cases.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/FINAL%20Statesville%20Division%20Allocation%20Order%207-29-26.pdf",
+      "reason": "Case assignment allocation; it assigns cases rather than setting practice requirements."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/Referral_KDB_0.pdf",
+      "reason": "Judge-specific referral order; excluded from the court-wide collection."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/OrderOfReferall_1.pdf",
+      "reason": "Judge-specific referral order; excluded from the court-wide collection."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/JudgeConradOrderofReference.pdf",
+      "reason": "Reference to a judge no longer listed by the court."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/OrderOfRef_MR.pdf",
+      "reason": "Judge-specific referral order; excluded from the court-wide collection."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/JudgeVoorheesOrderofReference.pdf",
+      "reason": "Judge-specific referral order; excluded from the court-wide collection."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/SupersedOrdRef.pdf",
+      "reason": "Judge-specific referral order; excluded from the court-wide collection."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/04mc156.pdf",
+      "reason": "Bankruptcy adversary-proceeding reference; belongs to the separate bankruptcy court unit."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/PSLC_AssignmentOrderCfJudgeConrad.pdf",
+      "reason": "Assignment and supervision order for a judge no longer listed by the court."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/2026%20CJA%20Plan%20-%20Revised.pdf",
+      "reason": "Administrative Criminal Justice Act plan."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/ECF%20filed-Court%20Reporters%27%20Rates%20for%20Transcripts.pdf",
+      "reason": "Administrative transcript fee schedule."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/Order_of_Implementation.pdf",
+      "reason": "Administrative program establishment order."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/ClerksOrderWithExhibits.pdf",
+      "reason": "Administrative program implementation order."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/sites/default/files/general-orders/Original_Implementation_Order_for_PSAP.pdf",
+      "reason": "Administrative program implementation order."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/content/chief-judge-laura-t-beyer",
+      "reason": "Bankruptcy judge; belongs to the separate U.S. Bankruptcy Court for the Western District of North Carolina, not the ncwd district-court roster."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/judges-info/judge-example",
+      "reason": "Bankruptcy judge; belongs to the separate U.S. Bankruptcy Court for the Western District of North Carolina, not the ncwd district-court roster."
+    },
+    {
+      "url": "https://www.ncwd.uscourts.gov/content/judge-george-hodges",
+      "reason": "Bankruptcy judge; belongs to the separate U.S. Bankruptcy Court for the Western District of North Carolina, not the ncwd district-court roster."
+    }
+  ]
+}
