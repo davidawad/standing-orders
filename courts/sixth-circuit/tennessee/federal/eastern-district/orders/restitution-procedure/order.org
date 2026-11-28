@@ -17,13 +17,89 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The standing order sets deadlines and required content for the Government’s
+victim list and for notices concerning restitution losses. It requires the
+Probation Officer to file the presentence report under seal at least 35 days
+before sentencing and allows victims to seek amendment for later-discovered
+losses within 60 days.
 
 * Rules
+** Provide the Victim List within 21 days and at least 60 days before sentencing
+:PROPERTIES:
+:RULE_ID: government-victim-list-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: sentencing-hearing
+:VALUE: 21
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+At the request of the United States Probation Office, within twenty-one (21) days after the change of plea hearing or the pronouncement of the guilty verdict, but not later than sixty (60) days prior to sentencing, the Government, after consulting, to the extent practicable, with all identified victims, shall provide to the Probation Officer a listing of the identified victims and the amounts subject to restitution, referred to herein as the “Victim List.”
+#+end_quote
+At Probation’s request, the Government provides a victim and loss list within 21 days of plea or verdict and no later than 60 days before sentencing.
+
+** Notify the court by 60 days before sentencing if the Victim List will be late
+:PROPERTIES:
+:RULE_ID: late-victim-list-notice
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: sentencing-hearing
+:VALUE: 60
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+If the Government cannot submit the Victim List to the Probation Officer by the deadline set forth above, it shall file a notice with the Court explaining the reason(s) for the delay not later than sixty (60) days prior to sentencing.
+#+end_quote
+If the Government cannot meet the deadline, file a notice explaining the delay no later than 60 days before sentencing.
+
+** File the presentence report under seal at least 35 days before sentencing
+:PROPERTIES:
+:RULE_ID: sealed-psr-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: sentencing-hearing
+:VALUE: 35
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+at least thirty-five (35) days prior to sentencing, the Probation Officer shall file under seal the presentence report.
+#+end_quote
+The Probation Officer files the presentence report under seal at least 35 days before sentencing.
+
+** Petition to amend restitution within 60 days after discovering further losses
+:PROPERTIES:
+:RULE_ID: later-discovered-losses
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 60
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: p. 4
+:END:
+#+begin_quote
+Any victim who subsequently discovers further losses shall petition the Court to amend the judgment or restitution order within sixty (60) days after discovering the losses.
+#+end_quote
+A victim petitions to amend the judgment or restitution order within 60 days after finding further losses.
 
 * Verification
