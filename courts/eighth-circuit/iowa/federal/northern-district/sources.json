@@ -1,0 +1,67 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "iand",
+  "robots": {
+    "url": "https://www.iand.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.iand.uscourts.gov/node/37",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.iand.uscourts.gov/preferences-conflict-lists-standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.iand.uscourts.gov/sites/iand/files/CJW_Preferences_09052024.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/LTS_Preferences_09052024.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/Plea%20Standing%20Order%20LTS%20-%20Revised%20May%202020.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/KEM_Preferences.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/KEM_standing%20order_1172019.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/KEM%20Standing%20Order%20-%20criminal%20motions%2002.01.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/MAR_Preferences%20updated%2010-29-25.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/Plea%20Standing%20Order%20MAR%20-%20Revised%20January%202019%20final.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/MAR%20Standing%20Order%20RE%20Suppression%2010-22-2026%20FINAL.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.iand.uscourts.gov/node/388",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.iand.uscourts.gov/sites/iand/files/Public%20Administrative%20Order%20No.%2025-AO-0002-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/21-AO-0001-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/22-AO-0003-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/19-AO-0003-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/17-AO-0006-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/17-AO-0004-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/23-AO-0002-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/17-AO-0005-P.pdf",
+          "https://www.iand.uscourts.gov/sites/iand/files/19-AO-0004-P%20Supersedes%20No.%2010-AO-0004-P.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2671-linda-r-reade",
+      "url": "https://www.iand.uscourts.gov/chambers-contact-info-judge-linda-r-reade",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.iand.uscourts.gov/forms-0",
+      "reason": "Read as a second standing-orders index; it duplicates the magistrate judge orders linked from the preferences index and otherwise lists forms rather than practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The preferences/conflict index groups direct PDF links by judge; Judge Reade has no document links there. The public administrative orders index mixes active practice orders with appointments, plans, schedules, and historical entries, so the recipe uses a manual URL list limited to current practice documents. Court robots.txt returned 404 when checked; the missing file imposes no crawl restriction. Case initials were taken from court case numbers (CJW, LTS, LRR, KEM, MAR)."
+}
