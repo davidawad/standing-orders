@@ -17,13 +17,74 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Claxton requires lead trial counsel and authorized client representatives to attend settlement conferences in person. The parties must exchange written settlement positions before the conference and submit a confidential in-camera statement if settlement is not reached.
 
 * Rules
+** Lead trial counsel must attend unless excused
+:PROPERTIES:
+:RULE_ID: lead-counsel-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: II, p. 1
+:END:
+#+begin_quote
+Unless excused by Order of the Court, the lead attorney who will try the case for each party shall appear, and it is expected that counsel will be fully authorized to accomplish settlement of this case and prepared to engage in effective settlement negotiations.
+#+end_quote
+Lead trial counsel must attend with settlement authority unless excused by court order.
 
-* Verification
+** Parties and insurer representatives must attend in person with full authority
+:PROPERTIES:
+:RULE_ID: settlement-authority-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: III, p. 1
+:END:
+#+begin_quote
+The parties or representatives of corporate parties, WITH FULL SETTLEMENT AUTHORITY, must be present IN PERSON at the conference.
+#+end_quote
+Parties or authorized organizational representatives must attend in person with full settlement authority.
+
+** Exchange settlement proposals before the conference
+:PROPERTIES:
+:RULE_ID: settlement-proposals
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: IV, p. 2
+:END:
+#+begin_quote
+Accordingly, at least fourteen (14) days prior to the settlement conference, Plaintiff=s counsel shall submit a written itemization of damages and settlement demand to Defendant=s counsel with a brief explanation of why such a settlement is appropriate.
+#+end_quote
+Plaintiff's counsel must provide an itemized demand at least 14 days before the conference.
+
+** Submit a confidential in-camera statement if the case remains unsettled
+:PROPERTIES:
+:RULE_ID: settlement-statement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: if settlement is not achieved
+:LOCATOR: IV, p. 2
+:END:
+#+begin_quote
+If settlement is not achieved, counsel shall deliver to Judge Claxton=s ECF email box (ECF_Judge_Claxton@tnwd.uscourts.gov) an in camera statement no later than three (3) business days before the scheduled settlement conference setting forth their respective positions concerning all issues involved in the case, including their rationale for such positions.
+#+end_quote
+If the case has not settled, counsel must send the judge a confidential statement at least three business days before the conference.

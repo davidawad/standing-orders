@@ -17,13 +17,89 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The model order provides default deadlines for disclosures, discovery, experts, dispositive motions, and ADR. It also sets discovery cutoff practices, requires pre-motion consultation and proposed orders for most motions, and limits replies.
 
 * Rules
+** Complete discovery within the schedule set at the Rule 16 conference
+:PROPERTIES:
+:RULE_ID: discovery-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+COMPLETING ALL FACT DISCOVERY:       within   6   to   8   months   after conference [insert date]
+#+end_quote
+The form schedule sets fact discovery completion within six to eight months after the conference.
 
-* Verification
+** Do not schedule depositions after the discovery deadline
+:PROPERTIES:
+:RULE_ID: depositions-before-discovery-close
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+No depositions may be scheduled to occur after the discovery deadline.
+#+end_quote
+Complete depositions by the discovery deadline.
+
+** Complete ADR before discovery closes and report its result
+:PROPERTIES:
+:RULE_ID: adr-reporting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+The parties are ordered to engage in ADR before the close of discovery. Pursuant to Local Rule 16.2(d), within 7 days of completion of ADR, the parties shall file a notice confirming that the ADR was conducted and indicating whether it was successful or unsuccessful, without disclosing the parties’ respective positions at the ADR.
+#+end_quote
+Complete ADR before discovery closes and file a result notice within seven days without disclosing negotiating positions.
+
+** Consult before filing most motions
+:PROPERTIES:
+:RULE_ID: pre-motion-consultation
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: except motions under Fed. R. Civ. P. 12, 56, 59, and 60
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Pursuant to Local Rule 7.2(a)(1)(B), the parties are required to consult prior to filing any motion (except motions filed pursuant to Fed. R. Civ. P. 12, 56, 59, and 60).
+#+end_quote
+Consult before filing any motion except those listed.
+
+** Seek leave to file replies except on specified motion types
+:PROPERTIES:
+:RULE_ID: reply-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CONDITION: except motions under Fed. R. Civ. P. 12(b) or 56; absent leave
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Neither party may file an additional reply to any motion, other than a motion filed pursuant to Fed. R. Civ. P. 12(b) or 56.
+#+end_quote
+An additional reply is barred except for the specified motion types unless leave is obtained.

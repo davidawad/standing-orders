@@ -17,13 +17,112 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The instructions require advance notice, consultation, and a joint scheduling proposal before the Rule 16(b) conference. They set initial disclosure and discovery limits, require mediation before discovery closes, and specify when parties may seek exemptions from Rule 26.
 
 * Rules
+** Notify the Court if plaintiff cannot notify defendants of the conference
+:PROPERTIES:
+:RULE_ID: notice-failure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: case-management-conference
+:VALUE: 2
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:CONDITION: plaintiff's counsel is unable to notify defendants or their counsel
+:LOCATOR: I, p. 1
+:END:
+#+begin_quote
+If plaintiff=s counsel is unable to notify the defendant[s] or defendant[s]= counsel, then plaintiff=s counsel shall, at least two (2) working days prior to the scheduled Rule 16(b) Conference, so notify the Court.
+#+end_quote
+If plaintiff's counsel cannot notify defendants, notify the Court at least two working days before the conference.
 
-* Verification
+** Confer and submit a joint proposed order before the conference
+:PROPERTIES:
+:RULE_ID: joint-scheduling-order
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 3
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: II, p. 1
+:END:
+#+begin_quote
+The parties shall submit electronically (in a word processing format) a joint proposed scheduling order to Judge Pham’s chambers at ECF_Judge_Pham@tnwd.uscourts.gov at least three (3) business days prior to the conference.
+#+end_quote
+Submit the joint scheduling order electronically in word-processing format at least three business days before the conference.
+
+** Meet at least 14 days before the conference and prepare a discovery plan
+:PROPERTIES:
+:RULE_ID: rule-26f-meeting
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: III, p. 2
+:END:
+#+begin_quote
+Therefore, in accordance with Fed.R.Civ.P. 26(f), the parties shall, at least 14 days prior to the Rule 16(b) scheduling conference, meet for discussions in accordance with Rule 26(f) and for the purpose of preparing a proposed discovery plan.
+#+end_quote
+The parties must meet and prepare a discovery plan at least 14 days before the conference.
+
+** Do not serve formal discovery before the Rule 26(f) meeting absent agreement
+:PROPERTIES:
+:RULE_ID: discovery-before-meeting
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: absent agreement of the parties
+:LOCATOR: III, p. 2
+:END:
+#+begin_quote
+Counsel are further advised that, absent any agreement of the parties, no formal discovery demand may issue pending the meeting under Rule 26(f).
+#+end_quote
+Formal discovery demands may not issue before the Rule 26(f) meeting unless the parties agree.
+
+** Limit discovery to 25 interrogatories and ten depositions absent stipulation
+:PROPERTIES:
+:RULE_ID: discovery-limits
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the parties stipulate otherwise
+:LOCATOR: III, p. 2
+:END:
+#+begin_quote
+Unless the parties stipulate otherwise, the number of interrogatories will be limited to 25 in accordance with Fed.R.Civ.P. 33, and the number of depositions will be limited to ten in accordance with Fed.R.Civ.P. 30.
+#+end_quote
+Absent stipulation, the parties are limited to 25 interrogatories and ten depositions.
+
+** Complete mediation before discovery closes
+:PROPERTIES:
+:RULE_ID: mediation-before-discovery-close
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: VI, p. 4
+:END:
+#+begin_quote
+Please note that Judge Pham requires the parties to engage in mediation before the close of discovery, such as court-annexed attorney mediation or private mediation, unless the parties provide the court with a reasonable basis for exempting their case from mediation.
+#+end_quote
+Complete mediation before discovery closes unless the Court receives a reasonable basis for exemption.
