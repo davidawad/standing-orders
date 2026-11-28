@@ -1,0 +1,183 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ctb",
+  "robots": {
+    "url": "https://www.ctb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ctb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/(content/chief-judge-ann-m-nevins|judges-info/judge-example|content/judge-james-j-tancredi)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8731-julie-manning",
+      "url": "https://www.ctb.uscourts.gov/judges-info/judge-example",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8732-ann-m-nevins",
+      "url": "https://www.ctb.uscourts.gov/chambers-practices-0",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/(AMN%20Chapter%2013%20Expectations.*|Notice%20of%20Video%20Option.*)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8733-james-j-tancredi",
+      "url": "https://www.ctb.uscourts.gov/chambers-practices",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/(Judge%20James%20J\\.%20Tancredi%20Chambers%20Practices\\.pdf|Chambers%20Order%20No\\.%201\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/bnc-service-disruption-2026",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/GO_26-0[234].*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/news/2026-11",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/GO_2026-05.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/news/2026-10",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/GO_26-0[234].*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/general-orders-and-guidance-regarding-covid-19",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/(General%20Order%202023-01.*|GO_2022-04.*|GO_2022-03.*|General%20Order%202022-02.*|General%20Order%202022-01.*|General%20Order%202021-04.*|General%20Order%202021-2.*|GO3_.*|GO_Extending.*|GO2_.*)\\.pdf$|^/news/general-order-2021-03-rescinding-restrictions-access-public-terminals-clerks-offices$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/appearing-remotely-court",
+      "read": {
+        "kind": "links",
+        "match": "^(/procedures-and-instructions-appearing-remotely-court|/remote-appearances-using-zoomgov-scheduled-hearings-and-conferences|/sites/ctb/files/Notice%20of%20Video%20Option.*\\.pdf)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ctb.uscourts.gov/procedures-2",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/Telephonic%20Vendor%20Registration%20Instructions\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ctb.uscourts.gov/superseded-local-rules-and-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/ctb/files/(Local%20Rules.*\\.pdf|local_rules/.*\\.pdf)$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ctb.uscourts.gov/news/general-order-4-court-operations-under-exigent-circumstances-created-covid-19-april-24-2020",
+      "reason": "Court index explicitly says superseded by General Order 2021-4."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/news/general-order-2020-02-adopting-interim-bankruptcy-rules-relating-sbra-interim-rules-amendments",
+      "reason": "Court index explicitly says superseded by General Order 2022-3."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/news/general-order-restricting-access-clerks-offices",
+      "reason": "Court index explicitly says superseded by General Order 2021-2."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/GO_TEMPORARILY%20SUSPENDING%20REQUIREMENT%20TO%20OBTAIN%20ORIGINAL_R.pdf",
+      "reason": "Court index explicitly says rescinded by General Order 2023-01, effective June 5, 2023."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Restriction%20on%20Visitors%20to%20Courthouses.pdf",
+      "reason": "Court index explicitly says superseded by General Order 2021-2."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/news/general-order-court-operations-under-exigent-circumstances-created-covid-19",
+      "reason": "Court index explicitly says superseded by General Order 2021-04."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Clerk%27s%20Announcement%202020-07_PublicAccess-Test%20Sessions.pdf",
+      "reason": "Older COVID-era clerk announcement; current remote appearance instructions are linked from /appearing-remotely-court."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Clerk%27s%20Announcement%202020-03_ZOOMGOVwithAttachment.pdf",
+      "reason": "Older COVID-era clerk announcement; current ZoomGov instructions are linked from /appearing-remotely-court."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/test-sessions-using-zoomgov",
+      "reason": "Test-session information page, not a standing order or practice requirement."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Procedures%20and%20Guide%20Appearing%20Remotely%20ZoomGov1.pdf",
+      "reason": "Older COVID-era guide; current remote appearance instructions are linked from /appearing-remotely-court."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Telephonic%20Vendor%20Registration%20Instructions_June2020update1.pdf",
+      "reason": "Older COVID-era telephonic instructions; current vendor registration instructions are linked from /procedures-2."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/node/957",
+      "reason": "Daily public calendars, not a standing order or practice requirement."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/341%20Telephonic%20Meetings%20During%20COVID-19%20Emergency_Instructions.pdf",
+      "reason": "U.S. Trustee procedure, not an order issued by the court."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Notice%20for%20341%20Meetings%20in%20Region%202%20REVISED.pdf",
+      "reason": "U.S. Trustee notice, not an order issued by the court."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Local%20Rules_2021%20Revisions%20with%20Appendices_appdixE-revisions_2025_09_12.pdf",
+      "reason": "Court archive identifies these local rules as superseded March 16, 2026."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/Local%20Rules%20Effective%202018_09_04_appxA%20rev-2021_01_20_and%20AppdxM_2021_01_25.pdf",
+      "reason": "Court archive identifies these local rules as superseded August 2, 2021."
+    },
+    {
+      "url": "https://www.ctb.uscourts.gov/sites/ctb/files/local_rules/Local%20Rules%202.pdf",
+      "reason": "Court archive identifies these local rules as superseded September 4, 2018."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site is Drupal with ordinary HTML links. robots.txt allows these public pages with a 10-second crawl delay. It returns a generic 404 rejection to the fetch command\u2019s standing-orders user agent; use a browser user agent for downloads and source checks. The COVID-era general-order index mixes current-listed, limited-period, and explicitly superseded documents; the dedicated BNC page and month archives expose the 2026 orders."
+}
