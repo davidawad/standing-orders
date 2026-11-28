@@ -1,0 +1,103 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "hawapp",
+  "robots": {
+    "url": "https://www.courts.state.hi.us/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.state.hi.us/courts/appeals/judges",
+      "read": {
+        "kind": "links",
+        "match": "(?:https://www\\.courts\\.state\\.hi\\.us)?/(?:courts/circuit/judges/karen_nakasone|courts/appeals/associate\\-judge\\-daniel\\-m\\-gluck|news_and_reports/2023/07/associate\\-judge\\-kimberly\\-t\\-guidry|associate\\-judge\\-keith\\-k\\-hiraoka|courts/appeals/associate_judge_katherine_g_leonard|associate\\-judge\\-sonja\\-m\\-p\\-mccullen|associate\\-judge\\-clyde\\-j\\-wadsworth)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-karen-t-nakasone",
+      "url": "https://www.courts.state.hi.us/courts/circuit/judges/karen_nakasone",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-m-gluck",
+      "url": "https://www.courts.state.hi.us/courts/appeals/associate-judge-daniel-m-gluck",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kimberly-tsumoto-guidry",
+      "url": "https://www.courts.state.hi.us/news_and_reports/2023/07/associate-judge-kimberly-t-guidry",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-keith-k-hiraoka",
+      "url": "https://www.courts.state.hi.us/associate-judge-keith-k-hiraoka",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7202-katherine-g-leonard",
+      "url": "https://www.courts.state.hi.us/courts/appeals/associate_judge_katherine_g_leonard",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sonja-m-p-mccullen",
+      "url": "https://www.courts.state.hi.us/associate-judge-sonja-m-p-mccullen",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-clyde-j-wadsworth",
+      "url": "https://www.courts.state.hi.us/associate-judge-clyde-j-wadsworth",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.state.hi.us/courts/appeals/frequently_asked_questions",
+      "reason": "ICA public FAQ page; no judge-specific procedures or general orders."
+    },
+    {
+      "url": "https://www.courts.state.hi.us/legal_references/rules/rulesOfCourt",
+      "reason": "Statewide court rules listing; no ICA-specific standing or general orders."
+    },
+    {
+      "url": "https://www.courts.state.hi.us/courts/SCt_VariousOrders",
+      "reason": "Supreme Court various orders page, not orders of the Intermediate Court of Appeals."
+    },
+    {
+      "url": "https://www.courts.state.hi.us/opinions_and_orders/",
+      "reason": "Case-specific appellate opinions and orders, not general practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The ICA judges page links to individual biography pages, which publish no chambers procedures. No ICA-specific general-orders index was found: the site navigation points to Supreme Court Various Orders, and the appellate opinions listing is case-specific. The court rules page lists statewide rules. No judge case initials were published on the checked judge pages."
+}
