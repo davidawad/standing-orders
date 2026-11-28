@@ -1,0 +1,95 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "iasd",
+  "robots": {
+    "url": "https://www.iasd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.iasd.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "(?:https://www\\.iasd\\.uscourts\\.gov)?/content/(chief-district-judge-stephanie-m-rose|district-judge-rebecca-goodgame-ebinger|district-judge-stephen-h-locher|chief-magistrate-judge-stephen-b-jackson-jr|magistrate-judge-helen-c-adams|magistrate-judge-william-p-kelly)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stephen-h-locher",
+      "url": "https://www.iasd.uscourts.gov/content/district-judge-stephen-h-locher",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8574-rebecca-goodgame-ebinger",
+      "url": "https://www.iasd.uscourts.gov/content/district-judge-rebecca-goodgame-ebinger",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-p-kelly",
+      "url": "https://www.iasd.uscourts.gov/content/magistrate-judge-william-p-kelly",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "9213-helen-c-adams",
+      "url": "https://www.iasd.uscourts.gov/content/magistrate-judge-helen-c-adams",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "9215-stephen-b-jackson-jr",
+      "url": "https://www.iasd.uscourts.gov/content/chief-magistrate-judge-stephen-b-jackson-jr",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "2771-stephanie-marie-rose",
+      "url": "https://www.iasd.uscourts.gov/content/chief-district-judge-stephanie-m-rose",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1292-james-e-gritzner",
+      "url": "https://www.iasd.uscourts.gov/court-info",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.iasd.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "(?:https://www\\.iasd\\.uscourts\\.gov)?/sites/iasd/files/general-orders/(26-AO-3-P%20Disclosure%20of%20Presentence%20Investigation%20Reports\\.pdf|25-AO-5-P%20Access%20and%20Management%20of%20Sealed%20Documents_0\\.pdf|25-AO-2-P%20Required%20Notice%20of%20Hearings\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.iasd.uscourts.gov/administrative-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "(?:https://www\\.iasd\\.uscourts\\.gov)?/sites/iasd/files/general-orders/24%20-%20AO%20-%205%20-%20P%20Submission%20of%20Exhibits%20to%20Court\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.iasd.uscourts.gov/policies-procedures",
+      "read": {
+        "kind": "links",
+        "match": "(?:https://www\\.iasd\\.uscourts\\.gov)?/sites/iasd/files/Filing%20Under%20Seal\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.iasd.uscourts.gov/local-rules",
+      "reason": "The local-rules index links the generally applicable local rules and an event restriction reference; these are not separate standing or general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The /judges page lists active district judges and magistrate judges, while /court-info also lists Senior District Judge James E. Gritzner. Individual judge pages contain contact information but no practice documents. The administrative-orders index mixes practice orders with plans, appointments, and other administrative items; the link patterns select the current practice orders. New index entries need manual review. The site requests a 10-second crawl delay."
+}
