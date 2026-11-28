@@ -17,13 +17,393 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This order sets deadlines and procedures for criminal discovery conferences, reciprocal disclosures, disputes, and expert disclosures under Rules 16 and 16.1. It limits distribution of government discovery, requires prompt disclosure of newly discovered material, and describes the District’s expected Jencks practice. It also establishes dispute procedures for Brady and Giglio disclosures.
 * Rules
+** Discovery conference within 14 days of initial appearance
+:PROPERTIES:
+:RULE_ID: discovery-conference-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Within 14 days of the initial appearance, or by a date agreed on by the parties, counsel forthe Government and the Defendant(s) shall confer and try to agree on a timetable and procedures for pretrial discovery and disclosure under Rule 16 and to agree on the discovery that may be given to the Defendant(s).
+#+end_quote
+Government and defense counsel must confer within 14 days of initial appearance, unless they agree to another date, to try to set discovery procedures and scope.
+
+** Defendant's discovery request within 14 days after conference
+:PROPERTIES:
+:RULE_ID: defendant-discovery-request
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: ¶ 2.a, p. 2
+:END:
+#+begin_quote
+Within 14 days of the Rule 16.1 conference, the Defendant shall serve a written request for discovery on the Government ("Defendant's Request")
+#+end_quote
+The defendant serves a categorized written discovery request on the government within 14 days; it need not be filed.
+
+** Government production within 21 days
+:PROPERTIES:
+:RULE_ID: government-discovery-production
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 2.b, p. 2
+:END:
+#+begin_quote
+Within 21 days of the service of the Defendant's Request, the Government will produce the information requested to counsel for the Defendant, organized in the categories identified by Rule 16(a)(1)(A)-(G).
+#+end_quote
+The government produces the requested material to defense counsel, organized by Rule 16 categories, within 21 days of service.
+
+** Government objections to requested discovery
+:PROPERTIES:
+:RULE_ID: government-discovery-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.b, p. 2
+:END:
+#+begin_quote
+If the Government objects to the production of any of the information requested by the Defendant that is within its possession, custody, and control, it shall describe in writing and with particularity the information that it is not producing as a result of the objection, and state with particularity the basis for the objection. The notice of objection need not be filed with the Court.
+#+end_quote
+The government must identify each withheld item and the specific basis for its objection in a written notice, which need not be filed.
+
+** Notice before defense counsel gives discovery copies to defendant
+:PROPERTIES:
+:RULE_ID: notice-of-defendant-copies
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.b.i, pp. 2–3
+:END:
+#+begin_quote
+counsel for the Defendant wishes to provide any of the information to the Defendant for the Defendant's personal possession, counsel shall provide the
+#+end_quote
+Before giving produced information to the defendant for personal possession, defense counsel must give the government a particularized written notice identifying the proposed copies.
+
+** Government objections to proposed defendant copies within seven days
+:PROPERTIES:
+:RULE_ID: objection-to-defendant-copies
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 2.b.ii, p. 3
+:END:
+#+begin_quote
+Within 7 days of receipt of the disclosure of the discovery that counsel for the Defendant intends to include in the Defendant's Copies, the Government will respond in writing by identifying any discovery that the Government objects to having included in the Defendant's Copies. The objection must state with particularity the basis for the Government's objection.
+#+end_quote
+The government must respond within seven days and specifically state any objection to material proposed for the defendant's copies.
+
+** Meet and confer over copy objections within seven days
+:PROPERTIES:
+:RULE_ID: confer-copy-objections
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 2.b.iii, p. 3
+:END:
+#+begin_quote
+Within 7 days of the Government's notice of objection, counsel will meet and confer in good faith in an effort to resolve any disagreement about the content of the Defendant's Copies.
+#+end_quote
+Counsel must meet and confer in good faith within seven days after the government's objection.
+
+** Copy dispute letters and response
+:PROPERTIES:
+:RULE_ID: copy-dispute-letters
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: ¶ 2.b.iii, p. 3
+:END:
+#+begin_quote
+If counsel are unable to resolve the objeclions, counsel for the Government shall file with the Court a letter (not to exceed 3 single-spaced pages) within 7 days of the meeting
+#+end_quote
+If the conference fails, the government files a particularized letter within seven days, and the defendant may respond within seven days; each is limited to three single-spaced pages and no government reply is allowed absent court request.
+
+** Proposed copies may be shown but not given before ruling
+:PROPERTIES:
+:RULE_ID: copies-pending-ruling
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.b.iv, p. 4
+:END:
+#+begin_quote
+Until the Court has ruled on any dispute raised in accordance with Paragraph 2.b(iii), the proposed Defendant's Copies may be shown to, but not provided to, the Defendant, and will be maintained by Defense counsel.
+#+end_quote
+While a copy dispute is pending, defense counsel may show the proposed copies to the defendant but must retain them and may not provide them.
+
+** Use and onward disclosure of discovery is restricted
+:PROPERTIES:
+:RULE_ID: restricted-use-discovery
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.c, p. 4
+:END:
+#+begin_quote
+Discovery produced by the Government to counsel for the Defendant, as well as to the Defendant as part of the Defendant's Copies (whether by agreement of the Government or by order of the Court), may be used only in connection with the defense of this case and may not be provided to any other person except by agreement of the Government or order of the Court, but may be produced by counsel for the Defendant to appropriate persons such as expert witnesses or other individuals directly involved in the Defendant's defense.
+#+end_quote
+Government discovery is limited to use in the defense of this case and may be shared only as stated in the order.
+
+** Government discovery request within 14 days after conference
+:PROPERTIES:
+:RULE_ID: government-discovery-request
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: ¶ 3.a, p. 4
+:END:
+#+begin_quote
+Within 14 days of the Rule 16.1 conference, the Government shall serve a written request for discovery on the Defendant ("Government's Request"), setting forth the information made subject to disclosure by the Defendant by Rule 16(b)(1). It shall be organized in accordance with the subsections identified by Rule 16(b)(1)(A)-(C) in such a manner that the Defendant can readily identify what information is requested by discrete category. The Government's Request need not be filed with the Court.
+#+end_quote
+The government serves a categorized written discovery request on the defendant within 14 days of the conference; filing is not required.
+
+** Defendant's discovery production within 30 days
+:PROPERTIES:
+:RULE_ID: defendant-discovery-production
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 3.b, pp. 4–5
+:END:
+#+begin_quote
+Within 30 days of the production by the Government required by Paragraph 2.b above, unless otherwise agreed by the parties or ordered by the Court
+#+end_quote
+Unless the parties agree otherwise or the court orders otherwise, the defendant produces requested discovery within 30 days after the government's required production.
+
+** Discovery objections must identify withheld material and grounds
+:PROPERTIES:
+:RULE_ID: defendant-discovery-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 3.b, p. 5
+:END:
+#+begin_quote
+If the Defendant objects to the production of any of the information requested by the Government that is within the Defendant's possession, custody, or control and that the Defendant intends to use in the Defendant's case-in-chief at trial, the Defendant shall describe in writing and with particularity the information that it is not producing as a result of the objection, and state with particularity the basis for the objection. The objection need not be filed with the Court.
+#+end_quote
+The defendant must give a particularized written account of withheld responsive material and the objection grounds; the notice need not be filed.
+
+** Counsel must confer in good faith about discovery disputes
+:PROPERTIES:
+:RULE_ID: discovery-dispute-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4.a, p. 5
+:END:
+#+begin_quote
+Counsel for the Government and the Defendant are expected to confer in good faith throughout the pretrial phase of the case with the goal of resolving any disputes regarding discovery and disclosure without the need to involve the Court.
+#+end_quote
+Government and defense counsel are expected to confer in good faith throughout the pretrial phase to resolve discovery disputes without court involvement.
+
+** Discovery dispute letter procedure
+:PROPERTIES:
+:RULE_ID: discovery-dispute-letter-procedure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: ¶ 4.b, p. 5
+:END:
+#+begin_quote
+if good faith efforts to resolve a discovery or disclosure dispute are unsuccessful, the party that intends to seek an order of the Court to resolve the dispute shall file a letter (not to exceed 3 single-spaced pages) with the Court setting forth the nature of the dispute, the efforts made in good faith to resolve it, and the relief requested from the Court. Within 7 days, the adverse party may file a letter (not to exceed 3 single-spaced pages) setting forth its position with respect to the dispute.
+#+end_quote
+After unsuccessful good-faith efforts, the seeking party files a letter of at most three single-spaced pages; the adverse party may respond within seven days in the same limit.
+
+** Unrelated discovery must continue despite a dispute
+:PROPERTIES:
+:RULE_ID: undisputed-discovery-continues
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4.c, p. 6
+:END:
+#+begin_quote
+The existence of a dispute regarding the production of discovery or disclosure information shall not be grounds for refusing to produce other requested information that is not subject to the dispute.
+#+end_quote
+A dispute about some discovery does not excuse producing other requested material that is not disputed.
+
+** Discovery disputes must be pursued promptly
+:PROPERTIES:
+:RULE_ID: prompt-discovery-disputes
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4.d, p. 6
+:END:
+#+begin_quote
+The parties are required to follow the procedures of this Paragraph promptly in the event of a discovery or disclosure dispute. Failure to do so may result in a determination by the Court that the party has waived the objection by failure to pursue it promptly.
+#+end_quote
+Parties must promptly use the dispute procedure; delay may result in waiver of an objection.
+
+** Expert disclosures must be complete and particularized
+:PROPERTIES:
+:RULE_ID: expert-disclosure-particularity
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 5.a, p. 6
+:END:
+#+begin_quote
+Expert witness disclosures provided in accordance with Rule 16(a)(1)(G) (Government's expert disclosure) and Rule 16(b)(1)(C) (Defendant's expert disclosure) must include all of the information specified by those rules and must be stated with particularity. Boilerplate or conclusory disclosures are prohibited.
+#+end_quote
+Each side's expert disclosure must include all information required by the cited rule and state it with particularity; boilerplate and conclusory disclosures are prohibited.
+
+** Expert disclosure objections use the dispute procedure promptly
+:PROPERTIES:
+:RULE_ID: expert-disclosure-objections
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 5.b, p. 6
+:END:
+#+begin_quote
+If a party objects to the sufficiency of an adverse party's expert witness disclosthe, that party shall promptly comply with the discovery dispute resolution procedures set forth in Paragraph 4 of this Order.
+#+end_quote
+A party challenging the sufficiency of the other side's expert disclosure must promptly follow paragraph 4's discovery dispute procedure.
+
+** Newly discovered material must be disclosed promptly
+:PROPERTIES:
+:RULE_ID: continuing-disclosure-duty
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 6
+:END:
+#+begin_quote
+As required by Rule 16(c), a party who discovers additional evidence or material before or during trial must promptly disclose its existence to the other party or the Court if: (i) the evidence or material is subject to discovery or inspection under Rule 16, and (ii) the other party preyiously requested, or the Court ordered, its production.
+#+end_quote
+A party must promptly disclose qualifying additional evidence discovered before or during trial when it was previously requested or ordered.
+
+** Government's expected Jencks disclosure practice
+:PROPERTIES:
+:RULE_ID: jencks-disclosure-practice
+:TOPIC: criminal-motions
+:MODALITY: informs
+:SUBJECT: respondent
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 7.a, p. 7
+:END:
+#+begin_quote
+For many years it has been the customary practice in this District for the Government routinely to disclose to the Defendant statements made by prospective witnesses as provided in 18 U.S.C. § 3500 ("Jencks") at least one week before trial to enable counsel for the Defendant to be prepared to cross-examine Government witnesses without the need to ask the Court for a continuance in the trial, unless legitimate concerns about safety and security militated against early disclosure.
+#+end_quote
+The order describes the District's customary practice of disclosing Jencks material at least one week before trial, subject to legitimate safety or security concerns.
+
+** Notice if government will not follow Jencks practice
+:PROPERTIES:
+:RULE_ID: jencks-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 7.b, p. 7
+:END:
+#+begin_quote
+If the Government does not intend to follow this practice in a particular case, or if it intends to withhold Jencks material for any reason, it shall provide written notice to the Court and counsel for the Defendant not later than the date when the Government is required to make its disclosures as required by Paragraph 2.b of this Standing Order, unless otherwise agreed to by the parties or ordered by the Court.
+#+end_quote
+The government must give written notice by its paragraph 2.b disclosure date if it will not follow the stated practice or will withhold Jencks material, unless the parties or court set another arrangement.
+
+** Brady and Giglio disputes follow paragraph 4 procedure
+:PROPERTIES:
+:RULE_ID: brady-giglio-disputes
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 8, p. 7
+:END:
+#+begin_quote
+in the event that a dispute arises regarding the timing and completeness of Government disclosures required by Brady and Giglio, the parties will comply with the procedures set forth in Paragraph 4 of this Order,. to attempt to resolve the dispute without Court intervention and, if unsuccessful, to promptly bring the dispute to the attention of the Court for resolution.
+#+end_quote
+Parties must use paragraph 4 to try to resolve timing or completeness disputes about Brady and Giglio disclosure, then promptly present unresolved disputes to the court.
 
 * Verification
