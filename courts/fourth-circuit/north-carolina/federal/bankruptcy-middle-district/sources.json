@@ -1,0 +1,94 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ncmb",
+  "robots": {
+    "url": "https://www.ncmb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ncmb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(benjamin-a-kahn|lena-m-james)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ncmb.uscourts.gov/chambers-contact-procedural-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(benjamin-a-kahn|lena-m-james)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8868-benjamin-a-kahn",
+      "url": "https://www.ncmb.uscourts.gov/content/benjamin-a-kahn",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/public-files/Chambers%20Zoom%20Procedures.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8867-lena-m-james",
+      "url": "https://www.ncmb.uscourts.gov/content/lena-m-james",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/(Chambers%20Zoom%20Procedures.*\\.pdf|Sub%20V%20Stmt.*\\.(pdf|docx))$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ncmb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.ncmb\\.uscourts\\.gov/sites/default/files/general-ordes/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ncmb.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.ncmb\\.uscourts\\.gov/sites/default/files/local_rules/.*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/general-ordes/Standing%20Order%20Establishing%20Local%20Bankruptcy%20Rules%20Committee%20%28Revised%202025%29[48].pdf",
+      "reason": "Administrative appointment of the local rules committee."
+    },
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/general-ordes/Order%20Terminating%20BNC%20Outage%20Standing%20Order%20%2826-03%29_0.pdf",
+      "reason": "Administrative notice terminating a temporary BNC outage order."
+    },
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/general-ordes/Prospectively%20Vacating%20Certain%20Standing%20Orders.pdf",
+      "reason": "Administrative housekeeping order vacating prior standing orders."
+    },
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/general-ordes/Standing%20Order%20Prospectively%20Vacating%20Standing%20Order%20Entered%20January%209%2C%202020.pdf",
+      "reason": "Administrative housekeeping order vacating the January 2020 standing order."
+    },
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/general-ordes/Standing%20Order%2026-02.pdf",
+      "reason": "Temporary notice about a BNC service interruption."
+    },
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/general-ordes/StandingOrderBNCOutage.pdf",
+      "reason": "Temporary BNC outage notice terminated by the linked 26-03 order."
+    },
+    {
+      "url": "https://www.ncmb.uscourts.gov/sites/default/files/local_rules/Local%20Rules%201.30.26.pdf",
+      "reason": "The local rules compilation is not a separate standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal 7. Judge procedure pages put the complete procedures in collapsible HTML tabs, so browser rendering is unnecessary. The judges index and chambers directory list Kahn and James only; Aron is absent from both. Judge pages link to separate Zoom procedure PDFs. Room numbers and case initials were not stated in the pages or documents reviewed. The general orders page also lists transient BNC notices and administrative housekeeping orders, which are excluded."
+}
