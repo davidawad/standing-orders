@@ -17,13 +17,330 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This scheduling and case management order governs civil jury and court trials assigned to Judge Birotte. It sets pretrial deadlines and filing formats, limits and briefing rules for motions in limine, jury and exhibit procedures, and expectations for counsel during trial.
 
 * Rules
+** File pretrial documents three weeks before FPTC
+:PROPERTIES:
+:RULE_ID: pretrial-round1-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Schedule, p. 3
+:END:
+#+begin_quote
+17    Trial Filings (first round) [at least 3 weeks before FPTC]
+#+end_quote
+File first-round trial submissions no later than three weeks before the final pretrial conference.
+
+** File second-round submissions two weeks before FPTC
+:PROPERTIES:
+:RULE_ID: pretrial-round2-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Schedule, p. 3
+:END:
+#+begin_quote
+20    Trial Filings (second round) [at least 2 weeks before FPTC]
+#+end_quote
+File second-round trial submissions no later than two weeks before the final pretrial conference.
+
+** Meet and confer in person 40 days before FPTC
+:PROPERTIES:
+:RULE_ID: fptc-meet-confer
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:VALUE: 40
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § I.E, p. 6
+:END:
+#+begin_quote
+26         Please review Local Rule 16-2. Pursuant to Local Rule 16-2, lead trial counsel
+27   for each party must meet and confer in person 40 days in advance to prepare for the
+28   FPTC. This Order sets forth some requirements different from or in addition to those
+#+end_quote
+Lead trial counsel must meet and confer in person at least 40 days before the final pretrial conference.
+
+** File proposed FPTC order and use court template
+:PROPERTIES:
+:RULE_ID: fptco-deadline-template
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § I.E, p. 6
+:END:
+#+begin_quote
+27         The parties must file a Proposed Final Pretrial Conference Order (“Proposed
+#+end_quote
+File the proposed order using the court’s template at least 14 days before the conference.
+
+** Email proposed FPTC order in Word
+:PROPERTIES:
+:RULE_ID: fptco-word-email
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § I.E, p. 6
+:END:
+#+begin_quote
+22         The parties must email a Microsoft Word file of the Proposed FPTCO to
+23   chambers at AB_Chambers@cacd.uscourts.gov .
+#+end_quote
+Email chambers the proposed final pretrial order as a Microsoft Word file.
+
+** Limit motions in limine and oppositions to 10 pages
+:PROPERTIES:
+:RULE_ID: mil-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: § II.A.1, p. 8
+:END:
+#+begin_quote
+6   replies. Motions in limine and oppositions must not exceed 10 pages in length.
+#+end_quote
+Limit each motion in limine and opposition to 10 pages.
+
+** File motions in limine 21 days and oppositions 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: mil-deadlines
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.A.1, p. 8
+:END:
+#+begin_quote
+3   on motions in limine orally only instead of in writing. All motions in limine must be
+ 4   filed at least 3 weeks (21 days) before the final pretrial conference; oppositions must
+ 5   be filed at least 2 weeks (14 days) before the final pretrial conference; there will be no
+ 6   replies. Motions in limine and oppositions must not exceed 10 pages in length.
+#+end_quote
+File motions in limine 21 days and oppositions 14 days before the conference; replies are prohibited.
+
+** Limit motions in limine to five per side
+:PROPERTIES:
+:RULE_ID: mil-five-limit
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § II.A.1, p. 8
+:END:
+#+begin_quote
+13         The Court limits the number of in limine motions which a party or group of
+14   affiliated parties may file to five, not including (1) any motion in limine that seeks an
+15   exclusionary sanction under Fed. R. Civ. P. 37(c)(1), and (2) any motion in limine
+16   under Federal Rule of Evidence 702 and Daubert v. Merrell Dow Pharmaceuticals,
+17   509 U.S. 579, 597 (1993), to exclude or limit expert testimony. Motions made on the
+#+end_quote
+Each party or affiliated group may file no more than five motions in limine, excluding Rule 37(c)(1) sanctions and Rule 702/Daubert motions.
+
+** Meet and confer before motions in limine
+:PROPERTIES:
+:RULE_ID: mil-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § II.A.1, p. 8
+:END:
+#+begin_quote
+7         Before filing a motion in limine, counsel must meet and confer to determine
+ 8   whether opposing counsel intends to introduce the disputed evidence and to attempt to
+ 9   reach an agreement that would obviate the motion. Motions in limine should address
+#+end_quote
+Confer about whether the evidence will be offered and whether the dispute can be resolved before filing.
+
+** File witness lists with required details
+:PROPERTIES:
+:RULE_ID: witness-list-deadline-content
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.A.2, p. 8
+:END:
+#+begin_quote
+24         Witness Lists must be filed 3 weeks (21 days) before the FPTC. They must
+25   include the information required by Local Rule 16-5, and must also include for each
+26   witness (i) a brief description of the testimony, (ii) what makes the testimony unique,
+27   and (iii) a time estimate in hours for direct and cross-examination (separately stated).
+#+end_quote
+File witness lists 21 days before the conference with testimony summary, unique testimony, and separate direct and cross time estimates.
+
+** File joint exhibit list with objections column
+:PROPERTIES:
+:RULE_ID: joint-exhibit-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.A.3, p. 9
+:END:
+#+begin_quote
+3         The Joint Exhibit List must be filed 3 weeks (21 days) before the FPTC. It must
+ 4   be in the format specified in Local Rule 16-6, and must include an additional column
+ 5   stating any objections to authenticity and/or admissibility, and the reasons for the
+ 6   objections. Please follow the template posted on Judge Birotte’s webpage. Any
+#+end_quote
+File the joint exhibit list 21 days before the conference using the required format and including objections and their reasons.
+
+** Exchange proposed jury instructions 28 days before FPTC
+:PROPERTIES:
+:RULE_ID: jury-instruction-exchange
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.A.4, p. 9
+:END:
+#+begin_quote
+15      • 4 weeks (28 days) before FPTC: Counsel must exchange proposed jury
+16         instructions (general and special)
+#+end_quote
+Exchange proposed general and special instructions 28 days before the conference.
+
+** File agreed and disputed jury instructions 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § II.A.4, p. 9
+:END:
+#+begin_quote
+21      • 2 weeks (14 days) before FPTC: counsel must file their (1) Joint/Agreed
+22         Proposed Jury Instructions and their (2) Disputed Jury Instructions.
+#+end_quote
+File agreed instructions and any disputed instructions 14 days before the conference.
+
+** File joint verdict form 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: verdict-form-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: verdict-form
+:LOCATOR: § II.A.5, p. 11
+:END:
+#+begin_quote
+The parties must file a Joint Proposed Verdict Form no later than 2 weeks (14
+#+end_quote
+File the joint proposed verdict form 14 days before the conference.
+
+** File neutral statement of case 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: statement-case-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II.A.6, p. 11
+:END:
+#+begin_quote
+The parties must file a Joint Proposed Statement of the Case by 2 weeks (14
+#+end_quote
+File a neutral statement of the case, no longer than one page, at least 14 days before the conference.
+
+** Meet and confer on exhibits ten days before trial
+:PROPERTIES:
+:RULE_ID: exhibits-meet-confer
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § II.B, p. 13
+:END:
+#+begin_quote
+25         Counsel must meet and confer not later than 10 days before trial to stipulate as
+26   far as possible to foundation, to waiver of the best evidence rule, and to exhibits that
+27   may be received into evidence at the start of the trial. The exhibits to be so received
+#+end_quote
+Confer by ten days before trial about foundation, best evidence waiver, and exhibits admissible at trial start.
+
+** Present three sets of exhibit binders
+:PROPERTIES:
+:RULE_ID: exhibits-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:LOCATOR: § II.B, p. 13
+:END:
+#+begin_quote
+3   ring binders. Counsel must present to the Court 1 original set of exhibit binders, and
+ 4   2 copies: the original set is for witnesses, and the 2 copies are for the Court. All
+ 5   exhibits must be placed in three-ring binders indexed by exhibit number with tabs or
+ 6   dividers on the right side. Exhibits must be numbered 1, 2, 3, etc., not 1.1, 1.2, etc.
+#+end_quote
+Provide one original and two copy sets of indexed three-ring exhibit binders.
+
+** Meet and confer throughout trial
+:PROPERTIES:
+:RULE_ID: trial-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § III.A, p. 15
+:END:
+#+begin_quote
+23          The parties must meet and confer on an ongoing basis throughout trial on all
+24   issues as they come up. The Court will not resolve any issue during trial unless and
+25   until the parties have attempted to resolve it themselves. The Court strictly enforces
+#+end_quote
+Continue conferring during trial and attempt to resolve issues before asking the court to intervene.
 
 * Verification
