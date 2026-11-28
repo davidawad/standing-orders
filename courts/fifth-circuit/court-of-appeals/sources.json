@@ -1,0 +1,50 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca5",
+  "robots": {
+    "url": "https://www.ca5.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca5.uscourts.gov/about-the-court/fifth-circuit-judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca5.uscourts.gov/news?cat=order&year=2026",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ca5.uscourts.gov/docs/f1857a49-788a-4ff2-a73b-bec97c90740f/general-docket-oder-2026-04-(access-to-sealed-record-materials).pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca5.uscourts.gov/rules-procedures",
+      "reason": "General local rules and IOPs are court rules, not a separate standing order."
+    },
+    {
+      "url": "https://www.ca5.uscourts.gov/rules-procedures/procedures",
+      "reason": "Listed procedures are general informational procedures; no judge-specific standing orders."
+    },
+    {
+      "url": "https://www.ca5.uscourts.gov/news?cat=order&year=2025",
+      "reason": "No current procedural order listed in the 2025 order archive."
+    },
+    {
+      "url": "https://www.ca5.uscourts.gov/news?cat=order&year=2024",
+      "reason": "The 2024 local-rule revision is incorporated into current rules; no separate current standing order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site has no robots.txt (404, no directives). Its judges page is a consolidated list with two-letter case initials, not per-judge chambers pages. Order notices are listed in the news archive and link to PDFs from each detail page; this recipe records the current 2026 PDF directly. No per-judge orders were published on the checked court pages."
+}
