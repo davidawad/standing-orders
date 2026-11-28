@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "acca",
+  "robots": {
+    "url": "https://www.jagcnet.army.mil/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.jagcnet.army.mil/ACCALibrary/cases/opinions/OC",
+      "read": {"kind": "manual", "urls": [
+        "https://www.jagcnet.army.mil/ACCALibrary/cases/a68b1472-9ca8-4aad-b02c-566911ed361c",
+        "https://www.jagcnet.army.mil/ACCALibrary/cases/opinion/file/1725"
+      ]}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.jagcnet.army.mil/Home/public/appeals.html",
+      "read": {"kind": "manual", "urls": [
+        "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20Rules%2020190115.pdf",
+        "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20R.%2035%20(Interim)%20(19%20May%202020).doc.pdf"
+      ]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.jagcnet.army.mil/Home/public/appeals.html",
+      "read": {"kind": "manual", "urls": [
+        "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20Rules%2020190115.pdf",
+        "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20R.%2035%20(Interim)%20(19%20May%202020).doc.pdf"
+      ]}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20Rules%2020180601.pdf", "reason": "superseded by the Rules effective 15 January 2019"},
+    {"url": "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20Bar%20Admissions.pdf", "reason": "administrative admission form, not a standing or practice order"},
+    {"url": "https://www.jagcnet.army.mil/Home/assets/pdf/acca/Notice%20of%20Appearance.pdf", "reason": "administrative filing form, not a standing or practice order"},
+    {"url": "https://www.jagcnet.army.mil/Home/assets/pdf/acca/ACCA%20Citation%20Guide.pdf", "reason": "citation guide, not a standing or practice order"}
+  ],
+  "needs_browser": false,
+  "quirks": "The public ACCA home page has no judges directory; its navigation component publishes the Rules of the Court PDFs. The public Appellate Library lists judges on case pages, hearing notices, and opinions, rather than maintaining judge profiles or a roster. The 6 November 2026 en banc opinion and its nonparticipation note were used to identify the current judges. Checked official opinions and the hearing calendar for judge-specific practice orders; none were published. The 2019 Rules of Appellate Procedure are amended by the interim Rule 35 document dated 19 May 2020."
+}
