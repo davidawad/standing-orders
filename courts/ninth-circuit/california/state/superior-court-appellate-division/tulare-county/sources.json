@@ -1,0 +1,45 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-tulare",
+  "robots": {
+    "url": "https://www.tulare.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tulare.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.tulare.courts.ca.gov/news/tulare-county-superior-court-local-rules-july-1-2026",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/local-rules/remediated-local-rules-effective-70126\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.tulare.courts.ca.gov/forms-filing",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tulare.courts.ca.gov/news/notice-proposed-amendments-local-rules-invitation-comment-0",
+      "reason": "Proposed local rules are not in effect; the July 1, 2026 revision was collected."
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Judicial Assignments lists department and division assignments effective November 23, 2026. It includes 22 judges and commissioners; commissioner departments are omitted from the judge roster. No judge-specific standing-order pages or court-wide general orders are linked on the reviewed pages. The current local rules are linked from the July 1, 2026 notice; the page labelled Forms & Local Rules does not itself expose additional procedure PDFs."
+}
