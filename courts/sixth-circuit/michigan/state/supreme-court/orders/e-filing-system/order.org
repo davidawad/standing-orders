@@ -17,169 +17,91 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The order establishes mandatory MiFILE filing for attorneys and optional e-filing for self-represented litigants. It governs electronic service, signatures, document retention, fees, outages, filing completion, filing times, and accepted formats.
+Attorneys must file documents through MiFILE unless excused for good cause; self-represented litigants may e-file but are not required to do so. Registered users accept electronic service, while nonregistered users must be served by a method allowed by court rules. The order also sets signature, retention, fee, and filing-time requirements.
 
 * Rules
-** Attorneys must e-file
+** Attorneys e-file through MiFILE unless excused for good cause
 :PROPERTIES:
-:RULE_ID: attorney-efile-required
-:TOPIC: document-format
+:RULE_ID: michigan-appellate-mandatory-efiling
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: *
-:LOCATOR: Opening paragraph
+:CASE_TYPES: appellate
+:LOCATOR: introductory paragraph
 :END:
 #+begin_quote
-all documents filed by or on behalf of attorneys who are licensed to practice law in the State of Michigan or who are admitted to temporarily appear and practice under MCR 8.126(A), must be filed electronically with the Michigan Supreme Court (MSC) and the Michigan Court of Appeals (COA) using the MiFILE system
+all documents filed by or on behalf of attorneys who are licensed to practice law in the State of Michigan or who are admitted to temporarily appear and practice under MCR 8.126(A), must be filed electronically with the Michigan Supreme Court (MSC) and the Michigan Court of Appeals (COA) using the MiFILE system unless excused by court order upon a motion showing good cause.
 #+end_quote
-Covered attorneys must file electronically unless excused by court order on a good-cause motion.
+Self-represented litigants may e-file but are not required to do so.
 
-** Self-represented filing is optional
+** Registered users accept e-service and others are served under the court rules
 :PROPERTIES:
-:RULE_ID: self-represented-efile-optional
-:TOPIC: document-format
-:MODALITY: permits
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: Opening paragraph
-:END:
-#+begin_quote
-Self-represented litigants may, but are not required to, electronically file their documents with the Court.
-#+end_quote
-Self-represented litigants may file electronically but are not required to do so.
-
-** Update registered information within seven days
-:PROPERTIES:
-:RULE_ID: update-registration-info
-:TOPIC: document-format
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: I(A)
-:END:
-#+begin_quote
-An authorized user must notify the court and ImageSoft, Inc., of any change in the authorized user’s firm name, delivery address, telephone number, fax number, e-mail address, or other required registration information. This notice must occur as soon as practicable but no later than 7 days after the effective date of the change.
-#+end_quote
-An authorized user must promptly update registration information, no later than seven days after a change.
-
-** Registered users accept e-service
-:PROPERTIES:
-:RULE_ID: registered-users-accept-eservice
-:TOPIC: document-format
+:RULE_ID: michigan-mifile-service
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
 :MODALITY: default
 :SUBJECT: parties
 :APPLIES_TO: *
-:LOCATOR: II(B)
+:CASE_TYPES: appellate
+:LOCATOR: § II(B)
 :END:
 #+begin_quote
 Registered users agree to accept e-service through the MiFILE system unless and until the user’s registration is terminated.
 #+end_quote
-MiFILE registration constitutes acceptance of e-service until registration ends.
+Nonregistered users must be served by another method permitted by the court rules.
 
-** Retain filed and served copies
+** E-filed signatures use an accepted written or graphic form, not a cryptographic digital signature
 :PROPERTIES:
-:RULE_ID: retain-electronically-filed-documents
+:RULE_ID: michigan-e-filing-signature-format
 :TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § III(A)
+:END:
+#+begin_quote
+A digital signature that authenticates digital information through computer cryptography may not be used.
+#+end_quote
+A typed “/s/ [Name]” or a graphic image of a handwritten signature satisfies the original-signature requirement.
+
+** Parties retain e-filed and e-served documents through final disposition and appeals
+:PROPERTIES:
+:RULE_ID: michigan-retain-efiled-documents
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:LOCATOR: IV
+:CASE_TYPES: appellate
+:LOCATOR: § IV
 :END:
 #+begin_quote
-copies of all documents electronically filed or served shall be maintained by the party filing those documents and shall be made available, upon reasonable notice, for inspection or copying. Parties shall retain such copies until final disposition of the case and the expiration of all appeal opportunities.
+copies of all documents electronically filed or served shall be maintained by the party filing those documents and shall be made available, upon reasonable notice, for inspection or copying.
 #+end_quote
-The filing party must retain copies through final disposition and expiration of appeal opportunities.
+Retain the copies until final disposition and expiration of all appeal opportunities.
 
-** Pay filing fees when transmitting
+** E-filings after 11:59 p.m. or on nonbusiness days are deemed filed next business day
 :PROPERTIES:
-:RULE_ID: pay-filing-fee-at-transmission
-:TOPIC: other
-:PROPOSED_TOPIC: appellate-filing-procedure
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: VI(A)
-:END:
-#+begin_quote
-A filing fee is due and payable at the time of the transmission of the electronic document
-#+end_quote
-Fees are due when the document is transmitted unless an enumerated waiver or deferral applies.
-
-** Late fee payment may result in rejection
-:PROPERTIES:
-:RULE_ID: late-fee-may-reject
-:TOPIC: other
-:PROPOSED_TOPIC: appellate-filing-procedure
-:MODALITY: permits
-:SUBJECT: court
-:APPLIES_TO: *
-:LOCATOR: VI(A)
-:END:
-#+begin_quote
-Failure to timely pay a filing fee may result in the filing being rejected by the court.
-#+end_quote
-The court may reject a filing if its fee is not paid timely.
-
-** Seek nunc pro tunc relief for system failure
-:PROPERTIES:
-:RULE_ID: system-failure-motion
-:TOPIC: briefing-schedule
-:MODALITY: permits
-:SUBJECT: parties
-:APPLIES_TO: motion-brief
-:LOCATOR: VII(A)
-:END:
-#+begin_quote
-In the event of a transmission failure of an electronically filed document, a party may file a motion requesting that the court enter an order permitting a document to be deemed filed nunc pro tunc on the date of the unsuccessful transmission.
-#+end_quote
-A party may seek nunc pro tunc filing by motion and must show the failure was system-caused and not attributable to the party.
-
-** Filed status completes electronic filing
-:PROPERTIES:
-:RULE_ID: filed-status-completes-filing
-:TOPIC: document-format
-:MODALITY: default
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: VIII(A)
-:END:
-#+begin_quote
-A document filed electronically shall be considered filed with the court when the transmission to the MiFILE system is complete and the system reflects a “Filed” status.
-#+end_quote
-An e-filing is complete when transmission finishes and MiFILE shows “Filed.”
-
-** After-hours filings deemed next business day
-:PROPERTIES:
-:RULE_ID: after-hours-filing-next-business-day
+:RULE_ID: mifile-next-business-day-rule
 :TOPIC: briefing-schedule
 :MODALITY: default
 :SUBJECT: parties
 :APPLIES_TO: *
-:LOCATOR: IX
+:CASE_TYPES: appellate
+:LOCATOR: § IX
 :END:
 #+begin_quote
 a document electronically filed or served after 11:59 p.m. Eastern Time, or on a Saturday, Sunday, or court holiday (see MCR 8.110[D][2]) shall be deemed to have been filed or served on the next business day.
 #+end_quote
-A filing or service after 11:59 p.m. ET or on a weekend or court holiday is treated as occurring the next business day.
-
-** Use an accepted e-file format
-:PROPERTIES:
-:RULE_ID: efile-format-types
-:TOPIC: document-format
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: X
-:END:
-#+begin_quote
-The MiFILE system accepts the following file types for e-filed documents: Microsoft Word (DOC and DOCX), PDF, text files (TXT), images such as a TIFF, PNG or JPG.
-#+end_quote
-Submit a file type accepted by MiFILE.
+The system accepts filings around the clock except for periodic maintenance downtime.
 
 * Verification

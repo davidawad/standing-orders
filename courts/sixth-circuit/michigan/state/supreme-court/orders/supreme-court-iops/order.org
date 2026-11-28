@@ -17,183 +17,128 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The IOPs describe Michigan Supreme Court filing, service, application, briefing, and oral argument practices. The excerpted provisions include electronic filing, application limits and deadlines, service, fees, amicus filings, and motion requirements.
+The Internal Operating Procedures describe Supreme Court appellate practice. They address application and briefing deadlines, formatting and length limits, motions to seal, and permission for post-argument filings. They supplement the Michigan Court Rules and explain filing procedures for counsel and parties.
 
 * Rules
-** Attorneys must use MiFILE
+** Applications for leave to appeal are limited to 16,000 words
 :PROPERTIES:
-:RULE_ID: mifile-attorney-mandatory
-:TOPIC: document-format
-:MODALITY: requires
-:SUBJECT: counsel
-:APPLIES_TO: *
-:LOCATOR: 7.302(A)
-:END:
-#+begin_quote
-Use of MiFILE is mandatory for attorneys
-#+end_quote
-Attorneys must use MiFILE unless excused by court order on a good-cause motion.
-
-** MiFILE e-service covers registered parties
-:PROPERTIES:
-:RULE_ID: efile-registered-service
-:TOPIC: document-format
-:MODALITY: default
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: 7.302(B)
-:END:
-#+begin_quote
-MiFILE provides for electronic service upon all registered users of the system.
-#+end_quote
-MiFILE automatically serves registered users; nonregistered parties must be traditionally served.
-
-** Application word limit
-:PROPERTIES:
-:RULE_ID: application-word-limit
+:RULE_ID: supreme-court-leave-application-word-limit
 :TOPIC: page-limit
 :MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-for-leave
-:LOCATOR: 7.305(A)(6)
+:SUBJECT: parties
+:APPLIES_TO: petition-for-discretionary-review
+:CASE_TYPES: appellate
+:VALUE: 16000
+:UNIT: words
+:LOCATOR: IOP 7.305.A(6), p. 8
 :END:
 #+begin_quote
 Aapplications for leave to appeal that are filed by attorneys are limited to 16,000 words, exclusive of tables, indexes, and appendixes.
 #+end_quote
-Attorney applications for leave to appeal may not exceed 16,000 words, excluding the listed materials.
+A motion to exceed the limit should be filed with the application by its due date.
 
-** File motion to exceed limit by due date
+** Appellee answers within 28 days after service of the application
 :PROPERTIES:
-:RULE_ID: motion-to-exceed-with-application
-:TOPIC: page-limit
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-for-leave
-:LOCATOR: 7.305(A)(6)
-:END:
-#+begin_quote
-A motion to exceed the page or word count limit should be filed with the application on or before the application’s due date.
-#+end_quote
-Seek leave to exceed a limit by filing the motion no later than the application due date.
-
-** Provide proof of service
-:PROPERTIES:
-:RULE_ID: application-proof-of-service
-:TOPIC: other
-:PROPOSED_TOPIC: appellate-filing-procedure
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-for-leave
-:LOCATOR: 7.305(A)(8)
-:END:
-#+begin_quote
-An application may be docketed but will not be presented to the Justices for a decision until the filer has provided a proof of service showing that the application was served on all other parties.
-#+end_quote
-The application is not presented for decision until proof of service on all parties is provided.
-
-** Pay application entry fee
-:PROPERTIES:
-:RULE_ID: application-entry-fee
-:TOPIC: other
-:PROPOSED_TOPIC: appellate-filing-procedure
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-for-leave
-:LOCATOR: 7.305(A)(9)
-:END:
-#+begin_quote
-Payment of the entry fee is required at the time an application is submitted
-#+end_quote
-Pay the entry fee with the application unless a waiver or deferral applies.
-
-** File amicus motion with brief
-:PROPERTIES:
-:RULE_ID: amicus-motion-with-brief
+:RULE_ID: answer-to-leave-application-deadline
 :TOPIC: briefing-schedule
 :MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: amicus-brief
-:LOCATOR: 7.305(A)(10)
+:SUBJECT: appellee
+:APPLIES_TO: petition-for-discretionary-review
+:CASE_TYPES: appellate
+:VALUE: 28
+:UNIT: days
+:LOCATOR: IOP 7.305.D, p. 15
 :END:
 #+begin_quote
-A motion to file the amicus brief must be filed with the brief unless the person or organization has a right to participate as an amicus under MCR 7.312(H)(2).
+If filing in hard copy, you must submit one copy of the answer with an original signature, along with a proof of service, within 28 days of being served the application.
 #+end_quote
-An amicus applicant must file its motion with the brief unless it has an independent right to participate.
+The answer is limited to 16,000 words for attorneys or 50 pages for self-represented litigants.
 
-** Civil application deadline after appeal decision
+** Reply and proof of service are due within 21 days after service of the answer
 :PROPERTIES:
-:RULE_ID: leave-application-deadline-civil
-:TOPIC: briefing-schedule
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-for-leave
-:LOCATOR: 7.305(C)(5)
-:END:
-#+begin_quote
-An application for leave to appeal must be filed within 56 days in criminal
-#+end_quote
-File within 42 days in civil cases (and 56 days in criminal cases) from the specified Court of Appeals disposition.
-
-** Interlocutory application deadline
-:PROPERTIES:
-:RULE_ID: interlocutory-application-deadline
-:TOPIC: briefing-schedule
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-for-leave
-:LOCATOR: 7.305(C)(6)
-:END:
-#+begin_quote
-An interlocutory application for leave to appeal with the Supreme Court must be filed within 28 days of a Court of Appeals order that does not resolve the appeal or original action
-#+end_quote
-File an interlocutory application within 28 days of the specified nonfinal Court of Appeals order.
-
-** Answer due within 28 days after service
-:PROPERTIES:
-:RULE_ID: answer-deadline-application
-:TOPIC: briefing-schedule
-:MODALITY: requires
-:SUBJECT: respondent
-:APPLIES_TO: answering-brief
-:LOCATOR: 7.305(A)(7)
-:END:
-#+begin_quote
-MCR 7.305(D) itself provides that the answer is due within 28 days after service of the application.
-#+end_quote
-An appellee’s answer is due 28 days after service; seek additional time by motion.
-
-** Reply due within 21 days
-:PROPERTIES:
-:RULE_ID: reply-deadline-leave-application
+:RULE_ID: reply-to-leave-application-deadline
 :TOPIC: briefing-schedule
 :MODALITY: permits
-:SUBJECT: movant
-:APPLIES_TO: reply-brief
-:LOCATOR: 7.305(E)
+:SUBJECT: appellant
+:APPLIES_TO: petition-for-discretionary-review
+:CASE_TYPES: appellate
+:VALUE: 21
+:UNIT: days
+:LOCATOR: IOP 7.305.E, p. 15
 :END:
 #+begin_quote
-A reply and proof of service may be filed within 21 days after being served
+A reply and proof of service may be filed within 21 days after being served the answer.
 #+end_quote
-A reply may be filed within 21 days after service of the answer.
+The reply is limited to 3,200 words for attorneys or 10 pages for self-represented litigants.
 
-** Request expedited consideration by motion
+** Calendar briefs follow the required type, spacing, and margin format
 :PROPERTIES:
-:RULE_ID: file-motion-for-expedited-consideration
-:TOPIC: ex-parte-and-emergency
+:RULE_ID: calendar-brief-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief opposition-brief reply-brief
+:CASE_TYPES: appellate
+:VALUE: 12
+:UNIT: points
+:LOCATOR: IOP 7.312.A, p. 29
+:END:
+#+begin_quote
+Specifically, briefs must be printed on one side of the page only, with one-inch margins and using a 12-point or larger font. The text of the brief must be double-spaced but quotations and footnotes may be single-spaced.
+#+end_quote
+These requirements apply to Supreme Court briefs in calendar cases.
+
+** Principal briefs and reply briefs must stay within the stated limits
+:PROPERTIES:
+:RULE_ID: calendar-brief-length-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CASE_TYPES: appellate
+:VALUE: 16000
+:UNIT: words
+:LOCATOR: IOP 7.312.B, p. 29
+:END:
+#+begin_quote
+The principal briefs may not exceed 50 pages or 16,000 words, excluding the table of contents, index of authorities, and appendixes, unless the Court has granted a motion to exceed the page or word count restrictions.
+#+end_quote
+Reply briefs may not exceed 10 pages or 3,200 words absent court order.
+
+** New materials may be sealed only by motion
+:PROPERTIES:
+:RULE_ID: motion-to-seal-new-supreme-court-material
+:TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: motion-brief
-:LOCATOR: 7.305(C)(8)
+:CASE_TYPES: appellate
+:LOCATOR: IOP 7.311.D, p. 27
 :END:
 #+begin_quote
-A party who wants expedited consideration of a leave application must file a
+A motion is required to seal any new materials that are sought to be sealed in the Supreme Court.
 #+end_quote
-A party seeking expedited consideration must file the required motion and provide the basis for urgency.
+The motion should identify the interests to protect, establish good cause, and address less restrictive means such as redaction.
+
+** Post-argument pleadings require permission unless directed by the Court
+:PROPERTIES:
+:RULE_ID: permission-for-post-argument-pleading
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:CASE_TYPES: appellate
+:LOCATOR: IOP 7.314, p. 37
+:END:
+#+begin_quote
+A party or amicus curiae seeking to file a post-argument pleading with the Court must file a motion seeking permission to do so
+#+end_quote
+Leave is unnecessary when the Court has specifically directed supplemental briefing.
 
 * Verification
