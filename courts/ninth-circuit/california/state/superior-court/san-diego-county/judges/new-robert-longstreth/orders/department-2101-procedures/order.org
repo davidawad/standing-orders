@@ -17,13 +17,357 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order identifies hearings requiring in-person attendance and directs remote participants to use Microsoft Teams and follow applicable rules. It sets reservation and submission requirements for ex parte and noticed motions, and specifies how to request continuances. It also requires trial readiness reports, trial binders, pretrial communications, and detailed safeguards and logistics for remote testimony.
 
 * Rules
+** Certain hearings require in-person attendance unless remote appearance is approved in advance for good cause
+:PROPERTIES:
+:RULE_ID: required-in-person-hearings
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: opening paragraph, p. 1
+:END:
+#+begin_quote
+The Court requires in person appearances for the following hearings: Judgment Debtor Exams, Trial Readiness Conferences for Jury Trials, Trial Calls for Jury Trials, Jury Trial, and Orders to Show Cause for Contempt.
+#+end_quote
+Appear in person for the listed hearings unless good cause supports a remote appearance approved by the prior day.
+
+** Remote proceedings use Teams and remote participants must comply with governing rules
+:PROPERTIES:
+:RULE_ID: remote-platform-rules
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: p. 1, remote proceedings
+:END:
+#+begin_quote
+All remote proceedings will be conducted via Microsoft Teams. Any counsel, party, or witness wishing to appear remotely must comply with all applicable provisions of California Code of Civil Procedure section 367.75, California Rules of Court, rule 3.672, and any applicable Local Rule or General Order of the San Diego Superior Court.
+#+end_quote
+Use Microsoft Teams and follow the cited statutes, rules, and applicable local orders.
+
+** Ex parte appearances require reservation on Thursday at 1:30 p.m. or another designated time
+:PROPERTIES:
+:RULE_ID: ex-parte-reservation
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Ex-Parte appearances are by reservation only on Thursdays at 1:30 p.m., or at any times the Court may designate. Reservations are to be made by contacting the Courtroom Clerk.
+#+end_quote
+Reserve with the courtroom clerk.
+
+** Ex parte papers, fees, and courtesy copies are due by noon the preceding day
+:PROPERTIES:
+:RULE_ID: ex-parte-papers-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Ex-Parte papers, fees and courtesy copies are due on or before 12:00 p.m. the day before the hearing in the Civil Business office, with courtesy copies of the papers delivered by that time as well to Department 2101.
+#+end_quote
+Submit papers and fees to Civil Business and deliver courtesy copies to Department 2101 by noon on the preceding day.
+
+** Cancel an ex parte reservation with the courtroom clerk if not appearing
+:PROPERTIES:
+:RULE_ID: cancel-ex-parte-reservation
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CONDITION: reserved date will not be used
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+If you find that you will not be appearing after reserving your date, please contact the Courtroom Clerk to cancel the Ex-Parte.
+#+end_quote
+Notify the clerk to cancel an unused reservation.
+
+** Guardian ad litem applications require declarations addressing dependency, guardianship, and custody status
+:PROPERTIES:
+:RULE_ID: guardian-ad-litem-declaration
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Guardian Ad Litem applications will not be granted ex parte unless the moving party submits a declaration showing:
+
+a) the minor is not the subject of a juvenile dependency proceeding;
+b) the minor is not the subject of a probate guardianship;
+c) if the parents are not living together, attaching a copy of the current child custody order.
+#+end_quote
+Include a declaration establishing the listed facts and attach the current custody order when parents live apart.
+
+** Noticed motion hearings require reservation
+:PROPERTIES:
+:RULE_ID: noticed-motion-reservation
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Noticed motion hearings are by reservation only. To reserve a date, contact the Courtroom Clerk.
+#+end_quote
+Contact the courtroom clerk to reserve a noticed motion date.
+
+** Stipulated continuance requests require written stipulation, proposed order, and good cause
+:PROPERTIES:
+:RULE_ID: stipulated-continuance-request
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+Stipulated requests to continue any applicable dates and deadlines, including Trial, Trial Readiness Conference, Case Management Conference, Status Conference, and Motion Cut-off dates, may be made by written stipulation. A proposed order should be provided with any stipulation, along with a statement of the good cause supporting the request.
+#+end_quote
+Submit a written stipulation with a proposed order and statement of good cause for the listed continuances.
+
+** Without a stipulation, continuances require noticed motion or ex parte application
+:PROPERTIES:
+:RULE_ID: contested-continuance-request
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+Where there is no stipulation, requests for continuances should be made by way of a noticed motion or an ex parte application.
+#+end_quote
+Use a noticed motion or ex parte application to seek a non-stipulated continuance.
+
+** A joint trial readiness report is due under local rules unless the parties stipulate to a later filing
+:PROPERTIES:
+:RULE_ID: trial-readiness-report
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+A Joint Trial Readiness Report is to be filed as provided by the local rules, unless the parties stipulate a later time. If the parties so stipulate, the report may be filed no later than two full court days before the conference.
+#+end_quote
+File the report under local rules or, by stipulation, no later than two full court days before the conference.
+
+** Jury trial counsel must attend the trial readiness conference in person
+:PROPERTIES:
+:RULE_ID: jury-trial-counsel-appearance
+:TOPIC: other
+:PROPOSED_TOPIC: appearances
+:PROPOSED_TOPIC: appearances
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CONDITION: jury trial requested
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+Trial counsel are to be personally present if a jury trial is requested.
+#+end_quote
+Trial counsel must attend in person when a jury trial is requested.
+
+** Parties must provide a trial binder at least two court days before trial
+:PROPERTIES:
+:RULE_ID: trial-binder-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+At least two (2) court days before trial, the parties are expected to provide the following materials: A Trial Binder with the following included:
+#+end_quote
+Provide the trial binder and required materials at least two court days before trial.
+
+** Trial binders must contain specified trial papers and jury materials
+:PROPERTIES:
+:RULE_ID: trial-binder-contents
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 6, pp. 2-3
+:END:
+#+begin_quote
+1. Table of contents
+2. Joint Trial Readiness Report
+3. Limine motions and oppositions and index of Limine motions
+4. Copy of Joint Witness List. Listing the witness as either percipient or expert.
+5. Copy of Joint Exhibit List (follow grids format – see attachment to ADR, with objections noted)
+6. Copy of Trial Briefs
+7. Copy of the Operative Pleadings, e.g., Complaints and Answers.
+
+For Jury Trials, the parties are also expected to provide the following:
+8. Joint Statement of the Case
+9. Voir Dire questions counsel requests Court to ask
+10. Jury Instructions – packet of agreed upon instructions and packet of not agreed upon instructions with a post-it note indicating who opposes the instruction
+11. Special Verdict Form – either an agreed upon form or each side’s proposed Special Verdict Form
+#+end_quote
+Include the listed items and, for jury trials, the additional statement, voir dire questions, jury instructions, and verdict form.
+
+** Counsel must email final joint lists and the in limine index to the clerk in Word format
+:PROPERTIES:
+:RULE_ID: final-lists-email
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+As well as complying with filing and service requirements, counsel is to email the clerk in Word format the final joint exhibit and witness list and the motion in Limine index prior to commencement of trial.
+#+end_quote
+Before trial, email the final lists and in limine index to the clerk in Word format, in addition to filing and service.
+
+** Counsel must call the clerk by 10 a.m. the day before trial to report readiness, length, and jury need
+:PROPERTIES:
+:RULE_ID: trial-readiness-call
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+Each counsel is ordered to telephone the Courtroom Clerk, prior to 10:00 am on the day before the initial trial date, and again prior to 10:00 am on the day before any continued trial call date, to report:
+
+1) their readiness for trial, including the status of their compliance with these requirements,
+2) the estimated trial length, and
+3) whether a jury will be required.
+#+end_quote
+Make the required call before 10 a.m. the preceding day and report readiness, compliance, estimated length, and jury need.
+
+** Parties must provide witnesses with a marked copy of exhibits
+:PROPERTIES:
+:RULE_ID: witness-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+Parties shall provide a copy of the exhibits for the witnesses to refer to during testimony that shall be marked in the same manner as the exhibits provided to the clerk, and must be pre-filled with exhibit #, case # and department #.
+#+end_quote
+Provide witnesses copies marked like the clerk's exhibits and prefilled with exhibit, case, and department numbers.
+
+** Remote trial testimony may not be audio-only unless all parties stipulate
+:PROPERTIES:
+:RULE_ID: no-audio-only-testimony
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+With respect to any party or witness who appears at trial via Microsoft Teams, no party or witness may testify by audio only, or by telephone, unless all parties stipulate that the testimony may be taken by audio only.
+#+end_quote
+Audio-only or telephone testimony requires stipulation of all parties.
+
+** Remote witnesses must arrange and pay for their own video appearance
+:PROPERTIES:
+:RULE_ID: remote-appearance-costs
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+Each party or witness testifying remotely shall arrange for their own video appearance for each day of trial and shall be solely responsible for the payment of any fees arising from such appearance.
+#+end_quote
+Arrange and pay for remote video appearance for each trial day.
+
+** Parties must ensure remote video quality permits clear observation and safeguards against coaching
+:PROPERTIES:
+:RULE_ID: remote-video-quality
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+Each party shall assure that their video feed and that of their witnesses appearing remotely is of sufficient quality and scope so that the Court and opposing counsel may see and hear the witness clearly and be able to assure that no witness is susceptible to coaching or has the ability to rely on any materials out of sight of the Court and/or opposing counsel.
+#+end_quote
+Ensure remote feeds allow clear viewing and listening and prevent coaching or use of hidden materials.
+
+** Parties must provide requested materials a remote witness uses during testimony to all counsel
+:PROPERTIES:
+:RULE_ID: remote-witness-materials
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+Any and all materials that any witness relies on to refresh recollection or otherwise during the course of his or her testimony shall be provided to all counsel upon request.
+#+end_quote
+Provide counsel with materials a witness relies on during testimony when requested.
+
+** Non-party witnesses must not observe trial proceedings outside their testimony
+:PROPERTIES:
+:RULE_ID: nonparty-witness-sequestration
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+Parties and counsel shall assure that any non-party witness who will testify at trial will not see or hear any of the trial proceedings that occur before they testify, or that occur after they testify and before they are excused from providing further testimony.
+#+end_quote
+Ensure non-party witnesses do not observe proceedings before testifying or between testimony and final excusal.
+
+** Trial proceedings may be recorded only by an authorized in-person court reporter
+:PROPERTIES:
+:RULE_ID: authorized-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+Each party shall assure that the proceedings are not being recorded or reported in any manner other than by the duly authorized court reporter. Court reporters must be present in person.
+#+end_quote
+Ensure no unauthorized recording or reporting; the court reporter must attend in person.
 
 * Verification
