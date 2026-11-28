@@ -17,13 +17,273 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order appoints counsel and sets procedures for compassionate-release motions. It establishes referral, appearance, and filing deadlines, allows relevant records to be disclosed to appointed counsel, and sets the Government’s response and reply procedures.
 
 * Rules
+** FPD represents defendants previously represented through sentencing
+:PROPERTIES:
+:RULE_ID: fpd-appointment
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+the Court shall appoint the FPD to represent any defendant who was previously represented by that agency at the district court level through the completion of sentencing, to determine whether the defendant is eligible to petition the Court for compassionate release in accordance with 18 U.S.C. § 3582(c)(1)(A) and to file any petitions, motions, or applications relating thereto.
+#+end_quote
+The FPD is appointed to assess eligibility and pursue compassionate-release relief for defendants it represented through sentencing.
+
+** Assign counsel for defendants previously represented by CJA counsel
+:PROPERTIES:
+:RULE_ID: cja-assignment
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+In any case where the defendant was previously represented by CJA counsel at the district court level at the time of sentencing, the Court shall direct the CJA panel administrator to assign counsel.
+#+end_quote
+The court directs the CJA panel administrator to assign counsel in these cases.
+
+** Notify representation agency within two days of pro se motion
+:PROPERTIES:
+:RULE_ID: notify-agency-two-days
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+The Clerk’s Office will notify the FPD or the CJA administrator within 2 days of the filing of a pro se motion or petition seeking compassionate release so the appropriate agency can assume timely representation, if appropriate.
+#+end_quote
+The Clerk’s Office must send the referral within two days.
+
+** CJA counsel notice of appearance within two days of referral
+:PROPERTIES:
+:RULE_ID: cja-appearance-two-days
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 2
+:END:
+#+begin_quote
+A CJA Attorney must file their notice of appearance relating to a compassionate release motion within 2 days of the referral.
+#+end_quote
+CJA counsel must appear within two days after referral.
+
+** FPD may refer when unable to represent defendant
+:PROPERTIES:
+:RULE_ID: fpd-referral-if-unavailable
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: FPD unable to represent defendant
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2, p. 2
+:END:
+#+begin_quote
+In the event the FPD is unable to represent a defendant, the FPD may refer the case to CJA Attorneys to be appointed to determine whether the defendant is eligible to petition the Court for compassionate release and to file any petitions, motions, or applications relating thereto.
+#+end_quote
+When unable to represent a defendant, FPD may refer the case to CJA counsel.
+
+** Appointed counsel files amended motion or notice within 30 days
+:PROPERTIES:
+:RULE_ID: appointed-counsel-file-within-30-days
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2, p. 2
+:END:
+#+begin_quote
+Appointed counsel shall review and evaluate a defendant’s eligibility for compassionate release and file either an amended motion for compassionate release, or a notice that no amended motion will be filed, within 30 days of the notice of appearance.
+#+end_quote
+Counsel must evaluate eligibility and file one of the two specified documents within 30 days after appearing.
+
+** Probation and Clerk may disclose sentencing records
+:PROPERTIES:
+:RULE_ID: records-disclosure
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+The United States Probation Office for the District of Alaska and the Clerk’s Office are authorized to disclose Presentence Investigation Reports, Modified Presentence Investigation Reports, Statements of Reasons, Judgments, and any relevant sealed documents to the FPD or appointed counsel to determine eligibility for compassionate release and preparing motions for compassionate release.
+#+end_quote
+Probation and the Clerk may disclose the listed case records to appointed counsel for eligibility review and motion preparation.
+
+** U.S. Attorney facilitates access to current records
+:PROPERTIES:
+:RULE_ID: usa-facilitate-records
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+the Court directs the United States Attorney’s Office for the District of Alaska to facilitate the process for appointed counsel to obtain the most recent and relevant documents, including, but not limited to: the defendant’s medical records, progress report, sentence computation form, financial responsibility form, inmate education data, disciplinary data, and inmate profile.
+#+end_quote
+The U.S. Attorney’s Office must facilitate appointed counsel’s access to current records relevant to the motion.
+
+** Counsel assists defendant with BOP release form when needed
+:PROPERTIES:
+:RULE_ID: records-release-form
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: to the extent necessary
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+To the extent necessary, the appointed counsel will assist the defendant in executing a release form authorizing BOP to disclose institutional records to appointed counsel.
+#+end_quote
+When needed, appointed counsel helps the defendant authorize BOP disclosure.
+
+** Report external delay within 30 days
+:PROPERTIES:
+:RULE_ID: delay-status-report
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: criminal
+:CONDITION: delay outside counsel’s control
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+If appointed counsel is unable to file an amended compassionate release motion within 30 days of the notice of appearance because of delays outside the attorney’s control, then appointed counsel shall file a status report stating such within 30 days of the notice of appearance.
+#+end_quote
+Counsel must report an uncontrollable delay by the 30-day deadline.
+
+** After delay report, seek limited extension or withdraw
+:PROPERTIES:
+:RULE_ID: delay-request-extension-or-withdraw
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+At that time, counsel shall either request an extension of time, not to exceed 30 days, or voluntarily withdraw the pro se motion without prejudice to enable refiling of another compassionate release motion once all records and information have been received.
+#+end_quote
+Counsel must request up to 30 additional days or withdraw the motion without prejudice.
+
+** Government response follows appointed counsel filing
+:PROPERTIES:
+:RULE_ID: government-response-after-amended
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: respondent
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Generally, the Government need not respond to a compassionate release motion until appointed counsel files an amended motion or notice that none will be filed.
+#+end_quote
+The response obligation generally begins after counsel files the amended motion or no-amendment notice.
+
+** Government responds within 14 days
+:PROPERTIES:
+:RULE_ID: government-response-14-days
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+The Government then has 14 days to respond pursuant to Local Criminal Rule 47.1(c).
+#+end_quote
+The Government’s response is due within 14 days.
+
+** Court may set expedited schedule
+:PROPERTIES:
+:RULE_ID: expedited-briefing
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+However, on the motion of a pro se defendant or appointed counsel, or sua sponte upon review of the pending motion(s) for compassionate release and supporting record, the Court may set an expedited briefing schedule.
+#+end_quote
+The Court may expedite briefing on motion or on its own review.
+
+** No reply unless Court requests one
+:PROPERTIES:
+:RULE_ID: no-reply-unless-requested
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CONDITION: unless requested by the Court
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+No reply may be filed unless requested by the Court, pursuant to Local Criminal Rule 47.1(d).
+#+end_quote
+A reply is prohibited absent a court request.
+
+** Extensions require good cause
+:PROPERTIES:
+:RULE_ID: extensions-good-cause
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 7, p. 3
+:END:
+#+begin_quote
+Extensions of time will be considered only upon a showing of good cause.
+#+end_quote
+A party seeking additional time must show good cause.
 
 * Verification

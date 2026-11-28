@@ -17,13 +17,249 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This plan describes the District of Alaska’s criminal case schedule under the Speedy Trial Act. It provides a waiver consultation process, separate scheduling for defendants demanding speedy trial and those following the standard procedure, and trial-setting and pretrial conference reporting requirements.
 
 * Rules
+** Defense counsel reviews waiver with defendant within two weeks
+:PROPERTIES:
+:RULE_ID: speedy-waiver-consult
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: weeks
+:CASE_TYPES: criminal
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+At the time of arraignment, or within two weeks, defense counsel will meet with the defendant and review the Right to Speedy Trial Act/FSA Acknowledgment & Waiver attached to this Order.
+#+end_quote
+Defense counsel discusses the attached waiver with the defendant at arraignment or within two weeks.
+
+** File signed waiver within two weeks if defendant agrees
+:PROPERTIES:
+:RULE_ID: file-signed-waiver
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: weeks
+:CASE_TYPES: criminal
+:CONDITION: defendant agrees to waiver
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+After that consultation, but within two weeks of arraignment, if the defendant agrees to the waiver, defense counsel will file the signed Right to Speedy Trial Act/FSA Acknowledgment & Waiver with the Court.
+#+end_quote
+If the defendant agrees, counsel files the signed waiver within two weeks of arraignment.
+
+** Defendant may demand trial within 70 days
+:PROPERTIES:
+:RULE_ID: jury-demand-70-days
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 70
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+The defendant may demand trial by jury 70 days from the initial appearance, as required by Speedy Trial Act.
+#+end_quote
+A defendant may demand jury trial within the stated 70-day period.
+
+** Set motions deadline two weeks after discovery
+:PROPERTIES:
+:RULE_ID: motion-deadline-after-discovery
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:CONDITION: no unforeseeable exceptional circumstances
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Motions deadlines will be set two weeks after discovery is provided, absent exceptional circumstances which the Government and the Court could not have foreseen or avoided.
+#+end_quote
+For a defendant demanding trial within 70 days, the motions deadline is set two weeks after discovery unless unforeseeable exceptional circumstances apply.
+
+** Set trial setting conference approximately 45 days after arraignment
+:PROPERTIES:
+:RULE_ID: signed-waiver-trial-setting-conference
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:VALUE: 45
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+A trial setting conference will be set approximately 45 days after arraignment. This 45-day period may be extended for good cause. The conference will be held by the District Court Judge assigned to the case.
+#+end_quote
+For the standard procedure, the Court sets a trial setting conference about 45 days after arraignment, extendable for good cause.
+
+** Judicial officer makes excludable-delay findings
+:PROPERTIES:
+:RULE_ID: speedy-trial-findings
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The judicial oﬃcer at the arraignment will also make appropriate findings of excludable delay under the Speedy Trial Act, 18 U.S.C. § 3161(h).
+#+end_quote
+At arraignment, the judicial officer makes appropriate findings about excludable delay.
+
+** Counsel report status and trial preparation at conference
+:PROPERTIES:
+:RULE_ID: trial-setting-status
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+At the Trial Setting Conference, both the prosecutor and defense counsel will provide the Court with the current status of the case, and preparations for trial.
+#+end_quote
+Both sides report case status and trial preparation at the conference.
+
+** Court sets motions deadlines and trial date
+:PROPERTIES:
+:RULE_ID: court-sets-motion-and-trial-dates
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Based on that information, the Court will set appropriate motions deadlines and a trial date.
+#+end_quote
+The Court sets the motions deadlines and trial date based on the conference information.
+
+** Set first pretrial conference about 30 days before trial
+:PROPERTIES:
+:RULE_ID: first-pretrial-conference
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: pretrial-conference
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+The Court will also set a First Pretrial Conference, typically 30 days before the trial date.
+#+end_quote
+The first pretrial conference is generally scheduled 30 days before trial.
+
+** Counsel meet and confer about seven days before first conference
+:PROPERTIES:
+:RULE_ID: pretrial-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Counsel will be directed to meet and confer approximately 7 days prior to the First Pretrial Conference.
+#+end_quote
+Counsel meet and confer about a week before the first pretrial conference.
+
+** File pretrial status report no later than three days before conference
+:PROPERTIES:
+:RULE_ID: pretrial-status-report
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 3
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+No later than 3 days prior to the First Pretrial Conference, the parties will file a status report with the following information:
+#+end_quote
+The parties file the specified joint status information at least three days before the conference.
+
+** Report whether case will proceed to trial
+:PROPERTIES:
+:RULE_ID: status-report-trial-expectation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Whether the parties anticipate the case proceeding to trial;
+#+end_quote
+Include whether the case is expected to go to trial.
+
+** Report estimated trial length in court days
+:PROPERTIES:
+:RULE_ID: status-report-trial-length
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+The length of time needed for trial, expressed in court days; and
+#+end_quote
+Include the estimated trial duration in court days.
+
+** Report remaining issues before trial
+:PROPERTIES:
+:RULE_ID: status-report-unresolved-issues
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: criminal
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Whether there remain any issues to be resolved before the start of trial, such as motions in limine or discovery disputes.
+#+end_quote
+Identify unresolved issues, including motions in limine or discovery disputes.
 
 * Verification
