@@ -11,12 +11,18 @@
     {
       "role": "judges",
       "url": "https://www.wiwd.uscourts.gov/judges",
-      "read": {"kind": "manual", "urls": []}
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
     },
     {
       "role": "orders-index",
       "url": "https://www.wiwd.uscourts.gov/judge-specific-procedures",
-      "read": {"kind": "links", "match": "^/sites/default/files/[^\"]+\\.pdf$"}
+      "read": {
+        "kind": "links",
+        "match": "^sites/default/files/[^\\\"]+\\.pdf$"
+      }
     },
     {
       "role": "court-orders-index",
@@ -37,8 +43,14 @@
   ],
   "needs_browser": false,
   "ignored": [
-    {"url": "https://www.wiwd.uscourts.gov/administrative-orders.html", "reason": "Historical appointment, closure, fees, and administrative notices are not current practice orders; selected current case-management and filing orders are listed in the manual recipe."},
-    {"url": "https://www.wiwd.uscourts.gov/local-rules.html", "reason": "Local rules are separately promulgated court rules, not judge-specific standing orders or administrative orders."}
+    {
+      "url": "https://www.wiwd.uscourts.gov/administrative-orders.html",
+      "reason": "Historical appointment, closure, fees, and administrative notices are not current practice orders; selected current case-management and filing orders are listed in the manual recipe."
+    },
+    {
+      "url": "https://www.wiwd.uscourts.gov/local-rules.html",
+      "reason": "Local rules are separately promulgated court rules, not judge-specific standing orders or administrative orders."
+    }
   ],
   "quirks": "The court serves static Drupal pages at extensionless URLs and .html URLs. /robots.txt returns 404 (no directives published); plain curl with its default User-Agent succeeds. The judge page lists only two district judges and one full-time and one part-time magistrate judge; it has no linked judge profiles. Judge-specific procedure PDFs are linked directly on one index page. Case suffixes -wmc and -amb appear in court PDFs; no case suffix was found in the inspected Peterson attachment. The May 2024 court announcement says recalled Magistrate Judge Crocker handled pretrial criminal matters only through July 15, 2024."
 }
