@@ -17,13 +17,662 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Case Management Order governs communication, adjournments, motion and discovery procedures, settlement and pretrial conferences, and filing formats. It requires in-person participation for settlement unless remote attendance is approved and establishes advance confidential submissions. It also sets requirements for proposed orders, sealing motions, junior attorney participation, and pro se communications.
 
 * Rules
+** Written CM/ECF communications; procedural calls allowed
+:PROPERTIES:
+:RULE_ID: cmecf-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless Court directs or permits otherwise
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Unless directed by the Court or permitted by this Order, all communications with the Court shall be in writing and filed via CM/ECF. Counsel may contact chambers by telephone with procedural questions, but all questions regarding substantive matters should be in writing and electronically filed via CM/ECF.
+#+end_quote
+File communications and substantive questions in writing through CM/ECF; counsel may call chambers about procedure.
+
+** CM/ECF letter entries include brief description
+:PROPERTIES:
+:RULE_ID: ecf-letter-description
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Letters filed via CM/ECF should be filed with a brief description in the docket entry summarizing the nature of the letter (e.g., “Letter from Defendant Requesting Adjournment of Status Conference”).
+#+end_quote
+Add a brief summary of the letter's nature in its docket entry.
+
+** Adjournment requests at least two business days before proceeding
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: days
+:CONDITION: business days before proceeding; absent exigent circumstances
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+Absent exigent circumstances, adjournment requests shall only be considered if made at least two (2) business days before the scheduled court proceeding.
+#+end_quote
+Submit adjournment requests at least two business days before the proceeding unless exigent circumstances exist.
+
+** Seek consent and provide required details in adjournment letter
+:PROPERTIES:
+:RULE_ID: adjournment-letter
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The party seeking an adjournment should attempt to gain the consent of all other parties before submitting said request. The request should be made in writing via CM/ECF as a letter request. The request must set forth: (a) the date of the court proceeding; (b) the length of adjournment requested; (c) the basis for the adjournment request; (d) whether all parties consent to or oppose the request; and (e) whether the adjournment request, if granted, would impact other scheduled dates or deadlines.
+#+end_quote
+Try to obtain all parties' consent and submit an ECF letter stating the date, requested length, basis, consent or opposition, and effects on other dates or deadlines.
+
+** No courtesy copies unless requested or settlement order requires
+:PROPERTIES:
+:RULE_ID: no-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless specifically requested by Court or required for settlement submissions
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Unless specifically requested by the Court or otherwise required by this Order (see Para. 10, Settlement Conferences), please do not send courtesy copies of filed or submitted papers to chambers.
+#+end_quote
+Do not send courtesy copies unless the Court requests them or the settlement-submission rule requires them.
+
+** Formal motions generally require prior leave
+:PROPERTIES:
+:RULE_ID: formal-motions-leave
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: except Rule 12 motions, timely remand motions, motions to amend, and motions expressly permitted by the Order
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+Other than (i) motions filed under Federal Rule of Civil Procedure 12, (ii) motions to remand within the time provided by 28 U.S.C. § 1447(c), (iii) motions to amend a pleading, and (iv) motions expressly permitted by this Order, formal motions shall not be filed without prior leave of Court.
+#+end_quote
+Obtain prior leave for formal motions except the listed motion types.
+
+** Follow Local Civil Rules 7.1, 16.1, and 37.1
+:PROPERTIES:
+:RULE_ID: motion-rules-compliance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+The Court requires full compliance with Local Civil Rules, 7.1, 16.1 and 37.1.
+#+end_quote
+Comply fully with the cited local rules.
+
+** Meet and confer in good faith before discovery dispute
+:PROPERTIES:
+:RULE_ID: discovery-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+The parties shall meet and confer in good faith to resolve any discovery disputes before raising them with the Court. Before raising a dispute with the Court, the parties must meet and confer either in-person or by video conference.
+#+end_quote
+Before raising a dispute, confer in good faith in person or by video to try to resolve it.
+
+** Unresolved discovery dispute presented by one joint letter with specified contents
+:PROPERTIES:
+:RULE_ID: discovery-joint-letter
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: dispute remains unresolved after conference
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+Any dispute not resolved shall be brought to the Court’s attention by a single joint letter filed on the docket that sets forth the following: (i) the discovery dispute; (ii) efforts to resolve the dispute; (iii) the position of the complaining party with supporting legal authority; (iv) the position of the responding party with supporting legal authority; and (v) the efforts of a party to contact a non-responsive party to meet and confer and submit the joint letter, if applicable.
+#+end_quote
+File one joint letter describing the dispute, resolution efforts, each side's position with authority, and efforts to contact a nonresponsive party.
+
+** No further dispute letters without leave
+:PROPERTIES:
+:RULE_ID: discovery-no-further-letters
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: absent prior leave of Court
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+No further letter submissions regarding the dispute may be submitted without prior leave of Court.
+#+end_quote
+Obtain leave before submitting any further letters about the dispute.
+
+** Pro hac vice requests filed as motions and disclose consent
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Requests for admission pro hac vice should be filed as motions and should indicate whether the other parties consent to the admission.
+#+end_quote
+File pro hac vice requests as motions and state whether other parties consent.
+
+** Pro hac vice motion follows Rule 101.1(c) and includes proposed order
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-support
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Requests should comply with Local Civil Rule 101.1(c) and enclose a proposed order.
+#+end_quote
+Comply with Local Civil Rule 101.1(c) and attach a proposed order.
+
+** Pro hac vice motions need no leave
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-no-leave
+:TOPIC: proposed-orders
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Parties may file motions for pro hac vice admission without obtaining leave of Court.
+#+end_quote
+No leave is required for pro hac vice admission motions.
+
+** Seek and report consent for amendment motion
+:PROPERTIES:
+:RULE_ID: amendment-motion-requirements
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Counsel shall try to gain the consent of all other parties before filing the application and state, in the application, whether consent was obtained.
+#+end_quote
+Try to gain all other parties' consent and state in the application whether consent was obtained.
+
+** Amendment motion complies with Rule 15.1 and includes redlined pleading
+:PROPERTIES:
+:RULE_ID: amendment-motion-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+that clearly indicate the proposed changes.
+#+end_quote
+Comply with Local Civil Rule 15.1 and attach a proposed pleading whose redlined edits clearly show the changes.
+
+** Late amendment after scheduling deadline requires good cause
+:PROPERTIES:
+:RULE_ID: late-amendment-good-cause
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion filed after Scheduling Order deadline
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+If a party seeks to file a motion to amend after the deadline set by a Scheduling Order, that party must show good cause why the amendment could not have been sought earlier pursuant to Federal Rule of Civil Procedure 16.
+#+end_quote
+Show good cause under Rule 16 for an amendment motion filed after the scheduling deadline.
+
+** Use of Appendix S confidentiality form encouraged; deviations have clean and redline copies
+:PROPERTIES:
+:RULE_ID: confidentiality-order-format
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: parties submit their own order differing from Appendix S form
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+The parties are strongly encouraged to use the form discovery confidentiality order found at Appendix S of the Local Civil Rules, available on the District Court’s website. If the parties submit their own version of a confidentiality order that differs from the form order found at Appendix S, they must submit: (i) a clean version of the proposed order that is ready for signature; and (ii) an additional version that clearly indicates, via redline or otherwise, how it differs from the form order.
+#+end_quote
+The Appendix S form is encouraged; if submitting a different order, provide a signature-ready copy and a version showing differences.
+
+** Status conference participants prepared to discuss case and settlement
+:PROPERTIES:
+:RULE_ID: status-conference-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+At each appearance, the parties shall be prepared to discuss the facts of the case, any disputes, and the status of settlement efforts.
+#+end_quote
+Be prepared to discuss case facts, disputes, and settlement efforts at each appearance.
+
+** Virtual conferences use Teams unless otherwise specified
+:PROPERTIES:
+:RULE_ID: virtual-conference-platform
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CONDITION: unless otherwise specified
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+Unless otherwise specified, all conferences held virtually will be administered via Microsoft Teams.
+#+end_quote
+Join virtual conferences through Microsoft Teams unless the Court specifies otherwise.
+
+** Video cameras on during virtual conferences
+:PROPERTIES:
+:RULE_ID: virtual-camera-on
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CONDITION: absent exigent circumstances
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+Absent exigent circumstances, all participants are required to have their video cameras on during video conferences.
+#+end_quote
+Keep video on during video conferences unless exigent circumstances exist.
+
+** Only docketed counsel receive conference access link
+:PROPERTIES:
+:RULE_ID: conference-link-recipient
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+Only counsel listed on the docket will receive an access link to the conference. The link will be distributed via email no later than the morning of the scheduled conference.
+#+end_quote
+The access link goes by email to docketed counsel by the morning of the conference.
+
+** Parties in virtual lobby at start and do not contact chambers while waiting
+:PROPERTIES:
+:RULE_ID: virtual-lobby-procedure
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+The parties are expected to be in the virtual lobby at the meeting’s start time. The parties will be admitted from the meeting lobby to the meeting room shortly thereafter. The parties are asked not to contact chambers while waiting in the virtual lobby for the meeting to start.
+#+end_quote
+Be in the virtual lobby at the start time and do not contact chambers while waiting for admission.
+
+** Parties ensure link receipt and device functionality before conference
+:PROPERTIES:
+:RULE_ID: virtual-device-readiness
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+It is the parties’ responsibility to ensure receipt of the link and device functionality prior to the conference start time.
+#+end_quote
+Confirm the access link and device functionality before the conference starts.
+
+** Trial counsel and settlement authority attend settlement conference
+:PROPERTIES:
+:RULE_ID: settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: unless Court grants prior remote participation permission
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+Trial counsel as well as individuals with full settlement authority must appear at settlement conferences unless the Court has granted prior permission to participate remotely.
+#+end_quote
+Trial counsel and people with full settlement authority must attend in person unless remote participation is approved in advance.
+
+** Failure to attend may lead to mediation at nonattending party's expense
+:PROPERTIES:
+:RULE_ID: settlement-nonappearance-consequence
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: party fails to appear in person
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+Should a party fail to appear in person at the settlement conference, the matter may be referred to mediation at the expense of the party that failed to appear in person.
+#+end_quote
+The Court may refer the matter to mediation at the absent party's expense.
+
+** Confidential settlement submission due five business days before conference, five-page limit
+:PROPERTIES:
+:RULE_ID: settlement-submission-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: days
+:CONDITION: business days before conference; email to chambers; five single-spaced pages excluding exhibits
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+No later than five (5) business days before the settlement conference, each party shall submit to the Court via email to ADS_Orders@njd.uscourts.gov a confidential settlement submission of no more than five (5) single-spaced pages (exclusive of any exhibits).
+#+end_quote
+Email a confidential settlement submission of at most five single-spaced pages, excluding exhibits, at least five business days before the conference.
+
+** Settlement submission states position, priorities, barriers, terms, and negotiation history
+:PROPERTIES:
+:RULE_ID: settlement-submission-content
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+The settlement submission should: (i) outline the party’s position; (ii) identify the party’s priorities and any barriers to settlement; (iii) identify the contemplated terms material to a settlement; and (iv) set forth the demands and offers made to date.
+#+end_quote
+Address the party's position, priorities, barriers, material terms, and demands and offers to date.
+
+** Courtesy copies required when settlement exhibits exceed fifteen pages
+:PROPERTIES:
+:RULE_ID: settlement-exhibits-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 15
+:UNIT: pages
+:CONDITION: settlement submission exhibits exceed 15 pages
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+The Court requires courtesy copies of confidential settlement submissions if the exhibits exceed fifteen (15) pages.
+#+end_quote
+Provide courtesy copies of confidential settlement submissions when their exhibits exceed fifteen pages.
+
+** Settlement conference adjournment at least fourteen days ahead
+:PROPERTIES:
+:RULE_ID: settlement-adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 14
+:UNIT: days
+:CONDITION: absent exigent circumstances
+:LOCATOR: ¶ 10, pp. 2-3
+:END:
+#+begin_quote
+Absent exigent circumstances, the Court will consider adjournment requests for settlement conferences only if made at least fourteen (14) days before the conference.
+#+end_quote
+Submit settlement conference adjournment requests at least fourteen days in advance unless exigent circumstances exist.
+
+** Joint proposed final pretrial order due fourteen days before conference by email
+:PROPERTIES:
+:RULE_ID: final-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: email to chambers
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+No later than fourteen (14) days before the final pretrial conference, the parties shall submit the joint proposed final pretrial order by email to ADS_Orders@njd.uscourts.gov.
+#+end_quote
+Email the joint proposed final pretrial order at least fourteen days before the final pretrial conference.
+
+** Check presiding district judge's preferred final pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-order-form
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: joint-statement
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+Counsel should check the individual rules for the presiding District Judge to obtain the preferred form of final pretrial order.
+#+end_quote
+Consult the assigned district judge's rules for the preferred order form.
+
+** Meet and confer on final pretrial order to minimize disputes
+:PROPERTIES:
+:RULE_ID: pretrial-order-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+Counsel shall meet and confer regarding the final pretrial order in an effort to minimize disputes.
+#+end_quote
+Confer about the final pretrial order to reduce disputes.
+
+** Trial counsel and settlement authority attend final pretrial conference
+:PROPERTIES:
+:RULE_ID: final-pretrial-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+The Court expects to engage in meaningful settlement discussions at final pretrial conferences. Therefore, trial counsel as well as individuals with full settlement authority must attend the conferences.
+#+end_quote
+Trial counsel and those with full settlement authority must attend the final pretrial conference.
+
+** Meet and confer before presenting any dispute
+:PROPERTIES:
+:RULE_ID: dispute-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: ¶ 12, p. 3
+:END:
+#+begin_quote
+Before presenting a dispute to the Court, the parties shall meet and confer either in-person or by video conference in an attempt to resolve or narrow the dispute.
+#+end_quote
+Confer in person or by video to resolve or narrow a dispute before presenting it.
+
+** Seal motion follows Rule 5.3(c), includes proposed order, findings, and docket entries
+:PROPERTIES:
+:RULE_ID: seal-motion-procedure
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: ¶ 13, p. 3
+:END:
+#+begin_quote
+Motions to seal must comply with Local Civil Rule 5.3(c) and must include a proposed order with proposed findings of fact and conclusions of law. In addition, the proposed order must include reference to the docket entries the party seeks to seal.
+#+end_quote
+Comply with Local Civil Rule 5.3(c), include proposed findings and conclusions, and identify the docket entries in the proposed order.
+
+** Seek consent and certify status for sealing request
+:PROPERTIES:
+:RULE_ID: seal-motion-consent
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 13, p. 3
+:END:
+#+begin_quote
+Counsel shall make every effort to secure the consent of all parties regarding the request to seal, and the movant shall certify as to whether all parties consent in the application.
+#+end_quote
+Try to secure all parties' consent and certify whether they consent in the application.
+
+** Motions to seal may be filed without leave
+:PROPERTIES:
+:RULE_ID: seal-motion-no-leave
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 13, p. 3
+:END:
+#+begin_quote
+Parties may file motions to seal without obtaining leave of Court.
+#+end_quote
+No leave is required to file a motion to seal.
+
+** All requests include proposed order in editable PDF and Word email
+:PROPERTIES:
+:RULE_ID: proposed-order-all-requests
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: ¶ 14, p. 3
+:END:
+#+begin_quote
+All requests, including requests to modify a Scheduling Order, should be accompanied by a proposed order. In addition to filing via CM/ECF as an editable PDF, a copy of any proposed order should be submitted in Word format via email to ADS_Orders@njd.uscourts.gov.
+#+end_quote
+Include a proposed order with every request, file it as editable PDF, and email a Word copy to chambers.
+
+** CM/ECF pleadings, motions, letters, and orders searchable editable PDF
+:PROPERTIES:
+:RULE_ID: searchable-editable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint answer motion-brief opposition-brief reply-memorandum proposed-order
+:LOCATOR: ¶ 15, p. 3
+:END:
+#+begin_quote
+Pleadings, motions, letters, and proposed orders filed on CM/ECF shall be filed in searchable, editable PDF format.
+#+end_quote
+File the listed CM/ECF documents as searchable, editable PDFs.
+
+** Supporting documents may be non-searchable
+:PROPERTIES:
+:RULE_ID: supporting-documents-pdf
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: supporting documents such as exhibits
+:LOCATOR: ¶ 15, p. 3
+:END:
+#+begin_quote
+Supporting documents, such as exhibits, may be filed in non-searchable format.
+#+end_quote
+Supporting documents may be filed in non-searchable format.
+
+** Junior attorney participation encouraged
+:PROPERTIES:
+:RULE_ID: junior-attorney-participation
+:TOPIC: civility
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: attorney has less than five years' experience
+:LOCATOR: ¶ 16, p. 3
+:END:
+#+begin_quote
+The Court encourages the participation of less experienced attorneys (i.e., those with less than five-years’ experience) in all proceedings, particularly when that junior attorney played a substantial role in drafting the underlying filing.
+#+end_quote
+The Court encourages less experienced attorneys to participate, especially when they drafted the filing.
+
+** Junior attorney participation favors oral argument; multiple attorneys may argue
+:PROPERTIES:
+:RULE_ID: junior-attorney-oral-argument
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: party represents junior attorney will argue
+:LOCATOR: ¶ 16, p. 3
+:END:
+#+begin_quote
+The Court is more likely to grant oral argument if a party represents that a junior attorney will present the argument. The Court may permit more than one lawyer to argue for one party if this creates an opportunity for a junior lawyer to participate.
+#+end_quote
+The Court is more likely to allow argument with junior counsel and may allow multiple lawyers to create that opportunity.
+
+** Pro se personal or ex parte communications generally not accepted
+:PROPERTIES:
+:RULE_ID: pro-se-no-personal-communications
+:TOPIC: pro-se
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se litigant; generally
+:LOCATOR: ¶ 17, p. 3
+:END:
+#+begin_quote
+Pro se litigants are advised that ex parte or personal communications and submissions are not advised and will generally not be accepted.
+#+end_quote
+Pro se litigants should not send personal or ex parte communications, which generally will not be accepted.
+
+** Pro se substantive correspondence filed on docket; writings generally public
+:PROPERTIES:
+:RULE_ID: pro-se-public-correspondence
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se litigant
+:LOCATOR: ¶ 17, p. 3
+:END:
+#+begin_quote
+All substantive correspondence with the Court should be filed on the docket. Any writings sent to the Court will generally be posted on the public docket.
+#+end_quote
+File substantive correspondence on the docket and understand writings sent to the Court generally become public docket entries.
 
 * Verification
