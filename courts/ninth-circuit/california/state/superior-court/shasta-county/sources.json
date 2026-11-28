@@ -3,14 +3,14 @@
   "court_id": "calsuperct-shasta",
   "robots": {
     "url": "https://shasta.courts.ca.gov/robots.txt",
-    "checked": "2026-11-29",
+    "checked": "2026-11-28",
     "allows": true,
     "crawl_delay_s": 0
   },
   "pages": [
     {
       "role": "judges",
-      "url": "https://shasta.courts.ca.gov/general-information/judicial-assignments",
+      "url": "https://shasta.courts.ca.gov/system/files/general/judicialassignments.pdf",
       "read": {
         "kind": "manual",
         "urls": []
@@ -18,49 +18,31 @@
     },
     {
       "role": "orders-index",
-      "url": "https://shasta.courts.ca.gov/online-services/remote-appearance-information",
-      "read": {
-        "kind": "manual",
-        "urls": [
-          "https://shasta.courts.ca.gov/system/files/general/d42-remote-appearance.docx",
-          "https://shasta.courts.ca.gov/system/files/general/d43-remote-appearance-procedure.docx",
-          "https://shasta.courts.ca.gov/system/files/general/d44-remote-appearance-procedure.docx",
-          "https://shasta.courts.ca.gov/system/files/general/d63-remote-appearance-procedure.docx",
-          "https://shasta.courts.ca.gov/system/files/general/d64-remote-appearance-procedure.docx"
-        ]
-      }
-    },
-    {
-      "role": "court-orders-index",
       "url": "https://shasta.courts.ca.gov/general-information/court-appearance-rules",
       "read": {
         "kind": "manual",
-        "urls": [
-          "https://shasta.courts.ca.gov/general-information/court-appearance-rules"
-        ]
+        "urls": []
       }
     },
     {
       "role": "court-orders-index",
-      "url": "https://shasta.courts.ca.gov/general-information/news-media-corner",
+      "url": "https://shasta.courts.ca.gov/general-information/local-rules-court",
       "read": {
-        "kind": "manual",
-        "urls": [
-          "https://shasta.courts.ca.gov/general-information/news-media-corner"
-        ]
+        "kind": "links",
+        "match": "/system/files/roc/.*\\.pdf$"
       }
     }
   ],
-  "needs_browser": false,
   "ignored": [
     {
-      "url": "https://shasta.courts.ca.gov/general-information/local-rules-court",
-      "reason": "Local Rules are a separate code, not standing orders."
+      "url": "https://shasta.courts.ca.gov/system/files/roc/roc_jan26.pdf",
+      "reason": "General local rules, not a standing or general order."
     },
     {
-      "url": "https://shasta.courts.ca.gov/general-information/news-notices?page=0",
-      "reason": "Administrative courthouse reopening/closure orders and scheduling notices are not current practice orders."
+      "url": "https://shasta.courts.ca.gov/system/files/general/judicial-assignments-crc-10603-10-22-25-posted-website.pdf",
+      "reason": "Superseded assignment schedule; current schedule is effective April 13, 2026."
     }
   ],
-  "quirks": "The 2026 judicial assignments PDF is linked from one assignments page and lists 11 judges and two commissioners. Remote appearance instructions include direct DOCX procedures for departments 42, 43, 44, 63 and 64. The court appearance and news-media rules are HTML pages. A court-wide practice order page is not separate from these."
+  "needs_browser": false,
+  "quirks": "The current judicial assignments PDF (effective April 13, 2026) lists eleven judges and two commissioners. The court site has no judge-specific chambers or standing-order index; its only rules index is for general local rules."
 }
