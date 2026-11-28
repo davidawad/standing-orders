@@ -17,13 +17,281 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This 2024 manual explains disclosure and discovery under the Federal Rules,
+including Rule 26 conferences, disclosures, ESI, depositions, discovery
+requests, privilege, preservation, and discovery disputes. It emphasizes
+early planning, proportional discovery, preservation, and compliance with
+the Southern District of California's meet-and-confer and case-management
+procedures.
 
 * Rules
+
+** Do not begin discovery before the Rule 26(f) conference absent an exception or order
+:PROPERTIES:
+:RULE_ID: discovery-before-26f
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the case is excluded, the parties stipulate otherwise, or the court orders discovery
+:LOCATOR: § II.A, p. 2
+:END:
+#+begin_quote
+No discovery can occur before the Rule 26(f) conference, unless the case is excluded by the Rule itself, is stipulated otherwise, or unless the court so orders.
+#+end_quote
+Discovery generally must wait until the Rule 26(f) conference unless a stated exception or court order permits it.
+
+** Hold the Rule 26(f) conference at least twenty-one days before the scheduling conference
+:PROPERTIES:
+:RULE_ID: 26f-before-scheduling
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 21
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: § II.A, p. 2
+:END:
+#+begin_quote
+the Rule 26(f) conference must be held at least 21 days before the court scheduled Rule 16(b) Scheduling Conference.
+#+end_quote
+Hold the discovery conference at least twenty-one days before the Rule 16(b) scheduling conference, subject to an order changing the interval.
+
+** Seek leave and show good cause for expedited discovery
+:PROPERTIES:
+:RULE_ID: expedited-discovery-leave
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: discovery sought before the Rule 26(f) conference
+:LOCATOR: § II.C, pp. 2–4
+:END:
+#+begin_quote
+The party seeking expedited discovery in advance of a Rule 26(f) conference has the burden of showing good cause for the requested departure from the usual discovery procedures.
+#+end_quote
+A party seeking pre-conference discovery must request court relief and establish good cause for the expedited discovery.
+
+** Complete discovery by the scheduling-order cutoff
+:PROPERTIES:
+:RULE_ID: complete-discovery-before-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.E, p. 6
+:END:
+#+begin_quote
+“Completed” means that all discovery under Rules 30-36 of the FRCP, and discovery subpoenas under Rule 45, must be initiated a sufficient period of time in advance of the cut-off date, so that the discovery may be completed by the cut-off date, taking into account the times for service, notice and response as set forth in the FRCP.
+#+end_quote
+Start discovery far enough before the cutoff for service, notice, and response periods to expire by the deadline.
+
+** Hold a Rule 26(f) conference unless the rules or court order excuse it
+:PROPERTIES:
+:RULE_ID: 26f-conference-required
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CONDITION: unless excluded under Rule 26(a)(1)(E) or excused by court order
+:LOCATOR: § III.A, p. 7
+:END:
+#+begin_quote
+A Rule 26(f) conference is mandatory in all cases unless the case is excluded under Rule 26(a)(1)(E)3 or by court order on a particularized showing that the conference would not be beneficial or would otherwise be burdensome.
+#+end_quote
+The parties must hold a Rule 26(f) conference unless a rule exclusion or case-specific court order excuses it.
+
+** Ensure counsel of record and unrepresented parties participate in Rule 26(f)
+:PROPERTIES:
+:RULE_ID: 26f-participants
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § III.C, p. 8
+:END:
+#+begin_quote
+The attorneys of record and all unrepresented parties must participate in the Rule 26(f) conference.
+#+end_quote
+All counsel of record and any unrepresented parties must participate in the conference.
+
+** Submit the joint discovery plan within fourteen days after Rule 26(f)
+:PROPERTIES:
+:RULE_ID: discovery-plan-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: § IV.A, p. 13
+:END:
+#+begin_quote
+A joint discovery plan must be prepared and submitted to the court within 14 days following the Rule 26(f) conference.
+#+end_quote
+Prepare and submit the joint discovery plan within fourteen days after the Rule 26(f) conference unless the Court changes the deadline.
+
+** Disclose initial Rule 26(a)(1) material within fourteen days after Rule 26(f)
+:PROPERTIES:
+:RULE_ID: initial-disclosure-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:CONDITION: unless changed by stipulation or court order
+:LOCATOR: § V.B, p. 18
+:END:
+#+begin_quote
+Disclosures must occur within 14 days after the Rule 26(f) conference, unless the date is changed by stipulation or court order.
+#+end_quote
+Serve the initial disclosures within fourteen days after the Rule 26(f) conference unless the date is changed.
+
+** Serve initial disclosures in writing and signed
+:PROPERTIES:
+:RULE_ID: initial-disclosure-form
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § V.B, p. 18
+:END:
+#+begin_quote
+The disclosure must be in writing, signed and served, unless otherwise ordered by the court.
+#+end_quote
+Initial disclosures must be written, signed, and served unless the Court orders otherwise.
+
+** Make disclosures for parties added after the Rule 26(f) conference within thirty days
+:PROPERTIES:
+:RULE_ID: added-party-disclosure-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: party added after Rule 26(f) conference; service or joinder
+:LOCATOR: § V.C, p. 19
+:END:
+#+begin_quote
+Parties added after the Rule 26(f) conference must make their disclosures within 30 days of their service or joinder in the action.
+#+end_quote
+A party added after the conference must make disclosures within thirty days of service or joinder.
+
+** Supplement or correct disclosures when required information is later acquired
+:PROPERTIES:
+:RULE_ID: supplement-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § VI, p. 22
+:END:
+#+begin_quote
+Rule 26(e)(1) imposes a duty on a person who has made a disclosure under Rule 26(a) to supplement or correct the disclosure or response to include information thereafter acquired.
+#+end_quote
+Update a Rule 26(a) disclosure or response when later-acquired information requires supplementation or correction.
+
+** Confer on discovery disputes in person or by telephone and file a certificate
+:PROPERTIES:
+:RULE_ID: discovery-meet-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § XXII.C, p. 169
+:END:
+#+begin_quote
+“If counsel have offices in the same county, they are to meet in person. If counsel have offices in different counties, they are to confer by telephone. Under no circumstances may the parties satisfy the meet and confer requirement by exchanging written correspondence.” Id. (emphasis added). A certificate of compliance regarding the meet and confer must be filed by the moving party concerning the dispute.
+#+end_quote
+Before a discovery motion, counsel must meet in person if in the same county or by telephone if in different counties; the moving party must file a compliance certificate.
+
+** Complete the discovery conference before moving under Rules 26 through 37
+:PROPERTIES:
+:RULE_ID: discovery-motion-precondition
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § XXII.C, p. 169
+:END:
+#+begin_quote
+“The Court will entertain no motion pursuant to Rules 26 through 37, Fed. R. Civ. P., unless counsel will have previously met and conferred concerning all disputed issues.”
+#+end_quote
+The Court will not entertain a discovery motion until counsel have conferred about every disputed issue.
+
+** Include the request, response, reasons, and specific objections in a discovery joint statement when required
+:PROPERTIES:
+:RULE_ID: discovery-joint-statement-content
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CONDITION: when the assigned magistrate judge requires a joint discovery statement
+:LOCATOR: § XXII.D, pp. 169–170
+:END:
+#+begin_quote
+1.     The exact wording of the document or things requested to be produced or the exact wording of the interrogatory or request for admission asked;
+2.     The exact response to the request by the responding party;
+3.     A statement by the propounding party as to why the documents should be produced or why the interrogatory or request for admission should be answered; and
+4.     A precise statement by the responding party as to the basis for all objections and/or claims of privilege, including the legal basis for all privileges.
+#+end_quote
+If the assigned judge requires a joint statement, include the exact request and response, the requesting party's reasons, and specific legal grounds for objections or privilege.
+
+** Attend an early neutral evaluation within forty-five days after answer in ordinary civil cases
+:PROPERTIES:
+:RULE_ID: ene-timing
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ene-conference
+:VALUE: 45
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: within
+:CONDITION: 60 days in patent cases
+:LOCATOR: § XXI.A, p. 165
+:END:
+#+begin_quote
+requires an Early Neutral Evaluation Conference within 45 days
+of the filing of an answer, except in patent cases where the
+conference is set within 60 days.
+#+end_quote
+Counsel and parties must attend the ENE before the supervising magistrate judge within forty-five days after answer, or within sixty days in patent cases.
+
+** Be prepared to address Rule 26 scheduling and disclosure issues at the ENE
+:PROPERTIES:
+:RULE_ID: ene-rule26-agenda
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ene-conference
+:LOCATOR: § XXI.C, pp. 166–167
+:END:
+#+begin_quote
+Counsel must be prepared to discuss the following at the Early Neutral Evaluation Conference:
+a.    Setting the Rule 26(f) conference;
+b.    Objections to initial disclosure provisions of Rule 26;
+c.    Format of the Rule 26 conference (i.e., in person or telephonic);
+d.    The scheduling of the initial disclosure date;
+e.    The filing date for a discovery plan; and,
+f.    The date for the Case Management Conference.
+#+end_quote
+Counsel should arrive prepared to set the Rule 26(f) conference, discuss disclosure objections and format, and set dates for initial disclosures, the discovery plan, and case management.
 
 * Verification

@@ -17,13 +17,657 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Civil proceedings generally follow the Local Rules and CASD ECF Policies,
+with additional requirements for chambers communications, motions,
+continuances, sealing, and trial preparation. Counsel must observe the
+Court's meet-and-confer, filing, timing, and trial-submission procedures;
+the Court may vary them in an individual case.
 
 * Rules
+
+** No unsolicited letters or emails to chambers
+:PROPERTIES:
+:RULE_ID: no-unsolicited-letters-email
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+Letters or emails to chambers are prohibited unless specifically requested by the Court.
+#+end_quote
+Counsel may send a letter or email to chambers only when the Court requests it.
+
+** Share requested correspondence with all counsel
+:PROPERTIES:
+:RULE_ID: requested-correspondence-copies
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: when the Court requests a letter or email
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+If letters or emails are requested, copies of the same must be simultaneously delivered to all counsel.
+#+end_quote
+When the Court asks for correspondence, counsel must deliver copies to all counsel at the same time.
+
+** No unsolicited faxes to chambers
+:PROPERTIES:
+:RULE_ID: no-unsolicited-faxes
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.B, p. 1
+:END:
+#+begin_quote
+Faxes to chambers are prohibited unless specifically requested by the Court.
+#+end_quote
+Counsel may fax chambers only when the Court requests it.
+
+** Limit calls to chambers to scheduling and calendaring
+:PROPERTIES:
+:RULE_ID: chambers-calls-purpose
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.C, p. 1
+:END:
+#+begin_quote
+Telephone calls to chambers are permitted only for matters such as scheduling and calendaring.
+#+end_quote
+Counsel may call chambers for scheduling or calendaring matters.
+
+** Only knowledgeable counsel of record may call chambers
+:PROPERTIES:
+:RULE_ID: chambers-caller
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.C, p. 1
+:END:
+#+begin_quote
+Only counsel of record with knowledge of the case may contact chambers.
+#+end_quote
+Chambers contact is limited to counsel of record who know the case.
+
+** File documents electronically and submit oversized exhibits in segments
+:PROPERTIES:
+:RULE_ID: electronic-exhibits-segments
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: file in CM/ECF as attachments; if the exhibit exceeds 35 megabytes, segment it into parts no larger than 35 megabytes each
+:LOCATOR: § I.D, pp. 1–2
+:END:
+#+begin_quote
+If the entire exhibit exceeds 35 megabytes, it must be submitted in multiple segments, not to exceed 35 megabytes each.
+#+end_quote
+File documents electronically; an exhibit larger than 35 MB must be split into segments no larger than 35 MB.
+
+** No courtesy copies unless ordered
+:PROPERTIES:
+:RULE_ID: no-courtesy-copies-unless-ordered
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless ordered by the Court
+:LOCATOR: § I.D, p. 2
+:END:
+#+begin_quote
+Courtesy copies must not be provided unless ordered by the Court.
+#+end_quote
+Do not provide chambers courtesy copies absent a court order.
+
+** Law and motion hearings are in person by default
+:PROPERTIES:
+:RULE_ID: in-person-hearing-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § II.A, p. 2
+:END:
+#+begin_quote
+Unless otherwise ordered, all law and motion hearings will be conducted in person in Courtroom 4A of the Edward J. Schwartz U.S. Courthouse, located at 221 West Broadway San Diego, CA 92101.
+#+end_quote
+Absent a different order, parties must attend law and motion hearings in person in Courtroom 4A.
+
+** Confer before requesting remote appearance
+:PROPERTIES:
+:RULE_ID: remote-appearance-confer
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: § II.B, p. 2
+:END:
+#+begin_quote
+If counsel believes there are sufficient grounds to request permission to appear remotely, they must confer with opposing counsel prior to making the request.
+#+end_quote
+Counsel must confer with opposing counsel before seeking remote appearance.
+
+** File remote-appearance request at least seven days before hearing
+:PROPERTIES:
+:RULE_ID: remote-appearance-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § II.B, p. 2
+:END:
+#+begin_quote
+All requests to appear remotely must be made by joint or ex parte motion filed at least 7 calendar days before the scheduled hearing.
+#+end_quote
+Seek remote appearance by joint or ex parte motion no later than seven calendar days before the hearing.
+
+** No recording or rebroadcasting remote proceedings
+:PROPERTIES:
+:RULE_ID: no-recording-remote-proceedings
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: persons granted remote access
+:LOCATOR: § II.C, p. 2
+:END:
+#+begin_quote
+Persons granted remote access to court proceedings by video- or tele-conference are strictly prohibited from photographing, including “screen-shots,” recording, and rebroadcasting the court proceeding.
+#+end_quote
+Remote attendees may not photograph, record, or rebroadcast the proceeding.
+
+** Confer at least seven days before a noticed motion
+:PROPERTIES:
+:RULE_ID: noticed-motion-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: except pro se plaintiff, TRO or preliminary-injunction applications, summary-judgment motions/cross-motions, ex parte applications, and joint motions
+:LOCATOR: § III.A, pp. 2–3
+:END:
+#+begin_quote
+The conference must take place at least 7 days prior to the filing of the motion.
+#+end_quote
+Counsel must discuss a contemplated noticed motion with opposing counsel at least seven days before filing, subject to the listed exceptions.
+
+** State the conference date in the noticed motion
+:PROPERTIES:
+:RULE_ID: noticed-motion-conference-date
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: when conference did not eliminate the need for the motion
+:LOCATOR: § III.A, p. 3
+:END:
+#+begin_quote
+If the parties are unable to reach a resolution that eliminates the need to file the anticipated motion, counsel for the moving party must include in the notice of motion a statement to the following effect: “This motion is made following the conference of counsel that took place on [date].”
+#+end_quote
+If the dispute remains, the moving party must state the date of the conference in the notice.
+
+** Obtain the hearing date before filing a noticed motion and file that day
+:PROPERTIES:
+:RULE_ID: noticed-motion-hearing-date
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.B, p. 3
+:END:
+#+begin_quote
+Counsel must obtain all hearing dates from chambers before filing any noticed motion by calling 619-557-3446. Motion papers MUST be filed and served the same day of obtaining a motion hearing date from chambers.
+#+end_quote
+Obtain the hearing date from chambers first, then file and serve the motion papers that same day.
+
+** Put objections in opposition or reply, not separate statements
+:PROPERTIES:
+:RULE_ID: objections-in-briefing
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:LOCATOR: § III.B, p. 3
+:END:
+#+begin_quote
+Objections relating to the motion should be set forth in the parties’ opposition or reply. Separate statements of objections will NOT be allowed.
+#+end_quote
+Raise objections in the opposition or reply; separate objection statements are disallowed.
+
+** Obtain leave before filing a sur-reply
+:PROPERTIES:
+:RULE_ID: surreply-leave
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: § III.B, p. 3
+:END:
+#+begin_quote
+The parties must obtain leave of Court by filing an ex parte request before filing any sur-replies.
+#+end_quote
+A party must obtain leave through an ex parte request before filing a sur-reply.
+
+** Submit supplemental authority seven days before argument
+:PROPERTIES:
+:RULE_ID: supplemental-authority-deadline
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § III.C, p. 3
+:END:
+#+begin_quote
+Lengthy presentations are discouraged, and supplemental authority must be submitted 7 days in advance of the hearing, with notice to all other counsel or unrepresented parties.
+#+end_quote
+Submit supplemental authority seven days before the hearing and notify all other counsel and unrepresented parties.
+
+** Seek leave before filing separate statements of fact
+:PROPERTIES:
+:RULE_ID: separate-facts-leave
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: unless leave is granted under CivLR 7.1.f.1
+:LOCATOR: § III.G, p. 4
+:END:
+#+begin_quote
+Separate Statements of Fact must not be filed unless leave of Court has been granted pursuant to CivLR 7.1.f.1.
+#+end_quote
+Do not file a separate statement of fact without leave.
+
+** Limit reconsideration motion to ten pages without exhibits
+:PROPERTIES:
+:RULE_ID: reconsideration-length
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: § III.H.3, p. 4
+:END:
+#+begin_quote
+The motion for reconsideration must be no more than 10 pages in length and may not include attachments or exhibits;
+#+end_quote
+A reconsideration motion is capped at ten pages and may not include attachments or exhibits.
+
+** Do not repeat arguments already decided in reconsideration motion
+:PROPERTIES:
+:RULE_ID: reconsideration-no-reargument
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.H.4, p. 4
+:END:
+#+begin_quote
+The motion for reconsideration will specifically address the federal standard applicable to motions for reconsideration, and will not reallege arguments previously considered and ruled upon by the Court;
+#+end_quote
+Address the federal reconsideration standard and do not reallege arguments already considered and decided.
+
+** Bring expert qualification or testimony motions by the dispositive-motion cutoff
+:PROPERTIES:
+:RULE_ID: daubert-cutoff
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:ANCHOR: motion-cutoff
+:RELATION: before
+:LOCATOR: § III.I, p. 5
+:END:
+#+begin_quote
+Motions addressing the qualifications or testimony of a proposed expert must be brought by the dispositive motion hearing cut-off. They will not be entertained as motions in limine.
+#+end_quote
+File Daubert motions by the dispositive motion hearing cutoff; do not present them as motions in limine.
+
+** Submit agreements requiring approval as joint motions
+:PROPERTIES:
+:RULE_ID: agreements-joint-motion
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.A, p. 5
+:END:
+#+begin_quote
+Agreements of counsel for which court approval is sought must be submitted as a joint motion.
+#+end_quote
+Submit agreements that need court approval as a joint motion.
+
+** Confer and file continuance motions at least seven days before the date
+:PROPERTIES:
+:RULE_ID: joint-continuance-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § IV.C, pp. 5–6
+:END:
+#+begin_quote
+Parties must meet and confer to discuss the requested change to any date or deadline before contacting the Court. Requests to continue or reschedule a conference, hearing, briefing schedule, or other date or deadline must be made by a motion filed no less than 7 days prior to the date the parties seek to change
+#+end_quote
+Confer before contacting the Court and file a continuance motion at least seven days before the date to be changed.
+
+** Include the listed details and declaration with continuance motions
+:PROPERTIES:
+:RULE_ID: continuance-motion-details
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief declaration
+:CONDITION: continuance request filed fewer than seven days before date must address excusable neglect
+:LOCATOR: § IV.C, pp. 5–6
+:END:
+#+begin_quote
+Such a motion must be supported by a detailed declaration, explaining the specific reasons and averring that the meet and confer requirement was met.
+#+end_quote
+Support the motion with a detailed declaration stating the specific reasons and confirming the conference; include the six listed date, cause, history, impact, and conference details.
+
+** Email proposed orders with joint motions in Word
+:PROPERTIES:
+:RULE_ID: joint-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § IV.D, p. 6
+:END:
+#+begin_quote
+Proposed orders must be submitted simultaneously with the filing of all joint motions. The proposed order should be emailed to efile_battaglia@casd.uscourts.gov in Word. Proposed orders must not be submitted or filed on CM/ECF.
+#+end_quote
+Email the Word proposed order when filing a joint motion; do not file it on CM/ECF.
+
+** Confer and document efforts before filing an ex parte motion
+:PROPERTIES:
+:RULE_ID: ex-parte-conference-declaration
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § V.A, p. 6
+:END:
+#+begin_quote
+Before filing any ex parte motion, counsel must contact the opposing party to meet and confer regarding the subject of the ex parte motion. All ex parte motions must be accompanied by a declaration from counsel documenting: (1) efforts to contact opposing counsel; (2) counsel’s meet and confer efforts; and (3) opposing counsel’s position regarding the ex parte motion.
+#+end_quote
+Before filing, counsel must confer with the other side and attach a declaration documenting contact efforts, the conference, and the opposing position.
+
+** Email proposed order with ex parte motion
+:PROPERTIES:
+:RULE_ID: ex-parte-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application proposed-order
+:LOCATOR: § V.A, p. 6
+:END:
+#+begin_quote
+Proposed orders must be submitted simultaneously with the filing of all ex parte motions. The proposed order should be emailed to efile_battaglia@casd.uscourts.gov in Word. Proposed orders must not be submitted or filed on CM/ECF.
+#+end_quote
+Email the Word proposed order with the ex parte filing and do not submit it on CM/ECF.
+
+** Serve ex parte motions by an authorized method
+:PROPERTIES:
+:RULE_ID: ex-parte-service
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § V.A, p. 6
+:END:
+#+begin_quote
+Any ex parte motion filed with the Court must be served on opposing counsel via facsimile, electronic mail with return receipt requested, or overnight mail.
+#+end_quote
+Serve an ex parte motion by fax, email with return receipt requested, or overnight mail.
+
+** File an opposition to sealing within seven days
+:PROPERTIES:
+:RULE_ID: seal-opposition-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § VII.C, p. 8
+:END:
+#+begin_quote
+must be filed within 7 days of the motion to seal’s filing.
+#+end_quote
+File an opposition or notice of non-opposition within seven days after a sealing motion.
+
+** File a reply to sealing opposition within three days; no sur-reply
+:PROPERTIES:
+:RULE_ID: seal-reply-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § VII.D, p. 9
+:END:
+#+begin_quote
+Any reply must be filed within 3 days of the filing of the opposition. No sur-reply will be accepted.
+#+end_quote
+File a reply within three days after the opposition; no sur-reply is accepted.
+
+** Brief temporary restraining order motions
+:PROPERTIES:
+:RULE_ID: tro-briefing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: temporary restraining order motion
+:LOCATOR: § VIII, p. 9
+:END:
+#+begin_quote
+All motions for temporary restraining orders must be briefed.
+#+end_quote
+A TRO motion must be accompanied by briefing.
+
+** Limit civil motions in limine to five per side, one subject each, and five pages
+:PROPERTIES:
+:RULE_ID: civil-limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: pages
+:CONDITION: maximum five motions per side; each motion and opposition is limited to five pages, with attachments also capped at five pages
+:LOCATOR: § IX.B.1, p. 10
+:END:
+#+begin_quote
+Each side is allowed a maximum of 5 motions in limine. Each motion must be limited to a single subject. Each motion and each opposition are limited to 5 pages in length. Attachments are also limited to a maximum of 5 pages for any motion or opposition;
+#+end_quote
+Each side may file no more than five single-subject motions in limine; motions, oppositions, and attachments have separate five-page limits.
+
+** Confer before filing motions in limine and confirm the effort
+:PROPERTIES:
+:RULE_ID: limine-confer-certify
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § IX.B.2–3, p. 10
+:END:
+#+begin_quote
+Prior to filing motions in limine, counsel must meet and confer and discuss their intended motions in attempt to resolve issues without court intervention, as appropriate;
+#+end_quote
+Counsel must meet and confer before filing and confirm the good-faith effort in the motion papers.
+
+** Limit motions in limine to evidentiary issues
+:PROPERTIES:
+:RULE_ID: limine-scope
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § IX.B.4, p. 10
+:END:
+#+begin_quote
+Motions in limine must be limited in scope to evidentiary issues where attempts to unring the bell would be unduly prejudicial or futile. Motions for judgment on the pleadings, summary judgment or summary adjudication, Daubert, and leave to amend or for bifurcation are not proper in limine motions;
+#+end_quote
+Use motions in limine only for evidentiary issues where later correction would be unduly prejudicial or futile; the listed dispositive and procedural motions are improper.
+
+** File trial briefs seven days before trial, limited to 25 pages without attachments
+:PROPERTIES:
+:RULE_ID: trial-brief-limit
+:TOPIC: page-limit
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 25
+:UNIT: pages
+:CONDITION: may file seven days before trial; no attachments or exhibits
+:LOCATOR: § IX.C, p. 10
+:END:
+#+begin_quote
+The parties may file trial briefs 7 days prior to the date of trial. Trial briefs are limited to 25 pages. Attachments or exhibits may not be appended.
+#+end_quote
+Parties may file a trial brief seven days before trial, up to 25 pages, without attachments or exhibits.
+
+** Submit proposed voir dire questions seven days before trial
+:PROPERTIES:
+:RULE_ID: civil-voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IX.D, p. 10
+:END:
+#+begin_quote
+If counsel wish to expand the scope of the judge’s initial voir dire, they may file proposed voir dire questions no later than 7 days before the date of trial, unless otherwise ordered by the Court.
+#+end_quote
+To expand the Court's initial voir dire, file proposed questions at least seven days before trial.
+
+** Keep attorney voir dire supplemental and do not precondition the jury
+:PROPERTIES:
+:RULE_ID: civil-voir-dire-conduct
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: § IX.D, p. 10
+:END:
+#+begin_quote
+Attorney conducted voir dire should be supplemental and not duplicative of the Court’s questions. The limited attorney voir dire should be directed to follow up on answers to the questions asked by the judge and should be calculated to discover bias or prejudice with regard to circumstances of a particular case. No attempts to use the questioning to precondition the jury to a party’s case will be allowed.
+#+end_quote
+Counsel's voir dire must supplement the Court's questions, follow up to detect case-specific bias, and may not precondition jurors.
+
+** File proposed jury instructions and verdict forms with the joint pretrial order
+:PROPERTIES:
+:RULE_ID: civil-jury-instructions-filing
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:LOCATOR: § IX.E, pp. 10–11
+:END:
+#+begin_quote
+The parties must file proposed jury instructions and verdict forms with their joint pretrial conference order, unless otherwise ordered by the Court and email a copy in Word to efile_battaglia@casd.uscourts.gov.
+#+end_quote
+File proposed instructions and verdict forms with the joint pretrial conference order and email a Word copy to chambers.
+
+** Confer and submit agreed and disputed jury instructions separately
+:PROPERTIES:
+:RULE_ID: civil-instructions-joint-set
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:LOCATOR: § IX.E, p. 11
+:END:
+#+begin_quote
+Counsel must meet and confer and submit a joint set of agreed jury instructions. Counsel must also submit a separate set of any instructions they propose to which there is an objection.
+#+end_quote
+Submit a joint set of agreed instructions and a separate set of instructions that are objected to.
+
+** File witness and exhibit lists seven days before trial
+:PROPERTIES:
+:RULE_ID: civil-trial-lists-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IX.F, p. 11
+:END:
+#+begin_quote
+The parties must file witness and exhibit lists 7 days prior to the date of the trial, unless otherwise ordered by the Court.
+#+end_quote
+File both lists at least seven days before trial unless the Court orders otherwise.
+
+** Do not pass exhibits among jurors during trial
+:PROPERTIES:
+:RULE_ID: no-passing-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IX.I–J, p. 11
+:END:
+#+begin_quote
+Exhibits may not be passed among the jury during trial.
+#+end_quote
+Counsel may not circulate exhibits among jurors during trial.
+
+** Prepare jury and record thumb drives with exhibit contents
+:PROPERTIES:
+:RULE_ID: trial-exhibit-thumb-drives
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:LOCATOR: § IX.I, p. 11
+:END:
+#+begin_quote
+Counsel are jointly responsible for creating one thumb drive of all admitted exhibits to be given to the jury for deliberation. A table of contents of the exhibits on the thumb drive must be submitted by counsel as well.
+#+end_quote
+Counsel jointly prepare a thumb drive of admitted exhibits for the jury and submit its table of contents; also prepare a drive of marked but unadmitted and illustrative exhibits.
 
 * Verification
