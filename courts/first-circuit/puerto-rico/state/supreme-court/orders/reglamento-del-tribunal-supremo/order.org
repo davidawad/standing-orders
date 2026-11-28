@@ -17,13 +17,667 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The regulation governs original-jurisdiction petitions, appeals, certiorari, motions, briefs, appendices, service, oral argument, and deadlines before the Puerto Rico Supreme Court. It specifies filing deadlines and required contents for appellate matters, sets page and copy limits, and prescribes formatting and service methods. Parties seeking extensions or reconsideration must meet strict timing and content requirements.
 
 * Rules
+** Original-jurisdiction petition must contain four ordered sections and index
+:PROPERTIES:
+:RULE_ID: original-petition-content
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-writ
+:CASE_TYPES: all
+:LOCATOR: Regla 16(c), p. 32
+:END:
+#+begin_quote
+Cualquier petición para que el Tribunal expida uno de los autos señalados contendrá las siguientes partes numeradas, en el mismo orden que aquí se dispone: (1) las citas de las disposiciones legales que justifican invocar la jurisdicción original del Tribunal; (2) un breve resumen de los hechos relevantes a la petición; (3) un señalamiento breve y conciso de las cuestiones de derecho planteadas en la petición, y (4) la argumentación de las cuestiones planteadas.
+#+end_quote
+An original-jurisdiction petition must include the jurisdictional citations, concise facts, legal questions, and argument in that order.
+
+** Original-jurisdiction petition limited to twenty-five pages excluding appendix
+:PROPERTIES:
+:RULE_ID: original-petition-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-writ
+:VALUE: 25
+:UNIT: pages
+:CONDITION: appendix excluded
+:LOCATOR: Regla 16(c), p. 32
+:END:
+#+begin_quote
+La petición no excederá de veinticinco (25) 12 páginas, el apéndice exclusive.
+#+end_quote
+The regulation sets a 25-page limit for an original-jurisdiction petition, excluding its appendix.
+
+** Original-jurisdiction petition may not use a separate authorities memorandum
+:PROPERTIES:
+:RULE_ID: no-separate-authorities-original
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Regla 16(d), p. 32
+:END:
+#+begin_quote
+No se permitirá la presentación de un memorando de autoridades por separado, por lo que se debe incluir la argumentación y los fundamentos de derecho en el mismo cuerpo de la petición.
+#+end_quote
+Include legal authorities and argument in the petition itself rather than in a separate memorandum.
+
+** Original-jurisdiction petitioner serves affected parties
+:PROPERTIES:
+:RULE_ID: serve-original-jurisdiction-parties
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-writ
+:LOCATOR: Regla 16(g), p. 33
+:END:
+#+begin_quote
+En estos recursos extraordinarios, la parte peticionaria emplazará a todas las partes afectadas en conformidad con las disposiciones pertinentes de las Reglas de Procedimiento Civil.
+#+end_quote
+The petitioner must serve all affected parties under the applicable civil procedure rules.
+
+** Appeal must be filed within thirty days, or sixty days in specified government cases
+:PROPERTIES:
+:RULE_ID: appeal-filing-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-deadlines
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 17(a), p. 34
+:END:
+#+begin_quote
+La apelación de una sentencia en un caso proveniente del Tribunal de Apelaciones se formalizará presentando un escrito de apelación en la Secretaría del Tribunal Supremo dentro del término jurisdiccional de treinta (30) días a partir del archivo en autos de copia de la notificación de la sentencia de la cual se apela.
+#+end_quote
+An appeal from the Court of Appeals must be filed in the Supreme Court clerk’s office within 30 days of notice being entered. In specified civil cases involving the Commonwealth, municipalities, officials, or instrumentalities, the period is 60 days.
+
+** Appeal notice to parties and Court of Appeals
+:PROPERTIES:
+:RULE_ID: appeal-service
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-notice
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 72
+:UNIT: hours
+:LOCATOR: Regla 17(b), p. 34
+:END:
+#+begin_quote
+La parte apelante será responsable de notificar el escrito de apelación a todas las demás partes en la forma prescrita en la Regla 39 de este Reglamento.
+
+Asimismo, deberá notificar al Tribunal de Apelaciones con copia del recurso presentado, sin el apéndice, debidamente sellada y con la fecha y hora de presentación, dentro del término de setenta y dos (72) horas.
+#+end_quote
+The appellant serves all other parties under Rule 39 and sends the Court of Appeals a stamped copy without the appendix within 72 hours.
+
+** Appeal brief limited to twenty-five pages
+:PROPERTIES:
+:RULE_ID: appeal-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:VALUE: 25
+:UNIT: pages
+:CONDITION: index and appendix excluded
+:LOCATOR: Regla 17(d)(4), p. 37
+:END:
+#+begin_quote
+El escrito no podrá tener más de veinticinco (25) páginas, excluyendo el índice y el apéndice.
+#+end_quote
+An appeal brief may not exceed 25 pages, excluding the index and appendix.
+
+** Appeal brief filed in one original and ten copies
+:PROPERTIES:
+:RULE_ID: appeal-copy-count
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:VALUE: 10
+:UNIT: copies
+:LOCATOR: Regla 17(d)(4), p. 37
+:END:
+#+begin_quote
+Se presentará un (1) original y diez (10) copias.
+#+end_quote
+File an original and ten copies of the appeal brief.
+
+** Appeal appendix includes specified lower-court filings and orders
+:PROPERTIES:
+:RULE_ID: appeal-appendix-required-record
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:LOCATOR: Regla 17(d)(5), pp. 37-38
+:END:
+#+begin_quote
+Se acompañará al escrito de apelación un apéndice que cumplirá con lo dispuesto en la Regla 34 de este Reglamento y contendrá una copia exacta y completa de los documentos siguientes:
+#+end_quote
+The appeal must include a Rule 34 appendix containing exact and complete copies of the enumerated record materials, including the challenged judgment and notice.
+
+** No separate authorities memorandum for appeal
+:PROPERTIES:
+:RULE_ID: no-separate-authorities-appeal
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:LOCATOR: Regla 17(f), p. 38
+:END:
+#+begin_quote
+No se permitirá la presentación de un memorando de autoridades por separado. Deberá incluirse la argumentación y los fundamentos de derecho en el mismo cuerpo del escrito de apelación.
+#+end_quote
+Include argument and legal authorities in the appeal brief rather than filing a separate memorandum.
+
+** Appellant’s appeal brief due within thirty days
+:PROPERTIES:
+:RULE_ID: appellant-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 19(a), p. 39
+:END:
+#+begin_quote
+Dentro de los treinta (30) días del recibo de la notificación a que hace referencia la Regla 35(c), la parte apelante presentará al Tribunal su alegato, el cual deberá cumplir con las disposiciones de la Regla 33.
+#+end_quote
+The appellant must submit its brief within 30 days after receiving the notice specified in Rule 35(c).
+
+** Appellee’s appeal brief due within thirty days of appellant’s brief
+:PROPERTIES:
+:RULE_ID: appellee-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 19(b), p. 39
+:END:
+#+begin_quote
+Dentro de los treinta (30) días del recibo de la copia del alegato de la parte apelante, la parte apelada presentará al Tribunal su alegato, el cual también cumplirá con las disposiciones de la Regla 33.
+#+end_quote
+The appellee must submit its brief within 30 days after receiving the appellant’s brief.
+
+** Certiorari filing deadlines depend on the type of challenged decision
+:PROPERTIES:
+:RULE_ID: certiorari-filing-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-deadlines
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: cert-petition
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 20(a)-(b), pp. 40-41
+:END:
+#+begin_quote
+Para revisar una sentencia emitida por el Tribunal de Apelaciones en un recurso de apelación, el recurso se formalizará mediante la presentación de la solicitud dentro de un término de treinta (30) días a partir del archivo en autos de copia de la notificación de la sentencia de la cual se recurre.
+#+end_quote
+Certiorari deadlines vary by decision type: many are 30 days, specified government civil cases are 60 days, and the specified municipal special appeal is 10 days. Strict-compliance periods allow exceptions only when special circumstances are explained in the petition.
+
+** Certiorari petition served on Court of Appeals within seventy-two hours
+:PROPERTIES:
+:RULE_ID: certiorari-notice-to-appeals-court
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-notice
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: cert-petition
+:VALUE: 72
+:UNIT: hours
+:LOCATOR: Regla 20(d), p. 41
+:END:
+#+begin_quote
+La parte peticionaria deberá notificar con copia del recurso, sin el apéndice, debidamente sellado con la fecha y hora de su presentación a la Secretaría del Tribunal de Apelaciones, dentro de las setenta y dos (72) horas siguientes a la presentación de la solicitud.
+#+end_quote
+Within 72 hours after filing, the petitioner serves the Court of Appeals clerk with a stamped copy of the petition without its appendix.
+
+** Certiorari petition served on parties within the filing period
+:PROPERTIES:
+:RULE_ID: certiorari-notice-to-parties
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-notice
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: cert-petition
+:LOCATOR: Regla 20(e), p. 41
+:END:
+#+begin_quote
+La parte peticionaria notificará la solicitud de certiorari, debidamente sellada con la fecha y hora de presentación, a los abogados y las abogadas de récord o, en su defecto, a las partes dentro del término dispuesto para la presentación del recurso.
+#+end_quote
+The petitioner must serve counsel of record or unrepresented parties with a stamped copy within the petition filing period.
+
+** Certiorari petition limited to twenty-five pages and filed in ten copies
+:PROPERTIES:
+:RULE_ID: certiorari-page-and-copy-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: cert-petition
+:VALUE: 25
+:UNIT: pages
+:CONDITION: index and appendix excluded; one original and ten copies
+:LOCATOR: Regla 20(f), p. 41
+:END:
+#+begin_quote
+El escrito no podrá tener más de veinticinco (25) páginas, excluyendo el índice y el apéndice. Se presentarán un (1) original y diez (10) copias.
+#+end_quote
+The petition is limited to 25 pages, excluding index and appendix, and requires an original plus ten copies.
+
+** Certiorari opposition due within ten days and limited to twenty-five pages
+:PROPERTIES:
+:RULE_ID: certiorari-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: brief-in-opposition
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 20(l), p. 45
+:END:
+#+begin_quote
+Dentro de los diez (10) días siguientes a la notificación de la solicitud de certiorari, las demás partes podrán presentar sus memorandos en oposición a la expedición del auto. Tales memorandos no excederán las veinticinco (25) páginas, exclusive de la certificación de notificación, del índice y del apéndice, salvo que el Tribunal autorice un número mayor de páginas conforme a lo dispuesto en la Regla 40(f) de este Reglamento.
+#+end_quote
+Other parties may oppose issuance within 10 days after notice; the opposition is limited to 25 pages, excluding the stated materials, absent court authorization.
+
+** Filing a civil certiorari petition does not stay proceedings
+:PROPERTIES:
+:RULE_ID: certiorari-no-automatic-stay
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: cert-petition
+:CASE_TYPES: civil
+:LOCATOR: Regla 20(j)(1), p. 45
+:END:
+#+begin_quote
+La presentación de una solicitud de certiorari no suspenderá los procedimientos ante el Tribunal de Apelaciones o el Tribunal de Primera Instancia, salvo una orden en contrario expedida por el Tribunal Supremo, a iniciativa propia o a solicitud de parte.
+#+end_quote
+Filing a civil certiorari petition does not stay proceedings in either lower court unless the Supreme Court orders a stay.
+
+** Certiorari petitioner brief due within thirty days
+:PROPERTIES:
+:RULE_ID: certiorari-petitioner-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 21(a), p. 45
+:END:
+#+begin_quote
+La parte peticionaria presentará al Tribunal su alegato dentro de los treinta (30) días posteriores al recibo de la notificación a que hace referencia la Regla 35(c).
+#+end_quote
+The petitioner must submit its brief within 30 days after receiving the notice specified in Rule 35(c).
+
+** Certiorari respondent brief due within thirty days of petitioner’s brief
+:PROPERTIES:
+:RULE_ID: certiorari-respondent-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answering-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 21(b), p. 45
+:END:
+#+begin_quote
+La parte recurrida presentará al Tribunal su alegato dentro de los treinta (30) días posteriores al recibo de la copia del alegato de la parte peticionaria.
+#+end_quote
+The respondent must submit its brief within 30 days after receiving the petitioner’s brief.
+
+** Motions must be served and certify service
+:PROPERTIES:
+:RULE_ID: motion-service
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-notice
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Regla 31(c), p. 58
+:END:
+#+begin_quote
+Todas las mociones serán notificadas a las demás partes, y dicha notificación se hará constar al presentarla al Tribunal.
+#+end_quote
+Serve every motion on the other parties and state that service in the filing.
+
+** Motion responses due within ten days
+:PROPERTIES:
+:RULE_ID: motion-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 31(d), p. 58
+:END:
+#+begin_quote
+Cualquier parte que desee expresarse a favor o en contra de una moción para algún remedio, deberá hacerlo dentro de los diez (10) días de la notificación antes dicha.
+#+end_quote
+A party wishing to support or oppose a motion must respond within 10 days of notice.
+
+** Motions limited to ten pages
+:PROPERTIES:
+:RULE_ID: motion-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: Regla 31(e), p. 58
+:END:
+#+begin_quote
+Ninguna moción deberá exceder las diez (10) páginas.
+#+end_quote
+A motion may not exceed 10 pages.
+
+** Nonurgent interim relief requested by motion; urgent aid follows Rule 28
+:PROPERTIES:
+:RULE_ID: nonurgent-interim-relief-motion
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: requested interim relief is not urgent within Rule 28
+:LOCATOR: Regla 31(a), p. 58
+:END:
+#+begin_quote
+Cuando en un caso presentado ante este Tribunal una parte interese alguna providencia interlocutoria que no tiene la urgencia que exige la Regla 28, podrá solicitarla mediante una moción.
+#+end_quote
+A party seeking interim relief that does not meet Rule 28 urgency may request it by motion in the main case.
+
+** Auxiliary-jurisdiction motion to stop a hearing filed at least five days before
+:PROPERTIES:
+:RULE_ID: emergency-motion-hearing-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: motion seeks to halt a scheduled hearing, unless just cause shown
+:LOCATOR: Regla 28(c), p. 56
+:END:
+#+begin_quote
+Cuando una parte solicite una orden en auxilio de jurisdicción con la intención de paralizar la celebración de una vista, la orden deberá presentarse no más tarde de cinco (5) días antes de la fecha pautada para la vista cuya celebración se pretende paralizar, excepto que se demuestre una causa justificada.
+#+end_quote
+An application to halt a scheduled hearing must be filed no later than five days before it, absent a showing of just cause.
+
+** Auxiliary-jurisdiction application served on affected persons
+:PROPERTIES:
+:RULE_ID: emergency-motion-service
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: Regla 28(f), p. 57
+:END:
+#+begin_quote
+Llevará el mismo epígrafe del caso principal y deberá ser notificada a las demás partes y a cualquier persona contra quien se solicite un remedio haciéndose constar el hecho de la notificación en la solicitud que se presente al Tribunal.
+#+end_quote
+The application uses the main case caption and must be served on other parties and anyone against whom relief is sought, with service noted in the application.
+
+** Appendix documents are consecutively numbered and chronologically ordered
+:PROPERTIES:
+:RULE_ID: appendix-organization
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Regla 34(a)-(b), p. 61
+:END:
+#+begin_quote
+Todas las páginas del apéndice se numerarán consecutivamente y los documentos se ordenarán cronológicamente, según van mencionándose en el cuerpo del escrito.
+#+end_quote
+Number appendix pages consecutively and arrange documents chronologically in the order they are cited; an appendix with multiple documents needs an index.
+
+** Appendix includes documents establishing jurisdiction and notice dates
+:PROPERTIES:
+:RULE_ID: appendix-jurisdiction-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Regla 34(c), p. 61
+:END:
+#+begin_quote
+El apéndice contendrá copia de todos aquellos documentos necesarios para establecer de manera fehaciente la jurisdicción del Tribunal, en los cuales deberán constar en forma legible la fecha y la hora de presentación según fueron selladas por la Secretaría del Tribunal correspondiente, y contendrá, además, constancia de la fecha de notificación del archivo en autos de copia de la notificación de la sentencia, de la resolución o de la orden.
+#+end_quote
+Appendices must include legible, stamped jurisdictional documents and proof of the date notice of the challenged decision was entered.
+
+** Serve filings on counsel or unrepresented parties within the applicable appeal period
+:PROPERTIES:
+:RULE_ID: general-service-of-filings
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-notice
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Regla 39(a), pp. 63-64
+:END:
+#+begin_quote
+todo recurso que se presente a este Tribunal se notificará a los abogados o a las abogadas de las demás partes, o a las partes mismas si no estuviesen representadas por abogado o abogada, y se hará constar el hecho de la notificación en el propio escrito que se presente al Tribunal.
+#+end_quote
+Serve a filing on counsel for each other party or on an unrepresented party and certify service in the filing. Rule 39 permits certified mail, similar personal delivery with acknowledgment, or email, within the applicable filing period.
+
+** Serve later filings simultaneously and certify method
+:PROPERTIES:
+:RULE_ID: service-of-subsequent-filings
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-notice
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Regla 39(b), p. 64
+:END:
+#+begin_quote
+Cualquier escrito posterior que se presente se notificará simultáneamente a las partes. En el escrito se certificará la forma como se haya efectuado la notificación.
+#+end_quote
+Serve later filings on the parties at the same time they are filed and certify the service method.
+
+** Supreme Court filings use specified 12-point fonts, double spacing, and legal paper
+:PROPERTIES:
+:RULE_ID: filing-font-and-page-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Regla 40(b), p. 64
+:END:
+#+begin_quote
+Todo escrito que se presente a este Tribunal se hará en letra impresa del estilo Times New Roman, Courier New o Arial en tamaño 12, o su equivalente en cualquier programa de procesamiento de palabras, a doble espacio, en papel tamaño legal (8 1/2″ x 14″), por un solo lado del papel, con un margen izquierdo no menor de 1/2″ y un margen derecho no menor de 1/2″.
+#+end_quote
+Use 12-point Times New Roman, Courier New, Arial, or equivalent; double-space on one-sided legal-size paper with margins of at least one-half inch.
+
+** General filings submitted in original and ten copies
+:PROPERTIES:
+:RULE_ID: general-copy-count
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: copies
+:LOCATOR: Regla 40(d), pp. 65-66
+:END:
+#+begin_quote
+La presentación de todo documento ante el Tribunal se hará en original y diez (10) copias, claramente legibles, que podrán ser fotocopias o de máquinas reproductoras.
+#+end_quote
+Submit each document in one original and ten legible copies, subject to the rule’s enumerated exceptions.
+
+** Incorporate and discuss authorities in the filing, not a separate memorandum
+:PROPERTIES:
+:RULE_ID: no-separate-authorities
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Regla 40(g), p. 66
+:END:
+#+begin_quote
+El Secretario o la Secretaria no aceptará ni permitirá que se presente un memorando de autoridades por separado en apoyo de un escrito. Las autoridades pertinentes deben incorporarse y discutirse siempre dentro del cuerpo de los respectivos escritos.
+#+end_quote
+Authorities must appear and be discussed in the filing itself; a separate supporting memorandum is not accepted.
+
+** Amicus brief may be filed with all parties’ consent
+:PROPERTIES:
+:RULE_ID: amicus-consent
+:TOPIC: other
+:PROPOSED_TOPIC: amicus-briefs
+:MODALITY: requires
+:SUBJECT: amicus
+:APPLIES_TO: amicus-brief
+:LOCATOR: Regla 43(a), p. 70
+:END:
+#+begin_quote
+En todo recurso de certiorari, apelación, jurisdicción original o certificación se podrá presentar un escrito de amicus curiae si consta el consentimiento de todas las partes.
+#+end_quote
+An amicus may file a brief with the consent of all parties.
+
+** Without unanimous consent, amicus must move for leave with its brief
+:PROPERTIES:
+:RULE_ID: amicus-leave-motion
+:TOPIC: other
+:PROPOSED_TOPIC: amicus-briefs
+:MODALITY: requires
+:SUBJECT: amicus
+:APPLIES_TO: amicus-brief
+:LOCATOR: Regla 43(b)-(c), p. 70
+:END:
+#+begin_quote
+Cuando no conste el consentimiento escrito de todas las partes, quien interese presentar un escrito de amicus curiae podrá solicitarlo mediante una moción escrita acompañada del escrito correspondiente.
+#+end_quote
+Without written consent from all parties, the proposed amicus must request leave by written motion accompanied by its brief.
+
+** Amicus brief limited to twenty pages
+:PROPERTIES:
+:RULE_ID: amicus-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: amicus
+:APPLIES_TO: amicus-brief
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: Regla 43(e), p. 70
+:END:
+#+begin_quote
+El escrito de amicus curiae no podrá tener más de veinte (20) páginas, excluyendo el índice y el apéndice, si aplica. Se presentarán un (1) original y diez (10) copias.
+#+end_quote
+An amicus brief may not exceed 20 pages excluding the index and appendix.
+
+** Amicus may not file reply absent court permission
+:PROPERTIES:
+:RULE_ID: amicus-reply-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: amicus
+:APPLIES_TO: reply-brief
+:LOCATOR: Regla 43(f), p. 71
+:END:
+#+begin_quote
+El compareciente como amicus curiae no podrá presentar una réplica, salvo con el permiso del Tribunal.
+#+end_quote
+An amicus may not file a reply unless the court permits it.
+
+** Reconsideration motion due within ten business days and limited to ten pages
+:PROPERTIES:
+:RULE_ID: reconsideration-deadline-and-length
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 45(a)-(b), pp. 71-72
+:END:
+#+begin_quote
+Toda moción de reconsideración deberá presentarse dentro del plazo jurisdiccional de diez días laborables mencionado en el inciso (a) de esta regla y no deberá exceder de diez páginas.
+#+end_quote
+A reconsideration motion is due within the jurisdictional 10-business-day period and may not exceed 10 pages.
+
+** Reconsideration motion cannot use separate authorities or request extension
+:PROPERTIES:
+:RULE_ID: reconsideration-no-memo-or-extension
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Regla 45(b), p. 72
+:END:
+#+begin_quote
+No se aceptará un memorando de autoridades por separado ni una petición de prórroga para fundamentar una reconsideración presentada.
+#+end_quote
+A reconsideration motion cannot be supported by a separate authorities memorandum or a request for more time to provide its grounds.
+
+** Extension request received at least three business days before deadline
+:PROPERTIES:
+:RULE_ID: extension-request-timing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: business days; no extension for a jurisdictional or expressly nonextendable deadline
+:LOCATOR: Regla 48(b), p. 73
+:END:
+#+begin_quote
+Cualquier solicitud de prórroga deberá recibirse en el Tribunal no menos de tres (3) días laborables antes de expirar el plazo cuya prórroga se solicite.
+#+end_quote
+The court must receive an extension request at least three business days before the deadline; extensions are unavailable for jurisdictional or expressly nonextendable periods.
+
+** Extension motions must state concrete facts
+:PROPERTIES:
+:RULE_ID: extension-factual-showing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:LOCATOR: Regla 48(d), p. 73
+:END:
+#+begin_quote
+Las mociones de prórroga deben fundamentarse con hechos concretos y no con meras generalizaciones. Como regla general, el exceso de trabajo del abogado o la abogada no se considerará una razón adecuada para justificar una prórroga.
+#+end_quote
+An extension motion must provide concrete facts; counsel’s workload generally is not an adequate reason.
+
+** Filing deadline expires at 5:00 p.m. unless court extends filing access
+:PROPERTIES:
+:RULE_ID: filing-deadline-hour
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: absent court mechanisms extending filing access
+:LOCATOR: Regla 48(a), p. 73
+:END:
+#+begin_quote
+el plazo vencerá a las cinco de la tarde (5:00 p.m.) del día correspondiente, a menos que el Tribunal implante mecanismos para ampliar el horario de apertura o acceso del Tribunal, en cuyo caso el término se extenderá hasta las doce de la noche (12:00 a.m.) del día correspondiente al vencimiento del término.
+#+end_quote
+Filing deadlines expire at 5:00 p.m., or midnight if the court has implemented extended access mechanisms.
 
 * Verification
