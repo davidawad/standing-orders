@@ -17,13 +17,279 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These procedures govern electronic filing in the Federal Circuit and explain registration, account maintenance, filing, payment, privacy, service, and document-format requirements. Attorneys generally must file electronically and maintain accurate contact details and secure credentials. Filings must comply with PDF, redaction, service, and signature rules; the Clerk's Office may require correction or strike noncompliant submissions.
 
 * Rules
+** Attorneys must register and file electronically unless exempt
+:PROPERTIES:
+:RULE_ID: attorney-electronic-filing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless specifically exempted or unrepresented
+:LOCATOR: § II.A, p. 4
+:END:
+#+begin_quote
+Effective May 17, 2012, electronic filing is mandatory for attorneys filing in the Federal Circuit, unless they are granted a specific exemption or are unrepresented (pro se) parties.
+#+end_quote
+Attorneys must file through CM/ECF unless the court grants an exemption.
+
+** Attorneys appearing before the court must register
+:PROPERTIES:
+:RULE_ID: attorney-registration
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.B, p. 4
+:END:
+#+begin_quote
+There is no charge for registering to use the electronic filing system, and all attorneys who appear before this court must register for electronic filing.
+#+end_quote
+Every attorney appearing in the Federal Circuit must register for electronic filing.
+
+** Protect credentials and report compromised accounts
+:PROPERTIES:
+:RULE_ID: account-security
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 6
+:END:
+#+begin_quote
+In registering for electronic filing, users agree (1) to protect the security of their account information (including account password) and (2) to notify the PACER Service Center (800-676-6856) and the Clerk’s Office (accountservices@cafc.uscourts.gov) if account information has been compromised.
+#+end_quote
+Electronic filers must protect account details and report compromised credentials to both listed offices.
+
+** Do not allow unauthorized use of filing credentials
+:PROPERTIES:
+:RULE_ID: credential-sharing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 6
+:END:
+#+begin_quote
+Accordingly, no electronic filer may knowingly permit or cause to permit a filer’s log-in and password to be used by anyone other than an authorized agent of the electronic filer.
+#+end_quote
+Only an authorized agent may use a filer's login and password.
+
+** Keep current contact information and amend pending appearances
+:PROPERTIES:
+:RULE_ID: filer-contact-information
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.K.1, p. 27
+:END:
+#+begin_quote
+Electronic filers must maintain current name and contact information, which includes a mailing address, telephone number, and email address, with the Clerk’s Office at all times by ensuring the information associated with their filing accounts is accurate. Filers must also amend their appearance forms in all pending cases where any name or contact information changes.
+#+end_quote
+Keep account contact details current and amend appearance forms in all pending cases after a change.
+
+** Pay counseled-case fees electronically
+:PROPERTIES:
+:RULE_ID: counsel-fee-payment
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § III.B, p. 31
+:END:
+#+begin_quote
+All fees in counseled cases, including admission-related fees, must be paid electronically through Pay.gov.
+#+end_quote
+Counsel must pay all case and admission fees electronically through Pay.gov.
+
+** Appendix page numbers must use the Appx prefix
+:PROPERTIES:
+:RULE_ID: appendix-page-numbering
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.2, p. 33
+:END:
+#+begin_quote
+All appendix page numbers must be preceded by “Appx”
+#+end_quote
+Appendix page numbers must include the required “Appx” prefix.
+
+** File only PDF documents in CM/ECF
+:PROPERTIES:
+:RULE_ID: pdf-only
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.11, p. 42
+:END:
+#+begin_quote
+Only documents in Portable Document Format (PDF) may be filed in CM/ECF.
+#+end_quote
+Documents submitted through CM/ECF must be PDFs.
+
+** Flatten and make filed PDFs text-searchable
+:PROPERTIES:
+:RULE_ID: pdf-flatten-searchable
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.11(b), (e), p. 42
+:END:
+#+begin_quote
+When uploading a document to CM/ECF, the PDF should not contain encryptions, embedded comments, scripts, links, form fields, or executables. Users must lock or “flatten” the PDF document before filing.
+#+end_quote
+Flatten PDFs before filing and remove the listed active or embedded content.
+
+** PDF documents must be searchable throughout
+:PROPERTIES:
+:RULE_ID: searchable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.11(e), p. 43
+:END:
+#+begin_quote
+PDF documents must be text-searchable in their entirety.
+#+end_quote
+The filed PDF must have searchable text on every page.
+
+** Submit one filing in one docket entry
+:PROPERTIES:
+:RULE_ID: single-docket-entry
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.11(f), p. 43
+:END:
+#+begin_quote
+There is no limitation on the number of documents attached to one docket entry, only limitations on the size of individual files attached to an entry.
+#+end_quote
+Upload all components of a single filing using one docket entry.
+
+** Parties and counsel are responsible for redacting sensitive information
+:PROPERTIES:
+:RULE_ID: redaction-responsibility
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.12(a), p. 44
+:END:
+#+begin_quote
+The parties and counsel are responsible for redacting all sensitive or confidential material from documents filed with the court.
+#+end_quote
+Counsel and parties must redact sensitive or confidential material before filing.
+
+** Redact personal identifiers from nonconfidential filings
+:PROPERTIES:
+:RULE_ID: personal-identifier-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: document is not submitted as confidential or under seal
+:LOCATOR: § IV.A.12(c), pp. 44-45
+:END:
+#+begin_quote
+Pursuant to Fed. R. App. P 25(a)(5) and Fed. Cir. R. 25(f), the parties must refrain from including or must redact the following information from all documents not submitted as confidential or under seal:
+#+end_quote
+Do not include or redact the listed personal identifiers in public filings, using the abbreviated forms specified by the procedures.
+
+** Keep signed originals until final termination and provide them on request
+:PROPERTIES:
+:RULE_ID: retain-originals
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: electronically filed documents requiring another person's original signature
+:LOCATOR: § IV.A.13, p. 45
+:END:
+#+begin_quote
+Documents that are electronically filed and require original signatures other than that of the CM/ECF filer (such as an affidavit signed by a person other than the filer) must be maintained in paper form until the case is terminated with finality and with no right of appeal or until such later date as the court prescribes. On request of the court, the filer must provide original documents for review.
+#+end_quote
+Retain required signed originals through final termination and provide them to the court on request.
+
+** Provide a service certificate when CM/ECF did not serve all parties
+:PROPERTIES:
+:RULE_ID: certificate-of-service
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: document was not served on all parties through CM/ECF
+:LOCATOR: § IV.A.14(a), p. 45
+:END:
+#+begin_quote
+A certificate or proof of service is only required for documents not served on all parties through CM/ECF.
+#+end_quote
+For documents not served on everyone through CM/ECF, file proof stating the method of service.
+
+** Electronic filers must monitor and maintain their registered email
+:PROPERTIES:
+:RULE_ID: monitor-filing-email
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.14(b), p. 46
+:END:
+#+begin_quote
+Electronic filers are responsible for both regularly checking the email address connected with the registered account and for keeping a working email address connected with the account.
+#+end_quote
+Check the registered email regularly and keep it functional to receive court notices.
+
+** Filed papers must be signed by the filer or appearing attorney
+:PROPERTIES:
+:RULE_ID: filing-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.15, p. 46
+:END:
+#+begin_quote
+Every brief, motion, or other paper filed with the court must be signed by the party filing the paper, or if the party is represented, by one of the party’s attorneys who has entered an appearance in the case.
+#+end_quote
+The filer or an attorney who has appeared for the represented party must sign each filed paper.
+
+** Correct noncompliant filings when given notice
+:PROPERTIES:
+:RULE_ID: correct-noncompliant-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: the Clerk's Office gives notice and an opportunity to correct
+:LOCATOR: § IV.A.9, p. 41
+:END:
+#+begin_quote
+The Clerk’s Office may require a corrected copy of any submission that fails to comply with either the Federal Rules of Appellate Procedure, the Federal Circuit Rules, or the Electronic Filing Procedures.
+#+end_quote
+Correct a noncompliant submission within the reasonable period specified by the Clerk's Office.
+
+* Verification
 
 * Verification

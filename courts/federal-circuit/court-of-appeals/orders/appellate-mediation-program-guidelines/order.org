@@ -17,13 +17,245 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The guidelines describe eligibility and the mandatory steps in the Federal Circuit's appellate mediation program. Selected represented cases must participate when directed, including counsel conferences and sessions, and counsel must file a docketing statement within the stated deadline. The guidelines govern confidentiality, extensions, settlement documentation, dismissal, and sanctions.
 
 * Rules
+** Docketing statement due within 14 days (30 days for government parties)
+:PROPERTIES:
+:RULE_ID: docketing-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: 30 days when the United States or its officer or agency is a party
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+The docketing statement is a form to be completed by counsel. The form is included in the docketing packet sent to counsel by the Clerk of Court. All counsel must complete the form within 14 days of docketing. When the United States or its officer or agency is a party, all counsel must complete the form within 30 days of docketing.
+#+end_quote
+Counsel must complete and electronically file the docketing statement within the applicable period after docketing.
+
+** Counsel may jointly request inclusion in the mediation program
+:PROPERTIES:
+:RULE_ID: joint-mediation-request
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+Additionally, counsel may jointly request that a case be included in the mediation program. A Confidential Joint Request to Enter Mediation Program form is available on the court's website.
+#+end_quote
+Counsel for all parties may jointly ask to enter the program using the court's confidential request form.
+
+** Selected cases must participate in mediation
+:PROPERTIES:
+:RULE_ID: selected-cases-mandatory
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+Participation in the court's mediation program is mandatory for all cases selected for participation in the program.
+#+end_quote
+Parties in a case selected by the court must participate in the program.
+
+** Principal counsel must attend an ordered initial telephone conference
+:PROPERTIES:
+:RULE_ID: initial-telephone-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CONDITION: when the Office of General Counsel orders an initial conference
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+If the staff of the Office of General Counsel determines that mediation may be fruitful, then principal counsel must participate in any initial telephone conference that is ordered. If an initial telephone conference is ordered, then participation is mandatory.
+#+end_quote
+Principal counsel must take part in any initial telephone conference the court orders.
+
+** Participate in at least one mediation session when the mediator finds it fruitful
+:PROPERTIES:
+:RULE_ID: mediation-session-participation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: when the mediator judges a session might be fruitful
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+If, in the judgment of the mediator, a mediation session might be fruitful, then the court requires that participation in at least one session is mandatory.
+#+end_quote
+Parties must attend at least one session when the mediator determines it may help.
+
+** Principal attorney must attend every session and an authorized representative the initial session
+:PROPERTIES:
+:RULE_ID: mediation-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: government-party representative requirement is replaced by the government-attorney requirement
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+at the initial session a party representative with actual settlement authority also attend.
+#+end_quote
+Each party's principal attorney must attend each session; a party representative with actual settlement authority must attend the first session, subject to the stated government exception and mediator waiver.
+
+** Mediator must disclose conflicts and decline conflicted matters
+:PROPERTIES:
+:RULE_ID: mediator-conflicts
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 4, p. 3
+:END:
+#+begin_quote
+Volunteer mediators are required to decline to participate in any cases in which there is a conflict of interest, in which they perceive a conflict, or in which a reasonable person would perceive a conflict.
+#+end_quote
+Volunteer mediators must decline cases presenting an actual, perceived, or objectively reasonable conflict.
+
+** Mediation substance is confidential
+:PROPERTIES:
+:RULE_ID: mediation-confidentiality
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: except for litigation about enforceability of an agreement
+:LOCATOR: § 5, p. 3
+:END:
+#+begin_quote
+The substance of mediation is confidential and may not be disclosed by any participants, except that the duty of non-disclosure does not cover disclosure or use in the course of litigation concerning enforceability of any agreements reached through mediation, which may be separately addressed by agreement or otherwise under legal standards not addressed here.
+#+end_quote
+Participants must not disclose mediation substance, subject to the stated exception for litigation over enforcing a settlement.
+
+** Settlement agreement must be written and binding
+:PROPERTIES:
+:RULE_ID: settlement-writing
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: when settlement is reached
+:LOCATOR: § 8, p. 5
+:END:
+#+begin_quote
+If settlement is reached, then the agreement must be in writing and binding on all parties.
+#+end_quote
+Any mediation settlement must be written and bind all parties.
+
+** Dismissal motion or stipulation required after settlement
+:PROPERTIES:
+:RULE_ID: settlement-dismissal
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: when settlement is reached
+:LOCATOR: § 8, p. 5
+:END:
+#+begin_quote
+The appellant or the parties jointly must file a motion or stipulation of voluntary dismissal or other appropriate motion.
+#+end_quote
+After settlement, the appellant or all parties jointly must seek dismissal or other appropriate relief.
+
+** Mediation-related vacatur notice must appear in the motion text
+:PROPERTIES:
+:RULE_ID: mediation-vacatur-notice
+:TOPIC: other
+:PROPOSED_TOPIC: mediation-settlement
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: motion in the trial forum for an indicative ruling after mediated settlement with a vacatur term
+:LOCATOR: § 8, pp. 5-6
+:END:
+#+begin_quote
+As a result of a mediation conducted pursuant to the Mediation Program
+of the U.S. Court of Appeals for the Federal Circuit, a settlement of this
+case was reached which includes a term concerning vacatur of one or
+more rulings of the District Court. Pursuant to Rule 12.1 of the Federal
+#+end_quote
+The required notice must be included in the motion text, not as a footnote, when the specified settlement and indicative-ruling circumstances apply.
+
+** Mediation noncompliance may result in sanctions
+:PROPERTIES:
+:RULE_ID: mediation-sanctions
+:TOPIC: other
+:PROPOSED_TOPIC: mediation-compliance
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 9, p. 6
+:END:
+#+begin_quote
+Any party, counsel or outside mediator who fails to materially comply with any of the provisions of this document, including failing to cooperate with the Circuit Executive or the Office of General Counsel, may be subject to appropriate sanction by the court.
+#+end_quote
+Material noncompliance, including failure to cooperate with program officials, can lead to sanctions.
+
+** Mediation extension motions may seek additional time for settlement efforts
+:PROPERTIES:
+:RULE_ID: mediation-extensions
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: when multiple sessions are needed and briefing or argument would interfere with good-faith settlement efforts
+:LOCATOR: § 7, p. 5
+:END:
+#+begin_quote
+If the mediator believes that multiple mediation sessions are required, that the filing of a brief or the scheduling of oral argument will interfere with good faith settlement efforts, and that additional extensions of time are needed, then motions for additional extensions may be filed.
+#+end_quote
+Counsel may seek additional extensions if the mediator finds that more sessions are needed and ordinary briefing or argument would interfere with settlement.
+
+** Mediation does not suspend ordinary briefing and argument schedules
+:PROPERTIES:
+:RULE_ID: mediation-normal-schedule
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 5
+:END:
+#+begin_quote
+While cases in mediation remain subject to the normal scheduling for briefs and oral argument by the Clerk of Court, counsel may file a motion for an extension of time.
+#+end_quote
+Briefing and argument continue on the ordinary schedule unless the court grants an extension.
+
+** Written settlement with a vacatur term requires the specified notice in an indicative-ruling motion
+:PROPERTIES:
+:RULE_ID: vacatur-notice-in-motion
+:TOPIC: other
+:PROPOSED_TOPIC: mediation-settlement
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: a mediated settlement includes a term concerning vacatur of a trial forum ruling
+:LOCATOR: § 8, pp. 5-6
+:END:
+#+begin_quote
+In addition to the requirement that the above notice be included in any motion in the District Court for an indicative ruling, any remand order by the Federal Circuit will include the following statement:
+#+end_quote
+When the settlement includes a vacatur term, the indicative-ruling motion must include the prescribed notice in its text.
+
+* Verification
 
 * Verification

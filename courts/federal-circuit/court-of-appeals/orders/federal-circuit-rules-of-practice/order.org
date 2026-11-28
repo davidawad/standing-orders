@@ -17,13 +17,254 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Federal Circuit Rules of Practice incorporate the Federal Rules of Appellate Procedure and add circuit-specific requirements for appeals, agency review, motions, filings, service, privacy, briefing, oral argument, rehearing, and attorney discipline. Counsel must use the court's electronic filing system unless an exception applies, include required disclosures and certificates, follow page and word limits, and serve confidential materials outside CM/ECF. Motions and briefs have specific contents, deadlines, and formatting rules.
 
 * Rules
+** Notice of appeal must identify appealing parties, judgment, and destination court
+:PROPERTIES:
+:RULE_ID: notice-appeal-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Fed. R. App. P. 3(c)(1), p. 6
+:END:
+#+begin_quote
+The notice of appeal must:
+#+end_quote
+Identify the appellants, appealed judgment or order, and appellate court in the notice.
+
+** In forma pauperis motion and affidavit due within 14 days of docketing
+:PROPERTIES:
+:RULE_ID: pauper-motion-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: filing-deadlines
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:LOCATOR: Fed. Cir. R. 24(a), p. 63
+:END:
+#+begin_quote
+Within fourteen (14) days after docketing, parties seeking to proceed in forma pauperis must submit a motion and affidavit using this court’s form or the form provided in the Federal Rules of Appellate Procedure.
+#+end_quote
+Parties seeking in forma pauperis status must file the motion and affidavit within 14 days after docketing.
+
+** Motion must state specific grounds and requested relief
+:PROPERTIES:
+:RULE_ID: motion-particularity
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Fed. R. App. P. 27(a)(2)(A), p. 95
+:END:
+#+begin_quote
+A motion must state with particularity the grounds for the motion, the relief sought, and the legal argument necessary to support it.
+#+end_quote
+State the motion's specific grounds, requested relief, and supporting legal argument.
+
+** No separate supporting or responding brief with a motion
+:PROPERTIES:
+:RULE_ID: no-separate-motion-brief
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Fed. R. App. P. 27(a)(2)(C)(i), p. 95
+:END:
+#+begin_quote
+A separate brief supporting or responding to a motion must not be filed.
+#+end_quote
+Do not file a separate brief supporting or responding to a motion.
+
+** Motion response due within 10 days after service
+:PROPERTIES:
+:RULE_ID: motion-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Fed. R. App. P. 27(a)(3)(A), p. 95
+:END:
+#+begin_quote
+The response must be filed within 10 days after service of the motion unless the court shortens or extends the time.
+#+end_quote
+Unless the court changes the schedule, file any motion response within ten days after service.
+
+** Motion reply due within 7 days and limited to the response
+:PROPERTIES:
+:RULE_ID: motion-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Fed. R. App. P. 27(a)(4), p. 96
+:END:
+#+begin_quote
+Any reply to a response must be filed within 7 days after service of the response. A reply must not present matters that do not relate to the response.
+#+end_quote
+File the reply within seven days and confine it to matters raised by the response.
+
+** Motion extension request due at least 7 days before the deadline
+:PROPERTIES:
+:RULE_ID: extension-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: Fed. Cir. R. 26(b)(1), p. 91
+:END:
+#+begin_quote
+A motion to extend the time prescribed by the Federal Rules of Appellate Procedure, the Federal Circuit Rules, or an order of this court must be made at least seven (7) days before the date sought to be extended, except that in extraordinary circumstances a motion may be made later than that deadline if accompanied by an affidavit or unsworn declaration under penalty of perjury under 28 U.S.C. § 1746 that describes the extraordinary circumstances.
+#+end_quote
+Seek an extension at least seven days before the deadline, unless extraordinary circumstances are sworn to in a later request.
+
+** Extension request over 14 days requires sworn good-cause showing
+:PROPERTIES:
+:RULE_ID: long-extension-affidavit
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:CONDITION: extension request exceeds 14 days
+:LOCATOR: Fed. Cir. R. 26(b)(3), p. 91
+:END:
+#+begin_quote
+A request for an extension of more than fourteen (14) days must be accompanied by an affidavit or unsworn declaration of counsel or an unrepresented party under penalty of perjury under 28 U.S.C. § 1746 showing good cause for the extension.
+#+end_quote
+Requests seeking more than 14 extra days must include a sworn good-cause statement.
+
+** File confidentiality notice before deadline for one 5-day extension
+:PROPERTIES:
+:RULE_ID: confidentiality-extension
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:CONDITION: one-time per document; notice before deadline with sworn certification
+:LOCATOR: Fed. Cir. R. 26(b)(4), p. 91
+:END:
+#+begin_quote
+At any time before the expiration of a filing deadline, the filer may notify the court that additional time is needed to resolve confidentiality issues, and the court will provide a one-time per document extension of five (5) days to file the document.
+#+end_quote
+A filer may obtain one five-day extension per document by timely notifying the court and submitting the required sworn certification.
+
+** Electronic filers must not provide unrequired paper copies
+:PROPERTIES:
+:RULE_ID: no-extra-paper-copies
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Fed. Cir. R. 25(c)(3), p. 73
+:END:
+#+begin_quote
+Except as provided in this subsection or as ordered by the court, electronic filers must not provide paper copies to the court.
+#+end_quote
+Do not provide paper copies unless the rules or a court order require them.
+
+** Confidential materials cannot be served through CM/ECF
+:PROPERTIES:
+:RULE_ID: confidential-service-method
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Fed. Cir. R. 25(e)(3), p. 75
+:END:
+#+begin_quote
+Filers cannot serve confidential information through the court’s electronic filing system.
+#+end_quote
+Serve confidential material on authorized parties by a permitted method outside CM/ECF.
+
+** Motion attachments require contents list and pagination or tabs
+:PROPERTIES:
+:RULE_ID: motion-exhibit-index
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Fed. Cir. R. 27(d), p. 100
+:END:
+#+begin_quote
+Attachments or exhibits to a motion, response, or reply must be preceded by a table of contents and must be paginated or separately tabbed for ease of reference.
+#+end_quote
+Include a table of contents and paginate or tab motion exhibits.
+
+** Do not incorporate motions into briefs, subject to stated exceptions
+:PROPERTIES:
+:RULE_ID: motions-not-incorporated
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: except as provided by Federal Circuit Rule 27(e) and (f)
+:LOCATOR: Fed. Cir. R. 27(g), p. 100
+:END:
+#+begin_quote
+Except as provided in Federal Circuit Rule 27(e) and (f), a motion must not be incorporated in a brief.
+#+end_quote
+File a motion separately rather than embedding it in a brief, unless an enumerated exception applies.
+
+** No more than 30 pages for appellant principal brief and 35 for appellee principal brief
+:PROPERTIES:
+:RULE_ID: cross-appeal-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief
+:VALUE: 30
+:UNIT: pages
+:CONDITION: appellee principal and response brief limit is 35 pages; cross-appeal briefs
+:LOCATOR: Fed. R. App. P. 28.1(e)(1), p. 113
+:END:
+#+begin_quote
+Unless it complies with Rule 28.1(e)(2), the appellant’s principal brief must not exceed 30 pages; the appellee’s principal and response brief, 35 pages; the appellant’s response and reply brief, 30 pages; and the appellee’s reply brief, 15 pages.
+#+end_quote
+Cross-appeal briefs are subject to these page limits unless they comply with the applicable type-volume alternative.
+
+** Cross-appeal reply brief must be served at least 7 days before argument
+:PROPERTIES:
+:RULE_ID: cross-appeal-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: reply-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Fed. R. App. P. 28.1(f)(4), p. 114
+:END:
+#+begin_quote
+the appellee’s reply brief, within 21 days after the appellant’s response and reply brief is served, but at least 7 days before argument unless the court, for good cause, allows a later filing.
+#+end_quote
+File the appellee's cross-appeal reply within 21 days of service of the preceding brief and at least seven days before argument, absent good cause.
+
+* Verification
 
 * Verification

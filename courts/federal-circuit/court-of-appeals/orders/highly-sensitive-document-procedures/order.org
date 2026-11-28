@@ -17,13 +17,202 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order creates procedures to protect highly sensitive documents filed in Federal Circuit cases. A party seeking that treatment must submit a certificate or motion with confidential and nonconfidential versions, file the public version electronically, lodge the protected material in a sealed paper envelope, and serve the required paper copies. Highly sensitive material is stored outside network-connected systems.
 
 * Rules
+** Previously protected document requires certificate at filing
+:PROPERTIES:
+:RULE_ID: previously-designated-certificate
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: material already designated highly sensitive in originating proceedings
+:LOCATOR: § 2(a), p. 2
+:END:
+#+begin_quote
+the party must submit a Certificate for Highly Sensitive Document Protection
+#+end_quote
+The filing party must submit a certificate identifying the material, the source of its protection, and the appellate document containing it.
+
+** Certificate and attachments require confidential and nonconfidential versions
+:PROPERTIES:
+:RULE_ID: certificate-versions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2(b), p. 3
+:END:
+#+begin_quote
+The party must file a confidential and a nonconfidential version of the Certificate and any attachments pursuant to the requirements of Fed. Cir. R. 25.1(e). Only the nonconfidential version is filed electronically; the confidential version of the Certificate must be filed in paper with the proposed highly sensitive document submitted in a separate, sealed envelope labeled “HIGHLY SENSITIVE DOCUMENT.”
+#+end_quote
+File the nonconfidential version electronically and submit the confidential version on paper in the separately sealed, labeled envelope.
+
+** Serve confidential version on all parties by paper
+:PROPERTIES:
+:RULE_ID: serve-confidential-certificate
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2(c), p. 3
+:END:
+#+begin_quote
+All parties must be served with a paper copy of the confidential version either by mail, commercial carrier, or in person.
+#+end_quote
+Every party must receive a paper copy through one of the listed delivery methods.
+
+** Newly designated material requires simultaneous motion
+:PROPERTIES:
+:RULE_ID: new-designation-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: material was not designated highly sensitive in originating proceedings
+:LOCATOR: § 3(a), p. 3
+:END:
+#+begin_quote
+A party seeking to have this court designate material as highly sensitive that has not already been so designated must file a Motion for Highly Sensitive Document Protection simultaneously with the appendix, brief, motion or other document containing the material, establishing why the material should be subject to heightened protections for highly sensitive documents beyond those afforded to sealed documents. The party must include the proposed document to be afforded highly sensitive protection along with the Motion.
+#+end_quote
+The party must file its protection motion with the filing containing the material and explain why ordinary sealing is inadequate.
+
+** New highly sensitive designation requires heightened-security grounds
+:PROPERTIES:
+:RULE_ID: heightened-security-standard
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: material was not designated in the originating proceeding
+:LOCATOR: § 3(b), pp. 3-4
+:END:
+#+begin_quote
+A Motion for Highly Sensitive Document Protection may be filed in this court when
+#+end_quote
+The motion must establish that ordinary CM/ECF sealing does not provide sufficient security and that one of the listed circumstances applies.
+
+** Motion and attachments require public and confidential versions
+:PROPERTIES:
+:RULE_ID: designation-motion-versions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3(c), p. 4
+:END:
+#+begin_quote
+The party must submit a confidential and a nonconfidential version of the Motion and any attachments pursuant to the requirements of Fed. Cir. R. 25.1(e). Only the nonconfidential version is filed electronically; the confidential version of the motion must be filed in paper with the proposed highly sensitive document submitted in a separate, sealed envelope labeled “HIGHLY SENSITIVE DOCUMENT.”
+#+end_quote
+Only the nonconfidential motion is filed electronically; the confidential copy and protected document are submitted on paper in the labeled envelope.
+
+** Serve confidential motion version on all parties
+:PROPERTIES:
+:RULE_ID: serve-confidential-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3(d), p. 4
+:END:
+#+begin_quote
+All parties must be served with a paper copy of the confidential version either by mail, commercial carrier, or in person.
+#+end_quote
+Serve the confidential version by paper on each party using an authorized delivery method.
+
+** Include required paper copies when submitting certificate with a brief, appendix, or petition
+:PROPERTIES:
+:RULE_ID: sensitive-document-paper-copies
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2(d), p. 3
+:END:
+#+begin_quote
+At the time of submitting the paper version of the Certificate for Highly Sensitive Document Protection as part of a brief, appendix, or petition, the filer must include the number of copies of the brief, appendix, or petition required by Fed. Cir. R. 25(c)(3).
+#+end_quote
+When a certificate accompanies one of these filings, include the number of required paper copies with its paper submission.
+
+** Pending non-mandated cases may move to remove documents from CM/ECF
+:PROPERTIES:
+:RULE_ID: pending-case-removal-motion
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: pending, non-mandated case as of the order date
+:LOCATOR: § 4(a), p. 4
+:END:
+#+begin_quote
+may file a “Motion to Remove Document from CM/ECF”
+#+end_quote
+In the specified pending cases, a party may seek removal by motion and must justify heightened protection.
+
+** Nonconfidential removal motion must identify docket entry and justify heightened protection
+:PROPERTIES:
+:RULE_ID: closed-case-removal-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: closed, mandated case as of the order date
+:LOCATOR: § 5(a), p. 5
+:END:
+#+begin_quote
+Parties with closed, mandated cases as of the date of this Order seeking to remove already sealed or confidential filings as highly sensitive documents may file a nonconfidential “Motion to Remove Document from CM/ECF” (i) identifying the docket entry number with proposed highly sensitive material and (ii) establishing why the material should be subject to heightened protections for highly sensitive documents beyond those afforded to sealed documents.
+#+end_quote
+In covered closed cases, the motion must be nonconfidential, identify the docket entry, and explain why heightened protection is warranted.
+
+** Clerks may not keep designated documents on network-connected systems
+:PROPERTIES:
+:RULE_ID: no-network-storage
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 6, p. 5
+:END:
+#+begin_quote
+clerks are prohibited from maintaining, storing, or
+#+end_quote
+Court clerks must not maintain or transmit designated highly sensitive documents digitally on network-connected computers.
+
+** Court must store submitted sensitive material in a secure paper system
+:PROPERTIES:
+:RULE_ID: secure-clerk-storage
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 6, p. 5
+:END:
+#+begin_quote
+the Clerk’s Office shall place the material under seal and store it in a secure paper filing system.
+#+end_quote
+The Clerk's Office must seal received or pending highly sensitive material and store it securely on paper.
+
+** Court documents containing sensitive material receive the same protection
+:PROPERTIES:
+:RULE_ID: court-document-protection
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 6
+:END:
+#+begin_quote
+If a court opinion, order, or other document contains highly sensitive material, the document will be afforded the same protection afforded to highly sensitive documents filed by the parties, including filing in a secure paper filing system or a secure standalone computer system and service on the parties by mail.
+#+end_quote
+Court-issued documents containing this material receive equivalent secure storage and paper service.
+
+* Verification
 
 * Verification
