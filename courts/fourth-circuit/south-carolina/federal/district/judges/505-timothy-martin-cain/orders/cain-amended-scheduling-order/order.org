@@ -17,13 +17,64 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order sets case management and motion deadlines, requires mediation and pretrial preparations, and addresses trial continuances.
 
 * Rules
+** Exchange initial disclosures within 14 days
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+No later than fourteen (14) days after the Rule 26(f) conference the required initial disclosures under Fed. R. Civ. P. 26(a)(1) shall be made.
+#+end_quote
+Exchange initial disclosures within 14 days after the conference.
 
+** Respond to opposed motions within 14 days
+:PROPERTIES:
+:RULE_ID: motion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Motion Practice
+:END:
+#+begin_quote
+If a party opposes a motion which has been filed, that party must file a response to the opposed motion within fourteen (14) days of the date the motion was filed.
+#+end_quote
+File an opposition within 14 days after the motion is filed.
+
+** Obtain leave to continue trial and include party signature
+:PROPERTIES:
+:RULE_ID: trial-continuance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 11
+:END:
+#+begin_quote
+A request for a continuance of the trial date must be agreed to and signed by the party and his attorney requesting and/or consenting to the continuance.
+#+end_quote
+The party and counsel must agree to and sign a trial continuance request.
+
+* Verification
 * Verification
