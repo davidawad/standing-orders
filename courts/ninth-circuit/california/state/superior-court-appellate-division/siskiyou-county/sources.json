@@ -1,0 +1,17 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-siskiyou",
+  "robots": {"url":"https://www.siskiyou.courts.ca.gov/robots.txt","checked":"2026-11-28","allows":true,"crawl_delay_s":0},
+  "pages": [
+    {"role":"judges","url":"https://www.siskiyou.courts.ca.gov/","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://www.siskiyou.courts.ca.gov/general-information/local-rules-standing-orders","read":{"kind":"links","match":"^/system/files/(general/.*\\.pdf|findings-re-.*\\.pdf)$"}}
+  ],
+  "ignored": [
+    {"url":"https://www.siskiyou.courts.ca.gov/system/files/general/jury-payment-diem-expenses.pdf","reason":"Administrative jury compensation order."},
+    {"url":"https://www.siskiyou.courts.ca.gov/system/files/general/standing-order-appointing-pd-1471-pc.pdf","reason":"Appointment of counsel, an administrative appointment order."},
+    {"url":"https://www.siskiyou.courts.ca.gov/system/files/general/standing-order-re-clerk-authority-apply-judicial-officer-signature-re-issue-misdo-warrants.pdf","reason":"Internal clerical authority order."},
+    {"url":"https://www.siskiyou.courts.ca.gov/system/files/local-rules/2026-final-local-rules-court.pdf","reason":"Local rules are out of scope for this order survey."}
+  ],
+  "needs_browser": false,
+  "quirks":"The homepage names the current presiding and assistant presiding judges. The current standing-orders page lists court-wide orders; the 2025 order retaining the currently posted list is signed by former Presiding Judge JoAnn Bicego. Fetch the separate court reporter findings PDF from /system/files, not /system/files/general. Three current judgeships are reflected in current official and external judiciary listings; no judge-specific procedures are linked."
+}
