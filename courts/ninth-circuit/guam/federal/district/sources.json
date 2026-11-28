@@ -1,0 +1,57 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gud",
+  "robots": {
+    "url": "https://www.gud.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gud.uscourts.gov/judicial-officers",
+      "read": {
+        "kind": "links",
+        "match": "^/content/hon-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10097-frances-tydingco-gatewood",
+      "url": "https://www.gud.uscourts.gov/content/hon-frances-tydingco-gatewood-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9203-michael-j-bordallo",
+      "url": "https://www.gud.uscourts.gov/content/hon-michael-j-bordallo-us-magistrate-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.gud.uscourts.gov/Local_Rules_of_Practice",
+      "read": {
+        "kind": "links",
+        "match": "General%20Order%2025-0013\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gud.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [],
+  "needs_browser": false,
+  "quirks": "The court uses Drupal. The Judicial Officers page lists only the sitting Chief Judge and full-time Magistrate Judge; each has a biography page and no individual procedures linked. General Order 25-0013, the current electronic filing procedures, is linked from Local Rules of Practice. Its PDF is image-only (scanned), so the pinned text extractor produces no usable text. The General Orders index is paginated and its current leading entries include temporary closures; the filing procedures are linked from Local Rules of Practice. robots.txt allows crawling and sets Crawl-delay: 10 seconds."
+}
