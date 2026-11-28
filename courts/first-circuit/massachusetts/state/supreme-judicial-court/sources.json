@@ -1,0 +1,76 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mass",
+  "robots": {
+    "url": "https://www.mass.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mass.gov/info-details/supreme-judicial-court-justices",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mass.gov/law-library/massachusetts-supreme-judicial-court-orders",
+      "read": {
+        "kind": "links",
+        "match": "/supreme-judicial-court-rules/supreme-judicial-court-order-.+$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-sampling-of-case-records-pursuant-to-section-6-of-supreme-judicial-court-rule-111-rule-relative-to-the-disposal-of-court-papers-and-records-gl-c-221-ss-27a-as-amended",
+      "reason": "Records retention and sampling administration; not a filing, hearing, or case-management requirement."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-concerning-electronic-signatures-of-judges-and-clerks",
+      "reason": "COVID-era electronic-signature directive; not listed as a current practice order in the court’s current rules and orders compilation."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-for-the-administering-of-oaths-at-depositions-via-remote-audio-video-communication-equipment",
+      "reason": "COVID-era remote deposition oath directive; not listed as a current practice order in the court’s current rules and orders compilation."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-procedure-for-judges-seeking-a-determination-concerning-attorneys-fees-for-representation-in-a-matter-before-the-commission-on-judicial-conduct",
+      "reason": "Internal judicial conduct and attorney-fee procedure, not a litigant practice requirement."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-electronic-filing-pilot-projects",
+      "reason": "Electronic filing pilot authorization; pilot projects are historical and the court now has Rule 1:25."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-record-of-proceedings-in-the-sjc-of-suffolk-county",
+      "reason": "Recordkeeping procedure for the Suffolk County clerk, not a litigant practice requirement."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-time-within-which-cases-may-be-determined-by-the-appellate-courts",
+      "reason": "Internal time standards for appellate court administration, not a litigant practice requirement."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-an-agreement-between-the-supreme-judicial-court-and-the-state-archivist",
+      "reason": "Records transfer agreement with the State Archivist, an administrative matter."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-authority-of-appellate-clerks-to-make-microforms-of-transcripts-in-their-custody",
+      "reason": "Transcript microform retention procedure for appellate clerks, an administrative matter."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-the-protection-of-personal-information",
+      "reason": "Personal-information protections are covered by SJC Rule 1:24; the old order is not a current separate practice order."
+    },
+    {
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-order-regarding-the-william-a-hinton-state-laboratory-institute",
+      "reason": "Case-specific order concerning the Hinton laboratory, not a generally applicable practice requirement."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The justices page lists all seven biographies on one Mass.gov page; individual judges do not have separate chambers procedure pages. The orders index links to a mixture of general procedures, administrative directives, historical COVID orders and case-specific orders. Current general filing and case-management orders are collected as separate HTML pages; ignored entries explain the exclusions. Mass.gov robots.txt permits crawling and sets no crawl delay."
+}
