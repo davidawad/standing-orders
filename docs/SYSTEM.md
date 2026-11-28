@@ -81,7 +81,7 @@ Each layer reads only the layers below it, and each has one validator.
 
 ## Lifecycle (computed by `standing-orders status`)
 
-Order: `fetched` (original, text, header valid) -> `extracted` (rules present, or `:NO_RULES:` with a reason) -> `quote-checked` (every quote found; mechanical) -> `cross-verified` (verification by a different model family; no open disagreements) -> `attorney-reviewed` (human, hand-set `:REVIEWED_BY:`).
+Order: `fetched` (original, text, header valid) -> `extracted` (rules present, or `:NO_RULES:` with a reason) -> `quote-checked` (every quote found; mechanical) -> `cross-verified` (an independent verify pass agrees; no open disagreements) -> `attorney-reviewed` (human, hand-set `:REVIEWED_BY:`).
 
 Judge: `rostered` -> `confirmed` (on the court's own judges page) -> `collected` (every order the recipe links for the judge is fetched, or `chambers.none_published` with the pages checked) -> `complete` (every current order cross-verified).
 
