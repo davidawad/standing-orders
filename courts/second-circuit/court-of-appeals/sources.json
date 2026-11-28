@@ -1,0 +1,226 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca2",
+  "robots": {
+    "url": "https://www.ca2.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca2.uscourts.gov/judges/judges.html",
+      "read": {
+        "kind": "links",
+        "match": "bios/[^/]+\\.html$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca2.uscourts.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ca2.uscourts.gov/docs/Order_DAL_Case%20_Mgmt_in_Shutdown_1302026.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca2.uscourts.gov/clerk/case_filing/rules/rules_home.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "497-jose-alberto-cabranes",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/jac.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "506-guido-calabresi",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/gc.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "542-susan-laura-carney",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/slc.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "607-denny-chin",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/dc.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1614-dennis-g-jacobs",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/dj.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1720-amalya-lyle-kearse",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/alk.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1916-pierre-nelson-leval",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/pnl.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1951-debra-ann-livingston",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/dal.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1958-raymond-joseph-lohier-jr",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/rjl.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "1996-gerard-e-lynch",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/gel.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "15376-steven-james-menashi",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/sjm.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "14411-william-joseph-nardini",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/wjn.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "2400-jon-ormond-newman",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/jon.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8620-michael-hun-park",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/mhp.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "2499-barrington-daniels-parker-jr",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/bdp.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "2649-reena-raggi",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/rr.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "2823-robert-david-sack",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/rds.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "3344-john-mercer-walker-jr",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/jmw.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "3427-richard-c-wesley",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/rcw.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-richard-j-sullivan",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/rjs.html",
+      "read": {"kind": "links", "match": "Individual%20Practices.*\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-f-bianco",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/jfb.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-eunice-c-lee",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/ecl.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-beth-robinson",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/br.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-myrna-perez",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/mp.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alison-j-nathan",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/ajn.html",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ca2.uscourts.gov/judges/bios/AJN_Individual_Rules_of_Practice_in_Civil_Cases_7_7_22.pdf",
+          "https://www.ca2.uscourts.gov/judges/bios/AJN_Criminal_Rules_7_7_22.pdf",
+          "https://www.ca2.uscourts.gov/judges/bios/AJN_Pro_Se_Rules_4_18_22.pdf",
+          "https://www.ca2.uscourts.gov/judges/bios/AJN%20Civil%20Case%20Management%20Plan%20and%20Scheduling%20Order%20%28Fillable%29.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sarah-a-l-merriam",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/salm.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maria-araujo-kahn",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/mak.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-a-schwartz",
+      "url": "https://www.ca2.uscourts.gov/judges/bios/mas.html",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca2.uscourts.gov/docs/Court_Closing_11272026.pdf",
+      "reason": "Administrative court-closure notice, not a standing or general order governing practice."
+    },
+    {
+      "url": "https://www.ca2.uscourts.gov/docs/LR%20Amendments%2025.1%2025.2%2030.1%2031.1%2040.1%20Order%20Comment%202026.pdf",
+      "reason": "Proposed local-rule amendments for comment, not an effective standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The primary host is reachable but robots.txt returns the site's generic 404 page; the default 2-second delay is recorded. The judges page lists 28 sitting active and senior circuit judges and links to stable biography pages. Individual practices are direct PDF links on judge bios: Sullivan's PDF applies when he sits by designation in district court; Nathan has civil, criminal, pro se, and case-management documents. The local-rules site is the general rulebook, not a standing/general-orders index; the homepage carries notices and temporary orders."
+}
