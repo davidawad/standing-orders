@@ -1,0 +1,56 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-alameda",
+  "robots": {
+    "url": "https://www.alameda.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.alameda.courts.ca.gov/general-information/judicial-directory-and-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.alameda.courts.ca.gov/general-information/local-rules/general-directives",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alameda.courts.ca.gov/general-information/local-rules/general-directives",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-17-designation-juvenile-court-judges.pdf",
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-20-designation-judges-issue-temporary-gun-violence-restraining-orders-when-court-not-session.pdf",
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-21-assignment-civil-administrative-writs.pdf",
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-22b-assignment-criminal-writs.pdf",
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-23-use-subordinate-judicial-officers-and-temporary-judges-review-and-adjudicate-ex-parte-matters.pdf",
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-24a-re-operation-electronic-recording-equipment-specified-proceedings-involving-fundamental-liberty-interests-absence-available-court-reporter.pdf",
+          "https://www.alameda.courts.ca.gov/system/files/general/2025-25-court-reporters-family-law-cases.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.alameda.courts.ca.gov/tir/node/266",
+      "reason": "Local rules are not standalone standing/general orders."
+    },
+    {
+      "url": "https://www.alameda.courts.ca.gov/general-information/local-rules/general-directives",
+      "reason": "The 2026 directives concerning appointments, court administration, and other internal administrative designations were reviewed and skipped; selected practice and assignment directives are listed in court-orders-index."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. The Judicial Directory and Assignments page links a PDF effective August 10, 2026 that lists all active judicial officers by department. Judges with multiple assignments appear once in the roster using their first listed department. The General Directives page lists many 2026 directives; selected practice-related assignment/reporting directives are recorded as court orders, while internal administration directives are skipped. Commissioners are excluded from the judge roster."
+}
