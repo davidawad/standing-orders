@@ -1,0 +1,75 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nm",
+  "robots": {
+    "url": "https://nmcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://supremecourt.nmcourts.gov/about-this-court/supreme-court-justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supremecourt.nmcourts.gov/rules-forms-files/administrative-orders/",
+      "read": {
+        "kind": "links",
+        "match": "Order-No\\.-(23-8500-016|S-1-AO-2025-00004)-.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-julie-j-vargas",
+      "url": "https://supremecourt.nmcourts.gov/about-this-court/supreme-court-justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-e-vigil",
+      "url": "https://supremecourt.nmcourts.gov/about-this-court/supreme-court-justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-c-shannon-bacon",
+      "url": "https://supremecourt.nmcourts.gov/about-this-court/supreme-court-justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-k-thomson",
+      "url": "https://supremecourt.nmcourts.gov/about-this-court/supreme-court-justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-briana-h-zamora",
+      "url": "https://supremecourt.nmcourts.gov/about-this-court/supreme-court-justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The justices page lists five current justices and their biographies but no individual chambers-rules links; Supreme Court case numbers on the checked pages have no justice initials. The administrative-orders archive mixes court-practice orders with administrative matters; the recipe matches the active certiorari-expediting and special appellate briefing-deadline PDFs only. Other administrative and internal personnel orders were not collected."
+}
