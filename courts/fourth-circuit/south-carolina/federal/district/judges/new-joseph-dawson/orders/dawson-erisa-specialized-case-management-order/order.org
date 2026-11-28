@@ -17,13 +17,240 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This model order sets deadlines and procedures for ERISA benefits cases, including initial written discovery, a joint stipulation conference, mediation, and cross-memoranda. The parties must exchange the plan documents and administrative record, and generally may not take discovery without court permission. The order distinguishes cases where ERISA preemption is agreed from those where it is disputed and specifies how the case will be decided.
+
 * Rules
+
+** Plaintiff answers specialized interrogatories within fourteen days
+:PROPERTIES:
+:RULE_ID: plaintiff-interrogatories
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+Within fourteen (14) days from the date of this order, Plaintiff is required to respond to the attached Specialized Interrogatories.
+#+end_quote
+Plaintiff must respond within fourteen days of the order date.
+
+** Defendant answers interrogatories and produces plan materials within twenty-eight days
+:PROPERTIES:
+:RULE_ID: defendant-interrogatories
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+Defendant is required to respond to the same interrogatories within twenty-eight (28) days after receiving Plaintiff’s Responses. Defendant shall, at the same time, produce: (a) the governing plan document; (b) the summary plan description; and (c) the administrative record relevant to the particular claim at issue.
+#+end_quote
+Defendant must respond and produce the listed materials within twenty-eight days after receiving plaintiff’s answers.
+
+** Serve responses and production without filing
+:PROPERTIES:
+:RULE_ID: serve-not-file
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+The responses to the interrogatories and related production are to be served on opposing counsel and are not to be filed with the court.
+#+end_quote
+Serve these discovery responses and materials on opposing counsel; do not file them.
+
+** Confer and certify joint ERISA case issues when preemption is agreed
+:PROPERTIES:
+:RULE_ID: joint-erisa-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+If the parties agree that all of the claims in the case are controlled or preempted by ERISA, then within fourteen (14) days after Defendant serves its Responses to the attached Specialized Interrogatories, the parties are required to confer to discuss the issues raised by the attached Joint Stipulation Instructions for ERISA Cases, to complete the exchange of any documents on which they may rely including confirmation that the full administrative record and controlling documents have been produced, and to set a date for mediation of the action.
+#+end_quote
+When the parties agree all claims are controlled or preempted by ERISA, they must hold the described conference within fourteen days after defendant responds, exchange reliance documents, confirm production, and set mediation.
+
+** File joint certification within one week after conference
+:PROPERTIES:
+:RULE_ID: joint-erisa-certification
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Within one week following the conference, the parties shall file a joint certification: (a) stating the date on which they conferred; (b) advising the court of any issues raised by the Joint Stipulation on which the parties are not in agreement; (c) advising the court if either party objects to the procedure for disposition of the action proposed by the Joint Stipulation Instructions; (d) confirming that they have exchanged all documents on which either party intends to rely for resolution of the action; and (e) advising the court of the date set for mediation.
+#+end_quote
+The joint certification must include each item specified in the order.
+
+** Do not file the joint stipulation or administrative record with certification
+:PROPERTIES:
+:RULE_ID: no-stipulation-record-filing
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The parties shall not file either the Joint Stipulation or any portion of the administrative record at the time of the filing of the certification.
+#+end_quote
+Do not file the Joint Stipulation or administrative record with the certification.
+
+** Supplement the record only by consent or good cause
+:PROPERTIES:
+:RULE_ID: record-supplementation
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Supplementation of the record after the certification is filed with the court will not be allowed absent consent or upon showing of good cause for the delay in production.
+#+end_quote
+After the certification, supplement the record only with consent or a showing of good cause for delayed production.
+
+** File preemption memorandum if ERISA coverage is disputed
+:PROPERTIES:
+:RULE_ID: preemption-memorandum
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+In the event the parties disagree as to whether some or all of the claims in the case are controlled or preempted by ERISA, the party asserting ERISA preemption shall file, within fourteen (14) days after Defendant serves its Responses to the attached Specialized ERISA Interrogatories, a written memorandum setting forth the grounds and legal basis on which the party asserts the claims are preempted by ERISA.
+#+end_quote
+If the parties dispute ERISA preemption, the party asserting it must file the described memorandum within fourteen days after defendant responds.
+
+** Confer after a ruling finds ERISA preemption
+:PROPERTIES:
+:RULE_ID: post-ruling-joint-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+If the court finds that some or all of the claims are preempted by ERISA, then within fourteen (14) days after such ruling, the parties are required to complete the Joint Stipulation conference outlined in Paragraph 2 above.
+#+end_quote
+If the court finds any claims preempted, the parties must complete the Paragraph 2 conference within fourteen days.
+
+** Complete mediation within twenty-eight days after conference
+:PROPERTIES:
+:RULE_ID: erisa-mediation-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Mediation shall be completed within twenty-eight (28) days following the conference addressed in Paragraph 2 above.
+#+end_quote
+Complete mediation within twenty-eight days after the Paragraph 2 conference.
+
+** File cross-memoranda and joint stipulation within fifty-six days if mediation fails
+:PROPERTIES:
+:RULE_ID: erisa-cross-memoranda
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+If the matter is not resolved by mediation, the parties shall, within fifty-six (56) days after the conference addressed in Paragraph 2 above, file cross-memoranda in support of judgment with respect to all benefits claims governed by ERISA.
+#+end_quote
+If mediation does not resolve the case, file cross-memoranda within fifty-six days after the conference.
+
+** Submit courtesy copy of joint stipulation within seven days
+:PROPERTIES:
+:RULE_ID: joint-stipulation-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Defendant shall be responsible for submitting a courtesy copy of the Joint Stipulation to the undersigned within seven (7) days of filing its memorandum.
+#+end_quote
+Defendant must submit the courtesy copy within seven days after filing its memorandum.
+
+** File optional replies within seven days
+:PROPERTIES:
+:RULE_ID: erisa-replies
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Each party shall have seven (7) days thereafter to file an optional reply.
+#+end_quote
+Each party may file an optional reply within seven days after the memoranda.
+
+** No discovery without permission
+:PROPERTIES:
+:RULE_ID: discovery-permission
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Specialized Interrogatories ¶ 6
+:END:
+#+begin_quote
+No discovery shall be taken without permission of the court.
+#+end_quote
+The parties may not take discovery without court permission.
+
+** Limit additional evidence to circumstances necessary for adequate de novo review
+:PROPERTIES:
+:RULE_ID: additional-evidence-limit
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: following ¶ 5
+:END:
+#+begin_quote
+New evidence that was not before the plan administrator will be allowed only when circumstances clearly establish that additional evidence is necessary to conduct an adequate de novo review of the benefits decision.
+#+end_quote
+Additional evidence outside the administrator’s record is allowed only when clearly necessary for adequate de novo review.
 
 * Verification
