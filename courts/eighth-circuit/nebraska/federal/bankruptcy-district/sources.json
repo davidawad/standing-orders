@@ -1,0 +1,118 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nebraskab",
+  "robots": {
+    "url": "https://www.neb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.neb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/(chief-judge-brian-s-kruse|judge-thomas-l-saladino)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8874-brian-s-kruse",
+      "url": "https://www.neb.uscourts.gov/judge/chief-judge-brian-s-kruse",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8875-thomas-l-saladino",
+      "url": "https://www.neb.uscourts.gov/judge/judge-thomas-l-saladino",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.neb.uscourts.gov/courtroom-procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/neb/files/courtroom-procedures\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.neb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.neb\\.uscourts\\.gov/sites/neb/files/general-ordes/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.neb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.neb\\.uscourts\\.gov/sites/neb/files/general-ordes/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.neb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.neb\\.uscourts\\.gov/sites/neb/files/general-ordes/.+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO%2024-02%20Supersede%20Old%20Local%20Rules%201-2-2024.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO%2024-01%20Adopt%20Local%20Rules%201-2-2024.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO-09%20Adoption%20of%20Interim%20Bankruptcy%20Rule%201020.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO%2022-07%20BTATC.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO22-03.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO22-02_0.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/geno2002.pdf",
+      "reason": "Historical rule adoption/supersession entry; the current local rules are adopted by General Order 26-01."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/District%20Court%20LR%20approval%20GO_2025-06%20dated%2010-8-2025-1.pdf",
+      "reason": "District Court order, not issued by or governing Bankruptcy Court practice."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/GO_2023-10%20Order%20of%20Adoption%20of%20Amended%20Bankruptcy%20Local%20Rules.pdf",
+      "reason": "District Court order, not issued by or governing Bankruptcy Court practice."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/DISTGO2022-03.pdf",
+      "reason": "District Court order, not issued by or governing Bankruptcy Court practice."
+    },
+    {
+      "url": "https://www.neb.uscourts.gov/sites/neb/files/general-ordes/DISTGO_2021-10.pdf",
+      "reason": "District Court order, not issued by or governing Bankruptcy Court practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and sets a 10-second robots crawl delay. Judges’ Info links to the two current judge pages; these contain contact details but no judge-specific orders. Courtroom Procedures links a separate PDF. General Orders is paginated across three pages; GO 26-06 rescinds GO 26-05, and GO 26-02 supersedes GOs 24-03 and 25-03. Refresh each index page and use the current PDF links."
+}
