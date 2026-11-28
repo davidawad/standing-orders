@@ -1,0 +1,73 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wvsb",
+  "robots": {
+    "url": "https://www.wvsb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wvsb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/content/honorable-b-mckay-mignault$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-b-mckay-mignault",
+      "url": "https://www.wvsb.uscourts.gov/content/honorable-b-mckay-mignault",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wvsb.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wvsb/files/localrules\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wvsb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wvsb/files/(?:BNC%20Order\\.pdf|General%20Order%2026-0[13]\\.pdf|General%20Order%20Adminstrative%20Leave_0\\.pdf|general%20order%20amended%20re%20Admin%20Leave%2025-05\\.pdf|GO%2025-04\\.pdf)$|^/sites/wvsb/files/general-ordes/General%20Order%2025-03%20signed\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wvsb.uscourts.gov/sites/wvsb/files/localrules.pdf",
+      "reason": "Current local rules are codified court rules, not a separate standing or general order."
+    },
+    {
+      "url": "https://www.wvsb.uscourts.gov/sites/wvsb/files/General%20Order%2026-01.pdf",
+      "reason": "Trustee PACER fee exemption; administrative fee order."
+    },
+    {
+      "url": "https://www.wvsb.uscourts.gov/sites/wvsb/files/General%20Order%2026-03.pdf",
+      "reason": "Matter-specific trustee PACER fee exemption; administrative fee order."
+    },
+    {
+      "url": "https://www.wvsb.uscourts.gov/sites/wvsb/files/general-ordes/General%20Order%2025-03%20signed.pdf",
+      "reason": "The court's index links this URL, but it returns 404 under all fetch user agents; the subject cannot be reviewed until the court repairs it."
+    },
+    {
+      "url": "https://www.wvsb.uscourts.gov/sites/wvsb/files/general%20order%20amended%20re%20Admin%20Leave%2025-05.pdf",
+      "reason": "Administrative holiday leave order."
+    },
+    {
+      "url": "https://www.wvsb.uscourts.gov/sites/wvsb/files/General%20Order%20Adminstrative%20Leave_0.pdf",
+      "reason": "Administrative holiday leave order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages are static. The homepage links directly to Judge B. McKay Mignault's sole judge profile, which lists staff only. The local-rules page links the current 2013 rules and old rules. General Order 25-03's index URL returns 404; robots.txt specifies a 10-second crawl delay."
+}
