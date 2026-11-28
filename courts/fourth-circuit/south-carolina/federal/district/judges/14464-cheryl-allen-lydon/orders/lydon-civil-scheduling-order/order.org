@@ -17,13 +17,80 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order sets Rule 26(f), disclosure, discovery, motion, stipulation, mediation, and trial deadlines. It requires informal resolution steps before discovery motions and a joint stipulation of undisputed facts.
 
 * Rules
+** Hold Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: rule-26f-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+A conference of the parties pursuant to Fed. R. Civ. P. 26(f) shall be held no later than ________________.
+#+end_quote
+Hold the Rule 26(f) conference by the date set in the scheduling order.
 
+** Exchange initial disclosures within 14 days
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The parties shall exchange the required initial disclosures[3] under Fed. R. Civ. P. 26(a)(l) no later than fourteen (14) days after the parties’ Rule 26(f) conference unless a different time is set by stipulation or court order.
+#+end_quote
+Exchange initial disclosures within 14 days after the Rule 26(f) conference unless stipulated or ordered otherwise.
+
+** Resolve discovery disputes informally before filing
+:PROPERTIES:
+:RULE_ID: discovery-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+No motions relating to discovery shall be filed until counsel have consulted and attempted to resolve the matter as required by Local Civil Rule 7.02 (D.S.C.) and have had a telephone conference with Judge Lydon in an attempt to resolve the matter informally.
+#+end_quote
+Confer under the local rule and hold a telephone conference with Judge Lydon before filing discovery motions.
+
+** File joint stipulation of undisputed facts
+:PROPERTIES:
+:RULE_ID: joint-stipulation-undisputed-facts
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-cutoff
+:RELATION: before
+:LOCATOR: ¶ 9
+:END:
+#+begin_quote
+The parties shall file a joint stipulation of undisputed facts seven days prior to the deadline to file all dispositive motions.
+#+end_quote
+File the joint stipulation seven days before the dispositive-motion deadline.
+
+* Verification
+* Verification
+* Verification
 * Verification
