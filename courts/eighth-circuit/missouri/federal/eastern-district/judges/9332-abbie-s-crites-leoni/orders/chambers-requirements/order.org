@@ -17,13 +17,569 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order describes informal communications, Rule 16 and case-management practice, ADR and discovery procedures, and trial preparation. It sets requirements for jury instructions, courtroom technology, exhibits, voir dire, depositions, and courtroom conduct. It also specifies deadlines for scheduling plans, ADR, settlement filings, and witness disclosures.
 
 * Rules
+** Know and follow local and federal rules
+:PROPERTIES:
+:RULE_ID: rules-compliance
+:TOPIC: other
+:PROPOSED_TOPIC: procedural-rules
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+All counsel and pro se parties are expected to know these rules and follow them.
+#+end_quote
+Counsel and self-represented parties are expected to know and follow the referenced local and federal rules.
+** Coordinate informal matters with opposing counsel and the paralegal
+:PROPERTIES:
+:RULE_ID: informal-conference
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+If you have an informal matter, please notify opposing counsel, ascertain opposing counsel’s availability, and call my Paralegal, April Ash, to schedule a time for an in-court or telephone conference.
+#+end_quote
+Notify opposing counsel, confirm availability, and call the paralegal to schedule an informal conference.
+** Request agreed minor deadline changes by written consent motion
+:PROPERTIES:
+:RULE_ID: consent-deadline-motion
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Most minor, agreed deadline changes can be handled in writing, by filing a motion to extend the deadline and stating that opposing counsel consents.
+#+end_quote
+For a minor agreed deadline change, file a written extension motion stating opposing counsel consents.
+** Schedule an emergency motion hearing by calling chambers
+:PROPERTIES:
+:RULE_ID: emergency-hearing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+If you have an emergency motion that needs a formal hearing on the record, you should call my chambers to schedule a hearing.
+#+end_quote
+Call chambers to schedule an on-record hearing for an emergency motion.
+** Call chambers to schedule an attorney admission oath
+:PROPERTIES:
+:RULE_ID: admission-oath
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-admission
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+You may call my chambers to schedule a time for an Oath of Admission.
+#+end_quote
+A new attorney may call chambers to schedule an admission oath.
+** Direct docket questions to the paralegal
+:PROPERTIES:
+:RULE_ID: docket-questions
+:TOPIC: communications-with-chambers
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+She handles all questions regarding my docket.
+#+end_quote
+The paralegal handles docket questions.
+** Rule 16 conferences are usually by telephone, with in-person meetings preferred when possible
+:PROPERTIES:
+:RULE_ID: rule16-format
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+I conduct most Rule 16 conferences via telephone although prefer to meet with counsel in person when possible.
+#+end_quote
+Most Rule 16 conferences are by telephone; the judge prefers in-person meetings when feasible.
+** File the Joint Scheduling Plan at least one week before Rule 16 unless otherwise ordered
+:PROPERTIES:
+:RULE_ID: jsp-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered, the JSP is to be filed with the court no later than one week prior to the scheduled Rule 16 conference.
+#+end_quote
+File the JSP no later than one week before the conference unless the court orders otherwise.
+** Plaintiffs generally initiate the JSP meeting and filing
+:PROPERTIES:
+:RULE_ID: jsp-plaintiff-responsibility
+:TOPIC: joint-filings
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered, plaintiffs are responsible for initiating the meeting and filing the JSP.
+#+end_quote
+Unless the court orders otherwise, plaintiffs initiate the JSP meeting and file it.
+** Lack of cooperation does not excuse filing a JSP
+:PROPERTIES:
+:RULE_ID: jsp-cooperation
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+A lack of cooperation does not relieve a party from complying with the requirement to file a JSP.
+#+end_quote
+A party must still comply with JSP filing requirements if the other side does not cooperate.
+** Explain in a memorandum why a separate JSP is necessary
+:PROPERTIES:
+:RULE_ID: separate-jsp-memo
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+If a party finds the need to file a separate JSP, a memorandum should be attached to the JSP explaining why a joint plan cannot be filed.
+#+end_quote
+A separate JSP should include an attached memorandum explaining why a joint plan was not possible.
+** Attend Rule 16 prepared to discuss the case, schedule, and trial setting
+:PROPERTIES:
+:RULE_ID: rule16-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+I expect the attorneys who attend the conference to know the case and be prepared to discuss all issues, including changes to the proposed schedule and trial setting.
+#+end_quote
+Attending attorneys must know the case and be prepared to discuss all issues, including schedule changes and trial setting.
+** Do not send an unprepared substitute attorney to Rule 16
+:PROPERTIES:
+:RULE_ID: rule16-attorney-preparation
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+Please do not send an unprepared substitute attorney or an attorney who cannot make a commitment regarding the calendar of trial counsel.
+#+end_quote
+Do not send an unprepared substitute or an attorney unable to commit to trial counsel’s calendar.
+** Request scheduling or status conferences by appointment with chambers
+:PROPERTIES:
+:RULE_ID: status-conference-request
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Counsel may request a scheduling or status conference when the need arises by calling my chambers and scheduling an appointment.
+#+end_quote
+Counsel may request a scheduling or status conference by calling chambers for an appointment.
+** Request CMO changes by written electronic motion
+:PROPERTIES:
+:RULE_ID: cmo-change-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Any requests for changes, modification, or amendment of a CMO shall be made by written motion and filed electronically.
+#+end_quote
+A request to change a CMO must be made by written motion filed electronically.
+** Support requested trial-date or dispositive-motion deadline changes with good cause
+:PROPERTIES:
+:RULE_ID: cmo-good-cause
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Requests for changes in the CMO with respect to trial dates and deadlines for dispositive motions are not routinely granted and must be supported by statements of good cause.
+#+end_quote
+Requests to change trial dates or dispositive-motion deadlines require statements showing good cause.
+** Trial and dispositive-motion dates are firm absent exceptional circumstances
+:PROPERTIES:
+:RULE_ID: firm-dates
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Generally, the trial date and the date for filing dispositive motions are firm and will not be moved absent exceptional circumstances.
+#+end_quote
+Trial and dispositive-motion dates generally will not move without exceptional circumstances.
+** Other CMO dates change by written court order
+:PROPERTIES:
+:RULE_ID: other-cmo-dates
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Other dates in the CMO may be changed by written order of court.
+#+end_quote
+Other CMO dates may be changed by written court order.
+** Use a consent motion to adjust agreed CMO dates other than trial and dispositive-motion dates
+:PROPERTIES:
+:RULE_ID: consent-cmo-change
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+If both parties agree to adjust dates other than the trial date or dispositive motion dates in the CMO, counsel may file a consent motion to amend the CMO detailing the requested changes.
+#+end_quote
+For other CMO dates, parties may file a consent motion detailing agreed changes.
+** Discuss mediation timing at Rule 16 and account for needed discovery
+:PROPERTIES:
+:RULE_ID: mediation-planning
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Please be prepared to discuss the appropriate timing for referral to ADR at the Rule 16 conference. When setting a date for mediation in the proposed schedule, counsel should consider what discovery they need in order to conduct a meaningful mediation conference.
+#+end_quote
+Discuss ADR timing at Rule 16 and consider necessary discovery when scheduling mediation.
+** Lead counsel must select a neutral and notify the clerk within twenty days of referral
+:PROPERTIES:
+:RULE_ID: adr-neutral-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:VALUE: 20
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Plaintiff’s counsel, or any counsel the parties agree to, will be designated as lead counsel who shall work with opposing counsel to select a neutral and notify the Court Clerk of the agreed upon neutral, no later than twenty days from the start of the referral.
+#+end_quote
+Lead counsel must coordinate neutral selection and notify the clerk within 20 days after referral starts.
+** ADR deadlines may be extended only by court order
+:PROPERTIES:
+:RULE_ID: adr-deadline-extension
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Please note that once the case has been referred to ADR, those deadlines are binding and may only be extended by order of the Court.
+#+end_quote
+After referral, ADR deadlines bind and require a court order to extend.
+** Notify the court immediately when settlement is reached and file dismissal stipulation within thirty days
+:PROPERTIES:
+:RULE_ID: settlement-notice-dismissal
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+If a settlement is reached, the Court must be notified immediately, and parties shall file a Stipulation for Dismissal within thirty days.
+#+end_quote
+Notify the court immediately of settlement and file a dismissal stipulation within 30 days.
+** Notify the court immediately if settlement is not reached
+:PROPERTIES:
+:RULE_ID: no-settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+The Court must also be notified immediately if a settlement is not reached so the case can proceed to trial.
+#+end_quote
+Immediately inform the court when settlement fails so the case can proceed to trial.
+** Confer and certify efforts before a discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-certification
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+Before filing any discovery-related motion, you must confer with opposing counsel and attempt to resolve the dispute, and in accordance with the relevant local rule, your motion must contain a certification that you have done so.
+#+end_quote
+Before a discovery motion, confer in an effort to resolve the dispute and certify that effort in the motion.
+** Speak in person or by telephone to satisfy the discovery conference requirement
+:PROPERTIES:
+:RULE_ID: discovery-live-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+The requirement that the parties confer means that the moving party must actually speak to opposing counsel, in person or by telephone.
+#+end_quote
+The moving party must speak with opposing counsel in person or by phone.
+** Detail attempts in the certification if opposing counsel does not return calls
+:PROPERTIES:
+:RULE_ID: discovery-no-response
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+If opposing counsel will not return your calls when you attempt to resolve the matter, you should detail those efforts in your certification with the motion.
+#+end_quote
+Describe attempted resolution efforts in the certification if opposing counsel does not return calls.
+** Request a hearing on a discovery motion in the filing and contact chambers after briefing
+:PROPERTIES:
+:RULE_ID: discovery-hearing-request
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter motion-brief
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+If you desire to have a hearing on the discovery motion, you should note that request in your motion or memorandum and, once the filings are complete, contact chambers to request a hearing.
+#+end_quote
+To seek a hearing, note the request in the motion or memorandum and contact chambers after briefing is complete.
+** Contact chambers for a preliminary telephone conference in an emergency discovery dispute
+:PROPERTIES:
+:RULE_ID: discovery-emergency
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+If you have an emergency, you should contact chambers and arrange a preliminary telephone conference.
+#+end_quote
+For an emergency discovery dispute, contact chambers to arrange a preliminary telephone conference.
+** A proposed protective order addressing sealed documents needs a date certain for lifting the seal or return
+:PROPERTIES:
+:RULE_ID: protective-order-seal-date
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § 10, p. 3
+:END:
+#+begin_quote
+Proposed protective orders submitted to the Court for approval that contemplate the filing of a file or documents under seal must contain a date certain on which the seal will be lifted or the documents returned to the parties.
+#+end_quote
+A proposed protective order involving sealed material must specify when the seal ends or documents return.
+** The final pretrial conference is typically the week before trial
+:PROPERTIES:
+:RULE_ID: final-pretrial-timing
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 11, p. 3
+:END:
+#+begin_quote
+I typically set a final pretrial conference for the week preceding trial.
+#+end_quote
+The final pretrial conference is typically set during the week before trial.
+** Use Eighth Circuit model jury instructions when possible
+:PROPERTIES:
+:RULE_ID: model-instructions
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 12, p. 3
+:END:
+#+begin_quote
+The 8th Circuit Manual of Model Jury Instructions for the District Courts of the Eighth Circuit should be used when possible.
+#+end_quote
+Use the Eighth Circuit model instructions when feasible.
+** Support instructions from other sources with case authority
+:PROPERTIES:
+:RULE_ID: nonmodel-instruction-authority
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 12, p. 3
+:END:
+#+begin_quote
+If instructions from any other source are proffered, they must be accompanied by case authority.
+#+end_quote
+Any instruction from another source must include supporting case authority.
+** Confer on jury instructions and submit one package when possible
+:PROPERTIES:
+:RULE_ID: joint-instructions
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 12, p. 3
+:END:
+#+begin_quote
+The parties are required to meet and confer regarding jury instructions and whenever possible submit one package of jury instructions to the Court on behalf of all the parties.
+#+end_quote
+Parties must confer and submit a single package whenever possible.
+** Submit clean and dirty copies of each proposed instruction
+:PROPERTIES:
+:RULE_ID: instruction-copies
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 12, p. 3
+:END:
+#+begin_quote
+Parties must submit a "clean" copy and a "dirty" copy of each instruction proffered.
+#+end_quote
+Submit both clean and dirty copies of each proposed instruction.
+** Send jury instructions electronically to the paralegal in Microsoft Word or another electronic format
+:PROPERTIES:
+:RULE_ID: instruction-email
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 12, p. 4
+:END:
+#+begin_quote
+The parties shall also submit their proffered jury instructions to the Court in Microsoft Word or other electronic format
+#+end_quote
+Email proposed instructions in Word or another electronic format to the paralegal at the stated address.
+** Request courtroom technology training at least one week before trial; training is unavailable on trial day
+:PROPERTIES:
+:RULE_ID: technology-training
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 13, p. 4
+:END:
+#+begin_quote
+Please contact the Clerk’s Office at least one week prior to trial to request a training session and time to practice with the equipment. No training will be provided on the day of trial.
+#+end_quote
+Request equipment training at least one week before trial; no training is provided on trial day.
+** Notify the clerk in advance if planning to use a video deposition
+:PROPERTIES:
+:RULE_ID: video-deposition-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 16(d), p. 6
+:END:
+#+begin_quote
+If you wish to play a video deposition, please let me know in advance, so that I can rule on objections in time for you to make the necessary edits or otherwise address the logistics.
+#+end_quote
+Notify the judge in advance to allow time to resolve objections and logistics.
+** Provide a record of deposition pages and lines actually presented to the jury
+:PROPERTIES:
+:RULE_ID: deposition-record
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 16(e), p. 6
+:END:
+#+begin_quote
+For the record you must provide a list of the pages and line showing the portions of each deposition that was actually read or shown to the jury.
+#+end_quote
+Provide the page and line references for deposition portions actually presented; this may be done at trial end or day end.
+** Advise the judge at final pretrial if seeking to exclude witnesses from the courtroom
+:PROPERTIES:
+:RULE_ID: witness-exclusion-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 16(f), p. 6
+:END:
+#+begin_quote
+If you wish to exclude potential witnesses from the courtroom during trial, you must advise me at the final pretrial conference.
+#+end_quote
+Raise a request to exclude witnesses at the final pretrial conference.
+** Disclose witness identity and order by 5 p.m. the evening before the trial day
+:PROPERTIES:
+:RULE_ID: witness-order-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 17(f), p. 8
+:END:
+#+begin_quote
+Counsel shall disclose the identity and order of witnesses as far in advance as possible, but not less than 5:00 p.m. the evening before the beginning of the trial day on which the witnesses are to be called.
+#+end_quote
+Disclose the identity and order of witnesses as early as possible and no later than 5 p.m. the preceding evening.
 
 * Verification
