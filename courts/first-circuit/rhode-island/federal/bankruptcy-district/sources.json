@@ -1,0 +1,59 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "rib",
+  "robots": {
+    "url": "https://www.rib.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.rib.uscourts.gov/us-bankruptcy-court-district-rhode-island",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-dorsey",
+      "url": "https://www.rib.uscourts.gov/node/1348",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8948-diane-finkle",
+      "url": "https://www.rib.uscourts.gov/judge-diane-finkle-ret",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.rib.uscourts.gov/node/920",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.rib.uscourts.gov/sites/default/files/Rules/General_Orders/General%20Order%202026-001.pdf",
+          "https://www.rib.uscourts.gov/sites/default/files/general-ordes/General%20Order%202025-003.pdf",
+          "https://www.rib.uscourts.gov/sites/default/files/general-ordes/General_Order_25_002.pdf",
+          "https://www.rib.uscourts.gov/sites/default/files/general-ordes/General%20Order%202025-001.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.rib.uscourts.gov/node/920",
+      "reason": "The index labels historical general orders as rescinded, amended, or superseded; only the four currently operative local-rule amendment orders were collected."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site sets User-agent: * Crawl-delay: 10. The judges-serving page lists John A. Dorsey, recalled Judge Diane Finkle, and designated Judge Christopher J. Panos. The general-order index mixes operative orders with historical rescinded or superseded orders; the recipe lists current rule amendments manually. It uses both /sites/default/files/Rules/General_Orders/ and the misspelled /sites/default/files/general-ordes/ paths."
+}
