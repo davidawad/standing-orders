@@ -17,13 +17,98 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The civil order sets regular hearing calendars and requires consent or reassignment filings in civil cases. It also requires same-day email submission of proposed orders and a direct meet and confer followed by a concise joint statement for unresolved discovery disputes.
 
 * Rules
+** Civil hearings calendar
+:PROPERTIES:
+:RULE_ID: civil-hearing-calendar
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Scheduling
+:END:
+#+begin_quote
+Civil hearings, 11:00 a.m. each Wednesday in person.
+#+end_quote
+Civil hearings are held in person on Wednesdays at 11:00 a.m.
+** Settlement conference remote appearance request deadline
+:PROPERTIES:
+:RULE_ID: settlement-remote-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: Scheduling
+:END:
+#+begin_quote
+Requests for conference participation by Zoom or telephone must be made within 7 days after a settlement conference referral.
+#+end_quote
+Request remote participation within seven days after referral.
+** Civil magistrate consent or reassignment
+:PROPERTIES:
+:RULE_ID: magistrate-consent
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Consent to Magistrate Judge Jurisdiction
+:END:
+#+begin_quote
+In civil cases, each party must file written consent to the jurisdiction of a magistrate judge or a written request for reassignment to a district judge as soon as possible but no later than the deadlines specified in Civil Local Rule 73-1(a).
+#+end_quote
+Each party must file consent or request reassignment by the local rule deadline.
+** Email stipulations and proposed orders
+:PROPERTIES:
+:RULE_ID: email-proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: Proposed Orders
+:END:
+#+begin_quote
+In addition to e-filing, the parties must email a copy of all stipulations and proposed orders in Word format to ncpo@cand.uscourts.gov on the same day they e-file these documents.
+#+end_quote
+Email a Word copy on the same day as e-filing.
+** Discovery meet and confer
+:PROPERTIES:
+:RULE_ID: discovery-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+For all discovery disputes, the parties must meet and confer to attempt to resolve their dispute. The meet and confer must be a direct conversation in person or by telephone or video.
+#+end_quote
+Hold a direct conversation before presenting a discovery dispute.
+** Discovery joint statement page limit and content
+:PROPERTIES:
+:RULE_ID: discovery-joint-statement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+If the parties are unable to reach a resolution, they must file a joint statement of five pages or less that: (1) describes each unresolved issue; and (2) states each party’s final proposed compromise with respect to each unresolved issue.
+#+end_quote
+File a joint statement of no more than five pages describing unresolved issues and each side’s final compromise.
 
 * Verification
