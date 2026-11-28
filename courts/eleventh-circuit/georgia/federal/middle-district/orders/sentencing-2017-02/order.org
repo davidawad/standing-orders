@@ -17,13 +17,364 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: gamd/orders/sentencing-2017-01
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets mandatory and standard post-conviction supervision conditions and directs financial-penalty payment. Conditions include reporting to probation, travel and residence restrictions, work and conduct requirements, and cooperation with supervision. Separate payment timing applies to probation and imprisonment cases.
 
 * Rules
+** Do not commit another federal, state, or local crime while on supervision
+:PROPERTIES:
+:RULE_ID: supervision-no-crime
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: supervised release or probation
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 1; Mandatory Conditions of Probation ¶ 1, p. 1
+:END:
+#+begin_quote
+You must not commit another federal, state or local crime.
+#+end_quote
+People on either supervised release or probation must not commit another crime.
+
+** Do not unlawfully possess controlled substances
+:PROPERTIES:
+:RULE_ID: supervision-controlled-substances
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: supervised release or probation
+:LOCATOR: Mandatory Conditions of Supervised Release ¶¶ 2-3; Mandatory Conditions of Probation ¶¶ 2-3, p. 1
+:END:
+#+begin_quote
+You must not unlawfully possess a controlled substance.
+#+end_quote
+People on either form of supervision may not unlawfully possess controlled substances.
+
+** Refrain from unlawful controlled-substance use
+:PROPERTIES:
+:RULE_ID: supervision-no-drug-use
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: supervised release or probation
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 3; Mandatory Conditions of Probation ¶ 3, p. 1
+:END:
+#+begin_quote
+You must refrain from any unlawful use of a controlled substance.
+#+end_quote
+People on either form of supervision may not unlawfully use controlled substances.
+
+** Submit to the required drug testing after release or placement on probation
+:PROPERTIES:
+:RULE_ID: supervision-drug-testing
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: one test within 15 days of release from imprisonment or placement on probation, and at least two periodic tests thereafter as determined by the court
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 3; Mandatory Conditions of Probation ¶ 3, p. 1
+:END:
+#+begin_quote
+You must submit to one drug test within 15 days of release from imprisonment and at least two periodic drug tests thereafter, as determined by the court.
+#+end_quote
+The order requires an initial test and at least two later tests; for probation the initial test is within 15 days of placement on probation.
+
+** Make restitution when required by the conviction
+:PROPERTIES:
+:RULE_ID: supervision-mandatory-restitution
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: conviction requires restitution
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 4, p. 1
+:END:
+#+begin_quote
+For convictions requiring mandatory restitution, you must make restitution in accordance with 18 U.S.C. §§ 3663 and 3663A or any other statute authorizing a sentence of restitution.
+#+end_quote
+Pay restitution required by the conviction under the cited statutes.
+
+** Cooperate with DNA collection as directed, subject to the stated misdemeanor exception
+:PROPERTIES:
+:RULE_ID: supervision-dna
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 5; Mandatory Conditions of Probation ¶ 4, p. 1
+:END:
+#+begin_quote
+You must cooperate in the collection of DNA as directed by the probation officer. The only exception for this condition is for misdemeanor offenses not involving crimes of violence.
+#+end_quote
+Cooperate with DNA collection unless the conviction is a misdemeanor not involving a crime of violence.
+
+** Comply with applicable sex-offender registration requirements
+:PROPERTIES:
+:RULE_ID: supervision-sex-offender-registration
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: conviction requires compliance with SORNA
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 6; Mandatory Conditions of Probation ¶ 5, p. 1
+:END:
+#+begin_quote
+For convictions requiring compliance with the Sex Offender Registration Notification Act (42 U.S.C. § 16901, et seq.), you must comply with those requirements as directed by the probation officer, the Bureau of Prisons, or any state sex offender registration agency in the location where you reside, work, are a student, or were convicted of a qualifying offense.
+#+end_quote
+Follow applicable SORNA directions from the probation officer, BOP, or relevant state registration agency.
+
+** Participate in an approved domestic-violence program when required
+:PROPERTIES:
+:RULE_ID: supervision-domestic-violence-program
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: conviction is a domestic violence crime as defined at 18 U.S.C. § 3561(b)
+:LOCATOR: Mandatory Conditions of Supervised Release ¶ 7; Mandatory Conditions of Probation ¶ 6, p. 1
+:END:
+#+begin_quote
+For defendants convicted of a domestic violence crime as defined at 18 U.S.C. § 3561(b), you shall participate in an approved program for domestic violence.
+#+end_quote
+Defendants with the specified conviction must participate in an approved program.
+
+** Report to the authorized probation office within 72 hours
+:PROPERTIES:
+:RULE_ID: supervision-initial-report
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: within 72 hours after release from imprisonment or sentencing to probation, unless probation directs otherwise
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 1, p. 2
+:END:
+#+begin_quote
+You must report to the probation office in the federal judicial district where you are authorized to reside within 72 hours of your release from imprisonment or within 72 hours of being sentenced to probation, unless the probation officer instructs you to report to a different probation office or within a different time frame.
+#+end_quote
+Report to the probation office within 72 hours unless the probation officer gives different instructions.
+
+** Follow the probation officer's reporting instructions
+:PROPERTIES:
+:RULE_ID: supervision-report-as-directed
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 2, p. 2
+:END:
+#+begin_quote
+After initially reporting to the probation office, you will receive instructions from the court or the probation officer about how and when you must report to the probation officer, and you must report to the probation officer as instructed.
+#+end_quote
+After the initial report, report as the court or probation officer instructs.
+
+** Obtain permission before leaving the authorized federal district
+:PROPERTIES:
+:RULE_ID: supervision-travel-permission
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 3, p. 2
+:END:
+#+begin_quote
+You must not knowingly leave the federal judicial district where you are authorized to reside without first getting permission from the court or the probation officer.
+#+end_quote
+Do not knowingly leave the authorized district without advance permission.
+
+** Keep the probation officer informed of residence changes
+:PROPERTIES:
+:RULE_ID: supervision-residence-change
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: notify at least 10 days before a planned change, or within 72 hours after learning of an unanticipated change
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 5, p. 2
+:END:
+#+begin_quote
+You must live at a place approved by the probation officer. If you plan to change where you live or anything about your living arrangements (such as the people you live with), you must notify the probation officer at least 10 days before the change. If notifying the probation officer in advance is not possible due to unanticipated circumstances, you must notify the probation officer within 72 hours of becoming aware of a change or expected change.
+#+end_quote
+Live at an approved place and notify probation before a planned change, or promptly after an unforeseen change.
+
+** Work full time or seek full-time work unless excused by probation
+:PROPERTIES:
+:RULE_ID: supervision-employment
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 7, p. 2
+:END:
+#+begin_quote
+You must work full time (at least 30 hours per week) at a lawful type of employment, unless the probation officer excuses you from doing so. If you do not have full-time employment you must try to find full-time employment, unless the probation officer excuses you from doing so.
+#+end_quote
+Maintain at least 30 hours of lawful work per week or seek full-time work unless probation excuses the requirement.
+
+** Notify probation about work changes
+:PROPERTIES:
+:RULE_ID: supervision-work-change
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: notify at least 10 days before a planned change, or within 72 hours after learning of an unanticipated change
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 7, p. 2
+:END:
+#+begin_quote
+If you plan to change where you work or anything about your work (such as your position or your job responsibilities), you must notify the probation officer at least 10 days before the change. If notifying the probation officer at least 10 days in advance is not possible due to unanticipated circumstances, you must notify the probation officer within 72 hours of becoming aware of a change or expected change.
+#+end_quote
+Give probation advance notice of planned workplace or job changes, or notice within 72 hours after learning of an unforeseen change.
+
+** Avoid prohibited contacts and obtain permission before contact with a person convicted of a felony
+:PROPERTIES:
+:RULE_ID: supervision-prohibited-associations
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 8, p. 2
+:END:
+#+begin_quote
+You must not communicate or interact with someone you know is engaged in criminal activity. If you know someone has been convicted of a felony, you must not knowingly communicate or interact with that person without first getting the permission of the probation officer.
+#+end_quote
+Do not associate with known criminal activity, and obtain probation's permission before knowingly interacting with a person convicted of a felony.
+
+** Report arrests or law-enforcement questioning within 72 hours
+:PROPERTIES:
+:RULE_ID: supervision-arrest-report
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 9, p. 2
+:END:
+#+begin_quote
+If you are arrested or questioned by a law enforcement officer, you must notify the probation officer within 72 hours.
+#+end_quote
+Notify probation within 72 hours after an arrest or law-enforcement questioning.
+
+** Do not possess or access firearms, ammunition, destructive devices, or dangerous weapons
+:PROPERTIES:
+:RULE_ID: supervision-weapons
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 10, p. 2
+:END:
+#+begin_quote
+You must not own, possess, or have access to a firearm, ammunition, destructive device, or dangerous weapon (i.e., anything that was designed, or was modified for, the specific purpose of causing bodily injury or death to another person such as nunchakus or tasers).
+#+end_quote
+The condition bars ownership, possession, or access to the listed weapons.
+
+** Obtain court permission before acting as a confidential source or informant
+:PROPERTIES:
+:RULE_ID: supervision-informant
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 11, p. 2
+:END:
+#+begin_quote
+You must not act or make any agreement with a law enforcement agency to act as a confidential human source or informant without first getting the permission of the court.
+#+end_quote
+Obtain advance court permission before acting or agreeing to act as an informant.
+
+** Follow probation officer instructions related to supervision
+:PROPERTIES:
+:RULE_ID: supervision-follow-instructions
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Standard Conditions of Post-Conviction Supervision ¶ 13, p. 2
+:END:
+#+begin_quote
+You must follow the instructions of the probation officer related to the conditions of supervision.
+#+end_quote
+Follow the probation officer's directions concerning the supervision conditions.
+
+** Pay financial penalties immediately unless a payment schedule governs
+:PROPERTIES:
+:RULE_ID: penalties-immediate-payment
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: subject to the probation and imprisonment payment schedules stated below
+:LOCATOR: Instructions Regarding Payment of Financial Penalties ¶ 1, p. 3
+:END:
+#+begin_quote
+All financial penalties (assessments, restitution, and/or fines) shall be paid immediately to the U.S. District Court Clerk’s Office.
+#+end_quote
+Pay assessments, restitution, and fines immediately to the Clerk's Office except where the order sets a later schedule.
+
+** Begin probation-case payments within 30 days of sentencing
+:PROPERTIES:
+:RULE_ID: probation-payment-start
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: probation case
+:LOCATOR: Instructions Regarding Payment of Financial Penalties ¶ 2, p. 3
+:END:
+#+begin_quote
+In cases involving probation, the defendant shall make payments in accordance with the payment schedule determined by the Court at the sentencing hearing. Payments shall begin no later than 30 days from the date of sentencing.
+#+end_quote
+Follow the court's sentencing payment schedule and start payments no later than 30 days after sentencing.
+
+** Begin payment of financial penalties 60 days after release from imprisonment
+:PROPERTIES:
+:RULE_ID: imprisonment-payment-start
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: sentence of imprisonment
+:LOCATOR: Instructions Regarding Payment of Financial Penalties ¶ 4, p. 3
+:END:
+#+begin_quote
+In cases where a sentence of imprisonment is imposed, payment of financial penalties will commence 60 days after the defendant’s release from imprisonment.
+#+end_quote
+For an imprisonment sentence, payments generally begin 60 days after release.
+
+** Pay at least $25 per quarter during imprisonment
+:PROPERTIES:
+:RULE_ID: imprisonment-quarterly-payment
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: while serving a sentence of imprisonment
+:LOCATOR: Instructions Regarding Payment of Financial Penalties ¶ 4, p. 3
+:END:
+#+begin_quote
+Financial penalties shall be due during the period of imprisonment at the rate of not less than $25 per quarter and pursuant to the Bureau of Prisons’ Financial Responsibility Program.
+#+end_quote
+During imprisonment, make payments of at least $25 per quarter under the BOP program.
+
+** Notify the court of material changes in economic circumstances
+:PROPERTIES:
+:RULE_ID: economic-circumstances-notice
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: change might affect ability to pay restitution, fines, or special assessments
+:LOCATOR: Mandatory Conditions of Probation ¶ 10, p. 1
+:END:
+#+begin_quote
+You must notify the court of any material change in your economic circumstances that might affect your ability to pay restitution, fines, or special assessments.
+#+end_quote
+Notify the court when a material financial change could affect payment ability.
 
 * Verification
