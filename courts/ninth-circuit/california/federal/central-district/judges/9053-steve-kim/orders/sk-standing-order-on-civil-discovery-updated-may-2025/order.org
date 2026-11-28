@@ -17,13 +17,293 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This standing order applies when Judge Kim presides by consent or handles discovery referred by the district judge, subject to any contrary district-judge order. It requires substantive discovery planning, meaningful conferences, and proportionate, cooperative discovery practice. It gives specific directions for ESI, requests and responses, production timing, supplementation, discovery cutoffs, reciprocity, privilege, spoliation, and sanctions.
 
 * Rules
+** Know the current Federal Rules and avoid inconsistent pre-2015 cases
+:PROPERTIES:
+:RULE_ID: current-frcp
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+The parties shall be familiar with the most current revisions to the Federal Rules of Civil Procedure, including the major December 2015 revisions (and accompanying advisory committee notes) that affect civil discovery practice. The parties shall not cite to cases that rely on language, principles, or holdings derived from the pre-December 2015 versions of the Federal Rules of Civil Procedure that are inconsistent with the text and purposes of the December 2015 revisions.
+#+end_quote
+Counsel must use the current rules and avoid relying on superseded authority inconsistent with the 2015 amendments.
+
+** Hold the required prefiling conference in person or by video as location requires
+:PROPERTIES:
+:RULE_ID: conference-method
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+In accordance with Local Rule 37-1, if opposing “counsel are located in the same county,” the mandatory pre-filing conference of counsel “must take place in person at the office of the moving party’s counsel unless the parties agree to meet someplace else.” But if opposing “counsel are not located in the same county,” the conference must still be done by at least video (e.g., Zoom, Teams). Conference by telephone alone may be done only if videoconference is technologically infeasible (a vanishingly uncommon situation). In no circumstances will exchanges of solely written electronic communications (via email, text, or the like) satisfy the pre-filing conference requirement; they may only supplement—but cannot substitute for—the mandatory in-person, video, or telephonic conference of counsel.
+#+end_quote
+Same-county counsel meet in person unless they agree otherwise; counsel in different counties meet by video, with phone reserved for technological infeasibility. Written exchanges alone do not satisfy the requirement.
+
+** Conduct a substantive Rule 26(f) discovery-planning conference
+:PROPERTIES:
+:RULE_ID: substantive-discovery-plan
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 3, pp. 2–3
+:END:
+#+begin_quote
+Therefore, written discovery plans that simply restate—usually in a handful of paragraphs—the non-exhaustive topics enumerated in subsections (f)(3)(A) through (F) in Rule 26 with a perfunctory affirmation or pro forma response (e.g., “the parties intend to propound document requests and notice depositions on subjects relevant to the parties’ claims or defenses”) will not suffice and may be grounds for striking any discovery motion that could or should have been avoided with a substantive discovery planning conference.
+#+end_quote
+The plan must address the case meaningfully; a boilerplate restatement can lead to a discovery motion being stricken.
+
+** Discuss ESI sources and accessibility early in Rule 26(f) planning
+:PROPERTIES:
+:RULE_ID: early-esi-discussion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 4, pp. 4–5
+:END:
+#+begin_quote
+That conference is the place to agree on the “specific topics” and “time period for which [ESI] discovery will be sought.” It is when parties should “identify the various sources of such [electronically stored] information within a party’s control that should be searched.” And it is the time to “discuss whether the information is reasonably accessible to the party that has it, including the burden or cost of retrieving and reviewing the information.”
+#+end_quote
+Counsel should use the planning conference to define ESI topics, time periods, sources to search, and accessibility issues.
+
+** Use phased discovery when it helps focus proportionate discovery
+:PROPERTIES:
+:RULE_ID: phased-discovery
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5, pp. 5–6
+:END:
+#+begin_quote
+Contrary perhaps to conventional practices and customs, discovery methods can be used in phases or helpful sequences—especially if any party resists providing informal discovery about uncontroversial or indisputable predicate facts needed to propound proportionate discovery requests most relevant to the parties’ claims or defenses.
+#+end_quote
+Parties may sequence discovery to obtain predicate information before broader discovery.
+
+** Address Rule 26(b)(1) relevance and proportionality in discovery-scope conferences
+:PROPERTIES:
+:RULE_ID: scope-proportionality
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 6, p. 6
+:END:
+#+begin_quote
+If the parties have a dispute on the scope of discovery, they shall include in their meet-and-confer discussions the relevance and proportionality factors set forth in Rule 26(b)(1), as amended in December 2015.
+#+end_quote
+Scope discussions must apply the amended Rule 26(b)(1) factors rather than an outdated broad relevance standard.
+
+** Draft document requests with reasonable particularity and reasonable time limits
+:PROPERTIES:
+:RULE_ID: particularized-document-requests
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 6
+:END:
+#+begin_quote
+Requests for production of documents must be drafted with reasonable particularity and responses to those requests must not rely on general or boilerplate objections.
+#+end_quote
+Requests must be particularized; responses cannot use generic boilerplate objections.
+
+** State whether responsive documents are withheld based on each objection
+:PROPERTIES:
+:RULE_ID: identify-withheld-documents
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7, pp. 6–7
+:END:
+#+begin_quote
+responses to document requests that contain general or boilerplate objections and also fail to specify whether responsive documents are being withheld based on a specific stated objection violate amended Rule 34(b)(2).
+#+end_quote
+A response must make clear whether a specific objection is the basis for withholding responsive material.
+
+** Do not use disproportionality as a boilerplate objection label
+:PROPERTIES:
+:RULE_ID: disproportionality-not-boilerplate
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 7
+:END:
+#+begin_quote
+Finally, it is also improper for responding parties to use the concept of “disproportionality” as a synonym for boilerplate objections like irrelevance, overbreadth, undue burden, and the like.
+#+end_quote
+Responding parties may not use proportionality as a shorthand for generic objections.
+
+** Complete productions and privilege logs by the stated or specified reasonable time
+:PROPERTIES:
+:RULE_ID: production-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8, p. 8
+:END:
+#+begin_quote
+Production of documents—and associated privilege logs—“must be completed either by the time for inspection specified in the request or by another reasonable time specifically identified in the response.”
+#+end_quote
+Responses must give a reasonable, specific completion time when production will not be complete by the inspection date.
+
+** Specify beginning and ending dates for staged production
+:PROPERTIES:
+:RULE_ID: staged-production-dates
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8, p. 8
+:END:
+#+begin_quote
+“When it is necessary to make the production in stages the response should specify the beginning and end dates of the production.”
+#+end_quote
+A staged production response identifies its start and end dates.
+
+** Make Rule 33(d) business-records responses meet the rule's conditions and form
+:PROPERTIES:
+:RULE_ID: rule-33d-response
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9, pp. 8–9
+:END:
+#+begin_quote
+The rule then specifies the form of the response that must be given if those conditions are met so that the “interrogating party” can “locate and identify” the pertinent business records “as readily as the responding party could.”
+#+end_quote
+A business-records response must satisfy Rule 33(d)'s conditions and enable the requesting party to locate the records as readily as the responding party.
+
+** Do not answer interrogatories merely by cross-referencing a document production
+:PROPERTIES:
+:RULE_ID: no-production-cross-reference
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9, p. 9
+:END:
+#+begin_quote
+None of these things, separately or collectively, permits an interrogatory response that merely cross-references a parallel production of documents.
+#+end_quote
+A parallel document production alone is not an adequate interrogatory answer.
+
+** Do not treat supplementation as a safe harbor for late discovery responses
+:PROPERTIES:
+:RULE_ID: supplement-not-safe-harbor
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10, p. 9
+:END:
+#+begin_quote
+The duty to supplement discovery responses or document productions under Rule 26(e) is no safe harbor to responding parties for belated responses or productions that they could or should have made sooner with due diligence and reasonable inquiry.
+#+end_quote
+Rule 26(e) does not excuse a response or production that reasonable diligence would have produced earlier.
+
+** Do not rely on unapproved agreements to pause discovery
+:PROPERTIES:
+:RULE_ID: no-discovery-pause-agreement
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 11, p. 10
+:END:
+#+begin_quote
+Without a court order, the parties cannot expect to enforce any side agreements—even bilateral ones—about staying discovery (in favor of settlement talks or otherwise) if a dispute later arises requiring court intervention before the discovery cutoff.
+#+end_quote
+A private agreement to pause discovery does not change court-ordered deadlines absent a court order.
+
+** Do not seek eve-of-cutoff ex parte relief without diligence and good cause
+:PROPERTIES:
+:RULE_ID: cutoff-ex-parte
+:TOPIC: ex-parte-and-emergency
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 11, p. 10
+:END:
+#+begin_quote
+ex parte applications to shorten time for hearing on a motion to compel because of an impending discovery cutoff deadline ordered by the assigned district judge are not permitted and shall be summarily rejected absent a showing of due diligence and good cause why the disputed motion could not have been raised sufficiently in advance of the discovery cutoff date so as to allow not only decision on the motion but time to complete any discovery ordered on that motion before the cutoff.
+#+end_quote
+Absent the stated diligence and good cause, counsel must seek relief from the district judge’s schedule before bringing an eve-of-cutoff motion to compel.
+
+** Do not condition discovery responses on the other side's reciprocity
+:PROPERTIES:
+:RULE_ID: no-tit-for-tat-discovery
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 12, pp. 10–11
+:END:
+#+begin_quote
+Whether, when, and to what extent one side reciprocates on its discovery obligations is never substantial justification for the other side to delay, manipulate, or withhold discovery of its own.
+#+end_quote
+A party must meet its own discovery duties regardless of the opponent’s response.
+
+** Account for the absence of a Rule 502 nonwaiver agreement when deciding waiver
+:PROPERTIES:
+:RULE_ID: rule-502-agreement
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 13, p. 11
+:END:
+#+begin_quote
+In any discovery dispute about waiver of attorney-client privilege or work product protection, especially with respect to ESI, the parties’ failure to have obtained a non-waiver agreement under Fed. R. Evid. 502(e) or a non-waiver order under Fed. R. Evid. 502(d) can and will be considered as a factor in deciding whether a privilege or protection has been waived.
+#+end_quote
+The Court may weigh the absence of a Rule 502 agreement or order when deciding waiver.
+
+** Seek ESI preservation sanctions only as permitted by amended Rule 37(e)
+:PROPERTIES:
+:RULE_ID: esi-spoliation-rule
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 14, p. 11
+:END:
+#+begin_quote
+Parties moving for sanctions based on failure to preserve ESI shall be familiar with and seek relief only as permitted by amended Rule 37(e).
+#+end_quote
+ESI preservation sanctions requests must conform to the amended rule.
+
+** Noncompliance may result in discovery sanctions and cost shifting
+:PROPERTIES:
+:RULE_ID: noncompliance-sanctions
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 15, p. 12
+:END:
+#+begin_quote
+Failure to comply with this order may result in discovery sanctions, including payment by the non-compliant party and/or its counsel of the opposing party’s reasonable costs or attorney’s fees (or its equivalent) incurred because of the noncompliance.
+#+end_quote
+Violation may lead to sanctions, including the opponent’s reasonable costs or fees.
 
 * Verification
