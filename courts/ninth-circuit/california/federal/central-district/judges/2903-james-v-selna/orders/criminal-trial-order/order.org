@@ -17,13 +17,220 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This criminal trial order regulates filings, motion practice, discovery, plea agreements, and trial preparation. It specifies deadlines and formats for sealed witness statements, exhibits, jury instructions, and courtroom conduct.
 
 * Rules
+** Serve pleadings by 4:30 p.m. on filing day
+:PROPERTIES:
+:RULE_ID: criminal-pleading-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Filings ¶ 1, p. 1
+:END:
+#+begin_quote
+All pleadings shall be served electronically on opposing counsel or faxed to opposing counsel no later than 4:30 p.m. on the day of filing.
+#+end_quote
+Serve pleadings electronically or by fax to opposing counsel by 4:30 p.m. the day they are filed.
+
+** Include email and fax details on court papers
+:PROPERTIES:
+:RULE_ID: criminal-counsel-contact-details
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Filings ¶ 2, p. 2
+:END:
+#+begin_quote
+Counsel are ORDERED to list their e-mail address and facsimile transmission numbers along with their address and telephone numbers on all papers submitted to the Court in order to facilitate communication by the Court.
+#+end_quote
+List email, fax, mailing address, and telephone number on all papers submitted to the Court.
+
+** Observe motion brief limits and formatting
+:PROPERTIES:
+:RULE_ID: criminal-motion-format-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: Motion Practice ¶ 4, p. 2
+:END:
+#+begin_quote
+Memoranda of Points and Authorities in support of or in opposition to motions shall not exceed 25 pages. Replies shall not exceed 12 pages. Only in rare instances and for good cause shown will the Court grant an application to extend these page limitations. No supplemental brief shall be filed without prior leave of court. Typeface shall comply with Local Rule 11-3.1.1. (Civil). NOTE: If Times Roman font is used, the size must be no less than 14; if Courier is used, the size must be no less than 12. Footnotes shall be in the same size as text and no more than five lines. Filings which do not conform to the Local Rules and this Order will not be considered.
+#+end_quote
+Supporting and opposing memoranda may not exceed 25 pages; replies may not exceed 12. Supplemental briefs require leave, and papers must comply with the stated typeface, font-size, and footnote rules.
+
+** Confer before discovery motions and specify the discovery sought
+:PROPERTIES:
+:RULE_ID: criminal-discovery-motion-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motion Practice ¶ 5, p. 2
+:END:
+#+begin_quote
+Before filing any motion for discovery, a party shall consult with opposing counsel to ascertain what discovery will be provided. Any discovery motion shall state with particularity what is requested, the basis for such requested production, whether such discovery has been formally requested, and whether such discovery has been declined.
+#+end_quote
+Consult opposing counsel before a discovery motion. The motion must detail the requested discovery and basis, and state whether it was formally requested and declined.
+
+** Comply promptly with discovery and disclose Brady material forthwith
+:PROPERTIES:
+:RULE_ID: criminal-discovery-disclosures
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Discovery & Notice ¶ 6, p. 3
+:END:
+#+begin_quote
+Counsel for the government and counsel for defendant shall comply promptly with discovery and notice pursuant to Fed. R. Crim. P. , Rules 12, 12.1, 12.2, 12.3, 15, and 16. Upon government counsel’s discovery of any evidence within the scope of Brady v. Maryland, 373 U.S. 83 (1963), such evidence shall be produced forthwith to counsel for the defendant.
+#+end_quote
+Both sides must comply promptly with the listed criminal discovery and notice rules. The government must produce Brady material forthwith upon discovery.
+
+** Advise the Court of plea agreements and schedule a change-of-plea hearing within 30 days
+:PROPERTIES:
+:RULE_ID: plea-agreement-notice-hearing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:LOCATOR: Plea Agreements ¶ 7, p. 3
+:END:
+#+begin_quote
+If the parties enter into a plea agreement, they shall promptly advise the Court Room Deputy, and shall timely arrange for a change of plea hearing for a date no later than 30 days from the full execution of the plea agreement
+#+end_quote
+Promptly notify the courtroom deputy of a plea agreement and arrange a change-of-plea hearing within 30 days after full execution.
+
+** File government trial-witness statements under seal five days before trial
+:PROPERTIES:
+:RULE_ID: government-witness-statements
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial ¶ 8, p. 3
+:END:
+#+begin_quote
+Counsel for the government shall file with the Court in camera (under seal) all statements of all witnesses to be called by the government in its case-in-chief. Such statements shall be filed at least five (5) calendar days before trial.
+#+end_quote
+The government must file under seal all statements of its case-in-chief witnesses at least five calendar days before trial.
+
+** Deliver government trial exhibits, lists, and bench books on the first day
+:PROPERTIES:
+:RULE_ID: criminal-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial exhibit-list witness-list
+:VALUE: 3
+:UNIT: copies
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Trial ¶ 10, pp. 4-5
+:END:
+#+begin_quote
+Counsel for the government shall present the Courtroom Deputy with the following documents on the first day of trial:
+a. THREE copies of the government's witness list.
+b. THREE copies of the government's exhibit list in the form specified in Local Rule 9.9 (Civil).
+c. ALL of the government’s exhibits, with official exhibit tags attached and bearing the same number shown on the exhibit list.
+
+d. A bench book containing a copy of all exhibits that can be reproduced. Each exhibit shall be tabbed with the exhibit number for easy referral.
+#+end_quote
+On the first trial day, government counsel must deliver three witness lists, three exhibit lists, tagged exhibits, and a tabbed bench book. Defense counsel must tag its exhibits and provide copies as they are introduced.
+
+** Give notice of additional equipment two court days before trial
+:PROPERTIES:
+:RULE_ID: criminal-trial-equipment-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial ¶ 11, p. 5
+:END:
+#+begin_quote
+If counsel need to arrange for the installation of their own additional equipment, such as video monitors, overhead projectors, etc., notify the Courtroom Deputy no later than 4:30 p.m. two court days before trial so that the necessary arrangements can be made.
+#+end_quote
+Notify the courtroom deputy by 4:30 p.m. two court days before trial when counsel need additional equipment installed.
+
+** File special voir dire questions five court days before trial
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Trial ¶ 12, p. 5
+:END:
+#+begin_quote
+At least five court days prior to trial, each counsel shall file with the Clerk and serve on opposing counsel any special questions requested to be put to prospective jurors on voir dire.
+#+end_quote
+File and serve proposed special voir dire questions at least five court days before trial.
+
+** Submit proposed jury instructions and verdict forms on the required schedule
+:PROPERTIES:
+:RULE_ID: criminal-jury-instruction-submission
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Jury Instructions & Verdict Forms ¶¶ 16-18, pp. 6-8
+:END:
+#+begin_quote
+No later than one week before trial, jury instructions in the form described below are to be submitted.
+
+Thirty days prior to trial, counsel shall meet and confer for the purpose of submitting a single packet of proposed jury instructions and objections, organized in the order the instruction are intended to be read.
+
+The single packet shall be filed no later than seven days prior to the trial. At the same time, the parties shall also submit a WordPefect version to the JVS_Chambers@cacd.uscourts.gov e-mail box.
+
+The parties shall submit a joint proposed form of special verdict seven days prior to trial. If there are objections or competing special verdicts, they shall all be submitted in a single packet.
+#+end_quote
+Meet and confer 30 days before trial, then file the single instructions packet and joint proposed verdict form at least seven days before trial, with the required electronic copy. Use the specified model instructions and submit an index.
+
+** Follow courtroom conduct requirements during the criminal trial
+:PROPERTIES:
+:RULE_ID: criminal-trial-courtroom-conduct
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Instructions Governing Procedure During Trial, pp. 9-10
+:END:
+#+begin_quote
+When objecting, state only that you are objecting and the legal ground of the objection, e.g., hearsay, irrelevant, etc. Do not argue an objection before the jury.
+
+Do not approach the Courtroom Deputy or the witness box without the Court's permission. Please return to the lectern when your purpose has been accomplished. Do not enter the well of the Court without the Court's permission.
+#+end_quote
+State only the objection and its ground before the jury. Do not approach the courtroom deputy, witness box, or well without permission; follow the other stated trial-conduct restrictions.
 
 * Verification
