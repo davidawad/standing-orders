@@ -1,0 +1,220 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fladistctapp2",
+  "robots": {
+    "url": "https://2dca.flcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://2dca.flcourts.gov/Judges",
+      "read": {
+        "kind": "links",
+        "match": "^/Judges/(?!former-judges$).+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-c-lucas",
+      "url": "https://2dca.flcourts.gov/Judges/chief-judge-matthew-c.-lucas",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stevan-t-northcutt",
+      "url": "https://2dca.flcourts.gov/Judges/judge-stevan-t.-northcutt",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-morris-silberman",
+      "url": "https://2dca.flcourts.gov/Judges/judge-morris-silberman",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patricia-j-kelly",
+      "url": "https://2dca.flcourts.gov/Judges/Judge-Patricia-J.-Kelly",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-craig-c-villanti",
+      "url": "https://2dca.flcourts.gov/Judges/judge-craig-c.-villanti",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-edward-c-larose",
+      "url": "https://2dca.flcourts.gov/Judges/Judge-Edward-C.-LaRose",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nelly-khouzam",
+      "url": "https://2dca.flcourts.gov/Judges/judge-nelly-khouzam",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-morris",
+      "url": "https://2dca.flcourts.gov/Judges/Judge-Robert-Morris",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-anthony-k-black",
+      "url": "https://2dca.flcourts.gov/Judges/judge-anthony-k.-black",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-h-sleet",
+      "url": "https://2dca.flcourts.gov/Judges/Judge-Daniel-H.-Sleet",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-h-rothstein-youakim",
+      "url": "https://2dca.flcourts.gov/Judges/Judge-Susan-H.-Rothstein-Youakim",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-j-andrew-atkinson",
+      "url": "https://2dca.flcourts.gov/Judges/judge-j.-andrew-atkinson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-andrea-teves-smith",
+      "url": "https://2dca.flcourts.gov/Judges/Judge-Andrea-Teves-Smith",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-suzanne-y-labrit",
+      "url": "https://2dca.flcourts.gov/Judges/judge-suzanne-labrit",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-guard",
+      "url": "https://2dca.flcourts.gov/Judges/judge-john-guard",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/practice-preferences",
+      "read": {
+        "kind": "links",
+        "match": "^(https?://flcourts-media\\.flcourts\\.gov)?/content/download/214545/file/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/General-Information",
+      "read": {
+        "kind": "links",
+        "match": "^(https?://flcourts-media\\.flcourts\\.gov)?/content/download/(214635|723980)/file/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "^(https?://flcourts-media\\.flcourts\\.gov)?/content/download/(214548|214555|214558|214559|214562|545893)/file/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/Confidential-Information-in-Court-Filings",
+      "read": {
+        "kind": "links",
+        "match": "^(https?://flcourts-media\\.flcourts\\.gov)?/content/download/(2496269|2496295|2498450)/file/.*\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/2461424/file/2025-1%20Re%20Public%20Security%20Screening%20and%20Weapons%20Policy.pdf",
+      "reason": "Courthouse security policy, not case practice."
+    },
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/2483212/file/2025-2%20McCabe%20Courthouse%20Use%20Policy%20and%20Facility%20Request%20Form.FillableForm.pdf",
+      "reason": "Facilities-use policy and form, not case practice."
+    },
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/2487254/file/2026-1%20Re%20Activities%20in%20the%20Courthouse%20and%20Surrounding%20Property.pdf",
+      "reason": "Courthouse conduct policy, not case practice."
+    },
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/413756/file/Remployment%20Notice.pdf",
+      "reason": "Employment notice."
+    },
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/2496269/file/26-2594.pdf",
+      "reason": "Case-specific order; not general practice."
+    },
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/2496295/file/26-2596.pdf",
+      "reason": "Case-specific order; not general practice."
+    },
+    {
+      "url": "https://flcourts-media.flcourts.gov/content/download/2498450/file/2D26-2113.pdf",
+      "reason": "Case-specific order; not general practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court pages are server-rendered and expose links in HTML. The court allows Googlebot in robots.txt, while the default and generic browser user agents are disallowed; use an allowed user agent for requests. Linked PDFs are served from flcourts-media.flcourts.gov, whose robots.txt has the same Googlebot-only allow policy. The 14 current judges have individual profile pages but no judge-specific practice documents; courtwide practice guidance and orders are listed under Practice and Procedures."
+}
