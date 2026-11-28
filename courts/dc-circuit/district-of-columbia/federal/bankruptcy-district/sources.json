@@ -1,0 +1,132 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "dcb",
+  "robots": {
+    "url": "https://www.dcb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.dcb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15345-elizabeth-l-gunn",
+      "url": "https://www.dcb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.dcb.uscourts.gov/sites/dcb/files/GO%202024-03.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8734-s-martin-teel",
+      "url": "https://www.dcb.uscourts.gov/judges-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.dcb.uscourts.gov/local-rules-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.dcb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/EFF%202-1-26_CLEAN%20LBR.pdf",
+      "reason": "Current Local Bankruptcy Rules are court rules, not a standing or general order; the linked adoption order is collected from the general-orders index."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2025-04-01%20LBR%20Final%20for%20Website.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules, superseded by the current rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2024-12-02%20LBR.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules, superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2024-10-01%20LBR.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules, superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2024-05-01%20LBR.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules, superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2023-12-01%20LBR%20v%202.0%20for%20publication.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules, superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/Local%20Rules%20Effective%20as%20of%20Jan.%205%2C%202022_0.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/Combined_Order_DC_Local_Bankruptcy_Rules_2018-09-07_0.pdf",
+      "reason": "Revoked archived Local Bankruptcy Rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/ELG%20SIGNED_2026-7-16%20Amended%20Pacer%20Order%20for%20Trustees%20with%20Exhibit.pdf",
+      "reason": "Trustee PACER-fee waiver is an administrative fee order outside the standing-practice survey scope."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/OrderPacerWaiverFee-Dec1.pdf",
+      "reason": "Trustee PACER-fee waiver is an administrative fee order outside the standing-practice survey scope."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/StandingOrder.pdf",
+      "reason": "Archived standing order revoked August 2, 2022."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/AdministrativeOrder.pdf",
+      "reason": "Archived administrative order revoked August 2, 2022."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2025-03-03%20GO%202025-01%20signed%20w%20LBR.pdf",
+      "reason": "Archived order adopting Local Bankruptcy Rules; superseded by General Order 2026-01."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2024-11-22%20GO%202024-04-signed.pdf",
+      "reason": "Archived order adopting Local Bankruptcy Rules; superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/GO%202024-02.pdf",
+      "reason": "Archived order adopting Local Bankruptcy Rules; superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/GO%202024-01.pdf",
+      "reason": "Abrogated as of October 1, 2024."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/2023-12-01%20G.O.%202023-02.pdf",
+      "reason": "Archived order adopting Local Bankruptcy Rules; superseded by later rules."
+    },
+    {
+      "url": "https://www.dcb.uscourts.gov/sites/dcb/files/GeneralOrders.pdf",
+      "reason": "Order concerning deposit and investment of registry funds is administrative finance guidance."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages are available without JavaScript. Judges' Information is a combined biography page, not a directory of chamber rules. Gunn's current hearing protocol and other court procedures are on the General Orders index; it lists current orders before an Archived Orders heading. Local Rules & Orders also links the current rule PDF and trustee PACER-fee waivers. The court's robots.txt sets a 10-second crawl delay."
+}
