@@ -17,13 +17,347 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model stipulated protective order limits confidentiality designations to material that qualifies for protection and sets procedures for marking, challenging, using, and safeguarding protected discovery. It restricts disclosure to authorized recipients, governs subpoena and nonparty material, requires prompt mitigation of unauthorized disclosures, and sets sealing and post-case disposition procedures. The parties must tailor the good-cause statement to the case and obtain a separate court order before filing protected material under seal.
 
 * Rules
+** Confidentiality designations must be limited to material that qualifies for protection
+:PROPERTIES:
+:RULE_ID: limit-confidential-designations
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.1
+:END:
+#+begin_quote
+Each Party or Non-Party that designates information or items for protection under this Order must take care to limit any such designation to specific material that qualifies under the appropriate standards. The Designating Party must designate for protection only those parts of material, documents, items or oral or written communications that qualify so that other portions of the material, documents, items or communications for which protection is not warranted are not swept unjustifiably within the ambit of this Order.
+#+end_quote
+Designate only specific qualifying material, leaving unprotected material outside the designation.
+
+** Mass, indiscriminate, and routinized designations are prohibited
+:PROPERTIES:
+:RULE_ID: no-mass-designations
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.1
+:END:
+#+begin_quote
+Mass, indiscriminate or routinized designations are prohibited.
+#+end_quote
+Do not designate material confidential in bulk or without individual care.
+
+** Withdraw a designation promptly when the material does not qualify
+:PROPERTIES:
+:RULE_ID: withdraw-inapplicable-designation
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: designating party learns designated material does not qualify
+:LOCATOR: § 5.1
+:END:
+#+begin_quote
+If it comes to a Designating Party’s attention that information or items that it designated for protection do not qualify for protection, that Designating Party must promptly notify all other Parties that it is withdrawing the inapplicable designation.
+#+end_quote
+Promptly notify the other parties and withdraw an inapplicable designation.
+
+** Designate qualifying material before disclosure or production
+:PROPERTIES:
+:RULE_ID: designation-before-production
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.2
+:END:
+#+begin_quote
+Disclosure or Discovery Material that qualifies for protection under this Order must be clearly so designated before the material is disclosed or produced.
+#+end_quote
+Clearly designate protected discovery before disclosure or production, subject to the stated inspection exception.
+
+** Mark each protected document page and identify protected portions
+:PROPERTIES:
+:RULE_ID: mark-protected-pages
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: protected information in documentary form
+:LOCATOR: § 5.2(a)
+:END:
+#+begin_quote
+the Producing Party affix at a minimum, the legend “CONFIDENTIAL” (hereinafter “CONFIDENTIAL legend”), to each page that contains protected material. If only a portion of the material on a page qualifies for protection, the Producing Party also must clearly identify the protected portion(s) (e.g., by making appropriate markings in the margins).
+#+end_quote
+Place the confidentiality legend on every page with protected content and mark protected portions when only part of a page qualifies.
+
+** Inspection materials are treated as confidential until selected for production
+:PROPERTIES:
+:RULE_ID: inspection-deemed-confidential
+:TOPIC: protective-orders
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: original documents made available for inspection before selection for copying
+:LOCATOR: § 5.2(a)
+:END:
+#+begin_quote
+During the inspection and before the designation, all of the material made available for inspection shall be deemed “CONFIDENTIAL.”
+#+end_quote
+Treat all material made available for inspection as confidential until designation after selection.
+
+** Identify protected deposition testimony on the record before deposition closes
+:PROPERTIES:
+:RULE_ID: deposition-confidential-designation
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: protected deposition testimony
+:LOCATOR: § 5.2(b)
+:END:
+#+begin_quote
+for testimony given in depositions that the Designating Party identifies the Disclosure or Discovery Material on the record, before the close of the deposition all protected testimony.
+#+end_quote
+Identify protected deposition testimony on the record before the deposition ends.
+
+** Mark containers for protected tangible material
+:PROPERTIES:
+:RULE_ID: mark-tangible-material
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: protected material produced in non-documentary form or as tangible items
+:LOCATOR: § 5.2(c)
+:END:
+#+begin_quote
+the Producing Party affix in a prominent place on the exterior of the container or containers in which the information is stored the legend “CONFIDENTIAL.”
+#+end_quote
+Affix the confidentiality legend prominently to the container holding protected non-documentary material.
+
+** Receiving parties must use protected material only for this action and secure it
+:PROPERTIES:
+:RULE_ID: use-and-secure-protected-material
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.1
+:END:
+#+begin_quote
+A Receiving Party may use Protected Material that is disclosed or produced by another Party or by a Non-Party in connection with this Action only for prosecuting, defending or attempting to settle this Action.
+
+Protected Material must be stored and maintained by a Receiving Party at a location and in a secure manner that ensures that access is limited to the persons authorized under this Order.
+#+end_quote
+Use protected material only to prosecute, defend, or settle this action, and store it securely with access limited to authorized persons.
+
+** Disclosure of confidential material is limited to authorized categories
+:PROPERTIES:
+:RULE_ID: limit-protected-disclosure
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.2
+:END:
+#+begin_quote
+Unless otherwise ordered by the court or permitted in writing by the Designating Party, a Receiving Party may disclose any information or item designated “CONFIDENTIAL” only to:
+#+end_quote
+Do not disclose confidential material except to the persons and under the conditions listed in section 7.2, unless the court orders otherwise or the designating party gives written permission.
+
+** Give notice and cooperate when another litigation compels production
+:PROPERTIES:
+:RULE_ID: subpoena-notice
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: subpoena or other-court order compels disclosure of material designated confidential here
+:LOCATOR: § 8
+:END:
+#+begin_quote
+If a Party is served with a subpoena or a court order issued in other litigation that compels disclosure of any information or items designated in this Action as “CONFIDENTIAL,” that Party must:
+
+(a) promptly notify in writing the Designating Party. Such notification shall include a copy of the subpoena or court order;
+
+(b) promptly notify in writing the party who caused the subpoena or order to issue in the other litigation that some or all of the material covered by the subpoena or order is subject to this Protective Order. Such notification shall include a copy of this Stipulated Protective Order; and
+
+(c) cooperate with respect to all reasonable procedures sought to be pursued by the Designating Party whose Protected Material may be affected.
+#+end_quote
+Promptly give written notice with copies to the designating party and the party seeking the material, and cooperate with reasonable protection procedures.
+
+** Do not produce subpoenaed protected material before the other court rules when protection is timely sought
+:PROPERTIES:
+:RULE_ID: hold-subpoenaed-material
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: designating party timely seeks a protective order
+:LOCATOR: § 8
+:END:
+#+begin_quote
+If the Designating Party timely seeks a protective order, the Party served with the subpoena or court order shall not produce any information designated in this action as “CONFIDENTIAL” before a determination by the court from which the subpoena or order issued, unless the Party has obtained the Designating Party’s permission.
+#+end_quote
+Hold production until the issuing court decides the protection request, unless the designating party permits production.
+
+** Give notice and materials to a nonparty before producing its confidential information
+:PROPERTIES:
+:RULE_ID: nonparty-confidential-notice
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: valid discovery request seeks nonparty confidential information covered by an agreement
+:LOCATOR: § 9(b)
+:END:
+#+begin_quote
+the Party shall:
+
+(1) promptly notify in writing the Requesting Party and the Non-Party that some or all of the information requested is subject to a confidentiality agreement with a Non-Party;
+
+(2) promptly provide the Non-Party with a copy of the Stipulated Protective Order in this Action, the relevant discovery request(s), and a reasonably specific description of the information requested; and
+
+(3) make the information requested available for inspection by the Non-Party, if requested.
+#+end_quote
+Notify both the requesting party and nonparty, provide the nonparty the order and discovery request with a specific description, and make the information available for inspection if requested.
+
+** Wait 14 days for nonparty protection request before producing covered information
+:PROPERTIES:
+:RULE_ID: nonparty-14-day-hold
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: nonparty has received the notice and accompanying information
+:LOCATOR: § 9(c)
+:END:
+#+begin_quote
+If the Non-Party fails to seek a protective order from this court within 14 days of receiving the notice and accompanying information, the Receiving Party may produce the Non-Party’s confidential information responsive to the discovery request. If the Non-Party timely seeks a protective order, the Receiving Party shall not produce any information in its possession or control that is subject to the confidentiality agreement with the Non-Party before a determination by the court.
+#+end_quote
+If the nonparty does not seek protection within 14 days after notice, the receiving party may produce responsive information; a timely request stays production until the Court rules.
+
+** Respond immediately to unauthorized disclosure with notice and recovery steps
+:PROPERTIES:
+:RULE_ID: unauthorized-disclosure-response
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: receiving party learns protected material was disclosed to an unauthorized person or circumstance
+:LOCATOR: § 10
+:END:
+#+begin_quote
+If a Receiving Party learns that, by inadvertence or otherwise, it has disclosed Protected Material to any person or in any circumstance not authorized under this Stipulated Protective Order, the Receiving Party must immediately (a) notify in writing the Designating Party of the unauthorized disclosures, (b) use its best efforts to retrieve all unauthorized copies of the Protected Material, (c) inform the person or persons to whom unauthorized disclosures were made of all the terms of this Order, and (d) request such person or persons to execute the “Acknowledgment and Agreement to Be Bound” that is attached hereto as Exhibit A.
+#+end_quote
+Immediately notify the designating party, try to retrieve copies, inform recipients of the order, and request their signed acknowledgment.
+
+** Protected material may be sealed only with a specific court order
+:PROPERTIES:
+:RULE_ID: sealing-requires-specific-order
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 12.3
+:END:
+#+begin_quote
+Protected Material may only be filed under seal pursuant to a court order authorizing the sealing of the specific Protected Material at issue.
+#+end_quote
+A confidentiality designation alone does not permit filing under seal; obtain an order authorizing sealing of the specific material.
+
+** Redact nonconfidential portions when feasible
+:PROPERTIES:
+:RULE_ID: redact-public-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document is not protectable in its entirety and protected portions can be redacted
+:LOCATOR: § 1.C
+:END:
+#+begin_quote
+Any document that is not confidential, privileged, or otherwise protectable in its entirety will not be filed under seal if the confidential portions can be redacted. If documents can be redacted, then a redacted version for public viewing, omitting only the confidential, privileged, or otherwise protectable portions of the document shall be filed.
+#+end_quote
+File a public redacted version when only portions qualify for protection and can be redacted.
+
+** Return or destroy protected material within 60 days after written request after final disposition
+:PROPERTIES:
+:RULE_ID: final-disposition-return-destroy
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: written request after final disposition
+:LOCATOR: § 13
+:END:
+#+begin_quote
+After the final disposition of this Action, as defined in paragraph 4, within 60 days of a written request by the Designating Party, each Receiving Party must return all Protected Material to the Producing Party or destroy such material.
+#+end_quote
+Within 60 days of a designating party's post-disposition written request, return or destroy protected material, subject to the archival exception below.
+
+** Certify return or destruction and nonretention by the 60-day deadline
+:PROPERTIES:
+:RULE_ID: certify-destruction
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: following written request after final disposition
+:LOCATOR: § 13
+:END:
+#+begin_quote
+Whether the Protected Material is returned or destroyed, the Receiving Party must submit a written certification to the Producing Party (and, if not the same person or entity, to the Designating Party) by the 60 day deadline that (1) identifies (by category, where appropriate) all the Protected Material that was returned or destroyed and (2) affirms that the Receiving Party has not retained any copies, abstracts, compilations, summaries or any other format reproducing or capturing any of the Protected Material.
+#+end_quote
+Provide written certification identifying what was returned or destroyed and confirming no copies were retained.
+
+** Counsel may retain specified archival litigation materials, which remain protected
+:PROPERTIES:
+:RULE_ID: archival-copy-exception
+:TOPIC: protective-orders
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 13
+:END:
+#+begin_quote
+Notwithstanding this provision, Counsel are entitled to retain an archival copy of all pleadings, motion papers, trial, deposition, and hearing transcripts, legal memoranda, correspondence, deposition and trial exhibits, expert reports, attorney work product, and consultant and expert work product, even if such materials contain Protected Material. Any such archival copies that contain or constitute Protected Material remain subject to this Protective Order as set forth in Section 4 (DURATION).
+#+end_quote
+Counsel may retain the listed archival record, but any retained protected material remains subject to the order.
+
+** Protected material used as a trial exhibit becomes public absent advance compelling-reasons findings
+:PROPERTIES:
+:RULE_ID: trial-exhibits-public
+:TOPIC: protective-orders
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: designated material is used or introduced as a trial exhibit
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Once a case proceeds to trial, information that was designated as CONFIDENTIAL or maintained pursuant to this protective order used or introduced as an exhibit at trial becomes public and will be presumptively available to all members of the public, including the press, unless compelling reasons supported by specific factual findings to proceed otherwise are made to the trial judge in advance of the trial.
+#+end_quote
+Material used or introduced as a trial exhibit is presumptively public unless the trial judge makes advance findings supporting continued protection.
 
 * Verification

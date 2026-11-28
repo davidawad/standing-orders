@@ -17,13 +17,982 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets the schedule and procedures for jury trials in full-consent cases. It specifies filing deadlines and contents for pretrial submissions, including motions in limine, witness and exhibit lists, jury instructions, verdict forms, and voir dire questions. It also sets courtroom schedules, time limits, jury selection and trial-conduct procedures, and requirements for exhibits and deposition testimony.
 
 * Rules
+** Unserved parties must be dismissed by the final pretrial conference
+:PROPERTIES:
+:RULE_ID: dismiss-unserved-parties
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § A.1
+:END:
+#+begin_quote
+All unserved parties shall be dismissed no later than the date set for the Final Pretrial Conference.
+#+end_quote
+Dismiss any unserved party by the date of the final pretrial conference.
+
+** Summary judgment motions must be heard by the motion cutoff
+:PROPERTIES:
+:RULE_ID: summary-judgment-hearing-cutoff
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: summary judgment or partial summary judgment motion
+:LOCATOR: § A.2
+:END:
+#+begin_quote
+Motions for summary judgment or partial summary judgment shall be heard no later than the last day for hearing motions, as set forth in the Scheduling Order.
+#+end_quote
+Schedule the summary judgment hearing no later than the motion hearing cutoff in the Scheduling Order.
+
+** Lead trial counsel must attend the final pretrial conference
+:PROPERTIES:
+:RULE_ID: lead-trial-counsel-fptc
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § B.1
+:END:
+#+begin_quote
+Each party appearing in this action must be represented at the FPTC by lead trial counsel.
+#+end_quote
+Each appearing party must have lead trial counsel at the FPTC.
+
+** File contentions memoranda and proposed FPTC order
+:PROPERTIES:
+:RULE_ID: fptc-memoranda-and-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § B.2
+:END:
+#+begin_quote
+Counsel shall file carefully prepared Memoranda of Contentions of Fact and Law (which may also serve as the parties’ respective trial briefs) and a proposed Final Pretrial Conference Order.
+#+end_quote
+Counsel must file contentions memoranda and a proposed final pretrial conference order.
+
+** File and email proposed FPTC order at least 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: fptc-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § B.2
+:END:
+#+begin_quote
+The proposed Final Pretrial Conference Order shall be filed and emailed to Chambers at least 14 days before the FPTC.
+#+end_quote
+File and email the proposed order at least 14 days before the conference.
+
+** Motions in limine and other listed first-stage pretrial documents due 21 days before FPTC
+:PROPERTIES:
+:RULE_ID: pretrial-documents-21-days
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine memoranda-contentions witness-list exhibit-list joint-statement
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.1(a)
+:END:
+#+begin_quote
+At least 21 days before the FPTC:
+
+i.  Motions in Limine
+
+ii. Memoranda of Contentions of Fact and Law
+
+iii. Witness list
+
+iv. Joint Exhibit list
+
+v.  Joint Status Report Regarding Settlement
+#+end_quote
+File each listed item at least 21 days before the FPTC.
+
+** Opposition and other listed second-stage pretrial documents due 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: pretrial-documents-14-days
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opposition-brief pretrial-conference jury-instructions verdict-form voir-dire
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.1(b)
+:END:
+#+begin_quote
+At least 14 days before the FPTC:
+
+i.  Oppositions to Motions in Limine
+
+ii. Joint Proposed Final Pretrial Conference Order
+
+iii. Joint Agreed Upon Proposed Jury Instructions
+
+iv. Disputed Proposed Jury Instructions
+
+v.  Joint Proposed Verdict Form
+
+vi. Proposed Voir Dire Questions
+#+end_quote
+File each listed item at least 14 days before the FPTC.
+
+** Motions in limine are heard at the FPTC and must be filed 21 calendar days before it
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(a)
+:END:
+#+begin_quote
+All motions in limine will be heard at the FPTC. All motions in limine must be filed no later than 21 calendar days before the FPTC.
+#+end_quote
+Motions in limine are heard at the FPTC and must be filed at least 21 calendar days before it.
+
+** Oppositions to motions in limine due 14 calendar days before FPTC
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(a)
+:END:
+#+begin_quote
+Any oppositions shall be filed no later than 14 calendar days before the FPTC.
+#+end_quote
+File oppositions at least 14 calendar days before the FPTC.
+
+** Motions in limine and oppositions are limited to ten pages
+:PROPERTIES:
+:RULE_ID: limine-page-limit
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: § C.2(a)
+:END:
+#+begin_quote
+Motions in limine and oppositions must not exceed ten pages in length.
+#+end_quote
+Each motion in limine and opposition may be no longer than ten pages.
+
+** No more than five motions in limine without leave
+:PROPERTIES:
+:RULE_ID: limine-number-limit
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: copies
+:CONDITION: absent leave of Court
+:LOCATOR: § C.2(a)
+:END:
+#+begin_quote
+No party may file more than five motions in limine without leave from the Court to do so.
+#+end_quote
+A party needs leave to file more than five motions in limine.
+
+** Each motion in limine must address one discrete evidentiary issue
+:PROPERTIES:
+:RULE_ID: limine-single-issue
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § C.2(a)
+:END:
+#+begin_quote
+Each motion in limine must be limited to a single, discrete evidentiary issue.
+#+end_quote
+Limit each motion in limine to one discrete evidentiary issue.
+
+** Witness list must comply with Local Rule 16-5 and be filed 21 days before FPTC
+:PROPERTIES:
+:RULE_ID: witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: witness-list
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(b)
+:END:
+#+begin_quote
+A witness list shall be prepared in compliance with Local Rule 16-5 and shall be filed no later than 21 days prior to the FPTC.
+#+end_quote
+Prepare the witness list under Local Rule 16-5 and file it at least 21 days before FPTC.
+
+** Witness list includes witnesses in expected order, estimated examination times, and testimony summaries
+:PROPERTIES:
+:RULE_ID: witness-list-content
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: witness-list
+:LOCATOR: § C.2(b)
+:END:
+#+begin_quote
+Counsel shall submit the names of the witnesses in the order that they are expected to testify, and will provide, to the extent possible, an accurate estimate of the time needed for each witness for direct, cross, redirect, and re-cross. Counsel will also provide a brief summary of each witness’s testimony.
+#+end_quote
+List witnesses in expected order with estimated examination time and a short testimony summary.
+
+** Witness list should use the specified table columns
+:PROPERTIES:
+:RULE_ID: witness-list-table
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: witness-list
+:LOCATOR: § C.2(b)
+:END:
+#+begin_quote
+The witness list should be in a table format and should have columns for (i) the name of the witness; (ii) estimated time for direct examination (in hours); (iii) estimated time for cross-examination; (iv) estimated time for re-direct examination; and (v) total time for the witness.
+#+end_quote
+Use a table with the specified witness and examination-time columns.
+
+** Provide three copies of the witness list at trial
+:PROPERTIES:
+:RULE_ID: witness-list-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: witness-list
+:VALUE: 3
+:UNIT: copies
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: § C.2(b)
+:END:
+#+begin_quote
+At the time of trial, counsel shall provide three copies of the witness list in the order in which the witnesses will be called to testify.
+#+end_quote
+Bring three copies, arranged in call order, at trial.
+
+** Meet and confer about exhibit foundation and admissibility 35 days before FPTC
+:PROPERTIES:
+:RULE_ID: exhibit-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:VALUE: 35
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(c)
+:END:
+#+begin_quote
+At least 35 calendar days before the FPTC, counsel shall meet and confer to discuss and seek to agree, to the extent possible, on issues including foundation and admissibility of proposed exhibits.
+#+end_quote
+Counsel must confer at least 35 days before FPTC about exhibit foundation and admissibility.
+
+** File joint exhibit list at least 21 days before FPTC
+:PROPERTIES:
+:RULE_ID: joint-exhibit-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(c)
+:END:
+#+begin_quote
+The joint exhibit list shall be filed at least 21 days prior to the FPTC.
+#+end_quote
+File the joint exhibit list no later than 21 days before FPTC.
+
+** File notice of disputed exhibits stating the basis for disputes
+:PROPERTIES:
+:RULE_ID: disputed-exhibits-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:CONDITION: there are disputed exhibits
+:LOCATOR: § C.2(c)
+:END:
+#+begin_quote
+Counsel shall file a “Notice of Disputed Exhibits,” if applicable, which shall set forth the basis for any disputed exhibits.
+#+end_quote
+If exhibits are disputed, file a notice explaining the basis for each dispute.
+
+** File jury instructions 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+Jury instructions are to be filed no later than 14 days prior to the Final Pretrial Conference.
+#+end_quote
+File jury instructions at least 14 days before FPTC.
+
+** Parties must make every effort to agree on instructions
+:PROPERTIES:
+:RULE_ID: agree-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+The parties must make every effort to agree upon jury instructions before submitting proposals to the Court.
+#+end_quote
+Try to reach agreement before submitting proposed instructions.
+
+** Exchange proposed instructions 35 days before FPTC
+:PROPERTIES:
+:RULE_ID: exchange-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:VALUE: 35
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+Counsel shall exchange proposed jury instructions (general and special) no later than 35 days prior to the FPTC.
+#+end_quote
+Exchange general and special proposed instructions at least 35 days before FPTC.
+
+** Exchange objections to instructions 28 days before FPTC
+:PROPERTIES:
+:RULE_ID: exchange-instruction-objections
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+Counsel shall exchange any objections to the instructions no later than 28 days prior to the FPTC.
+#+end_quote
+Exchange objections at least 28 days before FPTC.
+
+** Meet and confer to seek one joint set of instructions 21 days before FPTC
+:PROPERTIES:
+:RULE_ID: instructions-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+Counsel shall meet and confer no later than 21 days prior to the FPTC with the goal of reaching an agreement on one set of joint jury instructions.
+#+end_quote
+Meet and confer by 21 days before FPTC to try to agree on a joint set.
+
+** File and email joint and disputed instructions 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: file-joint-disputed-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+Counsel shall file and e-mail to Chambers their joint agreed-upon jury instructions and disputed jury instructions no later than 14 days prior to the FPTC.
+#+end_quote
+File and email both agreed and disputed instructions at least 14 days before FPTC.
+
+** Disputed instructions must identify disputed language and each side's basis
+:PROPERTIES:
+:RULE_ID: disputed-instructions-content
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:CONDITION: disputed jury instructions
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+The disputed jury instructions shall include a redline of any disputed language and/or the factual or legal basis for each party’s respective position as to each disputed instruction.
+#+end_quote
+For disputed instructions, provide a redline and/or explain each party's factual or legal basis.
+
+** Provide clean jury instructions by first day of trial
+:PROPERTIES:
+:RULE_ID: clean-instructions-trial
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § C.2(d)
+:END:
+#+begin_quote
+A final “clean” version of the jury instructions, which shall include the pre-instructions and the text of each instruction (eliminating titles, supporting authority, indication of party proposing, etc.), shall be provided to the Court no later than the first day of trial and sent via e-mail in Word to the Court’s chambers e-mail.
+#+end_quote
+Provide the clean version, including pre-instructions and instruction text only, by the first trial day and email it in Word format.
+
+** Parties should try to agree on a verdict form
+:PROPERTIES:
+:RULE_ID: agree-verdict-form
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: verdict-form
+:LOCATOR: § C.2(e)
+:END:
+#+begin_quote
+The parties shall make every attempt to agree upon a verdict form before submitting proposals to the Court.
+#+end_quote
+Try to agree on the verdict form before submitting proposals.
+
+** Propose verdict form 14 calendar days before FPTC
+:PROPERTIES:
+:RULE_ID: verdict-form-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: verdict-form
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § C.2(e)
+:END:
+#+begin_quote
+Counsel shall propose a verdict form no later than 14 calendar days prior to the FPTC.
+#+end_quote
+Propose the verdict form at least 14 calendar days before FPTC.
+
+** Competing verdict forms must include proposals, redline, and basis for disputes
+:PROPERTIES:
+:RULE_ID: competing-verdict-form-content
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: verdict-form
+:CONDITION: parties cannot agree on verdict form
+:LOCATOR: § C.2(e)
+:END:
+#+begin_quote
+If the parties are unable to agree on a verdict form, the parties shall file one document titled “Competing Verdict Forms” which shall include: (1) the parties’ respective proposed verdict form; (2) a redline of any disputed language; and (3) the factual or legal basis for each party’s respective position if the entire form is being disputed.
+#+end_quote
+If no agreement is reached, file one competing-forms document with each proposal, a redline, and the basis for any full-form dispute.
+
+** Provide final verdict form on first trial day and email it in Word
+:PROPERTIES:
+:RULE_ID: final-verdict-form-trial
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: verdict-form
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § C.2(e)
+:END:
+#+begin_quote
+A final version of the verdict form shall be provided to the Court on the first day of trial and sent via e-mail in Word to the Court’s chambers e-mail.
+#+end_quote
+Provide the final verdict form on the first trial day and email it in Word format.
+
+** Proposed voir dire questions may be submitted; attorney voir dire questions need not be submitted
+:PROPERTIES:
+:RULE_ID: proposed-voir-dire-questions
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: § C.2(f)
+:END:
+#+begin_quote
+Parties may submit proposed voir dire questions for the Court to ask the prospective jurors. The Court’s voir dire typically consists of its own background questions and a few requested questions per side. The parties do not need to submit their anticipated attorney voir dire questions, and counsel may ask any proposed questions that the Court does not include in its list during their own voir dire.
+#+end_quote
+Parties may propose questions for the Court; counsel need not submit questions they plan to ask themselves.
+
+** First trial day begins at 8:30 a.m.; later days begin at 9 a.m.
+:PROPERTIES:
+:RULE_ID: trial-daily-schedule
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § D.2
+:END:
+#+begin_quote
+On the first day of trial, the parties must appear at 8:30 a.m. to discuss preliminary matters with the Court. The hours for the first day of trial will be 8:30 a.m. to 4:30 p.m. with two 15-minute breaks and one 1-hour lunch break. The schedule for the remaining days of trial will be 9 a.m. to 4:30 p.m. with two 15-minute breaks and one 1-hour lunch break.
+#+end_quote
+Appear at 8:30 a.m. on day one; the stated daily trial schedule and breaks apply.
+
+** Mini-opening statements are limited to five minutes
+:PROPERTIES:
+:RULE_ID: mini-opening-limit
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: minutes
+:LOCATOR: § E.1(a)
+:END:
+#+begin_quote
+Counsel may make a mini-opening statement of no more than 5 minutes.
+#+end_quote
+A mini-opening may not exceed five minutes.
+
+** Objections must be made standing and state only the legal ground
+:PROPERTIES:
+:RULE_ID: objections-form
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.3(a)
+:END:
+#+begin_quote
+Counsel must stand when making an objection and state only the legal ground for the objection. Speaking objections are not permitted.
+#+end_quote
+Stand and state only the legal ground; speaking objections are prohibited.
+
+** Counsel may not approach deputy or witness stand without permission
+:PROPERTIES:
+:RULE_ID: approach-permission
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.3(b)
+:END:
+#+begin_quote
+Counsel must not approach the Courtroom Deputy Clerk or the witness stand without permission.
+#+end_quote
+Obtain permission before approaching the courtroom deputy or witness stand.
+
+** Counsel must address remarks to the Court, not others
+:PROPERTIES:
+:RULE_ID: address-court
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.3(c)
+:END:
+#+begin_quote
+Counsel must address all remarks to the Court. Counsel are not to address opposing counsel, the Courtroom Deputy Clerk, the Court Reporter, or persons in the audience.
+#+end_quote
+Address remarks to the Court and not to other courtroom participants.
+
+** Counsel must not confer in the back of the courtroom without permission
+:PROPERTIES:
+:RULE_ID: back-courtroom-conference
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.3(d)
+:END:
+#+begin_quote
+Counsel must not leave counsel table to confer with any person in the back of the courtroom without the Court’s permission.
+#+end_quote
+Obtain permission before leaving counsel table to confer in the back of the courtroom.
+
+** Counsel and their clients and witnesses must not visibly react to testimony or argument
+:PROPERTIES:
+:RULE_ID: courtroom-visible-reactions
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.3(e)
+:END:
+#+begin_quote
+Counsel must not make facial expressions, nod, shake their heads, comment, or otherwise exhibit in any way any agreement, disagreement, or other opinion or belief concerning the testimony of a witness or argument by opposing counsel. Counsel shall instruct their clients and witnesses not to engage in such conduct.
+#+end_quote
+Counsel must avoid visible reactions and instruct clients and witnesses to do the same.
+
+** No speaking to jurors or to others where jurors can overhear
+:PROPERTIES:
+:RULE_ID: no-juror-contact
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.3(f)
+:END:
+#+begin_quote
+Counsel must never speak to jurors under any circumstance, and must not speak to co-counsel, opposing counsel, witnesses, or clients if the conversation can be overheard by jurors. Counsel must instruct their clients and witnesses to avoid such conduct.
+#+end_quote
+Do not speak to jurors or hold conversations they can overhear; instruct clients and witnesses likewise.
+
+** Submit one original and two exhibit copies on the first trial day
+:PROPERTIES:
+:RULE_ID: trial-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: copies
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § E.4(a)
+:END:
+#+begin_quote
+One original set of exhibits and two copies shall be presented to the Courtroom Deputy Clerk on the first day of trial.
+#+end_quote
+Provide the original exhibit set and two copies to the courtroom deputy on day one.
+
+** Exhibit binders must follow the specified tabbing, labeling, and review requirements
+:PROPERTIES:
+:RULE_ID: exhibit-binder-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § E.4(a)
+:END:
+#+begin_quote
+The exhibits shall be presented in a binder and must be indexed by exhibit number with tabs or dividers on the right side. All exhibit tabs are to be stapled to the first page of the exhibit. Each party shall use a different number sequence and shall comply with Local Rule 26-3. Each binder shall be clearly labeled on the spine to include the case name, party and volume number.
+#+end_quote
+Use indexed binders with right-side tabs, distinct numbering, and spine labels identifying the case, party, and volume.
+
+** Show new exhibits to opposing counsel before showing them to a witness
+:PROPERTIES:
+:RULE_ID: show-exhibit-opposing-counsel
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.4(c)
+:END:
+#+begin_quote
+An exhibit not previously marked should, at the time of its first mention, be marked for identification. Counsel must show a new exhibit to opposing counsel before it is shown to a witness.
+#+end_quote
+Mark a new exhibit for identification at first mention and show it to opposing counsel before a witness.
+
+** Do not show or read exhibits to the jury before admission
+:PROPERTIES:
+:RULE_ID: no-exhibit-before-admission
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: absent pretrial stipulation or court ruling
+:LOCATOR: § E.4(d)
+:END:
+#+begin_quote
+In jury trials, no exhibit shall be read or displayed to the jury until admitted absent a pre-trial stipulation by counsel or a ruling by the Court.
+#+end_quote
+Do not read or display an exhibit to the jury until it is admitted, unless stipulated or authorized by the Court.
+
+** Confirm identified and admitted exhibits with the deputy at each day's end
+:PROPERTIES:
+:RULE_ID: daily-exhibit-confirmation
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.4(e)
+:END:
+#+begin_quote
+At the end of each day of trial, counsel shall confirm the exhibits identified and/or admitted with the Courtroom Deputy Clerk.
+#+end_quote
+Confirm the status of identified and admitted exhibits with the deputy each trial day.
+
+** Lodge trial depositions with the deputy on day one or earlier as ordered
+:PROPERTIES:
+:RULE_ID: lodge-trial-depositions
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § E.5(a)
+:END:
+#+begin_quote
+All depositions that will be used in the trial, either as evidence or for impeachment, must be signed and lodged with the Courtroom Deputy Clerk on the first day of trial, or such earlier date as the Court may order.
+#+end_quote
+Sign and lodge any deposition to be used at trial by day one, or an earlier court-ordered date.
+
+** Announce page and line references before deposition impeachment and await ruling on objections
+:PROPERTIES:
+:RULE_ID: deposition-impeachment-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.5(b)
+:END:
+#+begin_quote
+In using depositions for impeachment, counsel shall first announce both the beginning and ending page and line references of the passage desired to be read, and allow opposing counsel an opportunity to state any objection. If an objection is made, counsel shall await a ruling before proceeding.
+#+end_quote
+Identify the excerpt and allow objections before reading; wait for a ruling if an objection is made.
+
+** File joint unavailable-witness deposition designations and objections 10 days before trial
+:PROPERTIES:
+:RULE_ID: unavailable-deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: unavailable witness testimony offered by deposition
+:LOCATOR: § E.5(c)
+:END:
+#+begin_quote
+No later than 10 days prior to the beginning of trial, counsel shall jointly file their designations of deposition testimony and any objections for unavailable witnesses.
+#+end_quote
+Jointly file deposition designations and objections at least ten days before trial.
+
+** Give advance notice of unexpected difficult legal or evidentiary issues
+:PROPERTIES:
+:RULE_ID: advance-trial-issue-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: unexpected difficult question requires research or briefing
+:LOCATOR: § E.6
+:END:
+#+begin_quote
+If during trial, counsel has reason to anticipate a difficult and unexpected question of law or evidence will require research and/or briefing, counsel must give the Court advance notice.
+#+end_quote
+Notify the Court in advance when an unexpected legal or evidentiary issue will need research or briefing.
+
+** Notify the deputy at adjournment about unforeseen legal issues
+:PROPERTIES:
+:RULE_ID: notify-deputy-unexpected-issue
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: unexpected issue could not have been anticipated and addressed by motion in limine
+:LOCATOR: § E.6
+:END:
+#+begin_quote
+Counsel are directed to notify the Courtroom Deputy Clerk at the day’s adjournment if an unexpected legal issue arises that could not have been foreseen and addressed by a motion in limine (see Fed. R. Evid. 103).
+#+end_quote
+At adjournment, tell the courtroom deputy about an unexpected issue that could not have been addressed by a motion in limine.
+
+** Each side must observe its trial time limit
+:PROPERTIES:
+:RULE_ID: party-trial-time-limit
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § D.1
+:END:
+#+begin_quote
+At the Final Pretrial Conference, the Court will set a strict time limit per party or side based on the parties’ pretrial filings, including their estimate of the length of the trial. The time limit includes any attorney voir dire, opening statements, examination/presentation of evidence (including sidebar), and closing arguments.
+#+end_quote
+The Court will set a strict time limit per side; it includes attorney voir dire, openings, evidence presentation, and closings.
+
+** Opening statements, examinations, and closing arguments must be from the lectern
+:PROPERTIES:
+:RULE_ID: use-lectern
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.2(a)
+:END:
+#+begin_quote
+Opening statements, examination, and closing arguments shall be from the lectern.
+#+end_quote
+Present openings, examinations, and closings from the lectern.
+
+** Counsel must coordinate next-day witnesses and examination estimates at day's end
+:PROPERTIES:
+:RULE_ID: next-day-witness-coordination
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.2(b)
+:END:
+#+begin_quote
+At the end of each day, counsel presenting his or her case shall advise opposing counsel and the Court of the witnesses expected to testify the following day with an estimate of the length of direct examination for each witness. Opposing counsel shall provide an estimate of the length of cross-examination for each witness.
+#+end_quote
+At each day's end, identify the next day's witnesses and provide direct and cross examination estimates.
+
+** Counsel must arrange witness appearances to avoid delay
+:PROPERTIES:
+:RULE_ID: arrange-witness-appearances
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.2(b)
+:END:
+#+begin_quote
+It is counsel’s responsibility to arrange the appearance of witnesses in order to avoid delay.
+#+end_quote
+Arrange witnesses' appearances to prevent trial delay.
+
+** Notify the deputy in advance of witness accommodation needs
+:PROPERTIES:
+:RULE_ID: witness-accommodation-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: witness requires accommodation for disability or physical need
+:LOCATOR: § E.2(c)
+:END:
+#+begin_quote
+Counsel should notify the Courtroom Deputy Clerk in advance if any witness should be accommodated in an appropriate manner due to any disability or other physical need.
+#+end_quote
+Give the deputy advance notice of a witness's disability or physical accommodation need.
+
+** Raise objections to a witness testifying out of order in advance
+:PROPERTIES:
+:RULE_ID: out-of-order-witness-objection
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: objection to calling a witness out of order
+:LOCATOR: § E.2(d)
+:END:
+#+begin_quote
+If there is an objection to calling a witness out of order, counsel shall raise the matter with the Court in advance.
+#+end_quote
+Raise any objection to out-of-order testimony with the Court in advance.
+
+** Review exhibit lists and binders with the deputy before jury delivery
+:PROPERTIES:
+:RULE_ID: review-exhibits-before-jury
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § E.4(a)
+:END:
+#+begin_quote
+The parties must review the exhibit list and exhibit binders with the Courtroom Deputy Clerk before the admitted exhibits will be given to the jury.
+#+end_quote
+Review the exhibit list and binders with the deputy before admitted exhibits go to the jury.
+
+** Counsel must track exhibit identification and admission
+:PROPERTIES:
+:RULE_ID: track-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.4(b)
+:END:
+#+begin_quote
+Each counsel shall keep a list of exhibits and should track when each exhibit has been identified and admitted in evidence.
+#+end_quote
+Maintain an exhibit list and track identification and admission status.
+
+** Move exhibits into evidence once admissibility is established
+:PROPERTIES:
+:RULE_ID: move-exhibits-when-admissible
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § E.4(d)
+:END:
+#+begin_quote
+Counsel should move exhibits into evidence as soon as admissibility is established.
+#+end_quote
+Move an exhibit into evidence once its admissibility is established.
+
+** Coordinate trial video depositions with the Court's IT Department before trial
+:PROPERTIES:
+:RULE_ID: coordinate-deposition-video
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: unavailable witness testimony is offered by video deposition
+:LOCATOR: § E.5(c)
+:END:
+#+begin_quote
+If the deposition is videorecorded, the party offering the testimony shall coordinate with the Court’s IT Department before trial to ensure proper functioning of audio-visual equipment.
+#+end_quote
+The offering party must arrange an advance equipment check with the Court's IT Department.
+
+** Address unexpected trial issues outside normal trial hours when possible
+:PROPERTIES:
+:RULE_ID: address-issues-outside-hours
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: to the maximum extent possible
+:LOCATOR: § E.6
+:END:
+#+begin_quote
+To the maximum extent possible, such matters shall be taken up by the Court outside normal trial hours (e.g., recess, before or after the trial day).
+#+end_quote
+When possible, arrange to address unexpected legal issues outside normal trial hours.
 
 * Verification
