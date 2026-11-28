@@ -1,0 +1,60 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "kyeb",
+  "robots": {
+    "url": "https://www.kyeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kyeb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/(content/judge-gregory-r-schaaf|judges-info/judge-example)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kyeb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/kyeb/files/(General%20Order%20(26-1%20SIGNED|24-1%20SIGNED|signed%2016-1)|KYEB%20GO%2025-1%20w%20KYED%20GO%2025-15%20signed|generalorder222signed)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8810-gregory-r-schaaf",
+      "url": "https://www.kyeb.uscourts.gov/content/judge-gregory-r-schaaf",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-douglas-lutz",
+      "url": "https://www.kyeb.uscourts.gov/judges-info/judge-example",
+      "read": { "kind": "manual", "urls": [] }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.kyeb.uscourts.gov/sites/kyeb/files/KYEB%20120126%20Local%20Rules%20FINAL%20CLEAN.pdf",
+      "reason": "The local rules are a rulebook rather than a standalone general order; the promulgating General Order 26-1 is collected."
+    },
+    {
+      "url": "https://www.kyeb.uscourts.gov/sites/kyeb/files/KYEB%20120126%20Local%20Rules%20FINAL%20REDLINE.pdf",
+      "reason": "Redline copy of the local rules; the promulgating General Order 26-1 is collected."
+    },
+    {
+      "url": "https://www.kyeb.uscourts.gov/sites/kyeb/files/KYEB%20120124%20Local%20Rules%20POST%20COMMENT%20CLEAN%20FINAL%20110424_0.pdf",
+      "reason": "Superseded local rulebook, not a standalone general order."
+    },
+    {
+      "url": "https://www.kyeb.uscourts.gov/sites/kyeb/files/KYEB%20120124%20Local%20Rules%20POST%20COMMENT%20REDLINE%20FINAL%20110424_0.pdf",
+      "reason": "Redline copy of superseded local rules."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and robots.txt sets Crawl-delay: 10; use FETCH_DELAY=10. The Judges' Info page links Judge Schaaf at /content/judge-gregory-r-schaaf and Chief Judge Lutz at the legacy path /judges-info/judge-example. Judge pages list staff and hearing calendars but no separate chambers procedures. The Local Rules and General Orders page links the general orders directly; General Order 26-1 promulgates the December 1, 2026 local rules and vacates General Order 24-1 effective that date. The local rules themselves are rulebooks, so only their promulgating order is collected."
+}
