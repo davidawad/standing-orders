@@ -17,13 +17,412 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+These local rules set filing, notice, service, motion, discovery, hearing, and courtroom procedures for bankruptcy and adversary proceedings in the District of Wyoming. They prescribe required petition information, deadlines and service, limits on discovery, motion format, and attendance and conduct expectations.
+
 * Rules
+** Minimum documents required with petition
+:PROPERTIES:
+:RULE_ID: petition-minimum-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1002-1(A), p. 2
+:END:
+#+begin_quote
+A petition, a federal employer identification number or a redacted social security number on the petition, and a Form 21 - Statement of Social Security Number;
+#+end_quote
+The filing must include the petition, the required identifying number in the permitted form, and Form 21, along with the other listed minimum documents.
+
+** Individual petition caption must identify debtor, chapter, and identifying number
+:PROPERTIES:
+:RULE_ID: petition-caption-information
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1005-1(A), p. 3
+:END:
+#+begin_quote
+the caption on the petition must include the following:
+
+       •       the debtor’s name. If the debtor does not have a middle name or has
+               only a middle initial, that fact must be indicated;
+
+       •       the chapter of the bankruptcy code under which the case is filed; and,
+
+       •       the debtor's federal employer identification number or the last four
+               digits of the debtor's social security number.
+#+end_quote
+The petition caption must identify the debtor, chapter, and federal identification number or last four Social Security number digits.
+
+** File current income and expenditures schedules in specified cases
+:PROPERTIES:
+:RULE_ID: income-expenditure-schedules
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1007-1(A), p. 5
+:END:
+#+begin_quote
+The schedule of current income and current expenditures of all individual debtors, including income and expenditures of a non-debtor spouse must be filed in all chapter 7, 11, or 13 cases.
+#+end_quote
+Individual debtors in chapter 7, 11, and 13 cases must file current income and expenditure schedules, including a non-debtor spouse's schedules subject to the rule's separation exception.
+
+** Creditor mailing list must be accurate and use prescribed format
+:PROPERTIES:
+:RULE_ID: accurate-creditor-mailing-list
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 1007-2(A)-(B), p. 6
+:END:
+#+begin_quote
+The debtor is responsible for filing an accurate and complete mailing list and any necessary amendments.
+#+end_quote
+The debtor must keep the mailing list accurate and complete; the clerk does not compare it against the schedules.
+
+** Serve added creditors with previously served notices within seven days
+:PROPERTIES:
+:RULE_ID: serve-added-creditor-notices
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 7
+:UNIT: days
+:LOCATOR: LBR 1009-1(C), p. 7
+:END:
+#+begin_quote
+Within seven (7) days of filing an amendment which adds a creditor by amendment, the filer must serve the added creditor with each notice that has previously been served on all creditors in the case and shall file a certificate showing service in compliance with this rule.
+#+end_quote
+When an amendment adds a creditor, the filer must serve that creditor previously served notices and file proof of service within seven days.
+
+** Provide at least 17 days to object when no response period is prescribed
+:PROPERTIES:
+:RULE_ID: minimum-objection-period
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 17
+:UNIT: days
+:LOCATOR: LBR 2002-1(B)(5), p. 12
+:END:
+#+begin_quote
+the movant must allow an interested party at least 17 days to file a written objection (which includes the three (3) days for service by mail allowed by Fed. R. Bankr. P. 9006(f)).
+#+end_quote
+If the rules specify no objection period, the movant must allow at least 17 days, including the mail-service days.
+
+** Serve federal notice on both the United States Attorney and the agency
+:PROPERTIES:
+:RULE_ID: notice-to-federal-agency
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2002-2(A), p. 13
+:END:
+#+begin_quote
+the party providing notice must, at a minimum, send notice to BOTH the United States Attorney for the District of Wyoming and the applicable federal agency.
+#+end_quote
+Required notice to the United States or a federal agency must go to both listed recipients, except as specified for IRS notices.
+
+** Rule 2004 examination motion must identify witness, time, place, cause, and contact efforts
+:PROPERTIES:
+:RULE_ID: rule-2004-motion-contents
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 2004-1, p. 16
+:END:
+#+begin_quote
+Motions brought for an order authorizing a Rule 2004 examination must include the name of the party to be examined, the specific time and place for the examination, cause for the examination, and an averment that the party or counsel for the party to be deposed has been contacted, or that a good faith attempt was made to contact the party and counsel, and whether an agreement has been reached establishing the time and location of the examination.
+#+end_quote
+The motion must provide the listed examination details and describe contact efforts and any agreement about time and place.
+
+** Rule 2004 examination or document production must be at least 14 days after service if no agreement
+:PROPERTIES:
+:RULE_ID: rule-2004-examination-notice
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:CONDITION: no agreement on time and place
+:LOCATOR: LBR 2004-1, p. 16
+:END:
+#+begin_quote
+If an agreement for the time and place has not been reached, the date for the examination or production of documents may not be sooner than 14 days after service of the order on the party to whom the order is directed.
+#+end_quote
+Without agreement on timing, the examination or document production cannot occur sooner than 14 days after service of the order.
+
+** Give 24 days to object to fee applications
+:PROPERTIES:
+:RULE_ID: fee-application-objection-period
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 24
+:UNIT: days
+:LOCATOR: LBR 2016-1(B), p. 19
+:END:
+#+begin_quote
+The notice must include a time for filing objections to the application, which will be 24 days after the date on which the application is served.
+#+end_quote
+Fee application notices must give interested parties 24 days from service to object.
+
+** File chapter 13 fee application within 30 days
+:PROPERTIES:
+:RULE_ID: chapter-13-fee-application-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 30
+:UNIT: days
+:LOCATOR: LBR 2016-1(C), p. 20
+:END:
+#+begin_quote
+All applications for fees filed in chapter 13 cases must be filed within 30 days after confirmation of the chapter 13 plan or entry of the order modifying a confirmed plan.
+#+end_quote
+Chapter 13 fee applications are due within 30 days after plan confirmation or an order modifying a confirmed plan, absent a supported cause for delay.
+
+** Chapter 11 initial-motion service due within 24 hours
+:PROPERTIES:
+:RULE_ID: chapter-11-initial-motion-service
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 24
+:UNIT: hours
+:LOCATOR: LBR 2081-1(B), pp. 21-22
+:END:
+#+begin_quote
+must be served by hand-delivery, over-night mail, facsimile or e-mail within 24 hours of filing, to:
+#+end_quote
+The movant must promptly serve the listed chapter 11 parties by one of the permitted methods and file a certificate of service.
+
+** Give advance notice to trustee before chapter 13 debtor incurs new debt
+:PROPERTIES:
+:RULE_ID: chapter-13-new-debt-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:LOCATOR: LBR 2083-1(B), p. 24
+:END:
+#+begin_quote
+A chapter 13 debtor may not incur new or additional debt without prior 14 -days’ written notice to the chapter 13 trustee.
+#+end_quote
+The debtor must give the chapter 13 trustee 14 days' written notice before incurring new debt, subject to the rule's emergency exception.
+
+** Chapter 13 plan and summary due within 14 days after petition
+:PROPERTIES:
+:RULE_ID: chapter-13-plan-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:LOCATOR: LBR 3015-3(A), p. 30
+:END:
+#+begin_quote
+Within the 14-day time limit from the date of the filing of the petition set by Fed. R. Bankr. P. 3015(b), the debtor must file and serve a proposed chapter 13 plan, with a plan summary attached.
+#+end_quote
+The debtor must file and serve the proposed plan and attached summary within 14 days of the petition.
+
+** Chapter 13 plan objection notice must allow at least 31 days
+:PROPERTIES:
+:RULE_ID: chapter-13-plan-objection-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 31
+:UNIT: days
+:LOCATOR: LBR 3015-3(F), p. 31
+:END:
+#+begin_quote
+Service must be effected so that all interested parties are given not less than 31-days notice (inclusive of the three (3)-days notice required for service by mail under Fed. R. Bankr. P. 9006(f)) of the date and time fixed for filing objections to confirmation.
+#+end_quote
+Subsequent chapter 13 plan notices must provide interested parties at least 31 days to object.
+
+** Give at least 17 days to object to stay-relief motion
+:PROPERTIES:
+:RULE_ID: stay-relief-objection-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 17
+:UNIT: days
+:LOCATOR: LBR 4001-1(A)(3), p. 37
+:END:
+#+begin_quote
+A 17 day notice of time to object must be set forth after the motion. The 17 day period includes three (3) days for service by mail allowed by Fed. R. Bankr. P. 9006(f).
+#+end_quote
+The stay-relief motion must include a 17-day objection notice, inclusive of mail service.
+
+** No fax or e-mail filing unless ECF is inoperable and clerk permits it
+:PROPERTIES:
+:RULE_ID: fax-email-filing-limits
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: except when CM/ECF is inoperable and clerk permits filing for reasonable cause
+:LOCATOR: LBR 5005-1, p. 41
+:END:
+#+begin_quote
+No person authorized to file pleadings electronically may fax or e-mail documents to the clerk of court for filing unless CM/ECF is inoperable.
+#+end_quote
+Electronic filers may not fax or e-mail filings unless ECF is inoperable; clerk permission and a signed original follow-up are also required by the rule.
+
+** Do not file discovery materials with the court
+:PROPERTIES:
+:RULE_ID: discovery-materials-not-filed
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 7026-1(E), p. 51
+:END:
+#+begin_quote
+Discovery material including deposition transcripts, interrogatories and answers, requests for production or inspection, requests for admission and the responses to them, and initial disclosures may not be filed with the Court.
+#+end_quote
+Parties must not file routine discovery materials, subject to the stated exception for disputed portions submitted with a motion or for use at hearing or trial.
+
+** Limit depositions to three persons and requests for admission to one set of 20
+:PROPERTIES:
+:RULE_ID: discovery-quantity-limits
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 7026-1(F), p. 52
+:END:
+#+begin_quote
+A party may take the depositions of only three (3) persons; and
+
+      •      No party may serve on any other party more than one set of 20
+             requests for admission, including subparts, each of which must
+             consist of a single request.
+#+end_quote
+Unless the court orders otherwise, each party may depose no more than three people and serve one set of 20 requests for admission on each other party.
+
+** Double-space typewritten documents
+:PROPERTIES:
+:RULE_ID: pleading-page-and-type-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 9004-1(A), p. 59
+:END:
+#+begin_quote
+Typewritten documents must be double spaced with a top margin of one (1") inch.
+#+end_quote
+Pleadings, motions, and briefs must follow the rule's page, side, and type-size requirements.
+
+** Pro se parties must notify clerk in writing of address or telephone changes
+:PROPERTIES:
+:RULE_ID: pro-se-contact-update
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 9011-2, p. 63
+:END:
+#+begin_quote
+Every pro se party is under a continuing duty to notify the clerk, in writing, of any change of address or telephone number.
+#+end_quote
+Self-represented parties must keep their address and telephone number current with the clerk in writing.
+
+** File each request for relief as a separate motion
+:PROPERTIES:
+:RULE_ID: separate-motions
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 9013-1(A)(1), p. 65
+:END:
+#+begin_quote
+Every request for relief must be submitted as a separate motion and may not be combined with any other pleading or motion, but a Notice of Hearing or Notice of Time to Object may be included with the motion if the Notice is identified in the title of the pleading.
+#+end_quote
+Each request for relief must be presented in a separate motion, with the stated notice exception.
+
+** State opposing party's position in motion to continue or vacate hearing
+:PROPERTIES:
+:RULE_ID: hearing-motion-opposition-position
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 9013-1(A)(4), p. 65
+:END:
+#+begin_quote
+Any motion to vacate or continue a hearing will be summarily denied if it does not contain an averment as to the position of the opposing party.
+#+end_quote
+The motion must state the opposing party's position or it will be summarily denied.
+
+** Confer or make reasonable effort before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-motion-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 7026-1(C), p. 51
+:END:
+#+begin_quote
+The Court will not entertain any motion seeking the type of relief provided for in Fed. R. Civ. P. 26(c), 37, or 45(c) or under Fed. R. Bankr. P. 2004, unless counsel for the moving party has conferred with opposing counsel or has made a reasonable effort to resolve the matter in dispute before filing the motion.
+#+end_quote
+Moving counsel must confer or make a reasonable effort to resolve the discovery dispute before filing the covered motion.
 
 * Verification
