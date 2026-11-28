@@ -17,13 +17,113 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The plan sets discovery deadlines, settlement conferences, and summary-judgment procedures. Parties may extend interim discovery dates by agreement if they meet the fact-discovery deadline.
 
 * Rules
+** Complete fact discovery by court-set deadline
+:PROPERTIES:
+:RULE_ID: fact-discovery
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4(a)
+:END:
+#+begin_quote
+All fact discovery must be completed by _______________.
+#+end_quote
+Complete fact discovery by the specified date.
+
+** Subsequent document requests due 45 days before discovery cutoff
+:PROPERTIES:
+:RULE_ID: production-cutoff
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 45
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § 4(b)
+:END:
+#+begin_quote
+Any subsequent requests for production must be served no later than 45 days before the fact discovery deadline.
+#+end_quote
+Serve subsequent document requests at least 45 days before cutoff.
+
+** Non-party depositions follow party depositions
+:PROPERTIES:
+:RULE_ID: deposition-sequence
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4(d)
+:END:
+#+begin_quote
+Absent an agreement between the parties or an order from the Court, non-party depositions must follow initial party depositions.
+#+end_quote
+Take non-party depositions after initial party depositions absent agreement or court order.
+
+** Settlement meeting within 14 days after fact discovery
+:PROPERTIES:
+:RULE_ID: settlement-meeting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: § 5
+:END:
+#+begin_quote
+Within 14 days after the completion of fact discovery, counsel and any unrepresented parties must meet to discuss settlement.
+#+end_quote
+Meet to discuss settlement within 14 days after fact discovery.
+
+** Joint settlement letter within 21 days after fact discovery
+:PROPERTIES:
+:RULE_ID: settlement-letter
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 21
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: § 5
+:END:
+#+begin_quote
+The parties must file a joint letter concerning settlement within 21 days after the completion of fact discovery.
+#+end_quote
+File the joint settlement letter within 21 days.
+
+** Summary-judgment pre-motion letter within 14 days after discovery
+:PROPERTIES:
+:RULE_ID: summary-judgment-letter
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: § 8
+:END:
+#+begin_quote
+Within 14 days after the completion of all discovery, any party wishing to file a summary judgment motion shall file a pre-motion letter (not a letter-motion) no longer than three (3) single-spaced pages in length, setting forth the basis for the anticipated motion.
+#+end_quote
+File a pre-motion letter within 14 days, limited to three pages.
 
 * Verification
