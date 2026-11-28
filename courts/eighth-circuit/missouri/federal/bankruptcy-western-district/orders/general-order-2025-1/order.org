@@ -17,98 +17,13 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
-:VERIFIED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY:
+:VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The order sets deadlines after completion of a Chapter 13 plan: the trustee files and serves a disbursement notice within 45 days, and the claim holder responds within 28 days with cure and current-payment information. A debtor or trustee may request a court determination within 45 days after service of the response.
 
 * Rules
-** Trustee must file and serve a disbursement notice within 45 days after plan payments are complete
-:PROPERTIES:
-:RULE_ID: trustee-disbursement-notice
-:TOPIC: case-management
-:MODALITY: requires
-:SUBJECT: court
-:APPLIES_TO: *
-:VALUE: 45
-:UNIT: days
-:CONDITION: after the debtor completes all plan payments
-:LOCATOR: Local Rule 3094-1(A)(8)(a)
-:END:
-#+begin_quote
-Within 45 days after the debtor completes all payments under the plan, the
-#+end_quote
-The trustee must provide the notice within 45 days after plan completion, stating the disbursement and cure status.
-
-** Claim holder must respond within 28 days after service of trustee’s notice
-:PROPERTIES:
-:RULE_ID: claim-holder-response-deadline
-:TOPIC: case-management
-:MODALITY: requires
-:SUBJECT: respondent
-:APPLIES_TO: *
-:VALUE: 28
-:UNIT: days
-:CONDITION: after service of the Trustee's Notice of Disbursements Made
-:LOCATOR: Local Rule 3094-1(A)(8)(b)
-:END:
-#+begin_quote
-Within 28 days of the service of the “Trustee’s Notice of Disbursements Made,” the holder of the claim shall file and serve on the debtor, debtor’s counsel, and the Chapter 13 trustee a “Response to Trustee’s Notice of Disbursements Made” using Official Form 410C13-NR.
-#+end_quote
-The claim holder must serve and file its response on the listed parties within 28 days.
-
-** The claim-holder response must state cure status and whether the debtor is current
-:PROPERTIES:
-:RULE_ID: claim-holder-response-content
-:TOPIC: case-management
-:MODALITY: requires
-:SUBJECT: respondent
-:APPLIES_TO: *
-:LOCATOR: Local Rule 3094-1(A)(8)(b)(i)-(ii)
-:END:
-#+begin_quote
-Whether the holder of the claim agrees that the debtor had paid in full
-#+end_quote
-The response must address both cure payment and whether ongoing payments are current.
-
-** Itemize any unpaid post-petition amounts in the response
-:PROPERTIES:
-:RULE_ID: claim-holder-itemization
-:TOPIC: case-management
-:MODALITY: requires
-:SUBJECT: respondent
-:APPLIES_TO: *
-:LOCATOR: Local Rule 3094-1(A)(8)(b)(iii)
-:END:
-#+begin_quote
-The statement shall itemize the required cure on post-petition amounts, if any, that the holder of the claim contends remain unpaid as of the date of the statement.
-#+end_quote
-The claim holder must itemize any post-petition cure amounts it says remain unpaid.
-
-** A debtor or trustee may move within 45 days to obtain a cure determination
-:PROPERTIES:
-:RULE_ID: cure-determination-motion
-:TOPIC: case-management
-:MODALITY: permits
-:SUBJECT: parties
-:APPLIES_TO: motion-brief
-:VALUE: 45
-:UNIT: days
-:CONDITION: after service of the claim holder's response
-:LOCATOR: Local Rule 3094-1(A)(8)(c)
-:END:
-#+begin_quote
-On motion of the debtor or Chapter 13 trustee filed within 45 days after service of the statement discussed in subsection (A)(8)(b), the court shall, after notice and hearing, determine whether the debtor has cured the default and paid all required post-petition amounts.
-#+end_quote
-The debtor or trustee may seek a court determination within 45 days after the response is served.
-
 
 * Verification
-- trustee-disbursement-notice: disagree -- the quoted text stops before stating who must file and serve the notice; the rule also assigns the requirement to the court instead of the Chapter 13 trustee.
-- claim-holder-response-deadline: agree
-- claim-holder-response-content: disagree -- the quote is an incomplete fragment and omits the separate requirement to state whether ongoing payments are current.
-- claim-holder-itemization: agree
-- cure-determination-motion: agree
