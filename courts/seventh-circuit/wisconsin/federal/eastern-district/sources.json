@@ -1,0 +1,353 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wied",
+  "robots": {
+    "url": "https://www.wied.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wied.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "60-lynn-s-adelman",
+      "url": "https://www.wied.uscourts.gov/judges/lynn-adelman",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/judges/lynn-adelman"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14425-stephen-c-dries",
+      "url": "https://www.wied.uscourts.gov/judges/stephen-c-dries",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9640-william-duffin",
+      "url": "https://www.wied.uscourts.gov/judges/william-e-duffin",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wied/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1285-william-c-griesbach",
+      "url": "https://www.wied.uscourts.gov/judges/william-c-griesbach",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wied/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9642-nancy-joseph",
+      "url": "https://www.wied.uscourts.gov/judges/nancy-joseph",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wied/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2540-pamela-pepper",
+      "url": "https://www.wied.uscourts.gov/judges/pamela-pepper",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wied/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3068-joseph-peter-stadtmueller",
+      "url": "https://www.wied.uscourts.gov/judges/jp-stadtmueller",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/judges/jp-stadtmueller"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brett-h-ludwig",
+      "url": "https://www.wied.uscourts.gov/judges/brett-h-ludwig",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wied/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-byron-b-conway",
+      "url": "https://www.wied.uscourts.gov/judges/byron-b-conway",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/wied/files/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tiffany-e-woelfel",
+      "url": "https://www.wied.uscourts.gov/judges/tiffany-e-woelfel",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aaron-e-goodstein",
+      "url": "https://www.wied.uscourts.gov/judges/aaron-e-goodstein",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-e-callahan",
+      "url": "https://www.wied.uscourts.gov/judges/william-e-callahan",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/3.12.2026%20General%20Order%2026-2%20re%20Assignment%20of%20Civil%20Cases%20Filed%20By%20Pro%20Se%20Plaintiffs.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/09.08.2025%20General%20Order%2025-6%20Procedures%20for%20Highly%20Sensitive%20Documents%20-%20with%20link.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/09.26.2025%20General%20Order%2025-7%20Procedures%20for%20Sealed%20and%20Restricted%20Documents.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/12.10.25%20MOU%20between%20USDC%20and%20USAO%20re%2028%20USC%202241%20Petitions%20-%20Updated%20Ex%20A.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=9",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wied.uscourts.gov/local-rules-and-guidance-0",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/documents/09.08.2025%20General%20Order%2025-6%20Procedures%20for%20Highly%20Sensitive%20Documents%20-%20with%20link_0.pdf",
+          "https://www.wied.uscourts.gov/forms/social-security-procedures-revised-october-2024"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.wied.uscourts.gov/e-filing/ecf-policies-and-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/documents/09.30.25%20CM.ECF%20Policies%20and%20Procedures%20final.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/documents/09.26.2025%20General%20Order%2025-7%20Procedures%20for%20Sealed%20and%20Restricted%20Documents.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/documents/FINAL-%20Filing%20Restricted%20and%20Sealed%20Documents%20REVISED%20September%202025.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/09.08.2025%20General%20Order%2025-6%20Procedures%20for%20Highly%20Sensitive%20Documents%20-%20with%20link.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/09.26.2025%20General%20Order%2025-7%20Procedures%20for%20Sealed%20and%20Restricted%20Documents.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=2",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=3",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=4",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=5",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=6",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=7",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=8",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=10",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/11.10.2004%20re%20Assignment%20of%20Cases%20to%20Green%20Bay%20Division%20%28Amended%29.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=11",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/6.6.2003%20re%20Assignment%20of%20Criminal%20Cases%20to%20Green%20Bay%20Division.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=12",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/03.30.1983%20re%20Pretrial%20Services%20Order.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/6.11.1981%20re%20Assignment%20of%20Prisoner%20Complaints.pdf",
+          "https://www.wied.uscourts.gov/sites/wied/files/general-ordes/03.15.1978%20Speedy%20Trial%20Plan%20with%20attachments.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=13",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "lynn-adelman": "60-lynn-s-adelman",
+    "stephen-c-dries": "14425-stephen-c-dries",
+    "william-e-duffin": "9640-william-duffin",
+    "william-c-griesbach": "1285-william-c-griesbach",
+    "nancy-joseph": "9642-nancy-joseph",
+    "pamela-pepper": "2540-pamela-pepper",
+    "jp-stadtmueller": "3068-joseph-peter-stadtmueller",
+    "brett-h-ludwig": "new-brett-h-ludwig",
+    "byron-b-conway": "new-byron-b-conway",
+    "tiffany-e-woelfel": "new-tiffany-e-woelfel",
+    "aaron-e-goodstein": "new-aaron-e-goodstein",
+    "william-e-callahan": "new-william-e-callahan"
+  },
+  "ignored": [
+    {
+      "url": "https://www.wied.uscourts.gov/judges/david-e-jones",
+      "reason": "The current directory no longer lists Judge David E. Jones; this old route serves the directory instead of a judge page."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/general-orders/assignment-civil-cases-filed-self-represented-plaintiffs-note-amended-31226",
+      "reason": "Older General Order 25-9 is amended by current General Order 26-2, fetched."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/general-orders/general-order-25-6-entered-9082025-updating-original-order-procedures-filing-service",
+      "reason": "Older General Order 21-4 is superseded by current General Order 25-6, fetched."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/general-orders/amendment-electronic-case-filing-procedural-order",
+      "reason": "Historical 2004 amendment; current ECF Policies and Procedures Manual was revised September 30, 2025 and fetched."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/general-orders/electronic-case-filing-procedural-order",
+      "reason": "Historical 2003 procedural order; current ECF Policies and Procedures Manual was revised September 30, 2025 and fetched."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=2",
+      "reason": "Reviewed: older administrative appointment and non-practice entries."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=3",
+      "reason": "Reviewed: older administrative entries, plans, and superseded COVID-era directives."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=4",
+      "reason": "Reviewed: old administrative appointments and superseded COVID-era directives."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=5",
+      "reason": "Reviewed: administrative court plans and funds."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=6",
+      "reason": "Reviewed: administrative appointments and court governance."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=7",
+      "reason": "Reviewed: administrative and historical entries."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=8",
+      "reason": "Reviewed: administrative plans and appointments."
+    },
+    {
+      "url": "https://www.wied.uscourts.gov/gen-orders?page=13",
+      "reason": "Reviewed: historical administrative entries and jury plans."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal renders judge instructions in collapsed tabs in the downloaded HTML; no browser is needed. The directory includes part-time and recalled magistrate judges, as well as active and senior district judges. Judge pages sometimes publish practice rules as inline HTML instead of a separate file. The general-orders index has 14 pages; older practice orders for prisoner assignments, Green Bay case assignments, pretrial services, and the Speedy Trial Plan remain listed alongside historical administrative and superseded documents. robots.txt sets Crawl-delay: 10."
+}
