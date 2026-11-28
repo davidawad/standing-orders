@@ -17,13 +17,138 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets the filing procedure and required contents for a joint pretrial order, and gives deadlines and limits for motions in limine, deposition designations, voir dire, and trial briefs. It also requires lead trial counsel to attend the final pretrial conference.
 
 * Rules
+** Submit pretrial order in CM/ECF, email Word copy, and deliver binder
+:PROPERTIES:
+:RULE_ID: pretrial-submission
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Opening paragraphs
+:END:
+#+begin_quote
+Proposed pretrial orders must be filed electronically using CM/ECF. To file it, select the appropriate CM/ECF event, “Other Filings” and then “Other Documents,” and choose the Proposed Pretrial Order event. Parties should also email the proposed pretrial order to Proposed_Order_Alexakis@ilnd.uscourts.gov in Microsoft Word format. Finally, parties must deliver a courtesy copy of the proposed pretrial order to the Courtroom Deputy. The courtesy copy should be printed double-sided (on both sides of the paper) and placed in a three-ring binder.
+#+end_quote
+File electronically, email a Word copy, and deliver a double-sided binder copy.
+
+** Lead trial counsel attends pretrial conference
+:PROPERTIES:
+:RULE_ID: pretrial-counsel
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Opening paragraphs
+:END:
+#+begin_quote
+Lead trial counsel with authority to discuss all aspects of the case must attend.
+#+end_quote
+Lead trial counsel with authority must attend.
+
+** Exchange deposition designations and objections by deadlines
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: 8. Deposition Designations
+:END:
+#+begin_quote
+If a party proposes to introduce a witness’s testimony via a deposition rather than live testimony, then the offering party must serve the page/line designations of the deposition transcript on the opposing party 10 business days in advance of the pretrial order’s due date.
+#+end_quote
+Serve designations 10 business days before the order due date; objections and counter-designations are due five business days before.
+
+** Limine briefs capped at 25 pages per party
+:PROPERTIES:
+:RULE_ID: limine-page-limit
+:TOPIC: page-limit
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: 10. Motions in Limine
+:END:
+#+begin_quote
+Absent prior leave, motions in limine (not including exhibits) are limited to a total of 25 pages per party (not per motion), and responses (not including exhibits) are likewise limited to a total of 25 pages per party.
+#+end_quote
+Each side has a 25-page total limit for motions and responses absent leave.
+
+** No limine replies without leave
+:PROPERTIES:
+:RULE_ID: limine-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: 10. Motions in Limine
+:END:
+#+begin_quote
+No replies may be filed without prior leave.
+#+end_quote
+A reply requires prior leave.
+
+** Daubert motions due no later than two months before conference
+:PROPERTIES:
+:RULE_ID: daubert-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 2
+:UNIT: months
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: 10. Motions in Limine
+:END:
+#+begin_quote
+Such Daubert motions should be filed separately and as soon as reasonably possible and no later than two months prior to the final pretrial conference.
+#+end_quote
+File separate Daubert motions by two months before the final pretrial conference.
+
+** Each side limited to 12 disputed voir dire questions
+:PROPERTIES:
+:RULE_ID: voir-dire-limit
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 12
+:UNIT: copies
+:LOCATOR: 11. Voir Dire Questions
+:END:
+#+begin_quote
+Each side is limited to 12 proposed disputed questions, unless a motion is filed before the pretrial conference that explains good cause for proposing more than the limit.
+#+end_quote
+Limit disputed proposed voir dire questions to 12 absent a good-cause motion.
+
+** Trial briefs require leave
+:PROPERTIES:
+:RULE_ID: trial-brief-leave
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:PROPOSED_TOPIC: trial-briefing
+:LOCATOR: 14. Trial Briefs
+:END:
+#+begin_quote
+Parties who wish to file a trial brief must seek leave of Court to do so.
+#+end_quote
+Seek leave before filing a trial brief.
 
 * Verification
