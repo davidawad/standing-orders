@@ -1,0 +1,115 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "or",
+  "robots": {
+    "url": "https://www.courts.oregon.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stephen-k-bushong",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bronson-d-james",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aruna-masih",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rebecca-a-duncan",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-meagan-a-flynn",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-l-garrett",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-roger-dehoog",
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.oregon.gov/courts/lane/resources/pages/chief-justice-order-2025-018.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.oregon.gov/rules/Documents/CJO_2025-018.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.oregon.gov/courts/appellate/media/Pages/webcasting.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.oregon.gov/rules/ORAP/Joint%20CJO%2021-22%2021-01.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://cdm17027.contentdm.oclc.org/digital/collection/p17027coll10",
+      "reason": "The State Law Library Chief Justice Orders archive returned HTTP 403 from this environment, including its robots.txt; current procedural orders were checked through direct court-hosted links instead."
+    },
+    {
+      "url": "https://www.courts.oregon.gov/courts/appellate/supreme/Pages/FAQs.aspx",
+      "reason": "The Supreme Court FAQs page contains general public information and no standing orders, chambers rules, or practice standards."
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The Justices page gives the seven current justices in its static text, but loads biography/contact rows through a JavaScript SharePoint web part. No individual chambers pages, courtroom numbers, or case-number initials are published. The Chief Justice Orders archive is linked from the Supreme Court page but is hosted by the State Law Library's ContentDM service, which returned Cloudflare HTTP 403 to direct requests; use a browser for the archive. Two continuing procedural orders were accessible from direct Oregon Judicial Department pages and are listed manually: CJO 25-018 (statewide, including appellate courts) and Joint CJO 21-022 / CJO 21-01 (webcasting oral arguments). The Justices page confirms that the seven CourtListener roster entries have departed."
+}
