@@ -3306,7 +3306,7 @@ GNU GPL v3.0 for the code: see [LICENSE](LICENSE). Stored court documents are pu
 | [Kathleen M. Banke](courts/ninth-circuit/california/state/courts-of-appeal/judges/6325-kathleen-m-banke/judge.org) | ass-jus | no standing orders (confirmed) | [CourtListener](https://www.courtlistener.com/person/6325/kathleen-m-banke/) |
 
 </details>
-<details><summary>California Superior Court, San Diego County (<code>calsuperct-sandiego</code>): 113</summary>
+<details><summary>Superior Court of California, County of San Diego (<code>calsuperct-sandiego</code>): 113</summary>
 
 | Judge | Position | State | Source |
 |---|---|---|---|

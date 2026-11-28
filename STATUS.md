@@ -268,7 +268,7 @@
 | [California Court of Appeal, Third Appellate District](courts/ninth-circuit/california/state/court-of-appeal-third-district) | `calctapp3d` | 15 | 0 | 0 | 10 | 0 | 0 | 5 |
 | [California Courts of Appeal](courts/ninth-circuit/california/state/courts-of-appeal) | `calctapp` | 3 | 0 | 0 | 1 | 0 | 0 | 2 |
 | [California Superior Court](courts/ninth-circuit/california/state/superior-court) | `calsuperct` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [California Superior Court, San Diego County](courts/ninth-circuit/california/state/superior-court/san-diego-county) | `calsuperct-sandiego` | 144 | 0 | 31 | 113 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Diego](courts/ninth-circuit/california/state/superior-court/san-diego-county) | `calsuperct-sandiego` | 144 | 0 | 31 | 113 | 0 | 0 | 0 |
 | [California Superior Court, Appellate Division](courts/ninth-circuit/california/state/superior-court-appellate-division) | `calappdeptsuper` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [California Supreme Court](courts/ninth-circuit/california/state/supreme-court) | `cal` | 7 | 0 | 0 | 6 | 0 | 0 | 1 |
 | [Supreme Court of Guam](courts/ninth-circuit/guam/state/supreme-court) | `guam` | 3 | 0 | 0 | 3 | 0 | 0 | 0 |
@@ -352,3 +352,118 @@
 | [District Court, District of Columbia](courts/dc-circuit/district-of-columbia/federal/district) | `dcd` | 44 | 0 | 7 | 22 | 0 | 0 | 15 |
 | [District of Columbia Court of Appeals](courts/dc-circuit/district-of-columbia/state/court-of-appeals) | `dc` | 32 | 0 | 0 | 11 | 0 | 0 | 21 |
 | [District Courts of Travis County, Texas (Austin)](courts/fifth-circuit/texas/state/district-court-travis) | `txdistrict-travis` | 21 | 0 | 10 | 11 | 0 | 0 | 0 |
+| [Superior Court of California, County of Alameda](courts/ninth-circuit/california/state/superior-court/alameda-county) | `calsuperct-alameda` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Alpine](courts/ninth-circuit/california/state/superior-court/alpine-county) | `calsuperct-alpine` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Amador](courts/ninth-circuit/california/state/superior-court/amador-county) | `calsuperct-amador` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Butte](courts/ninth-circuit/california/state/superior-court/butte-county) | `calsuperct-butte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Calaveras](courts/ninth-circuit/california/state/superior-court/calaveras-county) | `calsuperct-calaveras` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Colusa](courts/ninth-circuit/california/state/superior-court/colusa-county) | `calsuperct-colusa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Contra Costa](courts/ninth-circuit/california/state/superior-court/contra-costa-county) | `calsuperct-contracosta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Del Norte](courts/ninth-circuit/california/state/superior-court/del-norte-county) | `calsuperct-delnorte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of El Dorado](courts/ninth-circuit/california/state/superior-court/el-dorado-county) | `calsuperct-eldorado` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Fresno](courts/ninth-circuit/california/state/superior-court/fresno-county) | `calsuperct-fresno` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Glenn](courts/ninth-circuit/california/state/superior-court/glenn-county) | `calsuperct-glenn` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Humboldt](courts/ninth-circuit/california/state/superior-court/humboldt-county) | `calsuperct-humboldt` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Imperial](courts/ninth-circuit/california/state/superior-court/imperial-county) | `calsuperct-imperial` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Inyo](courts/ninth-circuit/california/state/superior-court/inyo-county) | `calsuperct-inyo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Kern](courts/ninth-circuit/california/state/superior-court/kern-county) | `calsuperct-kern` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Kings](courts/ninth-circuit/california/state/superior-court/kings-county) | `calsuperct-kings` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Lake](courts/ninth-circuit/california/state/superior-court/lake-county) | `calsuperct-lake` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Lassen](courts/ninth-circuit/california/state/superior-court/lassen-county) | `calsuperct-lassen` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Los Angeles](courts/ninth-circuit/california/state/superior-court/los-angeles-county) | `calsuperct-losangeles` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Madera](courts/ninth-circuit/california/state/superior-court/madera-county) | `calsuperct-madera` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Marin](courts/ninth-circuit/california/state/superior-court/marin-county) | `calsuperct-marin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Mariposa](courts/ninth-circuit/california/state/superior-court/mariposa-county) | `calsuperct-mariposa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Mendocino](courts/ninth-circuit/california/state/superior-court/mendocino-county) | `calsuperct-mendocino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Merced](courts/ninth-circuit/california/state/superior-court/merced-county) | `calsuperct-merced` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Modoc](courts/ninth-circuit/california/state/superior-court/modoc-county) | `calsuperct-modoc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Mono](courts/ninth-circuit/california/state/superior-court/mono-county) | `calsuperct-mono` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Monterey](courts/ninth-circuit/california/state/superior-court/monterey-county) | `calsuperct-monterey` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Napa](courts/ninth-circuit/california/state/superior-court/napa-county) | `calsuperct-napa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Nevada](courts/ninth-circuit/california/state/superior-court/nevada-county) | `calsuperct-nevada` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Orange](courts/ninth-circuit/california/state/superior-court/orange-county) | `calsuperct-orange` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Placer](courts/ninth-circuit/california/state/superior-court/placer-county) | `calsuperct-placer` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Plumas](courts/ninth-circuit/california/state/superior-court/plumas-county) | `calsuperct-plumas` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Riverside](courts/ninth-circuit/california/state/superior-court/riverside-county) | `calsuperct-riverside` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sacramento](courts/ninth-circuit/california/state/superior-court/sacramento-county) | `calsuperct-sacramento` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Benito](courts/ninth-circuit/california/state/superior-court/san-benito-county) | `calsuperct-sanbenito` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Bernardino](courts/ninth-circuit/california/state/superior-court/san-bernardino-county) | `calsuperct-sanbernardino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Francisco](courts/ninth-circuit/california/state/superior-court/san-francisco-county) | `calsuperct-sanfrancisco` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Joaquin](courts/ninth-circuit/california/state/superior-court/san-joaquin-county) | `calsuperct-sanjoaquin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Luis Obispo](courts/ninth-circuit/california/state/superior-court/san-luis-obispo-county) | `calsuperct-sanluisobispo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Mateo](courts/ninth-circuit/california/state/superior-court/san-mateo-county) | `calsuperct-sanmateo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Santa Barbara](courts/ninth-circuit/california/state/superior-court/santa-barbara-county) | `calsuperct-santabarbara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Santa Clara](courts/ninth-circuit/california/state/superior-court/santa-clara-county) | `calsuperct-santaclara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Santa Cruz](courts/ninth-circuit/california/state/superior-court/santa-cruz-county) | `calsuperct-santacruz` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Shasta](courts/ninth-circuit/california/state/superior-court/shasta-county) | `calsuperct-shasta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sierra](courts/ninth-circuit/california/state/superior-court/sierra-county) | `calsuperct-sierra` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Siskiyou](courts/ninth-circuit/california/state/superior-court/siskiyou-county) | `calsuperct-siskiyou` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Solano](courts/ninth-circuit/california/state/superior-court/solano-county) | `calsuperct-solano` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sonoma](courts/ninth-circuit/california/state/superior-court/sonoma-county) | `calsuperct-sonoma` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Stanislaus](courts/ninth-circuit/california/state/superior-court/stanislaus-county) | `calsuperct-stanislaus` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sutter](courts/ninth-circuit/california/state/superior-court/sutter-county) | `calsuperct-sutter` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Tehama](courts/ninth-circuit/california/state/superior-court/tehama-county) | `calsuperct-tehama` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Trinity](courts/ninth-circuit/california/state/superior-court/trinity-county) | `calsuperct-trinity` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Tulare](courts/ninth-circuit/california/state/superior-court/tulare-county) | `calsuperct-tulare` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Tuolumne](courts/ninth-circuit/california/state/superior-court/tuolumne-county) | `calsuperct-tuolumne` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Ventura](courts/ninth-circuit/california/state/superior-court/ventura-county) | `calsuperct-ventura` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Yolo](courts/ninth-circuit/california/state/superior-court/yolo-county) | `calsuperct-yolo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Yuba](courts/ninth-circuit/california/state/superior-court/yuba-county) | `calsuperct-yuba` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Alameda](courts/ninth-circuit/california/state/superior-court-appellate-division/alameda-county) | `calappdeptsuper-alameda` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Alpine](courts/ninth-circuit/california/state/superior-court-appellate-division/alpine-county) | `calappdeptsuper-alpine` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Amador](courts/ninth-circuit/california/state/superior-court-appellate-division/amador-county) | `calappdeptsuper-amador` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Butte](courts/ninth-circuit/california/state/superior-court-appellate-division/butte-county) | `calappdeptsuper-butte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Calaveras](courts/ninth-circuit/california/state/superior-court-appellate-division/calaveras-county) | `calappdeptsuper-calaveras` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Colusa](courts/ninth-circuit/california/state/superior-court-appellate-division/colusa-county) | `calappdeptsuper-colusa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Contra Costa](courts/ninth-circuit/california/state/superior-court-appellate-division/contra-costa-county) | `calappdeptsuper-contracosta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Del Norte](courts/ninth-circuit/california/state/superior-court-appellate-division/del-norte-county) | `calappdeptsuper-delnorte` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of El Dorado](courts/ninth-circuit/california/state/superior-court-appellate-division/el-dorado-county) | `calappdeptsuper-eldorado` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Fresno](courts/ninth-circuit/california/state/superior-court-appellate-division/fresno-county) | `calappdeptsuper-fresno` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Glenn](courts/ninth-circuit/california/state/superior-court-appellate-division/glenn-county) | `calappdeptsuper-glenn` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Humboldt](courts/ninth-circuit/california/state/superior-court-appellate-division/humboldt-county) | `calappdeptsuper-humboldt` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Imperial](courts/ninth-circuit/california/state/superior-court-appellate-division/imperial-county) | `calappdeptsuper-imperial` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Inyo](courts/ninth-circuit/california/state/superior-court-appellate-division/inyo-county) | `calappdeptsuper-inyo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Kern](courts/ninth-circuit/california/state/superior-court-appellate-division/kern-county) | `calappdeptsuper-kern` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Kings](courts/ninth-circuit/california/state/superior-court-appellate-division/kings-county) | `calappdeptsuper-kings` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Lake](courts/ninth-circuit/california/state/superior-court-appellate-division/lake-county) | `calappdeptsuper-lake` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Lassen](courts/ninth-circuit/california/state/superior-court-appellate-division/lassen-county) | `calappdeptsuper-lassen` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Los Angeles](courts/ninth-circuit/california/state/superior-court-appellate-division/los-angeles-county) | `calappdeptsuper-losangeles` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Madera](courts/ninth-circuit/california/state/superior-court-appellate-division/madera-county) | `calappdeptsuper-madera` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Marin](courts/ninth-circuit/california/state/superior-court-appellate-division/marin-county) | `calappdeptsuper-marin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Mariposa](courts/ninth-circuit/california/state/superior-court-appellate-division/mariposa-county) | `calappdeptsuper-mariposa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Mendocino](courts/ninth-circuit/california/state/superior-court-appellate-division/mendocino-county) | `calappdeptsuper-mendocino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Merced](courts/ninth-circuit/california/state/superior-court-appellate-division/merced-county) | `calappdeptsuper-merced` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Modoc](courts/ninth-circuit/california/state/superior-court-appellate-division/modoc-county) | `calappdeptsuper-modoc` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Mono](courts/ninth-circuit/california/state/superior-court-appellate-division/mono-county) | `calappdeptsuper-mono` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Monterey](courts/ninth-circuit/california/state/superior-court-appellate-division/monterey-county) | `calappdeptsuper-monterey` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Napa](courts/ninth-circuit/california/state/superior-court-appellate-division/napa-county) | `calappdeptsuper-napa` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Nevada](courts/ninth-circuit/california/state/superior-court-appellate-division/nevada-county) | `calappdeptsuper-nevada` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Orange](courts/ninth-circuit/california/state/superior-court-appellate-division/orange-county) | `calappdeptsuper-orange` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Placer](courts/ninth-circuit/california/state/superior-court-appellate-division/placer-county) | `calappdeptsuper-placer` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Plumas](courts/ninth-circuit/california/state/superior-court-appellate-division/plumas-county) | `calappdeptsuper-plumas` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Riverside](courts/ninth-circuit/california/state/superior-court-appellate-division/riverside-county) | `calappdeptsuper-riverside` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sacramento](courts/ninth-circuit/california/state/superior-court-appellate-division/sacramento-county) | `calappdeptsuper-sacramento` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Benito](courts/ninth-circuit/california/state/superior-court-appellate-division/san-benito-county) | `calappdeptsuper-sanbenito` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Bernardino](courts/ninth-circuit/california/state/superior-court-appellate-division/san-bernardino-county) | `calappdeptsuper-sanbernardino` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Diego](courts/ninth-circuit/california/state/superior-court-appellate-division/san-diego-county) | `calappdeptsuper-sandiego` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Francisco](courts/ninth-circuit/california/state/superior-court-appellate-division/san-francisco-county) | `calappdeptsuper-sanfrancisco` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Joaquin](courts/ninth-circuit/california/state/superior-court-appellate-division/san-joaquin-county) | `calappdeptsuper-sanjoaquin` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Luis Obispo](courts/ninth-circuit/california/state/superior-court-appellate-division/san-luis-obispo-county) | `calappdeptsuper-sanluisobispo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of San Mateo](courts/ninth-circuit/california/state/superior-court-appellate-division/san-mateo-county) | `calappdeptsuper-sanmateo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Santa Barbara](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-barbara-county) | `calappdeptsuper-santabarbara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Santa Clara](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-clara-county) | `calappdeptsuper-santaclara` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Santa Cruz](courts/ninth-circuit/california/state/superior-court-appellate-division/santa-cruz-county) | `calappdeptsuper-santacruz` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Shasta](courts/ninth-circuit/california/state/superior-court-appellate-division/shasta-county) | `calappdeptsuper-shasta` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sierra](courts/ninth-circuit/california/state/superior-court-appellate-division/sierra-county) | `calappdeptsuper-sierra` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Siskiyou](courts/ninth-circuit/california/state/superior-court-appellate-division/siskiyou-county) | `calappdeptsuper-siskiyou` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Solano](courts/ninth-circuit/california/state/superior-court-appellate-division/solano-county) | `calappdeptsuper-solano` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sonoma](courts/ninth-circuit/california/state/superior-court-appellate-division/sonoma-county) | `calappdeptsuper-sonoma` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Stanislaus](courts/ninth-circuit/california/state/superior-court-appellate-division/stanislaus-county) | `calappdeptsuper-stanislaus` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Sutter](courts/ninth-circuit/california/state/superior-court-appellate-division/sutter-county) | `calappdeptsuper-sutter` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Tehama](courts/ninth-circuit/california/state/superior-court-appellate-division/tehama-county) | `calappdeptsuper-tehama` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Trinity](courts/ninth-circuit/california/state/superior-court-appellate-division/trinity-county) | `calappdeptsuper-trinity` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Tulare](courts/ninth-circuit/california/state/superior-court-appellate-division/tulare-county) | `calappdeptsuper-tulare` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Tuolumne](courts/ninth-circuit/california/state/superior-court-appellate-division/tuolumne-county) | `calappdeptsuper-tuolumne` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Ventura](courts/ninth-circuit/california/state/superior-court-appellate-division/ventura-county) | `calappdeptsuper-ventura` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Yolo](courts/ninth-circuit/california/state/superior-court-appellate-division/yolo-county) | `calappdeptsuper-yolo` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Superior Court of California, County of Yuba](courts/ninth-circuit/california/state/superior-court-appellate-division/yuba-county) | `calappdeptsuper-yuba` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
