@@ -17,13 +17,734 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+Judge Kirsch requires pre-motion letters, substantive meet-and-confer efforts, and follow-up letters before most civil motions, and requires a separate pre-motion request before summary judgment. Briefing is exchanged before filing, and the court specifies timing, filing, and courtesy-copy practices. Counsel must obtain or report concurrence in specified civil cases, and parties must use ECF and submit proposed orders with requests for relief. The procedures also govern communications with chambers and courtroom electronic devices.
 * Rules
+** Pre-motion letter before specified motions
+:PROPERTIES:
+:RULE_ID: pre-motion-letter
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: before motions to dismiss, for more definite statement, remand, change of venue, compel arbitration, or judgment on the pleadings
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: I.A.1
+:END:
+#+begin_quote
+before bringing a motion to dismiss, motion for a more definite statement, motion to remand, motion for change of venue, motion to compel arbitration, or motion for a judgment on the pleadings, a party must submit a letter, not to exceed three (3) single-spaced pages, requesting a pre-motion conference.
+#+end_quote
+Before any listed motion, submit a pre-motion conference request letter of no more than three single-spaced pages.
+
+** Pre-motion letter content; no exhibits unless directed
+:PROPERTIES:
+:RULE_ID: pre-motion-letter-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: pre-motion letter
+:LOCATOR: I.A.1
+:END:
+#+begin_quote
+The letter must set forth the basis for the anticipated motion and include citations to relevant authority. Affidavits and exhibits are not permitted unless directed by the Court.
+#+end_quote
+The letter must explain the anticipated motion and cite relevant authority; affidavits and exhibits require court direction.
+
+** Meet and confer within seven days
+:PROPERTIES:
+:RULE_ID: premotion-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: pre-motion conference request letter
+:LOCATOR: I.A.2
+:END:
+#+begin_quote
+Within seven (7) days of the filing of this letter, the movant and all adversaries must meet and confer regarding the issues and substance of the movant’s letter in an attempt to resolve some or all of the issues therein.
+#+end_quote
+The movant and all adversaries must meet and confer within seven days after the letter is filed.
+
+** Meet and confer must include substantive verbal communication
+:PROPERTIES:
+:RULE_ID: premotion-verbal-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: pre-motion meet and confer
+:LOCATOR: I.A.2
+:END:
+#+begin_quote
+The parties’ meet and confer efforts must include substantive verbal communications, whether by phone or in person. Exchange of letters or emails is not sufficient.
+#+end_quote
+The conference must include substantive conversation by phone or in person; written exchanges alone do not suffice.
+
+** Automatic one-time five-day extension on request
+:PROPERTIES:
+:RULE_ID: premotion-meet-confer-extension
+:TOPIC: meet-and-confer
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:CONDITION: one-time extension requested for meet-and-confer
+:LOCATOR: I.A.2
+:END:
+#+begin_quote
+five (5) days upon request by any party.
+#+end_quote
+Any party may request the single automatic five-day extension for the meet-and-confer.
+
+** Joint notice of resolved issues within seven days
+:PROPERTIES:
+:RULE_ID: premotion-resolution-letter
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:CONDITION: meet and confer resolves some or all issues
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+the parties must file a joint letter within seven (7) days of the meet and confer advising the Court of such resolution.
+#+end_quote
+If the meet-and-confer resolves any issues, file a joint letter reporting the resolution within seven days.
+
+** Movant certification and adversary response within seven days
+:PROPERTIES:
+:RULE_ID: premotion-followup-letters
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 7
+:UNIT: days
+:CONDITION: issues remain unresolved after meet and confer
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+If the matter remains unresolved following the parties’ meet and confer, the movant must file, within seven (7) days of the meet and confer, a letter certifying that the parties met and conferred regarding the issues and substance of the movant’s letter, consistent with the above.
+#+end_quote
+When issues remain, the movant must file its meet-and-confer certification within seven days.
+
+** Adversary response letter within seven days
+:PROPERTIES:
+:RULE_ID: premotion-adversary-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:CONDITION: unresolved pre-motion dispute
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+all non-movant adversaries must file, within seven (7) days of the meet and confer, a response letter, not to exceed three (3) single-spaced pages
+#+end_quote
+Each non-movant adversary must file a response letter within seven days, limited to three single-spaced pages.
+
+** No exhibits with adversary response absent direction
+:PROPERTIES:
+:RULE_ID: premotion-response-no-exhibits
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CONDITION: absent court direction
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+Affidavits and exhibits are not permitted unless directed by the Court.
+#+end_quote
+Do not attach affidavits or exhibits to the response letter unless the court directs it.
+
+** Late adversary response precludes consideration
+:PROPERTIES:
+:RULE_ID: premotion-late-response-precluded
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:CONDITION: response letter not filed timely
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+In the event an adversary does not file a letter within seven (7) days, they will be precluded from filing a letter that the Court will consider at the pre-motion conference.
+#+end_quote
+An adversary who misses the seven-day deadline may not later file a letter for the court to consider at the conference.
+
+** Reply letter within five days
+:PROPERTIES:
+:RULE_ID: premotion-reply-letter
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: reply letter to non-movant response
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+Reply letters, if any, must be filed within five (5) days of the non-movant’s response letter.
+#+end_quote
+Any reply letter must be filed within five days after the response letter.
+
+** Do not file motion before court direction
+:PROPERTIES:
+:RULE_ID: wait-before-motion-filing
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: pre-motion process completed and matter unresolved
+:LOCATOR: I.A.3
+:END:
+#+begin_quote
+No motion should be filed in the interim.
+#+end_quote
+After the pre-motion exchange, wait for further court direction before filing the motion.
+
+** All parties must attend pre-motion conference
+:PROPERTIES:
+:RULE_ID: premotion-conference-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CONDITION: unless otherwise directed by court
+:LOCATOR: I.A.4
+:END:
+#+begin_quote
+Unless otherwise directed by the Court, all parties,
+#+end_quote
+All parties and co-parties must attend and participate unless the court directs otherwise.
+
+** Obtain court authorization before filing proposed motion
+:PROPERTIES:
+:RULE_ID: premotion-leave-to-file
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: I.A.4
+:END:
+#+begin_quote
+In all cases, the Court will advise the movant if the proposed motion may be filed.
+#+end_quote
+Proceed with the proposed motion only after the court advises whether it may be filed.
+
+** Pre-motion letter due by Rule 12(a) deadline
+:PROPERTIES:
+:RULE_ID: premotion-letter-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:ANCHOR: filing-of-answer
+:RELATION: before
+:CONDITION: unless time stipulated or court orders otherwise
+:LOCATOR: I.A.5
+:END:
+#+begin_quote
+Any pre-motion letter must be filed by the movant’s Fed. R. Civ. P. 12(a) deadline, unless additional time is stipulated or the Court so orders.
+#+end_quote
+File the pre-motion letter by the Rule 12(a) deadline unless the parties stipulate to more time or the court orders otherwise.
+
+** Pre-motion letter tolls filing time through conference decision
+:PROPERTIES:
+:RULE_ID: premotion-letter-tolls-deadline
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: motion-brief answer
+:LOCATOR: I.A.5
+:END:
+#+begin_quote
+will toll that party’s time to file its motion (or answer)
+#+end_quote
+Filing the letter pauses that party’s motion or answer deadline until the conference or the decision not to hold one.
+
+** Seven additional days to file when conference waived
+:PROPERTIES:
+:RULE_ID: premotion-waived-conference-deadline
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:CONDITION: court directs filing without conference, unless stipulated or court orders otherwise
+:LOCATOR: I.A.5
+:END:
+#+begin_quote
+that party shall have an additional seven (7) days to file after its Fed. R. Civ. P. 12(a) deadline
+#+end_quote
+If the court waives a conference and directs filing, the party has seven additional days after the Rule 12(a) deadline.
+
+** Pre-motion letter exchange exceptions
+:PROPERTIES:
+:RULE_ID: premotion-exceptions
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: either side is pro se, bankruptcy case, or social security appeal
+:LOCATOR: I.A.5
+:END:
+#+begin_quote
+This letter exchange procedure does not apply in cases in which either side is pro se or in bankruptcy or social security appeals.
+#+end_quote
+The pre-motion letter exchange does not apply in pro se cases, bankruptcy cases, or Social Security appeals.
+
+** Pre-motion conference request before summary judgment
+:PROPERTIES:
+:RULE_ID: summary-judgment-pre-motion
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: before summary-judgment motion or briefing schedule
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Before any summary judgment motions may be filed and before a summary judgment briefing schedule is set, the parties shall file a letter requesting a pre-motion conference with Judge Kirsch.
+#+end_quote
+Before seeking summary judgment or setting its briefing schedule, file a letter requesting a pre-motion conference.
+
+** Exchange motion briefing before docket filing
+:PROPERTIES:
+:RULE_ID: briefing-exchange-before-filing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: after leave to file specified motion, unless court directs otherwise
+:LOCATOR: I.C
+:END:
+#+begin_quote
+the parties shall exchange all briefing prior to filing any motion papers on the docket, unless the Court directs otherwise.
+#+end_quote
+After leave is granted for a listed motion, exchange all briefs before filing them on the docket.
+
+** Opposition served within fourteen days; reply within seven days
+:PROPERTIES:
+:RULE_ID: briefing-service-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:VALUE: 14
+:UNIT: days
+:CONDITION: after movant serves motion; reply due seven days after opposition service
+:LOCATOR: I.C
+:END:
+#+begin_quote
+thereafter, the non-movant will have fourteen (14) days to serve its opposition on the movant, and the movant will then have seven (7) days to serve its reply papers.
+#+end_quote
+The opposition is served within fourteen days after the motion, and the reply within seven days after the opposition.
+
+** Simultaneous filing of all briefs within seven days of service completion
+:PROPERTIES:
+:RULE_ID: briefing-bundled-filing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Once all papers have been served, movant shall, within seven (7) days thereafter, file the moving papers, the opposition papers, and the reply papers simultaneously under three separate docket entries.
+#+end_quote
+Within seven days after service is complete, the movant files all three briefs simultaneously as separate docket entries.
+
+** Bundling exception for pro se cases
+:PROPERTIES:
+:RULE_ID: briefing-bundling-pro-se-exception
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: either side is pro se, unless court directs otherwise
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Unless the Court directs otherwise, this “bundling” procedure does not apply in cases in which either side is pro se.
+#+end_quote
+The briefing-bundling process does not apply when either side is pro se unless the court directs otherwise.
+
+** Seek concurrence before motions in specified civil cases
+:PROPERTIES:
+:RULE_ID: concurrence-before-motion
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: civil case without assigned magistrate judge; unless either side pro se or court directs otherwise
+:LOCATOR: I.D
+:END:
+#+begin_quote
+before filing a motion or request, counsel shall confer with all parties in a reasonable and meaningful attempt to secure consent in the relief sought.
+#+end_quote
+In civil cases without an assigned magistrate judge, counsel must make a reasonable, meaningful effort to obtain consent before filing a motion or request.
+
+** Certify concurrence status in motion
+:PROPERTIES:
+:RULE_ID: concurrence-certification
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: civil case without assigned magistrate judge
+:LOCATOR: I.D
+:END:
+#+begin_quote
+Counsel shall certify in their motion that opposing counsel’s consent was sought (or provide the reasons the movant was unable to seek consent) and whether consent was obtained
+#+end_quote
+The motion must state whether consent was sought and obtained, or explain why the movant could not seek it.
+
+** Submit unopposed relief by stipulation, consent order, or joint letter
+:PROPERTIES:
+:RULE_ID: unopposed-relief-submission
+:TOPIC: joint-filings
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: requested relief unopposed
+:LOCATOR: I.D
+:END:
+#+begin_quote
+If the requested relief is unopposed, the parties should submit a stipulation and order, consent order, or joint letter in lieu of a motion.
+#+end_quote
+For unopposed relief, use a stipulation and order, consent order, or joint letter instead of a motion.
+
+** Motion date sets briefing schedule, not oral argument
+:PROPERTIES:
+:RULE_ID: motion-date-briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.E
+:END:
+#+begin_quote
+The only purpose of that “motion date” is to determine the briefing schedule for that motion
+#+end_quote
+The automatically generated motion date sets the briefing schedule; it is not an argument date.
+
+** No appearance required on motion date; argument separately noticed
+:PROPERTIES:
+:RULE_ID: motion-day-no-appearance
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.E
+:END:
+#+begin_quote
+The Court generally will not hear oral argument on the motion day, and no appearances are required on that date.
+#+end_quote
+No appearance is required on the motion date; any argument date will be separately communicated on the docket.
+
+** Extension requests must state specified information
+:PROPERTIES:
+:RULE_ID: extension-request-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: requests for adjournment or extension, except Local Rule 7.1(d)(5)
+:LOCATOR: I.F
+:END:
+#+begin_quote
+All requests for adjournments or extensions of time, other than those pursuant to Local Rule 7.1(d)(5), must comport with Local Rule 6.1 and include: (1) the date or dates sought to be extended; (2) the number of previous requests for extensions and the Court’s ruling; (3) the reason for the current request; and (4) whether the adversary consents and, if not, the reason given by the adversary for refusing to consent.
+#+end_quote
+An extension request must identify the affected dates, prior requests and rulings, the reason, and the adversary’s consent position and reason for any refusal.
+
+** Identify related dates affected by extension
+:PROPERTIES:
+:RULE_ID: extension-related-dates
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: requested extension affects other scheduled dates or deadlines
+:LOCATOR: I.F
+:END:
+#+begin_quote
+If the requested extension affects any other scheduled dates/deadlines, the request must list the proposed change for all such other dates/deadlines.
+#+end_quote
+List the proposed changes to all other dates and deadlines affected by the requested extension.
+
+** Mark junior attorney argument participation
+:PROPERTIES:
+:RULE_ID: junior-attorney-marking
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: junior attorney will present argument
+:LOCATOR: I.G
+:END:
+#+begin_quote
+a party shall clearly mark on the first page of the notice of notice and/or the brief that a junior attorney will present the argument.
+#+end_quote
+Mark on the first page of the notice and/or brief when a junior attorney will argue.
+
+** File documents electronically through ECF
+:PROPERTIES:
+:RULE_ID: electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except pro se parties
+:LOCATOR: II.A
+:END:
+#+begin_quote
+All parties, with the exception of pro se parties, shall file all documents, in both civil and criminal matters, electronically via ECF.
+#+end_quote
+All represented parties must file civil and criminal documents electronically through ECF.
+
+** Submit electronic papers as searchable PDFs when possible
+:PROPERTIES:
+:RULE_ID: searchable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: to the extent possible
+:LOCATOR: II.A
+:END:
+#+begin_quote
+All papers electronically submitted, including any supporting exhibits, shall, to the extent possible, be submitted in a text-searchable PDF format.
+#+end_quote
+Electronically filed papers and exhibits should be text-searchable PDFs whenever possible.
+
+** Chambers calls only for emergencies
+:PROPERTIES:
+:RULE_ID: chambers-calls-emergencies-only
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: except emergent situations requiring immediate attention
+:LOCATOR: II.A
+:END:
+#+begin_quote
+Telephone calls to Chambers are permitted only in emergent situations which require immediate attention.
+#+end_quote
+Call chambers only for an emergency requiring immediate attention.
+
+** Attach searchable proposed order when seeking relief
+:PROPERTIES:
+:RULE_ID: proposed-order-with-relief
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CONDITION: relief is sought
+:LOCATOR: II.B
+:END:
+#+begin_quote
+If any relief is being sought, the CM/ECF filing must be accompanied by a proposed order in text-searchable PDF format.
+#+end_quote
+Include a text-searchable PDF proposed order with any filing that seeks relief.
+
+** Pro se filings go to Clerk's Office
+:PROPERTIES:
+:RULE_ID: pro-se-filing-destination
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: pro se litigants
+:LOCATOR: II.C
+:END:
+#+begin_quote
+All filings by pro se litigants shall be mailed to or filed directly with the Clerk’s Office, NOT Judge Kirsch.
+#+end_quote
+Pro se litigants must submit filings to the Clerk’s Office, not directly to the judge.
+
+** Sealed documents comply with Local Rule 5.1
+:PROPERTIES:
+:RULE_ID: sealed-document-rule
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: documents filed under seal
+:LOCATOR: II.D
+:END:
+#+begin_quote
+Any documents filed under seal shall comply with Local Rule 5.1.
+#+end_quote
+Sealed filings must comply with Local Rule 5.1.
+
+** Courtesy copy for every sealed filing
+:PROPERTIES:
+:RULE_ID: sealed-filing-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: copies
+:CONDITION: any sealed filing, unless court directs otherwise
+:LOCATOR: II.E
+:END:
+#+begin_quote
+Unless otherwise directed by the Court, the parties shall provide one (1) courtesy copy of any sealed filing, regardless of length.
+#+end_quote
+Provide one courtesy copy of every sealed filing unless the court directs otherwise.
+
+** Courtesy copy for filings exceeding 75 pages
+:PROPERTIES:
+:RULE_ID: long-filing-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: copies
+:CONDITION: non-sealed filing exceeds 75 pages
+:LOCATOR: II.E
+:END:
+#+begin_quote
+one (1) courtesy copy of any filing that exceeds 75 pages.
+#+end_quote
+For a non-sealed filing over 75 pages, provide one courtesy copy.
+
+** No courtesy copy for filings of 75 pages or less
+:PROPERTIES:
+:RULE_ID: short-filing-no-copy
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 75
+:UNIT: pages
+:CONDITION: brief and supporting exhibits total 75 pages or less
+:LOCATOR: II.E
+:END:
+#+begin_quote
+If a brief and its supporting exhibits total 75 pages or less, the document shall be filed electronically on ECF only.
+#+end_quote
+When a brief and exhibits total 75 pages or fewer, file electronically only.
+
+** Courtesy-copy presentation requirements
+:PROPERTIES:
+:RULE_ID: courtesy-copy-format
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.E
+:END:
+#+begin_quote
+Courtesy copies should be copies of the e-filed version of the document, printed from ECF with the automatically generated CM/ECF header on the top of each page. Courtesy copies shall be clearly labeled, dated, tabbed, and indexed.
+#+end_quote
+Print courtesy copies from ECF with its header and label, date, tab, and index them.
+
+** Chambers does not accept faxes or e-mail except emergencies
+:PROPERTIES:
+:RULE_ID: no-chambers-fax-email
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: except an emergency
+:LOCATOR: III.A
+:END:
+#+begin_quote
+Chambers does not accept faxes or email, unless an emergency.
+#+end_quote
+Do not fax or e-mail chambers except in an emergency.
+
+** File chambers communications as ECF letters
+:PROPERTIES:
+:RULE_ID: chambers-letters-via-ecf
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: except pro se parties
+:LOCATOR: III.B
+:END:
+#+begin_quote
+All communications with Chambers shall be by letter electronically filed via ECF.
+#+end_quote
+Represented parties must communicate with chambers by letter filed electronically through ECF.
+
+** No hard copy or courtesy copy of chambers letters
+:PROPERTIES:
+:RULE_ID: no-chambers-letter-copy
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: letters to chambers
+:LOCATOR: III.B
+:END:
+#+begin_quote
+No hard copies or courtesy copies of letters shall be delivered to the Court.
+#+end_quote
+Do not deliver paper or courtesy copies of letters to the court.
+
+** No photography or recording in courtroom or adjacent areas
+:PROPERTIES:
+:RULE_ID: courtroom-recording-prohibited
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: IV.A
+:END:
+#+begin_quote
+Photography, use of audio or video recording devices, and use of broadcasting, online posting or streaming, or televising devices are strictly prohibited in the courtroom and areas immediately adjacent thereto.
+#+end_quote
+Photography, recording, broadcasting, posting, streaming, and televising are prohibited in the courtroom and adjacent areas.
+
+** Silence wireless devices; no transmitting or recording
+:PROPERTIES:
+:RULE_ID: courtroom-device-restrictions
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: IV.B
+:END:
+#+begin_quote
+Electronic devices having a primary function of wireless communication, including but not limited to cell phones, laptops, and tablets, are permitted in the courtroom but must be silenced and may not be used to transmit, record, or broadcast audio or visual feeds, updates or messages in any form.
+#+end_quote
+Wireless devices may be brought into the courtroom but must be silenced and may not transmit, record, or broadcast.
 
 * Verification
