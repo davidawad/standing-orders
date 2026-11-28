@@ -17,13 +17,98 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This form order sets schedules for ADR, settlement exchanges, pleadings, experts, discovery, and dispositive motions. It limits dispositive briefing, sets deadlines for expert objections, and requires attendance at the final pretrial conference. Certain key dates are firm and cannot be changed by agreement.
+
 * Rules
+** Complete mediation by the ordered date and file an ADR report within one week
+:PROPERTIES:
+:RULE_ID: mediation-report
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+The parties must mediate this case on or before ____________, and must file a report in accordance with Local Rule CV-88(g) within one week of the completion of mediation.
+#+end_quote
+Complete mediation by the deadline and submit the required report within a week afterward.
+
+** Keep settlement offers private and retain the offers and responses
+:PROPERTIES:
+:RULE_ID: settlement-offers-private
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+All offers of settlement are to be private, not filed.
+#+end_quote
+Settlement offers must not be filed, and the parties must retain them and their responses.
+
+** Move on Rule 702 expert objections within 11 days after the report or deposition, whichever is later
+:PROPERTIES:
+:RULE_ID: expert-reliability-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+An objection to the reliability of an expert’s proposed testimony under Federal Rule of Evidence 702 shall be made by motion, specifically stating the basis for the objection and identifying the objectionable testimony, within 11 days from the receipt of the written report of the expert’s proposed testimony, or within 11 days from the completion of the expert’s deposition, if a deposition is taken, whichever is later.
+#+end_quote
+File a motion within 11 days of the later report or deposition and identify the objectionable testimony and basis.
+
+** Limit dispositive motions to 20 pages and responses to 20 pages
+:PROPERTIES:
+:RULE_ID: dispositive-brief-length
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+All dispositive motions shall be filed on or before ________________________ and shall be limited to 20 pages.
+#+end_quote
+Dispositive motions and responses are each limited to 20 pages.
+
+** File responses within 14 days and replies within seven days
+:PROPERTIES:
+:RULE_ID: dispositive-briefing-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+Responses shall be filed and served on all other parties not later than 14 days after the service of the motion and shall be limited to 20 pages.
+#+end_quote
+Responses are due within 14 days and replies within seven days after service of the response.
+
+** Do not change dispositive motion deadlines, hearing dates, or trial dates by agreement
+:PROPERTIES:
+:RULE_ID: firm-deadlines
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10, p. 3
+:END:
+#+begin_quote
+The parties may modify the deadlines in this order by agreement, with the exception of the dispositive motions deadline, hearing dates, and trial date. Those dates are firm.
+#+end_quote
+Party agreement cannot change the dispositive-motion deadline, hearing dates, or trial date.
 
 * Verification
