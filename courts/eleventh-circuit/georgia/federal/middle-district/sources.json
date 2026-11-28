@@ -1,0 +1,272 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gamd",
+  "robots": {
+    "url": "https://www.gamd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gamd.uscourts.gov/court-personnel",
+      "read": {
+        "kind": "links",
+        "match": "^/(leslie-abrams-gardner|marc-t-treadwell|clay-d-land|tilman-e-tripp-self|c-ashley-royal|w-louis-sands|a-g-helmick|alfreda-lynette-sheppard|charles-h-weigle)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gamd.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.gamd\\.uscourts\\.gov/sites/gamd/files/general-ordes/(2017\\-01\\-sentencing\\-standing\\-order\\.pdf|2017\\-02\\-sentencing\\-standing\\-order\\-revised\\.pdf|2026\\-04\\-StandingOrderReImmigration\\.pdf|2241StandingOrder\\.pdf|Order201902\\.pdf|SO2021\\-01\\-HSDs\\.pdf|StandingO2025\\-01\\-FortMooreTrafficOffenses\\.pdf|StandingOrder2026\\-03\\.pdf|Standing_Order_2025\\-02_Access_and_Mgmt_of_Sealed_Docs\\.pdf|order010801\\.pdf|order010909\\.pdf|order011311\\.pdf|order013101\\.pdf|order198201\\.pdf|order201201\\.pdf|order201301\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "44-leslie-joyce-abrams",
+      "url": "https://www.gamd.uscourts.gov/leslie-abrams-gardner",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1847-clay-d-land",
+      "url": "https://www.gamd.uscourts.gov/clay-d-land",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2799-c-ashley-royal",
+      "url": "https://www.gamd.uscourts.gov/c-ashley-royal",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2838-willie-louis-sands",
+      "url": "https://www.gamd.uscourts.gov/w-louis-sands",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8634-tilman-eugene-self-iii",
+      "url": "https://www.gamd.uscourts.gov/tilman-e-tripp-self",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3256-marc-thomas-treadwell",
+      "url": "https://www.gamd.uscourts.gov/marc-t-treadwell",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9187-charles-h-weigle",
+      "url": "https://www.gamd.uscourts.gov/charles-h-weigle",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amelia-g-helmick",
+      "url": "https://www.gamd.uscourts.gov/a-g-helmick",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alfreda-lynette-sheppard",
+      "url": "https://www.gamd.uscourts.gov/alfreda-lynette-sheppard",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "leslie-abrams-gardner": "44-leslie-joyce-abrams",
+    "clay-d-land": "1847-clay-d-land",
+    "c-ashley-royal": "2799-c-ashley-royal",
+    "w-louis-sands": "2838-willie-louis-sands",
+    "tilman-e-tripp-self": "8634-tilman-eugene-self-iii",
+    "marc-t-treadwell": "3256-marc-thomas-treadwell",
+    "charles-h-weigle": "9187-charles-h-weigle",
+    "a-g-helmick": "new-amelia-g-helmick",
+    "alfreda-lynette-sheppard": "new-alfreda-lynette-sheppard"
+  },
+  "ignored": [
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Admin_Order_2025-01-ORDER_staying_USAO_civil_cases.pdf",
+      "reason": "Administrative or fee/collateral schedule, outside this survey’s practice-order scope."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2026-02-ForfeitureofCollateralSchedule.pdf",
+      "reason": "Administrative or fee/collateral schedule, outside this survey’s practice-order scope."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2023-02CARESActTermination.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2023-01CARESActExtension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2022-07CARESActExtension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2022-06CARESActExtension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2022-05CARESActExtension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2022-04_VACollateralForfeitureSchedule.pdf",
+      "reason": "Administrative or fee/collateral schedule, outside this survey’s practice-order scope."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2022-03-COVIDEntranceMaskingre22522CDCGuidance.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2022-02_2022_COVID_Entrance_Criteria-Updated_CDC_guidance.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2022-01_CARES_Act_Extension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2021-09CARESActExtension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2021-08_%28Updated_2021_COVID_Entrance_Criteria-7.27.21_CDC_guidance%29.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2021-07_CARES_Act_Extension.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2021-06_%282021_COVID_Entrance_Criteria%29.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2021-05_Termination_of_Jury_Moratorium.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2021-04_%282021_COVID_Entrance_Criteria%29.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2021-03_Jury_Moratorium_until_5.2.21.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing%20Order%202021-02%20Jury%20Moratorium%20until%204.4.21.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order-2020-12_Jury_Trial_Moratorium.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2020-11.pdf",
+      "reason": "Historical administrative or emergency order; no current general practice requirement identified."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2020-10_Jury_Trial_Moratorium.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Amended_Standing_Order_2020-09_Masks_Entrance.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2020-09_Masks_and_Entrance.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing_Order_2020-08%20_Jury_Trial_Moratorium.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing%20Order%20Extending%20Jury%20Trial%20Moratorium.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Forfeiture%20Extension%20Order%20COVID-19.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Grand%20Jury%20Order%20MDGA-Rev%204%2028%2029.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing%20Order%202020-04%20-%20Probation%20Virtual%20Contacts.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/StandingOrder2020-03CARESACTAuthorityToConduct.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing%20Order%202020-02%20re%20COVID-19%20Operations.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Standing%20Order%202020-01%20re%20COVID-19%20Operations%20%28003%29.pdf",
+      "reason": "Expired COVID-19, CARES Act, or jury-moratorium emergency procedure."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/Order201901.pdf",
+      "reason": "Temporary stay during lapse in appropriations; no longer current."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/order201801.pdf",
+      "reason": "Historical administrative or emergency order; no current general practice requirement identified."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/order201703.pdf",
+      "reason": "Historical administrative or emergency order; no current general practice requirement identified."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/order201102.pdf",
+      "reason": "Historical administrative or emergency order; no current general practice requirement identified."
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/general-ordes/order092309.pdf",
+      "reason": "Historical administrative or emergency order; no current general practice requirement identified."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal court personnel page links to stable judge profiles; profiles contain staff and address details but no judge-specific orders. The general-orders index exposes direct PDF links. Robots.txt requests a 10-second crawl delay. Case initials and courtrooms are not published on these pages; those roster fields are left empty. Two seed magistrates (Hyles and Langstaff) are absent from the current personnel page."
+}
