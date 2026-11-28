@@ -17,13 +17,184 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The program creates a court-supervised process for debtors and creditors to negotiate solutions when a debtor's residence faces foreclosure. Either side may request the process, and participants must follow information, conference, communication, and good-faith requirements. Settlements must be documented and submitted for approval when required.
 
 * Rules
+** A debtor may request loss mitigation by motion after the creditor files a claim and appears
+:PROPERTIES:
+:RULE_ID: debtor-loss-mitigation-request
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: no contested matter; creditor has filed proof of claim and appeared by counsel
+:LOCATOR: V.A.1
+:END:
+#+begin_quote
+the Debtor may request Loss Mitigation with a particular Creditor by filing a motion with the court at any time after the Creditor has filed a proof of claim and appeared by an attorney.
+#+end_quote
+The debtor may seek the process by motion once the creditor has filed a claim and appeared through counsel.
+
+** A debtor's request in a contested matter must be filed seven days before the initial hearing
+:PROPERTIES:
+:RULE_ID: debtor-contested-request-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: contested matter
+:LOCATOR: V.A.2
+:END:
+#+begin_quote
+the Debtor may request Loss Mitigation with a Creditor by filing a motion with the court 7 days prior to the initial hearing on the contested matter.
+#+end_quote
+File a debtor's request at least seven days before the initial contested-matter hearing.
+
+** A creditor may request loss mitigation by motion
+:PROPERTIES:
+:RULE_ID: creditor-loss-mitigation-request
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: V.B.1
+:END:
+#+begin_quote
+a Creditor may request Loss Mitigation with the Debtor by filing a motion with the court at any time.
+#+end_quote
+A creditor may ask the court to begin loss mitigation by filing a motion.
+
+** A creditor's request in a contested matter must be filed seven days before the initial hearing
+:PROPERTIES:
+:RULE_ID: creditor-contested-request-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: contested matter
+:LOCATOR: V.B.2
+:END:
+#+begin_quote
+the Creditor may request Loss Mitigation with the Debtor by filing a motion with the court 7 days prior to the initial hearing on the contested matter.
+#+end_quote
+File a creditor's request at least seven days before the initial contested-matter hearing.
+
+** The creditor's attorney must send the debtor the required-information list within seven days of the order
+:PROPERTIES:
+:RULE_ID: creditor-information-list
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: VI.A.1
+:END:
+#+begin_quote
+Seven days after the entry of the Loss Mitigation Order, the Creditor’s attorney shall provide the Debtor’s attorney (or Debtor, if pro se) a list of information required from the Debtor in order to consider the Debtor for Loss Mitigation.
+#+end_quote
+The creditor's attorney must provide the information checklist within seven days after entry of the order.
+
+** The debtor must provide the requested information as a complete package within 21 days
+:PROPERTIES:
+:RULE_ID: debtor-information-package
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI.A.2
+:END:
+#+begin_quote
+Twenty-One days after the Creditor’s attorney provides the Debtor’s attorney with a list of required information, the Debtor’s attorney (or Debtor, if pro se) shall tender to Creditor’s attorney the information requested in Creditor’s initial request.
+#+end_quote
+Deliver the complete requested information package to creditor's counsel within 21 days.
+
+** Hold a telephone settlement conference within seven days after information is delivered
+:PROPERTIES:
+:RULE_ID: loss-mitigation-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: VI.A.3
+:END:
+#+begin_quote
+Upon delivery of the requested information, the parties shall, within seven days conduct a settlement conference by telephone
+#+end_quote
+Schedule and conduct a telephone settlement conference within seven days after delivery.
+
+** Modify the loss-mitigation schedule only by agreement of all parties
+:PROPERTIES:
+:RULE_ID: schedule-change-consent
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI.A.5
+:END:
+#+begin_quote
+The parties may modify the schedule for proceeding with Loss Mitigation only if all parties agree to modify the schedule.
+#+end_quote
+No party may change the schedule without everyone's agreement.
+
+** Conduct loss-mitigation communications through counsel, except pro se debtors communicate through creditor's counsel
+:PROPERTIES:
+:RULE_ID: loss-mitigation-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI.B.1
+:END:
+#+begin_quote
+All communications shall be made by the attorneys for the parties represented in bankruptcy. In the event that the Debtor is pro se, the Debtor shall communicate through the attorney for Creditor.
+#+end_quote
+Communications go through represented parties' attorneys; a pro se debtor communicates through creditor's counsel.
+
+** Negotiate in good faith
+:PROPERTIES:
+:RULE_ID: loss-mitigation-good-faith
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: VI.C
+:END:
+#+begin_quote
+The parties to Loss Mitigation shall negotiate in good faith.
+#+end_quote
+Participants must negotiate in good faith; failure may result in sanctions.
+
+** Each party must have a person with full settlement authority at the conference
+:PROPERTIES:
+:RULE_ID: settlement-authority-present
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: VI.E
+:END:
+#+begin_quote
+Each party to Loss Mitigation must have a person with full settlement authority present during a Loss Mitigation conference.
+#+end_quote
+Ensure a representative with full settlement authority attends each conference.
+
+** Put a loss-mitigation agreement in writing and obtain required court approval
+:PROPERTIES:
+:RULE_ID: loss-mitigation-settlement-writing
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: VI Settlement
+:END:
+#+begin_quote
+the Debtor’s attorney (or the Debtor, if pro se), Creditor’s attorney and the Chapter 13 trustee shall submit to the court a Stipulation for Loss Mitigation summarizing the terms of the Loss Mitigation Agreement and attach any writing memorializing the agreement to the stipulation, together with an appropriate motion to approve it.
+#+end_quote
+Submit a stipulation, the memorializing writing, and an approval motion; amend or modify the plan if the agreement materially changes it.
 
 * Verification

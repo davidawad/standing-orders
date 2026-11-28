@@ -17,13 +17,221 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order authorizes electronic filing and sets rules for user registration, signatures, service, proposed orders, file formats, and retention. Registered ECF users consent to electronic notice and service and must file electronically. Filers remain responsible for serving non-users, protecting account security, and retaining originals.
 
 * Rules
+** Registered ECF users consent to electronic notice and service
+:PROPERTIES:
+:RULE_ID: ecf-electronic-service-consent
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 3(b), p. 1
+:END:
+#+begin_quote
+The ECF User’s consent to receive notice electronically and a waiver of the right to receive notice by first class mail
+#+end_quote
+Registration means the user accepts electronic notice in place of first-class mail.
+
+** ECF users must file their papers electronically
+:PROPERTIES:
+:RULE_ID: ecf-user-electronic-filing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 3(b)(iii), p. 1
+:END:
+#+begin_quote
+An affirmation that the ECF User will file all papers electronically.
+#+end_quote
+Registered users affirm that they will submit papers electronically.
+
+** Limited-access creditors may electronically file only claims and related papers
+:PROPERTIES:
+:RULE_ID: limited-creditor-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: creditor has limited ECF access
+:LOCATOR: ¶ 3(c), p. 1
+:END:
+#+begin_quote
+Creditors with this limited access may only electronically file proofs of claim and related papers.
+#+end_quote
+Creditors with limited ECF permissions may not use them for unrelated filing types.
+
+** Protect account security and promptly notify the Clerk of suspected compromise
+:PROPERTIES:
+:RULE_ID: ecf-account-security
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+ECF Users should protect the security of their account and should immediately notify the clerk if they believe that the security of their account has been compromised.
+#+end_quote
+Protect login credentials and immediately report suspected compromise to the Clerk.
+
+** Do not electronically file for another individual unless authorized
+:PROPERTIES:
+:RULE_ID: no-filing-for-another
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+ECF Users are not permitted to electronically submit papers on behalf of another individual.
+#+end_quote
+File only for yourself unless the order or another court rule provides an exception.
+
+** Attach exhibits to the electronically filed paper
+:PROPERTIES:
+:RULE_ID: ecf-exhibits-attachments
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Exhibits to an electronically filed paper, such as leases, notes, contracts, mortgages, etc., must be filed electronically as attachments to the paper.
+#+end_quote
+File exhibits as attachments to the related paper.
+
+** Complete filing before midnight South Bend time for same-day filing
+:PROPERTIES:
+:RULE_ID: ecf-midnight-south-bend
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Filing in the Northern District of Indiana must be completed before midnight in South Bend, Indiana, where the court’s ECF server is located, to be considered filed that day.
+#+end_quote
+For same-day filing, complete the transmission before midnight South Bend time.
+
+** Use the required signature format and include the ECF user's contact details
+:PROPERTIES:
+:RULE_ID: ecf-signature-block
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9(a), p. 2
+:END:
+#+begin_quote
+Electronically filed papers must include a signature block that sets forth the name, complete mailing address, email address, and telephone number of the ECF User.
+#+end_quote
+Include the user's full contact information in the signature block and use the required /s/ signature format when no original signature is scanned.
+
+** A /s/ signature on a joint filing represents consent of all signatories
+:PROPERTIES:
+:RULE_ID: joint-ecf-signature-consent
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: paper bears signatures of multiple people and uses typed /s/ names
+:LOCATOR: ¶ 9(b), p. 3
+:END:
+#+begin_quote
+The use of “/s/ Name” constitutes the filer’s representation that the filer has obtained the affirmative consent of all other signatories to the paper submitted.
+#+end_quote
+Use typed signatures only after obtaining each other signatory's affirmative consent.
+
+** The filer must serve each entity entitled to receive an electronically filed paper
+:PROPERTIES:
+:RULE_ID: ecf-filer-service-duty
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10, p. 4
+:END:
+#+begin_quote
+The filer of an electronic paper is responsible for serving that paper on all entities entitled to receive it.
+#+end_quote
+The filing party remains responsible for service on all required recipients.
+
+** Serve non-ECF recipients by hard copy
+:PROPERTIES:
+:RULE_ID: ecf-paper-service
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10, p. 4
+:END:
+#+begin_quote
+Any other entity entitled to be served with the paper shall be served with a hard copy of the paper in accordance with the Federal Rules of Bankruptcy Procedure.
+#+end_quote
+Provide paper service to recipients who do not receive the automatic electronic notice.
+
+** Identify proposed orders as such and do not date or sign them for the judge
+:PROPERTIES:
+:RULE_ID: proposed-order-labeling
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: ¶ 11, p. 4
+:END:
+#+begin_quote
+Regardless of when they are electronically submitted, proposed orders should always be identified as such on the docket (i.e., “Proposed Order regarding _________” ) and should never be dated or bear an indication of having been signed by the judge.
+#+end_quote
+Label proposed orders clearly and do not make them appear signed or dated by the judge.
+
+** Electronic filings must be PDFs, and large files must be split into 3 MB parts
+:PROPERTIES:
+:RULE_ID: ecf-pdf-size
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 14(a), (c), pp. 4-5
+:END:
+#+begin_quote
+All electronic filings, except the matrix of creditors and parties in interest required by local rule N.D. Ind. L.B.R. B-1007-1, must be submitted as portable document format (PDF) files
+#+end_quote
+Use PDF for electronic papers, except the creditor matrix, and divide any filing over 3 MB into parts no larger than 3 MB.
+
+** Retain originally signed petitions and similar papers for at least three years after case closing
+:PROPERTIES:
+:RULE_ID: ecf-retain-originals
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 15, p. 5
+:END:
+#+begin_quote
+Debtor’s counsel shall retain the originally signed bankruptcy petition, schedules, statement and lists, and any amendments thereto for no less than three (3) years following the closing of the case by the bankruptcy court.
+#+end_quote
+Debtor's counsel must retain the original signed bankruptcy filings for at least three years after case closing and produce them upon request.
 
 * Verification
