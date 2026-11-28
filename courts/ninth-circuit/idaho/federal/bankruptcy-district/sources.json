@@ -1,0 +1,119 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "idb",
+  "robots": {
+    "url": "https://www.id.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/welcome.cfm?lni=423",
+      "read": {
+        "kind": "links",
+        "match": "^/bankruptcy/judges/(hillen|wilson)/$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-noah-g-hillen",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Preliminary_Matters.cfm?lni=169",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Preliminary_Matters.cfm?lni=169"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-noah-g-hillen",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Motions_Practice.cfm?lni=170",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Motions_Practice.cfm?lni=170"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-noah-g-hillen",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Adversary_Procedures.cfm?lni=171",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Adversary_Procedures.cfm?lni=171"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brent-r-wilson",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Preliminary_Matters.cfm?lni=412",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Preliminary_Matters.cfm?lni=412"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brent-r-wilson",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Motions_Practice.cfm?lni=413",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Motions_Practice.cfm?lni=413"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brent-r-wilson",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Adversary_Procedures.cfm?lni=414",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Adversary_Procedures.cfm?lni=414"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/General_Orders.cfm?lni=155",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Mediation_Program_Procedures_4303.pdf?Content_ID=4303",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_466_Re_Bankruptcy_Case_Assignments_4534.pdf?Content_ID=4534",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/GO_470_Adoption_of_Revised_Bankruptcy_Rules_2026_4566.pdf?Content_ID=4566",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Removing_sealed_documents_4513.pdf?Content_ID=4513",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Electronic_Case_Filing_3728.pdf?Content_ID=3728",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Fax_Filing_3729.pdf?Content_ID=3729",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/Pro_Se_Email_Filing_3702.pdf?Content_ID=3702",
+          "https://www.id.uscourts.gov/Content_Fetcher/index.cfml/General_Order_Referring_Bankruptcy_Cases_3227.pdf?Content_ID=3227"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/hursh/",
+      "reason": "legacy judge navigation and archive remain, but the active judges page lists only Hillen and Wilson; Hursh is not listed as sitting."
+    },
+    {
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/hillen/Forms.cfm?lni=172",
+      "reason": "lists sample forms; the procedural text is collected from the three practice pages, and only the sample pretrial order is included as a model order."
+    },
+    {
+      "url": "https://www.id.uscourts.gov/bankruptcy/judges/wilson/Forms.cfm?lni=415",
+      "reason": "lists sample forms; the procedural text is collected from the three practice pages, and only the sample pretrial order is included as a model order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court serves HTML and Content_Fetcher documents without crawl directives: /robots.txt redirects to a 404 page (checked 2026-11-28). Judge navigation retains a legacy Hursh archive link, but the active judges page body lists only Hillen and Wilson. Judge requirements are separate server-rendered HTML pages, recorded as manual self-URLs. Court-wide index contains current and historical documents; only current documents governing filings, sealing, mediation, bankruptcy case assignment or the local bankruptcy rules are in the fetch list; older/superseded and administrative items are skipped."
+}
