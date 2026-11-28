@@ -1,0 +1,40 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "prsupreme",
+  "robots": {
+    "url": "https://poderjudicial.pr/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://poderjudicial.pr/tribunal-supremo/composicion-del-tribunal-supremo/",
+      "read": {
+        "kind": "links",
+        "match": "/composicion-del-tribunal-supremo/hon-[a-z0-9-]+/$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://poderjudicial.pr/tribunal-supremo/",
+      "read": {
+        "kind": "links",
+        "match": "Reglamento-Tribunal-Supremo\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://poderjudicial.pr/leyes-y-reglamentos-de-la-rama-judicial/",
+      "reason": "The index also lists rules for trial-court procedure, judicial discipline, jury instructions, and administrative matters. They are not standing or general practice orders for this Supreme Court unit."
+    },
+    {
+      "url": "https://poderjudicial.pr/tribunal-supremo/disposicion-de-recursos-por-el-tribunal-supremo/",
+      "reason": "Annual resource-disposition lists report docket outcomes; they do not set practice requirements."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The composition page lists nine sitting justices and links only to biographical pages; those pages publish no individual chambers procedures. The Court's Reglamento del Tribunal Supremo is linked from the general laws and regulations index and is the courtwide practice document. The Supreme Court says new matters continue to be filed on paper; the SUMAC notice reviewed was about the Court of Appeals and was not collected."
+}
