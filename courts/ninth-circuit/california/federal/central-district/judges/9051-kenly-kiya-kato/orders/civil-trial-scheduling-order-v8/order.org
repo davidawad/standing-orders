@@ -17,13 +17,367 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This form scheduling order fixes civil motion, discovery, settlement, pretrial, and trial deadlines around the dates entered in the caption. It requires timely discovery, personally attended settlement proceedings, detailed joint pretrial submissions, and coordinated jury instructions, witnesses, and exhibits. It also sets trial conduct and exhibit handling requirements.
 
 * Rules
+** Written motions; motion hearing cut-off
+:PROPERTIES:
+:RULE_ID: written-motions-hearing-cutoff
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § I, p. 2
+:END:
+#+begin_quote
+Judge Kato hears motions in civil cases on Thursdays at 9:30 a.m. The cut-off date for hearing motions is the last day on which motions will be heard, i.e., the motion must be filed at least twenty-eight (28) days before the deadline in accordance with the requirements of Local Rule 6-1. Furthermore, pursuant to Local Rule 6-1, the Court will not accept oral motions; all motions shall be presented by written notice in compliance with the Local Rules.
+#+end_quote
+Civil motions are heard Thursdays at 9:30 a.m.; written motions must be filed at least 28 days before the motion hearing cut-off. Oral motions are not accepted.
+
+** Withdrawals of motions and oppositions
+:PROPERTIES:
+:RULE_ID: motion-withdrawal-notice
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § I, p. 2
+:END:
+#+begin_quote
+Any moving party who intends to withdraw the motion before the hearing date shall file and serve a withdrawal of the motion, not later than seven (7) days preceding the hearing. Any opposing party who no longer intends to oppose the motion, shall file and serve a withdrawal of the opposition, not later than seven (7) days preceding the hearing.
+#+end_quote
+File and serve a withdrawal at least seven days before the hearing if withdrawing a motion or opposition.
+
+** Begin non-deposition discovery at least 45 days before cutoff
+:PROPERTIES:
+:RULE_ID: discovery-start-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 45
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § II, p. 2
+:END:
+#+begin_quote
+Counsel shall initiate all discovery other than depositions at least forty-five (45) days before the cut-off date.
+#+end_quote
+Begin discovery other than depositions at least 45 days before the discovery cut-off.
+
+** Schedule settlement proceedings by the ADR-specific deadline
+:PROPERTIES:
+:RULE_ID: adr-scheduling-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: ADR Procedure No. 1, or ADR Procedure Nos. 2 or 3
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+The parties shall schedule their ADR proceeding as soon as reasonable, but (1) no later than ninety (90) days prior to the ADR deadline, if the Court has ordered the parties to participate in ADR Procedure No. 1, and (2) no later than sixty (60) days after the entry of this Order, if the Court has ordered the parties to participate in ADR Procedure Nos. 2 or 3.
+#+end_quote
+Schedule ADR promptly, by 90 days before the deadline under Procedure No. 1 or within 60 days after this order under Procedures Nos. 2 or 3.
+
+** Jointly report scheduled ADR within seven days
+:PROPERTIES:
+:RULE_ID: adr-scheduling-report
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+Within seven (7) days of scheduling the ADR proceeding, Plaintiff shall file a Joint Statement confirming that the parties have done so and the date of the proceeding.
+#+end_quote
+Plaintiff must file a joint statement confirming the ADR date within seven days after it is scheduled.
+
+** Personally attend settlement conference
+:PROPERTIES:
+:RULE_ID: settlement-personal-appearance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+No case will proceed to trial unless all parties, including the principals of all corporate parties, have appeared personally at a settlement conference and complied with Local Rule 16-15.5.
+#+end_quote
+All parties and corporate principals must personally appear at a settlement conference before the case may proceed to trial.
+
+** Jointly report settlement conference outcome
+:PROPERTIES:
+:RULE_ID: settlement-outcome-report
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+Plaintiff shall file a Joint Report regarding the outcome of settlement discussions, the likelihood of possible further discussions, and any help the Court may provide with regard to settlement negotiations no later than seven (7) days after the settlement conference.
+#+end_quote
+Plaintiff must report the settlement discussion outcome and requested court assistance within seven days after the conference.
+
+** Notify Court of jury trial settlement by preceding Wednesday
+:PROPERTIES:
+:RULE_ID: jury-trial-settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+In all cases set for jury trial, the parties must notify the Court, no later than the Wednesday preceding the Monday trial date, of any settlement, so that the necessary arrangements can be made to bring in a different case for trial or notify the members of the public who would otherwise be reporting for jury duty that their services are no longer needed.
+#+end_quote
+For a Monday jury trial, notify the Court of settlement by the preceding Wednesday.
+
+** Submit final judgment or seek reopening within 30 days after settlement closure
+:PROPERTIES:
+:RULE_ID: post-settlement-order-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+Upon receipt of oral or written notice that a case has settled, the Court will administratively close the case and if no agreed final order or judgment is thereafter submitted within thirty (30) days, or if no party files a motion to reopen within such time, the case shall, without further order, stand dismissed with prejudice.
+#+end_quote
+After settlement notice, submit an agreed final order or judgment or move to reopen within 30 days to avoid dismissal with prejudice.
+
+** Equipment installation notice
+:PROPERTIES:
+:RULE_ID: trial-equipment-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: notify CRD by 4:00 p.m.
+:LOCATOR: § IV.1, p. 4
+:END:
+#+begin_quote
+If counsel for any party need to arrange for the installation of their own equipment, such as video monitors, notebooks, or overhead projectors, counsel shall notify the Courtroom Deputy Clerk (“CRD”) no later than 4:00 p.m. seven (7) days before trial so that the necessary arrangements can be made.
+#+end_quote
+Notify the courtroom deputy clerk by 4 p.m. seven days before trial if bringing equipment that requires installation.
+
+** Motions in limine deadline and briefing
+:PROPERTIES:
+:RULE_ID: limine-filing-and-opposition
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § IV.2, pp. 5-6
+:END:
+#+begin_quote
+At least 28 days before final pretrial conference
+                • Motions in limine. Oppositions are due no later than seven days
+                   after motions are filed. No replies shall be permitted.
+#+end_quote
+File motions in limine at least 28 days before the final pretrial conference; oppositions are due within seven days and replies are prohibited.
+
+** Limit and format motions in limine
+:PROPERTIES:
+:RULE_ID: limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: copies
+:CONDITION: per side; supporting and opposing memoranda limited to 10 pages
+:LOCATOR: § IV.A, p. 6
+:END:
+#+begin_quote
+Each side is limited to five (5) motions in limine. Memoranda of Points and Authorities in support of or in opposition to motions in limine shall not exceed ten (10) pages. Replies will not be accepted. Motions in limine shall not be compound, i.e., each motion shall address only one item of evidence or witness.
+#+end_quote
+Each side may file no more than five motions in limine; supporting and opposing memoranda are limited to 10 pages, replies are barred, and each motion must address one item or one category.
+
+** Joint witness and exhibit lists 21 days before pretrial conference
+:PROPERTIES:
+:RULE_ID: joint-lists-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: witness-list exhibit-list
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § IV.2, pp. 5, 7
+:END:
+#+begin_quote
+At least twenty-one (21) days before the Final Pretrial Conference , counsel shall file their joint witness list, which shall include a phonetic spelling of each witness’s name, a brief description of each witness’s anticipated testimony, and time estimates for direct examination and cross examination of each witness:
+#+end_quote
+File the joint witness list at least 21 days before the final pretrial conference with phonetic names, testimony descriptions, and direct and cross examination time estimates. The joint exhibit list is also due at least 21 days before that conference.
+
+** File a joint exhibit stipulation with specific objections
+:PROPERTIES:
+:RULE_ID: joint-exhibit-stipulation
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § IV.C, p. 7
+:END:
+#+begin_quote
+At least fourteen (14) days before the Final Pretrial Conference , counsel shall file their Joint Exhibit Stipulation, which shall include objections to exhibits, the basis of the objection, and the offering party’s response. Each objection must include the grounds for the objection (e.g., a Federal Rule of Evidence) and an explanation of why the disputed exhibit is not admissible. Any blanket or boilerplate objections to the opposing party’s exhibits will be disregarded and overruled. A party who fails to set forth objections in accordance with this order will be deemed to have waived any such objections.
+#+end_quote
+File specific exhibit objections and responses in the joint stipulation by 14 days before the conference; blanket objections are overruled and omitted objections are waived.
+
+** Submit trial exhibits and binders seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibits-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV.C, pp. 7-8
+:END:
+#+begin_quote
+At least seven (7) days before Trial, counsel shall submit their exhibits in both hard copy and electronic (e.g., USB) format.
+#+end_quote
+Submit trial exhibits in hard copy and electronic format at least seven days before trial. Prepare three indexed, tabbed exhibit binders and deliver the binders and electronic copies to the mandatory chambers copies box.
+
+** Exchange jury instructions before Rule 16-2 meeting
+:PROPERTIES:
+:RULE_ID: jury-instruction-exchange
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § IV.E, pp. 10-11
+:END:
+#+begin_quote
+At least fourteen (14) days before the Rule 16-2 Meeting of Counsel, the parties shall exchange proposed jury instructions and verdict form(s). Seven (7) days before the Rule 16-2 meeting , the parties shall exchange any objections to the instructions and verdict form(s).
+#+end_quote
+Exchange proposed instructions and verdict forms 14 days before the Rule 16-2 meeting and objections seven days before it.
+
+** Submit proposed pretrial documents 14 days before conference
+:PROPERTIES:
+:RULE_ID: pretrial-documents-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § IV.2, p. 5
+:END:
+#+begin_quote
+At least 14 days before final pretrial conference
+                • Proposed final pretrial conference order
+                • Stipulation of facts
+                • Joint exhibit stipulation
+                • Proposed jury instructions, and any objections
+                • Proposed verdict form(s)
+                • Joint statement of the case
+                • Proposed voir dire questions
+#+end_quote
+The proposed final pretrial order, fact stipulation, jury instructions, verdict forms, joint case statement, and voir dire questions are due 14 days before the conference.
+
+** Deposition designations and court reporter list due seven days before trial
+:PROPERTIES:
+:RULE_ID: deposition-designations-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV.G-H, p. 12
+:END:
+#+begin_quote
+At least seven (7) days before trial, counsel shall lodge any deposition(s) that they intend to use at trial in both hard copy and electronic (e.g., USB) format.
+#+end_quote
+Lodge intended trial depositions in hard copy and electronic form seven days before trial, identifying offered testimony and objections. Counsel must also provide the court reporter a list of unusual words and spellings by then.
+
+** Arrive 30 minutes before trial
+:PROPERTIES:
+:RULE_ID: arrive-before-trial
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: minutes
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V, p. 12
+:END:
+#+begin_quote
+The Court sets firm trial dates. Counsel shall arrive at the courtroom not later than half an hour before the start of trial each day of trial.
+#+end_quote
+Arrive at the courtroom at least 30 minutes before trial each day.
+
+** Counsel table limited to attorneys participating in trial
+:PROPERTIES:
+:RULE_ID: counsel-table-participation
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § IV.1, p. 4
+:END:
+#+begin_quote
+No attorney shall be permitted to sit at counsel table who does not actively participate in trial.
+#+end_quote
+Only attorneys actively participating in trial may sit at counsel table.
 
 * Verification

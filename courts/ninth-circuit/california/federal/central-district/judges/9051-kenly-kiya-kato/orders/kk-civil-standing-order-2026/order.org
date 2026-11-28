@@ -17,13 +17,371 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This civil standing order supplements the Central District Local Rules with service, ADR, discovery, motion practice, filing, and chambers communication requirements. It requires good faith discovery dispute resolution, mandatory personal settlement attendance, and attendance by lead trial counsel. It also establishes detailed rules for motions, ex parte applications, class certification, continuances, removed cases, and courtesy copies.
 
 * Rules
+** Promptly serve complaint and file proof
+:PROPERTIES:
+:RULE_ID: complaint-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: § II, p. 2
+:END:
+#+begin_quote
+Plaintiff(s) shall promptly serve the complaint in accordance with Federal Rule of Civil Procedure 4 and file proofs of service pursuant to the Local Rules.
+#+end_quote
+Plaintiff must promptly serve the complaint and file proof of service under the rules.
+
+** Identify and serve Doe defendants within 90 days
+:PROPERTIES:
+:RULE_ID: doe-defendants-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:VALUE: 90
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: § II, p. 2
+:END:
+#+begin_quote
+any “Doe” or fictitiously named defendant who is not identified and served within ninety (90) days after the case is filed will be dismissed pursuant to Federal Rule of Civil Procedure 4(m).
+#+end_quote
+Identify and serve fictitiously named defendants within 90 days after filing or they will be dismissed.
+
+** Personally attend an ADR settlement conference
+:PROPERTIES:
+:RULE_ID: personal-settlement-appearance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § IV, p. 3
+:END:
+#+begin_quote
+No case will proceed to trial unless all parties, including the principals of all corporate parties, have appeared personally at a settlement conference under the Court-Directed Alternative Dispute Resolution (“ADR”) Program (Local Rule 16-15.4) and complied with Local Rule 16-15.5.
+#+end_quote
+Every party, including corporate principals, must personally attend an ADR settlement conference before the case proceeds to trial.
+
+** Resolve settlement within 30 days
+:PROPERTIES:
+:RULE_ID: settlement-final-order
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: § IV, p. 3
+:END:
+#+begin_quote
+Upon receipt of oral or written notice that a case has settled, the Court will administratively close the case and if no agreed final order or judgment is thereafter submitted within thirty (30) days, or if no party files a motion to reopen within such time, the case shall, without further order, stand dismissed with prejudice.
+#+end_quote
+Submit an agreed final order or judgment or move to reopen within 30 days after settlement notice to avoid dismissal with prejudice.
+
+** Begin discovery after first answer or dismissal motion
+:PROPERTIES:
+:RULE_ID: commence-discovery
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § V, p. 3
+:END:
+#+begin_quote
+Parties are to commence discovery as soon as the first answer or motion to dismiss is filed.
+#+end_quote
+Begin discovery as soon as the first answer or motion to dismiss is filed; discovery is not stayed while motions or ADR are pending unless ordered.
+
+** Include discovery matter caption and meet and confer
+:PROPERTIES:
+:RULE_ID: discovery-dispute-procedure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter motion-brief
+:LOCATOR: § V, p. 4
+:END:
+#+begin_quote
+All discovery-related documents must include the words “DISCOVERY MATTER” in the caption to ensure proper routing.
+#+end_quote
+Label discovery-related documents “DISCOVERY MATTER.” Counsel must meet and confer in good faith under Local Rule 37 before raising a dispute.
+
+** Motion to review magistrate ruling within 14 days
+:PROPERTIES:
+:RULE_ID: magistrate-ruling-review-deadline
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § V, p. 4
+:END:
+#+begin_quote
+The moving party must file and serve the motion within fourteen (14) days of service of a written ruling or an oral ruling that the magistrate judge states will not be followed by a written ruling.
+#+end_quote
+File and serve a review motion within 14 days after service of the qualifying magistrate judge ruling.
+
+** Disclose use of generative AI in court filings
+:PROPERTIES:
+:RULE_ID: ai-use-declaration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief complaint
+:LOCATOR: § VI, p. 4
+:END:
+#+begin_quote
+Any party who uses generative artificial intelligence (such as ChatGPT, Harvey, CoCounsel, or Google Bard) to generate any portion of a motion, brief, pleading, or other filing must attach to the filing a separate declaration disclosing the use of artificial intelligence and certifying that the filer has reviewed the source material and verified that the artificially generated content is accurate and complies with the filer’s Rule 11 obligations.
+#+end_quote
+Attach a declaration disclosing generative AI use and certifying review, accuracy, and compliance with Rule 11.
+
+** Notify Court of motion resolution or withdrawal at least seven days before hearing
+:PROPERTIES:
+:RULE_ID: motion-resolution-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § VII.1, p. 5
+:END:
+#+begin_quote
+If the parties are able to resolve the issue, or if a party intends to withdraw or declines to oppose a motion, the Court must be notified as soon as possible, but no later than seven days before the hearing date.
+#+end_quote
+Notify the Court as soon as possible, and no later than seven days before the hearing, if the issue is resolved or a motion will be withdrawn or unopposed.
+
+** Conduct real-time prefiling conference
+:PROPERTIES:
+:RULE_ID: motion-prefiling-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § VII.2, p. 5
+:END:
+#+begin_quote
+The parties must discuss in real-time all issues to be raised in the motion, as well as the law and evidence relevant to those issues, so that the parties’ briefing reflects that they are fully cognizant of the other side’s position(s). Letters and e-mail are insufficient to satisfy the prefiling conference requirements of Local Rule 7-3.
+#+end_quote
+Discuss the motion's issues, law, and evidence in real time; letters and email alone do not satisfy the prefiling conference requirement.
+
+** Lodge proposed order with motion papers and email Word copy
+:PROPERTIES:
+:RULE_ID: proposed-order-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief proposed-order
+:LOCATOR: § VII.3, p. 6
+:END:
+#+begin_quote
+Each party filing or opposing a motion or seeking the determination of any matter shall serve and electronically lodge – at the time the moving or opposition papers are filed – a proposed order setting forth the relief or action sought and a brief statement of the rationale for the decision with appropriate citations. In addition, a copy of the proposed order in Word format shall be e-mailed to chambers at kk_chambers@cacd.uscourts.gov on the day the document is e-filed.
+#+end_quote
+Serve and lodge a proposed order with moving or opposition papers, and email chambers a Word copy the same day.
+
+** File class certification motion within 100 days
+:PROPERTIES:
+:RULE_ID: class-certification-deadline
+:TOPIC: class-and-complex
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 100
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:CONDITION: putative class action other than action subject to PSLRA
+:LOCATOR: § VIII.1, p. 6
+:END:
+#+begin_quote
+plaintiff(s) shall file a motion for class certification no later than 100 days from the set date of the scheduling conference, regardless of whether the scheduling conference is later vacated.
+#+end_quote
+In covered putative class actions, file the certification motion within 100 days after the scheduled conference date.
+
+** State amendment effect and attach redline
+:PROPERTIES:
+:RULE_ID: amended-pleading-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § VIII.3, pp. 7-8
+:END:
+#+begin_quote
+all motions to amend pleadings shall: (1) state the effect of the amendment; and (2) identify the page and line number(s) and wording of any proposed change or addition of material.
+#+end_quote
+An amendment motion must state the amendment's effect and identify page, line, and wording changes. Attach a redlined proposed pleading and serially number it.
+
+** Request extensions at least five court days before deadline
+:PROPERTIES:
+:RULE_ID: extension-request-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: motion-cutoff
+:RELATION: before
+:LOCATOR: § VIII.4, p. 8
+:END:
+#+begin_quote
+Counsel must submit any request for a continuance or extension of time no later than five (5) court days prior to the expiration of the scheduled date. Requests to continue dates that have passed will be denied.
+#+end_quote
+Submit extension requests at least five court days before the deadline; requests after a date has passed will be denied.
+
+** Ex parte relief requires irreparable prejudice and no fault
+:PROPERTIES:
+:RULE_ID: ex-parte-standard
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § VIII.5, p. 9
+:END:
+#+begin_quote
+A party seeking ex parte relief must show: (1) “the moving party’s cause will be irreparably prejudiced if the underlying motion is heard according to regular noticed motion procedures”; and (2) “the moving party is without fault in creating the crisis that requires ex parte relief,” or “the crisis occurred as a result of excusable neglect.”
+#+end_quote
+An ex parte applicant must demonstrate irreparable prejudice from ordinary motion timing and lack of fault or excusable neglect.
+
+** Serve ex parte application and allow 24 business hours for opposition
+:PROPERTIES:
+:RULE_ID: ex-parte-service-response
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:VALUE: 24
+:UNIT: hours
+:CONDITION: business hours
+:LOCATOR: § VIII.5, p. 9
+:END:
+#+begin_quote
+The moving party shall file and serve the opposing party by electronic mail or hand delivery and shall notify the opposing party that opposing papers must be filed not later than twenty-four hours following such electronic mail or hand service. The twenty-four-hour clock runs on business days only.
+#+end_quote
+Serve an ex parte application by email or hand and notify the opponent that opposition is due within 24 business hours.
+
+** One Rule 56 motion per side
+:PROPERTIES:
+:RULE_ID: summary-judgment-motion-limit
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: copies
+:CONDITION: per side
+:LOCATOR: § VIII.7, p. 10
+:END:
+#+begin_quote
+Each side is allowed one motion for summary judgment pursuant to Federal Rule of Civil Procedure 56, regardless of whether such motion is denominated as a motion for summary judgment or summary adjudication.
+#+end_quote
+Each side may file one Rule 56 motion, whether styled as summary judgment or summary adjudication.
+
+** File default judgment motion within 14 days
+:PROPERTIES:
+:RULE_ID: default-judgment-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § VIII.8, p. 10
+:END:
+#+begin_quote
+Unless otherwise ordered, motions for default judgment shall be filed no later than 14 days after the later of (1) entry of default against the last remaining defendant, or (2) resolution of all claims against all defendants who have not defaulted.
+#+end_quote
+File a default judgment motion within 14 days after the later of default against the last non-defaulting defendant or resolution of all non-defaulted claims.
+
+** Do not file notice of unavailability
+:PROPERTIES:
+:RULE_ID: no-notice-unavailability
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § XI, p. 13
+:END:
+#+begin_quote
+A “Notice of Unavailability” has no force or effect in this Court and should not be filed.
+#+end_quote
+Do not file a notice of unavailability; it has no effect and may draw sanctions.
+
+** No ex parte contact with judge or chambers staff
+:PROPERTIES:
+:RULE_ID: no-ex-parte-chambers-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § XII, pp. 13-14
+:END:
+#+begin_quote
+Counsel must not attempt to contact the Court or its chambers staff by telephone or by any other ex parte means unless contact has been first initiated by chambers staff.
+#+end_quote
+Do not contact the Court or chambers staff by telephone or other ex parte means unless chambers initiated contact.
+
+** Lead counsel attends all proceedings
+:PROPERTIES:
+:RULE_ID: lead-counsel-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § XIII, p. 14
+:END:
+#+begin_quote
+Lead trial counsel must attend any proceeding set by this Court, including all scheduling, pretrial, and settlement conferences.
+#+end_quote
+Lead trial counsel must attend every proceeding set by the Court, including scheduling, pretrial, and settlement conferences.
+
+** Mandatory chambers copies only for specified filings
+:PROPERTIES:
+:RULE_ID: mandatory-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief
+:CONDITION: summary judgment and class certification motion papers, and approved overlength briefs
+:LOCATOR: § XV, pp. 14-15
+:END:
+#+begin_quote
+The Court does not require chambers copies of any motion papers or exhibits and discourages the parties from sending chambers courtesy copies, with the following exceptions: the Court requires (1) one mandatory chambers copy of motions for summary judgment and motions for class certification, as well as any associated briefing, including oppositions and replies, and (2) one mandatory chambers copy of overlength briefs when the Court has granted a party’s request for leave to file an overlength brief.
+#+end_quote
+Provide one mandatory chambers copy for summary judgment and class certification motion papers, and approved overlength briefs; other courtesy copies are discouraged.
+
+** Immediately serve order on all parties
+:PROPERTIES:
+:RULE_ID: order-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § XVII, p. 15
+:END:
+#+begin_quote
+Counsel for plaintiff(s) or plaintiff(s) (if appearing on their own behalf) shall immediately serve this Order on all parties, including any new parties to the action.
+#+end_quote
+Plaintiff's counsel or self-represented plaintiff must immediately serve this order on all parties, including new parties. In removed cases, the removing defendant must serve all other parties.
 
 * Verification

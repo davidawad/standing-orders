@@ -17,13 +17,251 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This criminal trial order sets motion hearing and pretrial deadlines, discovery and notice obligations, plea agreement delivery, and trial filings. It requires coordinated jury instructions, exhibits, and witness procedures, and sets courtroom conduct rules. Counsel and self-represented parties must subpoena witnesses promptly and arrive before trial.
 
 * Rules
+** File criminal pretrial motions 28 or 31 days before hearing
+:PROPERTIES:
+:RULE_ID: criminal-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § I, pp. 1-2
+:END:
+#+begin_quote
+All pretrial motions, including motions to suppress evidence, motions to bifurcate or sever, motions challenging introduction of Federal Rule of Evidence 404(b) evidence, and motions in limine, shall be filed and served on all other counsel in accordance with the requirements of Local Civil Rule 6-1, i.e., at least 28 days before the date set for hearing, if the motion is served electronically or personally on opposing counsel, and at least 31 days before the scheduled hearing date if not served electronically or personally.
+#+end_quote
+File and serve pretrial motions at least 28 days before hearing when served electronically or personally, or at least 31 days before hearing otherwise.
+
+** File opposition and reply 21 and 14 days before hearing
+:PROPERTIES:
+:RULE_ID: criminal-motion-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:VALUE: 21
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § I, pp. 1-2
+:END:
+#+begin_quote
+Opposition and reply memoranda shall be filed and served in compliance with the requirements of Local Civil Rule 7-9, i.e., no later than 21 days and 14 days before the hearing date, respectively.
+#+end_quote
+Oppositions are due 21 days before the hearing and replies 14 days before.
+
+** Limit motions in limine to three in one consolidated motion
+:PROPERTIES:
+:RULE_ID: criminal-limine-limit
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 3
+:UNIT: copies
+:CONDITION: per side; excess requires leave
+:LOCATOR: § I, p. 2
+:END:
+#+begin_quote
+Each side is limited to three (3) motions in limine, and these motions must be filed as one consolidated motion, as opposed to multiple separate motions. A party seeking to make more than three motions in limine must request leave of court to do so.
+#+end_quote
+Each side may make three motions in limine, filed together in one consolidated motion; seek leave to exceed that limit.
+
+** Provide plea agreement one week before change of plea hearing
+:PROPERTIES:
+:RULE_ID: plea-agreement-delivery
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+It shall be the joint responsibility of Counsel for the government and for defense to ensure that a copy of the plea agreement is emailed to the Courtroom Deputy Clerk at KK_Chambers@cacd.uscourts.gov one (1) week prior to the change of plea hearing.
+#+end_quote
+Government and defense counsel must ensure the plea agreement is emailed to the courtroom deputy clerk one week before the change of plea hearing.
+
+** Request trial continuance or plea hearing change three weeks before trial
+:PROPERTIES:
+:RULE_ID: criminal-continuance-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV(a), p. 3
+:END:
+#+begin_quote
+Counsel or parties appearing pro se must file any requests to continue the trial date or requests for a change of plea hearing at least three (3) weeks before the scheduled trial date.
+#+end_quote
+File any request to continue trial or change a plea hearing at least three weeks before trial.
+
+** Government files trial brief one week before trial
+:PROPERTIES:
+:RULE_ID: government-trial-brief
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV(c), p. 3
+:END:
+#+begin_quote
+Government counsel shall file a trial brief one (1) week before trial. Trial briefs shall include the theory of the case, statements of all witnesses to be called, and any legal issues that counsel anticipates may arise.
+#+end_quote
+Government must file its trial brief one week before trial, covering the case theory, witnesses, and anticipated legal issues. Defense may file one but is not required to.
+
+** File exhibit and witness lists one week before trial
+:PROPERTIES:
+:RULE_ID: criminal-witness-exhibit-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV(d), p. 3
+:END:
+#+begin_quote
+Counsel or parties appearing pro se shall file exhibit and witness lists one (1) week before trial.
+#+end_quote
+File exhibit and witness lists one week before trial. Defense may file its lists ex parte and under seal, but must provide them to the government before its case-in-chief.
+
+** Submit voir dire questions one week before trial
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV(e), pp. 3-4
+:END:
+#+begin_quote
+Counsel or parties appearing pro se shall file all suggested voir dire questions to be asked of the jury panel by the Court and a list of voir dire questions that counsel intends to ask during attorney-conducted voir dire one (1) week before trial.
+#+end_quote
+File court-panel and intended attorney-conducted voir dire questions one week before trial, and provide chambers a Word copy.
+
+** Submit proposed joint jury instructions one week before trial
+:PROPERTIES:
+:RULE_ID: criminal-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV(f), pp. 4-5
+:END:
+#+begin_quote
+The parties shall submit proposed joint jury instructions one (1) week before trial. In order to produce the instructions, the parties shall meet and confer sufficiently in advance of the required submission date with the goal of agreeing upon instructions and verdict forms.
+#+end_quote
+Meet and confer in advance and submit proposed joint instructions one week before trial, distinguishing agreed and disputed instructions with supporting objections.
+
+** Notify CRD of trial equipment needs five business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-equipment-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: by 4:00 p.m.
+:LOCATOR: § V, p. 6
+:END:
+#+begin_quote
+If counsel for any party needs to arrange for the installation of its own equipment, such as video monitors, tape or compact disk players, notebooks, or overhead projectors, counsel shall notify the Courtroom Deputy Clerk no later than 4:00 p.m. five business days before trial so that the necessary arrangements can be made.
+#+end_quote
+Notify the courtroom deputy clerk by 4 p.m. five business days before trial if counsel needs equipment installed.
+
+** Immediately subpoena trial witnesses
+:PROPERTIES:
+:RULE_ID: criminal-witness-subpoenas
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § VI, p. 6
+:END:
+#+begin_quote
+Counsel, and any parties appearing pro se, shall immediately subpoena all witnesses for the time and trial date as listed above.
+#+end_quote
+Immediately subpoena all witnesses for the scheduled trial date; failure may result in exclusion.
+
+** Arrive 30 minutes before trial
+:PROPERTIES:
+:RULE_ID: criminal-trial-arrival
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: minutes
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § VII, pp. 7-8
+:END:
+#+begin_quote
+Counsel or any parties appearing pro se shall arrive at the courtroom not later than half an hour before the start of trial each day of trial.
+#+end_quote
+Arrive at court at least 30 minutes before trial each day.
+
+** Courtroom conduct and communications
+:PROPERTIES:
+:RULE_ID: courtroom-conduct
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § VII, pp. 8-9
+:END:
+#+begin_quote
+Counsel shall address all remarks to the Court and should not address directly the Courtroom Deputy Clerk, the Court Reporter, or opposing counsel. Counsel must ask the Court for permission to talk off the record in order to speak with opposing counsel;
+#+end_quote
+Direct remarks to the Court and obtain permission before speaking off the record with opposing counsel. The order also bars counsel from leaving counsel table to confer without advance permission and governs objections and witness address.
+
+** Provide government exhibits and lists on first trial day
+:PROPERTIES:
+:RULE_ID: government-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list witness-list
+:LOCATOR: § VI, pp. 6-7
+:END:
+#+begin_quote
+On the first day of trial, counsel for the government shall deliver to the Courtroom Deputy Clerk the following documents:
+                 a.     Three copies of the government’s witness list;
+                 b.     Three copies of the government’s exhibit list in the form specified by Local Civil Rule 16-6.1;
+#+end_quote
+On day one of trial, government counsel must deliver three copies each of its witness and exhibit lists and deliver tagged exhibits and a reproducible bench book.
 
 * Verification
