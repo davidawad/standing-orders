@@ -211,7 +211,7 @@ def rule(c: Ctx, +r: List<&2, String>, +seen: List<&2, String>) -> String:
         ++ when(Bool.and(String.eq(topic, "other"), String.is_empty(U.at(r, 5n))),
              find("SO-E135", file, line, "TOPIC other without :PROPOSED_TOPIC:", "add :PROPOSED_TOPIC: <slug>"))
         ++ enum(file, r, "MODALITY", 6n, "requires prohibits permits default informs")
-        ++ enum(file, r, "SUBJECT", 7n, "parties counsel movant respondent court chambers")
+        ++ enum(file, r, "SUBJECT", 7n, "parties counsel movant respondent court chambers petitioner appellant appellee applicant plaintiff defendant debtor creditor trustee government amicus")
         ++ enum(file, r, "CASE_TYPES", 9n, "civil criminal bankruptcy appellate all")
         ++ enum(file, r, "UNIT", 11n, "pages words lines points days court-days hours minutes weeks months copies")
         ++ enum(file, r, "RELATION", 13n, "before after within")

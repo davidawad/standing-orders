@@ -14,6 +14,7 @@ list=$(if [ -f "$root/order.org" ]; then echo "$root/order.org"; else find "$roo
   st=$(hdr "$o" | awk '/^:STATUS:/{print $2}'); [ "$st" = current ] || continue
   rules=$(awk -f tools/rules.awk "$o" | grep -c '^R' || true); nr=$(hdr "$o" | grep -E '^:NO_RULES: *[^ ]' || true); vb=$(hdr "$o" | grep -E '^:VERIFIED_BY: *[^ ]' || true)
   if [ "$kind" = extract ] && [ "$rules" -eq 0 ] && [ -z "$nr" ]; then echo "$o"; fi
+  if [ "$kind" = extract ] && { [ "$rules" -gt 0 ] || [ -n "$nr" ]; } && ! tools/standing-orders check extract "$(dirname "$o")" 2>&1 | grep -q "^CHECK OK"; then echo "$o"; fi
   if [ "$kind" = verify ] && [ "$rules" -gt 0 ] && [ -z "$vb" ]; then echo "$o"; fi
 done)
 echo "# Unit $kind:$id"
@@ -21,7 +22,7 @@ echo
 echo "Court: $name (\`$alias\`). Today is $today. Orders in this unit:"
 echo
 while read -r o; do [ -n "$o" ] || continue; d=$(dirname "$o"); t=$(awk '/^#\+TITLE:/{sub(/^#\+TITLE:[ \t]*/, ""); print; exit}' "$o"); pg=$(hdr "$o" | awk '/^:PAGES:/{print $2}'); k=$(hdr "$o" | awk '/^:KIND:/{print $2}'); eb=$(hdr "$o" | awk '/^:EXTRACTED_BY:/{sub(/^:EXTRACTED_BY:[ \t]*/, ""); print}')
-  echo "- \`$d\`: $t ($k, ${pg:-?} pages)${eb:+; extracted by $eb}"; done <<<"$list"
+  echo "- \`$d\`: $t ($k, ${pg:-?} pages)${eb:+; extracted by $eb}"; fx=$(tools/standing-orders check extract "$d" 2>&1 | grep "^SO-E" || true); [ -n "$fx" ] && [ "$(awk -f tools/rules.awk "$o" | grep -c "^R")" -gt 0 ] && { echo "  Already extracted; fix these findings (keep the rules that pass):"; sed "s/^/    /" <<<"$fx"; }; done <<<"$list"
 if [ "$kind" = extract ]; then cat <<BRIEF
 
 ## Task
@@ -32,8 +33,9 @@ its \`order.org\`:
 - \`* Rules\`: one \`**\` heading per requirement, prohibition, permission or default the document states for
   parties or counsel, each with the rule property drawer (docs/SCHEMA.md, the rule table: RULE_ID, TOPIC,
   MODALITY, SUBJECT, APPLIES_TO, LOCATOR, and VALUE/UNIT, ANCHOR/RELATION, CONDITION, MODIFIES, CASE_TYPES when
-  they apply), then a \`#+begin_quote\` block with the passage copied verbatim from \`text.txt\`, then one or two plain
-  sentences. A passage that says two things is two rules. docs/examples/order.org is a finished example.
+  they apply), then a \`#+begin_quote\` block with one contiguous passage copied verbatim from \`text.txt\` (keep inline citations
+  such as "6 Cir. R. 30(a)." where they appear; no ellipses, no skipped words, no stitching of separate passages: quote
+  the shortest contiguous passage that states the rule), then one or two plain sentences. A passage that says two things is two rules. docs/examples/order.org is a finished example.
 - Vocabulary only: TOPIC from data/topics.json (\`other\` plus \`:PROPOSED_TOPIC: <slug>\` when none fits),
   APPLIES_TO from data/doctypes.json and data/events.json (or \`*\`), ANCHOR from data/events.json.
 - Set \`:EXTRACTED_BY: <harness>/<model> $today\` (for example \`codex/<model id> $today\`).

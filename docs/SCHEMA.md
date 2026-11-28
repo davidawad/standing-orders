@@ -210,7 +210,7 @@ Rule properties (each `**` heading under `* Rules`):
 | `RULE_ID` | yes | slug, unique within the order |
 | `TOPIC` | yes | `data/topics.json` id; `other` plus `PROPOSED_TOPIC` when none fits |
 | `MODALITY` | yes | `requires prohibits permits default informs` |
-| `SUBJECT` | yes | `parties counsel movant respondent court chambers` |
+| `SUBJECT` | yes | `parties counsel movant respondent court chambers petitioner appellant appellee applicant plaintiff defendant debtor creditor trustee government amicus` |
 | `APPLIES_TO` | yes | formbook doctype ids and/or `data/events.json` ids, or `*` |
 | `CASE_TYPES` | no | narrows the order's |
 | `CONDITION` | no | short text (`non-complex cases`, `jury trials`) |
