@@ -1,0 +1,30 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-santabarbara",
+  "robots": {
+    "url": "https://www.santabarbara.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.santabarbara.courts.ca.gov/general-information/judicial-assignments",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.santabarbara.courts.ca.gov/general-information/court-orderspoliciesrules",
+      "read": {"kind": "links", "match": "^/system/files/general/.*\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.santabarbara.courts.ca.gov/system/files/general/genai-policy-12152025.pdf", "reason": "Administrative generative AI policy, not a practice order governing filings or proceedings."},
+    {"url": "https://www.santabarbara.courts.ca.gov/system/files/general/notice-reduced-hours-2.pdf", "reason": "Temporary administrative hours notice."},
+    {"url": "https://www.santabarbara.courts.ca.gov/system/files/general/zoom-information-civil.pdf", "reason": "Remote appearance information page; not a standing or general order."},
+    {"url": "https://www.santabarbara.courts.ca.gov/system/files/general/zoom-instructions-civil-spanish.pdf", "reason": "Translated remote appearance instructions."}
+  ],
+  "needs_browser": false,
+  "quirks": "The old sbcourts.org host now fails TLS verification; use santabarbara.courts.ca.gov. Judicial assignments use accordion content without judge-specific links; no separate chambers-rule pages were linked. The orders index includes unrelated policies and temporary notices. Commissioner Diaz's exhibit protocol is filed under her own judge folder."
+}
