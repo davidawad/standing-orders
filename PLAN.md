@@ -23,6 +23,14 @@ the source at use time and opens a PR when it changed.
 - CourtListener `/api/rest/v4/positions/` throttles at 5 requests/minute
   on our key. Use the bulk CSVs, not the API, for the roster.
 
+Phase 1 result (`so roster`, 2026-11-28): 3,477 judge folders in 303
+courts after dropping 444 (327 deceased per CourtListener or FJC, 117
+with no open FJC commission); 44 courts have no judge. FJC service:
+483 active, 622 senior, 2,372 unknown (no FJC link: magistrate,
+bankruptcy, state, and newer Article III judges CourtListener has not
+linked, e.g. Todd W. Robinson, S.D. Cal.). Spot check of S.D. Cal.
+shows retired magistrates still listed and recent appointees missing.
+
 CourtListener open positions overcount (missing termination dates) and
 undercount (magistrate, bankruptcy, state trial). The court's own judges
 page is the authority; the bulk data only seeds the tree.

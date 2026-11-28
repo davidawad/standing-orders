@@ -2,7 +2,7 @@
 
 The standing orders, chambers rules and practice standards of every judge in every court [formbook](https://github.com/davidawad/formbook) covers: for each one, where it came from (URL and the page that links it), the original file as served, and its text.
 
-Status: roster built (phase 1 of [PLAN.md](PLAN.md)); no orders fetched yet.
+Status: roster built (phase 1 of [PLAN.md](PLAN.md)): 3,477 judges in 303 of 347 courts, not yet reconciled against court websites; no orders fetched yet.
 
 ## Layout
 
