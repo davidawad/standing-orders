@@ -14,6 +14,16 @@
       "read": {"kind": "manual", "urls": []}
     },
     {
+      "role": "judges",
+      "url": "https://www.ndd.uscourts.gov/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ndd.uscourts.gov/judges-chambers",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
       "role": "judge-page",
       "judge": "1003-ralph-r-erickson",
       "url": "https://www.ndd.uscourts.gov/DistrictCourtJudges",
@@ -52,16 +62,20 @@
     {
       "role": "court-orders-index",
       "url": "https://www.ndd.uscourts.gov/court-info/local-rules-and-orders",
-      "read": {"kind": "links", "match": "^/StandingOrders/.*\\.pdf$"}
+      "read": {"kind": "links", "match": "^/(StandingOrders/.*\\.pdf|lci/Local_Rules\\.pdf)$"}
     },
     {
       "role": "court-orders-index",
       "url": "https://www.ndd.uscourts.gov/case-management-electronic-case-files",
       "read": {"kind": "links", "match": "^/ecf/cm_ecf_policy\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndd.uscourts.gov/court-info/CourtInfo",
+      "read": {"kind": "links", "match": "^/lci/(Direct_Assignment_Plan|CivilJusticePlan|SpeedyTrialPlan|CoOp_Defendant_Policy|Video_Conference_Policy|Family_Support|Plea_Agreements)\\.pdf$"}
     }
   ],
   "ignored": [
-    {"url": "https://www.ndd.uscourts.gov/lci/Local_Rules.pdf", "reason": "Local rules are codified court rules; the standing orders and their adopting order are inventoried separately."},
     {"url": "https://www.ndd.uscourts.gov/lci/2025_LR_Summary.pdf", "reason": "Summary of revisions, not an order."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2026_03_10.pdf", "reason": "CVB fine schedule; administrative schedule."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2026_01_16R.pdf", "reason": "Redacted interpreter authorization for named individuals, not general practice."},
@@ -76,7 +90,7 @@
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2017_04_26.pdf", "reason": "Naturalization ceremony scheduling."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2015_10_28.pdf", "reason": "Individualized sentencing relief under ACCA amendment."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2014_08_29.pdf", "reason": "Individualized sentencing relief under retroactive drug amendment."},
-    {"url": "https://www.ndd.uscourts.gov/StandingOrders/2013_10_01.pdf", "reason": "Transcript fee rates."},
+    {"url": "https://www.ndd.uscourts.gov/StandingOrders/2023_10_01.pdf", "reason": "Transcript fee rates."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2012_08_20.pdf", "reason": "Fish and Wildlife Service fine schedule."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2011_04_11.pdf", "reason": "National Park Service fine schedule."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2009_08_17.pdf", "reason": "Petit jury fee schedule."},
@@ -85,7 +99,6 @@
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/2001_04_23.pdf", "reason": "Army Corps of Engineers fine schedule."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/1998_06_03.pdf", "reason": "Fine schedule for federal protective force misdemeanor violations."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/1997_08_15.pdf", "reason": "Bankruptcy Appellate Panel participation policy; not a case practice procedure."},
-    {"url": "https://www.ndd.uscourts.gov/StandingOrders/1996_10_02.pdf", "reason": "Child-victim information disclosure order, not generally applicable practice rules."},
     {"url": "https://www.ndd.uscourts.gov/StandingOrders/1995_01_04.pdf", "reason": "Bankruptcy judge designation; superseded by current Bankruptcy Case Reference order."},
     {"url": "https://www.ndd.uscourts.gov/covid/Rescind_COVID_Admin_Order.pdf", "reason": "Rescission of a COVID administrative order."},
     {"url": "https://www.ndd.uscourts.gov/covid", "reason": "Prior COVID administrative orders archive."}
