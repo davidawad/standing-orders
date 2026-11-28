@@ -1,0 +1,139 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "waed",
+  "robots": {
+    "url": "https://www.waed.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.waed.uscourts.gov/our-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/(chief-judge-stanley-bastian|judge-(thomas-o-rice|mary-k-dimke|rebecca-l-pennell|wm-fremming-nielsen|robert-h-whaley|edward-f-shea|lonny-r-suko|rosanna-malouf-peterson|james-goeke|alexander-c-ekstrom))$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "197-stanley-allen-bastian",
+      "url": "https://www.waed.uscourts.gov/judges/chief-judge-stanley-bastian",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9629-mary-k-dimke",
+      "url": "https://www.waed.uscourts.gov/judges/judge-mary-k-dimke",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2411-william-fremming-nielsen",
+      "url": "https://www.waed.uscourts.gov/judges/judge-wm-fremming-nielsen",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2550-rosanna-malouf-peterson",
+      "url": "https://www.waed.uscourts.gov/judges/judge-rosanna-malouf-peterson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2708-thomas-owen-rice",
+      "url": "https://www.waed.uscourts.gov/judges/judge-thomas-o-rice",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2936-edward-f-shea",
+      "url": "https://www.waed.uscourts.gov/judges/judge-edward-f-shea",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3132-lonny-r-suko",
+      "url": "https://www.waed.uscourts.gov/judges/judge-lonny-r-suko",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3437-robert-h-whaley",
+      "url": "https://www.waed.uscourts.gov/judges/judge-robert-h-whaley",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rebecca-l-pennell",
+      "url": "https://www.waed.uscourts.gov/judges/judge-rebecca-l-pennell",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-james-a-goeke",
+      "url": "https://www.waed.uscourts.gov/judges/judge-james-goeke",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alexander-c-ekstrom",
+      "url": "https://www.waed.uscourts.gov/judges/judge-alexander-c-ekstrom",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.waed.uscourts.gov/rules-policies/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.waed.uscourts.gov/sites/cst/waed/files/general-orders/ECF-Administrative-Procedures---Rev.-1082025.pdf",
+          "https://www.waed.uscourts.gov/sites/cst/waed/files/general-orders/2025-13-AMENDED.pdf",
+          "https://www.waed.uscourts.gov/sites/cst/waed/files/general-orders/2025-18.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.waed.uscourts.gov/rules-policies/local-rules",
+      "reason": "Local rules index and rule PDFs are codified rules, not individually issued standing or general orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. /our-judges links all active, senior, and magistrate judges; individual profiles contain biographical/location information and an order-submission email but no published judge-specific order links. General Orders index exposes PDFs; this survey records the current ECF filing procedures, sealed-document procedures, and civil mediation referral order. Administrative and appointment, fee, schedule, and plan orders are skipped."
+}
