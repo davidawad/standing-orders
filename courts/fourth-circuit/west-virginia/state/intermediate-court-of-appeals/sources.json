@@ -1,0 +1,73 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wvactapp",
+  "robots": {
+    "url": "https://www.courtswv.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/judges-staff",
+      "read": {
+        "kind": "links",
+        "match": "/appellate-courts/intermediate-court-of-appeals/judges-staff/(greear|lorensen|judge-white)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-w-greear",
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/judges-staff/greear",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-charles-o-lorensen",
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/judges-staff/lorensen",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ryan-white",
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/judges-staff/judge-white",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/order-lists",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courtswv.gov/legal-community/court-rules/rules-appellate-procedure",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courtswv.gov/legal-community/court-rules/recent-rules-orders",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/order-lists",
+      "reason": "Lists case-specific judicial actions and decisions; no standing or general practice orders were linked."
+    },
+    {
+      "url": "https://www.courtswv.gov/legal-community/court-rules/rules-appellate-procedure",
+      "reason": "Statewide appellate rules govern procedure; they are not ICA-issued standing orders or chambers practices."
+    },
+    {
+      "url": "https://www.courtswv.gov/legal-community/court-rules/recent-rules-orders",
+      "reason": "Lists Supreme Court rules promulgation orders, including amendments to statewide appellate rules, not ICA-issued standing orders."
+    },
+    {
+      "url": "https://www.courtswv.gov/appellate-courts/intermediate-court-of-appeals/about-the-court",
+      "reason": "Court overview and statistical reports; no practice orders or judge-specific procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges-and-staff page links to three stable judge biographies but publishes no chambers procedures, case initials, or courtroom assignments. The ICA order-lists page is an archive of case-specific actions, not practice orders. The court-rules pages link to statewide appellate rules and Supreme Court promulgation orders; no ICA-specific standing order or court-wide practice policy was found."
+}
