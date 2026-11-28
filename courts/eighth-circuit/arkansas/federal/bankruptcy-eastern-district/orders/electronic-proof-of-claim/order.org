@@ -17,13 +17,97 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order governs electronic filing of proofs of claim and transfers of claims by authorized non-attorney filers. It addresses claim amounts, supporting exhibits, signatures, transfer information, filer authorization, registration, and password security.
 
 * Rules
+** Do not include post-petition interest in proof-of-claim amount
+:PROPERTIES:
+:RULE_ID: proof-claim-no-postpetition-interest
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+a creditor must not include post-petition interest, notwithstanding a good faith and accurate belief that the claim is oversecured so as to give rise to a right to payment of post-petition interest or that the creditor is entitled to adequate protection.
+#+end_quote
+The claim amount should state the amount due at filing and must exclude post-petition interest.
+
+** Excerpted exhibits must be identified and made available in full on request
+:PROPERTIES:
+:RULE_ID: proof-claim-excerpts
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+An excerpted exhibit must be clearly and prominently identified as an excerpt. A creditor that files an excerpted exhibit must make available the complete exhibit immediately upon request by a party or the court.
+#+end_quote
+Clearly identify an excerpt and provide the complete exhibit immediately when requested.
+
+** Electronically filed claims show signature image or “/s/” name
+:PROPERTIES:
+:RULE_ID: proof-claim-signature-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Proofs of Claim, Transfers of Claim, or other pleadings electronically filed should contain an image of any signature(s) therein or indicate the signature by putting "Isl" and the name of the signatory where the original signature occurs.
+#+end_quote
+Include a signature image or indicate the signature with “/s/” and the signer’s name.
+
+** Transfers identify the claim numbers being transferred
+:PROPERTIES:
+:RULE_ID: claim-transfer-numbers
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+A transfer of a claim for which a proof of claim has been filed shall state the claim number(s), as shown in this court’s ECF Claims Register, for the transferred claim. For Chapter 13 cases, the claim number, as shown by the Chapter 13 Trustee’s records, shall also be stated on the transfer of claim.
+#+end_quote
+State claim register numbers on transfers and include the Chapter 13 Trustee’s claim number in Chapter 13 cases.
+
+** Electronic claim filing requires express authorization
+:PROPERTIES:
+:RULE_ID: claim-filing-authorization
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+No person or entity shall cause a proof of claim or transfer of claim to be filed electronically without the express authorization of the individual whose signature or "Isl name" appears on the electronically filed document and the entity on whose behalf the document is being filed.
+#+end_quote
+Obtain express authorization from both the signer and the entity before electronically filing a claim or transfer.
+
+** Registered filer may not allow another person to use password
+:PROPERTIES:
+:RULE_ID: ecf-password-security
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+No individual registered to use the ECF system to file only proofs of claim and transfers of claims shall knowingly permit or cause to permit the password assigned to that individual to be utilized by any other person.
+#+end_quote
+Do not knowingly let another person use the assigned password.
 
 * Verification
