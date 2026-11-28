@@ -1,0 +1,50 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "coloctapp",
+  "robots": {
+    "url": "https://www.coloradojudicial.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.coloradojudicial.gov/court-appeals/court-appeals-judges-and-staff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.coloradojudicial.gov/court-appeals/court-appeals-policies",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.coloradojudicial.gov/sites/default/files/2025-06/Colorado%20Court%20of%20Appeals%20Policy%20on%20Attachments%20to%20Motions%20and%20Briefs.pdf",
+          "https://www.coloradojudicial.gov/sites/default/files/2024-05/Court%20of%20Appeals%20Remote%20Appearance%20at%20Oral%20Argument%20Policy%202024.docx",
+          "https://www.coloradojudicial.gov/sites/default/files/2025-10/Oral%20Argument%20In-Person%20Procedures%20and%20Protocols.pdf",
+          "https://www.coloradojudicial.gov/sites/default/files/2026-07/Filing%20Policy%20.pdf",
+          "https://www.coloradojudicial.gov/sites/default/files/2025-11/Citation%20Policy%202025.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.coloradojudicial.gov/media/4018",
+      "reason": "Access form only; no court practice requirements."
+    },
+    {
+      "url": "https://www.coloradojudicial.gov/media/7490",
+      "reason": "Individual motion for remote appearance form, not a standing procedure."
+    },
+    {
+      "url": "https://www.coloradojudicial.gov/media/4020",
+      "reason": "Appellate rule text, not a court-issued standing order or policy."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal /media/<id> links redirect to files under /sites/default/files; recipe records the stable final file URLs. The roster page lists current Court of Appeals judges and links to individual biography/contact pages, but no per-judge chambers procedures. The five court-wide policies linked from the Court of Appeals Policies page contain the court-specific filing, citation, motion-attachment, and oral-argument practices. No case initials or courtroom assignments were published on checked judge pages."
+}
