@@ -1,0 +1,89 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txwb",
+  "robots": {
+    "url": "https://www.txwb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txwb.uscourts.gov/judges-information",
+      "read": {"kind": "links", "match": "^/honorable-.*-us-bankruptcy-judge$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.txwb.uscourts.gov/node/94",
+      "read": {
+        "kind": "links",
+        "match": "(3-27-2025-Order%20Adopting%20Admin\\..*ECF.*Filing|12-18-2024-Standing_Order_Regarding_Benchmark_Fees_in_Chapter_13_Cases|12-20-2024-Amended_Standing_Order_District_Form_Chapter_13_Plan|6-10-2024-Interim_Standing_Order_Re_Chapter_13_Confirmation_Hearings|standing_order_pauperis_authorize_clerk-1)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txwb.uscourts.gov/district-court-standing-orders-affecting-bankruptcy-court",
+      "read": {
+        "kind": "links",
+        "match": "(general_order_bankruptcy_jury_trials|general_order_bankruptcy_proceedings|Order%20of%20Reference%20BK%20Cases)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-parker",
+      "url": "https://www.txwb.uscourts.gov/honorable-michael-m-parker-chief-us-bankruptcy-judge",
+      "read": {
+        "kind": "links",
+        "match": "(/sites/txwb/files/MMP_Zoom_Virtual_Courtroom_Guidelines_5\\.8\\.24\\.pdf|/person-and-remote-hearings|/green-room-procedures-zoom-and-phone-attendees|/procedures-presenting-exhibits|/procedure-cash-collateral)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shad-robinson",
+      "url": "https://www.txwb.uscourts.gov/honorable-shad-m-robinson-us-bankruptcy-judge",
+      "read": {"kind": "manual", "urls": [
+        "https://www.txwb.uscourts.gov/honorable-shad-m-robinson-us-bankruptcy-judge",
+        "https://www.txwb.uscourts.gov/node/332",
+        "https://www.txwb.uscourts.gov/sites/txwb/files/Zoom_Video_Hearing_Guide_for_Participants_%28WDTX_BR_Court%29.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-bradley",
+      "url": "https://www.txwb.uscourts.gov/honorable-christopher-g-bradley-us-bankruptcy-judge",
+      "read": {"kind": "manual", "urls": [
+        "https://www.txwb.uscourts.gov/honorable-christopher-g-bradley-us-bankruptcy-judge",
+        "https://www.txwb.uscourts.gov/procedures-judge-christopher-g-bradley",
+        "https://www.txwb.uscourts.gov/sites/txwb/files/Zoom_Video_Hearing_txwb.pdf"
+      ]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aubrey-thomas",
+      "url": "https://www.txwb.uscourts.gov/honorable-aubrey-l-thomas-us-bankruptcy-judge",
+      "read": {
+        "kind": "links",
+        "match": "^/(procedures-judge-thomas|remote-attendance-policy-judge-thomas)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8979-ronald-b-king",
+      "url": "https://www.txwb.uscourts.gov/honorable-ronald-b-king-us-bankruptcy-judge",
+      "read": {
+        "kind": "links",
+        "match": "(/sites/txwb/files/bankruptcy-courtroom-guidelines-for-webex-wdtx-rev20211029\\.pdf|/telephonic-appearances)$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "honorable-michael-m-parker-chief-us-bankruptcy-judge": "new-michael-parker",
+    "honorable-shad-m-robinson-us-bankruptcy-judge": "new-shad-robinson",
+    "honorable-christopher-g-bradley-us-bankruptcy-judge": "new-christopher-bradley",
+    "honorable-aubrey-l-thomas-us-bankruptcy-judge": "new-aubrey-thomas",
+    "honorable-ronald-b-king-us-bankruptcy-judge": "8979-ronald-b-king"
+  },
+  "needs_browser": false,
+  "quirks": "Drupal 7 pages serve complete HTML to curl. The current standing-orders page links to node/94; judge-specific material is linked from each profile, with a few stand-alone HTML documents (Robinson and Bradley) listed manually because the page itself is also the order. Robots requests a 10-second crawl delay; fetches were run with FETCH_DELAY=10."
+}
