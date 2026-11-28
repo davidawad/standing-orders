@@ -17,13 +17,229 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Black's Cincinnati civil procedures govern case scheduling, discovery, motion practice, and trial preparation. They set witness disclosure intervals, require steps before discovery motions, and specify filing and conference practices through trial.
 
 * Rules
+** Discovery disputes require written and phone efforts before court contact
+:PROPERTIES:
+:RULE_ID: discovery-meet-and-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: § II, p. 2
+:END:
+#+begin_quote
+This Court defines “extrajudicial means” as requiring counsel to try to resolve the matter both in writing and telephonically.
+#+end_quote
+Before seeking court intervention on a discovery dispute, counsel must try to resolve it in writing and by telephone.
+** Discovery motions follow unresolved dispute conference request
+:PROPERTIES:
+:RULE_ID: discovery-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: § II, pp. 2–3
+:END:
+#+begin_quote
+then they must contact the Court’s Deputy Clerk, Mary Rogers
+#+end_quote
+If counsel cannot resolve a discovery dispute, contact the deputy clerk to arrange a conference with all counsel and the Court.
+** Discovery continues during dispositive motions
+:PROPERTIES:
+:RULE_ID: discovery-pending-motion
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II, p. 3
+:END:
+#+begin_quote
+The filing of a dispositive motion does not toll the running of the discovery deadline. Discovery will not be stayed during the pendency of a dispositive motion unless there are exceptional circumstances.
+#+end_quote
+A dispositive motion does not pause discovery or its deadline absent exceptional circumstances.
+** Extend discovery deadline before it expires
+:PROPERTIES:
+:RULE_ID: discovery-extension-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § II, p. 3
+:END:
+#+begin_quote
+Motions to extend the discovery deadline will only be considered if filed prior to expiration of the current discovery deadline.
+#+end_quote
+File a motion to extend discovery before the current deadline expires.
+** Expert and other witnesses disclosed before discovery cutoff
+:PROPERTIES:
+:RULE_ID: witness-disclosure-deadlines
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 60
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+Unless otherwise ordered, plaintiff will disclose to defendant the names of all expert witnesses at least 60 days prior to the discovery deadline; defendant will disclose to plaintiff the names of all expert witnesses at least 45 days prior to the discovery deadline; and both parties will disclose the names of all other case-in-chief witnesses at least 30 days prior to the discovery deadline.
+#+end_quote
+Unless the Court orders otherwise, disclose plaintiff experts 60 days, defense experts 45 days, and other case-in-chief witnesses 30 days before discovery closes.
+** Additional pretrial witnesses require court permission
+:PROPERTIES:
+:RULE_ID: additional-witnesses
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:LOCATOR: § III, p. 3
+:END:
+#+begin_quote
+No additional witnesses may be listed in the Final Pretrial Order except by permission of the Court.
+#+end_quote
+Do not add witnesses in the Final Pretrial Order without court permission.
+** One-page issues statement before informal discovery conference
+:PROPERTIES:
+:RULE_ID: conference-issues-statement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 1
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § IV.2, p. 4
+:END:
+#+begin_quote
+Each party is required to email to chambers (Black_Chambers@ohsd.uscourts.gov), 24 hours prior to the conference, a one page statement of the issues to be presented at the conference.
+#+end_quote
+Each party must email chambers a one-page conference issues statement at least 24 hours in advance.
+** Summary judgment opening brief includes proposed undisputed facts
+:PROPERTIES:
+:RULE_ID: summary-judgment-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § V.2.a, pp. 4–5
+:END:
+#+begin_quote
+Counsel must attach as the first attachment to every opening brief in support of a motion for summary judgment a document entitled “Proposed Undisputed Facts,”
+#+end_quote
+Attach a separately numbered Proposed Undisputed Facts statement as the first attachment to each summary judgment opening brief.
+** Summary judgment opposition responds to proposed facts
+:PROPERTIES:
+:RULE_ID: summary-judgment-response
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: § V.2.b, p. 5
+:END:
+#+begin_quote
+Counsel must attach to every brief in opposition to a motion for summary judgment a document entitled “Response to Proposed Undisputed Facts,”
+#+end_quote
+Attach a Response to Proposed Undisputed Facts to each summary judgment opposition and state whether each numbered fact is admitted or denied.
+** Motions to dismiss or for summary judgment argued only on request and showing
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § V.3, p. 5
+:END:
+#+begin_quote
+Oral argument on motions to dismiss or for summary judgment will not be scheduled unless a party makes such a request and a showing pursuant to S.D. Ohio Civ. R. 7.1(b)(2).
+#+end_quote
+Oral argument requires a party request and the showing required by the local rule.
+** Amend dispositive motions deadline before it expires
+:PROPERTIES:
+:RULE_ID: dispositive-deadline-extension
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § V.4, p. 5
+:END:
+#+begin_quote
+Motions to amend the dispositive motions deadline will only be considered if filed prior to the current dispositive motions deadline.
+#+end_quote
+Move to amend the dispositive motion deadline before it expires.
+** Joint final pretrial order submitted three days before conference
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § IX, p. 7
+:END:
+#+begin_quote
+Counsel are directed to submit a joint proposed Final Pretrial Order directly to the District Judge by email (Black_Chambers @ ohsd.uscourts.gov) at least 3 days prior to the final pretrial conference.
+#+end_quote
+Email the joint proposed Final Pretrial Order to the judge at least three days before the conference.
+** Motions in limine filed seven days before final pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § XI, p. 9
+:END:
+#+begin_quote
+Unless otherwise ordered, all motions in limine must be filed not later than 7 days before the Final Pretrial Conference,
+#+end_quote
+File motions in limine at least seven days before the final pretrial conference unless the Court orders otherwise.
+** Responses to motions in limine due two days before final pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-response
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 2
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § XI, p. 9
+:END:
+#+begin_quote
+and responses to motions in limine shall be filed within 2 days of the Final Pretrial Conference.
+#+end_quote
+File responses within the two days before the final pretrial conference.
+** Bench trial findings deadlines
+:PROPERTIES:
+:RULE_ID: bench-trial-findings
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: § XII.1, p. 9
+:END:
+#+begin_quote
+In trials scheduled to last two days or less, the proposed Findings of Fact and Conclusions of Law shall be filed on the first day of trial. In all other cases - that is, where trial is expected to last three or more days - the proposed Findings of Fact and Conclusions of Law shall be filed within 10 days of the conclusion of trial, unless otherwise ordered.
+#+end_quote
+For bench trials of two days or less, file proposed findings on day one; for longer trials, file within ten days after trial ends unless otherwise ordered.
 
 * Verification
