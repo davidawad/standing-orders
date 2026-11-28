@@ -1,0 +1,236 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ned",
+  "robots": {
+    "url": "https://www.ned.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information",
+      "read": {
+        "kind": "links",
+        "match": "^/attorney/judges-information/(brian-c-buescher|susan-m-bazis|john-m-gerrard|jacqueline-m-deluca|cheryl-r-zwart|robert-f-rossiter-jr|joseph-f-bataillon|michael-d-nelson|ryan-c-carson|f-a-gossett-3)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14413-brian-craig-buescher",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/brian-c-buescher",
+      "read": {
+        "kind": "links",
+        "match": "BCB%20Civil%20(Jury|Non-Jury)%20Trial%20Deadlines%20and%20Practices%20Order\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9369-susan-m-bazis",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/susan-m-bazis",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1176-john-melvin-gerrard",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/john-m-gerrard",
+      "read": {
+        "kind": "links",
+        "match": "(JMG-Recusal|JMG-General%20Observations%20about%20Criminal%20Trials)\\.pdf$|/judges-summary-judgment-practices$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jacqueline-m-deluca",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/jacqueline-m-deluca",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9372-cheryl-r-zwart",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/cheryl-r-zwart",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8631-robert-f-rossiter-jr",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/robert-f-rossiter-jr",
+      "read": {
+        "kind": "links",
+        "match": "RFR-(Civil%20Jury%20Trial%20Practices|Civil%20Non-Jury%20Trial%20Practices|Criminal%20Jury%20Trial%20Practices)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "199-joseph-f-bataillon",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/joseph-f-bataillon",
+      "read": {
+        "kind": "links",
+        "match": "(JFB-Briefs|consistency\\.sentencings\\.Bataillon\\.Strom\\.draft2\\.dec\\.6\\.06%20WITHOUT%20REDLINE)\\.pdf$|/judges-summary-judgment-practices$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9371-michael-d-nelson",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/michael-d-nelson",
+      "read": {
+        "kind": "links",
+        "match": "MDN-(Civil%20Jury%20Trial%20Practices|Civil%20Non-Jury%20Trial%20Practices|Reconsideration%20of%20Detention%20Motions)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ryan-c-carson",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/ryan-c-carson",
+      "read": {
+        "kind": "links",
+        "match": "RCC-Reconsideration%20of%20Detention%20Motions\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9370-f-a-gossett-iii",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/f-a-gossett-3",
+      "read": {
+        "kind": "links",
+        "match": "/judges-summary-judgment-practices$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/civil-case-management",
+      "read": {
+        "kind": "links",
+        "match": "Magistrate%20Judge%20Civil%20Case%20Management%20Practices\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ned.uscourts.gov/attorney/judges-information/criminal-case-management",
+      "read": {
+        "kind": "links",
+        "match": "MJ%20Criminal%20CM%20Practices\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ned.uscourts.gov/sites/default/files/documents/GO_2025-01.pdf",
+          "https://www.ned.uscourts.gov/sites/default/files/documents/GO_2025-04.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ned.uscourts.gov/sites/default/files/documents/GO_2024-06.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=2",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ned.uscourts.gov/sites/default/files/documents/GO_2024-01.pdf",
+          "https://www.ned.uscourts.gov/sites/default/files/documents/GO_2024-03.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=8",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ned.uscourts.gov/sites/default/files/documents/GO_2016-10.pdf"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "brian-c-buescher": "14413-brian-craig-buescher",
+    "susan-m-bazis": "9369-susan-m-bazis",
+    "john-m-gerrard": "1176-john-melvin-gerrard",
+    "jacqueline-m-deluca": "new-jacqueline-m-deluca",
+    "cheryl-r-zwart": "9372-cheryl-r-zwart",
+    "robert-f-rossiter-jr": "8631-robert-f-rossiter-jr",
+    "joseph-f-bataillon": "199-joseph-f-bataillon",
+    "michael-d-nelson": "9371-michael-d-nelson",
+    "ryan-c-carson": "new-ryan-c-carson",
+    "f-a-gossett-3": "9370-f-a-gossett-iii"
+  },
+  "ignored": [
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=1",
+      "reason": "Other 2024-2025 entries on this archive page are court closures, appointments, CM/ECF maintenance, bankruptcy rule adoption, or other administrative items."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=2",
+      "reason": "Other 2023-2024 entries are court closures, appointments, fee rates, CM/ECF maintenance, or rescinded pandemic procedure."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=3",
+      "reason": "Historical 2022 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=4",
+      "reason": "Historical 2021-2022 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=5",
+      "reason": "Historical 2020-2021 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=6",
+      "reason": "Historical 2019-2020 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=7",
+      "reason": "Historical 2017-2019 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=8",
+      "reason": "Other entries are historical or administrative; General Order 2016-10 remains expressly referenced by the 2024 DeLuca docket order."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=9",
+      "reason": "Historical 2014-2016 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/attorney/general-orders-content?page=10",
+      "reason": "Historical 2013-2014 general-order archive page reviewed; no currently linked judge practice or case-management order identified."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/general-order-2024-03",
+      "reason": "General Order 2024-03 addresses one-time reassignment of pending cases after Judge Bazis’s appointment; retained as a court-level order."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/general-order-2024-01",
+      "reason": "General Order 2024-01 addresses one-time reassignment of pending cases after Judge DeLuca’s appointment; retained as a court-level order."
+    },
+    {
+      "url": "https://www.ned.uscourts.gov/general-order-2024-06",
+      "reason": "General Order 2024-06 remains operative for HSDs under paragraph 4 of General Order 2025-04; retained as a court-level order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges index links to stable per-judge pages and direct practice PDFs; magistrate civil and criminal case-management PDFs are court-wide. The general-orders archive is paginated; relevant case-management documents include General Order 2016-10, expressly referenced by 2024-01. The court’s summary-judgment page still names retired Judge Richard G. Kopf and lists dated 2021 recusal material for Judge Gerrard; both are preserved as currently linked court material and need human currency review. Judge Susan M. Bazis’s profile and 2024 court notice show she became an active district judge on 2024-04-10; the seeded magistrate position is retained as history. Judge Rossiter’s September 2026 senior-status announcement is effective only upon confirmation of a successor; the current judges page still lists him as a district judge, so service remains active pending that event."
+}
