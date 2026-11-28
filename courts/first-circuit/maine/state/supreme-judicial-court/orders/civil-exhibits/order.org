@@ -17,69 +17,62 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The order governs custody, removal, and responsibility for exhibits in civil actions. Exhibits generally remain with the clerk, and offering parties must retrieve and protect specified exhibits.
+Exhibits offered in civil actions stay with the clerk unless the court orders otherwise. After final determination, the offering party must remove exhibits not included in the case file, and valuable or bulky exhibits carry additional responsibilities.
 
 * Rules
-** Exhibits held by clerk
+** Clerk retains exhibits offered in evidence
 :PROPERTIES:
-:RULE_ID: exhibits-clerk-custody
+:RULE_ID: clerk-custody-of-exhibits
 :TOPIC: exhibits-and-witnesses
 :MODALITY: default
 :SUBJECT: court
-:APPLIES_TO: *
-:LOCATOR: ¶ 1
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § 1
 :END:
 #+begin_quote
-all exhibits offered in evidence, whether admitted or excluded, shall be held in the custody of the clerk.
+Unless otherwise ordered by the court, all exhibits offered in evidence, whether admitted or excluded, shall be held in the custody of the clerk.
 #+end_quote
-The clerk retains offered exhibits unless the court orders otherwise.
+The court may order a different arrangement.
 
-** Offering party must retrieve exhibits
+** Offering party removes exhibits after final determination
 :PROPERTIES:
-:RULE_ID: retrieve-exhibits
+:RULE_ID: remove-civil-exhibits-after-final-determination
 :TOPIC: exhibits-and-witnesses
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: ¶ 2
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 3
+:UNIT: months
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: § 2
 :END:
 #+begin_quote
-shall be removed from the courthouse by counsel for a party
+Unless otherwise ordered by the court, upon the final determination of any action, exhibits not part of the file of the case shall be removed from the courthouse
 #+end_quote
-The offering party or counsel must remove non-file exhibits after final determination.
+If the exhibits are not removed within three months, the clerk may destroy them after two weeks’ notice.
 
-** Offering party protects valuable exhibits
+** Offering party protects valuable exhibits and appellant transports bulky exhibits
 :PROPERTIES:
-:RULE_ID: insure-valuable-exhibits
+:RULE_ID: exhibit-insurance-and-transport
 :TOPIC: exhibits-and-witnesses
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: ¶ 3
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § 3
 :END:
 #+begin_quote
-A party who offers valuable exhibits shall be responsible for their insurance and protection.
+A party who offers valuable exhibits shall be responsible for their insurance and protection. In case of appeal, the appellant shall be responsible for the transportation of bulky exhibits.
 #+end_quote
-The party offering valuable exhibits must insure and protect them.
-
-** Appellant transports bulky exhibits
-:PROPERTIES:
-:RULE_ID: transport-bulky-exhibits
-:TOPIC: exhibits-and-witnesses
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: *
-:LOCATOR: ¶ 3
-:END:
-#+begin_quote
-In case of appeal, the appellant shall be responsible for the transportation of bulky exhibits.
-#+end_quote
-On appeal, the appellant must arrange transportation of bulky exhibits.
+The party offering valuable exhibits is responsible for them, and the appellant transports bulky exhibits on appeal.
 
 * Verification

@@ -17,97 +17,88 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-When a judicial officer requests an editable proposed order by email, the order prescribes the address, file format, timing, email content, service copies, and a paper filing.
+When requested by a judicial officer, proposed orders may be sent by email in editable form under the order’s format and timing requirements. The email must contain specified case and hearing information, copy the other parties, and may not be used for argument or other filings. A hard copy must also be filed.
 
 * Rules
-** Email proposed orders only on request
+** Proposed order email is used only on judicial request and for editable orders
 :PROPERTIES:
-:RULE_ID: email-proposed-order-on-request
+:RULE_ID: proposed-order-email-limited-use
 :TOPIC: proposed-orders
 :MODALITY: requires
-:SUBJECT: counsel
+:SUBJECT: parties
 :APPLIES_TO: proposed-order
-:LOCATOR: I
+:CASE_TYPES: all
+:LOCATOR: § I intro, ¶ D
 :END:
 #+begin_quote
 A judicial officer may request that attorneys or parties submit proposed orders before or after a hearing in electronic, editable format via email.
 #+end_quote
-An emailed proposed order is submitted only when requested by a judicial officer.
+The email address may be used only for an editable proposed order and only at the judicial officer’s request.
 
-** Send requested proposed orders to court address
+** Proposed orders must be filed by the specified deadline and in the required format
 :PROPERTIES:
-:RULE_ID: proposed-orders-email-address
+:RULE_ID: proposed-order-email-format-deadline
 :TOPIC: proposed-orders
 :MODALITY: requires
-:SUBJECT: counsel
+:SUBJECT: parties
 :APPLIES_TO: proposed-order
-:LOCATOR: I.A
-:END:
-#+begin_quote
-Upon request by the judicial officer, the attorneys or parties shall use the following email address to send electronic versions of proposed orders: proposedorders@courts.maine.gov
-#+end_quote
-Use the designated proposed-orders address when the judicial officer requests an emailed order.
-
-** Proposed orders in Word format
-:PROPERTIES:
-:RULE_ID: proposed-order-word-format
-:TOPIC: document-format
-:MODALITY: requires
-:SUBJECT: counsel
-:APPLIES_TO: proposed-order
-:LOCATOR: I.B
-:END:
-#+begin_quote
-The proposed order, other than proposed child support orders and worksheets and property distribution tables, must be in Word format.
-#+end_quote
-Proposed orders generally must be in Word format; listed family-law materials are excepted.
-
-** File proposed order before hearing
-:PROPERTIES:
-:RULE_ID: proposed-order-deadline
-:TOPIC: proposed-orders
-:MODALITY: requires
-:SUBJECT: counsel
-:APPLIES_TO: proposed-order
-:LOCATOR: I.E
+:CASE_TYPES: all
+:LOCATOR: § I.B-C, E
 :END:
 #+begin_quote
 Proposed orders shall be filed no later than 24 hours before a scheduled hearing, unless the judicial officer indicates that the proposed order shall be filed after the hearing.
 #+end_quote
-File the proposed order at least 24 hours before the hearing unless directed to file after it.
+Most proposed orders must be in Word format; child support orders, worksheets, and property distribution tables must be editable but need not be Word files.
 
-** Copy other parties on proposed order email
+** Email must state the case number, hearing, and requesting judicial officer
 :PROPERTIES:
-:RULE_ID: email-all-parties
+:RULE_ID: proposed-order-email-identifying-information
 :TOPIC: proposed-orders
 :MODALITY: requires
-:SUBJECT: counsel
+:SUBJECT: parties
 :APPLIES_TO: proposed-order
-:LOCATOR: I.I
+:CASE_TYPES: all
+:LOCATOR: § I.F-G
 :END:
 #+begin_quote
-Parties that submit a proposed order via the “proposedorders” email address shall copy all counsel and unrepresented parties if email addresses are known.
+The email should include the Docket Number, including court location (i.e., LIVDC-FM-2021-123) in the subject line.
 #+end_quote
-Copy all counsel and unrepresented parties whose email addresses are known; use regular mail when an address is unknown.
+The body must state the hearing date and location and the name of the judicial officer who requested the order.
 
-** Also file a hard copy
+** Proposed order email cannot be used for argument and all parties receive a copy
 :PROPERTIES:
-:RULE_ID: paper-copy-proposed-order
+:RULE_ID: proposed-order-email-no-argument-copy-parties
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CASE_TYPES: all
+:LOCATOR: § I.H-I
+:END:
+#+begin_quote
+Parties shall not use the email to provide information outside of that contained in subdivision G above. The email shall not be used for argument or dialogue between the parties or with the judge.
+#+end_quote
+Submitting parties must copy all counsel and unrepresented parties when their email addresses are known, or mail copies to parties whose addresses are unknown.
+
+** Submitters also file a hard copy of the proposed order
+:PROPERTIES:
+:RULE_ID: proposed-order-hard-copy
 :TOPIC: proposed-orders
 :MODALITY: requires
-:SUBJECT: counsel
+:SUBJECT: parties
 :APPLIES_TO: proposed-order
-:LOCATOR: I.J
+:CASE_TYPES: all
+:LOCATOR: § I.J
 :END:
 #+begin_quote
 Parties that submit a proposed order via the “proposedorders” email address shall also file a hard copy.
 #+end_quote
-Email submission does not replace filing a hard copy.
+The clerk’s office dockets the hard copy.
 
 * Verification
