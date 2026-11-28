@@ -1,0 +1,144 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "prb",
+  "robots": {
+    "url": "https://www.prb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.prb.uscourts.gov/?q=judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^\\?q=content/(chief-judge-mildred-cab%C3%A1n|judge-enrique-s-lamoutte|judge-edward-godoy|judge-mar%C3%ADa-de-los-%C3%A1ngeles-gonz%C3%A1lez)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/general-ordes/(General%20Order%2026-02%20BNC|General%20Order%2026-01%20-%20Adoption%20of%20LBR%209019|GO%2024-01%20-%20Procedures\\.\\.\\.)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders&page=1",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders&page=2",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders&page=3",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.prb.uscourts.gov/?q=node/57",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8944-mildred-caban",
+      "url": "https://www.prb.uscourts.gov/?q=content/chief-judge-mildred-cab%C3%A1n",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8945-edward-a-godoy",
+      "url": "https://www.prb.uscourts.gov/?q=content/judge-edward-godoy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8946-enrique-s-lamoutte",
+      "url": "https://www.prb.uscourts.gov/?q=content/judge-enrique-s-lamoutte",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-maria-de-los-angeles-gonzalez",
+      "url": "https://www.prb.uscourts.gov/?q=content/judge-mar%C3%ADa-de-los-%C3%A1ngeles-gonz%C3%A1lez",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/Admin%20Order%2018-01-%20Initial%20Conf%20Hng%20ESL.pdf",
+      "reason": "Listed under Administrative; a Chapter 13 confirmation hearing minutes form, not a standing or practice order."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/GO%2022-04%20Rules.pdf",
+      "reason": "Vacates interim local rules; superseded by General Order 26-01 adopting the current local rules."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/General%20Order%2022-03%20Extension%20%28Amended%29.pdf",
+      "reason": "Temporary extension order, its stated deadline has passed."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/General%20Order%2022-03%20Extension%20Order.pdf",
+      "reason": "Temporary extension order, its stated deadline has passed."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/General%20order%2022-03%20-%20Extension%20Order.pdf",
+      "reason": "Temporary extension order, its stated deadline has passed."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/General%20Order%2022-02_0.pdf",
+      "reason": "Historical interim bankruptcy rule adoption; no longer current."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/GO%2022-01.pdf",
+      "reason": "Historical pandemic-related rule rescission."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/sites/default/files/general-ordes/GO%2021-01.pdf",
+      "reason": "Superseded by General Order 24-01 on the same subject."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders&page=1",
+      "reason": "Archive page: remaining entries are expired pandemic or temporary orders."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders&page=2",
+      "reason": "Archive page: older rule-adoption and clerk administrative orders; no current practice order."
+    },
+    {
+      "url": "https://www.prb.uscourts.gov/?q=court-info/local-rules-and-orders/general-orders&page=3",
+      "reason": "Archive page: historical 2013-2017 orders; no current practice order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judges' Info page lists four sitting bankruptcy judges; the separate Judges' Calendar also links Michael A. Fagone, who is not listed on Judges' Info. The individual judge pages provide chambers contact/location details but no separate chambers orders. General-order index links are plain files; archive pages list historical items. Robots requests a 10-second crawl delay."
+}
