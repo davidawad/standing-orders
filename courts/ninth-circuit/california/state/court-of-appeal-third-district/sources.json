@@ -1,0 +1,153 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calctapp3d",
+  "robots": {
+    "url": "https://appellate.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/justices",
+      "read": {
+        "kind": "links",
+        "match": "^/district-courts/3dca/bio/[^/]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/rules-forms-filing/local-rules-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/district-courts/3dca/rules-forms-filing/local-rules-orders"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/rules-forms-filing/practices-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/district-courts/3dca/rules-forms-filing/practices-procedures",
+          "https://appellate.courts.ca.gov/sites/default/files/appellate/default/2023-09/3ac-iopprevisioneff03242023.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/publication/internal-operating-procedure",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://appellate.courts.ca.gov/sites/default/files/appellate/default/2023-09/3ac-iopprevisioneff03242023.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "13257-peter-andrew-krause",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/peter-krause",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6496-louis-robert-keane-mauro",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/louis-mauro",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "13984-jonathan-keith-renner",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/jonathan-k-renner",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6562-ronald-b-robie",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/ronald-b-robie",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-laurie-m-earl",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/laurie-m-earl",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-harry-e-hull-jr",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/harry-e-hull-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stacy-boulware-eurie",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/stacy-boulware-eurie",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shama-mesiwala",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/shama-mesiwala",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aimee-a-feinberg",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/aimee-feinberg",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lauri-a-damrell",
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/bio/lauri-damrell",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://appellate.courts.ca.gov/district-courts/3dca/justices/former-justices",
+      "reason": "Historical justices; used to confirm departures, not current judges or orders."
+    },
+    {
+      "url": "https://live-jcc-appellate.pantheonsite.io/sites/default/files/appellate/default/2023-09/3ac-iopprevisioneff03242023.pdf",
+      "reason": "The linked legacy host robots.txt disallows all paths; fetched the court-published copy from appellate.courts.ca.gov instead."
+    }
+  ],
+  "quirks": "Court site has no per-justice procedures links on bio pages. Court-wide practice materials are an HTML Local Rules page, an HTML Practices & Procedures page, and the linked Internal Operating Practices & Procedures PDF. The PDF link points to a legacy Pantheon host whose robots.txt disallows all paths; the same court-published file is available at the listed appellate.courts.ca.gov URL."
+}
