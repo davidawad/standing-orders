@@ -17,13 +17,321 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This fillable scheduling order records party decisions and sets case deadlines after the Court completes the blank fields. It requires leave for amended pleadings and joinder, sets discovery and post-discovery deadlines, and requires an in-person settlement meeting. Parties must file a joint pretrial report and related trial submissions on the stated schedule; changing the order generally requires a timely written application and a further Court order.
 
 * Rules
+** Complete the remaining plan fields unless all parties consent to magistrate judge proceedings
+:PROPERTIES:
+:RULE_ID: plan-consent-exception
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+[If all parties consent, the remaining paragraphs need not be completed.]
+#+end_quote
+If all parties consent to proceedings before a magistrate judge, the parties may leave the remaining plan paragraphs incomplete.
+
+** File FLSA conditional certification opening brief within 30 days of initial pretrial conference
+:PROPERTIES:
+:RULE_ID: flsa-cert-opening-brief
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:CASE_TYPES: civil
+:CONDITION: F.L.S.A. actions when defendant will not stipulate to conditional certification
+:VALUE: 30
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: within
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+[Opening brief to be filed no later than 30 days from the date of the initial pretrial conference; full briefing to be completed within 30 days of the opening brief]
+#+end_quote
+In the stated FLSA conditional-certification situation, the opening brief is due within 30 days after the initial pretrial conference.
+
+** Complete FLSA conditional certification briefing within 30 days of opening brief
+:PROPERTIES:
+:RULE_ID: flsa-cert-full-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief opposition-brief reply-brief
+:CASE_TYPES: civil
+:CONDITION: F.L.S.A. actions when defendant will not stipulate to conditional certification
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: within
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+[Opening brief to be filed no later than 30 days from the date of the initial pretrial conference; full briefing to be completed within 30 days of the opening brief]
+#+end_quote
+Complete briefing within 30 days after the opening brief is filed.
+
+** Obtain leave to amend pleadings or join parties
+:PROPERTIES:
+:RULE_ID: amend-or-join-leave
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: complaint answer
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+Amended pleadings may not be filed and additional parties may not be joined except with leave of the Court.
+#+end_quote
+Amendments and joinder require leave of Court.
+
+** Move to amend or join parties by the plan deadline
+:PROPERTIES:
+:RULE_ID: amend-or-join-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+Any motion to amend or to join additional parties shall be filed within ______ days from the date of this Order. [Absent exceptional circumstances, choose a date not more than thirty (30) days following the initial pretrial conference.]
+#+end_quote
+File any motion to amend or join within the number of days entered in the order; absent exceptional circumstances, that date should be no later than 30 days after the initial conference.
+
+** Complete initial disclosures by the plan deadline
+:PROPERTIES:
+:RULE_ID: initial-disclosures-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Initial disclosures pursuant to Fed. R. Civ. P. 26(a)(1) shall be completed no later than ______ days from the date of this Order. [Absent exceptional circumstances, a date not more than fourteen (14) days following the initial pretrial conference.]
+#+end_quote
+Complete Rule 26(a)(1) disclosures by the order's filled-in deadline, ordinarily no later than 14 days after the initial conference.
+
+** Complete fact discovery by the plan deadline
+:PROPERTIES:
+:RULE_ID: fact-discovery-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+All fact discovery is to be completed no later than _____________. [A date not more than 120 days following the initial pretrial conference, unless the Court finds that the case presents unique complexities or other exceptional circumstances.]
+#+end_quote
+Complete fact discovery by the date set in the order, ordinarily within 120 days after the initial conference.
+
+** Extend interim discovery deadlines only by consent while meeting the fact discovery deadline
+:PROPERTIES:
+:RULE_ID: interim-discovery-extension
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+The following interim deadlines may be extended by the parties on consent without application to the Court, provided that the parties meet the deadline for completing fact discovery set forth in ¶ 7 above.
+#+end_quote
+The parties may extend interim discovery dates by consent if fact discovery still closes on time.
+
+** Complete expert discovery by the plan deadline
+:PROPERTIES:
+:RULE_ID: expert-discovery-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+All expert discovery, including disclosure of expert reports, production of underlying documents, and depositions shall be completed by ______________. [Absent exceptional circumstances, a date forty-five (45) days from the completion of fact discovery].
+#+end_quote
+Complete expert discovery by the date set in the order, ordinarily 45 days after fact discovery closes.
+
+** Meet in person for settlement within 14 days after fact discovery closes
+:PROPERTIES:
+:RULE_ID: settlement-meeting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: within
+:LOCATOR: ¶ 11, p. 2
+:END:
+#+begin_quote
+All counsel must meet in person for at least one hour to discuss settlement within fourteen (14) days following the close of fact discovery.
+#+end_quote
+Counsel must meet in person for at least one hour to discuss settlement within 14 days after fact discovery closes.
+
+** Settlement discussions do not change any order date
+:PROPERTIES:
+:RULE_ID: settlement-no-stay
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: ¶ 12, p. 2
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, settlement discussions do not stay or modify any date in this Order.
+#+end_quote
+Settlement discussions leave the schedule in effect unless the Court orders otherwise.
+
+** File summary judgment and Daubert motions within 30 days after discovery closes
+:PROPERTIES:
+:RULE_ID: dispositive-motion-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: within
+:LOCATOR: ¶ 13, p. 2
+:END:
+#+begin_quote
+Summary Judgment and Daubert motions are to be filed within 30 days of the close of all discovery.
+#+end_quote
+File summary judgment and Daubert motions within 30 days after all discovery closes.
+
+** File joint pretrial report within 40 days after discovery closes or 14 days after dispositive decision
+:PROPERTIES:
+:RULE_ID: joint-pretrial-report-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: ¶ 14, p. 2
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, within forty (40) days of the close of all discovery, or, if a dispositive motion has been filed, within fourteen (14) days of a decision on such motion, the parties file via ECF a Joint Pretrial Report prepared in accordance with the Court’s Individual Practices and Fed. R. Civ. P. 26(a)(3).
+#+end_quote
+File the joint pretrial report by the applicable discovery-close or dispositive-decision deadline.
+
+** File motions in limine with the joint pretrial report
+:PROPERTIES:
+:RULE_ID: limine-with-pretrial-report
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:LOCATOR: ¶ 14, p. 2
+:END:
+#+begin_quote
+Any motions in limine shall be filed via ECF at the same time that the a Joint Pretrial Report is filed.
+#+end_quote
+File motions in limine when filing the joint pretrial report.
+
+** File jury trial materials with the joint pretrial report
+:PROPERTIES:
+:RULE_ID: jury-trial-materials-with-pretrial-report
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire jury-instructions verdict-form
+:CASE_TYPES: civil
+:CONDITION: jury trial
+:LOCATOR: ¶ 14, p. 2
+:END:
+#+begin_quote
+If this action is to be tried before a jury, proposed voir dire, jury instructions, and a verdict form shall also be filed at the same time as the Joint Pretrial Report.
+#+end_quote
+For a jury trial, file proposed voir dire, instructions, and verdict form with the joint pretrial report.
+
+** Be ready for trial within two weeks after filing the joint pretrial report
+:PROPERTIES:
+:RULE_ID: trial-readiness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: joint-statement
+:RELATION: within
+:LOCATOR: ¶ 15, p. 3
+:END:
+#+begin_quote
+The parties shall be ready for trial within two weeks of filing the Joint Pretrial Report.
+#+end_quote
+The parties must be trial-ready within two weeks of the joint pretrial report.
+
+** Seek schedule changes by timely written application and further Court order
+:PROPERTIES:
+:RULE_ID: schedule-change
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: p. 4
+:END:
+#+begin_quote
+Except for the dates contained in ¶ 8 above, this Order may not be modified or the dates herein extended, except by further Order of this Court for good cause shown. Any application to modify or extend the dates herein shall be made in a written application in accordance with Court’s Individual Rules and shall be made no fewer than two (2) business days prior to the expiration of the date sought to be extended.
+#+end_quote
+Except for interim dates in paragraph 8, schedule changes require good cause and a further Court order; apply in writing at least two business days before the date expires.
+
+** Do not expect extensions after deadlines expire absent exceptional circumstances
+:PROPERTIES:
+:RULE_ID: late-extension-limits
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: p. 4
+:END:
+#+begin_quote
+Absent exceptional circumstances, extensions will not be granted after deadlines have already passed.
+#+end_quote
+Extensions after a deadline has passed are not ordinarily granted.
+
+** Ongoing settlement does not extend dates without express Court order
+:PROPERTIES:
+:RULE_ID: settlement-does-not-extend-dates
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: p. 4
+:END:
+#+begin_quote
+Ongoing settlement discussions do not extend any date herein unless expressly ordered by the Court.
+#+end_quote
+Settlement talks do not change the schedule unless the Court expressly orders an extension.
 
 * Verification

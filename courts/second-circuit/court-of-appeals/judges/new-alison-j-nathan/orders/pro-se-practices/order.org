@@ -17,13 +17,303 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These special procedures govern civil cases brought by self-represented parties. They direct pro se parties to file and serve papers through the Pro Se Intake Unit, set motion briefing and page limits, and require a pretrial statement after discovery. Represented parties have parallel trial submission duties in jury and nonjury cases.
 
 * Rules
+** Send court communications to Pro Se Intake Unit
+:PROPERTIES:
+:RULE_ID: pro-se-communications-intake
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: pro se party
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+All communications with the Court by a pro se party should be mailed to the Pro Se Intake Unit. No document or filing should be sent directly to Chambers.
+#+end_quote
+Pro se parties should mail court communications to the Intake Unit and must not send filings directly to chambers.
+
+** Send pro se filings and courtesy copies to Pro Se Intake Unit
+:PROPERTIES:
+:RULE_ID: pro-se-filings-intake
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: pro se party
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+All papers to be filed with the Court by a pro se party, along with any courtesy copies of those papers, should be sent to the Pro Se Intake Unit, Room 200, United States Courthouse, 500 Pearl Street, New York, New York 10007.
+#+end_quote
+Send pro se papers and their courtesy copies to the specified Intake Unit address.
+
+** Serve paper copies on pro se parties and file a separate affidavit of service
+:PROPERTIES:
+:RULE_ID: serve-pro-se-paper-copy
+:TOPIC: other
+:PROPOSED_TOPIC: service-on-pro-se-parties
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Parties in pro se cases shall serve a pro se party with a paper copy of any document that is filed electronically and file with the Court a separate Affidavit of Service. Submissions filed without proof of service that the pro se party was served with a paper copy will not be considered.
+#+end_quote
+Serve a paper copy of each electronically filed document on the pro se party and file a separate affidavit proving service.
+
+** Send discovery requests to opposing counsel, not the Court
+:PROPERTIES:
+:RULE_ID: pro-se-discovery-requests
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: pro se case
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+All requests for discovery should be sent to counsel for the party. Discovery requests should not be sent to the Court.
+#+end_quote
+Direct discovery requests to opposing counsel rather than the Court.
+
+** Serve and file opposition within four weeks of motion service
+:PROPERTIES:
+:RULE_ID: pro-se-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:CONDITION: pro se case, unless otherwise ordered
+:VALUE: 4
+:UNIT: weeks
+:ANCHOR: motion-filing
+:RELATION: within
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, papers filed in opposition to a motion must be served and filed within four weeks of the service of the motion papers, and reply papers, if any, must be served and filed within two weeks of receipt of opposition papers.
+#+end_quote
+Serve and file opposition papers within four weeks after service of the motion, unless the Court orders otherwise.
+
+** Serve and file any reply within two weeks of receiving opposition
+:PROPERTIES:
+:RULE_ID: pro-se-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:CONDITION: pro se case, if a reply is filed and unless otherwise ordered
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: motion-filing
+:RELATION: within
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, papers filed in opposition to a motion must be served and filed within four weeks of the service of the motion papers, and reply papers, if any, must be served and filed within two weeks of receipt of opposition papers.
+#+end_quote
+Any reply must be served and filed within two weeks after receiving the opposition.
+
+** Include a marked courtesy copy with motion papers
+:PROPERTIES:
+:RULE_ID: pro-se-motion-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: ¶ 6, p. 1
+:END:
+#+begin_quote
+All motion papers should include one courtesy copy for the Court. All courtesy copies shall be clearly marked as such.
+#+end_quote
+Include one courtesy copy with each motion paper and mark it as a courtesy copy.
+
+** Provide required notices with specified dispositive motions
+:PROPERTIES:
+:RULE_ID: pro-se-motion-notices
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: party files motion to dismiss, judgment on pleadings, or summary judgment
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Parties who file a motion to dismiss, a motion for judgment on the pleadings or a motion for summary judgment must provide the pro se party with a copy of the notices required under Local Civil Rules 12.1 or 56.2
+#+end_quote
+Provide the pro se party the notice required by Local Civil Rule 12.1 or 56.2 when filing one of these motions.
+
+** No oral argument in pro se matters unless ordered
+:PROPERTIES:
+:RULE_ID: pro-se-no-oral-argument
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, argument will not be heard in pro se matters.
+#+end_quote
+The Court does not hear argument in pro se matters unless it orders otherwise.
+
+** Follow pro se memorandum page and format limits
+:PROPERTIES:
+:RULE_ID: pro-se-memorandum-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: ¶ 9.a, p. 2
+:END:
+#+begin_quote
+Unless prior permission has been granted, memoranda of law in support of and in opposition to motions are limited to 25 pages, and reply memoranda are limited to 10 pages. All memoranda of law shall be in 12-point font or larger and be double-spaced.
+#+end_quote
+Unless permission is granted, supporting and opposition memoranda are limited to 25 pages and replies to 10 pages; use at least 12-point font and double spacing.
+
+** Obtain advance leave for longer Rule 56.1 statements
+:PROPERTIES:
+:RULE_ID: pro-se-rule56-page-limits
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 9.b, p. 2
+:END:
+#+begin_quote
+Any Rule 56.1 statement in support of a motion for summary judgment is limited to no more than 25 pages unless leave of the Court to file a longer document is obtained at least one week prior to the due date of such motion for summary judgment. An opposing party’s response to the moving party’s Rule 56.1 statement shall be no longer than 50 pages, unless leave of the Court to file a longer document is obtained at least one week prior to the due date of such submission. If necessary, the opposing party may provide an additional Local Rule 56.1 statement containing a separate, short and concise statement of additional facts as to which it is contended that there exists a genuine issue to be tried. This submission shall be no longer than 25 pages.
+#+end_quote
+Supporting Rule 56.1 statements are limited to 25 pages and responses to 50 pages absent leave obtained at least one week before the relevant deadline; additional fact statements are limited to 25 pages.
+
+** Double-space court letters longer than one page
+:PROPERTIES:
+:RULE_ID: pro-se-letter-spacing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 9.c, p. 2
+:END:
+#+begin_quote
+Any letter filed with the Court that is longer than one page must be double spaced.
+#+end_quote
+Double-space any filed letter longer than one page.
+
+** File sworn pretrial statement within 30 days after discovery
+:PROPERTIES:
+:RULE_ID: pro-se-pretrial-statement
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CASE_TYPES: civil
+:CONDITION: pro se party, unless otherwise ordered
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: within
+:LOCATOR: ¶ 10, pp. 2-3
+:END:
+#+begin_quote
+Within 30 days of the completion of discovery unless otherwise ordered by the Court, a pro se party shall file a concise, written Pretrial Statement. This Statement need take no particular form, but it must contain the following: (1) a statement of the facts the pro se party intends to prove at trial; (2) a list of all documents or other physical objects that the party plans to put into evidence at trial; and (3) a list of the names and addresses of all witnesses that the party intends to have testify at trial. The Statement must be sworn by the pro se party to be true and accurate based on the facts known by the party.
+#+end_quote
+Within 30 days after discovery closes, a pro se party must file a sworn statement of intended facts, exhibits, and witnesses, unless the Court orders otherwise.
+
+** Serve pretrial statement and file certificate of service
+:PROPERTIES:
+:RULE_ID: pro-se-pretrial-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-on-pro-se-parties
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CASE_TYPES: civil
+:CONDITION: pro se party
+:LOCATOR: ¶ 10, p. 3
+:END:
+#+begin_quote
+The pro se party shall file an original of this Statement with the Pro Se Intake Unit and serve a copy on all other parties or their counsel if they are represented. The original Statement must include a certificate stating the date a copy was mailed to the other parties or their attorneys.
+#+end_quote
+File the original with the Intake Unit, serve the other parties, and include a certificate stating the mailing date.
+
+** Other parties file and serve their pretrial statements two weeks after pro se statement service
+:PROPERTIES:
+:RULE_ID: represented-party-pretrial-statement
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: after
+:LOCATOR: ¶ 10, p. 3
+:END:
+#+begin_quote
+Two weeks after service of pro se party’s Statement, the other parties must file and serve a similar Statement of their case containing the same information.
+#+end_quote
+Other parties must file and serve a statement with the same information two weeks after the pro se party serves theirs.
+
+** Represented parties submit proposed findings or jury charge within 30 days after discovery
+:PROPERTIES:
+:RULE_ID: represented-trial-submissions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief jury-instructions
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: within
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+Within 30 days of the completion of discovery, if the case is to be tried before only a Judge without a jury, any parties represented by counsel must submit proposed findings of fact and conclusions of law. If the case will be tried before a jury, any parties represented by counsel must submit a proposed jury charge.
+#+end_quote
+Within 30 days after discovery closes, represented parties must submit proposed findings and conclusions in a bench trial or a proposed jury charge in a jury trial.
+
+** Pro se parties may submit proposed findings or jury charge within 30 days
+:PROPERTIES:
+:RULE_ID: pro-se-trial-submissions
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: trial-brief jury-instructions
+:CASE_TYPES: civil
+:CONDITION: pro se party
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: within
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+The pro se party may also file either proposed findings of fact and conclusions of law or a proposed jury charge within 30 days of the close of discovery, but is not required to do so.
+#+end_quote
+A pro se party may, but need not, file the appropriate proposed trial submission within 30 days after discovery closes.
 
 * Verification

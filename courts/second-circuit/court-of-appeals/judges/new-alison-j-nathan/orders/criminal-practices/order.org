@@ -17,13 +17,509 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These practices govern criminal cases assigned to Judge Nathan. They set procedures for ECF registration, communications, adjournments, counsel changes, discovery motions, bail requests, pleas, trial submissions, sentencing submissions, and privacy redactions. Counsel must coordinate proposed dates before the initial conference and follow the specified service, filing, and courtesy-copy requirements.
 
 * Rules
+** Register for ECF promptly after retention or assignment
+:PROPERTIES:
+:RULE_ID: criminal-ecf-registration
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Counsel are required to register for ECF promptly after being retained or assigned.
+#+end_quote
+Counsel must register promptly after retention or assignment.
+
+** AUSA promptly arranges initial conference and emails charging papers
+:PROPERTIES:
+:RULE_ID: criminal-initial-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.A, p. 1
+:END:
+#+begin_quote
+Upon assignment of a criminal case to Judge Nathan, the Assistant United States Attorney (A.U.S.A.) shall immediately email Chambers to arrange for a prompt conference/arraignment. As soon as practicable, the A.U.S.A. shall e-mail a courtesy copy of the indictment and the criminal complaint, if one exists, to ca02_AJNchambers@ca2.uscourts.gov, and the subject line of the e-mail shall state the caption of the case (including the docket number) and the contents of the e-mail.
+#+end_quote
+The AUSA must promptly arrange the conference or arraignment, email the charging papers as soon as practicable, and identify the case and email contents in the subject line.
+
+** Confer and be prepared to propose trial and motion dates before initial conference
+:PROPERTIES:
+:RULE_ID: criminal-proposed-schedule
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: criminal
+:LOCATOR: § 2.A, p. 1
+:END:
+#+begin_quote
+Prior to that conference, counsel shall confer and be prepared to propose to the Court a trial date and a schedule for any pretrial motions.
+#+end_quote
+Before the initial criminal conference, counsel must confer and prepare proposed trial and pretrial-motion dates.
+
+** Trial date remains fixed absent exceptional circumstances
+:PROPERTIES:
+:RULE_ID: criminal-fixed-trial-date
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § 2.A, p. 1
+:END:
+#+begin_quote
+Once a trial date is selected, it will not be moved absent exceptional circumstances.
+#+end_quote
+The selected trial date will not be moved without exceptional circumstances.
+
+** File court communications by letter on ECF except urgent or specified communications
+:PROPERTIES:
+:RULE_ID: criminal-court-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.B, p. 1
+:END:
+#+begin_quote
+Except for matters requiring immediate attention or as otherwise provided below, all communications with the Court must be submitted by letter and filed on ECF.
+#+end_quote
+Submit ordinary court communications by letter filed on ECF.
+
+** Double-space letters longer than one page and do not send courtesy copies of ECF letters
+:PROPERTIES:
+:RULE_ID: criminal-letter-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.B, p. 1
+:END:
+#+begin_quote
+Any letter that is longer than one page must be double spaced. Parties should not submit courtesy copies of letters filed on ECF.
+#+end_quote
+Double-space letters over one page; do not provide courtesy copies of ECF-filed letters.
+
+** Email sealed or confidential letters as PDFs and serve copies on counsel
+:PROPERTIES:
+:RULE_ID: criminal-sealed-letters
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.B, p. 1
+:END:
+#+begin_quote
+Letters to be filed under seal or containing sensitive or confidential information may be emailed to the Court (ca02_AJNchambers@ca2.uscourts.gov) as .pdf attachments. Copies of any such letter should be simultaneously delivered to all counsel, unless otherwise necessary due to the sensitivity of the material contained therein.
+#+end_quote
+Email such letters to chambers as PDF attachments and simultaneously deliver copies to all counsel unless sensitivity makes that inappropriate.
+
+** Identify sealed-letter email and keep substantive content in the letter
+:PROPERTIES:
+:RULE_ID: criminal-sealed-email-format
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.B, p. 1
+:END:
+#+begin_quote
+Any such email shall state clearly in the subject line (i) the full caption of the case, and (ii) a brief description of the contents of the letter. Parties shall not include substantive communications in the body of the email; such communications shall be included only in the body of the letter.
+#+end_quote
+Use the subject line for the full caption and a short description; put substantive communication in the attached letter, not the email body.
+
+** Email a copy of any document submitted outside the public docket
+:PROPERTIES:
+:RULE_ID: criminal-off-docket-copy
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.B, pp. 1-2
+:END:
+#+begin_quote
+Any time a party submits a document to the Court without filing it on the public docket, the party must also submit a copy of the document to the Court’s email address. Paper copies alone are insufficient.
+#+end_quote
+Email chambers a copy of documents submitted outside the public docket; paper delivery alone does not suffice.
+
+** Keep letters to three pages absent prior approval
+:PROPERTIES:
+:RULE_ID: criminal-letter-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § 2.B, p. 2
+:END:
+#+begin_quote
+Unless prior approval has been granted, no letter (however it is filed) may exceed three pages in length (exclusive of exhibits or attachments).
+#+end_quote
+Letters may not exceed three pages without prior approval.
+
+** Do not file or send letters solely between parties to the Court
+:PROPERTIES:
+:RULE_ID: criminal-party-only-letters
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.B, p. 2
+:END:
+#+begin_quote
+Letters solely between parties or their counsel or otherwise not addressed to the Court may not be filed on ECF or otherwise sent to the Court (except as exhibits to an otherwise properly filed document).
+#+end_quote
+Do not send party-only correspondence to the Court, except as an exhibit to a proper filing.
+
+** File adjournment and extension requests as letter-motions with required information
+:PROPERTIES:
+:RULE_ID: criminal-extension-request
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 2.C, pp. 2-3
+:END:
+#+begin_quote
+All requests for adjournments or extensions of time must be made in writing and filed on ECF as letter-motions, consistent with Paragraph 2.B above. (If a request contains sensitive or confidential information, it may be submitted by email in lieu of being filed electronically.) Such requests must state: (i) the original date(s); (ii) the number of previous requests for adjournment or extension; (iii) whether these previous requests were granted or denied; (iv) whether the adversary consents and, if not, the reasons given by the adversary for refusing to consent; and (v) the date of the parties’ next scheduled appearance before the Court.
+#+end_quote
+Submit requests in writing as ECF letter-motions, or by email when they contain sensitive information, and include all five listed details.
+
+** Email proposed order with Speedy Trial Act exclusion request
+:PROPERTIES:
+:RULE_ID: speedy-trial-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CASE_TYPES: criminal
+:CONDITION: request seeks exclusion under 18 U.S.C. § 3161
+:LOCATOR: § 2.C, p. 3
+:END:
+#+begin_quote
+If a party seeks an exclusion of time under the Speedy Trial Act, 18 U.S.C. § 3161, the party must submit to the Court by email a proposed order (in Microsoft Word format) along with its request for adjournment or extension.
+#+end_quote
+Email a proposed order in Word format with any request seeking a Speedy Trial Act exclusion.
+
+** Submit adjournment requests at least 48 hours ahead and sentencing adjournments 72 hours ahead
+:PROPERTIES:
+:RULE_ID: criminal-extension-advance-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 2.C, p. 3
+:END:
+#+begin_quote
+Absent an emergency, any request for extension or adjournment shall be made at least 48 hours prior to the deadline or scheduled appearance and any request for adjournment of sentencing shall be made at least 72 hours prior to the scheduled proceeding.
+#+end_quote
+Absent emergency, request extensions at least 48 hours before the relevant deadline or appearance, and sentencing adjournments at least 72 hours before sentencing.
+
+** Do not expect extensions after the deadline has expired
+:PROPERTIES:
+:RULE_ID: criminal-late-extension
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 2.C, p. 3
+:END:
+#+begin_quote
+Requests for extensions will ordinarily be denied if made after the expiration of the original deadline.
+#+end_quote
+An extension request made after the original deadline ordinarily will be denied.
+
+** Notify chambers by email after filing an urgent ECF submission
+:PROPERTIES:
+:RULE_ID: criminal-urgent-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 2.E, p. 2
+:END:
+#+begin_quote
+If a submission requires immediate attention, please notify chambers by email after you file via ECF.
+#+end_quote
+After filing an urgent submission on ECF, email chambers to alert the Court.
+
+** Disclose conflicted benefactor payment and request Curcio hearing
+:PROPERTIES:
+:RULE_ID: benefactor-conflict
+:TOPIC: other
+:PROPOSED_TOPIC: conflicts-of-interest
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: criminal
+:LOCATOR: § 3.A, p. 2
+:END:
+#+begin_quote
+Whenever Defense Counsel has received, or is receiving, a benefactor payment that subjects counsel to a conflict of interest, said counsel must inform the Court and request a Curcio hearing at the initial conference.
+#+end_quote
+Defense counsel must disclose a conflicting benefactor payment and request a Curcio hearing at the initial conference.
+
+** Arrange counsel substitution conference by ECF letter and ensure required attendance
+:PROPERTIES:
+:RULE_ID: criminal-substitution-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: criminal
+:LOCATOR: § 3.B, p. 2
+:END:
+#+begin_quote
+When there is a substitution of Defense Counsel, counsel of record must submit a letter, filed on ECF, to schedule a conference. At the conference, the Court will address the application by defense counsel to be relieved. The defendant, replacement counsel and the A.U.S.A. must also attend the conference.
+#+end_quote
+Counsel of record must request a conference by ECF letter; the defendant, replacement counsel, and AUSA must attend.
+
+** Include Rule 16.1 affidavit in discovery motions
+:PROPERTIES:
+:RULE_ID: criminal-discovery-motion-affidavit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 4, p. 3
+:END:
+#+begin_quote
+Any discovery motion must contain the Rule 16.1 affidavit.
+#+end_quote
+Include the Local Criminal Rule 16.1 affidavit with every discovery motion.
+
+** State Government and Pre-Trial Services consent in bail modification request
+:PROPERTIES:
+:RULE_ID: bail-consent-statement
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 5, p. 3
+:END:
+#+begin_quote
+Any written request for a bail modification by a defendant shall indicate whether the Government and the Pre-Trial Services Officer consent to the request.
+#+end_quote
+State whether the Government and Pre-Trial Services Officer consent to a written bail-modification request.
+
+** Email plea or cooperation agreement and Pimentel letter at least two business days before plea
+:PROPERTIES:
+:RULE_ID: plea-documents-before-plea
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 6.A, p. 3
+:END:
+#+begin_quote
+When a defendant is pleading guilty pursuant to a plea agreement or a cooperation agreement, or where the Government is providing a Pimentel letter, a copy of the relevant document ordinarily must be emailed to the Court (ca02_AJNchambers@ca2.uscourts.gov) at least two business days before the scheduled plea.
+#+end_quote
+Ordinarily email the relevant agreement or Pimentel letter to the Court at least two business days before the plea.
+
+** Review plea agreement with defendant before plea conference
+:PROPERTIES:
+:RULE_ID: review-plea-agreement
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 6.B, p. 3
+:END:
+#+begin_quote
+Defense counsel are expected to have reviewed any plea, cooperation or other agreement -- if necessary, with the assistance of an interpreter -- with the defendant prior to the time set for the conference with the Court.
+#+end_quote
+Defense counsel should review the agreement with the defendant before the conference, using an interpreter if needed.
+
+** Prepare a narrative allocution covering every offense element
+:PROPERTIES:
+:RULE_ID: plea-narrative-allocution
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 6.B, p. 3
+:END:
+#+begin_quote
+Defendants shall also be prepared in advance of a guilty plea to give narrative allocutions that incorporate all of the elements of the offense(s) to which they are pleading guilty.
+#+end_quote
+Defendants must prepare to give a narrative allocution addressing all elements of the offenses.
+
+** File proposed jury materials two weeks before trial and email Word copies
+:PROPERTIES:
+:RULE_ID: criminal-jury-materials
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire jury-instructions verdict-form
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 7.A, p. 3
+:END:
+#+begin_quote
+Unless otherwise ordered, proposed voir dire, jury instructions, and verdict forms shall be ECF filed two weeks prior to the trial date. At the time of ECF filing, each party should also email copies of these documents, as Microsoft Word documents, to ca02_AJNchambers@ca2.uscourts.gov.
+#+end_quote
+Unless the Court orders otherwise, file proposed jury materials two weeks before trial and email Word copies to chambers when filing.
+
+** Government provides trial exhibit list and organized copies of exhibits and Section 3500 material
+:PROPERTIES:
+:RULE_ID: criminal-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: copies
+:ANCHOR: trial
+:RELATION: within
+:LOCATOR: § 7.B, p. 3
+:END:
+#+begin_quote
+At the start of the trial, the Government must provide the Court with three hard copies of the exhibit list, and one set of pre-marked documentary exhibits and Section 3500 material assembled sequentially in a loose leaf binder, or in separate manila folders labeled with the exhibit numbers and placed in a suitable container for ready reference.
+#+end_quote
+At trial start, the Government must provide three hard copies of the exhibit list and one organized, pre-marked set of exhibits and Section 3500 material.
+
+** Serve defense sentencing submission one week and Government submission three days before sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-submission-deadlines
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.A, p. 4
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, a defendant’s sentencing submission shall be served one week in advance of the sentencing date; the Government’s sentencing submission shall be served three days in advance of the sentencing date.
+#+end_quote
+Unless ordered otherwise, serve the defendant’s submission one week before sentencing and the Government’s three days before.
+
+** Provide one courtesy copy of each sentencing submission and double-space submissions
+:PROPERTIES:
+:RULE_ID: sentencing-submission-format
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.A, p. 4
+:END:
+#+begin_quote
+The parties should provide the Court with one courtesy copy of each submission at the time it is served. All sentencing submissions must be double spaced.
+#+end_quote
+Provide one courtesy copy when serving each submission and double-space all sentencing submissions.
+
+** File sentencing submission documents on ECF and group letters in one labeled document
+:PROPERTIES:
+:RULE_ID: sentencing-ecf-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.B, p. 4
+:END:
+#+begin_quote
+Except for submissions to be filed under seal or in redacted form, every document in a sentencing submission, including letters, must be filed on ECF. Letters should be grouped and filed together as attachments to a single document marked SENTENCING MEMORANDUM with the caption and docket number clearly indicated.
+#+end_quote
+File all unsealed sentencing materials on ECF, grouping letters as attachments to one document marked SENTENCING MEMORANDUM with the caption and docket number.
+
+** Each side files its own sentencing letters
+:PROPERTIES:
+:RULE_ID: sentencing-letter-responsibility
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.B, p. 4
+:END:
+#+begin_quote
+The defendant is responsible for filing all letters submitted on behalf of the defendant, including those from friends and relatives. The Government is responsible for filing all letters from victims.
+#+end_quote
+The defendant files letters submitted on the defendant’s behalf; the Government files victim letters.
+
+** Limit sensitive information in sentencing submissions
+:PROPERTIES:
+:RULE_ID: sentencing-sensitive-information
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.C, p. 4
+:END:
+#+begin_quote
+The parties are referred to the E-Government Act of 2002 and the Southern District’s ECF Privacy Policy (“Privacy Policy”) and reminded not to include, unless necessary, the five categories of “sensitive information” in their submissions (i.e., social security numbers, names of minor children [use the initials only], dates of birth [use the year only], financial account numbers, and home addresses [use only the City and State]).
+#+end_quote
+Avoid including the listed sensitive personal information unless necessary, using the stated shortened forms for minor names, birth dates, and addresses.
+
+** Redact permitted categories and bring marked copies of redacted pages to sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-permitted-redactions
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.D, p. 4
+:END:
+#+begin_quote
+Parties may redact the five categories of “sensitive information” and the six categories of information requiring caution (i.e., personal identifying number, medical records, treatment and diagnosis, employment history, individual financial information, proprietary or trade secret information, and information regarding an individual’s cooperation with the government) as described in the Privacy Policy, without application to the Court. If any material is redacted from the publicly filed document, only those pages containing the redacted material will be filed under seal. Bring a copy of those pages to the sentencing proceeding, marked to indicate what information has been redacted from the publicly filed materials, to give to the Court for filing under seal.
+#+end_quote
+The listed categories may be redacted without application; file only redacted pages under seal and bring marked copies to sentencing.
+
+** Apply to redact other information when serving the sentencing submission
+:PROPERTIES:
+:RULE_ID: sentencing-other-redactions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § 8.D, p. 4
+:END:
+#+begin_quote
+If a party redacts information beyond the eleven categories of information identified in the Privacy Policy, an application to do so must be served and filed at the time the sentencing submission is served. The application should clearly identify the redaction and explain the reasons for the redaction.
+#+end_quote
+For any other redaction, serve and file an application with the sentencing submission identifying the redaction and explaining its basis.
 
 * Verification
