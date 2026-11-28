@@ -21,7 +21,19 @@
       "url": "https://www.arwd.uscourts.gov/general-orders",
       "read": {
         "kind": "links",
-        "match": "^/(?:sites/arwd/files/(?:General%20Order%20No.%202026-03\\.pdf|2025-04_CaseReassignment-to-JudgeSingleton_10-1-25\\.pdf|Administrative%20Order%202025-1\\.\\.Administrative%20Order%202025-1\\.\\.pdf|2023-12-07_GenOrd-ProvidingFPDCounselin821Cases\\.pdf|General%20Order%202021-12\\.pdf|General%20Order%202021-1%20%28HSDs%29\\.pdf|2019-0917%20ARWD%20GO%202019-3%20weapons%20in%20court%20facilities\\.pdf|2018-0203%20ARWD%20GO%202018-1%20Cross%20District%20Designation\\.pdf|general-ordes/(?:19_1|42|7_0|41|39|40|32|38|34|24|15)\\.pdf)|file/(?:generalorder2024-05pdf|generalorder2024-030pdf|generalorder2024-020pdf))$"
+        "match": "^/sites/arwd/files/(?:General%20Order%20No.%202026-03\\.pdf|2025-04_CaseReassignment-to-JudgeSingleton_10-1-25\\.pdf|Administrative%20Order%202025-1\\.\\.Administrative%20Order%202025-1\\.\\.pdf|2023-12-07_GenOrd-ProvidingFPDCounselin821Cases\\.pdf|General%20Order%202021-12\\.pdf|General%20Order%202021-1%20%28HSDs%29\\.pdf|2019-0917%20ARWD%20GO%202019-3%20weapons%20in%20court%20facilities\\.pdf|2018-0203%20ARWD%20GO%202018-1%20Cross%20District%20Designation\\.pdf|general-ordes/(?:19_1|42|7_0|41|39|40|32|38|34|24|15)\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.arwd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.arwd.uscourts.gov/sites/arwd/files/GeneralOrder_2024-05.pdf",
+          "https://www.arwd.uscourts.gov/sites/arwd/files/GeneralOrder_2024-03_0.pdf",
+          "https://www.arwd.uscourts.gov/sites/arwd/files/GeneralOrder_2024-02_0.pdf"
+        ]
       }
     },
     {
@@ -174,7 +186,19 @@
     {
       "url": "https://www.arwd.uscourts.gov/sites/arwd/files/VTC%20consent%20form%20MJ.pdf",
       "reason": "Blank consent form, not a standing or practice order."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/file/generalorder2024-05pdf",
+      "reason": "Drupal attachment wrapper; the actual linked PDF is listed as a manual source on this index page."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/file/generalorder2024-030pdf",
+      "reason": "Drupal attachment wrapper; the actual linked PDF is listed as a manual source on this index page."
+    },
+    {
+      "url": "https://www.arwd.uscourts.gov/file/generalorder2024-020pdf",
+      "reason": "Drupal attachment wrapper; the actual linked PDF is listed as a manual source on this index page."
     }
   ],
-  "quirks": "The Drupal judge-information menu lists active judges only; senior judges Dawson and Holmes have separate official profile pages. Brooks, Fowlkes, and Ford have individual forms pages with the linked practice documents; other checked judge profiles had no linked judge-specific orders. General Orders mixes active practice orders with administrative, appointment, holiday, and historical entries; 2026-03 expressly replaces 2019-3, and the index itself notes 2018-2 was abrogated by 2021-12."
+  "quirks": "The Drupal judge-information menu lists active judges only; senior judges Dawson and Holmes have separate official profile pages. Brooks, Fowlkes, and Ford have individual forms pages with the linked practice documents; other checked judge profiles had no linked judge-specific orders. General Orders mixes active practice orders with administrative, appointment, holiday, and historical entries; 2026-03 expressly replaces 2019-3, and the index itself notes 2018-2 was abrogated by 2021-12. The 2024-02/03/05 index links resolve to Drupal attachment pages; sources.json lists their actual PDF attachments manually."
 }
