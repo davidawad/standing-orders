@@ -1,0 +1,116 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "caeb",
+  "robots": {
+    "url": "https://www.caeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.caeb.uscourts.gov/Index",
+      "read": {
+        "kind": "links",
+        "match": "^/Judges/[A-Za-z]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.caeb.uscourts.gov/LocalRulesAndGeneralOrders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.caeb.uscourts.gov/documents/Forms/LocalRules/LBR%20April%202026%20FINAL%20FOR%20POSTING.pdf",
+          "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.26-04.pdf",
+          "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.26-03.pdf",
+          "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.03-04.pdf",
+          "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.00-03.pdf",
+          "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/General%20Order%2023-06.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8712-christopher-d-jaime",
+      "url": "https://www.caeb.uscourts.gov/Judges/Jaime",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.caeb.uscourts.gov/documents/Forms/Misc/ZoomGov%20Protocols.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8714-rene-lastreto-ii",
+      "url": "https://www.caeb.uscourts.gov/Judges/Lastreto",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.caeb.uscourts.gov/documents/Forms/Misc/LastretoVideoConferencingTips.pdf",
+          "https://www.caeb.uscourts.gov/documents/forms/misc/Joint_PreTrial_Order.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14450-jennifer-e-niemann",
+      "url": "https://www.caeb.uscourts.gov/Judges/Niemann",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.caeb.uscourts.gov/documents/Forms/Misc/NiemannVideoConferencingTips.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-corrine-bielejeski",
+      "url": "https://www.caeb.uscourts.gov/Judges/Bielejeski",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jamie-dreher",
+      "url": "https://www.caeb.uscourts.gov/Judges/Dreher",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8713-christopher-m-klein",
+      "url": "https://www.caeb.uscourts.gov/Judges/Klein",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.caeb.uscourts.gov/documents/Forms/LocalRules/REDLINED%20LBR%20April%202026%20FINAL%20FOR%20POSTING.pdf",
+      "reason": "Redlined duplicate of current April 2026 local rules; the clean current rules are fetched."
+    },
+    {
+      "url": "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.26-05.pdf",
+      "reason": "County assignment and division administration, not a practice requirement."
+    },
+    {
+      "url": "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.26-06.pdf",
+      "reason": "Temporary Bankruptcy Noticing Center service interruption."
+    },
+    {
+      "url": "https://www.caeb.uscourts.gov/documents/Forms/GeneralOrders/GO.26-08.pdf",
+      "reason": "Abrogates temporary General Order 26-07; no standing practice rule."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court has no robots.txt (404); the absent file imposes no disallow rule, and fetch uses the 2-second default. The judges menu is embedded in /Index and lists current sitting judges. Judge pages are ordinary HTML and use stable /Judges/<Name> URLs. Most practices are court-wide and shared links; Lastreto and Niemann additionally publish judge-specific video conferencing tips. The General Orders page mixes current practice rules with administrative and historical orders; the manual URL list records the current practice documents selected."
+}
