@@ -23,83 +23,94 @@
 :END:
 
 * Summary
-The order requires highly sensitive documents to be filed and served outside the court’s electronic filing system under protected handling procedures. A party must obtain leave, support the request, serve the proposed document, and follow the order’s secure filing and redaction steps.
-
+Highly sensitive documents (HSDs) must be filed and served in paper form or on a secure electronic device, after the filer obtains court leave. The request must explain why HSD handling is warranted, include a good-faith certification and proposed order, and be served on the other parties outside CM/ECF. Unless the court orders otherwise, the filing party must file a redacted copy within seven days; electronic media must meet specified encryption and access-control requirements.
 * Rules
-** HSD filing must use paper or secure device
+** HSDs filed and served outside ordinary electronic filing
 :PROPERTIES:
-:RULE_ID: hsd-filing-method
+:RULE_ID: hsd-non-electronic-filing
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:LOCATOR: p. 1
+:LOCATOR: introductory order, p. 1
 :END:
 #+begin_quote
-IT IS ORDERED that HSDs will be filed and served in paper form (or, if digital media, on a secure electronic device, such as a flash drive), in accordance with this General Order, and will be maintained by the clerk’s office in a secure filing system that is separate from the court’s electronic filing system.
+HSDs will be filed and served in paper form (or, if digital media, on a secure electronic device, such as a flash drive), in accordance with this General Order
 #+end_quote
-File and serve highly sensitive documents on paper or a secure electronic device; the clerk maintains them outside CM/ECF.
+File and serve an HSD on paper or on a secure electronic device under this order.
 
 ** Obtain leave before filing an HSD
 :PROPERTIES:
-:RULE_ID: hsd-leave
+:RULE_ID: hsd-leave-before-filing
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: motion-brief
-:CONDITION: party seeks to file an HSD
-:LOCATOR: § 2(a), p. 3
+:APPLIES_TO: motion-for-leave
+:CONDITION: seeking to file an HSD
+:LOCATOR: § 2(a), p. 2
 :END:
 #+begin_quote
 A party seeking to file an HSD must, before such filing, seek leave of the court for such filing in the manner provided in paragraph 2(b).
 #+end_quote
-Seek leave before filing material as an HSD.
+Seek the court's leave before filing an HSD.
 
-** Certify good-faith HSD belief
+** Certify good-faith belief that material meets HSD definition
 :PROPERTIES:
 :RULE_ID: hsd-good-faith-certification
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: movant
-:APPLIES_TO: motion-brief
-:CONDITION: HSD designation request
-:LOCATOR: § 2(a)(i), p. 3
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § 2(a)(i), p. 2
 :END:
 #+begin_quote
 A request for HSD designation must be accompanied by a certification of the movant’s good-faith belief that the material meets the HSD definition.
 #+end_quote
-The designation request must certify the movant's good-faith belief that the material qualifies.
+Include a certification that the movant in good faith believes the material qualifies as an HSD.
 
 ** Explain why HSD treatment is warranted
 :PROPERTIES:
-:RULE_ID: hsd-justification
+:RULE_ID: hsd-explain-designation
 :TOPIC: sealing
 :MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-brief
-:CONDITION: HSD designation request
-:LOCATOR: § 2(a)(ii), p. 3
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § 2(a)(ii), p. 2
 :END:
 #+begin_quote
 The requesting party must articulate why HSD treatment is warranted, including, as appropriate: the contents of the document; the nature of the investigation or litigation; and the potential consequences to the parties, the public, or national interests, in the event the information contained in the document is accessed or disseminated without authorization.
 #+end_quote
-Explain the document, case context, and potential consequences of unauthorized access as appropriate.
+Explain why HSD treatment is warranted, addressing the listed factors as appropriate.
 
-** Serve proposed HSD without ECF
+** Include proposed order with designation request
 :PROPERTIES:
-:RULE_ID: hsd-service
+:RULE_ID: hsd-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: HSD designation request
+:LOCATOR: § 2(a)(iii), p. 2
+:END:
+#+begin_quote
+The requesting party must include a proposed order that provides the information stated in paragraph 3 below.
+#+end_quote
+Include a proposed order containing the information specified in paragraph 3.
+
+** Serve proposed HSD outside the court's electronic filing system
+:PROPERTIES:
+:RULE_ID: hsd-serve-proposed-document
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:CONDITION: HSD designation request
-:MODIFIES: RCFC 5(b)(2)
-:LOCATOR: § 2(a)(iv), p. 3
+:CONDITION: proposed HSD
+:LOCATOR: § 2(a)(iv), p. 2
 :END:
 #+begin_quote
 The requesting party shall serve the proposed HSD on the other parties by any manner specified in RCFC 5(b)(2), except for service via the court’s electronic filing system.
 #+end_quote
-Serve the proposed HSD on other parties using a method allowed by RCFC 5(b)(2), excluding ECF.
+Serve the proposed HSD on other parties by an RCFC 5(b)(2) method other than CM/ECF.
 
 ** Submit request and proposed HSD in marked sealed envelope
 :PROPERTIES:
@@ -107,88 +118,87 @@ Serve the proposed HSD on other parties using a method allowed by RCFC 5(b)(2), 
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: motion-brief
-:CONDITION: HSD designation request
-:LOCATOR: § 2(b), p. 3
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § 2(b), p. 2
 :END:
 #+begin_quote
-The request and the proposed HSD shall be submitted to the clerk’s office in a sealed envelope marked ‘HIGHLY SENSITIVE DOCUMENT.”
+The request and the proposed HSD shall be submitted to the clerk’s office in a sealed envelope marked ‘HIGHLY SENSITIVE DOCUMENT.” The outside of the envelope shall be affixed with a copy of the HSD’s caption page (with any proposed highly sensitive information redacted).
 #+end_quote
-Submit the request and proposed HSD to the clerk in a sealed envelope marked as highly sensitive.
-
-** Include designation order with each HSD filing
-:PROPERTIES:
-:RULE_ID: hsd-include-order
-:TOPIC: sealing
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CONDITION: filing a document as an HSD
-:LOCATOR: § 4(a), p. 4
-:END:
-#+begin_quote
-A copy of the order granting HSD designation must be included with any document filed as an HSD.
-#+end_quote
-Include the designation order with every HSD filing.
+Submit the request and proposed HSD in a sealed envelope with the required marking and a redacted caption page attached outside.
 
 ** File redacted HSD copy within seven days
 :PROPERTIES:
-:RULE_ID: hsd-redacted-copy
+:RULE_ID: hsd-redacted-copy-deadline
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:VALUE: 7
-:UNIT: days
-:CONDITION: unless the court orders otherwise
+:CONDITION: unless otherwise ordered
 :LOCATOR: § 4(d), p. 4
 :END:
 #+begin_quote
 Unless otherwise ordered by the court, within seven (7) days of filing the HSD, the filing party shall file a copy of the HSD in the court’s electronic filing system, with the highly sensitive information redacted.
 #+end_quote
-Unless otherwise ordered, file a redacted version in CM/ECF within seven days.
+Unless the court orders otherwise, file a copy with highly sensitive information redacted within seven days of filing the HSD.
 
-** Protect HSD content in internal network communications
+** Use compliant encrypted device for electronic HSDs
 :PROPERTIES:
-:RULE_ID: hsd-network-communications
-:TOPIC: sealing
-:MODALITY: prohibits
-:SUBJECT: parties
-:APPLIES_TO: *
-:LOCATOR: § 5, p. 4
-:END:
-#+begin_quote
-Care shall also be taken in internal court communications regarding HSDs, including notes and pre-decisional materials, not to include the protected substance of HSDs in any communication using the internet or a computer connected to a network.
-#+end_quote
-Do not include HSD protected content in networked or internet communications, including internal notes and predecisional materials.
-
-** Use specified security protections for electronic HSDs
-:PROPERTIES:
-:RULE_ID: hsd-device-security
+:RULE_ID: hsd-device-encryption
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:CONDITION: HSD submitted other than on paper
-:LOCATOR: § 6(a)-(c), pp. 4-5
+:CONDITION: filing an HSD other than on paper
+:LOCATOR: § 6(a), p. 4
 :END:
 #+begin_quote
-Unless filing an HSD in paper form, the filing party must use the following protections:
+an encrypted electronic storage device that meets Federal Information Processing Standard (FIPS) 140-2;
 #+end_quote
-For electronic HSDs, use the order's required encryption, PIN, and failed-attempt deletion protections.
+When not filing on paper, use an encrypted electronic storage device meeting FIPS 140-2.
 
-** Contact clerk before filing an HSD
+** Protect electronic HSD device with PIN
 :PROPERTIES:
-:RULE_ID: hsd-advance-contact
+:RULE_ID: hsd-device-pin
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:LOCATOR: § 6, p. 5
+:CONDITION: filing an HSD other than on paper
+:LOCATOR: § 6(b), p. 4
 :END:
 #+begin_quote
-The filing party must contact the clerk’s office in advance of filing an HSD.
+a personal identification number (PIN); and
 #+end_quote
-Contact the clerk before filing an HSD.
+The electronic storage device must be protected by a PIN.
+
+** Device must delete data after more than ten failed access attempts
+:PROPERTIES:
+:RULE_ID: hsd-device-delete-failures
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing an HSD other than on paper
+:LOCATOR: § 6(c), p. 4
+:END:
+#+begin_quote
+a mechanism that deletes the data in the HSD after more than ten (10) failed attempts to access it.
+#+end_quote
+Use a device mechanism that deletes the HSD after more than ten failed access attempts.
+
+** Communicate access PIN separately and contact clerk in advance
+:PROPERTIES:
+:RULE_ID: hsd-pin-and-advance-contact
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing an HSD on electronic media
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+The required access PIN must be communicated to the clerk’s office separately via other secure means such as an encrypted e-mail or secure paper mail. The filing party must contact the clerk’s office in advance of filing an HSD.
+#+end_quote
+Send the PIN separately by a secure method and contact the clerk's office before filing.
 
 * Verification
