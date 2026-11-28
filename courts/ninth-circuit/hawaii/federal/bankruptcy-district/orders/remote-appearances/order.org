@@ -23,10 +23,10 @@
 :END:
 
 * Summary
-This order amends LBR 9074-1 to govern remote participation at evidentiary and non-evidentiary proceedings. Trials and evidentiary hearings default to in-person attendance, with a timely request process for remote access; proceedings without live testimony allow remote audio, and a party may seek remote video by motion.
+The amended rule requires in-person participation at trials and evidentiary hearings absent an exception, while allowing remote participation by request on specified deadlines. Non-evidentiary proceedings allow remote audio participation by default and public audio access, subject to court direction.
 
 * Rules
-** In-person appearance default at trials and evidentiary hearings
+** In-person attendance at trials and evidentiary hearings
 :PROPERTIES:
 :RULE_ID: evidentiary-in-person
 :TOPIC: remote-appearance
@@ -38,10 +38,11 @@ This order amends LBR 9074-1 to govern remote participation at evidentiary and n
 #+begin_quote
 Unless the court orders otherwise, participants (counsel, parties, and witnesses) shall appear in person in the courtroom.
 #+end_quote
-Participants appear in person unless the court orders otherwise.
-** Remote participation may be requested for good cause
+Participants must appear in person unless the court orders otherwise.
+
+** Remote participation may be requested for good cause or off-island participants
 :PROPERTIES:
-:RULE_ID: evidentiary-remote-request
+:RULE_ID: remote-request-eligible
 :TOPIC: remote-appearance
 :MODALITY: permits
 :SUBJECT: parties
@@ -51,27 +52,43 @@ Participants appear in person unless the court orders otherwise.
 #+begin_quote
 However, the court will consider remote audio or video participation for individuals not physically located on the Island of Oahu or for other good cause.
 #+end_quote
-The court will consider remote participation for people off Oahu or for other good cause.
-** Remote request and objection deadlines
+The court considers remote audio or video participation on these grounds.
+
+** File evidentiary remote request 28 days before hearing
 :PROPERTIES:
-:RULE_ID: evidentiary-remote-deadlines
+:RULE_ID: remote-request-deadline
 :TOPIC: remote-appearance
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: *
-:VALUE: 28
+ :VALUE: 28
 :UNIT: days
 :ANCHOR: hearing
 :RELATION: before
 :LOCATOR: LBR 9074-1(a)
 :END:
 #+begin_quote
-Requests for remote participation must be filed no later than 28 days before the trial or hearing and include a statement that the individual has the technical means to participate remotely and will be available for a pretrial test of the connection. Objections to an individual’s remote participation must be filed within 7 days after the request is filed.
+Requests for remote participation must be filed no later than 28 days before the trial or hearing and include a statement that the individual has the technical means to participate remotely and will be available for a pretrial test of the connection.
 #+end_quote
-File a supported remote request at least 28 days before the event; objections are due within seven days after the request.
-** Remote access to evidentiary proceedings limited
+The request must be timely and state technical capacity and availability for a pretrial connection test.
+
+** Objection deadline for remote participation request
 :PROPERTIES:
-:RULE_ID: evidentiary-remote-access
+:RULE_ID: remote-objection-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 9074-1(a)
+:END:
+#+begin_quote
+Objections to an individual’s remote participation must be filed within 7 days after the request is filed.
+#+end_quote
+Object within seven days after the request.
+
+** Limit remote access to evidentiary hearings
+:PROPERTIES:
+:RULE_ID: remote-access-limits
 :TOPIC: remote-appearance
 :MODALITY: prohibits
 :SUBJECT: parties
@@ -81,10 +98,11 @@ File a supported remote request at least 28 days before the event; objections ar
 #+begin_quote
 Remote access (audio or video) to any trial or evidentiary hearing is limited to the parties and remote connection information will be provided only to the participants.
 #+end_quote
-Only parties may access trials or evidentiary hearings remotely; connection information is provided only to participants.
-** Remote audio option at non-evidentiary hearings
+Only parties may remotely access these proceedings; connection details go only to participants.
+
+** Remote audio option for non-evidentiary proceedings
 :PROPERTIES:
-:RULE_ID: non-evidentiary-remote-audio
+:RULE_ID: nonevidentiary-remote-audio
 :TOPIC: remote-appearance
 :MODALITY: permits
 :SUBJECT: parties
@@ -94,49 +112,35 @@ Only parties may access trials or evidentiary hearings remotely; connection info
 #+begin_quote
 Unless the court directs otherwise, parties and their counsel in proceedings without live testimony have the option to appear in person in the courtroom or to participate via a remote audio connection. No court approval is required.
 #+end_quote
-Parties and counsel may appear in person or remotely by audio without court approval in proceedings without live testimony.
-** Public audio access at non-evidentiary hearings
+Remote audio participation is an available option without advance approval.
+
+** Public audio access and hearing notice information
 :PROPERTIES:
-:RULE_ID: non-evidentiary-public-audio
+:RULE_ID: public-audio-hearing-notice
 :TOPIC: remote-appearance
-:MODALITY: permits
-:SUBJECT: parties
+:MODALITY: default
+:SUBJECT: court
 :APPLIES_TO: *
 :LOCATOR: LBR 9074-1(b)
 :END:
 #+begin_quote
-Public audio access is permitted in all matters other than trials or evidentiary hearings unless the court directs otherwise.
+Public audio access is permitted in all matters other than trials or evidentiary hearings unless the court directs otherwise. Remote connection information shall be posted on the court website and shall be provided in any notice of the hearing.
 #+end_quote
-The public may access audio in matters other than trials or evidentiary hearings unless directed otherwise.
-** Post remote details and include them in hearing notice
-:PROPERTIES:
-:RULE_ID: remote-information
-:TOPIC: remote-appearance
-:MODALITY: requires
-:SUBJECT: court
-:APPLIES_TO: *
-:LOCATOR: LBR 9074-1
-:END:
-#+begin_quote
-Remote connection information shall be posted on the court website and shall be provided in any notice of the hearing.
-#+end_quote
-Post connection information on the court site and include it in hearing notices.
-** Request remote video for non-evidentiary hearing
+The court provides remote connection information in hearing notices and online; public access is audio except as stated.
+
+** Request video for non-evidentiary hearing 14 days ahead
 :PROPERTIES:
 :RULE_ID: non-evidentiary-video-request
 :TOPIC: remote-appearance
 :MODALITY: permits
 :SUBJECT: parties
 :APPLIES_TO: motion-brief
-:VALUE: 14
-:UNIT: days
-:ANCHOR: hearing
-:RELATION: before
 :LOCATOR: LBR 9074-1(b)
 :END:
 #+begin_quote
-For good cause, a party may request a remote video appearance by filing a motion at least 14 days prior to the hearing. If granted, any public access to the video hearing would be limited to audio.
+For good cause, a party may request a remote video appearance by filing a motion at least 14 days prior to the hearing.
 #+end_quote
-A party may move for remote video for good cause at least 14 days before; public access, if granted, is audio only.
+A party may move for video appearance at least fourteen days before the hearing.
+
 
 * Verification
