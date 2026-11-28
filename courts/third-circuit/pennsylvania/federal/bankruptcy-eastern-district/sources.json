@@ -1,0 +1,128 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "paeb",
+  "robots": {
+    "url": "https://www.paeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.paeb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8933-ashely-m-chan",
+      "url": "https://www.paeb.uscourts.gov/content/judicial-practices-and-procedures-chief-judge-ashely-m-chan",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.paeb.uscourts.gov/sites/paeb/files/judgechanpracsproc.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8937-patricia-m-mayer",
+      "url": "https://www.paeb.uscourts.gov/content/judicial-practices-and-procedures-patricia-m-mayer",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.paeb.uscourts.gov/sites/paeb/files/PMMPracsProcs%20083126%20rev.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-derek-j-baker",
+      "url": "https://www.paeb.uscourts.gov/content/judicial-practices-and-procedures-judge-derek-j-baker",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.paeb.uscourts.gov/sites/paeb/files/DJBPracsProcs%20revised%20as%20of%202.24.26.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.paeb.uscourts.gov/standing-orders-listings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.paeb.uscourts.gov/sites/paeb/files/Misc%20Order%20-%20Electronic%20Signatures%20-%203-20-20_231113_222720%20%281%29.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/Standing%20Order%20MP26-3004%20-%20extend%20response%20ddl%20of%204004-3c%20and%20d%201.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/Miscellaneous%20Order%20-%20LBR%203022-1%20-%2012-15-17.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/Invol%20Petition%20Standing%20Amended%20Order%20-%20Misc%2017-3006%20-%207-31-17.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/MISC.%20NO.%2026-3005%20%28signed%29.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/Miscellaneous%20Order%20-%2018-3001.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/Standing%20Order%20M053009.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/LR%205005-7%28b%29%20Order.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/M-15-3008%20Procedures%20Relating%20to%20Unpaid%20Filing%20Fees.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/StandingOrderTranscript.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/Miscellaneous%20Order%20-%20Service%20of%20Amended%20Ch%2013%20Plans%20-%2012-15-17.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/M-22-03006%20Bifurcated%20Fees%20Disclosure%20rev%20093022.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/M-22-03003_Termination%20of%20Wage%20Orders%20at%20Conclusion%20of%20Chapter%2013%20Case_040822.pdf",
+          "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/Standing%20Order%20Misc.%20No.%2094-1001-14.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/Miscellaneous%20Order%20-18-3004.pdf",
+      "reason": "Explicitly titled rescinded standing orders."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/Procedures%20for%20Investment%20of%20Registry%20Funds%20-%20Misc%2016-3008%20-%2010-7-16.pdf",
+      "reason": "Court registry fund investment administration, not case practice."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/ProSeInvol.pdf",
+      "reason": "Fetched the amended order; older linked copy excluded as a duplicate."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/Security%20Cameras.pdf",
+      "reason": "Court facility security policy, not a case practice requirement."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/M-09-3008_DepositofFundsRec.pdf",
+      "reason": "Registry fund administration, not a case practice requirement."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/PROCEDURE%20FOR%20REFUNDS%20_08-3016.pdf",
+      "reason": "Electronic fee-refund administration, not a case practice requirement."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/M-07-3006.pdf",
+      "reason": "Old interim-rule amendment now addressed by current local rules."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/local_rules/PayAdvices.pdf",
+      "reason": "Old interim-rule amendment now addressed by current local rules."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/AMENDMENT%203%20TO%20STANDING%20ORDER%20M-03-3005.pdf",
+      "reason": "Older electronic filing amendment superseded by later published amendments and current local rules."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/Amendment2.StandingOrder.10.19.2004_signed.pdf",
+      "reason": "Older electronic filing amendment superseded by later published amendments and current local rules."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/StandingOrder033011.pdf",
+      "reason": "Older electronic filing amendment superseded by later published amendments and current local rules."
+    },
+    {
+      "url": "https://www.paeb.uscourts.gov/sites/paeb/files/general-ordes/StandingOrder1.pdf",
+      "reason": "Base electronic filing order superseded by later published amendments and current local rules."
+    }
+  ],
+  "quirks": "Drupal HTML pages expose stable direct judge links from Chambers Information. Each sitting judge has a separate published practices PDF linked from a judge-specific page; capture that PDF directly. Standing Orders Listings mixes current orders, duplicates, administrative matters, rescinded orders, and older rule amendments. The site robots.txt specifies Crawl-delay: 10 seconds. No case-number initials were present in checked court pages or practice PDFs."
+}
