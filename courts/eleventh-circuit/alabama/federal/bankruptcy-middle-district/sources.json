@@ -1,0 +1,82 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "almb",
+  "robots": {
+    "url": "https://www.almb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.almb.uscourts.gov/chambers-information",
+      "read": {
+        "kind": "links",
+        "match": "^/content/honorable-(bess-m-parrish-creswell|christopher-l-hawkins)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8664-bessie-mae-parrish-creswell",
+      "url": "https://www.almb.uscourts.gov/chambers-procedures-judge-creswell",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/almb/files/Chambers_Procedures-updated-November-2023\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-l-hawkins",
+      "url": "https://www.almb.uscourts.gov/chambers-procedures-judge-hawkins",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/almb/files/CLH%20Chambers%20Procedures%20with%20sample%20affidavit%20111623\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.almb.uscourts.gov/2026-administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.almb.uscourts.gov/sites/almb/files/Admin_Order_2026-3_As_Amended%2C-03-03-2026.pdf",
+          "https://www.almb.uscourts.gov/sites/almb/files/Administrative%20Order%202026-10.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.almb.uscourts.gov/2018-administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.almb.uscourts.gov/sites/almb/files/2018-18_Amended_Order_Governing_Procedures_in_Cases_Under_Chapter%2013.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.almb.uscourts.gov/2020-administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.almb.uscourts.gov/sites/almb/files/Admin%20Order%202020-14.pdf",
+          "https://www.almb.uscourts.gov/sites/almb/files/2020-16%20Order%20Governing%20Announcements%20of%20Settlements%20and%20Agreed%20Continuances%20For%20All%20Cases.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.almb.uscourts.gov/local-rules-and-administrative-orders",
+      "reason": "The page links current local rules and the administrative-order archive; neither is itself a standing/general order index, so the archive pages were checked separately."
+    },
+    {
+      "url": "https://www.almb.uscourts.gov/adminorders",
+      "reason": "Archive index only; yearly order listings are reviewed for practice orders, while bond, budget, appointment, fee, and vacated emergency orders are skipped."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site uses Drupal clean URLs. Its robots.txt sets Crawl-delay: 10. Requests using a Mozilla user-agent may be rejected; curl's default user-agent succeeds. Judge procedure pages link directly to PDFs. The active roster currently has Judge Bess M. Parrish Creswell and Judge Christopher L. Hawkins; CourtListener still lists William R. Sawyer, who is no longer on the court's chambers page."
+}
