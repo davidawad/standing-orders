@@ -1,0 +1,121 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "akd",
+  "robots": {
+    "url": "https://www.akd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.akd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "236-ralph-r-beistline",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "466-timothy-mark-burgess",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1215-sharon-louise-gleason",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1489-hezekiah-russel-holland",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9011-scott-oravec",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aaron-peterson",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kyle-reardon",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9012-matthew-mccrary-scoble",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2898-john-w-sedwick",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2979-james-keith-singleton-jr",
+      "url": "https://www.akd.uscourts.gov/contacts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.akd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "(25-12|25-13|23-06_MGO|21-02_HSD|23-01_MGO|26-02|26-03|25-15|25\\.05|20-26|20-16|13-03).*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [],
+  "needs_browser": false,
+  "quirks": "The court lists every sitting judge and case-number initials together on /judges-info; /contacts is the stable shared chambers contact page. No judge-specific standing-order or chambers-procedure pages are published from the judge listings. The General Orders index mixes current court-practice orders with administrative and historical entries; its 12 current orders are enumerated manually. Temporary or superseded orders and administrative notices are omitted. Respect the 10-second robots crawl delay."
+}
