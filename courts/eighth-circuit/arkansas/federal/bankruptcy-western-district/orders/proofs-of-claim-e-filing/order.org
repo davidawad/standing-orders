@@ -26,4 +26,190 @@
 
 * Rules
 
+** Do not include postpetition interest in claim amount
+:PROPERTIES:
+:RULE_ID: claim-no-postpetition-interest
+:TOPIC: other
+:PROPOSED_TOPIC: proof-of-claim-content
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:CASE_TYPES: bankruptcy
+:LOCATOR: 1
+:END:
+#+begin_quote
+a creditor
+must not include post-petition interest, notwithstanding a good faith and accurate belief that
+the claim is oversecured so as to give rise to a right to payment of post-petition interest or that
+the creditor is entitled to adequate protection.
+#+end_quote
+The amount stated in section 4 of Official Form 10 excludes postpetition interest.
+
+** Limit claim exhibits to necessary support and clearly mark excerpts
+:PROPERTIES:
+:RULE_ID: claim-exhibits-limited
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:CASE_TYPES: bankruptcy
+:LOCATOR: 2; II.3
+:END:
+#+begin_quote
+the court encourages creditors to
+file with the proof of claim only those attachments that are necessary to show the basis for
+the amount of the claim, the basis for any secured claim, and documents that clearly establish
+a perfected security interest
+#+end_quote
+Include only attachments needed to substantiate the amount, secured status, and perfection. An excerpt must be identified and the complete exhibit made available on request.
+
+** Combine claim exhibits in same PDF unless over 15 scanned pages
+:PROPERTIES:
+:RULE_ID: claim-pdf-attachments
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:CASE_TYPES: bankruptcy
+:VALUE: 15
+:UNIT: pages
+:CONDITION: exception when scanned documents exceed this total
+:LOCATOR: II.3
+:END:
+#+begin_quote
+A creditor should include all exhibits to a
+proof of claim in the same PDF document with the proof of claim (and hence not use the
+attachment feature in ECF) unless the total number of pages created by scanning documents
+exceeds 15 pages.
+#+end_quote
+Combine exhibits in the claim PDF; the exception applies when scanning would produce more than 15 pages.
+
+** Include required signature indication on electronically filed claims
+:PROPERTIES:
+:RULE_ID: claim-signature
+:TOPIC: other
+:PROPOSED_TOPIC: proof-of-claim-content
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:CASE_TYPES: bankruptcy
+:LOCATOR: 3; II.1, II.4
+:END:
+#+begin_quote
+Proofs of Claim, Transfers of Claim, or other pleadings
+electronically filed should contain an image of any signature(s) therein or indicate the
+signature by putting "Isl" and the name of the signatory where the original signature occurs.
+#+end_quote
+Electronic claims and transfers must show the signature image or “/s/” name. A proof of claim must also carry the Official Form 10 fraud penalty admonition.
+
+** Transfer of claim states claim-register numbers
+:PROPERTIES:
+:RULE_ID: transfer-claim-numbers
+:TOPIC: other
+:PROPOSED_TOPIC: proof-of-claim-content
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: 5; II.2
+:END:
+#+begin_quote
+A transfer of a claim for which a proof of claim has been filed shall state the claim number(s), as shown in this court's ECF Claims Register, for the transferred claim. For Chapter 13 cases, the claim number, as shown by the Chapter 13 Trustee's records, shall also be stated on the transfer of claim.
+#+end_quote
+State the ECF Claims Register claim number; for Chapter 13, include the trustee’s claim number too.
+
+** Authorize electronic claim filing and signature
+:PROPERTIES:
+:RULE_ID: claim-filing-authorization
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-security
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: 7
+:END:
+#+begin_quote
+No person or entity shall cause a proof of claim or transfer of claim to be filed electronically
+without the express authorization of the individual whose signature or "Isl name" appears on the
+electronically filed document and the entity on whose behalf the document is being filed.
+#+end_quote
+The responsible signer and creditor entity must expressly authorize electronic filing.
+
+** Filer certifies authority and identity when filing
+:PROPERTIES:
+:RULE_ID: claim-filer-certification
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-security
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: 7
+:END:
+#+begin_quote
+that individual certifies that ( 1) he or she is authorized to file the proof of claim
+or transfer of claim by the entity on whose behalf the document is being filed, (2) the creditor is
+the same entity stated on that individual's application to use the CM/ECF system, and (3) the
+individual whose signature appears on the proof of claim or transfer of claim has authorized the
+filing of that document.
+#+end_quote
+The filer certifies their filing authority, creditor identity, and signer authorization.
+
+** Do not allow another person to use assigned filing password
+:PROPERTIES:
+:RULE_ID: claim-password-security
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-security
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: 7; Exhibit A, Filer Registration Form
+:END:
+#+begin_quote
+No individual registered to use the ECF system to file only proofs of
+claim and transfers of claims shall knowingly permit or cause to permit the password assigned to
+that individual to be utilized by any other person.
+#+end_quote
+A registered filer must not knowingly share or permit another person to use the assigned password.
+
+** Notify court immediately if filer password may be compromised
+:PROPERTIES:
+:RULE_ID: claim-password-compromise
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-security
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Exhibit A, Filer Registration Form, ¶ 1
+:END:
+#+begin_quote
+If any reason exists to suspect the password has been compromised
+in any way, it is the duty and responsibility of the Filer to notify the court immediately.
+#+end_quote
+Immediately notify the court if the filer suspects password compromise.
+
+** Update notice address when creditor address differs
+:PROPERTIES:
+:RULE_ID: claim-notice-address
+:TOPIC: other
+:PROPOSED_TOPIC: proof-of-claim-content
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: II.5
+:END:
+#+begin_quote
+If the address used by the Clerk to mail notices to a Creditor is not
+the address to which the Creditor desires that notices be sent concerning a proof of claim,
+including objections to that claim, the Creditor should (1) direct a Filer for that creditor to create
+a new creditor record in the course of filing the EPOC and (2) flag the fact that name and/or
+address have been changed in the Remarks block on the screen for recording information about
+the claim.
+#+end_quote
+A creditor can direct the filer to create a new creditor record and flag a changed address to route claim notices correctly.
+
 * Verification
