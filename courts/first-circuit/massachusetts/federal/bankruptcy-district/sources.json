@@ -1,0 +1,66 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mab",
+  "robots": {
+    "url": "https://www.mab.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 2
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mab.uscourts.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8824-elizabeth-d-katz",
+      "url": "https://www.mab.uscourts.gov/case-administration-and-courtroom-staff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8825-christopher-j-panos",
+      "url": "https://www.mab.uscourts.gov/case-administration-and-courtroom-staff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8822-janet-bostwick",
+      "url": "https://www.mab.uscourts.gov/case-administration-and-courtroom-staff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.mab.uscourts.gov/bankruptcy-court-local-rules-orders-forms",
+      "read": {
+        "kind": "links",
+        "match": "/current-standing-orders$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mab.uscourts.gov/current-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "Standing%20Order%202025-0[1-3].*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [],
+  "needs_browser": false,
+  "quirks": "The homepage lists sitting bankruptcy judges. Individual chambers pages are not published; the case-administration page identifies the judges and courtroom staff. Current Standing Orders lists three direct PDF links. The court edge rejected direct curl requests, but standing-orders fetch retrieved all PDFs. robots.txt returned a rejection page to this pod; the configured fetch delay is the repository default of 2 seconds."
+}
