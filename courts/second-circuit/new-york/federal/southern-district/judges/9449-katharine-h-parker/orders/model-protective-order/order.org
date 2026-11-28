@@ -17,13 +17,141 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The model order governs confidential discovery, limits disclosure and use, protects personal information and privilege, and restricts use of public AI systems for protected information.
 
 * Rules
+** Use confidential material only in the action
+:PROPERTIES:
+:RULE_ID: confidential-use
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The Confidential Information disclosed will be held and used by the person receiving such information solely for use in connection with the action.
+#+end_quote
+Limit use to this action.
+
+** Make good-faith effort to resolve confidentiality disputes
+:PROPERTIES:
+:RULE_ID: confidential-dispute
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+counsel shall make a good faith effort to resolve the dispute
+#+end_quote
+Seek Court resolution if conferral does not resolve it.
+
+** Limit confidential disclosure to authorized recipients and obtain signed agreement
+:PROPERTIES:
+:RULE_ID: confidential-access
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶¶ 4–5
+:END:
+#+begin_quote
+Prior to disclosing or displaying the Confidential Information to any person, counsel must:
+#+end_quote
+Before disclosure, inform recipient of restrictions and require signed agreement.
+
+** Securely store and disclose PII only to authorized persons; notify of breach
+:PROPERTIES:
+:RULE_ID: pii-security
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+Any Personally Identifying Information (“PII”) (e.g., social security numbers, financial account numbers, passwords, and information that may be used for identity theft) exchanged in discovery shall be maintained by the receiving party in a manner that is secure and confidential and shared only with authorized individuals in a secure manner.
+#+end_quote
+Notify producer immediately of any breach and cooperate to remedy it.
+
+** Do not use open AI systems with confidential information absent written permission
+:PROPERTIES:
+:RULE_ID: confidential-ai
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+Absent notice to and written permission from the producing party, any person or entity authorized to have access to Confidential Information under the terms of this Order shall not (a) use or employ any “open system” AI application
+#+end_quote
+Private closed-system AI may be used subject to other rules and ethical obligations.
+
+** Inadvertent production does not waive privilege
+:PROPERTIES:
+:RULE_ID: no-waiver
+:TOPIC: protective-orders
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9
+:END:
+#+begin_quote
+whether inadvertent or otherwise, shall not constitute a waiver of the privilege
+#+end_quote
+This applies in federal or state proceedings.
+
+** Confidential designation does not presume sealing
+:PROPERTIES:
+:RULE_ID: no-seal-presumption
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+there is no presumption that such information shall be filed with the Court under seal.
+#+end_quote
+Follow Court sealing procedures.
+
+** Return or destroy confidential information within thirty days after final judgment
+:PROPERTIES:
+:RULE_ID: return-confidential
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 11
+:END:
+#+begin_quote
+At the conclusion of litigation, Confidential Information and any copies thereof shall be promptly (and in no event later than 30 days after entry of final judgment
+#+end_quote
+Return or certify destruction, with counsel permitted to retain protected work files.
+
+** Disclosure permitted if required by law or valid subpoena
+:PROPERTIES:
+:RULE_ID: law-required-disclosure
+:TOPIC: protective-orders
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 12
+:END:
+#+begin_quote
+Nothing herein shall preclude the parties from disclosing material designated to be Confidential Information if otherwise required by law or pursuant to a valid subpoena.
+#+end_quote
+Disclosure required by law or valid subpoena remains allowed.
 
 * Verification
