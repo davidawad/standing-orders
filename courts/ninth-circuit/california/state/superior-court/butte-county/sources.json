@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-butte",
+  "robots": {
+    "url": "https://www.butte.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.butte.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.butte.courts.ca.gov/forms-filing/local-rules-and-forms",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.butte.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/general/bcsc-2026-ao-01-order-2026-court-assignments\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.butte.courts.ca.gov/system/files/local-rules/local-rules-january-2026-final-edit_san.pdf",
+      "reason": "Local rules are not a standalone order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. Judicial Assignments page links the current 2026 Order for Judicial Assignments; that order is fetched at orders/2026-court-assignments. The assignment order also lists commissioners, but they are subordinate judicial officers and not judges for this roster unit. Local Rules & Forms page has no separate chambers-procedure index. robots.txt has no crawl delay."
+}
