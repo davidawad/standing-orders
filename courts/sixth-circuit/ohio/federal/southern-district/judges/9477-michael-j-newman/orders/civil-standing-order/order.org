@@ -17,13 +17,322 @@
 :REVISED: 2025-08-27
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Counsel and parties must follow the local civil rules and the order’s pretrial, discovery, motion, and trial procedures. The order sets deadlines and requirements for Rule 26(f) reports, discovery disputes, motions, evidence, trial submissions, and courtroom conduct. It also prohibits AI use in court filings and requires prompt notice if such use is discovered.
 
 * Rules
+** Follow the local civil rules
+:PROPERTIES:
+:RULE_ID: follow-local-rules
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § I.a, p. 3
+:END:
+#+begin_quote
+The Local Civil Rules of the United States District Court for the Southern District of Ohio, including the Introductory Statement on Civility, shall be strictly adhered to by all parties and counsel appearing before the undersigned and will be strictly enforced by the Court.
+#+end_quote
+Parties and counsel must comply with the local civil rules and civility statement.
 
-* Verification
+** Participate in the preliminary pretrial conference
+:PROPERTIES:
+:RULE_ID: preliminary-conference-participation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.a.i, p. 3
+:END:
+#+begin_quote
+All pro se parties must participate in the preliminary pretrial conference. Parties represented by counsel need only appear at the preliminary pretrial conference through their “trial attorney” (defined in S.D. Ohio Civ. R. 83.4(a)).
+#+end_quote
+Pro se parties must attend, and represented parties must appear through trial counsel.
+
+** Confer and jointly prepare the Rule 26(f) report
+:PROPERTIES:
+:RULE_ID: prepare-rule-26f-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.b, p. 4
+:END:
+#+begin_quote
+Prior to the preliminary pretrial conference, the parties shall confer as required by Fed. R. Civ. P. 26(f) and jointly prepare a Rule 26(f) report for filing.
+#+end_quote
+The parties must confer and prepare the report jointly before the preliminary conference.
+
+** File the Rule 26(f) report at least seven days before the conference
+:PROPERTIES:
+:RULE_ID: rule-26f-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: § II.b.iii, p. 5
+:END:
+#+begin_quote
+The Rule 26(f) report of the parties shall be filed at least 7 days prior to the date of the pretrial scheduling conference.
+#+end_quote
+The report must be filed no later than seven days before the scheduling conference.
+
+** Obtain a court order to change a scheduling deadline
+:PROPERTIES:
+:RULE_ID: amend-scheduling-deadline
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.c, p. 6
+:END:
+#+begin_quote
+No deadline set in the Scheduling Order shall be extended, amended, or continued in the absence of a Court Order issued upon good cause shown.
+#+end_quote
+Agreement between the parties alone does not change a scheduling deadline; good cause and a court order are required.
+
+** Complete discovery by the discovery deadline
+:PROPERTIES:
+:RULE_ID: complete-discovery-by-deadline
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § IV.a, p. 7
+:END:
+#+begin_quote
+No discovery from any source shall be requested or received, or any depositions occur, after the discovery deadline. All discovery must be completed, not just requested, by the discovery deadline.
+#+end_quote
+Discovery must be completed by the deadline; seeking or receiving discovery afterward is barred absent leave to amend the deadline.
+
+** Exhaust extrajudicial resolution and attend an informal conference before discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-dispute-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § IV.b, p. 8
+:END:
+#+begin_quote
+The parties may jointly request an informal discovery dispute conference with the assigned magistrate judge only after exhausting all extrajudicial means 3 to resolve the dispute. See S.D. Ohio Civ. R. 37.1. In the absence of extraordinary circumstances, no discovery motion -- such as a motion to compel or a motion for a protective order (except for a joint motion for entry of a proposed protective order) -- shall be filed in a case assigned to the undersigned until the parties have participated in an informal discovery dispute conference as set forth in S.D. Ohio Civ. R. 37.1.
+#+end_quote
+The parties must first try to resolve the dispute themselves and, absent extraordinary circumstances, attend the magistrate judge’s conference before filing a discovery motion.
+
+** Append supporting memoranda to the motion
+:PROPERTIES:
+:RULE_ID: attach-supporting-memorandum
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § V.a, p. 9
+:END:
+#+begin_quote
+Memoranda in support of a motion shall be appended directly to the motion and shall not be filed separately on the Court’s CM/ECF docketing system.
+#+end_quote
+Supporting memoranda must be appended to the motion, not filed as separate docket entries.
+
+** Follow the motion briefing schedule
+:PROPERTIES:
+:RULE_ID: motion-briefing-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 21
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § V.b, p. 9
+:END:
+#+begin_quote
+Motions filed under Fed. R. Civ. P. 12 and 56 before the undersigned shall be briefed in the following manner: Plaintiff’s memorandum in opposition is due within 21 days of the filing of the motion to dismiss; the movant’s reply memorandum is due within 14 days of the filing of the opposition memorandum. All other motion, unless otherwise ordered, shall follow the same timeline.
+#+end_quote
+The opposition is due within 21 days after the motion and the reply within 14 days after the opposition, unless otherwise ordered.
+
+** Seek leave before filing evidence under seal
+:PROPERTIES:
+:RULE_ID: leave-to-seal-evidence
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § V.c.iii, p. 11
+:END:
+#+begin_quote
+Leave of court is required before a party may file evidence on the Court’s docket under seal.
+#+end_quote
+A party must obtain leave before filing evidence under seal, including material designated confidential under a protective order.
+
+** Do not use AI to prepare court filings
+:PROPERTIES:
+:RULE_ID: ai-filing-ban
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § VI, pp. 13-14
+:END:
+#+begin_quote
+No attorney for a party, or a pro se party, may use Artificial Intelligence (“AI”) in the preparation of any filing submitted to the Court.
+#+end_quote
+Attorneys and self-represented parties may not use AI to prepare filings submitted to the court.
+
+** Notify the court promptly upon discovering AI use in a filed document
+:PROPERTIES:
+:RULE_ID: report-ai-filing-use
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § VI, p. 13
+:END:
+#+begin_quote
+All parties and their counsel have a duty to immediately inform the Court if they discover the use of AI in any document filed in their case or an opponent’s case.
+#+end_quote
+The parties and counsel must immediately inform the court if they discover AI use in a filing in either side’s case.
+
+** File the joint proposed final pretrial order seven days before the conference
+:PROPERTIES:
+:RULE_ID: joint-final-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: § VIII.b, p. 14
+:END:
+#+begin_quote
+No later than 7 days before the final pretrial conference, the parties shall file a joint proposed final pretrial order using the form attached hereto in Appendix C.
+#+end_quote
+The parties must file a joint proposed final pretrial order using the court’s form at least seven days before the conference.
+
+** Exchange marked exhibits three business days before the final pretrial conference
+:PROPERTIES:
+:RULE_ID: exchange-marked-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: § VIII.c.i, p. 16
+:END:
+#+begin_quote
+Unless otherwise ordered, all exhibits shall be marked and copies of such delivered to all other parties no later than 3 business days before the final pretrial conference.
+#+end_quote
+Unless the court orders otherwise, parties must mark exhibits and deliver copies to each other by this deadline.
+
+** File proposed jury instructions and verdict forms seven days before the final pretrial conference
+:PROPERTIES:
+:RULE_ID: proposed-jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: § VIII.d, pp. 17-18
+:END:
+#+begin_quote
+Proposed jury instructions and verdict forms must be filed 7 days or more before the final pretrial conference.
+#+end_quote
+Proposed instructions and verdict forms must be filed at least seven days before the conference.
+
+** File motions in limine fourteen days before the final pretrial conference
+:PROPERTIES:
+:RULE_ID: motions-in-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: § VIII.e, p. 18
+:END:
+#+begin_quote
+Unless otherwise ordered, all motions in limine, directed to the presentation of evidence at trial, must be filed not later than 14 days prior to the final pretrial conference.
+#+end_quote
+Unless the court orders otherwise, motions in limine must be filed at least fourteen days before the final pretrial conference.
+
+** Provide a hard copy of trial exhibits three business days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibits-to-court
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: § VIII.c.ii, p. 16
+:END:
+#+begin_quote
+A hard copy of all exhibits shall be provided to the undersigned’s Courtroom Deputy at least 3 business days prior to trial.
+#+end_quote
+The parties must deliver a hard copy of all exhibits to the courtroom deputy by this deadline.
+
+** Do not display an unadmitted exhibit to the jury without approval
+:PROPERTIES:
+:RULE_ID: approval-before-displaying-exhibit
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § VIII.c.iv, p. 16
+:END:
+#+begin_quote
+Unless admitted into evidence, no exhibit can be displayed to the jury without Court approval.
+#+end_quote
+Court approval is required to display an exhibit to the jury before it has been admitted.
+
+** Do not make speaking objections or argue objections before the jury
+:PROPERTIES:
+:RULE_ID: no-speaking-objections
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § VIII.i.v, p. 22
+:END:
+#+begin_quote
+Objections. Counsel shall not make speaking objections and are not to argue objections in the hearing of the jury.
+#+end_quote
+Counsel must avoid speaking objections and argument on objections within the jury’s hearing.

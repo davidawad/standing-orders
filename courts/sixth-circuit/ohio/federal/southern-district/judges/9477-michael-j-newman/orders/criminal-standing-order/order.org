@@ -17,13 +17,364 @@
 :REVISED: 2025-08-27
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets criminal trial, scheduling, discovery, motion, plea, exhibit, witness, jury-selection, presentence-report, and sentencing procedures. It establishes filing deadlines and courtroom requirements for counsel and parties. It also prohibits AI use in court filings and requires prompt notice of discovered use.
 
 * Rules
+** Follow local criminal rules
+:PROPERTIES:
+:RULE_ID: follow-local-criminal-rules
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+The Local Criminal Rules of the United States District Court for the Southern District of Ohio, including the Introductory Statement on Civility, which applies in criminal cases, shall be strictly adhered to by all parties and counsel appearing before the undersigned and will be strictly enforced by the Court.
+#+end_quote
+Parties and counsel must adhere to local criminal rules and the civility statement.
+
+** Ensure substitute trial counsel is prepared when trial counsel is unavailable
+:PROPERTIES:
+:RULE_ID: substitute-trial-counsel
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § II, pp. 1-2
+:END:
+#+begin_quote
+If a defendant’s trial counsel is unavailable for trial in this Court on the date it is scheduled to commence, he or she must ensure that substitute trial counsel will be present and fully prepared to represent the defendant on the first day of trial and thereafter, if necessary.
+#+end_quote
+Unavailable trial counsel must arrange prepared substitute counsel for trial.
+
+** File a proposed scheduling order listing five dates
+:PROPERTIES:
+:RULE_ID: proposed-criminal-scheduling-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § III, p. 2
+:END:
+#+begin_quote
+The parties should file a proposed scheduling order listing these five dates, which the Court remains free to adopt.
+#+end_quote
+The parties are directed to propose the discovery deadline, motion deadline, status report deadline, trial date, and Speedy Trial Act deadline.
+
+** File a motion to compel within seven days after denial of a discovery request
+:PROPERTIES:
+:RULE_ID: discovery-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § IV, p. 2
+:END:
+#+begin_quote
+Motions to compel shall be filed no later than seven days from the date of a party’s denial of the initial discovery request.
+#+end_quote
+A motion to compel must be filed within seven days of the denial.
+
+** File motions by the initial scheduling order deadline
+:PROPERTIES:
+:RULE_ID: criminal-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § VI, p. 3
+:END:
+#+begin_quote
+All motions of any kind, by the defendant or by the government, shall be filed no later than the deadline set forth in the Court’s initial scheduling order.
+#+end_quote
+All defense and government motions are due by the deadline in the initial scheduling order.
+
+** State whether an evidentiary hearing is requested and why
+:PROPERTIES:
+:RULE_ID: explain-evidentiary-hearing-request
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § VI, p. 3
+:END:
+#+begin_quote
+Upon the filing of any motion, the movant shall state whether, and for what reasons, an evidentiary hearing is required.
+#+end_quote
+The movant must state whether a hearing is needed and explain why.
+
+** Include the constitutional claims and supporting analysis in suppression motions
+:PROPERTIES:
+:RULE_ID: suppression-motion-content
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § VI.a, pp. 3-4
+:END:
+#+begin_quote
+Each motion to suppress shall be accompanied by a memorandum in support containing a statement of each constitutional claim supported by a detailed analysis with citation of authorities relied on.
+#+end_quote
+A suppression motion must include a supporting memorandum detailing each constitutional claim and its authorities.
+
+** File the government’s suppression response within twenty-one days
+:PROPERTIES:
+:RULE_ID: suppression-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 21
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § VI.a, p. 4
+:END:
+#+begin_quote
+The Government shall file a memorandum in opposition within 21 days after the date the motion to suppress is docketed.
+#+end_quote
+The government’s opposition to a suppression motion is due within 21 days.
+
+** File motions to continue in writing at least seven days before trial
+:PROPERTIES:
+:RULE_ID: written-continuance-motion
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § VI.c, p. 5
+:END:
+#+begin_quote
+Any motion for a change of the trial date shall be in writing and should be made at least seven days prior to the scheduled trial date.
+#+end_quote
+A request to change the trial date should be made by written motion at least seven days before trial.
+
+** Do not use AI to prepare court filings
+:PROPERTIES:
+:RULE_ID: ai-filing-ban
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § VII, p. 5
+:END:
+#+begin_quote
+No attorney for a party, or a pro se party, may use Artificial Intelligence (“AI”) in the preparation of any filing submitted to the Court.
+#+end_quote
+Attorneys and self-represented parties may not use AI to prepare court filings.
+
+** Notify the court immediately if AI use is discovered in a filed document
+:PROPERTIES:
+:RULE_ID: report-ai-filing-use
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § VII, pp. 5-6
+:END:
+#+begin_quote
+All parties and their counsel have a duty to immediately inform the Court if they discover the use of AI in any document filed in their case.
+#+end_quote
+The parties and counsel must immediately notify the court of discovered AI use in a filing.
+
+** File three copies of proposed exhibit lists seven days before trial
+:PROPERTIES:
+:RULE_ID: exhibit-list-copies-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § IX, p. 6
+:END:
+#+begin_quote
+Unless otherwise ordered, counsel shall submit to the Court’s chambers three typed copies of a list of proposed exhibits no later than seven days before the trial date.
+#+end_quote
+Counsel must submit three typed exhibit lists to chambers at least seven days before trial.
+
+** Provide trial exhibits to the court and opposing counsel seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § IX, p. 7
+:END:
+#+begin_quote
+Seven days before trial begins, counsel shall provide the original and two copies of the exhibits to the Court and one copy to opposing counsel.
+#+end_quote
+Counsel must provide the court with the original and two copies and opposing counsel with one copy of trial exhibits.
+
+** Submit stipulations seven days before trial
+:PROPERTIES:
+:RULE_ID: stipulations-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § X, p. 7
+:END:
+#+begin_quote
+Three copies of any and all stipulations shall be submitted to the Court at least seven days before the scheduled trial date.
+#+end_quote
+Three copies of every stipulation must be submitted to the court by this deadline.
+
+** Submit the government witness list three business days before trial
+:PROPERTIES:
+:RULE_ID: government-witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § XI, p. 8
+:END:
+#+begin_quote
+The government shall submit to the Court’s chambers two copies of its witness list within three business days before the scheduled trial date.
+#+end_quote
+The government must submit two copies of its witness list within the stated period.
+
+** Do not use videoconference testimony absent extraordinary circumstances
+:PROPERTIES:
+:RULE_ID: remote-witness-testimony
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § XI, p. 8
+:END:
+#+begin_quote
+The Court prefers live, in-person testimony from witnesses, so it will not allow parties to opt to have witnesses testify via videoconferencing software absent extraordinary circumstances.
+#+end_quote
+Remote witness testimony is not allowed absent extraordinary circumstances.
+
+** Submit an agreed joint statement of the case approximately seven days before trial
+:PROPERTIES:
+:RULE_ID: agreed-statement-case
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § XII, p. 8
+:END:
+#+begin_quote
+An Agreed Joint Statement of the Case shall be submitted to Court approximately seven days before trial.
+#+end_quote
+The parties must submit an agreed statement of the case about seven days before trial.
+
+** Refer to jurors by number and address voir dire questions to the panel
+:PROPERTIES:
+:RULE_ID: voir-dire-questioning
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § XIII, pp. 8-9
+:END:
+#+begin_quote
+When interrogating a juror, counsel shall refer to the juror by number only.
+#+end_quote
+Counsel must identify jurors by number during questioning.
+
+** File proposed jury instructions at least seven days before trial
+:PROPERTIES:
+:RULE_ID: criminal-jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: § XVI, p. 10
+:END:
+#+begin_quote
+At least seven days before the scheduled trial date, counsel shall file proposed, substantive jury instructions that state the governing law with appropriate case citations.
+#+end_quote
+Counsel must file substantive instructions with supporting citations no later than seven days before trial.
+
+** Submit presentence report objections within twenty-one days of receipt
+:PROPERTIES:
+:RULE_ID: psr-objection-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 21
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § XVII, pp. 10-11
+:END:
+#+begin_quote
+Parties shall submit their objections to PSI/PSR to the Probation Department within twenty-one (21) days of receipt.
+#+end_quote
+Objections must be submitted to the Probation Department within 21 days after receipt.
+
+** Submit sentencing memoranda seven days before sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § XVIII, p. 11
+:END:
+#+begin_quote
+Unless ordered otherwise, parties shall submit sentencing memoranda no later than SEVEN DAYS PRIOR to the sentencing hearing.
+#+end_quote
+Unless otherwise ordered, sentencing memoranda are due seven days before the hearing.
 
 * Verification
