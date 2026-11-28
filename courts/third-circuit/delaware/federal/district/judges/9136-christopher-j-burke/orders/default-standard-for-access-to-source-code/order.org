@@ -17,13 +17,72 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This default standard governs secure inspection of source code absent party agreement. It sets the inspection computer, location, access controls, and restrictions on copying.
 
 * Rules
+
+** Provide one electronic copy for inspection
+:PROPERTIES:
+:RULE_ID: source-code-inspection-copy
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+A single electronic copy of source code or executable code shall be made available for inspection on a stand-alone computer
+#+end_quote
+Provide one electronic copy on a stand-alone inspection computer.
+
+** Use password protected provider computer
+:PROPERTIES:
+:RULE_ID: source-code-password-computer
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The stand-alone computer shall be password protected and supplied by the source code provider
+#+end_quote
+The provider supplies a password-protected computer.
+
+** Permit approved outside counsel and experts access
+:PROPERTIES:
+:RULE_ID: source-code-authorized-access
+:TOPIC: patent-cases
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+ :VALUE: 2
+:UNIT: copies
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Access to the stand-alone computer shall be permitted, after notice to the provider and an opportunity to object, to two (2) outside counsel representing the requesting party and two (2) experts retained by the requesting party, all of whom have been approved under the protective order in place
+#+end_quote
+After notice and an opportunity to object, two approved outside lawyers and two approved experts may inspect the code.
+
+** No printing or copying without permission
+:PROPERTIES:
+:RULE_ID: source-code-copying-restriction
+:TOPIC: patent-cases
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Source code may not be printed or copied without the agreement of the producing party or further order of the court
+#+end_quote
+Do not print or copy source code without written consent or court order.
 
 * Verification
