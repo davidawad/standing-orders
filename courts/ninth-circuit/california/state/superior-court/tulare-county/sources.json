@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-tulare",
+  "robots": {
+    "url": "https://www.tulare.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.tulare.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.tulare.courts.ca.gov/forms-filing",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules/remediated-local-rules-effective-70126\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.tulare.courts.ca.gov/general-information/news",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.tulare.courts.ca.gov/system/files/general/remediated-bail-schedule-revised-11-2025.pdf",
+      "reason": "Bail schedule, not a standing order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current Judicial Assignments page (effective 2026-11-23) contains all active assigned judges and commissioners. The July 1, 2026 local-rules PDF explicitly says it contains all eight current standing orders; those order texts are embedded in this single served PDF, so fetch records the identical original for each order folder. News and notices were reviewed for separate current orders."
+}
