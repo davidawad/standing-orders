@@ -1,0 +1,360 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mnd",
+  "robots": {
+    "url": "https://www.mnd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mnd.uscourts.gov/chambers-contact-information",
+      "read": {
+        "kind": "links",
+        "match": "^/(ECT|NEB|KMM|JWB|JMB|LMP|DDA|PAM|MJD|JRT|ADM|DWF|JNE|PJS|SRN|WMW|LIB|DTS|ECW|JFD|DJF|DLM|SGE|EMB|JTH)$|^/content/honorable-dulce-j-foster$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "88-donald-douglas-alsop",
+      "url": "https://www.mnd.uscourts.gov/DDA",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8659-nancy-ellen-brasel",
+      "url": "https://www.mnd.uscourts.gov/NEB",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/NEB\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9322-leo-i-brisbois",
+      "url": "https://www.mnd.uscourts.gov/LIB",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "823-michael-james-davis",
+      "url": "https://www.mnd.uscourts.gov/MJD",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/MJD\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1002-joan-n-ericksen",
+      "url": "https://www.mnd.uscourts.gov/JNE",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/JNE\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1105-donovan-w-frank",
+      "url": "https://www.mnd.uscourts.gov/DWF",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/DWF\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9323-jon-t-huseby",
+      "url": "https://www.mnd.uscourts.gov/JTH",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2014-paul-arthur-magnuson",
+      "url": "https://www.mnd.uscourts.gov/PAM",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/PAM\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10085-katherine-m-menendez",
+      "url": "https://www.mnd.uscourts.gov/KMM",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/KMM\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2283-ann-d-montgomery",
+      "url": "https://www.mnd.uscourts.gov/ADM",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/ADM\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2389-susan-richard-nelson",
+      "url": "https://www.mnd.uscourts.gov/SRN",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/SRN\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2861-patrick-joseph-schiltz",
+      "url": "https://www.mnd.uscourts.gov/PJS",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/PJS\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9327-david-t-schultz",
+      "url": "https://www.mnd.uscourts.gov/DTS",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/DTS\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8642-eric-christian-tostrud",
+      "url": "https://www.mnd.uscourts.gov/ECT",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/ECT\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3274-john-r-tunheim",
+      "url": "https://www.mnd.uscourts.gov/JRT",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/JRT\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9329-elizabeth-cowan-wright",
+      "url": "https://www.mnd.uscourts.gov/ECW",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(ECW\\.pdf|ECW-(General-R26-Template|Patent-R26f-Template|ERISA-R26f-Template)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8653-wilhelmina-marie-wright",
+      "url": "https://www.mnd.uscourts.gov/WMW",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jerry-w-blackwell",
+      "url": "https://www.mnd.uscourts.gov/JWB",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(JWB\\.pdf|Standing-Order-No-1-and-Attachment\\.pdf|Standing-Order-No-2\\.pdf|No\\.%203%20-%20Proposed%20Civil%20Orders%20Required\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeffrey-m-bryan",
+      "url": "https://www.mnd.uscourts.gov/JMB",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/JMB\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-laura-m-provinzino",
+      "url": "https://www.mnd.uscourts.gov/LMP",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(LMP\\.pdf|LMP_Sample-Trial-Notice_(Civil|Criminal)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-f-docherty",
+      "url": "https://www.mnd.uscourts.gov/JFD",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(JFD\\.pdf|JFD-(General|Patent|ERISA)-26f-Report-Template\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dulce-j-foster",
+      "url": "https://www.mnd.uscourts.gov/content/honorable-dulce-j-foster",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(DJF\\.pdf|DJF-(General-R26-Template|Patent-R26f-Template|ERISA-R26f-Template)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-douglas-l-micko",
+      "url": "https://www.mnd.uscourts.gov/DLM",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(DLM\\.pdf|DLM-(General-R26-Template|Patent-R26f-Template|ERISA-R26f-Template)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shannon-g-elkins",
+      "url": "https://www.mnd.uscourts.gov/SGE",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/SGE\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-elsa-m-bullard",
+      "url": "https://www.mnd.uscourts.gov/EMB",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/EMB\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.mnd.uscourts.gov/judges-practice-pointers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mnd.uscourts.gov/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/mnd/files/(Amended-Administrative-Order_Procedures-Sealed-Docs|General_Order_Lifting_Stay_Social_Security_Cases|2021-0108-GeneralOrder-01_RE-Sealed-Docs-with-Highly-Sensitive-Information|2021-01-28-GeneralOrder-2_RE-Sealed-Docs-with-Highly-Sensitive-Information|Order-Encryption-of-Electronic-Materials)\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "dda": "88-donald-douglas-alsop",
+    "neb": "8659-nancy-ellen-brasel",
+    "lib": "9322-leo-i-brisbois",
+    "mjd": "823-michael-james-davis",
+    "jne": "1002-joan-n-ericksen",
+    "dwf": "1105-donovan-w-frank",
+    "jth": "9323-jon-t-huseby",
+    "pam": "2014-paul-arthur-magnuson",
+    "kmm": "10085-katherine-m-menendez",
+    "adm": "2283-ann-d-montgomery",
+    "srn": "2389-susan-richard-nelson",
+    "pjs": "2861-patrick-joseph-schiltz",
+    "dts": "9327-david-t-schultz",
+    "ect": "8642-eric-christian-tostrud",
+    "jrt": "3274-john-r-tunheim",
+    "ecw": "9329-elizabeth-cowan-wright",
+    "wmw": "8653-wilhelmina-marie-wright",
+    "jwb": "new-jerry-w-blackwell",
+    "jmb": "new-jeffrey-m-bryan",
+    "lmp": "new-laura-m-provinzino",
+    "jfd": "new-john-f-docherty",
+    "dlm": "new-douglas-l-micko",
+    "sge": "new-shannon-g-elkins",
+    "emb": "new-elsa-m-bullard",
+    "honorable-dulce-j-foster": "new-dulce-j-foster"
+  },
+  "ignored": [
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/Lapse-in-Appropriations-Order_013026.pdf",
+      "reason": "Temporary court closure / lapse-in-appropriations order; administrative closure measure."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/Order_Adopting-Collateral-Forfeiture-Schedule.pdf",
+      "reason": "Collateral-forfeiture schedule; administrative fee/schedule material."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/Marshal-Screening-Stations-Admin-Order.pdf",
+      "reason": "Administrative security screening procedure, not litigant case practice."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/Demonstrations-on-Courthouse-Property-General-Order_01-2024.pdf",
+      "reason": "Courthouse property policy; does not govern filings or proceedings."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/Personal-Electronics-Visitors-MND.pdf",
+      "reason": "Administrative policy for visitor devices, not litigant case practice."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/ECW-General-R26-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/ECW-Patent-R26f-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/ECW-ERISA-R26f-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/JFD-General-26f-Report-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/JFD-Patent-26f-Report-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/JFD-ERISA-26f-Report-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/DLM-General-R26-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/DLM-Patent-R26f-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/DLM-ERISA-R26f-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/DJF-General-R26-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/DJF-Patent-R26f-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/sites/mnd/files/DJF-ERISA-R26f-Template.docx",
+      "reason": "DOCX alternative to the PDF form fetched from the same judge page."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal pages expose stable judge routes from the chambers directory. Judge pages are tabbed but their order links are present in HTML. Judge-specific practice PDFs are listed both on each judge page and on /judges-practice-pointers; the latter index is retained as a manual cross-check, while each judge-page recipe maps direct links to its issuer. Judge Brisbois practice pointers are HTML at /LIB. Judges Alsop and Wilhelmina Wright have no practice pointer link; Judge Huseby has a directory entry but no practice-pointer link. Checked their individual pages and the practice index. Judge Blackwell has three additional standing orders in the Standing Orders tab. Judges Provinzino, Docherty, Foster, Wright, and Micko publish the noted sample notices / 26(f) forms; where both PDF and DOCX are linked, the PDF is retained. Requests to this host must be spaced at least 10 seconds per robots.txt."
+}
