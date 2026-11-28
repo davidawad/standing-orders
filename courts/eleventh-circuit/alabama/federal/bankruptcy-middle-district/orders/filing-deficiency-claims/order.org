@@ -17,13 +17,225 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order requires reasonable cooperation to transfer surrendered collateral and gives secured creditors deadlines to amend claims for resulting deficiency balances. It provides different deadlines for personal and real property, with extension by motion. Late claims are reduced to the amount paid, and plans providing for surrender constitute consent to immediate stay termination.
 
 * Rules
+** Debtor must cooperate to transfer surrendered collateral after plan confirmation
+:PROPERTIES:
+:RULE_ID: debtor-cooperate-plan-surrender
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: plan or modified plan provides for surrender of collateral
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Upon confirmation of a plan or modified plan that provides for surrender of collateral:
+    1. The debtor shall reasonably cooperate with the creditor in the creditor’s efforts to obtain
+       possession of collateral by promptly turning over the collateral and/or providing
+       reasonable access to the collateral.
+#+end_quote
+After confirmation of a plan providing surrender, the debtor must promptly turn over the collateral or provide reasonable access.
+
+** Amend a timely claim for personal-property deficiency within ninety days after plan confirmation
+:PROPERTIES:
+:RULE_ID: personal-property-deficiency-plan-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 90
+:UNIT: days
+:CONDITION: personal property not liquidated before claims bar date; runs from confirmation or post-confirmation plan-modification approval
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+If the collateral consists of personal property that was not liquidated prior to the claims bar
+       date, the creditor shall have ninety (90) days from entry of an order confirming the plan –
+       or entry of an order approving a post-confirmation motion to modify plan – to amend a timely
+       filed proof of claim regarding any unsecured deficiency balance that may occur upon the sale of the subject collateral.
+#+end_quote
+For unsold personal property, amend the timely claim within ninety days after plan confirmation or approval of a post-confirmation plan modification.
+
+** Amend a timely claim for real-property deficiency within 120 days after plan confirmation
+:PROPERTIES:
+:RULE_ID: real-property-deficiency-plan-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 120
+:UNIT: days
+:CONDITION: real property not liquidated before claims bar date; runs from confirmation or post-confirmation plan-modification approval
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+If the collateral consists of real property that was not liquidated prior to the claims bar
+date, the creditor shall have one hundred twenty (120) days from entry of an order confirming the
+plan – or entry of an order approving a post-confirmation motion to modify plan – to amend a timely filed proof of claim regarding any unsecured deficiency balance that may occur upon the sale of the subject collateral.
+#+end_quote
+For unsold real property, amend the timely claim within 120 days after plan confirmation or approval of a post-confirmation plan modification.
+
+** Extend a deficiency-claim deadline by motion stating the circumstances
+:PROPERTIES:
+:RULE_ID: extend-deficiency-deadline-plan
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: creditor files an appropriate Motion to Extend Time stating circumstances necessitating extension
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+The time periods provided above may be extended by court order upon the creditor
+      filing an appropriate motion (a “Motion to Extend Time”) stating the circumstances
+      necessitating an extension.
+#+end_quote
+A creditor may seek more time by motion explaining the circumstances that require an extension.
+
+** Late or unextended deficiency claims are reduced to the amount paid
+:PROPERTIES:
+:RULE_ID: deficiency-claim-reduction-plan
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: creditor misses deadline and does not file a timely Motion to Extend Time
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+If the creditor does not file an amended proof of claim asserting a deficiency balance
+      within the given time period and does not file a timely Motion to Extend, then the claim
+      will be automatically reduced to the amount paid with a balance of zero and no further
+      disbursements shall be made on such claim.
+#+end_quote
+A claim not amended on time, without a timely extension motion, is reduced to the amount paid and receives no further distributions.
+
+** Plan surrender constitutes debtor consent to immediate stay termination
+:PROPERTIES:
+:RULE_ID: plan-surrender-stay-termination
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CONDITION: confirmed plan provides for surrender of collateral
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+If the plan provides for the surrender of collateral, confirmation of that plan shall
+      constitute the debtor(s)’ consent to the immediate termination of the automatic stay.
+#+end_quote
+Confirmation of a plan that provides for surrender is the debtor’s consent to immediate termination of the stay.
+
+** Debtor must cooperate after stay termination or notice of termination
+:PROPERTIES:
+:RULE_ID: debtor-cooperate-stay-termination
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: plan does not provide for surrender, or Chapter 7 case requiring proof of claim
+:LOCATOR: second section, ¶ 1, p. 2
+:END:
+#+begin_quote
+Upon entry of an order terminating the automatic stay with respect to collateral or the filing
+      of a notice of termination of the stay pursuant to Local Rule 4001-2(c) (a “Notice of
+      Termination”), the debtor shall reasonably cooperate with the creditor in the creditor’s
+      efforts to obtain possession of the collateral by promptly turning over the collateral and/or
+      providing reasonable access to the collateral.
+#+end_quote
+After a stay-termination order or notice, promptly turn over collateral or provide reasonable access; in Chapter 7, the debtor must also cooperate with the trustee when intending to surrender.
+
+** File or amend a personal-property deficiency claim within ninety days after stay termination
+:PROPERTIES:
+:RULE_ID: personal-property-deficiency-stay-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 90
+:UNIT: days
+:CONDITION: personal property not liquidated before claims bar date; from stay-termination order or notice of termination
+:LOCATOR: second section, ¶ 2, p. 2
+:END:
+#+begin_quote
+If the collateral consists of personal property that was not liquidated prior to the claims bar
+date, the secured creditor shall have ninety (90) days from the date of an order terminating the
+automatic stay or the filing of a Notice of Termination to timely file or amend a timely filed proof of claim regarding any unsecured deficiency balance that may occur upon the sale of the subject collateral.
+#+end_quote
+For unsold personal property in this category, the secured creditor has ninety days from the stay-termination order or notice to file or amend its deficiency claim.
+
+** File or amend a real-property deficiency claim within 120 days after stay termination
+:PROPERTIES:
+:RULE_ID: real-property-deficiency-stay-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 120
+:UNIT: days
+:CONDITION: real property not liquidated before claims bar date; from stay-termination order or notice of termination
+:LOCATOR: second section, ¶ 3, p. 2
+:END:
+#+begin_quote
+If the collateral consists of real property that was not liquidated prior to the claims bar
+date, the secured creditor shall have one hundred twenty (120) days from the date of an order
+terminating the automatic stay or the filing of a Notice of Termination to timely file or to amend a timely filed proof of claim regarding any unsecured deficiency balance that may occur upon the sale of the subject collateral.
+#+end_quote
+For unsold real property in this category, the secured creditor has 120 days from the stay-termination order or notice to file or amend its deficiency claim.
+
+** Include the deficiency-claim deadlines in covered stay-termination orders
+:PROPERTIES:
+:RULE_ID: stay-order-claim-deadlines
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: proposed-order
+:CONDITION: order terminates stay or conditionally denies relief under Local Rule 4001-2; excludes orders allowing return to the calendar on a renewed motion
+:LOCATOR: second section, ¶ 4, p. 2
+:END:
+#+begin_quote
+Any order terminating the automatic stay with respect to collateral or approving a
+      conditional denial of a motion for relief from stay under Local Rule 4001-2, except
+      those permitting a return to the court’s calendar on a renewed motion, shall include
+      language set forth in Sections 2 and 3 regarding the time by which a secured creditor
+      has time to file or amend the timely filed proof of claim as to any unsecured deficiency
+      balance once the Notice of Termination is filed with the court.
+#+end_quote
+Covered orders must state the deadline to file or amend a deficiency claim after the notice of termination is filed, except when the order permits a return to calendar on a renewed motion.
+
+** Extend stay-termination deficiency deadlines by motion stating the circumstances
+:PROPERTIES:
+:RULE_ID: extend-deficiency-deadline-stay
+:TOPIC: other
+:PROPOSED_TOPIC: deficiency-claims
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: creditor files a Motion to Extend Time stating the circumstances necessitating extension
+:LOCATOR: second section, ¶ 5, p. 2
+:END:
+#+begin_quote
+The time periods provided above may be extended by court order upon the creditor
+      filing a Motion to Extend Time stating the circumstances necessitating an extension.
+#+end_quote
+A creditor may seek an extension of the stay-termination deficiency deadlines by motion explaining why more time is needed.
 
 * Verification
