@@ -1,0 +1,27 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "la",
+  "robots": {
+    "url": "https://www.lasc.org/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lasc.org/Bicentennial/justices.html",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lasc.org/Supreme_Court_Rules",
+      "read": {
+        "kind": "manual",
+        "urls": ["https://www.lasc.org/rules/orders/2025/Rules_I-XII_XIV_and_XLII.pdf"]
+      }
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The justice history page is static HTML and lists current justices with term dates; names marked present define the sitting roster. Supreme Court rules are centralized, with no separate chambers orders for individual justices. Supreme_Court_Rules is a Blazor page whose order links are rendered dynamically; the current practice and procedure rule package is recorded manually. /robots.txt currently returns the site application shell rather than directives, so no crawl delay or disallow rules are published there. Legacy ASP.NET pages and the site root may return 521, while static pages and PDFs on the same host work."
+}
