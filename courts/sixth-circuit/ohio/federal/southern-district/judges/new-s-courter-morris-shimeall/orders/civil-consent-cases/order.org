@@ -17,13 +17,284 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets requirements for amendments, summary judgment, briefing, and final pretrial preparation in civil consent cases. It also establishes trial conduct and deadlines for exhibits, jury submissions, and continuances.
 
 * Rules
+** Attach a comparison redline to amended pleadings
+:PROPERTIES:
+:RULE_ID: amendment-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+Any motion for leave to amend or an amended pleading filed as of right shall attach as an exhibit a redline, document showing track changes or other comparison showing all amendments or proposed amendments to the original pleading.
+#+end_quote
+Any amendment must include a comparison showing every change.
+** State whether defendant consents to amendment
+:PROPERTIES:
+:RULE_ID: amendment-consent
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+Further, the motion shall state whether the defendant has consented under Rule 15(a)(2).
+#+end_quote
+The motion must report the defendant’s consent position.
+** File no more than one summary judgment motion absent leave
+:PROPERTIES:
+:RULE_ID: one-summary-judgment-motion
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.B.1, p. 1
+:END:
+#+begin_quote
+A party may file only one motion for summary judgment absent leave of Court, which will be granted rarely and only upon a showing of good cause.
+#+end_quote
+A party may file one summary judgment motion unless the court grants leave for good cause.
+** File dispositive motions by the case management deadline
+:PROPERTIES:
+:RULE_ID: dispositive-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.B.1, p. 1
+:END:
+#+begin_quote
+All dispositive motions must be filed by the deadline in the case management order.
+#+end_quote
+Dispositive motions are due on the case management deadline.
+** File supporting record materials before summary judgment motion
+:PROPERTIES:
+:RULE_ID: summary-judgment-evidence
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.B.3, p. 2
+:END:
+#+begin_quote
+Depositions, deposition exhibits, and other supporting exhibits must be filed separately on the docket before the motion so they receive PageID numbers.
+#+end_quote
+Supporting materials must be filed before the motion so citations can identify PageID numbers.
+** Limit motion briefs to twenty pages absent leave
+:PROPERTIES:
+:RULE_ID: brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: pages
+:CASE_TYPES: civil
+:LOCATOR: § I.C, p. 2
+:END:
+#+begin_quote
+Briefs and/or memoranda in support of or in opposition to any motion shall not exceed twenty pages unless a party first obtains leave of court.
+#+end_quote
+Briefs are limited to twenty pages unless leave is obtained.
+** Explain requested excess pages in leave motion
+:PROPERTIES:
+:RULE_ID: excess-pages-motion
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § I.C, p. 2
+:END:
+#+begin_quote
+A motion for leave must set forth the reasons excess pages are required and the number of pages sought.
+#+end_quote
+A request to exceed the page limit must explain why and state the requested length.
+** Attend final pretrial conference in person with settlement authority
+:PROPERTIES:
+:RULE_ID: pretrial-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: § II.A.1, p. 2
+:END:
+#+begin_quote
+The following must attend the final pretrial conference in person unless excused by the Court: (a) Lead trial counsel; (b) the parties themselves (or a knowledgeable representative); (c) a representative with full authority to resolve all issues, including settlement authority.
+#+end_quote
+Lead counsel, the parties or knowledgeable representative, and a fully authorized representative must attend in person unless excused.
+** File pretrial materials four weeks before trial
+:PROPERTIES:
+:RULE_ID: pretrial-filings-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 4
+:UNIT: weeks
+:CASE_TYPES: civil
+:LOCATOR: § II.A.2, p. 2
+:END:
+#+begin_quote
+Unless otherwise ordered, the following must be filed four (4) weeks before trial:
+#+end_quote
+The listed motions in limine, jury instructions, deposition designations, witness lists, exhibit lists, and stipulations are due four weeks before trial.
+** File oppositions and objections three weeks before trial
+:PROPERTIES:
+:RULE_ID: pretrial-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: weeks
+:CASE_TYPES: civil
+:LOCATOR: § II.A.3, p. 2
+:END:
+#+begin_quote
+The following must be filed three (3) weeks before trial:
+#+end_quote
+Oppositions to pretrial motions and objections to deposition designations and supplemental instructions are due three weeks before trial.
+** Email joint pretrial order five business days before conference
+:PROPERTIES:
+:RULE_ID: pretrial-order-email
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 5
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § II.A.5, p. 3
+:END:
+#+begin_quote
+At least five (5) business days prior to the Final Pretrial Conference, counsel shall submit the jointly prepared Final Pretrial Order by email to Shimeall_Chambers@ohsd.uscourts.gov.
+#+end_quote
+Counsel must email the joint final pretrial order to chambers by this deadline; it should not be filed with the clerk.
+** Email joint case statement five business days before trial
+:PROPERTIES:
+:RULE_ID: joint-case-statement
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § II.A.5, p. 3
+:END:
+#+begin_quote
+Additionally, counsel shall submit a joint statement of the case to be read by Magistrate Judge Shimeall to the jury at Voir Dire. Counsel shall email the statement to Chambers at Shimeall_Chambers@ohsd.uscourts.gov five (5) business days before trial.
+#+end_quote
+Counsel must email the joint statement five business days before trial.
+** Support trial continuance request with affidavit showing exceptional circumstances
+:PROPERTIES:
+:RULE_ID: trial-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.B.1, p. 3
+:END:
+#+begin_quote
+The Court will not continue the trial date absent a written motion supported by an affidavit demonstrating exceptional circumstances.
+#+end_quote
+A trial continuance requires a written motion and affidavit establishing exceptional circumstances.
+** Arrive fifteen minutes before court convenes
+:PROPERTIES:
+:RULE_ID: trial-arrival
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 15
+:UNIT: minutes
+:CASE_TYPES: civil
+:LOCATOR: § II.B.2, p. 3
+:END:
+#+begin_quote
+Counsel and the parties shall be present in the courtroom 15 minutes before Court convenes every day.
+#+end_quote
+Counsel and parties must arrive fifteen minutes before each trial day.
+** File and exchange exhibit lists three weeks before trial
+:PROPERTIES:
+:RULE_ID: exhibit-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: weeks
+:CASE_TYPES: civil
+:LOCATOR: § II.E.1, p. 4
+:END:
+#+begin_quote
+Each party shall file and exchange exhibit lists no later than three weeks before trial.
+#+end_quote
+Exhibit lists must be filed and exchanged by this deadline.
+** Provide exhibit sets and lists to listed recipients one week before trial
+:PROPERTIES:
+:RULE_ID: exhibit-set-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:CASE_TYPES: civil
+:LOCATOR: § II.E.3, p. 4
+:END:
+#+begin_quote
+No later than one (1) week before trial, counsel must provide:
+#+end_quote
+Counsel must provide a complete set of exhibits and lists to the court, courtroom deputy, law clerk, court reporter, and opposing counsel by this deadline.
+** Disclose demonstratives one week before trial
+:PROPERTIES:
+:RULE_ID: demonstrative-evidence-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:CASE_TYPES: civil
+:LOCATOR: § II.E.4, p. 4
+:END:
+#+begin_quote
+Demonstrative exhibits must be shown to opposing counsel at least one week before trial.
+#+end_quote
+Demonstratives must be disclosed at least one week before trial.
+** Stand when addressing the court
+:PROPERTIES:
+:RULE_ID: stand-addressing-court
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.F, p. 5
+:END:
+#+begin_quote
+Counsel must stand when addressing the Court.
+#+end_quote
+Counsel must stand when speaking to the court.
 
 * Verification
