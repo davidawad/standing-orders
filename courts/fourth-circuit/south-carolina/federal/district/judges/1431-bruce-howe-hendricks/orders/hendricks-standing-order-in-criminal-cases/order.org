@@ -17,13 +17,304 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The standing order sets communications, client-meeting, appearance, continuance, plea-agreement, suppression-motion, jury-selection, trial, and sentencing procedures for criminal cases. It specifies email addresses and filing deadlines, requires counsel preparation and advance exhibit coordination, and warns that late filings may be sanctioned or waived.
 
 * Rules
+** Send criminal-case emails to the court's designated address and identify the defendant and case number
+:PROPERTIES:
+:RULE_ID: criminal-email-address-and-subject-hendricks
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 1, p. 1
+:END:
+#+begin_quote
+Please send all emails regarding criminal cases to Hendricks_ecf@scd.uscourts.gov rather than to individual chambers' staff, and please make sure to include the defendant's name and criminal case number in the subject line.
+#+end_quote
+Use the designated chambers email address, not individual staff addresses, and put the defendant's name and criminal case number in the subject.
+
+** Defense counsel meet with clients before scheduled pretrials and pleas
+:PROPERTIES:
+:RULE_ID: criminal-defense-client-meeting
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 2, p. 1
+:END:
+#+begin_quote
+Defense Attorneys are required to meet with their client(s) before scheduled Pretrials and Pleas.
+#+end_quote
+Defense counsel must meet with clients before scheduled pretrial conferences and plea hearings.
+
+** Defendants appear at scheduled hearings; appearance waivers require extraordinary circumstances and a written motion
+:PROPERTIES:
+:RULE_ID: criminal-defendant-hearing-appearance
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: hearing
+:CONDITION: waiver only for extraordinary circumstances upon written motion
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 3, p. 1
+:END:
+#+begin_quote
+Defendants are required to appear at scheduled hearings. The Court employs a strong presumption against granting waivers of appearance.
+#+end_quote
+Defendants must appear at scheduled hearings; waivers are disfavored and only granted for extraordinary circumstances upon written motion.
+
+** File preconference continuance motions as soon as the need is known and state the Speedy Trial Act reason
+:PROPERTIES:
+:RULE_ID: criminal-continuance-reason-and-timing
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: filed before scheduled pretrial conference; file as soon as need is known
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 4, p. 1
+:END:
+#+begin_quote
+Motions to Continue filed before a scheduled pretrial conference shall state a reason under 18 U.S.C. § 3161(h)(7)(B) why a continuance is requested, and be filed as soon as it is known that a continuance is needed.
+#+end_quote
+State the statutory reason and file promptly after learning a preconference continuance is needed.
+
+** Include the defendant's speedy-trial waiver advice and consultation with and consent of the assigned AUSA
+:PROPERTIES:
+:RULE_ID: criminal-continuance-client-and-aua-consent
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 4, p. 1
+:END:
+#+begin_quote
+Motions to continue must include the language that defense counsel has specifically advised his client that by requesting this continuance, or consenting thereto, the defendant has waived his rights to a speedy trial, as well as language that they have consulted with the Assistant U.S. Attorney assigned to the case, and the AUSA consents.
+#+end_quote
+Include the required client-advice statement and confirm consultation with and consent from the assigned AUSA.
+
+** Electronically file plea agreements no later than twenty-four hours before the plea hearing
+:PROPERTIES:
+:RULE_ID: criminal-plea-agreement-filing-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: plea hearing
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 5, p. 1
+:END:
+#+begin_quote
+Plea Agreements must be scanned and electronically filed with the Court no later than twenty-four hours prior to a plea hearing.
+#+end_quote
+Scan and electronically file the plea agreement at least 24 hours before the plea hearing.
+
+** Schedule suppression motions before pretrial, file written briefs, and file motions promptly after notice of the pretrial conference
+:PROPERTIES:
+:RULE_ID: criminal-suppression-motion-procedure
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: file as soon as Pretrial Conference is noticed
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 6, p. 1
+:END:
+#+begin_quote
+Motions to Suppress will be scheduled for hearing prior to Pre-Trials. All Motions to Suppress require filing of written briefs.
+#+end_quote
+Suppression motions are heard before pretrial and require written briefs; file them promptly after the pretrial conference is noticed.
+
+** Email the joint strikes-for-cause form to the courtroom deputy by 8 a.m. the day before jury selection
+:PROPERTIES:
+:RULE_ID: criminal-joint-strikes-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: by 8:00 a.m. on day before jury selection
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 7, p. 1
+:END:
+#+begin_quote
+Joint Strikes for Cause1 shall be completed and emailed to the appropriate courtroom deputy by 8:00 am the day before jury selection.
+#+end_quote
+Complete and email the joint strikes-for-cause form to the courtroom deputy by 8 a.m. the day before jury selection.
+
+** Email joint voir-dire requests at least one week before jury selection with witness names, addresses, and relevant occupations
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire-deadline-and-content
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: jury selection
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 8, p. 2
+:END:
+#+begin_quote
+Joint Requests for Voir Dire shall be emailed to chambers at hendricks_ecf@scd.uscourts.gov, no later than one week prior to jury selection.
+#+end_quote
+Email joint voir-dire requests to chambers at least one week before jury selection and include the required witness list information.
+
+** Jointly email requests to charge one week before trial; separate agreed from disputed instructions and identify objections and legal authority
+:PROPERTIES:
+:RULE_ID: criminal-requests-to-charge
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 9, p. 2
+:END:
+#+begin_quote
+The parties are required to jointly submit one set of Requests to Charge to chambers via email at hendricks_ecf@scd.uscourts.gov no later than one week prior to trial.
+#+end_quote
+Email one joint set of requests to charge at least one week before trial; submit agreed requests and disputed supplements separately, identifying requesting parties, objections, and legal authority.
+
+** Submit trial briefs by email one week before trial; briefs may be ex parte
+:PROPERTIES:
+:RULE_ID: criminal-trial-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 10, p. 2
+:END:
+#+begin_quote
+The parties are required to submit Trial Briefs to chambers via email at hendricks_ecf@scd.uscourts.gov no later than one week prior to trial.
+#+end_quote
+Email trial briefs to chambers at least one week before trial; they may be ex parte and need not be shared with opposing counsel.
+
+** Meet before trial to agree on and mark exhibits and, where possible, agree on admissibility
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-meet-and-mark
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:CONDITION: prior to trial
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 11, p. 2
+:END:
+#+begin_quote
+Attorneys for each side shall, prior to trial, meet for the purpose of agreeing and marking all exhibits to be used at trial, and, where possible, agree on the admissibility of all trial exhibits.
+#+end_quote
+Before trial, counsel meet to agree on and mark exhibits and try to agree on admissibility.
+
+** File exhibit objections at least two days before trial, except the Government may mark fungible items on trial day
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-objection-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: exhibit-list
+:VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 11, p. 2
+:END:
+#+begin_quote
+In the event there is an objection to any exhibit, the opposing party must file such objections with the Court at least two days prior to trial.
+#+end_quote
+File exhibit objections at least two days before trial; the Government may wait until trial to mark fungible evidentiary items.
+
+** File sentencing memoranda and specified sentencing motions at least two weeks before sentencing; responses are due one week before
+:PROPERTIES:
+:RULE_ID: criminal-sentencing-briefing-deadlines
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:CONDITION: responses due one week before sentencing
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases bullet 12, p. 2
+:END:
+#+begin_quote
+Sentencing Memorandums, Motions for Downward Departure, Motions for Variance, Motions to Reduce Sentence or any motion regarding sentencing guidelines must be filed no later than two weeks prior to sentencing.
+#+end_quote
+File sentencing memoranda and listed sentencing motions two weeks before sentencing; responses are due one week before sentencing.
+
+** Timely filing is required; late filing may be sanctioned or deemed a waiver
+:PROPERTIES:
+:RULE_ID: criminal-deadline-sanctions
+:TOPIC: criminal-motions
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Failure to timely file will result in sanctions and/or a waiver of any requests.
+#+end_quote
+Late filing may result in sanctions or waiver of the request.
+
+** Attorneys appear thirty minutes before every court appearance
+:PROPERTIES:
+:RULE_ID: criminal-attorney-early-arrival
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 30
+:UNIT: minutes
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Additionally, all attorneys must be present thirty minutes prior to all court appearances.
+#+end_quote
+All attorneys must arrive 30 minutes before court appearances.
+
+** Defense counsel ensure defendants are notified of hearings and defendants and material witnesses are properly dressed
+:PROPERTIES:
+:RULE_ID: criminal-defense-notice-and-attire
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Defense counsel are responsible for assuring that defendants have been notified of all hearings, and that defendants and material witnesses are properly dressed for court appearances.
+#+end_quote
+Defense counsel ensure notice of hearings and proper attire for defendants and material witnesses; the U.S. Attorney's Office is responsible for government material witnesses' attire.
 
 * Verification
