@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sutter",
+  "robots": {
+    "url": "https://www.sutter.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sutter.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sutter.courts.ca.gov/general-information/local-rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sutter.courts.ca.gov/general-information/news-and-events",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.sutter.courts.ca.gov/system/files/local-court-rules-7-1-2017.pdf",
+      "reason": "The linked local-rules document is a rules compilation, not a distinct standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current Judicial Officers page lists six elected judges and Commissioner Navneet Singh, but no individual chambers pages or standing-order links. News and Events has no standing-order links as of 2026-11-28. The Local Rules page links an older compilation and electronic-filing procedures."
+}
