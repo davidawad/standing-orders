@@ -1,0 +1,120 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ilsd",
+  "robots": {
+    "url": "https://www.ilsd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ilsd.uscourts.gov/chambers",
+      "read": {
+        "kind": "links",
+        "match": "^/(content/(chief-judge-staci-m-yandle|judge-(stephen-p-mcglynn|david-w-dugan)|senior-judge-j-phil-gilbert|magistrate-judge-(reona-j-daly|mark-beatty|gilbert-c-sison))|judges-info/judge-nancy-j-rosenstengel)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9238-mark-andrew-beatty",
+      "url": "https://www.ilsd.uscourts.gov/content/magistrate-judge-mark-beatty",
+      "read": {
+        "kind": "links",
+        "match": "Beatty\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9239-reona-jean-daly",
+      "url": "https://www.ilsd.uscourts.gov/content/magistrate-judge-reona-j-daly",
+      "read": {
+        "kind": "links",
+        "match": "Daly\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15336-david-wayne-dugan",
+      "url": "https://www.ilsd.uscourts.gov/content/judge-david-w-dugan",
+      "read": {
+        "kind": "links",
+        "match": "Dugan%20(Civil|Criminal)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1198-john-phil-gilbert",
+      "url": "https://www.ilsd.uscourts.gov/content/senior-judge-j-phil-gilbert",
+      "read": {
+        "kind": "links",
+        "match": "Gilbert(\\.pdf|FinalPreTrialOrder\\.pdf|InstructFinalPreTrial\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7240-stephen-patrick-mcglynn",
+      "url": "https://www.ilsd.uscourts.gov/content/judge-stephen-p-mcglynn",
+      "read": {
+        "kind": "links",
+        "match": "McGlynn\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2782-nancy-jo-rosenstengel",
+      "url": "https://www.ilsd.uscourts.gov/judges-info/judge-nancy-j-rosenstengel",
+      "read": {
+        "kind": "links",
+        "match": "Rosenstengel\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9240-gilbert-chester-sison",
+      "url": "https://www.ilsd.uscourts.gov/content/magistrate-judge-gilbert-c-sison",
+      "read": {
+        "kind": "links",
+        "match": "Sison\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3576-staci-michelle-yandle",
+      "url": "https://www.ilsd.uscourts.gov/content/chief-judge-staci-m-yandle",
+      "read": {
+        "kind": "links",
+        "match": "Yandle\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ilsd.uscourts.gov/local-court-rules",
+      "read": {
+        "kind": "links",
+        "match": "(LocalRules|Appendix-(D|F|G))\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ilsd.uscourts.gov/administrative-orders",
+      "read": {
+        "kind": "links",
+        "match": "(AdminOrder417-FirstAmended|AdminOrder286FifthAmended|AdminOrder312FirstAmended)\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.ilsd.uscourts.gov/chambers#conduct.pdf",
+      "reason": "Seventh Circuit professional-conduct handbook; not an order issued by this court or a judge."
+    },
+    {
+      "url": "https://www.ilsd.uscourts.gov/administrative-orders",
+      "reason": "Excluded administrative, personnel, appointment, closure, and assignment orders; selected current practice orders are collected."
+    }
+  ],
+  "quirks": "The Drupal Chambers page lists eight sitting judges and links their individual Drupal profile pages. Profile pages link directly to PDFs under /sites/ilsd/files/. The robots.txt crawl delay is 10 seconds; set FETCH_DELAY=10 for fetches. Judge Wilkerson is absent from the current chambers page."
+}
