@@ -81,17 +81,19 @@
         "kind": "links",
         "match": "^/sites/vawb/files/Pretrial_and_Trial_Conduct\\.pdf$"
       }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.vawb.uscourts.gov/?q=guidelines-remote-evidentiary-hearings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vawb.uscourts.gov/?q=guidelines-remote-evidentiary-hearings"
+        ]
+      }
     }
   ],
   "ignored": [
-    {
-      "url": "https://vawb-admin.jdc.ao.dcn/guidelines-remote-evidentiary-hearings",
-      "reason": "The court homepage links to this page on an internal JDC host that fails DNS resolution from the pod; the official page could not be fetched. PM live check needed."
-    },
-    {
-      "url": "https://vawb-admin.jdc.ao.dcn/coronavirus-covid-19-related-court-orders-and-procedures",
-      "reason": "The court homepage links to this page on an internal JDC host that fails DNS resolution from the pod; its temporary COVID-era orders could not be checked. PM live check needed."
-    },
     {
       "url": "https://vawb-admin.jdc.ao.dcn/virtual-meetings-creditors-all-chapter-7-12-and-13-cases",
       "reason": "This is a U.S. Trustee Program announcement about section 341 meetings, not a judge or court practice order; its internal-host page also fails DNS resolution from the pod."
@@ -155,8 +157,12 @@
     {
       "url": "https://www.vawb.uscourts.gov/sites/vawb/files/Order%20of%20Reference%201994-Jury%20Trials.pdf",
       "reason": "Order of reference governing jury trial authority, not a judge’s chambers procedure or current standing practice order."
+    },
+    {
+      "url": "https://www.vawb.uscourts.gov/?q=coronavirus-covid-19-related-court-orders-and-procedures",
+      "reason": "Historical COVID-era index of temporary 2020–2022 measures; its active Judge Black Standing Order 21-2 is collected separately, the current remote-evidentiary guidelines are collected from their current public page, and the other temporary entries have expired."
     }
   ],
   "needs_browser": false,
-  "quirks": "The site is Drupal 7. Judges’ Info lists the two sitting bankruptcy judges. The 2026 Local Rules list chambers as Room 210 (Black) and Room 319 (Connelly); no judge-specific case-number initials appear in the pages or orders reviewed. Judge Black’s Standing Order 21-2 is linked from the 2021 reopening announcement; that page’s lowercase .pdf link returns 404, while the uppercase .PDF URL serves the file. The current Zoom participation page confirms 21-2 still controls for Judge Black and updates the deputy contact. Three links on the homepage point to vawb-admin.jdc.ao.dcn, which fails DNS resolution from this pod; see ignored entries and PM live checks."
+  "quirks": "The site is Drupal 7. Judges’ Info lists the two sitting bankruptcy judges. The 2026 Local Rules list chambers as Room 210 (Black) and Room 319 (Connelly); no judge-specific case-number initials appear in the pages or orders reviewed. Judge Black’s Standing Order 21-2 is linked from the 2021 reopening announcement; that page’s lowercase .pdf link returns 404, while the uppercase .PDF URL serves the file. The current Zoom participation page confirms 21-2 still controls for Judge Black and updates the deputy contact. Some homepage links still point to the legacy vawb-admin.jdc.ao.dcn host; current pages are available through public query aliases on www.vawb.uscourts.gov. The COVID-era index is retained in ignored as historical; its temporary orders are not active."
 }
