@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-imperial",
+  "robots": {
+    "url": "https://www.imperial.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.imperial.courts.ca.gov/general-information/judges",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.imperial.courts.ca.gov/general-information/judges",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.imperial.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.imperial.courts.ca.gov/general-information/local-rules",
+      "reason": "The July 2026 local rules were reviewed, including Chapter 8 on the Appellate Division and Appeals. The court has no separate standing-orders index or judge-specific appellate practice documents."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Local Rule 2.3(f) states that Appellate Division judges are designated by the Chief Justice of the California Supreme Court. The court's Judges page lists the unified Superior Court bench but does not identify the Chief Justice's current appellate assignments; the appellate roster remains empty. Appellate procedures are published in local rules, not standing orders."
+}
