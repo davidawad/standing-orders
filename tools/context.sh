@@ -18,6 +18,7 @@ Court: $name (\`$id\`), folder \`$path\`. Today is $today.
 Survey this court once, so that every sitting judge has their standing orders in the repo (or is confirmed to
 have none) and later refreshes need no agent. Work from the repo root of your checkout.
 
+0. First check that this machine can reach the court's site: `curl -sS -o /dev/null -w "%{http_code}" -A "Mozilla/5.0" https://<host>/`. If the host refuses this machine (curl errors 7, 35 or 56, or 403 on every page), stop now: change nothing and end with one line `BLOCKED: egress <host>`. Those courts are surveyed from another network.
 1. Read the court's robots.txt. Find, on the court's own website: the judges page (every active, senior and
    magistrate or bankruptcy judge), every page that lists judges' standing orders, chambers rules, practice
    standards, procedures or case-management requirements (often a "Judges' Procedures" / "Chambers Rules" /
