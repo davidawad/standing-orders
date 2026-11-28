@@ -1,0 +1,136 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nced",
+  "robots": {
+    "url": "https://www.nced.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nced.uscourts.gov/judges/Default.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/(?:boyle|flanagan|dever|gates|jones|numbers|meyers|swank)\\.aspx$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nced.uscourts.gov/judges/preferences.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/20JP1MOrder\\.pdf|/pdfs/22\\-JP\\-2\\-M\\.pdf|/pdfs/22\\-JP\\-3\\-M\\.pdf|/pdfs/22JP1M\\.pdf|/pdfs/JudgeMyersPreferencesJuly2024\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "355-terrence-william-boyle",
+      "url": "https://www.nced.uscourts.gov/judges/boyle.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/16_JP_1_Judge_Boyle\\.pdf|/pdfs/17jp1bo\\.pdf|/pdfs/22\\-JP\\-1\\-BO\\.pdf|/pdfs/23JP1BO\\.pdf|/pdfs/preferences/judicial/02jp1b0\\.pdf|/pdfs/preferences/judicial/08jp1b0\\.pdf|/pdfs/preferences/judicial/11jp3bo\\.pdf|/pdfs/preferences/judicial/12\\-JP\\-1\\-BO\\.pdf|/pdfs/preferences/practice/boyle\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "861-james-c-dever-iii",
+      "url": "https://www.nced.uscourts.gov/judges/dever.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/judges/deverpref\\.aspx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1074-louise-w-flanagan",
+      "url": "https://www.nced.uscourts.gov/judges/flanagan.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/preferences/practice/flanagan\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9356-james-e-gates",
+      "url": "https://www.nced.uscourts.gov/judges/gates.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/13\\-JP\\-1\\-JG\\.pdf|/pdfs/Consolidated\\-Pref\\-Order\\-1\\-1\\-2\\.pdf|/pdfs/Consolidated\\-Pref\\-Order\\-2\\-2\\-3\\.pdf|/pdfs/USMJGatesPracticePreference\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9357-robert-b-jones-jr",
+      "url": "https://www.nced.uscourts.gov/judges/jones.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/13\\-JP\\-1\\-RJ\\.pdf|/pdfs/Consolidated\\-Pref\\-Order\\-2\\-2\\-3\\.pdf|/pdfs/preferencesJudgeJones\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14475-brian-scott-meyers",
+      "url": "https://www.nced.uscourts.gov/judges/meyers.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/21\\-JP\\-1\\-BM\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9358-robert-t-numbers-ii",
+      "url": "https://www.nced.uscourts.gov/judges/numbers.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/14\\-JP\\-1\\-RN\\.pdf|/pdfs/14\\-JP\\-2\\-RN\\.pdf|/pdfs/14\\-JP\\-3\\-RN\\.pdf|/pdfs/20\\-JP\\-1\\-RN\\.pdf|/pdfs/20\\-JP\\-2\\-RN\\.pdf|/pdfs/20\\-JP\\-3\\-RN\\.pdf|/pdfs/Numbers\\-21\\-JP\\-1\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9359-kimberly-a-swank",
+      "url": "https://www.nced.uscourts.gov/judges/swank.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/14\\-JP\\-1\\-KS\\.pdf|/pdfs/Consolidated\\-Pref\\-Order\\-1\\-1\\-2\\.pdf|/pdfs/Consolidated\\-Pref\\-Order\\-2\\-2\\-3\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nced.uscourts.gov/rules/so.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/pdfs/StandingOrders/23\\-SO\\-1\\.pdf|/pdfs/StandingOrders/23\\-SO\\-3\\.pdf|/pdfs/StandingOrders/24\\-SO\\-1\\.pdf|/pdfs/StandingOrders/24\\-SO\\-2\\.pdf|/pdfs/StandingOrders/24\\-SO\\-3\\.pdf|/pdfs/StandingOrders/25\\-SO\\-1\\.pdf|/pdfs/StandingOrders/25\\-SO\\-2\\.pdf)$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The ASP.NET pages expose order links in static HTML; robots.txt returned 404 (no directives). The central standing-orders index includes many historical, replaced, administrative, and case-specific orders. Link recipes match only applicable orders retained from this survey. Judge preference documents may be linked from the judge profile and the central preferences page; three 2014 consolidated PDFs are shared among magistrates. Judge Britt is listed as senior and inactive, with no preference order linked from the checked pages.",
+  "ignored": [
+    {
+      "url": "https://www.nced.uscourts.gov/pdfs/StandingOrders/22-SO-3.pdf",
+      "reason": "Superseded version of the highly sensitive documents procedures; current order 24-SO-1."
+    },
+    {
+      "url": "https://www.nced.uscourts.gov/pdfs/StandingOrders/21-SO-2.pdf",
+      "reason": "Superseded version of the highly sensitive documents procedures; current order 24-SO-1."
+    },
+    {
+      "url": "https://www.nced.uscourts.gov/pdfs/StandingOrders/23-SO-4.pdf",
+      "reason": "Prior lapse-in-appropriations plan; the index links the 2025 replacement."
+    },
+    {
+      "url": "https://www.nced.uscourts.gov/pdfs/StandingOrders/23-SO-2.pdf",
+      "reason": "Historical local-rules amendment notice, not a current practice order."
+    },
+    {
+      "url": "https://www.nced.uscourts.gov/pdfs/StandingOrders/23-SO-5.pdf",
+      "reason": "Transcript fee schedule, administrative rather than a practice procedure."
+    },
+    {
+      "url": "https://www.nced.uscourts.gov/pdfs/StandingOrders/2021%20Amendment.pdf",
+      "reason": "Jury plan amendment, administrative."
+    }
+  ]
+}
