@@ -17,13 +17,356 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Brown’s standing order governs civil filings, discovery, motion practice, and summary judgment. It requires certifications for AI use and dispositive-motion conferences, establishes a discovery dispute process, and gives detailed summary-judgment filing rules.
+
 
 * Rules
+** AI certification on every filing
+:PROPERTIES:
+:RULE_ID: ai-certification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § b, p. 1
+:END:
+#+begin_quote
+Given the increasing use of generative AI in researching and drafting legal documents, Judge Brown requires all parties appearing before him—through counsel or pro se—to certify at the end of any filing that:
+#+end_quote
+Each filing must include the certification specified in the order, stating either that generative AI was not used or that AI-influenced portions and citations were checked.
+
+** Text-searchable filings
+:PROPERTIES:
+:RULE_ID: searchable-filings
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § d, p. 4
+:END:
+#+begin_quote
+Counsel must file all documents in text-searchable form, meaning the Court must be able to use the ctrl+F function to locate electronically any text in the document.
+#+end_quote
+Attorney-filed documents must be searchable by text.
+
+** Seek TRO by motion
+:PROPERTIES:
+:RULE_ID: tro-by-motion
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § e, p. 4
+:END:
+#+begin_quote
+Any request for a temporary restraining order or preliminary injunctive relief must be made by motion.
+#+end_quote
+A request in the complaint alone will not be considered.
+
+** Email deputy for expedited TRO consideration
+:PROPERTIES:
+:RULE_ID: tro-expedited-email
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § e, p. 4
+:END:
+#+begin_quote
+If a party seeks expedited consideration of any motion for a temporary restraining order or preliminary injunctive relief, the party must present that request both in a motion and in an email to Ms. Kelley.
+#+end_quote
+To seek expedited consideration, request it in both the motion and an email to the courtroom deputy.
+
+** Promptly seek extension with consent and schedule
+:PROPERTIES:
+:RULE_ID: extension-request
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § f, p. 4
+:END:
+#+begin_quote
+The extension request must be made promptly after the party discovers the circumstances justifying the extension. The request must indicate whether opposing counsel consents and must set forth a specific timetable for the completion of the tasks for which the extension is sought.
+#+end_quote
+Move promptly after discovering the need and state the other side’s position and a specific completion timetable.
+
+** Meet and confer on discovery disputes
+:PROPERTIES:
+:RULE_ID: discovery-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § g, p. 5
+:END:
+#+begin_quote
+Counsel or pro se litigants must meet and confer—by telephone or in person—in a serious good faith effort to resolve any discovery dispute before bringing the dispute to the Court.
+#+end_quote
+A letter or email alone does not satisfy the conference requirement except after repeated unsuccessful attempts due to the opponent’s conduct.
+
+** Joint discovery statement limited to three pages
+:PROPERTIES:
+:RULE_ID: discovery-joint-statement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § g, p. 5
+:END:
+#+begin_quote
+If the parties cannot resolve their dispute, they shall electronically file on the docket a Joint Statement Regarding Discovery Dispute, using the “Notice of Filing” event, outlining their positions on each of the discovery items in dispute. The statement shall not exceed three pages, single-spaced, in a font accepted by the Local Rules.
+#+end_quote
+File a joint statement setting out each side’s position, not exceeding three single-spaced pages.
+
+** Obtain permission before formal discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-motion-leave
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § g, p. 5
+:END:
+#+begin_quote
+Parties must submit discovery disputes to the Court via this process—and obtain the Court’s permission to engage in formal motion practice—before filing any motion regarding discovery issues, including (but not limited to) a motion to compel, to quash, for a protective order, or for sanctions.
+#+end_quote
+Use the dispute process and obtain leave before filing a discovery motion.
+
+** No automatic sealing by agreement
+:PROPERTIES:
+:RULE_ID: seal-by-court-order
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § h, p. 6
+:END:
+#+begin_quote
+Any document, material, or other information designated as entitled to protection under this order or agreement may be permanently sealed on the docket only by order of the Court and only in compliance with Section II(J) of Appendix H to the Local Rules.
+#+end_quote
+A confidentiality agreement or protective order cannot itself seal material.
+
+** Discovery responses due before discovery closes
+:PROPERTIES:
+:RULE_ID: discovery-before-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § i, p. 7
+:END:
+#+begin_quote
+All discovery must be initiated to ensure that answers and responses to the discovery are due before the close of discovery.
+#+end_quote
+Serve discovery early enough for responses to be due before the cutoff.
+
+** Meet and confer before dispositive motion
+:PROPERTIES:
+:RULE_ID: dispositive-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § k.1, pp. 7–8
+:END:
+#+begin_quote
+All parties shall meet and confer before filing any dispositive motion to discuss thoroughly the substance of the contemplated motion (including its legal and factual bases), the substance of the opposing party’s response (including its legal and factual bases), and any potential resolution.
+#+end_quote
+Discuss the grounds, anticipated response, and potential resolution before filing.
+
+** Certify compliance with dispositive motion conference
+:PROPERTIES:
+:RULE_ID: dispositive-conference-cert
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § k.1, p. 8
+:END:
+#+begin_quote
+All dispositive motions shall include a certification stating that the parties have complied with these instructions.
+#+end_quote
+Include a certification of the required conference with each dispositive motion.
+
+** Request page-limit extension five days early
+:PROPERTIES:
+:RULE_ID: page-extension
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:VALUE: 5
+:UNIT: days
+:LOCATOR: § k.2, p. 8
+:END:
+#+begin_quote
+Parties seeking an extension of the page limit must do so at least five days in advance of their filing deadline and should explain with specificity the reasons necessitating the extension.
+#+end_quote
+Request additional pages at least five days before the filing deadline.
+
+** File proposed order with motion
+:PROPERTIES:
+:RULE_ID: proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:LOCATOR: § k.3, p. 8
+:END:
+#+begin_quote
+A movant must file with any motion a proposed order granting the motion.
+#+end_quote
+File a proposed order with every motion.
+
+** Consolidate dispositive motions by multiple parties
+:PROPERTIES:
+:RULE_ID: consolidated-dispositive-motion
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § k.4, p. 8
+:END:
+#+begin_quote
+If multiple plaintiffs in the same case intend to file a dispositive motion (such as a motion for summary judgment), they shall file a single consolidated motion rather than separate motions, absent a particularized showing of good cause and prior leave of the Court.
+#+end_quote
+Multiple plaintiffs must file one consolidated dispositive motion unless the Court grants prior leave for good cause.
+
+** Cite record and authority in brief body
+:PROPERTIES:
+:RULE_ID: brief-citations-body
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § k.5, p. 9
+:END:
+#+begin_quote
+Citations to the record and to legal authority in a brief must be included in the body of the brief, rather than in footnotes.
+#+end_quote
+Put record and legal citations in the brief body, not footnotes.
+
+** No new arguments in reply
+:PROPERTIES:
+:RULE_ID: no-new-reply-argument
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: § k.6, p. 9
+:END:
+#+begin_quote
+The Court may also disregard any arguments asserted in a reply brief that were not first presented in the party’s opening brief or that are not permissibly responsive to the opposing party’s opposition brief.
+#+end_quote
+A reply should not introduce arguments absent from the opening brief unless responsive to the opposition.
+
+** Serve numbered material facts with record citations
+:PROPERTIES:
+:RULE_ID: sj-facts-format
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § l.1, p. 11
+:END:
+#+begin_quote
+Local Rule 56.1 says a movant for summary judgment must file a statement of undisputed facts that (1) is separate, (2) is concise, (3) numbers each fact separately (one fact per numbered paragraph), and (4) contains a specific citation to evidence—including page or paragraph number—for each asserted fact.
+#+end_quote
+The movant’s statement must separately number each concise fact and cite the supporting evidence.
+
+** File text-searchable summary-judgment materials
+:PROPERTIES:
+:RULE_ID: sj-searchable
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § d, p. 4
+:END:
+#+begin_quote
+The Court may strike or decline to consider any attorney-filed document (or portion thereof) that fails to comply with this requirement.
+#+end_quote
+The searchable filing requirement applies to summary-judgment filings as well.
+
+** Summary judgment brief cites only numbered facts
+:PROPERTIES:
+:RULE_ID: sj-brief-citations
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § l.8, p. 17
+:END:
+#+begin_quote
+When the parties’ summary judgment briefs cite to the record, they must cite only to the relevant paragraphs of the parties’ Local Rule 56.1 statements, responses, and replies.
+#+end_quote
+Cite the Local Rule 56.1 fact paragraphs in summary-judgment briefs.
+
+** No-evidence arguments must cite specific record portions
+:PROPERTIES:
+:RULE_ID: sj-no-evidence
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § l.10, p. 18
+:END:
+#+begin_quote
+Instead, the moving party must point to specific portions of the record in order to demonstrate that the nonmoving party cannot meet its burden of proof.
+#+end_quote
+A bare assertion that there is no evidence is insufficient.
+
+** State junior lawyer role for oral argument request
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § m, p. 19
+:END:
+#+begin_quote
+If a party requests oral argument, the party should specify the particular reasons argument may be helpful to the Court and what issues will be the focus of the proposed argument.
+#+end_quote
+Explain why argument would help and identify the issues for argument.
+
+** FLSA settlement cannot bar disclosure
+:PROPERTIES:
+:RULE_ID: flsa-confidentiality
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § n, p. 19
+:END:
+#+begin_quote
+The Court will not approve a FLSA settlement that bars plaintiff from disclosing his or her claims or the fact that those claims were ultimately resolved to his or her satisfaction.
+#+end_quote
+A FLSA settlement cannot prohibit the plaintiff from disclosing the claims or their satisfactory resolution.
+
+** Courtesy copies during proceeding
+:PROPERTIES:
+:RULE_ID: courtroom-materials
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: copies
+:LOCATOR: § o, p. 19
+:END:
+#+begin_quote
+If a party introduces any exhibit, demonstrative, or other material during a courtroom proceeding, the party must provide one courtesy copy to Judge Brown and one courtesy copy to his law clerk.
+#+end_quote
+Provide a courtesy copy to the judge and law clerk for material introduced during a proceeding.
 
 * Verification
