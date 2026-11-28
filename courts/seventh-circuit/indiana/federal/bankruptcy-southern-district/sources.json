@@ -12,8 +12,8 @@
       "role": "judges",
       "url": "https://www.insb.uscourts.gov/judges-info",
       "read": {
-        "kind": "manual",
-        "urls": []
+        "kind": "links",
+        "match": "^/content/(?:chief-judge|judge)-[a-z-]+$"
       }
     },
     {
@@ -30,7 +30,7 @@
       "url": "https://www.insb.uscourts.gov/content/judge-james-m-carr",
       "read": {
         "kind": "links",
-        "match": "^/sites/insb/files/.*\\.pdf$"
+        "match": "^/sites/insb/files/(?:JJG-announcement-return-to-pre-pandemic-scheduling-practices-2-7-23|Guidelines-for-Telephonic-Participation)\\.pdf$"
       }
     },
     {
@@ -39,7 +39,7 @@
       "url": "https://www.insb.uscourts.gov/content/chief-judge-jeffrey-j-graham",
       "read": {
         "kind": "links",
-        "match": "^/sites/insb/files/.*\\.pdf$"
+        "match": "^/sites/insb/files/(?:JJG_Remote_Participation_for_Indy_TH_52125|JJG6\\.26\\.24_Courtroom_Procedures_notice|JJG-Memo-to-the-Bar|JJG-Terre-Haute-Hearing-Dates-12323)\\.pdf$"
       }
     },
     {
@@ -48,7 +48,15 @@
       "url": "https://www.insb.uscourts.gov/content/judge-andrea-k-mccord",
       "read": {
         "kind": "links",
-        "match": "^/sites/insb/files/.*\\.pdf$"
+        "match": "^/sites/insb/files/(?:Notice_to_Those_Appearing_Before_AKM_13025|AKM-Memo-to-the-Bar)\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.insb.uscourts.gov/file/order-guidelines0pdf",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.insb\\.uscourts\\.gov/sites/insb/files/Order-Guidelines_0\\.pdf$"
       }
     }
   ],
@@ -80,8 +88,16 @@
     {
       "url": "https://www.insb.uscourts.gov/sites/insb/files/120006.pdf",
       "reason": "interim local rule amendment now incorporated into local rules"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/JJG-Terre-Haute-Hearing-Dates-12323.pdf",
+      "reason": "notice changes hearing days; calendar scheduling notice rather than a standing practice order"
+    },
+    {
+      "url": "https://www.insb.uscourts.gov/sites/insb/files/Acceptable-Payment-Methods.pdf",
+      "reason": "site-wide payment-method information, not a standing order or practice procedure"
     }
   ],
   "needs_browser": false,
-  "quirks": "Drupal pages serve server-rendered HTML. The court judges directory lists Graham, Carr and McCord; Moberly retired from this bankruptcy court and was recalled for magistrate duties. The September 2026 appointees are still judge-designates and had not joined the bench as of this survey. Judge profiles contain procedure text and link additional notices. The General Orders page lists current orders; non-practice administrative orders are in ignored. Honor robots.txt Crawl-delay: 10; set FETCH_DELAY=10."
+  "quirks": "Drupal pages serve server-rendered HTML. The court judges directory lists Graham, Carr and McCord; Moberly retired from this bankruptcy court and was recalled for magistrate duties. The September 2026 appointees are still judge-designates and had not joined the bench as of this survey. Judge profiles contain procedure text and link additional notices. The General Orders page lists current orders; non-practice administrative orders are in ignored. Honor robots.txt Crawl-delay: 10; set FETCH_DELAY=10. The Order Guidelines page is a Drupal landing page; its direct PDF is Order-Guidelines_0.pdf. Judge Graham also links a Terre Haute hearing-date notice, excluded as calendar information. Site-wide header/footer links appear on every page; the judge-page link patterns are limited to each judge’s procedure documents. The payment-method PDF is excluded."
 }
