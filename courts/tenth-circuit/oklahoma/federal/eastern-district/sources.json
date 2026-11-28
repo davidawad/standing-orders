@@ -1,0 +1,227 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "oked",
+  "robots": {
+    "url": "https://www.oked.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.oked.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(john-f-heil-iii-chief-judge|ronald-white-senior-judge|gerald-l-jackson-magistrate-judge|jason-robertson-magistrate-judge|d-edward-snow-magistrate-judge|steven-p-shreder-recall-magistrate-judge|kimberly-e-west-recall-magistrate-judge)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-f-heil",
+      "url": "https://www.oked.uscourts.gov/content/john-f-heil-iii-chief-judge",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/Guidelines%20for%20Discovery%20of%20Electonically%20Stored%20Information.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/JFH%20OKED%20Chambers%20Rules%2011092026.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/JFH%20Pretrial%20Order%20Form_01232024.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/SpeedyTrialWaiver-JFH-OKED.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3452-ronald-a-white",
+      "url": "https://www.oked.uscourts.gov/node/59",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gerald-l-jackson",
+      "url": "https://www.oked.uscourts.gov/node/1068",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/Joint%20Status%20Report%20-%20GLJ%20(Apr.%202023).pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/General%20Protective%20Order%20-%20Jackson_0.docx",
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/Jackson%20-%20Civil%20Pretrial%20Order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jason-a-robertson",
+      "url": "https://www.oked.uscourts.gov/content/jason-robertson-magistrate-judge",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/Joint%20Status%20Report%20-%20Judge%20Robertson%20%28REVISED%205.14.24%29.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/Pretrial%20Order%20Instructions%20JAR%207.25.24.docx",
+          "https://www.oked.uscourts.gov/sites/oked/files/Sample%20Pretrial%20Order%20JAR%207.25.24.docx",
+          "https://www.oked.uscourts.gov/sites/oked/files/2024%20Scheduling%20Order%20JAR.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/AI%20Guidelines%20JAR%201.06.26.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/Consent%20Form%20-%20JAR.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/Trial%20and%20Hearing%20Rules%20for%20JAR%209.23.24.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-d-edward-snow",
+      "url": "https://www.oked.uscourts.gov/content/d-edward-snow-magistrate-judge",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/Consent%20Form%20Initial%20Assignment.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/Consent%20Form%20-%20DES.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/DES%20Joint%20Status%20Report.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/DES%20Pretrial%20Order_12062023.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/DES%20Sample%20Scheduling%20Order.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/Trial%20and%20Hearing%20Rules%20for%20Judge%20Snow.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9480-steven-p-shreder",
+      "url": "https://www.oked.uscourts.gov/content/steven-p-shreder-recall-magistrate-judge",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/Form%20of%20Pretrial%20Order%20Judge%20Shreder.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9481-kimberly-e-west",
+      "url": "https://www.oked.uscourts.gov/content/kimberly-e-west-recall-magistrate-judge",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/Form%20of%20Pretrial%20Order%20Judge%20West.docx"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oked.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/Local_Civil_Rules.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/Local_Criminal_Rules.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oked.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_26-1.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO25-04.pdf",
+          "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_24-09.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.oked.uscourts.gov/forms/all-forms/civil?page=2",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/forms/pretrial-order-form-judge-shreder",
+          "https://www.oked.uscourts.gov/forms/pretrial-order-form-judge-west"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9480-steven-p-shreder",
+      "url": "https://www.oked.uscourts.gov/forms/pretrial-order-form-judge-shreder",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/Form%20of%20Pretrial%20Order%20Judge%20Shreder.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9481-kimberly-e-west",
+      "url": "https://www.oked.uscourts.gov/forms/pretrial-order-form-judge-west",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.oked.uscourts.gov/sites/oked/files/forms/Form%20of%20Pretrial%20Order%20Judge%20West.docx"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_26-23.pdf",
+      "reason": "bankruptcy appeal procedures, outside this district practice scope"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_26-22.pdf",
+      "reason": "bankruptcy mediation procedures, outside district civil/criminal practice scope"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_26-15.pdf",
+      "reason": "court holiday closures, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_26-14.pdf",
+      "reason": "extension of special court sessions, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_26-05.pdf",
+      "reason": "collateral forfeiture schedule, administrative schedule"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_25-21.pdf",
+      "reason": "CJA voucher submission, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_25-10.pdf",
+      "reason": "superseded division-of-cases order replaced by GO 26-01"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_25-09.pdf",
+      "reason": "extension of special court sessions, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_25-03.pdf",
+      "reason": "attorney admissions and grievances committee, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_25-02.pdf",
+      "reason": "CJA voucher submission, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_24-08.pdf",
+      "reason": "single-day court closure, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_24-07.pdf",
+      "reason": "single-day court closure, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_24-06.pdf",
+      "reason": "attorney bar admission fees, administrative"
+    },
+    {
+      "url": "https://www.oked.uscourts.gov/sites/oked/files/general-ordes/GO_24-05.pdf",
+      "reason": "extension of special court sessions, administrative"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal 7. Judges\u2019 Info links to seven stable profiles; each profile exposes downloadable PDFs and DOCX files in direct links. Judge Shreder and Judge West have recall profiles without order tabs; their pretrial order forms are instead on the Civil Forms index. General Orders are paginated; the current practice items collected are GO 26-01 (case assignment), GO 25-04 (search-warrant sealing), and GO 24-09 (pro se electronic filing). robots.txt sets Crawl-delay: 10; downloads were run with FETCH_DELAY=10."
+}
