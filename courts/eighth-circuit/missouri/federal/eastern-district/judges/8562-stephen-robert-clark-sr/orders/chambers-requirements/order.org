@@ -17,13 +17,538 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Clark’s requirements cover counsel appearances, criminal continuances, motion practice, scheduling, protective orders, discovery, ADR, trial preparation, and remote hearings. They set strict deadlines and detailed discovery-dispute procedures, require consolidated filings in specified cases, and provide extensive rules for courtroom conduct and GenAI use.
 
 * Rules
+** Counsel must be admitted and enter appearance before representing party
+:PROPERTIES:
+:RULE_ID: appearance-required
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Entry of appearance
+:END:
+#+begin_quote
+in any case, you must be admitted to practice before this Court
+#+end_quote
+Counsel must be admitted and file an appearance before representing a party.
+
+** Contact chambers and email paralegal for emergency motion hearing
+:PROPERTIES:
+:RULE_ID: emergency-motion-procedure
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Emergency matters
+:END:
+#+begin_quote
+to my attention and to request a hearing.
+#+end_quote
+Call chambers and follow up by email to the paralegal.
+
+** File proposed order as PDF and email editable copy
+:PROPERTIES:
+:RULE_ID: proposed-order-submission
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Proposed orders
+:END:
+#+begin_quote
+Any proposed order or proposed judgment must be filed electronically as a pdf attachment to the motion or memorandum to which it pertains.
+#+end_quote
+File the order as a PDF attachment and email a Word version to the paralegal.
+
+** Attach agreed plea agreement when requesting change-of-plea hearing
+:PROPERTIES:
+:RULE_ID: change-plea-request
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: criminal case
+:LOCATOR: Criminal case scheduling
+:END:
+#+begin_quote
+The email should include a copy of the agreed-upon plea agreement as an attachment.
+#+end_quote
+A change-of-plea hearing request must attach the agreed plea agreement.
+
+** Include continuance length or proposed date and opposing counsel positions
+:PROPERTIES:
+:RULE_ID: continuance-motion-details
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Criminal case scheduling
+:END:
+#+begin_quote
+Any motion to continue a hearing—e.g., a status conference, change-of-plea hearing, Frye hearing, or pretrial conference—must include the length of the requested continuance or a proposed date and opposing counsel’s position on both the motion itself and the length of the continuance or the proposed date.
+#+end_quote
+State the requested duration or date and opposing counsel’s views on both request and timing.
+
+** Trial continuance requires truly exceptional reasons
+:PROPERTIES:
+:RULE_ID: trial-continuance-standard
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Criminal case scheduling
+:END:
+#+begin_quote
+The trial date is firm, and the Court will not continue trial without a showing of truly exceptional reasons.
+#+end_quote
+A trial continuance requires truly exceptional reasons.
+
+** Criminal defendant seeking trial or plea continuance files signed speedy-trial waiver
+:PROPERTIES:
+:RULE_ID: speedy-trial-waiver
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Criminal case scheduling
+:END:
+#+begin_quote
+If a criminal defendant requests the continuance of the trial or change-of-plea hearing, the defendant must also file a waiver of speedy trial, and both the defendant and counsel must physically sign it.
+#+end_quote
+The defendant and counsel must physically sign the speedy-trial waiver.
+
+** All defendants agree and file waivers before court considers multi-defendant continuance
+:PROPERTIES:
+:RULE_ID: multiple-defendant-waivers
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Criminal case scheduling
+:END:
+#+begin_quote
+In cases with multiple defendants, I generally will not consider granting a motion to continue unless all defendants agree to the continuance of the trial date and file waivers of speedy trial.
+#+end_quote
+A multi-defendant trial continuance generally requires every defendant’s agreement and speedy-trial waiver.
+
+** File sentencing continuance motion no later than 10 days before hearing
+:PROPERTIES:
+:RULE_ID: sentencing-continuance-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:CONDITION: sentencing continuance
+:LOCATOR: Criminal case scheduling
+:END:
+#+begin_quote
+that party must file a motion as far in advance of sentencing as possible but no later than 10 days before the hearing, unless the grounds for the continuance could not have been known at that time.
+#+end_quote
+Move as early as possible and at least 10 days before sentencing absent newly arising grounds.
+
+** Provide filed complaint, counterclaim, or crossclaim to opposing counsel in editable format
+:PROPERTIES:
+:RULE_ID: pleading-editable-copy
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Complaints, counterclaims, crossclaims, and responsive pleadings
+:END:
+#+begin_quote
+After filing a complaint, counterclaim, or crossclaim, the party must provide a copy of the filed pleading to opposing counsel in .doc or .docx format.
+#+end_quote
+Serve opposing counsel an editable copy after filing.
+
+** Follow Local Rule response and reply deadlines
+:PROPERTIES:
+:RULE_ID: motion-briefing-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+the parties must comply with the response and reply deadlines set forth in Local Rule 4.01, unless otherwise provided in these Requirements
+#+end_quote
+Use Local Rule 4.01 deadlines unless these Requirements provide otherwise.
+
+** State each party’s consent or objection in every motion
+:PROPERTIES:
+:RULE_ID: motion-party-positions
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+All motions must indicate whether each party consents or objects to the moving party’s request.
+#+end_quote
+Identify every party’s position on the requested relief.
+
+** Extension or variance motion states other parties’ consent and is filed before deadline
+:PROPERTIES:
+:RULE_ID: extension-consent
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+In any motion for extension of any deadline, or for leave to vary from the applicable rules or procedures (including these Requirements), the moving party must specify whether counsel for each other party consents to the extension.
+#+end_quote
+State each other party’s consent position and file as early as possible, before the deadline.
+
+** Overlength brief includes contents and authorities tables
+:PROPERTIES:
+:RULE_ID: overlength-brief-tables
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+If I grant leave and allow a party to file a brief that exceeds the page limitation set forth in Local Rule 4.01, the brief must have a table of contents and table of authorities.
+#+end_quote
+A permitted overlength brief must include both tables.
+
+** Summary-judgment filings cite exhibit, page, and transcript line numbers
+:PROPERTIES:
+:RULE_ID: summary-judgment-record-citations
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+Citations must include an exhibit number, page number, and if citing to a transcript, a line number.
+#+end_quote
+Use precise exhibit/page/line citations in the listed summary-judgment filings.
+
+** Coordinate duplicate dispositive motions into one joint motion and briefs
+:PROPERTIES:
+:RULE_ID: no-duplicative-dispositive-motions
+:TOPIC: joint-filings
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+In cases with multiple plaintiffs or multiple defendants, the parties must avoid duplicative filings of dispositive motions, including statements of undisputed facts.
+#+end_quote
+File one joint motion and common briefing when parties raise the same or similar issues.
+
+** File only one summary-judgment motion and one Rule 702/703 motion per movant
+:PROPERTIES:
+:RULE_ID: single-dispositive-motions
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+For summary judgment, the movant may file only one motion, which incorporates all claims and defenses on which summary judgment is sought.
+#+end_quote
+Consolidate all summary-judgment grounds and challenged experts into one motion of each type.
+
+** Attach tracked and clean amended pleadings to leave motion
+:PROPERTIES:
+:RULE_ID: amended-pleading-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions and memoranda
+:END:
+#+begin_quote
+When moving for leave to amend a pleading, you must include, as exhibits: (1) the amended pleading with all changes tracked for comparison with the original pleading, and (2) a clean copy of the amended pleading.
+#+end_quote
+Attach both redline and clean proposed pleadings.
+
+** State opposing parties’ positions in CMO amendment motion
+:PROPERTIES:
+:RULE_ID: cmo-amendment-consent
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Case-management orders
+:END:
+#+begin_quote
+The motion must also specify whether counsel for each other party consents to the amendment.
+#+end_quote
+A CMO amendment motion must state each other party’s consent position.
+
+** Move to amend CMO before affected deadlines and show exceptional circumstances
+:PROPERTIES:
+:RULE_ID: cmo-amendment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Case-management orders
+:END:
+#+begin_quote
+If a party needs to amend any part of the CMO that is not covered by Federal Rule of Civil Procedure 29, that party must file a motion to amend before any of the deadlines that party seeks to move pass.
+#+end_quote
+Move before deadlines expire and establish exceptional circumstances.
+
+** Protective order requires motion before any sealed filing and a definite end date
+:PROPERTIES:
+:RULE_ID: protective-order-sealing-terms
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Protective orders and sealed documents
+:END:
+#+begin_quote
+require any party seeking to file a document under seal to first file a motion for leave to file under seal in compliance with Local Rule 13.05 (i.e., you must not include any provision that allows for automatic filing under seal)
+#+end_quote
+Include Rule 13.05 compliance, no automatic sealing, and a definite seal-lift or removal date.
+
+** Meet and confer by actual conversation before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-meet-and-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+Before filing any discovery-related motion, you must meet and confer with opposing counsel and attempt to resolve the dispute
+#+end_quote
+Confer by actually speaking; letters, email, or text do not suffice.
+
+** Specify dates, times, and methods of unsuccessful discovery contact attempts
+:PROPERTIES:
+:RULE_ID: discovery-contact-certification
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+If opposing counsel does not return your calls within a reasonable time, you must put the specific dates, times, and methods of contact in your certification with the motion.
+#+end_quote
+Document attempted contacts in the certification.
+
+** Discovery motion is one to two pages; response due within three business days
+:PROPERTIES:
+:RULE_ID: discovery-motion-page-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+The party seeking the Court’s ruling on a discovery issue must only file a one- to two-page single-spaced motion
+#+end_quote
+The motion and response are each limited to one or two pages; response is due no later than three business days.
+
+** Respondent may not raise new discovery issue in response
+:PROPERTIES:
+:RULE_ID: discovery-response-scope
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+The opposing party must not raise additional discovery issues in its response.
+#+end_quote
+Raise separate disputes through their own compliant motion.
+
+** Submit disputed discovery request and objection with motion or response
+:PROPERTIES:
+:RULE_ID: discovery-request-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+If the dispute concerns an objection to a specific discovery request, the parties must submit the specific request and objection simultaneously with the motion or response.
+#+end_quote
+Attach the particular request and objection at the same time as the submission.
+
+** Address nonparty discovery disputes using same procedure and notify nonparty promptly
+:PROPERTIES:
+:RULE_ID: nonparty-discovery-procedure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+if any party has a dispute with a nonparty (e.g., regarding a subpoena), the same procedure applies, and the party must promptly inform the nonparty of my discovery-dispute requirements.
+#+end_quote
+Use the same meet-and-confer and motion process and promptly advise the nonparty.
+
+** Use written discovery conferral for incarcerated pro se litigants
+:PROPERTIES:
+:RULE_ID: incarcerated-pro-se-discovery
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Discovery disputes
+:END:
+#+begin_quote
+In cases involving incarcerated pro se litigants, the Court expects the parties to confer only in writing before filing a discovery motion.
+#+end_quote
+For an incarcerated self-represented litigant, discovery conferral is in writing.
+
+** Do not use boilerplate or general discovery objections
+:PROPERTIES:
+:RULE_ID: discovery-specific-objections
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Discovery objections
+:END:
+#+begin_quote
+Similarly, parties must not include in a response to a discovery request a “Preamble” or a “General Objections” section
+#+end_quote
+State specific objections to each request; general objections may be disregarded or struck.
+
+** File ADR deadline extension motion before deadline expires
+:PROPERTIES:
+:RULE_ID: adr-extension-motion
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Alternative dispute resolution
+:END:
+#+begin_quote
+If a deadline cannot be met, the designated lead counsel must file a motion requesting an extension of the deadline before the expiration of that deadline.
+#+end_quote
+Seek extension by motion before the ADR deadline.
+
+** Move for permission to use neutral outside certified list
+:PROPERTIES:
+:RULE_ID: adr-noncertified-neutral
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Alternative dispute resolution
+:END:
+#+begin_quote
+The parties must file a motion seeking permission to appoint a neutral who is not on the list of certified neutrals.
+#+end_quote
+A non-certified neutral must have relevant subject-matter expertise and requires court permission.
+
+** Notify court immediately of settlement and file dismissal document within 30 days
+:PROPERTIES:
+:RULE_ID: adr-settlement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:CONDITION: settlement reached
+:LOCATOR: Alternative dispute resolution
+:END:
+#+begin_quote
+If the parties reach a settlement, they must notify me immediately.
+#+end_quote
+Notify the judge at once and file the required dismissal or consent-judgment document within 30 days.
+
+** Prepare to argue motions in limine at final pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-preparation
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-in-limine
+:LOCATOR: Pretrial conferences
+:END:
+#+begin_quote
+Counsel should be prepared at the final pretrial conference to argue any motions in limine (and other preliminary matters)
+#+end_quote
+Be ready to argue limine motions and other preliminary matters before trial.
+
+** Schedule courtroom technology training before trial
+:PROPERTIES:
+:RULE_ID: courtroom-training
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Available courtroom technologies
+:END:
+#+begin_quote
+Please call my case management team in the Clerk’s office to schedule training before trial.
+#+end_quote
+Arrange equipment training before trial; none is provided on trial day.
+
+** Turn off devices during proceedings unless specifically authorized
+:PROPERTIES:
+:RULE_ID: courtroom-device-rule
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Decorum and general courtroom rules
+:END:
+#+begin_quote
+You must turn off your cell phones and other electronic devices, and you may not use them during court proceedings unless I specifically authorize you to do so.
+#+end_quote
+Devices must be off and unused unless specifically authorized.
+
+** Mute yourself when not speaking in videoconference
+:PROPERTIES:
+:RULE_ID: video-mute
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Videoconference protocol
+:END:
+#+begin_quote
+Mute yourself when you are not speaking.
+#+end_quote
+Keep microphone muted when not speaking.
+
+** Complete video conference from quiet place and wait for speaker to finish
+:PROPERTIES:
+:RULE_ID: video-conference-etiquette
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Videoconference protocol
+:END:
+#+begin_quote
+Participate from a quiet place and be aware of your surroundings.
+#+end_quote
+Use a quiet location, ensure appropriate lighting and courtroom attire, and avoid talking over another speaker.
 
 * Verification
