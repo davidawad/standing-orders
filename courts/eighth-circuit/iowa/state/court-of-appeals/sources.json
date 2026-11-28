@@ -1,0 +1,182 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "iowactapp",
+  "robots": {
+    "url": "https://www.iowacourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 30
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/iowa-courts/court-of-appeals/judges/[a-z-]+/?$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/senior-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/iowa-courts/court-of-appeals/judges/[a-z-]+/?$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/court-of-appeals-oral-argument-schedules",
+      "read": {
+        "kind": "links",
+        "match": "courtroom-protocol/?$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7283-richard-doyle",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/richard-h-doyle",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-tabor",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/mary-tabor",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sharon-soorholtz-greer",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/sharon-soorholtz-greer",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-julie-schumacher",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/julie-schumacher",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-b-ahlers",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/paul-b-ahlers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gina-badding",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/gina-badding",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-e-chicchelly",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/mary-e-chicchelly",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tyler-buller",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/tyler-buller",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-samuel-p-langholz",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/samuel-p-langholz",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-sandy",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/john-sandy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thomas-n-bower",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/thomas-n-bower",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gayle-nelson-vogel",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/gayle-nelson-vogel",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-r-mullins",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/michael-r-mullins",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-d-telleen",
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/john-d-telleen",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/frequently-asked-questions",
+      "reason": "General explanatory information; expressly nonbinding and not a standing order."
+    },
+    {
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/court-of-appeals-oral-argument-schedules",
+      "reason": "Schedule listing; the linked Courtroom Protocol is collected separately."
+    },
+    {
+      "url": "https://www.iowacourts.gov/iowa-courts/court-of-appeals/judges/past-court-of-appeals-judges",
+      "reason": "Historical list used as departure evidence; not a source of current standing orders."
+    },
+    {
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/orders",
+      "reason": "Supreme Court orders index, not a Court of Appeals orders page."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Iowa Judicial Branch robots.txt specifies Crawl-delay: 30 seconds. The Court of Appeals has no separate chambers-rules or general-orders index located; its only published practical procedure located is the HTML Courtroom Protocol linked from the oral-argument page. The active and senior judges pages link to individual profile pages; these are biographies without judge-specific order links. No case-number judge initials were published on the checked pages."
+}
