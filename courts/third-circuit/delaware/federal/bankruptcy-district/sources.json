@@ -1,0 +1,82 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "deb",
+  "robots": {
+    "url": "https://www.deb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.deb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/(content/judge-karen-b-owens|judge-craig-t-goldblatt|judge-thomas-m-horan|judge-brendan-l-shannon|judge-laurie-selber-silverstein|judge-j-kate-stickles|judge-mary-f-walrath)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8737-karen-owens",
+      "url": "https://www.deb.uscourts.gov/content/judge-karen-b-owens",
+      "read": {"kind": "links", "match": "Judge%20Karen%20B.%20Owens/Chambers%20Procedures.*\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-craig-t-goldblatt",
+      "url": "https://www.deb.uscourts.gov/judge-craig-t-goldblatt",
+      "read": {"kind": "links", "match": "Judge%20Craig%20T.%20Goldblatt/ctgChambers%20Procedures\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thomas-m-horan",
+      "url": "https://www.deb.uscourts.gov/judge-thomas-m-horan",
+      "read": {"kind": "links", "match": "Judge%20Thomas%20M.%20Horan/Judge%20Horan%20Chambers%20Procedures.*\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8738-brendan-l-shannon",
+      "url": "https://www.deb.uscourts.gov/judge-brendan-l-shannon",
+      "read": {"kind": "links", "match": "Judge%20Brendan%20L.%20Shannon/(Chambers%20Procedures%202022\\.pdf|Chapter%2013%20General%20Order\\.pdf)$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8739-laurie-selber-silverstein",
+      "url": "https://www.deb.uscourts.gov/judge-laurie-selber-silverstein",
+      "read": {"kind": "links", "match": "(LSS%20CHAMBERS%20PROCEDURES_0\\.pdf$|/judges-info/hearing-dates/chapter-7-hearing-dates-and-procedures-updated-11162026$)"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-j-kate-stickles",
+      "url": "https://www.deb.uscourts.gov/judge-j-kate-stickles",
+      "read": {"kind": "links", "match": "Judge%20J.%20Kate%20Stickles/JJKS%20Chambers%20Procedures%20February%202025-2\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8741-mary-f-walrath",
+      "url": "https://www.deb.uscourts.gov/judge-mary-f-walrath",
+      "read": {"kind": "links", "match": "Judge%20Mary%20F.%20Walrath/Revised%20Chambers%20Procedures.*\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.deb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.deb\\.uscourts\\.gov/sites/deb/files/general-orders/(02092026_STANDING%20ORDER\\.pdf|Chapter%2013%20General%20Order\\.pdf|General%20Order%2010-2-25\\.pdf|HSD_Order_Jan_29_2021_0\\.pdf)$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.deb.uscourts.gov/sites/deb/files/judge/Judge%20Brendan%20L.%20Shannon/BLS%20CH%2011%20GENERAL.pdf",
+      "reason": "The linked fee-examiner order expressly applies to Chapter 11 cases pending before former Judge John T. Dorsey, who is no longer listed as sitting."
+    },
+    {
+      "url": "https://www.deb.uscourts.gov/judges-info/hearing-dates/chambers-procedures",
+      "reason": "This page is a legacy hearing-date table (including dates from 2011); it does not contain current general chambers procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and direct judge links and PDF links are plain anchors. robots.txt allows public pages and sets a 10-second crawl delay. Judge pages state courtroom locations and link chambers PDFs; Judge Horan's page currently says to contact chambers for the courtroom location. Judge Walrath is recalled from September 9, 2026 through September 8, 2029; the recall appointment page confirms this. Judge Silverstein's Chapter 7 hearing-date page is updated periodically and contains procedural instructions as well as available dates. The General Orders index includes many historical and administrative documents; the recipe selects current practice-facing orders, including the time-limited 2025 funding-lapse order as published."
+}
