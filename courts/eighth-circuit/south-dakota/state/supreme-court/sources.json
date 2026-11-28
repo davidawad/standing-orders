@@ -1,0 +1,65 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "sd",
+  "robots": {
+    "url": "https://ujs.sd.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://ujs.sd.gov/supreme-court/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-steven-jensen",
+      "url": "https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-salter",
+      "url": "https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-mark-e-salter/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patricia-devaney",
+      "url": "https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-patricia-j-devaney/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-scott-myren",
+      "url": "https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-scott-p-myren/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-gusinsky",
+      "url": "https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-robert-gusinsky/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://ujs.sd.gov/supreme-court/published-rules/",
+      "read": {"kind": "links", "match": "^/media/.+\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://ujs.sd.gov/supreme-court/rules-hearings/",
+      "read": {"kind": "links", "match": "^/media/.+\\.pdf$"}
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {"url": "https://ujs.sd.gov/media/hucpbip1/rule26-09ada-comp.pdf", "reason": "Rule #26-09 concerns administrative consolidation of two judicial circuits, not court practice."},
+    {"url": "https://ujs.sd.gov/media/e1mgrr4n/rule-draft-manual.pdf", "reason": "Rule drafting manual is guidance for drafting rules, not a rule governing litigant practice."},
+    {"url": "https://ujs.sd.gov/media/hysjcyo1/rulenot159-for-nov-9-2026-final.pdf", "reason": "Notice of proposed rule amendments for public hearing; not an adopted order."},
+    {"url": "https://ujs.sd.gov/media/zztlzswk/2026_11_10_rules-hearing.mp3", "reason": "Audio recording of rules hearing, not an order."}
+  ],
+  "quirks": "The justices page links to five individual directory profiles; none publishes individual chambers rules. The published-rules index is current, with PDF links present in page HTML. Rules hearing notices are proposals, not adopted orders. Refresh the published-rules page; this survey fetched the current custody-evaluator rule #26-07 and skipped administrative rule #26-09. Supreme Court case numbers do not include justice initials in the checked court pages."
+}
