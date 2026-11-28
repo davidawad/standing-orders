@@ -17,13 +17,131 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+The rules govern electronic filing and service, registered-filer obligations, document formats and signatures, technical failures, and public access. Parties must select service recipients, maintain contact details, and serve conventionally when required. The rules set filing cutoffs, correction procedures, and an additional response day after e-service.
 * Rules
+** Registered filers maintain current contact information
+:PROPERTIES:
+:RULE_ID: efile-document-format-contact
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rules 6-7
+:END:
+#+begin_quote
+A registered filer shall maintain a valid email address, mailing address, and telephone number in the E-system at all times.
+#+end_quote
+Submit documents in the required electronic format and include registered filer's contact information and Bar number where required.
+
+** Electronically sign documents and retain conventionally signed originals
+:PROPERTIES:
+:RULE_ID: efile-signatures
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 8
+:END:
+#+begin_quote
+A document may be signed electronically by:
+#+end_quote
+Use an authorized electronic signature; scan and OCR conventionally signed documents and retain the signed copy until the appeal period expires.
+
+** E-file by 11:59 p.m. Chamorro Standard Time for same-day filing
+:PROPERTIES:
+:RULE_ID: efile-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: submission at or before 11:59 p.m. ChST
+:LOCATOR: Rule 9
+:END:
+#+begin_quote
+A document will be deemed to be timely filed on a particular day if the document is submitted to the E-system at or before 11:59 p.m. ChST on that day.
+#+end_quote
+Submit a document by 11:59 p.m. Chamorro Standard Time to meet that day's deadline.
+
+** Correct filing errors by the Clerk's agreed deadline and do not refile without direction
+:PROPERTIES:
+:RULE_ID: efile-correction
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 12
+:END:
+#+begin_quote
+A registered filer who discovers an error in the e-filing of a document shall promptly notify the Clerk of such error
+#+end_quote
+Promptly notify the Clerk of an e-filing error, then correct or amend it by the agreed deadline; do not refile unless directed.
+
+** Seek relation-back relief for technical filing failures
+:PROPERTIES:
+:RULE_ID: efile-technical-failure
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: satisfactory proof and registered filer's declaration
+:LOCATOR: Rule 13
+:END:
+#+begin_quote
+Upon satisfactory proof and a registered filer’s declaration, the court shall relate the filing back to the day and time of the first attempt.
+#+end_quote
+For a technical failure, provide proof and a declaration to seek relation back to the first attempt.
+
+** E-serve all parties and court-designated recipients
+:PROPERTIES:
+:RULE_ID: eservice-recipients
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless conventional service is permitted
+:LOCATOR: Rule 14
+:END:
+#+begin_quote
+A party shall e-serve a document on all parties to the case and any persons designated for service by court order, unless conventional service is permitted by these rules.
+#+end_quote
+E-serve all parties and court-designated recipients unless a conventional-service exception applies.
+
+** File proof of conventional service
+:PROPERTIES:
+:RULE_ID: conventional-service-proof
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document served conventionally
+:LOCATOR: Rule 15
+:END:
+#+begin_quote
+A person who serves a document conventionally shall prepare and file a proof of service affirming that service was completed on all conventionally served persons.
+#+end_quote
+File proof stating the date, time, and manner of conventional service.
+
+** Add one day to response period after e-service
+:PROPERTIES:
+:RULE_ID: eservice-extra-day
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: days
+:CONDITION: response to an e-served document
+:LOCATOR: Rule 16
+:END:
+#+begin_quote
+When a document is e-served, any party who may or is required to respond to that document will have one day added to the number of days provided by the applicable statute, rule, or court order to respond to that document.
+#+end_quote
+Add one day to the response time after electronic service.
 
 * Verification

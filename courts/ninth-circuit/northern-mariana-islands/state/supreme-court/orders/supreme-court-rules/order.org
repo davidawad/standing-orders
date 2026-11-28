@@ -17,13 +17,257 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The rules govern appeals to the Commonwealth Supreme Court, including notices of appeal, appellate motion practice, briefs, oral argument, and rehearing. They set filing deadlines, required disclosures and document contents, time-computation rules, and procedures for service and mandates.
 
 * Rules
+** File a notice of appeal in the Superior Court and attach the appealed order
+:PROPERTIES:
+:RULE_ID: notice-of-appeal-filing-and-contents
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 3(a)(1), (c)(1)(A)-(B)
+:END:
+#+begin_quote
+An appeal from the Superior Court to this Court may be taken only by filing a notice of appeal with the Superior Court Clerk within the time allowed by Rule 4.
+#+end_quote
+File the notice in the Superior Court by the Rule 4 deadline, identify each appealing party, and designate and attach the judgment or order being appealed.
+
+** Pay required fees when filing the notice of appeal
+:PROPERTIES:
+:RULE_ID: notice-of-appeal-fees
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 3(e)
+:END:
+#+begin_quote
+Upon filing a notice of appeal, the appellant must pay all required fees.
+#+end_quote
+Pay the required fees when filing the notice of appeal.
+
+** File appellate docketing statement within 15 days of docketing notice
+:PROPERTIES:
+:RULE_ID: docketing-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 15
+:UNIT: days
+:LOCATOR: Rule 3-1(a)(3)-(4)(A)
+:END:
+#+begin_quote
+A party required to file a docketing statement must do so within 15 days after the Clerk gives notice that their notice of appeal has been docketed pursuant to Rule 12.
+#+end_quote
+An appellant other than a pro se appellant must file Form 2 within 15 days after the Clerk's docketing notice.
+
+** Opposing parties respond or appear within 10 days after service of docketing statement
+:PROPERTIES:
+:RULE_ID: docketing-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Rule 3-1(b)
+:END:
+#+begin_quote
+Within 10 days after being served the docketing statement, all opposing parties must file a response or file a notice of appearance.
+#+end_quote
+Each opposing party must respond or file a notice of appearance within 10 days after service.
+
+** File notice of appeal in a civil case within 30 days
+:PROPERTIES:
+:RULE_ID: civil-notice-of-appeal-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: Rule 4(a)(1)
+:END:
+#+begin_quote
+In a civil case, except as provided in Rule 4(a)(4) and Rule 4(c), the notice of appeal required by Rule 3 must be filed with the Superior Court clerk within 30 days after the entry of judgment or order appealed from, as defined in Rule 4(a)(7).
+#+end_quote
+In a civil case, file the notice within 30 days after entry, subject to the rule's exceptions.
+
+** Exclude the triggering day when computing a deadline
+:PROPERTIES:
+:RULE_ID: appellate-time-computation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 26(a)(1)-(3)
+:END:
+#+begin_quote
+Exclude the day of the event that triggers the period.
+#+end_quote
+Exclude the trigger day; exclude intermediate weekends and legal holidays for periods of 10 days or less, and extend a deadline falling on a weekend or legal holiday to the next non-holiday day.
+
+** Add five calendar days after service except for electronic service or court-ordered periods
+:PROPERTIES:
+:RULE_ID: service-time-addition
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:LOCATOR: Rule 26(c)
+:END:
+#+begin_quote
+When a party may or must act within a prescribed period after a paper is served on that party, 5 calendar days are added to the prescribed period unless the paper is delivered on the date of service stated in the proof of service.
+#+end_quote
+Add five calendar days when the rule applies; it does not apply to qualifying electronic service or a deadline set by court order.
+
+** File corporate disclosure with the first triggering paper and supplement changes
+:PROPERTIES:
+:RULE_ID: corporate-disclosure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: nongovernmental corporate party
+:LOCATOR: Rule 26.1(a), (d)
+:END:
+#+begin_quote
+Any nongovernmental corporate party to a proceeding governed by these rules must file a statement that identifies any parent corporation and any publicly held corporation that owns 10% or more of its stock, or states that there is no such corporation.
+#+end_quote
+Disclose parent corporations and publicly held owners of at least 10%, with the statement filed at the first listed filing and supplemented when information changes.
+
+** File a response to a motion within 8 days and a reply within 5 days
+:PROPERTIES:
+:RULE_ID: motion-response-and-reply-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 27(a)(4)(A), (5)
+:END:
+#+begin_quote
+The response must be filed within 8 days after service of the motion unless the Court shortens or extends the time.
+#+end_quote
+File a motion response within 8 days after service and any reply within 5 days after service of the response, unless the Court changes the time.
+
+** Keep motion and response within 20 pages and reply within 10 pages
+:PROPERTIES:
+:RULE_ID: motion-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 20
+:UNIT: pages
+:CONDITION: reply limit is 10 pages
+:LOCATOR: Rule 27(d)(2)
+:END:
+#+begin_quote
+A motion or a response to a motion must not exceed 20 pages, exclusive of the corporate disclosure statement and accompanying documents authorized by Rule 27(a)(3)(B), unless the Court permits or directs otherwise.
+#+end_quote
+Motion and response length is capped at 20 pages and reply length at 10 pages, absent leave or direction otherwise.
+
+** Include jurisdiction, issues, case, argument, review standard, and requested relief in appellant brief
+:PROPERTIES:
+:RULE_ID: appellant-brief-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 28(a)(4)-(9)
+:END:
+#+begin_quote
+The appellant’s brief must contain, under appropriate headings and in the order indicated:
+#+end_quote
+Organize the appellant's brief under the rule's headings, including jurisdiction, issues, case and relevant facts, argument with authorities and review standard, and precise requested relief.
+
+** File appellate briefs on the 40/30/14-day schedule
+:PROPERTIES:
+:RULE_ID: appellate-brief-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 31(a)(1)
+:END:
+#+begin_quote
+The appellant must serve and file a brief within 40 days after the record is filed. The appellee must serve and file a brief within 30 days after the appellant’s brief is served. The appellant may serve and file a reply brief within 14 days after service of the appellee’s brief but a reply brief must be filed at least 3 days before argument, unless the court, for good cause, allows a later filing.
+#+end_quote
+The opening brief is due 40 days after the record is filed, the appellee's brief 30 days after service, and a reply 14 days after service, at least 3 days before argument absent good cause.
+
+** Limit principal briefs to 35 pages and reply briefs to 20 pages
+:PROPERTIES:
+:RULE_ID: appellate-brief-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 35
+:UNIT: pages
+:CONDITION: reply brief limit is 20 pages
+:LOCATOR: Rule 32(a)(7)
+:END:
+#+begin_quote
+A principal brief may not exceed 35 pages total, and a reply brief 20 pages total, inclusive of the caption, headings, table of contents, etc.
+#+end_quote
+Principal briefs may not exceed 35 pages and reply briefs may not exceed 20 pages, including front matter.
+
+** Provide oral argument unless the three-justice panel unanimously finds it unnecessary for a listed reason
+:PROPERTIES:
+:RULE_ID: oral-argument-default
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Rule 34(a)(2)
+:END:
+#+begin_quote
+Oral argument must be allowed in every case unless the panel of three justices, after examining the briefs and record, unanimously agrees that oral argument is unnecessary for any of the following reasons:
+#+end_quote
+Oral argument is the default; the panel may dispense with it unanimously for a frivolous appeal, an authoritatively decided issue, or when briefs and record suffice.
+
+** File a petition for rehearing within 14 days after judgment
+:PROPERTIES:
+:RULE_ID: rehearing-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:LOCATOR: Rule 40(a)(1)
+:END:
+#+begin_quote
+Unless the time is shortened or extended by an order of the Court, a petition for rehearing may be filed within 14 days after entry of judgment.
+#+end_quote
+File a rehearing petition within 14 days of judgment unless the Court changes the deadline.
+
+** Issue the mandate seven calendar days after the latest specified rehearing event
+:PROPERTIES:
+:RULE_ID: mandate-issuance-timing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: Rule 41(b)
+:END:
+#+begin_quote
+The Court’s mandate must issue 7 calendar days after the time to file a petition for rehearing has expired, or 7 calendar days after entry of an order denying a timely petition for rehearing, motion for stay of mandate, or petition for attorney fees, whichever is later.
+#+end_quote
+The mandate issues seven calendar days after the latest listed event unless the Court shortens or extends the time.
 
 * Verification
