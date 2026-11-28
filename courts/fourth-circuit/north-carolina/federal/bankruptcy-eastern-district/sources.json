@@ -1,0 +1,71 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nceb",
+  "robots": {
+    "url": "https://www.nceb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nceb.uscourts.gov/courtroom-staff-contact",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-david-m-warren|honorable-joseph-n-callaway|honorable-pamela-w-mcafee)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8863-joseph-n-callaway-ii",
+      "url": "https://www.nceb.uscourts.gov/content/honorable-joseph-n-callaway",
+      "read": {
+        "kind": "links",
+        "match": "/sites/nceb/files/May%202026%20practice%20preferences%20%28002%29\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8865-david-m-warren",
+      "url": "https://www.nceb.uscourts.gov/content/chief-judge-david-m-warren",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-pamela-w-mcafee",
+      "url": "https://www.nceb.uscourts.gov/content/honorable-pamela-w-mcafee",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nceb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/nceb/files/general-ordes/(2026%20Interim%20Rule%201020|2026%20Procedures%20for%20Sealed%20Documents%20%28002%29|2024%20Highly%20Sensitive%20Documents-compressed|Presumptive%20Non-Base%20Fees%201-1-2024|Chapter%2013%20Confirmation%20Procedures%20Third%20Amended%202020|20151214ElecDeviceOrder|20050401MandatoryElectronicFiling)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nceb.uscourts.gov/court-info/local-rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/nceb/files/Complex%20Chapter%2011%20Rules%2010-15-26\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.nceb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "reason": "The index mixes practice orders with administrative, temporary, and historical orders; the recipe matches only current practice requirements. Holiday, appointment, appropriations-lapse, and fee-administration links were reviewed and excluded."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge links on the Judges' Info page identify the active judges; the old Humrickhouse profile remains published but is not linked there. Judge procedure pages are themselves HTML practice standards; Callaway's page also links a separate May 2026 PDF. Official court calendars use JNC, DMW, and PWM in case numbers. The general-orders index mixes active practice orders with temporary, historical, and administrative documents; selected links are whitelisted in the match. Several court PDFs are image-only and extract to form feeds with the pinned pdftotext tool, so they are fetched as served but their text is not machine-readable. The site robots.txt requests a 10-second crawl delay."
+}
