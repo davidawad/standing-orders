@@ -1,0 +1,17 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-solano",
+  "robots": {"url":"https://solano.courts.ca.gov/robots.txt","checked":"2026-11-28","allows":true,"crawl_delay_s":0},
+  "pages": [
+    {"role":"judges","url":"https://solano.courts.ca.gov/general-information/judicial-directory","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://solano.courts.ca.gov/general-information/local-rules-court","read":{"kind":"links","match":"^/system/files/(general/standing-order-weapons-courthouse\\.pdf|miscellaneous-order-misc-(21|23|24)-.*\\.pdf)$"}},
+    {"role":"judge-page","judge":"new-wendy-getty","url":"https://solano.courts.ca.gov/es/node/139","read":{"kind":"links","match":"^/system/files/form/dept-8-standing-order-.*\\.pdf$"}}
+  ],
+  "ignored": [
+    {"url":"https://solano.courts.ca.gov/system/files/miscellaneous-order-misc-19-2022-standing-order-re-impanelment-grand-jury-fiscal-year-2022-2023.pdf","reason":"Administrative grand jury impanelment order."},
+    {"url":"https://solano.courts.ca.gov/system/files/miscellaneous-order-misc-20-2022-order-discharging-grand-jury.pdf","reason":"Administrative grand jury discharge order."},
+    {"url":"https://solano.courts.ca.gov/system/files/general/complete_set_of_local_rules_july_2026.pdf","reason":"Local rules, outside this survey's order artifact scope."}
+  ],
+  "needs_browser": false,
+  "quirks":"The Judicial Directory lists 20 judges, 3 commissioners, department, courtroom, and location. The local-rules page lists court-wide orders and three Dept. 5 criminal orders; Dept. 8's individual standing order is on the Civil Setting Guide page. Dept. 5 is currently assigned to Judge Stephanie Grogan Jones."
+}
