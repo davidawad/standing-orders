@@ -1,0 +1,148 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "lamd",
+  "robots": {
+    "url": "https://www.lamd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lamd.uscourts.gov/content/judge-biographies",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge|judge-[^/]+|magistrate-judge-[^/]+)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9274-richard-l-bourgeois-jr",
+      "url": "https://www.lamd.uscourts.gov/content/magistrate-judge-richard-l-bourgeois-jr",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/RLB_NEW_UPDATED_90_Day_Scheduling_Order.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "871-shelly-deckert-dick",
+      "url": "https://www.lamd.uscourts.gov/content/chief-judge-shelly-d-dick",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/Notice%20to%20Counsel%20Setting%20Jury%20Trial.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/SDDUniform_Pretrial_Notice.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/Final%20Affidavit%20of%20Settlement%20Efforts%20Instructions%20SDD.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1603-brian-anthony-jackson",
+      "url": "https://www.lamd.uscourts.gov/content/judge-brian-jackson",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/PretrialOrderInstructionsInCivilMattersBeforeChiefJudgeBrianAJackson.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9275-erin-wilder-doomes",
+      "url": "https://www.lamd.uscourts.gov/content/magistrate-judge-erin-wilder-doomes",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/EWDUniformPretrialOrderRevised.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/EWD%20notice%20for%20juris.%20pleading%201332%2C%203.28.24%20revisions.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "846-john-wheadon-degravelles",
+      "url": "https://www.lamd.uscourts.gov/content/judge-john-w-degravelles",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/PROCEDURE%20FOR%20SUBMITTING%20JURY%20INSTRUCTIONS%20-%20FInal.docx",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/2024.01.16%20%20Jury%20Instructions%20Draft%202%20(to%20Parties)%20-%20Lined.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/Form%20Voir%20DIre%20Questions%20-%20Final.docx",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/written_or_video_depositions_jwd.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/Division%20Rule%20on%20Exhibits.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/UniformPre-TrialNoticeupdated10.17.18.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/impeachment_exhibits.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/JWDInstructions.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/JWD_Model_Jury_Instructions.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/FindingsofFactandConclusionsofLawPhase1trial.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/Instructions%20Regarding%20Motions%20in%20Limine.pdf",
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/RULE%20REGARDING%20PROPOSED%20JUDGMENTS.docx",
+          "https://www.lamd.uscourts.gov/jers"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-scott-d-johnson",
+      "url": "https://www.lamd.uscourts.gov/content/magistrate-judge-scott-d-johnson",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/forms/RLB_NEW_UPDATED_90_Day_Scheduling_Order.docx"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lamd.uscourts.gov/orders/index.cfm?a",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/orders/public_orders/2026-11%20-%20ICE%20Cases%20Procedures.pdf",
+          "https://www.lamd.uscourts.gov/orders/public_orders/2026-09%20-%20Consent%20To%20Magistrate%20Judges.pdf",
+          "https://www.lamd.uscourts.gov/orders/public_orders/2024-12.pdf",
+          "https://www.lamd.uscourts.gov/orders/public_orders/2020-8.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.lamd.uscourts.gov/jers",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lamd.uscourts.gov/sites/default/files/pdf/EvidenceInstructions_1.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.lamd.uscourts.gov/court-info/local-rules-and-orders",
+      "reason": "Read as the route to the general-orders index; the local-rules PDF is the court's generally applicable local rules, not a standing order."
+    },
+    {
+      "url": "https://www.lamd.uscourts.gov/orders/public_orders/2026-10%20-%20Assignment%20of%20Cases%20Filed%20in%20MDLA.pdf",
+      "reason": "Administrative case-assignment order, not a practice requirement."
+    },
+    {
+      "url": "https://www.lamd.uscourts.gov/orders/public_orders/2026-06.pdf",
+      "reason": "Annual attorney fee order, not a practice requirement."
+    },
+    {
+      "url": "https://www.lamd.uscourts.gov/orders/public_orders/2026-3.pdf",
+      "reason": "Criminal Justice Act plan, administrative."
+    },
+    {
+      "url": "https://www.lamd.uscourts.gov/orders/public_orders/2025-09.pdf",
+      "reason": "CJA panel appointment, administrative."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judges list is /content/judge-biographies and links to six individual Drupal pages. Each individual page has chambers guidance in HTML and direct PDF/DOCX practice links. The General Orders page embeds its live index in an iframe at /orders/index.cfm?a; that endpoint returns direct order links and is fetchable with plain curl. Use the listed manual URLs to avoid the many historical and administrative entries. Judge pages identify initials in the proposed-judgment instructions (SDD, BAJ, JWD, RLB, EWD, SDJ). The JWD page links to /jers, a courtwide evidence-submission page with additional trial exhibit instructions and a linked PDF; both are captured as court-issued guidance."
+}
