@@ -1,0 +1,153 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "pamb",
+  "robots": {
+    "url": "https://www.pamb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.pamb.uscourts.gov/judges/VanEck",
+      "read": {
+        "kind": "links",
+        "match": "/judges/(VanEck|judge-mark-j-conway)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8939-henry-w-van-eck",
+      "url": "https://www.pamb.uscourts.gov/judges/VanEck",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/documents/hwv_practices_and_procedures_effective_1\\.1\\.26\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-j-conway",
+      "url": "https://www.pamb.uscourts.gov/judges/judge-mark-j-conway",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamb.uscourts.gov/judges/judge-mark-j-conway",
+          "https://www.pamb.uscourts.gov/sites/default/files/documents/order_approving_motion_to_modify_plan.pdf",
+          "https://www.pamb.uscourts.gov/sites/default/files/documents/order_approving_stipulation.pdf",
+          "https://www.pamb.uscourts.gov/sites/default/files/documents/form_order_-_motion_to_extend_stay.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamb.uscourts.gov/rules-policies/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/general-orders/(Revised-AI-Order-final---executed\\.pdf|2026-01\\.pdf|2025-06\\.pdf|signature_stamp_order_2025_general_order_2025-01_signed-.*\\.pdf|2024-01-.*\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamb.uscourts.gov/cmecf-administrative-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamb.uscourts.gov/cmecf-administrative-procedures"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamb.uscourts.gov/remote-appearance-guide",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pamb.uscourts.gov/remote-appearance-guide"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://coop.pamb.uscourts.gov/self-scheduling-hearings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://coop.pamb.uscourts.gov/self-scheduling-hearings"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "VanEck": "8939-henry-w-van-eck",
+    "judge-mark-j-conway": "new-mark-j-conway"
+  },
+  "ignored": [
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/General-Order-2026-04.pdf",
+      "reason": "Temporary order addressing a bankruptcy noticing center service interruption."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/General-order-2026-03.pdf",
+      "reason": "Temporary order addressing a bankruptcy noticing center service interruption."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/2025-05_0.pdf",
+      "reason": "Temporary order restoring federal government funding."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/general_order_2025-4-%281%29.pdf",
+      "reason": "Order addressing matters pending before the court, not a general practice procedure."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/general_order_2025-03.pdf",
+      "reason": "Order addressing matters pending before the court, not a general practice procedure."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/go_2025-02_0.pdf",
+      "reason": "Temporary court operations order for an appropriation lapse."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/2024-03.pdf",
+      "reason": "Order amending local rules and forms; the current local rules are published separately."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/2024-02-%283%29.pdf",
+      "reason": "Prior signature-stamp order superseded by General Order 2025-06."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/go_2023-01.pdf",
+      "reason": "Order amending local rules; the current local rules are published separately."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/2022-03-BTATC-Act-Implementing-Interim-Rule-1020.pdf",
+      "reason": "Order adopting an interim local rule; local rules are published separately."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/General-Order-2022-2.pdf",
+      "reason": "Rescission of a temporary proof-of-claim filing order."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/2022-1.pdf",
+      "reason": "Temporary proof-of-claim filing procedure, rescinded by General Order 2022-02."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/2021-06.pdf",
+      "reason": "Temporary COVID-19 measures."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/GO-2021-05.pdf",
+      "reason": "Prior signature-stamp order superseded by later signature-stamp orders."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/general-orders/GO-2021-04.pdf",
+      "reason": "Order amending local rules; the current local rules are published separately."
+    },
+    {
+      "url": "https://www.pamb.uscourts.gov/sites/default/files/local-rules/usbc_pamb_local_rules.pdf",
+      "reason": "Current local rules are codified rules, rather than standing orders or practice standards."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judge navigation on either sitting judge's page lists both current judges. Judge Conway's profile page contains his procedures and AI directive in HTML plus three PDF model orders. General orders are listed together with temporary and local-rule orders; the current HSD general order retains General Order 2024-01 for HSD procedures, while the 2025-06 signature-stamp order supersedes prior signature-stamp orders. The site serves no Crawl-delay directive in robots.txt. The court also serves procedural pages on coop.pamb.uscourts.gov; its robots policy matches the primary host and also has no Crawl-delay directive. Self-scheduling filing instructions are maintained there."
+}
