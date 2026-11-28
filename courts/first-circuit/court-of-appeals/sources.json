@@ -1,0 +1,93 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca1",
+  "robots": {
+    "url": "https://www.ca1.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": null
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca1.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "/[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca1.uscourts.gov/rules-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "187-david-jeremiah-barron",
+      "url": "https://www.ca1.uscourts.gov/david-j-barron",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1530-jeffrey-r-howard",
+      "url": "https://www.ca1.uscourts.gov/jeffrey-r-howard",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1715-william-joseph-kayatta-jr",
+      "url": "https://www.ca1.uscourts.gov/william-j-kayatta-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1944-kermit-victor-lipez",
+      "url": "https://www.ca1.uscourts.gov/kermit-v-lipez",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1997-sandra-lea-lynch",
+      "url": "https://www.ca1.uscourts.gov/sandra-l-lynch",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3216-ojetta-rogeriee-thompson",
+      "url": "https://www.ca1.uscourts.gov/o-rogeriee-thompson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.ca1.uscourts.gov/rules-procedures",
+      "reason": "The page links the First Circuit Rulebook and general judicial-conduct rules; no judge-specific standing orders or practice procedures are published there."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": [
+    "The judges index links to individual judge biography pages. No individual standing orders were linked from the six current judge pages. Judge Levin Hicks Campbell is not listed on the current judges page."
+  ]
+}
