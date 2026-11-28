@@ -17,13 +17,344 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The manual governs mandatory CM/ECF filing, registration, appearances, service, document formats, access restrictions, and highly sensitive filings. It also sets requirements for verified documents, certificates of service, and transcript access and redactions.
 
 * Rules
+** Electronic filing is mandatory absent exception or court authorization
+:PROPERTIES:
+:RULE_ID: ecf-mandatory-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 1(a), p. 1
+:END:
+#+begin_quote
+unless otherwise excepted as set forth in Section 9(b) of this manual, electronic filing is mandatory in the United States District Court for the District of New Mexico.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Paper filing exemption requires application and court permission
+:PROPERTIES:
+:RULE_ID: ecf-paper-exemption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: exceptional circumstances hinder electronic filing
+:CASE_TYPES: all
+:LOCATOR: § 1(a)(2)(A), p. 1
+:END:
+#+begin_quote
+In these exceptional circumstances, an attorney may petition the Court for permission to file documents in paper.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Attach exemption approval to subsequent paper filings
+:PROPERTIES:
+:RULE_ID: ecf-paper-exemption-copy
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 1(a)(2)(C), p. 2
+:END:
+#+begin_quote
+All documents filed in paper, subsequent to approval, must be accompanied by a copy of the approval document.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Do not include sensitive information unless necessary and relevant
+:PROPERTIES:
+:RULE_ID: ecf-sensitive-information
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 1(c)(1), p. 2
+:END:
+#+begin_quote
+sensitive information should not be included in any document filed with the Court unless such inclusion is necessary and relevant to the case.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Federal bar members must register for CM/ECF
+:PROPERTIES:
+:RULE_ID: ecf-bar-registration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 3(b)(1), p. 4
+:END:
+#+begin_quote
+All members of the New Mexico Federal Bar must register for a CM/ECF account to facilitate service of notices and orders from the Court, as well as meeting the service requirements of the other parties in the case.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Pro se filers need court permission to e-file
+:PROPERTIES:
+:RULE_ID: ecf-pro-se-registration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 3(b)(3)(A), p. 4
+:END:
+#+begin_quote
+Pro se parties may register for a CM/ECF account, but must request permission from the Court to file electronically.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Keep participant account email address valid
+:PROPERTIES:
+:RULE_ID: ecf-valid-email
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 3(c)(2)(A), p. 4
+:END:
+#+begin_quote
+Maintain a valid email address where notice and service will be made.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Protect and update CM/ECF password
+:PROPERTIES:
+:RULE_ID: ecf-password-security
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 3(d)(5), p. 5
+:END:
+#+begin_quote
+If an employee of a Participant is no longer authorized to use the password, or if the Participant has reason to believe that the security of a password has been compromised, it is the Participant’s responsibility to change the password.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** File attorney appearance unless appointed or another document constitutes appearance
+:PROPERTIES:
+:RULE_ID: ecf-entry-appearance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 7(a), p. 11
+:END:
+#+begin_quote
+all attorneys participating in a case must file an entry of appearance unless they were appointed by the Court or appear via another document constituting an entry of appearance.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Notify Clerk in writing of address and contact information changes
+:PROPERTIES:
+:RULE_ID: ecf-address-change
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 7(b), p. 11
+:END:
+#+begin_quote
+all attorneys of record and parties appearing pro se have a continuing duty to notify the Clerk, in writing, of any change in their firm name, mailing addresses, telephone numbers, facsimile numbers, or email addresses.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Serve complaints and notices of removal outside CM/ECF
+:PROPERTIES:
+:RULE_ID: ecf-complaint-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 8(a), p. 12
+:END:
+#+begin_quote
+Service of a civil complaint is governed by Fed. R. Civ. P. 4 and is made outside of CM/ECF. Service of a notice of a removal must also be made outside of CM/ECF.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Serve nonparticipant recipients under procedural rules
+:PROPERTIES:
+:RULE_ID: ecf-nonparticipant-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 8(b)(3), p. 12
+:END:
+#+begin_quote
+If the recipient is not a CM/ECF Participant or has not yet been added to the case, service must be made under the Federal Rules of Civil and Criminal Procedure.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Paper filers serve conventional copies on all parties
+:PROPERTIES:
+:RULE_ID: ecf-paper-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 8(b)(4), p. 12
+:END:
+#+begin_quote
+Whenever a document is filed in paper, the filer must serve conventional copies on all parties to the case.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Include certificate of service on last page with manner of service
+:PROPERTIES:
+:RULE_ID: ecf-certificate-service
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 8(c)(1), p. 13
+:END:
+#+begin_quote
+A certificate of service is required when a document is filed. The certificate must state the manner in which service was accomplished on each party and must appear on the last page of the filed document.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Convert documents to PDF before e-filing and ensure legibility
+:PROPERTIES:
+:RULE_ID: ecf-pdf-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(a)(1), p. 14
+:END:
+#+begin_quote
+Documents in their native format (such as MS Word) and scanned paper documents must be converted to PDF (portable document format) before filing.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Participant ensures filed documents are legible
+:PROPERTIES:
+:RULE_ID: ecf-legibility
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(a)(2), p. 14
+:END:
+#+begin_quote
+Participant is responsible for ensuring that all documents he or she files are legible.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** File date is date transferred to CM/ECF unless court orders otherwise
+:PROPERTIES:
+:RULE_ID: ecf-filing-date
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(c), p. 15
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, a document is considered filed on its date of transfer (including weekends and holidays) to CM/ECF.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Attach civil cover sheet to complaint or notice of removal
+:PROPERTIES:
+:RULE_ID: ecf-civil-cover-sheet
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(d)(1), p. 15
+:END:
+#+begin_quote
+The civil cover sheet must be filed as an attachment to the complaint or notice of removal.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** File motions and responses as separate docket items
+:PROPERTIES:
+:RULE_ID: ecf-separate-motions
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(f)(2), p. 16
+:END:
+#+begin_quote
+Each Motion is Filed Separately.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Participant selects restriction level and confirms court permission
+:PROPERTIES:
+:RULE_ID: ecf-access-restrictions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(h)(1), p. 17
+:END:
+#+begin_quote
+It is the Participant’s duty to select the appropriate access restriction level for the document being filed. Participant must also ensure that permission of the Court to restrict access to the filing has been granted.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Submit HSD in paper to Clerk with certificate of service and one original plus two copies
+:PROPERTIES:
+:RULE_ID: ecf-hsd-paper
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9(i)(1)(A), p. 17
+:END:
+#+begin_quote
+A party filing an HSD pursuant to a court order, applicable law, or judge’s procedure shall submit to the Clerk’s Office (not chambers) the HSD with certificate of service, and, if applicable, a copy of the court order authorizing the treatment of that document as highly sensitive. The HSD shall be submitted in paper in the form of one original and two copies.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
+
+** Retain original verified document for required period
+:PROPERTIES:
+:RULE_ID: ecf-verified-document-retention
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 6(d)(2), p. 10
+:END:
+#+begin_quote
+A Participant who files a verified document in a case must retain the original of the document for not less than (a) one year after the maximum allowed time to complete appellate proceedings, or (b) one year after the case is closed, whichever is later.
+#+end_quote
+The order requires the party or counsel to follow this procedure.
 
 * Verification
