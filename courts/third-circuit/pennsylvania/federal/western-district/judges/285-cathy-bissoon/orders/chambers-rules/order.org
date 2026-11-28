@@ -17,13 +17,233 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Bissoon requires motions and proposed orders for court requests, limits communications with chambers, and imposes conferral and certification duties for motions to dismiss and discovery disputes. Civil cases require confidential position letters before specified conferences, participation by persons with settlement authority, and ADR submissions. The order also sets motion briefing and discovery procedures.
 
 * Rules
+** Do not send correspondence unless requested or approved
+:PROPERTIES:
+:RULE_ID: no-unsolicited-correspondence
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: unless Judge Bissoon requests or approves the correspondence
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Counsel are not to send correspondence to Judge Bissoon, unless she specifically requests or approves the same.
+#+end_quote
+Counsel may send correspondence only if Judge Bissoon specifically requests or approves it.
+
+** Reschedule conferences by joint telephone request or motion
+:PROPERTIES:
+:RULE_ID: conference-rescheduling
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: all
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Requests for the rescheduling of conferences may be made by telephone to the Court’s Deputy Clerk but only if counsel for all parties are on the line.
+#+end_quote
+A conference rescheduling request may be made by phone only with all parties’ counsel on the line; otherwise file a motion.
+
+** Contact the Deputy Clerk instead of law clerks
+:PROPERTIES:
+:RULE_ID: law-clerk-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: I.B, p. 1
+:END:
+#+begin_quote
+Unless specifically directed to do so, counsel are not to contact Judge Bissoon’s law clerks.
+#+end_quote
+Unless directed, counsel should contact the Deputy Clerk about case status or procedure, not the law clerks.
+
+** Confer before filing a civil Rule 12(b) motion and certify the effort
+:PROPERTIES:
+:RULE_ID: rule-12-conferral-and-certificate
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: II.A, p. 2
+:END:
+#+begin_quote
+the parties must meet and confer prior to the filing of such a motion to determine whether it can be avoided.
+#+end_quote
+Before filing a Rule 12(b) motion, the parties, including self-represented parties, must confer about curing the pleading defect; the motion must include the required good-faith certificate.
+
+** File supporting briefs with substantive motions
+:PROPERTIES:
+:RULE_ID: substantive-motion-brief
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: II.C, p. 3
+:END:
+#+begin_quote
+Any motion seeking substantive legal ruling(s)
+#+end_quote
+Substantive motions should include a supporting brief filed at the same time, subject to the stated nondispositive exception.
+
+** Limit supporting and responsive briefs to 25 pages
+:PROPERTIES:
+:RULE_ID: motion-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: II.C, p. 3
+:END:
+#+begin_quote
+Supporting and responsive briefs are limited to twenty-five (25) pages in length, excluding exhibits and fact statements submitted in support of, or in opposition to, summary judgment motions.
+#+end_quote
+Briefs are limited to 25 pages, excluding exhibits and summary judgment fact statements.
+
+** File Rule 12 and Rule 56 replies without leave within five pages
+:PROPERTIES:
+:RULE_ID: limited-reply-briefs
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:CONDITION: only replies on Rule 12(b), Rule 12(c), and Rule 56 motions are permitted without leave
+:LOCATOR: II.C, p. 3
+:END:
+#+begin_quote
+Only reply briefs on Rule 12(b), Rule 12(c) and Rule 56 motions are permitted without leave of Court.
+#+end_quote
+Replies without leave are permitted only for the specified motions and are limited to five pages.
+
+** Include each original fact statement when responding under Rule 56
+:PROPERTIES:
+:RULE_ID: summary-judgment-fact-response-format
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:LOCATOR: II.D, p. 4
+:END:
+#+begin_quote
+When responding to a Statement of Facts pursuant to Rule 56, the responding party must include a reprint of each original fact statement, followed by the response, seriatim.
+#+end_quote
+Respond to each Rule 56 fact by reprinting it and then providing the response in sequence.
+
+** Do not send courtesy copies unless directed or requested
+:PROPERTIES:
+:RULE_ID: no-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: unless an order directs or chambers requests them
+:LOCATOR: II.E, p. 4
+:END:
+#+begin_quote
+Unless otherwise directed by order, or upon request of chambers, courtesy copies should not be delivered to the Court.
+#+end_quote
+Do not deliver courtesy copies unless ordered or requested by chambers.
+
+** File non-dispositive motion responses within 11 calendar days
+:PROPERTIES:
+:RULE_ID: nondispositive-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 11
+:UNIT: days
+:LOCATOR: II.F, p. 4
+:END:
+#+begin_quote
+Unless otherwise ordered, responses to all non-dispositive motions shall be filed within eleven (11) calendar days of service.
+#+end_quote
+Non-dispositive motion responses are due 11 calendar days after service unless otherwise ordered.
+
+** File Rule 12 responses within 20 days and Rule 56 responses within 30 days
+:PROPERTIES:
+:RULE_ID: dispositive-response-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:LOCATOR: II.F, p. 4
+:END:
+#+begin_quote
+Responses to Rule 12 motions shall be filed within twenty (20) calendar days, and responses to Rule 56 motions shall be filed within thirty (30) days of service.
+#+end_quote
+Rule 12 responses are due within 20 calendar days and Rule 56 responses within 30 days of service.
+
+** Submit position letters before jury case management and settlement conferences
+:PROPERTIES:
+:RULE_ID: confidential-position-letters
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference settlement-conference pretrial-conference
+:CASE_TYPES: civil
+:CONDITION: jury cases; submit at least three business days before the listed conferences
+:LOCATOR: III.A.2-4, pp. 6-8
+:END:
+#+begin_quote
+at least three (3) business days prior to the Initial Rule 16 Scheduling Conference, counsel for every party shall submit a position letter to this Court.
+#+end_quote
+In jury cases, counsel must email confidential position letters at least three business days before the initial, post-discovery, and final pretrial conferences, covering facts, strengths and weaknesses, and settlement posture.
+
+** Attend jury settlement conferences with ultimate settlement authority
+:PROPERTIES:
+:RULE_ID: settlement-authority-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: III.A.5, p. 8
+:END:
+#+begin_quote
+In jury cases, Judge Bissoon requires counsel and their clients, or other persons with ultimate settlement authority if the client does not have ultimate settlement authority (including insurance companies), to be present at settlement conferences, including Post-Discovery and Final Pretrial Conferences.
+#+end_quote
+Counsel and a client or representative with ultimate settlement authority must attend jury settlement conferences.
+
+** Contact the Court for a discovery conference before filing discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-conference-before-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: III.B.3, p. 10
+:END:
+#+begin_quote
+If counsel for the parties cannot resolve the dispute, Judge Bissoon requires that the parties contact the Court to set up a conference in an effort to resolve the matter, rather than file a formal discovery motion.
+#+end_quote
+After conferring, parties must contact the Court to arrange a discovery conference instead of filing a formal discovery motion.
 
 * Verification
