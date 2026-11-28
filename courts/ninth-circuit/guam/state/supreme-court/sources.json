@@ -1,0 +1,75 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "guam",
+  "robots": {
+    "url": "https://guamcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/justices",
+      "read": {"kind": "links", "match": "/justices/[a-z0-9-]+$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-katherine-a-maraman",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/justices/katherine-maraman-chief-justice",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-j-torres-jr",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/justices/robert-j-torres-jr-associate-justice",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-f-philip-carbullido",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/justices/f-philip-carbullido-associate-justice",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/rules-procedure",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/(ElectronicFiling_JudiciaryofGuam_0|GRAP_20140224)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/administrative-rules",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/administrative-orders",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/promulgation-orders",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://guamcourts.gov/courts-council/supreme-court/judicial-disqualification",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://guamcourts.gov/sites/default/files/Third%20Amended%20Administrative%20Rule%20No.%20AR24-001%20(2).pdf",
+      "reason": "Administrative Rule 24-001 concerns trial-court case assignment procedures, not practice before the Supreme Court of Guam."
+    },
+    {
+      "url": "https://guamcourts.gov/courts-council/supreme-court/judicial-disqualification",
+      "reason": "This index links to judicial-disqualification forms; those forms are not standing orders or practice requirements."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current Judiciary site uses Drupal and the justices index links to stable biography pages. The Supreme Court rules index links directly to PDFs. Individual biographies contain no chambers rules or case initials; courtwide e-filing and appellate rules apply. The administrative rules index mixes Supreme Court links with trial-court administrative procedures."
+}
