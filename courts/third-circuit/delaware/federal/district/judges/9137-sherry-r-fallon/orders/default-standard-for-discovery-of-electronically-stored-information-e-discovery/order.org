@@ -17,13 +17,137 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This default standard governs discovery and ESI in the absence of party agreement or further court order. It requires reasonable preservation and proportional discovery, sets initial conference and disclosure requirements, establishes ESI production standards, and provides patent-specific deadlines and search rules.
 
 * Rules
+** Preserve discoverable information
+:PROPERTIES:
+:RULE_ID: esi-preservation
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.c
+:END:
+#+begin_quote
+A party has a common law obligation to take reasonable and proportional steps to preserve discoverable information in the party's possession , custody or control.
+#+end_quote
+Each party must take reasonable, proportional steps to preserve discoverable information.
+** Discovery conference precedes Rule 16
+:PROPERTIES:
+:RULE_ID: esi-initial-conference-before-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.a
+:END:
+#+begin_quote
+Consistent with the guidelines that follow, the parties shall discuss the parameters of their anticipated discovery at the initial discovery conference (the "Initial Discovery Conference") pursuant to Fed . R. Civ. P. 26(f) , which shall take place
+#+end_quote
+Discuss anticipated discovery at the Rule 26(f) conference before the Rule 16 conference.
+** Initial disclosures within 30 days
+:PROPERTIES:
+:RULE_ID: esi-initial-disclosures-30-days
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: § 3
+:END:
+#+begin_quote
+Within 30 days after the Rule 16 Conference, each party shall disclose:
+#+end_quote
+Each party must provide the specified initial discovery disclosures within 30 days after the Rule 16 conference.
+** Identify ten likely custodians
+:PROPERTIES:
+:RULE_ID: esi-ten-custodians
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.a
+:END:
+#+begin_quote
+The 10 custodians most likely to have discoverable information in their possession , custody or control
+#+end_quote
+List the ten most likely custodians in likelihood order, with name, title, role, and information subject matter.
+** Disclose search terms
+:PROPERTIES:
+:RULE_ID: esi-search-term-disclosure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.b
+:END:
+#+begin_quote
+If the producing party elects to use search terms to locate potentially responsive ESI , it shall disclose the search terms to the requesting party.
+#+end_quote
+A producing party using search terms must disclose them.
+** Limit additional search terms to ten
+:PROPERTIES:
+:RULE_ID: esi-ten-additional-search-terms
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: words
+:LOCATOR: § 5.b
+:END:
+#+begin_quote
+Absent a showing of good cause, a requesting party may request no more than 10 additional terms to be used in connection with the electronic search .
+#+end_quote
+Without good cause, the requesting party may seek at most ten additional search terms.
+** Use focused search terms
+:PROPERTIES:
+:RULE_ID: esi-search-focused-terms
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.b
+:END:
+#+begin_quote
+Focused terms, rather than over-broad terms (e.g ., product and company names), shall be employed .
+#+end_quote
+Search terms must be focused rather than overbroad.
+** Produce searchable images with load files
+:PROPERTIES:
+:RULE_ID: esi-production-format
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.c
+:END:
+#+begin_quote
+The parties shall produce their information in the following format: single page TIFF images and associated multi-page text files containing extracted text or OCR with Concordance and Opticon load files containing all requisite information including relevant metadata.
+#+end_quote
+Produce single-page TIFF images, associated extracted or OCR text files, and Concordance and Opticon load files with required metadata.
+** Native production limited to difficult conversions
+:PROPERTIES:
+:RULE_ID: esi-native-files
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.d
+:END:
+#+begin_quote
+The only files that should be produced in native format are files not easily converted to image format, such as Excel and Access files .
+#+end_quote
+Native production is limited to files not easily converted to image format.
 
 * Verification

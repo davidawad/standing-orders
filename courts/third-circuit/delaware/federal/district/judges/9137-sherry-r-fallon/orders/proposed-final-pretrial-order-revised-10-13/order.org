@@ -17,13 +17,109 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This proposed pretrial order guides the parties in identifying issues, witnesses, exhibits, damages, and trial logistics. It requires disclosure of planned witnesses and exhibits, sets trial exhibit and demonstrative exchange deadlines, and consolidates motions in limine in the pretrial order.
 
 * Rules
+** List trial witnesses
+:PROPERTIES:
+:RULE_ID: pretrial-witness-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § V
+:END:
+#+begin_quote
+Indicate which witnesses will testify in person and which by deposition. Any witness not listed will be precluded from testifying, absent good cause shown.
+#+end_quote
+Identify in-person and deposition witnesses; unlisted witnesses are excluded absent good cause.
+** List trial exhibits
+:PROPERTIES:
+:RULE_ID: pretrial-exhibits-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § VI.A
+:END:
+#+begin_quote
+The parties are to provide a list of pre-marked exhibits that each party intends to offer at trial, along with citations to the Federal Rules of Evidence to note any objections thereto lodged by any other party.
+#+end_quote
+List pre-marked trial exhibits and objections with evidentiary citations.
+** Unlisted exhibits excluded
+:PROPERTIES:
+:RULE_ID: pretrial-unlisted-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § VI.A
+:END:
+#+begin_quote
+Exhibits not listed will not be admitted unless good cause is shown.
+#+end_quote
+Unlisted exhibits are inadmissible absent good cause.
+** Exchange direct examination exhibits
+:PROPERTIES:
+:RULE_ID: pretrial-direct-exhibits-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § VI.A
+:END:
+#+begin_quote
+A party will provide exhibits to be used in connection with direct examination by 3:00 p.m. the day before their intended use, and objections will be provided no later than 7:30 p.m. the night before their intended use.
+#+end_quote
+Provide direct-examination exhibits by 3 p.m. the prior day and objections by 7:30 p.m. that evening.
+** Include limine requests in pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-limine-in-order
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § IX
+:END:
+#+begin_quote
+Motions in limine shall not be separately filed. All in limine requests and responses thereto shall be set forth in the proposed pretrial order.
+#+end_quote
+Do not file motions in limine separately; include requests and responses in the proposed pretrial order.
+** Limit each party to five limine requests
+:PROPERTIES:
+:RULE_ID: pretrial-limit-limine
+:TOPIC: motions-in-limine
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: copies
+:LOCATOR: § IX
+:END:
+#+begin_quote
+Each party shall be limited to five (5) in limine requests, unless otherwise permitted by the Court.
+#+end_quote
+Each party may make no more than five requests unless the court permits more.
+** Limit limine argument pages
+:PROPERTIES:
+:RULE_ID: pretrial-limine-brief-length
+:TOPIC: motions-in-limine
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § IX
+:END:
+#+begin_quote
+each in limine request may be supported by a maximum of three (3) pages of argument and may be opposed by a maximum of three (3) pages of argument, and the party making the in limine request may add a maximum of one (1) additional page in reply in support of its request.
+#+end_quote
+Support and opposition are limited to three pages each, with one reply page.
 
 * Verification

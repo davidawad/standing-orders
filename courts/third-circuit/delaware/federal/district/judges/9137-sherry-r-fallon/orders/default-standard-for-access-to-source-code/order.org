@@ -17,13 +17,133 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Absent agreement, this standard governs secure inspection of source code. It specifies the inspection computer, approved users, copying restrictions, inventory, software, and possible build materials.
 
 * Rules
+** Single electronic copy on stand-alone computer
+:PROPERTIES:
+:RULE_ID: source-code-single-copy
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+A single electronic copy of source code or executable code shall be made available for inspection on a stand-alone computer.
+#+end_quote
+Provide one electronic copy for inspection on a stand-alone machine.
+** Provider supplies protected computer
+:PROPERTIES:
+:RULE_ID: source-code-password-provider
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The stand-alone computer shall be password protected and supplied by the source code provider.
+#+end_quote
+The provider supplies the password-protected machine.
+** Independent escrow and shared costs
+:PROPERTIES:
+:RULE_ID: source-code-escrow
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: Absent party agreement on the agent, each party submits a proposed agent for court selection
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+The stand-alone computer shall be located with an independent escrow agent, with the costs of such to be shared by the parties.
+#+end_quote
+Use an independent escrow agent and share its costs.
+** Approved counsel and experts access
+:PROPERTIES:
+:RULE_ID: source-code-approved-access
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Access to the stand-alone computer shall be permitted, after notice to the provider and an opportunity to object, to two (2) outside counsel representing the requesting party and two (2) experts retained by the requesting party, all of whom have been approved under the protective order in place.
+#+end_quote
+Access is limited to the described approved outside counsel and experts after notice and an opportunity to object.
+** Provider access ends during discovery
+:PROPERTIES:
+:RULE_ID: source-code-provider-excluded
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+No one from the provider shall have further access to the computer during the remainder of discovery.
+#+end_quote
+Provider personnel may not access the computer after the described access is granted.
+** No printing or copying
+:PROPERTIES:
+:RULE_ID: source-code-no-copy
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Source code may not be printed or copied without the agreement of the producing party or further order of the court.
+#+end_quote
+Printing or copying requires agreement or court order.
+** Provider supplies file manifest
+:PROPERTIES:
+:RULE_ID: source-code-manifest
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+The source code provider shall provide a manifest of the contents of the stand-alone computer. This manifest, which will be supplied in both printed and electronic form, will list the name, location, and MD5 checksum of every source and executable file escrowed on the computer.
+#+end_quote
+The provider must give both printed and electronic manifests with each source and executable file name, location, and MD5 checksum.
+** Computer includes analysis utilities
+:PROPERTIES:
+:RULE_ID: source-code-view-tools
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+At a minimum, these utilities must provide the ability to (a) view, search, and line-number any source file, (b) search for a given pattern of text through a number of files, (c) compare two files and display their differences, and (d) compute the MD5 checksum of a file.
+#+end_quote
+Provide the listed viewing, searching, comparison, and checksum utilities.
+** Build materials when missing files addressed
+:PROPERTIES:
+:RULE_ID: source-code-build-materials
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: If the court determines missing files need to be addressed
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+If the court determines that the issue of missing files needs to be addressed, the source code provider will include on the stand-alone computer the build scripts, compilers, assemblers, and other utilities necessary to rebuild the application from source code, along with instructions for their use.
+#+end_quote
+If the court addresses missing files, the provider must include the stated tools and instructions.
 
 * Verification
