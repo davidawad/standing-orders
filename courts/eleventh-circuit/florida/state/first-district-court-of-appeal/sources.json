@@ -1,0 +1,168 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fladistctapp1",
+  "robots": {
+    "url": "https://1dca.flcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://1dca.flcourts.gov/Judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-timothy-osterhaus",
+      "url": "https://1dca.flcourts.gov/judges/Chief-Judge-Timothy-D.-Osterhaus",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-lewis-jr",
+      "url": "https://1dca.flcourts.gov/judges/Judge-Joseph-Lewis-Jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-l-roberts",
+      "url": "https://1dca.flcourts.gov/judges/judge-l.-clayton-roberts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lori-rowe",
+      "url": "https://1dca.flcourts.gov/judges/judge-lori-s.-rowe",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stephanie-ray",
+      "url": "https://1dca.flcourts.gov/judges/Judge-Stephanie-W.-Ray",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ross-bilbrey",
+      "url": "https://1dca.flcourts.gov/judges/Judge-Ross-L.-Bilbrey",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-kelsey",
+      "url": "https://1dca.flcourts.gov/judges/Judge-Susan-L.-Kelsey",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-thomas-winokur",
+      "url": "https://1dca.flcourts.gov/judges/Judge-Thomas-D.-Winokur",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-m-thomas",
+      "url": "https://1dca.flcourts.gov/judges/Judge-M.-Kemmerly-Thomas",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rachel-nordby",
+      "url": "https://1dca.flcourts.gov/judges/Judge-Rachel-E.-Nordby",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-long-jr",
+      "url": "https://1dca.flcourts.gov/judges/judge-robert-e.-long-jr",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-raymond-treadwell",
+      "url": "https://1dca.flcourts.gov/judges/judge-raymond-f.-treadwell",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lance-neff",
+      "url": "https://1dca.flcourts.gov/judges/judge-lance-e.-neff",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://1dca.flcourts.gov/clerk/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://1dca.flcourts.gov/content/download/871847/file/23-2%20Criminal%20Appeals%20in%20the%20First%20District.pdf",
+          "https://1dca.flcourts.gov/content/download/2484610/file/26-1%20Merit%20Panel%20Disclosure.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://1dca.flcourts.gov/clerk/administrative-orders/archive",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://1dca.flcourts.gov/clerk/administrative-orders",
+      "reason": "The mixed current index also lists case-specific sealed-record orders and holiday schedules; only Administrative Orders 23-2 (criminal appeals) and 26-1 (merit panel disclosure) govern litigant practice."
+    },
+    {
+      "url": "https://1dca.flcourts.gov/clerk/administrative-orders/archive",
+      "reason": "The archive marks older practice orders withdrawn or superseded and otherwise lists holidays, judge assignments/headquarters, closures, and other historical administration; no current unwithdrawn practice order was listed there."
+    }
+  ],
+  "quirks": "The site serves page content in Next.js data rather than ordinary order-link anchors. The judges index links to individual biography pages; checking all 13 biographies found no judge-specific standing orders, chambers rules, or practice documents. Administrative Orders is a mixed index: the current page lists case-specific sealed-record orders and holiday schedules; its archive marks old practice orders withdrawn or superseded. The only current litigant-practice orders found are 23-2 Criminal Appeals and 26-1 Merit Panel Disclosure. robots.txt disallows the wildcard user agent but explicitly allows Googlebot; requests were made with that permitted user agent. The court pages publish no judge case-number initials or courtroom assignments."
+}
