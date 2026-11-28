@@ -1,0 +1,81 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "casd",
+  "robots": {
+    "url": "https://www.casd.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.casd.uscourts.gov/judges.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.casd.uscourts.gov/judges/chambers-rules.aspx",
+      "read": {
+        "kind": "links",
+        "match": "^[a-z]+/docs/.+\\.pdf$",
+        "issuer": {
+          "from": "path-segment",
+          "index": 0,
+          "map": "chambers-slug"
+        }
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "anello": "114-michael-m-anello",
+    "bashant": "194-cynthia-ann-bashant",
+    "battaglia": "202-anthony-joseph-battaglia",
+    "bencivengo": "247-cathy-ann-bencivengo",
+    "berg": "9099-michael-s-berg",
+    "burkhardt": "9102-jill-l-burkhardt",
+    "butcher": "14431-daniel-e-butcher",
+    "cabral": "new-janet-cabral",
+    "cabrera": "new-guillermo-cabrera",
+    "cheeks": "new-benjamin-cheeks",
+    "chu": "new-steve-chu",
+    "curiel": "772-gonzalo-paul-curiel",
+    "dembin": "9104-mitchell-d-dembin",
+    "ferraro": "new-d-thomas-ferraro",
+    "goddard": "9106-allison-h-goddard",
+    "hayes": "1404-william-q-hayes",
+    "huff": "1545-marilyn-l-huff",
+    "huie": "new-robert-huie",
+    "leshner": "new-david-leshner",
+    "lopez": "9108-linda-lopez",
+    "lorenz": "1967-myron-james-lorenz",
+    "miller": "2253-jeffrey-t-miller",
+    "montenegro": "9110-ruth-bermudez-montenegro",
+    "moskowitz": "2331-barry-ted-moskowitz",
+    "ohta": "new-jinsook-ohta",
+    "pettit": "new-michelle-pettit",
+    "robinson": "14460-todd-wallace-robinson",
+    "rodriguez": "new-lupe-rodriguez",
+    "sabraw": "2821-dana-makoto-sabraw",
+    "schopler": "9111-andrew-g-schopler",
+    "simmons": "new-james-simmons",
+    "torres": "new-valerie-torres",
+    "whelan": "3442-thomas-j-whelan",
+    "white": "new-brian-white"
+  },
+  "ignored": [
+    {
+      "url": "https://www.casd.uscourts.gov/rules/general-orders.aspx",
+      "reason": "General and Chief Judge orders (about 600 PDFs) are all served from /_assets/pdf/rules/, which robots.txt disallows (Disallow: /_assets/). Not fetched."
+    },
+    {
+      "url": "https://www.casd.uscourts.gov/Judges/Judge-Info.aspx",
+      "reason": "Per-judge pages: judges.aspx entries are ASP.NET __doPostBack links that 302 to this session-bound page; /Judges/ is disallowed by robots.txt. Not fetched."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The WAF rejects requests with no browser-like User-Agent on HTML pages (curl -A 'Mozilla/5.0' alone gets 'The requested URL was rejected' or a 404; a full Chrome UA string works), and robots.txt returns 406 unless an Accept header is acceptable. The PDFs under /judges/<slug>/docs/ download fine with the fetch tool's User-Agent. robots.txt disallows /Judges/ (capital J) and /_assets/; robots paths are case-sensitive (RFC 9309), so the lowercase /judges/<slug>/docs/*.pdf chambers-rules links are treated as allowed, but IIS serves both cases, so a human may want to confirm that reading. Judge menu entries on judges.aspx are ASP.NET postbacks to /Judges/Judge-Info.aspx with no stable per-judge URL, so chambers.url is null. The chambers-rules page carries direct PDF links for every judge (88 on 2026-11-28), grouped under District Judges and Magistrate Judges headings; it also lists visiting judge D. Thomas Ferraro under Magistrate Judges. Judges Houston, Sammartino and visiting judge Seng have no entry on the chambers-rules page. judges.aspx does not mark senior status; service comes from FJC."
+}
