@@ -1,0 +1,56 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-contracosta",
+  "robots": {
+    "url": "https://contracosta.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://contracosta.courts.ca.gov/divisions/appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://contracosta.courts.ca.gov/divisions/appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://contracosta.courts.ca.gov/general-information/local-rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://contracosta.courts.ca.gov/system/files/general/combined-standing-orders-8-11-2026.pdf",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://contracosta.courts.ca.gov/system/files/general/combined-standing-orders-8-11-2026.pdf",
+      "reason": "The 2026 county standing-orders compilation was reviewed; it contains no Appellate Division order. The appellate rules are in local Rule 8.1, not a separately published standing order."
+    },
+    {
+      "url": "https://contracosta.courts.ca.gov/general-information/local-rules-court",
+      "reason": "Current local rules, including Rule 8.1 on Appellate Division procedure, were reviewed. These are local rules rather than standing orders or judge-published practice documents."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Appeals page describes the Appellate Division but does not list assigned judges or link to judge pages or practice documents. Local Rule 8.1 says the Presiding Judge calls sessions and describes appellate procedures; it does not identify the assigned judges. Appellate assignments are not published as a stable roster, so the roster remains empty. The county's combined standing-orders PDF was checked; it has no Appellate Division-specific order."
+}
