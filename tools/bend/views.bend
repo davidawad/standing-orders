@@ -135,7 +135,24 @@ def judges.go(+c: List<&2, String>, +cos: List<&2, List<&2, String>>, +wide: Lis
 type Acc is Data:
   Acc{files: String, status: String, readme: String, work: String, judges: U32, n0: U32, n1: U32, n2: U32, n3: U32, n4: U32, n5: U32}
 
-def court.add(+c: List<&2, String>, o: Out, rest: Acc) -> Acc:
+# extract and verify units of a court's current orders: extract when it has no rules and no NO_RULES, verify when it
+# has rules and no VERIFIED_BY.
+def ounit(+c: List<&2, String>, +o: List<&2, String>) -> String:
+  +cur = String.eq(U.at(o, 3n), "current")
+  +none = Bool.and(String.eq(U.at(o, 11n), "0"), String.is_empty(U.at(o, 14n)))
+  +ver = Bool.and(Bool.not(String.eq(U.at(o, 11n), "0")), String.is_empty(U.at(o, 12n)))
+  +tail = "\t" ++ U.at(c, 0n) ++ "\t" ++ U.at(c, 2n) ++ "\t" ++ U.pick(String, String.is_empty(U.at(o, 15n)), "0", U.at(o, 15n)) ++ "\n"
+  U.pick(String, Bool.and(cur, none), "extract:" ++ U.at(o, 1n) ++ "\textract" ++ tail,
+    U.pick(String, Bool.and(cur, ver), "verify:" ++ U.at(o, 1n) ++ "\tverify" ++ tail, ""))
+
+def ounits(+c: List<&2, String>, os: List<&2, List<&2, String>>) -> String:
+  match os:
+    case Nil{}:
+      ""
+    case Con{o, t}:
+      ounit(c, o) ++ ounits(c, t)
+
+def court.add(+c: List<&2, String>, o: Out, ow: String, rest: Acc) -> Acc:
   match o rest:
     case Out{fs, rs, +a, +b, +cc, +d, +e, +g} Acc{rf, rst, rr, rw, rj, r0, r1, r2, r3, r4, r5}:
       +n = (a + b + cc + d + e + g : U32)
@@ -146,7 +163,7 @@ def court.add(+c: List<&2, String>, o: Out, rest: Acc) -> Acc:
         U.pick(String, U32.is_eq(todo, 0), "", "<details><summary>" ++ U.at(c, 1n) ++ " (<code>" ++ U.at(c, 0n) ++ "</code>): "
           ++ U32.show(todo) ++ "</summary>\n\n| Judge | Position | State | Source |\n|---|---|---|---|\n" ++ rs ++ "\n</details>\n") ++ rr,
         U.pick(String, Bool.or(String.eq(U.at(c, 3n), "0"), U32.is_gt(a, 0)),
-          "survey:" ++ U.at(c, 0n) ++ "\tsurvey\t" ++ U.at(c, 0n) ++ "\t" ++ U.at(c, 2n) ++ "\t" ++ U32.show(n) ++ "\n", "") ++ rw,
+          "survey:" ++ U.at(c, 0n) ++ "\tsurvey\t" ++ U.at(c, 0n) ++ "\t" ++ U.at(c, 2n) ++ "\t" ++ U32.show(n) ++ "\n", "") ++ ow ++ rw,
         (rj + n : U32), (r0 + a : U32), (r1 + b : U32), (r2 + cc : U32), (r3 + d : U32), (r4 + e : U32), (r5 + g : U32)}
 
 # Flush one court: its judges (collected in reverse) against its orders.
@@ -155,7 +172,7 @@ def flush(+c: List<&2, String>, js: List<&2, List<&2, String>>, +os: List<&2, Li
     case Nil{}:
       rest
     case Con{h, t}:
-      court.add(c, judges.go(c, os, by("court", os), List.reverse(&2, List<&2, String>, js)), rest)
+      court.add(c, judges.go(c, os, by("court", os), List.reverse(&2, List<&2, String>, js)), ounits(c, os), rest)
 
 def tail1(xs: List<&2, String>) -> List<&2, String>:
   match xs:
