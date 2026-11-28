@@ -48,7 +48,8 @@ while IFS= read -r org; do
       f "SO-E004 $org: a verify unit changed * Rules -- fix: record disagreements in * Verification; the fix is an extract unit"
     fi
   fi
-  out=$(tools/standing-orders check "$kind" "$dir")
+  out=$(tools/standing-orders check "$kind" "$dir" 2>&1)
+  grep -Eq '^CHECK (OK|FAILED)' <<<"$out" || f "SO-E007 $dir: the claims checker did not run -- fix: see its error: $(tail -1 <<<"$out")"
   while read -r l; do case "$l" in SO-E*) f "$l" ;; NOTE*) echo "$l" ;; esac; done <<<"$out"
 done < <(if [ -f "$root/order.org" ]; then echo "$root/order.org"; else find "$root" -path '*/orders/*' -name order.org | sort; fi)
 [ $checked -gt 0 ] || f "SO-E006 $root: no order under it needs this unit"
