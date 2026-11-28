@@ -17,13 +17,233 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
+
 * Summary
+The procedures govern communications, motion hearings, extensions, and proposed orders, and set a detailed Rule 26(f) and Rule 16 discovery-planning checklist. Discovery disputes must be raised through an informal process after counsel confer, and settlement conferences follow specified location, interpreter, and document procedures.
 
 * Rules
+** Copy opposing counsel on court communications
+:PROPERTIES:
+:RULE_ID: court-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: except confidential settlement letter
+:LOCATOR: I.A, I.C, p. 1
+:END:
+#+begin_quote
+Opposing counsel must be copied on all email communications that counsel initiate with the Court.
+#+end_quote
+Copy opposing counsel on court communications, except a confidential letter sent in anticipation of settlement.
+
+** Indicate whether a hearing is requested on an opposed motion
+:PROPERTIES:
+:RULE_ID: opposed-motion-hearing
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: I.B, p. 1
+:END:
+#+begin_quote
+For any opposed motion, counsel should indicate in their briefing whether they request a hearing on the motion.
+#+end_quote
+State in the motion briefing whether a hearing is requested; hearings are at the court's discretion.
+
+** File extension motion by original deadline for extensions over ten days
+:PROPERTIES:
+:RULE_ID: extension-motion
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: extension exceeds ten days, even if stipulated
+:LOCATOR: I.D, p. 1
+:END:
+#+begin_quote
+Even if stipulated, parties seeking an extension in excess of ten days for any filing deadline must file a Motion to Extend with the Court by the day of the original deadline.
+#+end_quote
+File a motion to extend by the original deadline for an extension exceeding ten days; shorter extensions require notice under Local Rule 7.4(a) if they do not interfere with other case deadlines.
+
+** Submit proposed orders after unopposed motions in specified format
+:PROPERTIES:
+:RULE_ID: proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:CONDITION: unopposed motion filed
+:LOCATOR: I.E, p. 1
+:END:
+#+begin_quote
+Proposed orders must be sent to Martínezproposedtext@nmd.uscourts.gov after the filing of any unopposed motion.
+#+end_quote
+Email a DOCX with one-inch margins, justified Times Roman 12-point text, required case number format, and all parties' electronic signatures.
+
+** Complete the court's Joint Status Report form and address each section
+:PROPERTIES:
+:RULE_ID: jsr-form-completion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: II.A, p. 2
+:END:
+#+begin_quote
+Counsel must use the Court’s form JSR.
+#+end_quote
+Use the court's form, fully respond in the appropriate sections, and provide specific dates as requested.
+
+** Discuss protective-order need before exchanging discovery
+:PROPERTIES:
+:RULE_ID: protective-order-discussion
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:LOCATOR: II.B, p. 2
+:END:
+#+begin_quote
+The parties must discuss whether a protective order is necessary prior to exchanging information in discovery.
+#+end_quote
+Discuss whether a protective order is needed before exchanging discovery; if so, be ready to submit a proposed order within seven days after the Rule 16 conference.
+
+** Confirm evidence preservation and disclose litigation-hold scope
+:PROPERTIES:
+:RULE_ID: preservation-plan
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: II.C, p. 2
+:END:
+#+begin_quote
+The parties must confirm that they are preserving relevant evidence, including electronically stores information (ESI), and that proper litigation holds are in place.
+#+end_quote
+Confirm preservation and litigation holds, disclose custodians, sources, and time periods, and discuss ESI collection and inaccessible data.
+
+** Discuss sources, search methods, and production format for ESI
+:PROPERTIES:
+:RULE_ID: esi-discovery-plan
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: II.D-F, pp. 2-3
+:END:
+#+begin_quote
+The parties must discuss what search methodologies will be used to identify responsive ESI, including the use of search terms or technology assisted review, and how those methodologies will be validated.
+#+end_quote
+Discuss information sources and applications, search and validation methods, production format and metadata, privilege, redactions, and timing.
+
+** Request informal discovery conference only for unbriefed, narrow issues
+:PROPERTIES:
+:RULE_ID: minor-discovery-scope
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: issue is unbriefed and narrow or discrete
+:LOCATOR: III.A-B, p. 4
+:END:
+#+begin_quote
+The parties have not briefed the matter.
+#+end_quote
+The informal conference process is for unbriefed, narrow matters; broad interrogatory disputes are unsuitable.
+
+** Confer live to resolve discovery dispute before contacting judge
+:PROPERTIES:
+:RULE_ID: discovery-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: III.C, p. 4
+:END:
+#+begin_quote
+Counsel shall attempt to resolve the dispute themselves by telephone or in person before contacting Judge Martínez.
+#+end_quote
+Attempt to resolve the issue by telephone or in person; email or letter alone is insufficient.
+
+** Obtain all parties' agreement before moving for informal discovery conference
+:PROPERTIES:
+:RULE_ID: discovery-conference-consent
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: III.D, p. 4
+:END:
+#+begin_quote
+All parties must agree to a telephonic conference before any one counsel files the motion.
+#+end_quote
+File the motion only after all parties agree, then email chambers to schedule the conference.
+
+** Keep written discovery-conference request neutral and concise
+:PROPERTIES:
+:RULE_ID: discovery-conference-request
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: III.E, p. 4
+:END:
+#+begin_quote
+Written requests for a telephonic discovery conference shall not include any argument on the merits of the request or complaints about opposing counsel.
+#+end_quote
+Summarize the narrow issue and relevant deadlines without merits argument or complaints about opposing counsel.
+
+** Hold settlement conferences in Las Cruces unless otherwise ordered
+:PROPERTIES:
+:RULE_ID: settlement-location
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: IV.A, p. 4
+:END:
+#+begin_quote
+Unless otherwise requested and ordered, all settlement conferences with Judge Martínez are held in the Doña Ana courtroom of the U.S. District Courthouse in Las Cruces.
+#+end_quote
+Settlement conferences ordinarily occur in the Doña Ana courtroom in Las Cruces.
+
+** Arrange interpreter for settlement participant who needs one
+:PROPERTIES:
+:RULE_ID: settlement-interpreter
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:CONDITION: participant requires interpreter
+:LOCATOR: IV.B, p. 4
+:END:
+#+begin_quote
+If a participant requires an interpreter, counsel must ensure one is present.
+#+end_quote
+Counsel must provide an interpreter for any participant who needs one.
 
 * Verification
