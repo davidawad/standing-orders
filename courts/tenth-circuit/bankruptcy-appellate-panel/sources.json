@@ -1,0 +1,57 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "bap10",
+  "robots": {
+    "url": "https://www.bap10.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.bap10.uscourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.bap10.uscourts.gov/rules",
+      "read": {
+        "kind": "links",
+        "match": "/(Bankruptcy%20Rules%20and%20BAP%20Local%20Rules%20%5BPrint%5D\\.pdf|General%20Order%20(11|9|8|6|4|3)\\.pdf)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.bap10.uscourts.gov/general-orders/",
+      "read": {
+        "kind": "links",
+        "match": "/General%20Order%20(11|9|8|6|4|3)\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.bap10.uscourts.gov/sites/bap10/files/clerk/2026%20FRBP%20and%20BAP%20Local%20Rules%20REDLINE.pdf",
+      "reason": "Redline comparison copy; the current consolidated local rules are collected instead."
+    },
+    {
+      "url": "https://www.bap10.uscourts.gov/sites/bap10/files/clerk/2026%20BAP%20Rules%20Amendments%20Summary.pdf",
+      "reason": "Summary of amendments, not an operative rule document."
+    },
+    {
+      "url": "https://www.bap10.uscourts.gov/sites/bap10/files/orders/General%20Order%203.pdf",
+      "reason": "Repeals General Order 2 and does not prescribe current case practice."
+    },
+    {
+      "url": "https://www.bap10.uscourts.gov/sites/bap10/files/Pro%20Se%20Guide%20Sample%20Brief%20and%20Appendix.pdf",
+      "reason": "Sample brief and appendix for pro se litigants, not a court order or practice standard."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal judges page lists the full sitting BAP panel as text and provides no individual judge pages or judge-specific orders. The rules and General Orders pages link court-wide documents; the current local rules and General Order 11, plus the listed mediation orders, are collected here. General Order 9 makes the mediation program permanent and supersedes General Orders 4, 6, and 8. robots.txt requests a 10-second crawl delay."
+}
