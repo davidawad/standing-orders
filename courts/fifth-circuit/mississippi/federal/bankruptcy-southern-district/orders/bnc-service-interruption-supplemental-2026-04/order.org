@@ -17,13 +17,247 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
+
 * Summary
+This order sets temporary notice and service procedures during the BNC interruption. It addresses debtor notices, hearing notices, wage orders, Chapter 7 and Chapter 13 creditor meetings, certificates of service, and its duration.
 
 * Rules
 
+** Counsel sends court notices to represented debtor
+:PROPERTIES:
+:RULE_ID: counsel-deliver-notices-to-represented-debtor
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+The Debtor’s attorney shall promptly provide the Debtor with a complete copy of every notice, order, and other court-issued document that ordinarily would be transmitted to the Debtor through the BNC.
+#+end_quote
+Debtor’s counsel must promptly send the represented debtor each court document that ordinarily would arrive through BNC.
+** Counsel reviews docket for missed notices
+:PROPERTIES:
+:RULE_ID: counsel-review-preorder-docket
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+The Debtor’s attorney shall also promptly review the docket to identify any such documents entered during the BNC service interruptions before entry of this Order and provide the Debtor with copies of any documents not previously provided.
+#+end_quote
+Counsel must check for documents entered during the interruption before this order and provide any missing copies.
+** Movant serves hearing notice
+:PROPERTIES:
+:RULE_ID: hearing-notice-service
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+For any matter set for hearing that requires notice to all creditors, the movant’s attorney shall serve the hearing notice and file a certificate of service within three days after the hearing notice is entered on the docket.
+#+end_quote
+For covered hearings, movant’s counsel serves the notice and files proof within three days of docket entry.
+** Trustee sends wage order to employer
+:PROPERTIES:
+:RULE_ID: wage-order-copy
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+The Chapter 13 Trustee shall promptly provide a complete copy of each signed wage order on the employer identified in the order.
+#+end_quote
+The Chapter 13 Trustee sends the signed wage order to the named employer promptly.
+** Trustee certifies wage-order service
+:PROPERTIES:
+:RULE_ID: wage-order-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+The Chapter 13 Trustee shall file a certificate of service within three days of the date the Order is entered on the docket.
+#+end_quote
+The trustee files proof of service within three days after docket entry.
+** Chapter 7 meeting proceeds as scheduled
+:PROPERTIES:
+:RULE_ID: chapter7-meeting-scheduled
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5(a)
+:END:
+#+begin_quote
+Meetings of creditors under 11 U.S.C. § 341 shall continue to be convened as scheduled.
+#+end_quote
+Chapter 7 meetings continue on their scheduled dates.
+** Trustee verifies Chapter 7 meeting notice
+:PROPERTIES:
+:RULE_ID: chapter7-notice-verification
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5(a)
+:END:
+#+begin_quote
+The presiding Chapter 7 trustee “Trustee” shall verify that the notice of the meeting was timely and properly served.
+#+end_quote
+The Chapter 7 trustee checks that meeting notice was timely and properly served.
+** Adjourn Chapter 7 meeting when notice is defective
+:PROPERTIES:
+:RULE_ID: chapter7-adjourn-if-notice-defective
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 5(a)
+:END:
+#+begin_quote
+If the Trustee determines that notice was untimely or improper due to the BNC service interruption, the Trustee shall adjourn the meeting and shall not conclude it until proper notice has been provided for all creditors to have an opportunity to participate.
+#+end_quote
+When BNC caused late or defective notice, the trustee adjourns and does not conclude the meeting until creditors have proper notice and an opportunity to participate.
+** Limited Chapter 7 proceedings permitted
+:PROPERTIES:
+:RULE_ID: chapter7-limited-proceedings
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5(b)
+:END:
+#+begin_quote
+The Trustee may conduct such limited examinations or other proceedings as are reasonably necessary to protect the estate and discharge the Trustee's duties, without prejudice to creditor’s rights to participate following proper notice.
+#+end_quote
+The trustee may take limited steps needed to protect the estate, while preserving creditors’ later participation rights.
+** Trustee states rescheduled Chapter 7 meeting details
+:PROPERTIES:
+:RULE_ID: chapter7-rescheduled-meeting-statement
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5(c)
+:END:
+#+begin_quote
+The Trustee shall file a statement specifying the date and time of the rescheduled meeting and stating that the meeting was rescheduled because of inadequate notice due to the BNC service interruption.
+#+end_quote
+The trustee files the new date and time and identifies the BNC notice problem as the reason.
+** Chapter 13 meeting proceeds as scheduled
+:PROPERTIES:
+:RULE_ID: chapter13-meeting-scheduled
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6(a)
+:END:
+#+begin_quote
+Meetings of creditors under 11 U.S.C. § 341 shall continue to be convened as scheduled.
+#+end_quote
+Chapter 13 meetings continue on their scheduled dates.
+** Trustee mails meeting notice
+:PROPERTIES:
+:RULE_ID: chapter13-mail-notice
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6(a)
+:END:
+#+begin_quote
+The Chapter 13 Trustee (“Standing Trustee”) shall serve the meeting of creditors notice by first-class U.S. Mail on all parties in interest who did not receive electronic notice through CM/ECF.
+#+end_quote
+The Chapter 13 trustee mails notice to parties in interest who did not receive electronic notice.
+** Limit Social Security number on mailed notice
+:PROPERTIES:
+:RULE_ID: chapter13-notice-limits-ssn
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6(b)
+:END:
+#+begin_quote
+The notice served by the Standing Trustee shall include only the last four digits of the Debtor’s Social Security number.
+#+end_quote
+The mailed notice may show only the debtor’s last four Social Security digits.
+** Trustee certifies meeting notice service
+:PROPERTIES:
+:RULE_ID: chapter13-notice-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 6(c)
+:END:
+#+begin_quote
+The Standing Trustee shall file a certificate of service within three days after the notice of meeting of creditors is entered on the docket.
+#+end_quote
+The trustee files service proof within three days after the meeting notice is docketed.
+** Certificates follow local rule
+:PROPERTIES:
+:RULE_ID: certificate-compliance
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+Each certificate of service required by this Order shall comply with Miss. Bankr. L.R. 9004-1(c).
+#+end_quote
+Certificates required by this order must comply with the cited local rule.
+** Supplemental order duration
+:PROPERTIES:
+:RULE_ID: supplemental-order-duration
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-notice-disruption
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+This Order remains in effect until further order of the Court.
+#+end_quote
+The order remains operative until further court order.
 * Verification
