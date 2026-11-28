@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-losangeles",
+  "robots": {
+    "url": "https://www.lacourt.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lacourt.ca.gov/general-info/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.lacourt.ca.gov/courtrules/CurrentCourtRulesPDF/Chap9.pdf",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lacourt.ca.gov/courtrules/CurrentCourtRulesPDF/Chap2.pdf",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The 2026 local Appellate Division rules state that four judges are assigned by the Chairperson of the Judicial Council, but do not identify them. The searchable Judicial Officers endpoint returned 503 during this survey; the SPA directory route returned 200 but does not expose a static roster. No panel-specific standing-order links were found in the checked public rules."
+}
