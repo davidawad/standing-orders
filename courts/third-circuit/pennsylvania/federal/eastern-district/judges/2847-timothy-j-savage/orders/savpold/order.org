@@ -17,13 +17,156 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This order provides default electronic-discovery standards where parties cannot agree. It establishes pre-conference information exchange, liaison and search obligations, preservation steps, production rules, and return of inadvertently produced privileged documents.
 * Rules
+** Parties must exchange e-discovery information before Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: ediscovery-exchange
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Prior to the Rule 26(f) conference, the parties shall exchange the following information:
+#+end_quote
+Exchange likely custodians and relevant electronic systems, plus the other identified information about accessibility, retention, liaisons, and expected issues.
+
+** Each party must designate an e-discovery liaison
+:PROPERTIES:
+:RULE_ID: ediscovery-liaison
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+each party shall designate a single individual through whom all e-discovery requests and responses are made ("the e-discovery liaison").
+#+end_quote
+The liaison must understand the systems and technical issues, participate in dispute resolution, and coordinate discovery.
+
+** Parties must agree on search methods and search terms
+:PROPERTIES:
+:RULE_ID: e-search-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+The parties shall reach agreement as to the method of searching, and the words, terms, and phrases to be searched with the assistance of the respective e-discovery liaisons, who are charged with familiarity with the parties' respective systems.
+#+end_quote
+Disclose search restrictions and agree on methods, terms, and timing for later searches.
+
+** Limited-accessibility documents may be searched only after the initial search
+:PROPERTIES:
+:RULE_ID: limited-access-search-sequence
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 6(b), p. 3
+:END:
+#+begin_quote
+electronic searches of documents identified as of limited accessibility shall not be conducted until the initial electronic document search has been completed;
+#+end_quote
+Complete the initial search before searching limited-accessibility documents.
+
+** On-site electronic-media inspection requires exceptional good cause and specific need
+:PROPERTIES:
+:RULE_ID: onsite-inspection-restriction
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: absent exceptional circumstances showing good cause and specific need
+:LOCATOR: § 6(d), p. 3
+:END:
+#+begin_quote
+on-site inspections of electronic media under Fed. R. Civ. P. 34(b) shall not be permitted, absent exceptional circumstances where good cause and specific need have been demonstrated.
+#+end_quote
+On-site electronic-media inspection is prohibited without the required exceptional showing.
+
+** Default production format is image files
+:PROPERTIES:
+:RULE_ID: production-image-format
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 7, p. 3
+:END:
+#+begin_quote
+If, during the course of the Rule 26(f) conference, the parties cannot agree to the format for document production, electronic documents shall be produced to the requesting party as image files (e.g., PDF or TIFF).
+#+end_quote
+Preserve original formatting, metadata, and revision history; later native-format production requires particularized need.
+
+** Parties must negotiate a preservation agreement within 30 days of discovery
+:PROPERTIES:
+:RULE_ID: retention-agreement-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: within
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+Within the first thirty (30) days of discovery, the parties shall negotiate an agreement that outlines the steps each party shall take to segregate and preserve the integrity of all relevant electronic documents.
+#+end_quote
+Negotiate preservation steps for relevant electronic documents.
+
+** Counsel must file preservation compliance statement within seven days of identifying custodians
+:PROPERTIES:
+:RULE_ID: preservation-compliance-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 8, p. 4
+:END:
+#+begin_quote
+Within seven (7) days of identifying the relevant document custodians, the retention coordinators shall implement the above procedures and each party's counsel shall file a statement of compliance.
+#+end_quote
+Implement the agreed procedures and file counsel’s compliance statement within seven days.
+
+** Inadvertently produced privileged documents must be returned or destroyed
+:PROPERTIES:
+:RULE_ID: return-privileged-documents
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 9, p. 5
+:END:
+#+begin_quote
+Electronic documents that contain privileged information or attorney work product shall be immediately returned if the documents appear on their face to have been inadvertently produced or if there is notice of the inadvertent production.
+#+end_quote
+Immediately return or destroy all copies when inadvertent production is apparent or reported.
 
 * Verification
