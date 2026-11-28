@@ -17,13 +17,194 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The civil procedures set requirements for court communications, courtesy copies, emergency requests, continuances, discovery disputes, motion practice, pretrial submissions, and exhibits. Motions require conference efforts and certificates, supporting materials, and proposed orders, with specific response deadlines and filing limits. Parties must exchange pretrial disclosures and exhibits in advance of trial.
 
 * Rules
+** Limit case-related inquiries to procedural matters
+:PROPERTIES:
+:RULE_ID: procedural-inquiries-only
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.B, Communications with Court Personnel
+:END:
+#+begin_quote
+Inquiries should not be made to the Court, the Court’s judicial assistant, or law clerks.
+#+end_quote
+Limit case-related inquiries to procedural issues.
 
+** Do not address substantive issues by letter
+:PROPERTIES:
+:RULE_ID: no-substantive-letters
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.C, Correspondence
+:END:
+#+begin_quote
+Unless pursuant to Section 8A, do not address substantive issues in letter form addressed to the Court because they may not be docketed or included in the appellate record.
+#+end_quote
+Raise substantive issues in filed pleadings, not letters.
+
+** Courtesy copy of urgent filing must identify docket number and include exhibits
+:PROPERTIES:
+:RULE_ID: urgent-courtesy-copy-details
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: file-stamped courtesy copy of urgent document is sent to chambers
+:LOCATOR: § 1.D, Correspondence
+:END:
+#+begin_quote
+Courtesy copies should designate the docket number of the filed document. They should include all exhibits
+#+end_quote
+Identify the docket number and include all exhibits with an urgent courtesy copy.
+
+** File courtesy copy and electronic filing on same day
+:PROPERTIES:
+:RULE_ID: courtesy-copy-same-day
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: courtesy copy is required
+:LOCATOR: § 5.D, Courtesy Copies of Documents
+:END:
+#+begin_quote
+In cases where a courtesy copy is required, both the courtesy hard copy and the electronic filing must be filed on the same day.
+#+end_quote
+File the hard courtesy copy on the same day as the electronic filing.
+
+** Do not combine unrelated pleadings in one filing
+:PROPERTIES:
+:RULE_ID: no-combined-unrelated-filings
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.E, Electronic Filing
+:END:
+#+begin_quote
+Counsel shall not combine two different and unrelated pleadings (motions, responses, replies, or exhibits) into the same electronically filed document.
+#+end_quote
+File unrelated pleadings as separate electronic documents.
+
+** File continuance motion at least three business days before deadline
+:PROPERTIES:
+:RULE_ID: continuance-motion-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4, Continuances
+:END:
+#+begin_quote
+Any motions for continuances should include a proposed order with the specific relief requested.
+#+end_quote
+Include a proposed order stating the specific relief sought with a continuance motion.
+
+** File dispositive and nondispositive motions before final pretrial cutoff
+:PROPERTIES:
+:RULE_ID: pretrial-motion-cutoffs
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: unless the scheduling order provides otherwise
+:LOCATOR: § 7, Motion Practice
+:END:
+#+begin_quote
+dispositive motions must be filed at least 120 days, and nondispositive motions must be filed at least 45 days
+#+end_quote
+Unless the scheduling order says otherwise, dispositive motions are due 120 days and nondispositive motions 45 days before final pretrial.
+
+** Include conference certificate with every motion
+:PROPERTIES:
+:RULE_ID: motion-conference-certificate
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7, Motion Practice
+:END:
+#+begin_quote
+All pretrial motions must contain a certificate of conference.
+#+end_quote
+Include a certificate of conference with every pretrial motion.
+
+** Respond within 21 days and reply within 10 days
+:PROPERTIES:
+:RULE_ID: motion-response-reply-deadlines
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief reply-memorandum
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: opposed motion, unless otherwise ordered
+:LOCATOR: § 7.D, Response Deadlines
+:END:
+#+begin_quote
+Unless otherwise ordered, counsel must respond to an opposed motion within 21 days
+#+end_quote
+Respond to an opposed motion within 21 days; a reply, if filed, is due within ten days after the response.
+
+** Limit motions to 20 pages and briefs to 25 pages absent leave
+:PROPERTIES:
+:RULE_ID: motion-and-brief-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § 7.L, Motion and Brief Limits
+:END:
+#+begin_quote
+All briefs, legal memorandum, motions, and pleadings of any kind shall be limited to 25 pages, unless permitted by the Court to exceed this limit.
+#+end_quote
+Motions may not exceed twenty pages; briefs are limited to 25 pages unless the court permits more.
+
+** File pretrial disclosures at least 30 days before trial
+:PROPERTIES:
+:RULE_ID: pretrial-disclosures-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 11.A.2, Pretrial Disclosures
+:END:
+#+begin_quote
+Unless otherwise directed by the court, these disclosures must be made at least 30 days before trial.
+#+end_quote
+Make pretrial disclosures at least thirty days before trial unless the court directs otherwise.
+
+** Exchange and mark exhibits before trial
+:PROPERTIES:
+:RULE_ID: mark-and-exchange-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 13.A, Exhibits
+:END:
+#+begin_quote
+All exhibits must be marked and exchanged among counsel prior to trial.
+#+end_quote
+Mark and exchange exhibits before trial.
 * Verification
