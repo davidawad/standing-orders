@@ -1,0 +1,103 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "cand",
+  "robots": {
+    "url": "https://cand.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://cand.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/[a-z]{2,3}/[^/?]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=1",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=2",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=3",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=4",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=5",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=6",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=7",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://cand.uscourts.gov/judges/standing-orders?page=8",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/standing-orders/[^?#]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://cand.uscourts.gov/rules-forms-fees/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/(?:general-orders|wp-content/uploads/general-orders)/(?:GO-42|GO_54|GO-54|GO-56|GO_56|GO-58)[^/]*\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The Drupal Standing Orders index spans pages 0\u20138. It repeats the districtwide all-judges order in each judge section; fetch that one document once at court level. Judge detail pages are stable URLs linked from /judges; downloadable orders are direct links in the index."
+}
