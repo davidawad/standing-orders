@@ -17,189 +17,217 @@
 :REVISED: 2023-06-22
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-Judge Miller requires counsel to obtain hearing dates from chambers before filing, and generally requires moving papers within three days. The rules govern courtesy copies, communications, continuances, ex parte requests, proposed orders, pretrial filings, motions in limine, and trial submissions. Parties must meet and confer before continuance requests and motions in limine.
+Judge Miller's civil rules address scheduling, communications, motion practice, ex parte applications, continuances, proposed orders and trial preparation. Counsel should coordinate hearing dates with chambers and comply with the stated filing deadlines. Parties must meet and confer before seeking continuances or filing motions in limine.
 
 * Rules
-** Courtesy copies of lengthy civil filings
+** Get civil motion dates from the law clerk and file within three days
 :PROPERTIES:
-:RULE_ID: civil-courtesy-copies
-:TOPIC: courtesy-copies
-:MODALITY: requires
-:SUBJECT: counsel
-:APPLIES_TO: *
-:CONDITION: e-filed documents longer than 20 pages including exhibits
-:LOCATOR: II, p. 1
-:END:
-#+begin_quote
-Courtesy copies of e-filed documents longer than 20 pages, including exhibits, MUST be submitted to chambers.
-#+end_quote
-Submit a chambers copy when an e-filed document and its exhibits exceed 20 pages.
-
-** Faxes to chambers prohibited unless requested
-:PROPERTIES:
-:RULE_ID: civil-faxes
-:TOPIC: communications-with-chambers
-:MODALITY: prohibits
-:SUBJECT: counsel
-:APPLIES_TO: *
-:CONDITION: unless specifically requested by the Court
-:LOCATOR: II, p. 1
-:END:
-#+begin_quote
-Faxes to chambers are prohibited unless specifically requested by the Court.
-#+end_quote
-Do not fax chambers unless the Court requests it.
-
-** Case-related ex parte letters prohibited unless requested
-:PROPERTIES:
-:RULE_ID: civil-letters
-:TOPIC: communications-with-chambers
-:MODALITY: prohibits
-:SUBJECT: counsel
-:APPLIES_TO: *
-:CONDITION: unless specifically requested by the Court
-:LOCATOR: II, p. 2
-:END:
-#+begin_quote
-Letters and other ex parte communications which relate to a case shall not be sent to chambers unless specifically requested by the Court.
-#+end_quote
-Do not send case-related letters or other ex parte communications to chambers without a court request.
-
-** Obtain motion hearing dates from law clerk before filing
-:PROPERTIES:
-:RULE_ID: civil-hearing-date
+:RULE_ID: motion-date-and-filing
 :TOPIC: hearing-scheduling
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: motion-brief
-:LOCATOR: III, p. 2
-:END:
-#+begin_quote
-Counsel shall obtain all hearing dates from the appropriate law clerk before filing moving papers.
-#+end_quote
-Obtain the hearing date from the assigned law clerk before filing moving papers.
-
-** File and serve moving papers within three days of hearing date
-:PROPERTIES:
-:RULE_ID: civil-motion-deadline
-:TOPIC: briefing-schedule
-:MODALITY: requires
-:SUBJECT: movant
-:APPLIES_TO: motion-brief
 :VALUE: 3
 :UNIT: days
-:ANCHOR: hearing
-:RELATION: after
-:LOCATOR: III, p. 2
+:LOCATOR: § III, p. 2
 :END:
 #+begin_quote
-Moving papers MUST be filed and served within 3 days of obtaining a motion hearing date from chambers.
+Counsel shall obtain all hearing dates from the appropriate law clerk before filing moving papers. Any hearing dates for motions to be heard before Judge Miller scheduled by the magistrate judge assigned to the case shall be confirmed with the appropriate law clerk before the parties file their moving papers. Moving papers MUST be filed and served within 3 days of obtaining a motion hearing date from chambers.
 #+end_quote
-File and serve moving papers within three days after obtaining the hearing date.
+Confirm the date with the law clerk before filing and file and serve the moving papers within three days.
 
-** State all grounds in opening brief
+** Send proposed orders with joint continuance motions
 :PROPERTIES:
-:RULE_ID: opening-brief-grounds
+:RULE_ID: continuance-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+If you are instructed to e-file a joint motion to continue the hearing date, remember to submit a proposed order simultaneously to efile_miller@casd.uscourts.gov. Proposed Orders must be submitted in Word format.
+#+end_quote
+When chambers directs a joint continuance motion, submit its proposed order at the same time in Word format.
+
+** Limit calls to chambers to administrative matters
+:PROPERTIES:
+:RULE_ID: calls-administrative-only
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+Telephone calls to chambers are permitted ONLY for matters such as docketing, scheduling, or calendaring. Court personnel are prohibited from giving legal advice or discussing the merits of a case.
+#+end_quote
+Calls are limited to administrative matters; chambers staff will not discuss legal advice or case merits.
+
+** Submit courtesy copies of e-filed documents longer than 20 pages
+:PROPERTIES:
+:RULE_ID: courtesy-copies-over-twenty-pages
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+Courtesy copies of e-filed documents longer than 20 pages, including exhibits, MUST be submitted to chambers.
+#+end_quote
+Provide chambers a courtesy copy when an e-filed document and its exhibits exceed 20 pages.
+
+** Faxes to chambers require a request
+:PROPERTIES:
+:RULE_ID: faxes-only-on-request
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless specifically requested by the Court
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+Faxes to chambers are prohibited unless specifically requested by the Court.
+#+end_quote
+Do not fax chambers unless the Court specifically requests it.
+
+** Do not send letters or ex parte case communications unless requested
+:PROPERTIES:
+:RULE_ID: letters-only-on-request
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless specifically requested by the Court
+:LOCATOR: § II, p. 2
+:END:
+#+begin_quote
+Letters and other ex parte communications which relate to a case shall not be sent to chambers unless specifically requested by the Court.
+#+end_quote
+Letters and other ex parte communications about a case may be sent only at the Court's request.
+
+** State all motion grounds in the opening brief
+:PROPERTIES:
+:RULE_ID: grounds-in-opening-brief
 :TOPIC: briefing-schedule
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: motion-brief
-:LOCATOR: III, p. 2
+:LOCATOR: § III, p. 2
 :END:
 #+begin_quote
 In their memoranda of points and authorities, the parties shall state all legal and factual bases for the motion in the opening brief.
 #+end_quote
 Include all legal and factual grounds in the opening brief.
 
-** File statement of non-opposition at least 14 days before hearing
+** File a non-opposition statement at least 14 days before the hearing
 :PROPERTIES:
-:RULE_ID: nonopposition-deadline
+:RULE_ID: non-opposition-deadline
 :TOPIC: briefing-schedule
 :MODALITY: requires
-:SUBJECT: respondent
+:SUBJECT: parties
 :APPLIES_TO: motion-brief
 :VALUE: 14
 :UNIT: days
 :ANCHOR: hearing
 :RELATION: before
-:LOCATOR: III, p. 2
+:LOCATOR: § III, p. 2
 :END:
 #+begin_quote
 A party that determines that it will not oppose a given motion shall file a statement of non-opposition no later than 14 days before the hearing date.
 #+end_quote
-File a statement of non-opposition at least 14 days before the hearing.
+File a statement of non-opposition no later than 14 days before the hearing.
 
-** Meet and confer before continuance request
+** Serve administrative ex parte requests on the opposing party
+:PROPERTIES:
+:RULE_ID: serve-administrative-ex-parte
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:LOCATOR: § IV, p. 2
+:END:
+#+begin_quote
+The court will not consider any administrative request that has not been served on the opposing party.
+#+end_quote
+Serve the opposing party with an administrative ex parte request or the Court will not consider it.
+
+** Meet and confer before requesting a continuance
 :PROPERTIES:
 :RULE_ID: continuance-meet-and-confer
-:TOPIC: case-management
+:TOPIC: meet-and-confer
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: motion-brief
-:LOCATOR: V, p. 3
+:APPLIES_TO: *
+:LOCATOR: § V, p. 3
 :END:
 #+begin_quote
 Parties requesting a continuance of any conference, scheduled motion, hearing date, deadline, or briefing schedule or other procedural change shall meet and confer prior to contacting the Court.
 #+end_quote
 Meet and confer before contacting the Court about a continuance or other procedural change.
 
-** Joint continuance motions due three court days before date
+** File agreed continuance motions at least three court days in advance
 :PROPERTIES:
 :RULE_ID: joint-continuance-deadline
-:TOPIC: case-management
+:TOPIC: hearing-scheduling
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: motion-brief
+:APPLIES_TO: *
 :VALUE: 3
 :UNIT: court-days
 :ANCHOR: hearing
 :RELATION: before
-:CONDITION: joint motions to amend briefing schedule or continue a motion hearing, absent extraordinary circumstances
-:LOCATOR: V, p. 3
+:CONDITION: joint motions to amend briefing schedules or continue motion hearings
+:LOCATOR: § V, p. 3
 :END:
 #+begin_quote
 Except in extraordinary circumstances, joint motions to amend a briefing schedule or to continue a motion hearing date must be filed no later than three court days before the affected date.
 #+end_quote
-File covered joint continuance motions at least three court days before the affected date unless extraordinary circumstances apply.
+File an agreed motion at least three court days before the affected date absent extraordinary circumstances.
 
 ** Submit proposed orders with joint motions and ex parte requests
 :PROPERTIES:
-:RULE_ID: civil-proposed-order
+:RULE_ID: proposed-order-joint-or-ex-parte
 :TOPIC: proposed-orders
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: proposed-order
-:CONDITION: joint motions or ex parte requests
-:LOCATOR: VI, p. 3
+:CASE_TYPES: civil
+:LOCATOR: § VI, p. 4
 :END:
 #+begin_quote
 Proposed orders must be submitted simultaneously with the filing of all joint motions or ex parte requests.
 #+end_quote
-File the proposed order at the same time as a joint motion or ex parte request.
+File the proposed order at the same time as any joint motion or ex parte request.
 
-** Meet and confer in person before motions in limine
+** Meet and confer in person before filing motions in limine
 :PROPERTIES:
 :RULE_ID: limine-meet-and-confer
-:TOPIC: motions-in-limine
+:TOPIC: meet-and-confer
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: motion-in-limine
-:LOCATOR: VIII, p. 4
+:LOCATOR: § VIII, p. 4
 :END:
 #+begin_quote
 Before filing any motions in limine, parties are required to meet and confer in person in an attempt to resolve their dispute.
 #+end_quote
-Meet in person to try to resolve the dispute before filing a motion in limine.
+The parties must meet in person to try to resolve disputes before filing motions in limine.
 
-** File trial briefs five calendar days before trial
+** File trial briefs at least five calendar days before trial
 :PROPERTIES:
-:RULE_ID: civil-trial-brief-deadline
+:RULE_ID: trial-brief-deadline
 :TOPIC: trial-procedures
 :MODALITY: requires
 :SUBJECT: parties
@@ -208,16 +236,16 @@ Meet in person to try to resolve the dispute before filing a motion in limine.
 :UNIT: days
 :ANCHOR: trial
 :RELATION: before
-:LOCATOR: IX, p. 5
+:LOCATOR: § IX, p. 5
 :END:
 #+begin_quote
 Trial briefs should be filed no later than 5 calendar days before trial is to commence in all cases and shall include proposed voir dire questions to be asked by counsel and/or the Court.
 #+end_quote
-File trial briefs at least five calendar days before trial, including proposed voir dire questions.
+File trial briefs at least five calendar days before trial and include proposed voir dire questions.
 
 ** File proposed jury instructions one week before trial
 :PROPERTIES:
-:RULE_ID: civil-jury-instructions
+:RULE_ID: jury-instructions-deadline
 :TOPIC: jury-instructions
 :MODALITY: requires
 :SUBJECT: parties
@@ -226,40 +254,39 @@ File trial briefs at least five calendar days before trial, including proposed v
 :UNIT: weeks
 :ANCHOR: trial
 :RELATION: before
-:LOCATOR: IX, p. 5
+:LOCATOR: § IX, p. 5
 :END:
 #+begin_quote
 Proposed jury instructions should be filed by both sides one week prior to the commencement of trial.
 #+end_quote
 Both sides should file proposed jury instructions one week before trial.
 
-** Notify court in advance of interpreter needs
+** Notify the court in advance when an interpreter is needed
 :PROPERTIES:
-:RULE_ID: civil-interpreter-notice
-:TOPIC: exhibits-and-witnesses
+:RULE_ID: interpreter-notice
+:TOPIC: trial-procedures
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: trial
-:LOCATOR: X, p. 5
+:LOCATOR: § X, p. 5
 :END:
 #+begin_quote
 If a witness requires an interpreter, it is counsel’s responsibility to notify the clerk or interpreter section, in advance, of the need for an interpreter for a witness.
 #+end_quote
-Notify the clerk or interpreter section in advance when a witness needs an interpreter.
+Counsel must notify the clerk or interpreter section in advance if a witness needs an interpreter.
 
-** Limit objections to one lawyer per party
+** Only one lawyer may object for a party during a witness's examination
 :PROPERTIES:
 :RULE_ID: one-objecting-lawyer
 :TOPIC: trial-procedures
 :MODALITY: prohibits
 :SUBJECT: counsel
 :APPLIES_TO: trial
-:CONDITION: where a party has more than one lawyer
-:LOCATOR: X, p. 5
+:LOCATOR: § X, p. 5
 :END:
 #+begin_quote
 only one may object
 #+end_quote
-Only one of a party’s lawyers may object during examination of a witness.
+Only one lawyer for a party may object during a witness's direct or cross-examination.
 
 * Verification

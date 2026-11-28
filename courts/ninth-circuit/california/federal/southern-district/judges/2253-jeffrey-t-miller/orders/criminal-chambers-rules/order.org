@@ -17,37 +17,37 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-Criminal motions and sentencing submissions have set filing timelines, and courtesy copies are not required unless requested. The rules restrict communications with chambers and address trial briefs, voir dire, jury instructions, exhibits, and interpreter needs.
+Judge Miller's criminal rules cover motion and sentencing deadlines, communications, trial preparation, exhibits, interpreters and courtroom conduct. Counsel should file motions and responses on the stated schedule and coordinate continuances with chambers. The rules also set deadlines for trial briefs, voir dire and proposed jury instructions.
 
 * Rules
-** Sentencing papers due five court days before hearing
+** File sentencing memoranda and charts five court days before sentencing
 :PROPERTIES:
-:RULE_ID: sentencing-papers-deadline
+:RULE_ID: sentencing-memoranda-deadline
 :TOPIC: sentencing
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: sentencing-memorandum
+:APPLIES_TO: *
 :VALUE: 5
 :UNIT: court-days
 :ANCHOR: sentencing-hearing
 :RELATION: before
-:LOCATOR: II.D, p. 1
+:LOCATOR: § II.D, p. 1
 :END:
 #+begin_quote
 Sentencing Memoranda and Sentencing Summary Charts should be filed 5 court days (usually 7 calendar days) prior to the scheduled hearing.
 #+end_quote
 File sentencing memoranda and summary charts five court days before the hearing.
 
-** Motions due 14 days before hearing; oppositions due seven days before
+** File motions 14 days before the hearing and responses seven days before
 :PROPERTIES:
-:RULE_ID: criminal-motion-briefing
-:TOPIC: briefing-schedule
+:RULE_ID: criminal-motion-deadlines
+:TOPIC: criminal-motions
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: motion-brief
@@ -55,44 +55,44 @@ File sentencing memoranda and summary charts five court days before the hearing.
 :UNIT: days
 :ANCHOR: hearing
 :RELATION: before
-:LOCATOR: II.E, p. 1
+:LOCATOR: § II.E, p. 1
 :END:
 #+begin_quote
 Motions should be filed 14 days prior to the hearing and responses and oppositions should be filed 7 days prior to the hearing.
 #+end_quote
-File motions 14 days before the hearing and responses or oppositions seven days before it.
+File motions 14 days before the hearing and responses or oppositions seven days before.
 
-** Letters and ex parte communications prohibited unless requested
+** Do not send letters or ex parte communications unless requested
 :PROPERTIES:
-:RULE_ID: criminal-letters
+:RULE_ID: criminal-letters-only-on-request
 :TOPIC: communications-with-chambers
 :MODALITY: prohibits
 :SUBJECT: counsel
 :APPLIES_TO: *
 :CONDITION: unless specifically requested by the Court
-:LOCATOR: II.F, p. 1
+:LOCATOR: § II.F, p. 1
 :END:
 #+begin_quote
 Letters and other ex parte communication to chambers are prohibited unless specifically requested by the Court.
 #+end_quote
-Do not send letters or ex parte communications to chambers unless requested.
+Letters and other ex parte communications may be sent only at the Court's request.
 
-** Faxes prohibited unless requested
+** Faxes to chambers require a request
 :PROPERTIES:
-:RULE_ID: criminal-faxes
+:RULE_ID: criminal-faxes-only-on-request
 :TOPIC: communications-with-chambers
 :MODALITY: prohibits
 :SUBJECT: counsel
 :APPLIES_TO: *
 :CONDITION: unless specifically requested by the Court
-:LOCATOR: II.G, p. 1
+:LOCATOR: § II.G, p. 1
 :END:
 #+begin_quote
 Faxes to chambers are prohibited unless specifically requested by the Court.
 #+end_quote
-Do not fax chambers unless requested by the Court.
+Do not fax chambers unless specifically requested by the Court.
 
-** File trial briefs five calendar days before trial when specified
+** File trial briefs at least five calendar days before trial when specified
 :PROPERTIES:
 :RULE_ID: criminal-trial-brief-deadline
 :TOPIC: trial-procedures
@@ -103,79 +103,105 @@ Do not fax chambers unless requested by the Court.
 :UNIT: days
 :ANCHOR: trial
 :RELATION: before
-:CONDITION: significant disputed issue of law or request for specific voir dire questions or topics
-:LOCATOR: IV.3, p. 2
+:CONDITION: significant disputed issue of law or request for specific voir dire
+:LOCATOR: § IV.3, p. 2
 :END:
 #+begin_quote
 Trial briefs should be filed no later than 5 calendar days before trial is to commence in cases where there is any significant disputed issue of law, or if a party is requesting that specific questions be asked or specific topics be covered during the Court’s voir dire.
 #+end_quote
-In the stated circumstances, file a trial brief at least five calendar days before trial.
+In cases with significant legal disputes or specified voir dire requests, file a trial brief at least five days before trial.
 
-** Submit proposed voir dire no later than seven days before trial
+** Submit proposed voir dire in writing at least seven days before trial
 :PROPERTIES:
-:RULE_ID: criminal-voir-dire-deadline
+:RULE_ID: proposed-voir-dire-deadline
 :TOPIC: jury-instructions
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: voir-dire
+:APPLIES_TO: trial
 :VALUE: 7
 :UNIT: days
 :ANCHOR: trial
 :RELATION: before
-:LOCATOR: IV.3, p. 2
+:LOCATOR: § IV.3, p. 2
 :END:
 #+begin_quote
 Proposed voir dire, whether to be asked by counsel or proposed for the Court to ask, must be submitted in written form no later than 7 days prior to commencement of trial.
 #+end_quote
 Submit proposed voir dire questions in writing at least seven days before trial.
 
-** Submit proposed jury instructions five days before trial
+** File proposed jury instructions five days before trial
 :PROPERTIES:
-:RULE_ID: criminal-jury-instructions
+:RULE_ID: proposed-jury-instructions-deadline
 :TOPIC: jury-instructions
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: jury-instructions
+:APPLIES_TO: trial
 :VALUE: 5
 :UNIT: days
 :ANCHOR: trial
 :RELATION: before
-:LOCATOR: IV.A.1, p. 2
+:LOCATOR: § IV.A.1, p. 2
 :END:
 #+begin_quote
 Proposed jury instructions should be submitted by both sides no later than 5 calendar days prior to the commencement of trial.
 #+end_quote
-Both sides should submit proposed jury instructions at least five days before trial.
+Both sides should submit proposed jury instructions no later than five calendar days before trial.
 
-** Government provides exhibit list on first trial day
+** Government counsel must provide the exhibit list on the first trial day
 :PROPERTIES:
 :RULE_ID: government-exhibit-list
 :TOPIC: exhibits-and-witnesses
 :MODALITY: requires
-:SUBJECT: counsel
-:APPLIES_TO: exhibit-list
-:ANCHOR: trial
-:RELATION: after
-:CONDITION: government counsel
-:LOCATOR: IV.B.2, p. 2
+:SUBJECT: government
+:APPLIES_TO: trial
+:LOCATOR: § IV.B.2, p. 2
 :END:
 #+begin_quote
 Government counsel shall provide a list of exhibits to the courtroom deputy on the first day of trial.
 #+end_quote
-Government counsel must give the courtroom deputy an exhibit list on the first trial day.
+Government counsel must give the courtroom deputy an exhibit list on the first day of trial.
 
-** Notify interpreter section in advance
+** Arrange appropriate clothing for an in-custody defendant
 :PROPERTIES:
-:RULE_ID: criminal-interpreter-notice
-:TOPIC: exhibits-and-witnesses
+:RULE_ID: defendant-trial-clothing
+:TOPIC: trial-procedures
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: trial
-:LOCATOR: IV.C.2, p. 3
+:CONDITION: defendant is in custody
+:LOCATOR: § IV.C.1, p. 3
+:END:
+#+begin_quote
+It is defense counsel’s responsibility to arrange for an in-custody criminal defendant to be dressed in appropriate clothing ahead of time, consistent with the procedures at the institution where the defendant is being housed.
+#+end_quote
+Defense counsel must arrange appropriate clothing for an in-custody defendant in advance, consistent with the institution's procedures.
+
+** Notify the interpreter section in advance when an interpreter is needed
+:PROPERTIES:
+:RULE_ID: criminal-interpreter-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § IV.C.2, p. 3
 :END:
 #+begin_quote
 If the defendant and/or a witness requires an interpreter, it is counsel’s responsibility to notify the interpreter section, in advance, of the need for an interpreter.
 #+end_quote
-Notify the interpreter section in advance if the defendant or a witness needs an interpreter.
+Counsel must notify the interpreter section in advance if a defendant or witness needs an interpreter.
+
+** Only one lawyer may object during a witness examination
+:PROPERTIES:
+:RULE_ID: criminal-one-objecting-lawyer
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § IV.C.3, p. 3
+:END:
+#+begin_quote
+Where a party has more than one lawyer, only one may object during direct or cross-examination of a given witness.
+#+end_quote
+Only one lawyer per party may object during direct or cross-examination of a witness.
 
 * Verification
