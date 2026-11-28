@@ -29,7 +29,7 @@
       "url": "https://www.pamd.uscourts.gov/court-info/local-rules-and-orders/general-orders",
       "read": {
         "kind": "links",
-        "match": "^https://www\\.pamd\\.uscourts\\.gov/sites/pamd/files/general-orders/[0-9]{4}-[0-9]{2}\\.pdf$"
+        "match": "^https://www\\.pamd\\.uscourts\\.gov/sites/pamd/files/general-orders/(2026-04|2026-01|2025-06)\\.pdf$"
       }
     },
     {
@@ -40,7 +40,8 @@
         "urls": [
           "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2025-06.pdf",
           "https://www.pamd.uscourts.gov/sites/pamd/files/general-orders/2024-05.pdf"
-        ]
+        ],
+        "match": "^https://www\\.pamd\\.uscourts\\.gov/sites/pamd/files/general-orders/(2024-04|2024-05_2)\\.pdf$"
       }
     },
     {
@@ -61,13 +62,15 @@
       "read": {
         "kind": "manual",
         "urls": [
-          "https://www.pamd.uscourts.gov/content/judge-jennifer-p-wilson"
+          "https://www.pamd.uscourts.gov/content/judge-jennifer-p-wilson",
+          "https://www.pamd.uscourts.gov/sites/pamd/files/Standard-Case-Management-Calendar-2026-2028.pdf",
+          "https://www.pamd.uscourts.gov/sites/pamd/files/JPW%20-%20Trial%20Continuance%20Template.docx"
         ]
       }
     },
     {
       "role": "judge-page",
-      "judge": "new-julia-k-munley",
+      "judge": "new-julia-munley",
       "url": "https://www.pamd.uscourts.gov/content/judge-julia-k-munley",
       "read": {
         "kind": "manual",
@@ -100,7 +103,7 @@
     },
     {
       "role": "judge-page",
-      "judge": "new-keli-m-neary",
+      "judge": "new-keli-neary",
       "url": "https://www.pamd.uscourts.gov/content/judge-keli-m-neary",
       "read": {
         "kind": "manual",
@@ -144,7 +147,7 @@
     },
     {
       "role": "judge-page",
-      "judge": "new-daryl-f-bloom",
+      "judge": "new-daryl-bloom",
       "url": "https://www.pamd.uscourts.gov/content/chief-magistrate-judge-daryl-f-bloom",
       "read": {
         "kind": "manual",
@@ -177,7 +180,7 @@
     },
     {
       "role": "judge-page",
-      "judge": "new-leo-a-latella",
+      "judge": "new-leo-latella",
       "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-leo-latella",
       "read": {
         "kind": "manual",
@@ -188,7 +191,7 @@
     },
     {
       "role": "judge-page",
-      "judge": "new-sean-a-camoni",
+      "judge": "new-sean-camoni",
       "url": "https://www.pamd.uscourts.gov/content/magistrate-judge-sean-camoni",
       "read": {
         "kind": "manual",
@@ -206,6 +209,22 @@
         "urls": [
           "https://www.pamd.uscourts.gov/content/magistrate-judge-martin-c-carlson-recalled"
         ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamd.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=4",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.pamd\\.uscourts\\.gov/sites/pamd/files/general-ordes/2022-26\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pamd.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=8",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.pamd\\.uscourts\\.gov/sites/pamd/files/general-ordes/2021-06\\.pdf$"
       }
     }
   ],
@@ -240,5 +259,5 @@
     }
   ],
   "needs_browser": false,
-  "quirks": "Drupal pages expose each judge’s chambers practices in tab content on the judge profile itself; fetch that profile as original.html. The Standing Orders index is paginated (10 items per page) and mixes practice orders with appointments, administrative notices, and fees. Robots requests a 10-second crawl delay. Judge initials and courtroom numbers were not stated on the checked pages, so remain empty/null."
+  "quirks": "Drupal pages expose each judge’s chambers practices in tab content on the judge profile itself; fetch that profile as original.html. Judge Wilson’s profile also links a 2026-2028 case-management calendar and a trial-continuance template. The Standing Orders index is paginated (10 items per page), and mixes practice orders with appointments, administrative notices, and fees; selected practice links are tracked on pages 0, 1, 4 and 8. Two older PDF links use the directory spelling general-ordes (missing r), and the 2024-05 PDF is named 2024-05_2.pdf. Robots requests a 10-second crawl delay. Judge initials and courtroom numbers were not stated on the checked pages, so remain empty/null."
 }
