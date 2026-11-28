@@ -12,16 +12,16 @@
       "role": "judges",
       "url": "https://www.tned.uscourts.gov/united-states-district-judges",
       "read": {
-        "kind": "manual",
-        "urls": []
+        "kind": "links",
+        "match": "^/content/"
       }
     },
     {
       "role": "judges",
       "url": "https://www.tned.uscourts.gov/united-states-magistrate-judges",
       "read": {
-        "kind": "manual",
-        "urls": []
+        "kind": "links",
+        "match": "^/content/"
       }
     },
     {
@@ -192,14 +192,8 @@
       "role": "court-orders-index",
       "url": "https://www.tned.uscourts.gov/local-rules",
       "read": {
-        "kind": "manual",
-        "urls": [
-          "https://www.tned.uscourts.gov/sites/tned/files/SO.26.07_In%20Re.%20Case%20Assignment%20and%20Consent%20to%20Magistrate%20Judge%20Jurisdiction%20in%20S.S.%20Cases%20%28Opt-Out%20Procedure%29_Stamp-filed%20%26%20Signed.pdf",
-          "https://www.tned.uscourts.gov/sites/tned/files/SO.26.04_Restitution_Signed%20%26%20Stamped%20Filed.pdf",
-          "https://www.tned.uscourts.gov/sites/tned/files/Order%20LR%2026_02_ECF%20Rules_Signed%20%26%20Stamped.pdf",
-          "https://www.tned.uscourts.gov/sites/tned/files/SO-25-13.pdf",
-          "https://www.tned.uscourts.gov/sites/tned/files/SO-25-08.pdf"
-        ]
+        "kind": "links",
+        "match": "(SO\\.26\\.(07|06|04)|Order%20LR%2026_02_ECF%20Rules|CMECF%20Rules%20and%20Procedures_2026\\.08|LR\\.25\\.03ORDER|guidelines\\.pdf|SO-25-(13|08|07))"
       }
     }
   ],
@@ -214,5 +208,5 @@
       "reason": "Committee assignments, not judicial practice procedures."
     }
   ],
-  "quirks": "Drupal judge pages embed Judicial Preferences and link procedural forms as direct PDFs (with occasional DOCX duplicates). Local Rules and Standing Orders lists active court orders first and archived instruments separately. Honor robots.txt Crawl-delay: 10 seconds. For judge pages, read.manual records the page itself when it embeds preferences and lists the exact linked forms; Judge Crytzer has a separate Judicial Preferences PDF."
+  "quirks": "Drupal judge pages embed Judicial Preferences and link procedural forms as direct PDFs (with occasional DOCX duplicates). Local Rules and Standing Orders lists active court orders first and archived instruments separately. Honor robots.txt Crawl-delay: 10 seconds. For judge pages, read.manual records the page itself when it embeds preferences and lists the exact linked forms; Judge Crytzer has a separate Judicial Preferences PDF. Court-wide current practice links on /local-rules are directly matched by the recipe regex; duplicate table entries resolve to the same PDF."
 }
