@@ -17,13 +17,82 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets presumptive response and reply deadlines for criminal motions when no case-specific schedule exists. It also permits a request to alter the schedule for good cause and requires the government’s response to a suppression motion to address whether an evidentiary hearing is needed.
 
 * Rules
+
+** Response due 21 calendar days after motion
+:PROPERTIES:
+:RULE_ID: criminal-motion-response-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+ :VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+the opposing party shall file a response no later than twenty-one (21) calendar days from the date that the motion was filed.
+#+end_quote
+The opposing party must respond within 21 calendar days if no case-specific schedule controls.
+
+** Reply due 10 calendar days after response
+:PROPERTIES:
+:RULE_ID: criminal-motion-reply-deadline
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+ :VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+A reply1, if any, shall be filed within ten (10) calendar days from the date the response was filed;
+#+end_quote
+A reply is optional and, if filed, is due within 10 calendar days after the response.
+
+** Request schedule change for good cause
+:PROPERTIES:
+:RULE_ID: criminal-motion-schedule-change
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+ :CASE_TYPES: criminal
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+For good cause shown, the United States or the Defendant may request an alteration to the presumptive schedule;
+#+end_quote
+Either side may seek a different schedule for good cause.
+
+** Government response to suppression motion addresses hearing
+:PROPERTIES:
+:RULE_ID: suppression-hearing-position
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+ :CASE_TYPES: criminal
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Whenever the response of the United States is to a "suppression motion," the response shall include the position of the United States as to whether an evidentiary hearing is required
+#+end_quote
+In a response to a suppression motion, the United States must state whether an evidentiary hearing is required and, if appropriate, why.
 
 * Verification
