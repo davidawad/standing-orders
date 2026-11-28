@@ -1,0 +1,60 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nywb",
+  "robots": {
+    "url": "https://www.nywb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nywb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-carl-l-bucki|judge-timothy-p-lyster|judge-michael-j-kaplan-retired)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8910-carl-l-bucki",
+      "url": "https://www.nywb.uscourts.gov/content/chief-judge-carl-l-bucki",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/nywb/files/(Calendar%20Practice|Chapter%2013%20Case%20Order).*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-timothy-p-lyster",
+      "url": "https://www.nywb.uscourts.gov/content/judge-timothy-p-lyster",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/nywb/files/(TPL%20Motion%20Scheduling|Negative%20Notice%20Procedures|TPL%20sample%20ch%2013%20cmo).*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nywb.uscourts.gov/administrative-procedures-and-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "carl-l-bucki": "8910-carl-l-bucki",
+    "timothy-p-lyster": "new-timothy-p-lyster"
+  },
+  "ignored": [
+    {
+      "url": "https://www.nywb.uscourts.gov/administrative-procedures-and-orders",
+      "reason": "The administrative orders index lists administrative actions rather than standing or practice orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": [
+    "Robots.txt sets Crawl-delay: 10 seconds. Judge pages link directly to practice PDFs. The retired Judge Michael J. Kaplan is listed as retired; Judge Paul R. Warren is absent from the current judge listing."
+  ]
+}
