@@ -17,13 +17,261 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Guide supplements the Bankruptcy Code, Federal Rules, local rules, and standing orders with filing procedures and practical case guidance. It covers electronic and paper filing, signatures, proposed orders, service, noticing, and case-specific procedures including Chapter 13 plans. The local rules and orders control if the Guide conflicts with them.
 
 * Rules
+** Attorneys and trustees must file electronically
+:PROPERTIES:
+:RULE_ID: mandatory-electronic-filing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Filing Requirements, p. 6
+:END:
+#+begin_quote
+Attorneys and trustees are required to file documents through CM/ECF.
+#+end_quote
+Attorneys and trustees must use CM/ECF to file court documents.
+
+** Attorneys, trustees, and non-individual creditors cannot use EDSS
+:PROPERTIES:
+:RULE_ID: edss-prohibited-users
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Filing Requirements, p. 6
+:END:
+#+begin_quote
+Attorneys, trustees, and non-individual creditors are prohibited from using EDSS.
+#+end_quote
+Only eligible self-represented individuals may use EDSS; attorneys, trustees, and non-individual creditors may not.
+
+** A filed document must include required signatures
+:PROPERTIES:
+:RULE_ID: document-signatures
+:TOPIC: other
+:PROPOSED_TOPIC: filing-signatures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Signature Requirements, p. 8
+:END:
+#+begin_quote
+If not represented, the debtor must sign all papers.
+#+end_quote
+Self-represented debtors must sign all papers they file.
+
+** Proposed orders must be PDF and uploaded through CM/ECF Order Upload
+:PROPERTIES:
+:RULE_ID: proposed-order-upload
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order Submission and Formatting, p. 9
+:END:
+#+begin_quote
+A proposed order must be submitted in PDF format and uploaded through the Order Upload function of CM/ECF.
+#+end_quote
+Submit proposed orders as PDFs through the CM/ECF Order Upload function.
+
+** Certificates of service must identify each recipient and method of service
+:PROPERTIES:
+:RULE_ID: certificate-of-service-details
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Proof of Service Requirements, p. 10
+:END:
+#+begin_quote
+The certificate of service must include the full name of each party served electronically and the full name and address of each party served by mail or other means and must indicate the precise manner of service for each party.
+#+end_quote
+Identify each recipient and state how service was made in the certificate of service.
+
+** Chapter 13 plans must use the current local model plan form
+:PROPERTIES:
+:RULE_ID: chapter-13-current-model-plan
+:TOPIC: other
+:PROPOSED_TOPIC: chapter-13-plan
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: Chapter 13, p. 31
+:END:
+#+begin_quote
+All Chapter 13 plans—original and amended—must be created using the most current local model plan form, properly captioned/labeled, completed, signed, dated, and filed in its entirety.
+#+end_quote
+Use the current local model plan form for every original and amended Chapter 13 plan, and complete, sign, date, and file the full form.
+
+** Amended Chapter 13 plans must be served and proof of service filed
+:PROPERTIES:
+:RULE_ID: serve-amended-plans
+:TOPIC: other
+:PROPOSED_TOPIC: chapter-13-plan
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: Service of Plans, p. 32
+:END:
+#+begin_quote
+The Clerk will not send copies of amended plans; debtors must serve all amended plans and file proof of service.
+#+end_quote
+Debtors must serve amended plans themselves and file proof of service.
+
+** Redact personal data identifiers in filed documents
+:PROPERTIES:
+:RULE_ID: redact-personal-identifiers
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-protection
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Privacy Protection Policy, p. 13
+:END:
+#+begin_quote
+In all instances, the following personal data identifiers must be partially redacted from the filing: 1. Social security numbers 2. Dates of birth 3. Names of minor children 4. Financial account numbers
+#+end_quote
+Partially redact social security numbers, birth dates, minors’ names, and financial account numbers.
+
+** Attorney must file an appearance before signing or filing for a party
+:PROPERTIES:
+:RULE_ID: attorney-appearance
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Attorney Appearances, p. 14
+:END:
+#+begin_quote
+A notice of appearance must be filed for an attorney in order for that attorney to be authorized to file or sign documents on behalf of a party.
+#+end_quote
+An attorney must file a notice of appearance before filing or signing documents for a party.
+
+** File Chapter 13 plan within 14 days after filing or conversion
+:PROPERTIES:
+:RULE_ID: chapter-13-plan-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: chapter-13-plan
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:CONDITION: after case filing or conversion to Chapter 13
+:LOCATOR: Chapter 13 Plan, p. 18
+:END:
+#+begin_quote
+Required to be filed within 14 days of case filing or conversion to Chapter 13, the plan must be prepared and filed on the most current local model plan form.
+#+end_quote
+File the Chapter 13 plan within 14 days after the case is filed or converted to Chapter 13.
+
+** Request an extension by motion when unable to meet a required filing deadline
+:PROPERTIES:
+:RULE_ID: required-document-extension
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Extensions of Time to File Required Documents, p. 19
+:END:
+#+begin_quote
+Debtors unable to comply with statutory or court-ordered deadlines for filing required documents must affirmatively request an extension of time to file by motion.
+#+end_quote
+Debtors who cannot meet required document deadlines must affirmatively request an extension by motion.
+
+** File reorganization debtor sale motion and notice at least 30 days before sale
+:PROPERTIES:
+:RULE_ID: reorganization-sale-notice
+:TOPIC: other
+:PROPOSED_TOPIC: sale-of-estate-property
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:CONDITION: for sales by debtors in reorganization chapters; file no less than 30 days before sale
+:LOCATOR: Sales of Estate Property, p. 24
+:END:
+#+begin_quote
+For sales by debtors in cases under reorganization chapters, the motion and notice of intent must be filed not less than 30 days before the proposed sale to facilitate the mailing of notice by the Clerk.
+#+end_quote
+File the sale motion and notice of intent at least 30 days before the proposed sale date.
+
+** File objections to an original Chapter 13 plan within 21 days after the creditors meeting concludes
+:PROPERTIES:
+:RULE_ID: chapter-13-plan-objection-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:VALUE: 21
+:UNIT: days
+:CONDITION: measured from conclusion of the meeting of creditors
+:LOCATOR: Plan Objections and Confirmation Hearings, p. 32
+:END:
+#+begin_quote
+The deadline for objections to the original plan is 21 days from the date the meeting of creditors is concluded.
+#+end_quote
+File objections to an original Chapter 13 plan within 21 days after the meeting of creditors concludes.
+
+** Properly serve an adversary complaint within 90 days
+:PROPERTIES:
+:RULE_ID: adversary-service-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: adversary-complaint
+:CASE_TYPES: bankruptcy
+:VALUE: 90
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: Service of Summons, p. 37
+:END:
+#+begin_quote
+If a defendant is not properly served within 90 days of the filing of the complaint, the Court, after notice to the plaintiff, may dismiss the action without prejudice unless the plaintiff shows good cause for extending the time for service.
+#+end_quote
+Serve each adversary defendant within 90 days of filing the complaint or risk dismissal absent good cause.
+
+** Seek dismissal by motion stating the grounds with particularity
+:PROPERTIES:
+:RULE_ID: dismissal-motion
+:TOPIC: other
+:PROPOSED_TOPIC: dismissal
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Motions to Dismiss, p. 27
+:END:
+#+begin_quote
+Relief must be sought by motion stating with particularity the grounds for dismissal.
+#+end_quote
+State the particular grounds for dismissal in a motion.
 
 * Verification
