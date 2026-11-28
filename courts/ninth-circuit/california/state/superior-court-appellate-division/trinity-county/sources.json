@@ -1,0 +1,68 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-trinity",
+  "robots": {
+    "url": "https://www.trinity.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.trinity.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.trinity.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/local_rules\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.trinity.courts.ca.gov/general-information/news-events",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.trinity.courts.ca.gov/news/standing-order-24-01-civil-assessments",
+          "https://www.trinity.courts.ca.gov/news/administrative-order-weapons-screening-25-001"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.trinity.courts.ca.gov/news/standing-order-24-01-civil-assessments",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/news/standing-order-civil-assessments-24-01_4\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.trinity.courts.ca.gov/news/administrative-order-weapons-screening-25-001",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/general/admin-order-weapon-screening-25-001_0\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.trinity.courts.ca.gov/news/administrative-order-weapons-screening-24-002-0",
+      "reason": "The later Administrative Order (Weapons Screening) 25-001 replaces the previous year\u2019s weapons screening order; only the current order was collected."
+    },
+    {
+      "url": "https://www.trinity.courts.ca.gov/news/standing-order-17-002-rescinded",
+      "reason": "Court index labels this historical standing order as rescinded."
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The court homepage identifies Presiding Judge Eric Heryford. The court\u2019s July 2025 CCRC notice identifies Judge Michael B. Harper; the court has only two judicial positions. The court calendars show Department 2 but do not identify the assigned judge. The local-rules page links a 2021 rules file as current, and the news index links current standalone orders. Older scanned orders may yield sparse extracted text. Weapons-screening order 25-001 is the current successor to 24-002."
+}
