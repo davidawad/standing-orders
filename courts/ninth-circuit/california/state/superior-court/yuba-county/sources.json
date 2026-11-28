@@ -1,0 +1,82 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-yuba",
+  "robots": {
+    "url": "https://www.yuba.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.yuba.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "links",
+        "match": "^/general-information/judicial-assignments$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yuba.courts.ca.gov/general-information/local-rules-court-superior-court-california-county-yuba",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.yuba.courts.ca.gov/system/files/local-rules/2022-order-assign-jls-felony.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yuba.courts.ca.gov/news/standing-order-re-child-custody-recommending-counseling",
+      "read": {
+        "kind": "links",
+        "match": "\\/system\\/files\\/general\\/standing-order\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yuba.courts.ca.gov/news/standing-order-regarding-use-recording-and-photography-devices-courthouse-facilities",
+      "read": {
+        "kind": "links",
+        "match": "\\/system\\/files\\/standing-order-use-recording-photography-devices\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yuba.courts.ca.gov/news/general-court-order-court-reporters-civil-law-and-motion",
+      "read": {
+        "kind": "links",
+        "match": "\\/system\\/files\\/2017-08-17-court-reporter-order\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yuba.courts.ca.gov/news/july-1-2018-mandatory-electronic-filing-requirements",
+      "read": {
+        "kind": "links",
+        "match": "\\/system\\/files\\/efilerequirements\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.yuba.courts.ca.gov/system/files/local-rules/72026-draft-yuba-county-local-rules-final-signed.pdf",
+      "reason": "Current local rules of court, not a standing or general order."
+    },
+    {
+      "url": "https://www.yuba.courts.ca.gov/system/files/local-rules/1016-12027-final-final-signed-draft-yuba-county-local-rules.pdf",
+      "reason": "Draft local rules effective January 1, 2027, not an adopted standing or general order."
+    },
+    {
+      "url": "https://www.yuba.courts.ca.gov/system/files/general/final-final-filed-ubps-2026-pdf-w-order-pdf.pdf",
+      "reason": "Uniform Bail and Penalty Schedule is excluded administrative schedule."
+    },
+    {
+      "url": "https://www.yuba.courts.ca.gov/system/files/local-rules/2026-order-felony-bail-schedule-signed-1.pdf",
+      "reason": "Felony bail schedule is excluded administrative schedule."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments lists five elected judges and one non-elected commissioner, but individual judge procedures are not published from this index. Current local rules page links older court orders and the 2026 Child Custody Recommending Counseling standing order from the home page. Several scanned PDFs produce empty text with the pinned extractor."
+}
