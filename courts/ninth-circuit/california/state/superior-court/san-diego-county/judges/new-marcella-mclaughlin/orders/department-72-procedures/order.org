@@ -17,13 +17,256 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+Department 72 sets reservation and filing procedures for ex parte matters, motions, and discovery conferences. It requires joint trial materials, specifies in-person appearances at trial proceedings, and sets procedures for continuances, sealing, and remote witness testimony. Parties must provide the required trial notebooks and exhibits in advance and prevent unauthorized recording or witness exposure to trial proceedings.
 * Rules
+** Reserve ex parte hearings and file papers and courtesy copies by noon the day before
+:PROPERTIES:
+:RULE_ID: ex-parte-deadline-and-courtesy-copy
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Before noon on the day prior to the hearing, ex parte papers must be e-filed, and courtesy copies of the papers must be delivered to the Department 72 mailbox in the Civil Business Office.
+#+end_quote
+Reserve the hearing, e-file papers, and deliver courtesy copies by noon on the preceding day; e-filing is optional for self-represented parties.
+
+** Use the current required guardian ad litem forms
+:PROPERTIES:
+:RULE_ID: guardian-ad-litem-forms
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: guardian ad litem application
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+The required forms as of January 2024 are CIV-010 (Application), ADM-430 (Attachment to Application), and CIV-011 (Order).
+#+end_quote
+Use the required forms; obsolete forms will not be accepted.
+
+** Reserve noticed motion hearings
+:PROPERTIES:
+:RULE_ID: motion-reservation
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+Noticed motion hearings are by reservation only. To reserve a date, contact the calendar clerk at the number provided above or use the online scheduling tool.
+#+end_quote
+Reserve a noticed motion hearing with the clerk or online.
+
+** Meet and confer to select a mutually agreeable IDC date
+:PROPERTIES:
+:RULE_ID: idc-date-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: Discovery Motions/Informal Discovery Conferences, pp. 1–2
+:END:
+#+begin_quote
+The moving party is required to meet and confer with the opposing party to select a mutually agreeable date for the IDC.
+#+end_quote
+The moving party must confer about and select an IDC date with the opposing party.
+
+** File a joint IDC summary of no more than two pages and deliver a courtesy copy by the prior Friday
+:PROPERTIES:
+:RULE_ID: idc-joint-summary
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 2
+:UNIT: pages
+:CONDITION: file and deliver no later than Friday before conference
+:LOCATOR: Informal Discovery Conferences, p. 2
+:END:
+#+begin_quote
+The parties are required to file a joint summary of disputed issues, not exceeding two pages, and to have a courtesy copy delivered to the Department 72 mailbox (located inside the Civil Business Office) no later than the Friday prior to the conference.
+#+end_quote
+File a joint summary within the two-page limit and deliver a courtesy copy by the prior Friday.
+
+** Do not assume an IDC extends the motion to compel deadline
+:PROPERTIES:
+:RULE_ID: idc-no-tolling
+:TOPIC: discovery-disputes
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: Informal Discovery Conferences, p. 2
+:END:
+#+begin_quote
+An IDC does not toll the statutory deadline to file a motion to compel.
+#+end_quote
+An IDC does not toll the statutory filing deadline.
+
+** Include proof of service, fee proof, and proposed order with pro hac vice applications
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Pro Hac Vice, p. 2
+:END:
+#+begin_quote
+Applications must include proof of service on the State Bar of California, proof of payment of the required fee, and a proposed order.
+#+end_quote
+Include each listed document with the application.
+
+** Opposing a pro hac vice application may be raised ex parte within five days of service
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-opposition
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: request briefing schedule
+:LOCATOR: Pro Hac Vice, p. 2
+:END:
+#+begin_quote
+If a party opposes an application, that party may appear ex parte within five days of service to request a briefing schedule.
+#+end_quote
+An opposing party may appear ex parte within five days of service to seek a briefing schedule.
+
+** Appear in person at trial readiness conference, trial call, and trial
+:PROPERTIES:
+:RULE_ID: trial-personal-appearance
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: §§ 7–8, p. 2
+:END:
+#+begin_quote
+In person appearances are required at Trial Readiness Conferences.
+#+end_quote
+Appear in person at TRCs, trial call, and throughout trial.
+
+** Bring a joint trial notebook to trial call
+:PROPERTIES:
+:RULE_ID: trial-notebook
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+The Court requires counsel to bring to the Friday Trial Call a Joint Trial Notebook comprised of the following:
+#+end_quote
+Bring a joint notebook containing the specified pleadings, lists, motions, briefs, instructions, and verdict forms.
+
+** Provide exhibit binders, three copies of joint lists, and trial deposition transcripts on the first day of trial
+:PROPERTIES:
+:RULE_ID: trial-day-materials
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 9, pp. 2–3
+:END:
+#+begin_quote
+In addition, the following are due the day trial commences:
+#+end_quote
+Provide the listed binders, copies, and deposition transcripts when trial begins.
+
+** Use video, not audio-only or telephone testimony, absent party stipulation
+:PROPERTIES:
+:RULE_ID: remote-witness-video
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: audio-only testimony permitted if all parties stipulate
+:LOCATOR: Guidelines for Remote Appearances of Witnesses at Trials, p. 4
+:END:
+#+begin_quote
+no party or witness may testify by audio only, or by telephone, unless all parties stipulate that the testimony may be taken by audio only.
+#+end_quote
+Remote testimony must be by video unless all parties stipulate to audio-only testimony.
+
+** Arrange video appearance for each third-party witness called remotely
+:PROPERTIES:
+:RULE_ID: remote-third-party-witness
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: third-party witness appearing remotely
+:LOCATOR: Guidelines for Remote Appearances of Witnesses at Trials, p. 4
+:END:
+#+begin_quote
+Each party shall arrange for the video appearance of any third-party witness appearing remotely it intends to call.
+#+end_quote
+Arrange the video appearance for each remotely testifying third-party witness.
+
+** Send pre-marked exhibits to the court and opposing counsel by 3 p.m. the prior court day
+:PROPERTIES:
+:RULE_ID: remote-trial-exhibit-delivery
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: no later than 3 p.m.
+:LOCATOR: Guidelines for Remote Appearances of Witnesses at Trials, p. 4
+:END:
+#+begin_quote
+Each party shall send a hard copy of any pre-marked exhibit it intends to introduce to both the Court and opposing counsel no later than 3 p.m. on the court day preceding the scheduled trial date.
+#+end_quote
+Send hard copies of intended exhibits to the court and opposing counsel by the deadline.
+
+** Prevent non-party witnesses from observing trial proceedings outside their testimony
+:PROPERTIES:
+:RULE_ID: witness-sequestration
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Guidelines for Remote Appearances of Witnesses at Trials, p. 5
+:END:
+#+begin_quote
+Parties and counsel shall assure that any non-party witness who will testify at trial will not see or hear any of the trial proceedings that occur before they testify, or that occur after they testify and before they are excused from providing further testimony.
+#+end_quote
+Ensure non-party witnesses do not observe proceedings outside their testimony.
+
+** Ensure proceedings are not recorded except by the authorized court reporter
+:PROPERTIES:
+:RULE_ID: no-unauthorized-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Guidelines for Remote Appearances of Witnesses at Trials, p. 5
+:END:
+#+begin_quote
+Each party shall assure that the proceedings are not being recorded or reported in any manner other than by the duly-authorized court reporter.
+#+end_quote
+Do not record or report proceedings except through the authorized court reporter.
 
 * Verification
