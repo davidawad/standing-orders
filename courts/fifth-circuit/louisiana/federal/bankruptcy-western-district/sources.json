@@ -1,0 +1,75 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "lawb",
+  "robots": {
+    "url": "https://www.lawb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lawb.uscourts.gov/western-district-louisiana-bankruptcy-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge-john-s-hodge|judge-john-w-kolwe|judge-stephen-d-wheelis)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8818-john-s-hodge",
+      "url": "https://www.lawb.uscourts.gov/content/chief-judge-john-s-hodge",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lawb.uscourts.gov/sites/lawb/files/Notice%20Regarding%20Remote%20Access%20to%20Proceedings_.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8819-john-w-kolwe",
+      "url": "https://www.lawb.uscourts.gov/content/judge-john-w-kolwe",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lawb.uscourts.gov/sites/lawb/files/Chambers%20Procedures-%20Judge%20John%20W.%20Kolwe_0.pdf",
+          "https://www.lawb.uscourts.gov/sites/lawb/files/Post%20Pandemic%20Hearing%20Procedures.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8820-stephen-d-wheelis",
+      "url": "https://www.lawb.uscourts.gov/content/judge-stephen-d-wheelis",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lawb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lawb.uscourts.gov/sites/lawb/files/general-orders/2026-4%20General%20Order%20Regarding%20Adoption%20Interim%20BK%20Rule%201020.pdf",
+          "https://www.lawb.uscourts.gov/sites/lawb/files/general-orders/General%20Order%202026-1%20Adopting%20Amended%20Local%20Bankruptcy%20Rules%2C%20Setting%20Effective%20Date%20and%20Abrogating%20Prior%20Local%C2%A0Rules.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lawb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.lawb.uscourts.gov/sites/lawb/files/general-ordes/General%20Order%202021-1%2C%20Procedures%20for%20the%20Filing%2C%20Service%2C%20and%20Management%20of%20Highly%20Sensitive%20Documents.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The site is Drupal and its general-orders index is paginated (nine pages). It includes many archived or abrogated orders; the recipe lists only current practice orders after reading all pages and excludes historical, administrative, fee-only, and superseded items. FETCH_DELAY=10 honors robots.txt Crawl-delay: 10. Judges & Chambers lists three sitting bankruptcy judges. Judge Hodge’s page links a remote-access notice; Judge Kolwe’s page links a chambers-procedures PDF and a Court Appearances and Hearing Methods DOCX. Judge Wheelis’s page has no order links."
+}
