@@ -1,0 +1,40 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "massdistctapp",
+  "robots": {
+    "url": "https://www.mass.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mass.gov/info-details/district-court-appellate-division-jurisdiction-and-membership",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mass.gov/law-library/massachusetts-district-court-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/districtmunicipal-court-rules/joint-standing-order-1-26-order-on-remote-court-hearings$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mass.gov/district-court-rules-and-standing-orders",
+      "reason": "Navigation index points to the detailed District Court rules and standing orders index; no appellate-division-specific orders listed."
+    },
+    {
+      "url": "https://www.mass.gov/info-details/district-court-judges",
+      "reason": "Generic District Court judges page did not return a roster; Appellate Division membership page is the authoritative assignment list."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Mass.gov serves the membership and order pages as server-rendered HTML. The Appellate Division has three geographic districts and 15 assigned District Court judges; judges are listed by name and base division but no individual chambers pages or orders are linked. Joint Standing Order 1-26 is the one general practice order found that applies to District Court hearings; the District Court general standing orders index also includes trial-level orders that do not govern appellate proceedings."
+}
