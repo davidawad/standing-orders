@@ -1,0 +1,97 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txsd",
+  "robots": {
+    "url": "https://www.txs.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txs.uscourts.gov/page/district-magistrate-judges-procedures-schedules",
+      "read": {
+        "kind": "links",
+        "match": "/content/.*|/page/united-states-.*"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.txs.uscourts.gov/page/district-magistrate-judges-procedures-schedules",
+      "read": {
+        "kind": "links",
+        "match": "/sites/txs/files/.*\\.(pdf|wpd)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9577-christina-a-bryan",
+      "url": "https://www.txs.uscourts.gov/page/united-states-magistrate-judge-christina-bryan",
+      "read": {
+        "kind": "links",
+        "match": "(U.S.-Magistrate-Judge-Christina-A.-Bryan-(Court-Procedures|Civil-Case-Scheduling-and-Docket-Control-Order)|general-orders/General_Order_2025-04_Use_of_Generative_AI_in_Court_Filings|Standing%20Order%20Employment%20Attachment).*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9583-john-a-kazen",
+      "url": "https://www.txs.uscourts.gov/page/united-states-district-judge-john-kazen",
+      "read": {
+        "kind": "links",
+        "match": "(Civ%20Court%20Procedures_JAK|Crim_Court_Rules_JAK).*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9584-jason-b-libby",
+      "url": "https://www.txs.uscourts.gov/page/united-states-magistrate-judge-jason-b-libby",
+      "read": {
+        "kind": "links",
+        "match": "ORDER%20Regarding%20Zoom.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1354-andrew-s-hanen",
+      "url": "https://www.txs.uscourts.gov/content/united-states-district-judge-andrew-s-hanen-senior",
+      "read": {
+        "kind": "links",
+        "match": "(Civil_Procedures_2026|Criminal%20Procedures%20%2810-2019%29).*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-arthur-r-jones",
+      "url": "https://www.txs.uscourts.gov/page/united-states-district-judge-arthur-r-jones",
+      "read": {
+        "kind": "links",
+        "match": "(PROPOSED%20SCHEDULING%20ORDER|JOINT%20DISCOVERY%20CASE%20MANAGEMENT%20PLAN).*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txs.uscourts.gov/district/genord",
+      "read": {
+        "kind": "links",
+        "match": "General_Order_202(5-04|6-(04|12)).*\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.txs.uscourts.gov/sites/txs/files/general-orders/General_Order_2020-30_Revised_Jury_Plan.pdf",
+      "reason": "Administrative jury plan, not practice procedure."
+    },
+    {
+      "url": "https://www.txs.uscourts.gov/sites/txs/files/Public%20Notice_1.pdf",
+      "reason": "Notice about random jury selection, administrative."
+    },
+    {
+      "url": "https://www.txs.uscourts.gov/sites/txs/files/HanenCriminalProcedures82018.wpd",
+      "reason": "Older WPD copy is not ingestible; the judge page links the later 2019 PDF fetched in the criminal-procedures folder."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Static Drupal pages; the district-magistrate procedures index has direct judge document links. robots.txt sets Crawl-delay: 10. Judge Hanen’s index row retains an older WPD copy; his current page links the later 2019 PDF. Judge pages include forms as well as procedures; only practice documents and models are in the recipe. DECIDED: use the 2019 Hanen criminal-procedures PDF as the current fetchable copy -- the judge page links it, while the procedures index retains an older WPD file that fetch rejects."
+}
