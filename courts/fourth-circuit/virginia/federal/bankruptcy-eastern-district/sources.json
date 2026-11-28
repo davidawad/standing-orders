@@ -1,0 +1,87 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vaeb",
+  "robots": {
+    "url": "https://www.vaeb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vaeb.uscourts.gov/content/alexandria",
+      "read": {"kind": "links", "match": "^/procedures-hearings-"}
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaeb.uscourts.gov/content/norfolk",
+      "read": {"kind": "links", "match": "^/procedures-hearings-"}
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaeb.uscourts.gov/content/newport-news",
+      "read": {"kind": "links", "match": "^/procedures-hearings-"}
+    },
+    {
+      "role": "judges",
+      "url": "https://www.vaeb.uscourts.gov/content/richmond",
+      "read": {"kind": "links", "match": "^/(content/)?procedures-hearings-"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.vaeb.uscourts.gov/standing-orders",
+      "read": {"kind": "links", "match": "^/sites/vaeb/files/.*\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8986-brian-kenney",
+      "url": "https://www.vaeb.uscourts.gov/procedures-hearings-honorable-judge-brian-f-kenney",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8987-klinette-h-kindred",
+      "url": "https://www.vaeb.uscourts.gov/procedures-hearings-honklinette-h-kindred",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8988-keith-l-phillips",
+      "url": "https://www.vaeb.uscourts.gov/content/procedures-hearings-hon-keith-l-phillips",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8989-frank-j-santoro",
+      "url": "https://www.vaeb.uscourts.gov/procedures-hearings-hon-frank-j-santoro-norfolk",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8989-frank-j-santoro",
+      "url": "https://www.vaeb.uscourts.gov/procedures-hearings-hon-frank-j-santoro",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8990-stephen-c-st-john",
+      "url": "https://www.vaeb.uscourts.gov/procedures-hearings-hon-stephen-c-st-john-norfolk",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8990-stephen-c-st-john",
+      "url": "https://www.vaeb.uscourts.gov/procedures-hearings-hon-stephen-c-st-john",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8986-brian-kenney",
+      "url": "https://www.vaeb.uscourts.gov/content/procedures-hearings-hon-frank-j-santoro-hon-brian-f-kenney-and-hon-klinette-h-kindred",
+      "read": {"kind": "links", "match": "\\.pdf$"}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal court pages expose judge links under division pages; several Richmond procedures are shared across judges and explicitly say division-specific procedures were removed. Standing orders are direct PDFs on the index. The top live district-wide entries were classified individually; skip administrative, rescinded, and archived entries. Robots.txt requires a 10 second crawl delay. Judge pages link to shared court-level orders; they publish no judge-specific standing order as of 2026-11-28."
+}
