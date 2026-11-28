@@ -17,13 +17,558 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The requirements address magistrate-judge jurisdiction, Rule 16 conferences, case-management deadlines, ADR, discovery disputes, sealing, and withdrawal motions. They also cover pretrial preparation, electronic filing, courtroom technology, and courtroom conduct. Civil parties must make a jurisdiction election within 21 days of appearance, and discovery and CMO procedures are enforced through motion practice.
 
 * Rules
+** Counsel and self-represented parties must know and follow applicable rules
+:PROPERTIES:
+:RULE_ID: rules-compliance
+:TOPIC: other
+:PROPOSED_TOPIC: procedural-rules
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+All counsel and self-represented parties are expected to know these rules and follow them.
+#+end_quote
+Counsel and self-represented litigants are expected to follow the referenced rules.
+** Self-represented civil litigants must follow the rules and these Requirements
+:PROPERTIES:
+:RULE_ID: pro-se-rules
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+self-represented litigants are expected to follow
+#+end_quote
+Self-represented civil litigants are expected to follow the federal rules, local rules, and judge’s Requirements.
+** File consent or reassignment election within 21 days of appearance
+:PROPERTIES:
+:RULE_ID: magistrate-consent-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: civil cases
+:VALUE: 21
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:MODIFIES: 28 U.S.C. § 636(c)
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+must execute and file, within 21 days of its appearance
+#+end_quote
+Each civil party must file either consent to magistrate jurisdiction or an election for reassignment within 21 days after appearing.
+** Electronically submit the magistrate-jurisdiction notice through CM/ECF
+:PROPERTIES:
+:RULE_ID: magistrate-notice-ecf
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: civil cases
+:MODIFIES: E.D. Mo. L.R. 2.08(A)
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+electronically submit their Notice Regarding Magistrate Judge
+#+end_quote
+Submit the jurisdiction notice electronically through CM/ECF.
+** The case is reassigned if any party declines magistrate jurisdiction
+:PROPERTIES:
+:RULE_ID: magistrate-reassignment
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: civil cases
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+If any party declines magistrate judge jurisdiction, the case will be reassigned to a United States District Court Judge.
+#+end_quote
+A decline by any party results in reassignment to a district judge.
+** Dispositive motions require consent from all parties
+:PROPERTIES:
+:RULE_ID: magistrate-dispositive-motions
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CONDITION: civil cases
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+I cannot rule on dispositive motions before consent from all parties is obtained; this includes motions to dismiss, motions to remand, motions for judgment on the pleadings, and summary judgment motions.
+#+end_quote
+The magistrate judge cannot decide listed dispositive motions until all parties consent.
+** Set Rule 16 after responsive pleadings unless an expedited conference is requested
+:PROPERTIES:
+:RULE_ID: rule16-timing
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:CONDITION: civil cases
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+If I determine a Rule 16 conference is necessary, I will typically set a Rule 16 conference after all defendants have filed a responsive pleading.
+#+end_quote
+If needed, the usual Rule 16 timing follows responsive pleadings by all defendants.
+** Request an earlier Rule 16 conference by motion
+:PROPERTIES:
+:RULE_ID: expedited-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+If the parties believe a conference should be held sooner, they should file a motion requesting an expedited conference.
+#+end_quote
+Parties seeking an earlier conference should move for an expedited conference.
+** Lead counsel must attend Rule 16 absent truly exceptional circumstances
+:PROPERTIES:
+:RULE_ID: lead-counsel-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+Absent truly exceptional circumstances, lead counsel must appear for the Rule 16 conference.
+#+end_quote
+Lead counsel must appear unless truly exceptional circumstances prevent it.
+** Attending counsel should be ready to discuss case facts and the joint scheduling plan
+:PROPERTIES:
+:RULE_ID: rule16-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+All attending counsel should be prepared to discuss the facts of the case and all other matters set out in the parties’ joint scheduling plan.
+#+end_quote
+Counsel should prepare to discuss case facts and all joint-plan matters.
+** Consult the CMO throughout the case
+:PROPERTIES:
+:RULE_ID: consult-cmo
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+Counsel should consult the Case Management Order (CMO) and refer to it throughout the case.
+#+end_quote
+Counsel should use the CMO as a continuing reference.
+** Move to amend a CMO provision before its applicable deadline
+:PROPERTIES:
+:RULE_ID: cmo-amendment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:MODIFIES: Fed. R. Civ. P. 29
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+If a party seeks to amend part of the CMO that cannot be amended by stipulation of the parties, see Fed. R. Civ. P. 29, that party must file a motion to amend the CMO before the applicable deadline.
+#+end_quote
+For a CMO change that cannot be stipulated, file the amendment motion before the deadline.
+** Solicit consent and identify an unopposed or consent CMO motion in its title and body
+:PROPERTIES:
+:RULE_ID: cmo-consent-label
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+The moving party should solicit the consent of all other parties and include the term “unopposed” or “consent” in both the body and the title of the motion, as appropriate.
+#+end_quote
+The movant should seek all parties’ consent and label the motion “unopposed” or “consent” in both title and body.
+** CMO deadlines are strictly enforced; modifications require good cause
+:PROPERTIES:
+:RULE_ID: cmo-deadlines
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+The deadlines set forth in the Civil and Criminal Case Management Orders will be strictly enforced. Modifications should be requested by filing an appropriate motion to amend and will be granted only upon a showing of good cause.
+#+end_quote
+Deadlines are strictly enforced; seek modifications by motion and show good cause.
+** Begin settlement negotiations as early as practicable
+:PROPERTIES:
+:RULE_ID: early-settlement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+The parties are encouraged to undertake settlement negotiations at the earliest practicable point in the litigation.
+#+end_quote
+Parties are encouraged to start settlement discussions as early as practicable.
+** Discuss mediation timing at Rule 16 and consider discovery needs when scheduling mediation
+:PROPERTIES:
+:RULE_ID: mediation-planning
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Please be prepared to discuss the appropriate timing for referral to mediation at the Rule 16 conference. When proposing a date for mediation in the proposed schedule, counsel should consider what discovery they need to conduct a meaningful mediation conference.
+#+end_quote
+Discuss referral timing at Rule 16 and account for necessary discovery when scheduling mediation.
+** ADR deadlines may be extended only by court order
+:PROPERTIES:
+:RULE_ID: adr-extension
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Please note that once the case has been referred to ADR, those deadlines are binding and may only be extended by court order.
+#+end_quote
+After referral, ADR deadlines bind and require a court order to extend.
+** Lead counsel must coordinate ADR neutral selection with opposing counsel
+:PROPERTIES:
+:RULE_ID: adr-neutral
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Lead counsel must work with opposing counsel to select a neutral.
+#+end_quote
+Plaintiff’s counsel is lead counsel for ADR and must work with opposing counsel to select a neutral.
+** Immediately notify the court upon settlement
+:PROPERTIES:
+:RULE_ID: settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+The parties must immediately notify the Court upon reaching a settlement.
+#+end_quote
+Notify the court immediately when the parties settle.
+** Attempt to resolve discovery disputes without court intervention
+:PROPERTIES:
+:RULE_ID: discovery-resolution
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter motion-brief
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+All parties should attempt to resolve their discovery disputes without court intervention.
+#+end_quote
+Parties should try to resolve discovery disputes before involving the court.
+** Comply with Local Rule 3.04 and the CMO discovery procedure before discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-procedure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Before filing any motion relating to discovery or disclosure, the parties must comply with both (1) the requirements set forth in Local Rule 3.04, and (2) the applicable discovery conference procedure set forth in the Case Management Order.
+#+end_quote
+Before a discovery or disclosure motion, satisfy both Local Rule 3.04 and the CMO conference procedure.
+** Confer in person or by telephone, or make reasonable efforts; email and letters are insufficient
+:PROPERTIES:
+:RULE_ID: discovery-conference-method
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:MODIFIES: Local Rule 3.04
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Local Rule 3.04 requires parties to confer in person or by telephone, or to make reasonable efforts to do so, before filing any motion relating to discovery or disclosure. This means that the parties must actually speak to each other in an attempt to resolve any discovery dispute. Emails and letters do not satisfy this requirement.
+#+end_quote
+Parties must speak in person or by phone, or reasonably attempt to do so; written exchanges alone do not satisfy the rule.
+** A noncompliant discovery motion will be denied without prejudice
+:PROPERTIES:
+:RULE_ID: discovery-motion-denial
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7, p. 3
+:END:
+#+begin_quote
+Any motion that fails to comply with Local Rule 3.04 or the procedure set forth in the Case Management Order will be denied without prejudice.
+#+end_quote
+A discovery motion that does not follow both procedures will be denied without prejudice.
+** Support sealing requests with sufficient legal and factual grounds
+:PROPERTIES:
+:RULE_ID: sealing-basis
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+I expect counsel to provide a sufficient legal and factual basis to justify any sealing request.
+#+end_quote
+A sealing request must have adequate legal and factual support.
+** Support a withdrawal motion that leaves an individual unrepresented with an affidavit documenting consent
+:PROPERTIES:
+:RULE_ID: withdrawal-affidavit
+:TOPIC: other
+:PROPOSED_TOPIC: withdrawal-of-counsel
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+Any motion to withdraw as counsel that will leave an individual unrepresented should be supported by an affidavit documenting the individual’s consent.
+#+end_quote
+Include an affidavit confirming the individual’s consent when withdrawal would leave them unrepresented.
+** Request an ex parte hearing if the unrepresented individual does not consent to withdrawal
+:PROPERTIES:
+:RULE_ID: withdrawal-no-consent
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+If the individual does not consent, then the attorney seeking to withdraw should request an ex parte hearing on the motion.
+#+end_quote
+If the client does not consent, counsel should seek an ex parte hearing.
+** Final pretrial conferences are typically set 7 to 10 days before trial
+:PROPERTIES:
+:RULE_ID: final-pretrial-timing
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: pretrial-conference
+:VALUE: 7 to 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 10, p. 3
+:END:
+#+begin_quote
+I will typically hold final pretrial conferences 7 to 10 days before the scheduled trial date.
+#+end_quote
+The usual final pretrial conference occurs 7 to 10 days before trial.
+** Prepare to argue motions in limine and address evidentiary and scheduling issues at final pretrial
+:PROPERTIES:
+:RULE_ID: pretrial-preparation
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 10, p. 3
+:END:
+#+begin_quote
+Counsel should be prepared at the final pretrial conference to argue any motions in limine and to discuss any evidentiary problems and scheduling issues.
+#+end_quote
+Counsel should be ready to argue motions in limine and address evidentiary and scheduling issues.
+** Submit searchable PDFs by converting word-processed documents rather than scanning paper
+:PROPERTIES:
+:RULE_ID: searchable-pdf
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 11, p. 3
+:END:
+#+begin_quote
+Whenever possible, counsel should convert any word-processed document into a .pdf document by printing or publishing to .pdf, not by manually scanning a paper copy.
+#+end_quote
+Counsel should create searchable PDFs from word-processed files rather than scanned paper copies.
+** A civil status conference is typically held about 14 days before discovery closes
+:PROPERTIES:
+:RULE_ID: status-before-discovery-close
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: case-management-conference
+:CONDITION: civil cases
+:VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § 12, p. 3
+:END:
+#+begin_quote
+In civil cases, I will typically hold a case status conference approximately 14 days before the deadline for completion of all discovery as established by the Case Management Order (“CMO”).
+#+end_quote
+The court typically sets a status conference about 14 days before the CMO discovery deadline.
+** Schedule courtroom technology training before trial; none is provided on trial day
+:PROPERTIES:
+:RULE_ID: technology-training
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 13, p. 3
+:END:
+#+begin_quote
+Interested counsel should call the Case Management Team in the Clerk’s office to schedule training before trial. Training usually takes no more than 30 minutes and gives you the opportunity to get comfortable with the equipment before trial. No training will be provided on the day of trial.
+#+end_quote
+Arrange technology training with the Case Management Team before trial; it is unavailable on trial day.
+** Confer with the Clerk’s office about computer settings before trial
+:PROPERTIES:
+:RULE_ID: computer-compatibility
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 13, p. 4
+:END:
+#+begin_quote
+If you intend to use your computer with the Court’s evidence presentation system, you must confer with the Clerk’s office before trial to be sure your settings and connections are appropriate for our system.
+#+end_quote
+Counsel using a computer must confirm compatibility with the Clerk’s office before trial.
+** Bring your own audio-tape player
+:PROPERTIES:
+:RULE_ID: audio-tape-player
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 13, p. 4
+:END:
+#+begin_quote
+The Court does not provide equipment to play an audio tape; you will need to bring your own tape player.
+#+end_quote
+Bring a tape player if audio tapes will be used.
+** Advocates must be prepared and advise clients and witnesses of courtroom rules
+:PROPERTIES:
+:RULE_ID: courtroom-preparation
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 14(a), p. 4
+:END:
+#+begin_quote
+Advocates are expected to be thoroughly prepared for every proceeding. Counsel must make clients and witnesses aware of all courtroom rules.
+#+end_quote
+Prepare thoroughly and tell clients and witnesses the courtroom rules.
+** Treat court personnel, parties, and witnesses professionally and courteously
+:PROPERTIES:
+:RULE_ID: courtroom-civility
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(b), p. 4
+:END:
+#+begin_quote
+At all times, parties and advocates are expected to treat each other, Court personnel, and witnesses professionally and courteously.
+#+end_quote
+Maintain professional and courteous conduct in court.
+** Lead counsel should report to the deputy and introduce attendees; only appearing counsel may speak
+:PROPERTIES:
+:RULE_ID: courtroom-appearance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 14(c), p. 4
+:END:
+#+begin_quote
+Upon arrival, lead counsel should report to the Courtroom Deputy and introduce additional counsel, support staff, and parties. No advocate may speak in Court unless he or she has entered an appearance in the case.
+#+end_quote
+Lead counsel should check in and introduce attendees; an advocate must have appeared to speak.
+** Photography, recording, and broadcasting are prohibited; laptops and tablets are restricted to counsel tables
+:PROPERTIES:
+:RULE_ID: courtroom-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(d), p. 4
+:END:
+#+begin_quote
+Photographs, audio/video recordings, and broadcasting are prohibited in the courtroom. Laptops and tablets are not allowed except at counsel tables.
+#+end_quote
+Do not photograph, record, or broadcast; laptops and tablets may be used only at counsel tables.
+** Turn off electronic devices and do not use them during proceedings without advance authorization
+:PROPERTIES:
+:RULE_ID: electronic-devices
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(e), p. 4
+:END:
+#+begin_quote
+Cell phones and other electronic devices must be turned off and may not be used during a Court proceeding unless specifically authorized in advance.
+#+end_quote
+Electronic devices must be off and unused during proceedings absent prior authorization.
+** Stand when the jury enters or exits
+:PROPERTIES:
+:RULE_ID: stand-jury
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 14(f), p. 4
+:END:
+#+begin_quote
+Everyone must stand when the jury enters or exits the courtroom.
+#+end_quote
+Everyone must stand for jury entry and exit.
+** Counsel must stand and speak into a microphone
+:PROPERTIES:
+:RULE_ID: stand-and-microphone
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 14(g), p. 4
+:END:
+#+begin_quote
+When speaking, counsel must stand and speak into a microphone.
+#+end_quote
+Counsel must stand and use a microphone when speaking.
 
 * Verification
