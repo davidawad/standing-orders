@@ -1,0 +1,140 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wash",
+  "robots": {
+    "url": "https://www.courts.wa.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/SupremeCourt/?fa=supremecourt.justices",
+      "read": {
+        "kind": "links",
+        "match": "scbios\\.display_file"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5971-steven-c-gonzalez",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=gonzalez",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5984-charles-w-johnson",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=johnson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5988-sheryl-gordon-mccloud",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=gordon_mccloud",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16218-raquel-devahl-montoya-lewis",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=MontoyaLewis",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6003-debra-l-stephens",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=stephens",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16219-grace-helen-whitener",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=Whitener",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-salvador-mungia",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=mungia",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-colleen-melody",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=melody",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-theodore-angelis",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=angelis",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.courts.wa.gov/opinions/index.cfm?fa=opinions.scorders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.displayPage&folder=supreme/genorders&theFile=Index",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/amicusCuriae.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/specialAdmissionToPracticeOrder.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/authorityOfClerkToSignAdmission.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/DigitalSignatures.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/electronicFiling.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/Order%2025700-B-707.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/ProceduresforReviewofWSBARecordsRequestAppealsOfficerDecisions.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/timeAllowedForOralArgument.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/mcleFindings.pdf",
+          "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/Suspension%20of%20effect%20date.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/supreme/genOrders/Order%2025700-B-732.pdf",
+      "reason": "Sets a transcription fee rate, not a practice procedure."
+    },
+    {
+      "url": "https://www.courts.wa.gov/opinions/index.cfm?fa=opinions.scorders",
+      "reason": "Archive contains case-specific adjudicative orders; reviewed for general practice orders, none linked from this archive were practice-wide directives."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The justices page links to official biographies and lists the nine sitting justices. Individual biography pages publish no chambers rules or judge-specific orders. The Supreme Court General Orders index is the source of current court-wide procedural orders; case-specific filings are separately archived under Opinions > Supreme Court Orders. The general-orders listing includes scanned PDFs for some orders, so fetch may produce a blank text extraction even though the original PDF is preserved."
+}
