@@ -1,0 +1,56 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ri",
+  "robots": {
+    "url": "https://www.courts.ri.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.ri.gov/Public-Resources/Documents/JudicialRoster.pdf",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.courts.ri.gov/Legal-Resources/Pages/electronic-filing.aspx",
+      "read": {
+        "kind": "links",
+        "match": "Supreme_Court_E-File_Guidelines\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.courts.ri.gov/Legal-Resources/Pages/Supreme-Court-Rules.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.ri.gov/Pages/ood.aspx?k=%28RIJCourt%3A%27Supreme%27%29",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.ri.gov/Executive%20Orders/Supreme-2026-09.pdf",
+      "reason": "Executive Order 2026-09 suspends regular court calendars for the judicial conference; temporary calendar administration, not standing practice."
+    },
+    {
+      "url": "https://www.courts.ri.gov/Executive%20Orders/Supreme-2026-05.pdf",
+      "reason": "Executive Order 2026-05 appoints or reappoints a disciplinary board; administrative appointment, not practice guidance."
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The Judiciary site is SharePoint. The judicial roster is a PDF and the court-wide opinions/decisions/orders index is a searchable page filtered by the query RIJCourt:Supreme; use a browser to review the dynamic and paginated results. Judge biographies are in one shared AboutTheSupremeCourt.pdf; no individual chambers pages or judge-specific case initials were published. The court-wide Supreme Court E-File Guidelines are directly linked from the electronic-filing page."
+}
