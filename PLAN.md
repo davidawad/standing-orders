@@ -47,28 +47,44 @@ order of work and where it stands.
 3. For upkeep: `refresh` (follow the recipe, diff links and hashes), extract reuse for byte-identical
    twins, and a `by topic` section in `judge.org`.
 
-### Phase 3-4: pilot
+### Phases 3-5: pilot and fan-out (running since 2026-11-28)
 
-Before all 347 surveys run, three of them go first on Codex pods, on courts of different kinds and site
-platforms: `casd` (district, a static chambers-rules page), `ca9` (circuit) and `cal` (state supreme). Then
-the brief and the gate are fixed from what they get wrong.
+How the work runs now:
+- **Batches.** Each Codex pod takes one batch: up to 12 units or about 300 pages, cut at court
+  boundaries. It does each unit in turn (`context`, the work, `verify`, one commit per unit). Batches
+  replaced one pod per unit because every launch takes about 2 minutes behind agent-job's machine-wide
+  launch lock (dot-b31yg). At most four launches are in flight at once, so none times out at that lock.
+- **Landing.** A pod that finishes every unit lands its branch itself. A pod that ends partial leaves its
+  finished units on `newbox/<job>`; `tools/land-batch.sh` (run on a pod) cherry-picks each unit commit alone
+  onto master, gates it again and pushes it.
+- **This machine only launches and watches.** View regeneration, the extraction audit and the landing all run
+  on pods.
+- **Rounds.** After each wave: land the partial branches, regenerate the views, audit every extraction with
+  the real checker, then batch whatever is ready (remaining surveys, new extracts, and a fix unit for each
+  order that fails the audit).
 
-### Phase 5: fan-out
+Gate defects found by running it at scale, all fixed:
+- `verify` wrote its temp files under the gitignored `.cache/`, so in a fresh pod clone the roster and
+  write-set checks were silently skipped. It now uses mktemp and fails closed.
+- awk `exit` read the ISSUED_BY of only the first order file. It now reads every one, and a judge with
+  both orders and `none_published` is flagged (SO-E214).
+- The pods' Bend is 2.0.25, which has no `Process.run`. The tool now installs Bend 2.0.38 or newer under
+  `.cache/bend/`, and the extract gate fails if the checker does not run.
+- The reachability check sent a bare `Mozilla/5.0` User-Agent, which court F5 firewalls reject. Most
+  "egress blocks" in the first wave came from that. `fetch` now tries curl's default User-Agent, then a full
+  browser string, then ours.
+- Quotes on pleading paper carry the margin line numbers; the normalization now drops them. Real agent
+  errors (quotes stitched across a citation, vocabulary gaps) remain caught. The brief now requires one
+  contiguous passage, and SUBJECT gained the party roles (petitioner, appellant, debtor, ...).
 
-- One bead per ready unit in `data/worklist.json` (the project's br store, prefix `so`), launched with
-  `bin/newagentpod start --task <bead> --agent codex`. The pod reads `tools/standing-orders context <unit>`,
-  works, passes `tools/standing-orders verify <unit>` and lands. Generated views (`judge.org`, README
-  table, STATUS.md, worklist) are regenerated on master after landings, never inside a unit.
-- No waves or barriers: a court's extract units are ready as soon as its
-  survey lands; a court's verify units as soon as each extract does.
-- No concurrency cap or queue (no-bottlenecks): write-sets are disjoint,
-  claims are atomic branches, a survey or refresh unit owns its court's host,
-  and extract and verify units are offline.
-- Model tiers from `data/policy.json`; verify always on a different model
-  family from the extraction.
-- Size: 347 survey units, then about one extract and one verify unit per
-  distinct document (thousands; the exact count comes out of the surveys).
-  The pilot's observed cost per unit, times those counts, is the cost estimate for the extract waves.
+Still open:
+- **Verification.** It needs a model family other than the extractor's (Codex, OpenAI). The Claude pools
+  are reserved for interactive use, so the candidate is pi (DeepSeek V4.1 Flash, metered OpenRouter); its
+  spend is awaiting approval.
+- **Sites that refuse every pod** (for example mc.mil, courts.nh.gov, the Puerto Rico and E.D.N.Y. sites,
+  nycourts.gov). They need a non-datacenter network; listed in STATUS.md as not surveyed.
+- **California Superior Court and its appellate division.** They are 58 county courts each, and the split
+  is awaiting a decision.
 
 ### Phase 6: skill and community
 
