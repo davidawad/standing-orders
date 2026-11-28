@@ -1,0 +1,30 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "bia",
+  "robots": {
+    "url": "https://www.justice.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.justice.gov/eoir/board-of-immigration-appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-III/bia",
+      "read": {
+        "kind": "links",
+        "match": "^/eoir/policy-manual-eoir/part-III/bia/chapter-[0-9]+-[0-9]+$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Board page lists all current Appellate Immigration Judges in accordion biographies, without separate chambers pages or case initials. The current Board Practice Manual is chapterized as HTML in the EOIR Policy Manual; the 2020 consolidated PDF linked in search is older. Each subsection is captured as a separate practice-standard source for mechanical refresh."
+}
