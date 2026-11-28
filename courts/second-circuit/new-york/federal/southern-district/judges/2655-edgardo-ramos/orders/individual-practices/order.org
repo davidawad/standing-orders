@@ -17,13 +17,325 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Ramos requires most communications to chambers to follow prescribed channels, sets detailed motion and extension procedures, limits motion memoranda, and establishes requirements for sealing and pretrial filings.
 
 * Rules
+** Letters between counsel are not sent to the Court
+:PROPERTIES:
+:RULE_ID: counsel-letters-not-filed
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+Letters between or among counsel shall not be filed on ECF or otherwise sent to the Court (except as exhibits to an otherwise properly filed document).
+#+end_quote
+Do not file or send counsel letters to the Court except as exhibits to a proper filing.
+
+** Telephone calls to chambers are limited to immediate matters
+:PROPERTIES:
+:RULE_ID: chambers-calls-immediate
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.B, p. 1
+:END:
+#+begin_quote
+telephone calls to chambers are permitted only in situations requiring immediate attention.
+#+end_quote
+Call chambers only for matters requiring immediate attention.
+
+** Faxes to chambers are prohibited
+:PROPERTIES:
+:RULE_ID: no-faxes
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.C, p. 1
+:END:
+#+begin_quote
+Faxes to chambers are not permitted.
+#+end_quote
+Do not fax chambers.
+
+** E-mail PDF documents only with prior permission
+:PROPERTIES:
+:RULE_ID: email-pdf-permission
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.C, p. 1
+:END:
+#+begin_quote
+if a party wishes to e-mail a .pdf document to the Court, it must obtain prior permission.
+#+end_quote
+Get prior permission before e-mailing a PDF document to the Court.
+
+** Extension and adjournment requests are written ECF letter-motions
+:PROPERTIES:
+:RULE_ID: extension-letter-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 1.E, p. 2
+:END:
+#+begin_quote
+Letters seeking relief should be filed as letter-motions in accordance with Section 1.E below.
+#+end_quote
+Submit adjournment and extension requests in writing as ECF letter-motions, consistently with local rules and ECF instructions.
+
+** Appearance adjournment requests ordinarily come at least 48 hours ahead
+:PROPERTIES:
+:RULE_ID: appearance-adjournment-48-hours
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: absent an emergency
+:LOCATOR: § 1.E, p. 2
+:END:
+#+begin_quote
+If the request is for an adjournment of a court appearance, absent an emergency, the request shall be made at least 48 hours prior to the scheduled appearance.
+#+end_quote
+Absent an emergency, request an appearance adjournment at least 48 hours beforehand.
+
+** Requests to extend deadlines in referred matters go to the magistrate judge
+:PROPERTIES:
+:RULE_ID: referred-extension-to-magistrate
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 1.E, p. 2
+:END:
+#+begin_quote
+Requests for extensions of deadlines regarding a matter that has been referred to a Magistrate Judge shall be directed to that assigned Magistrate Judge.
+#+end_quote
+Direct requests concerning referred deadlines to the assigned magistrate judge.
+
+** Signature orders, judgments, and stipulations are filed electronically
+:PROPERTIES:
+:RULE_ID: signature-documents-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: filing-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § 1.F, p. 2
+:END:
+#+begin_quote
+All proposed orders, judgments and stipulations requiring the Court’s signature, must be filed electronically on the court’s ECF system.
+#+end_quote
+File proposed orders, judgments, and stipulations requiring the Court's signature electronically on ECF.
+
+** A courtesy hard copy of most motion papers is submitted promptly
+:PROPERTIES:
+:RULE_ID: motion-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: except motions for admission pro hac vice and letter-motions
+:LOCATOR: § 1.G, p. 2
+:END:
+#+begin_quote
+One courtesy hard copy of all motion papers (with the exception of motions for admission pro hac vice and letter-motions), shall be submitted to chambers as soon as practicable after filing.
+#+end_quote
+Submit one marked courtesy hard copy of motion papers as soon as practicable, except for pro hac vice motions and letter-motions.
+
+** Most civil motions require a pre-motion conference
+:PROPERTIES:
+:RULE_ID: civil-premotion-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: subject to the listed exceptions in § 2.A.ii
+:LOCATOR: § 2.A.ii, p. 3
+:END:
+#+begin_quote
+A pre-motion conference with the Court is required before making any other motion, except where a litigant believes that delay in filing the motion might result in the loss of a right or where a litigant seeks to make a motion in a case involving an incarcerated pro se litigant, motion for admission pro hac vice, motion for reargument or reconsideration, or motion for temporary restraining order or preliminary injunction.
+#+end_quote
+Request a pre-motion conference before other civil motions, except for the stated categories.
+
+** Pre-motion letters are limited to three pages and opposition is due within three business days
+:PROPERTIES:
+:RULE_ID: premotion-letters
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § 2.A.ii, p. 3
+:END:
+#+begin_quote
+To arrange a pre-motion conference, the moving party shall submit a letter, not to exceed three pages, setting forth the basis for the anticipated motion. The opposing party shall submit a letter, also not to exceed three pages, setting forth its position within three business days from the service of the moving party’s letter.
+#+end_quote
+Each pre-motion letter may be no more than three pages; the opponent responds within three business days after service.
+
+** Motion memoranda have 25-page and replies 10-page limits
+:PROPERTIES:
+:RULE_ID: memorandum-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: unless prior permission has been granted
+:LOCATOR: § 2.B.i, p. 3
+:END:
+#+begin_quote
+Unless prior permission has been granted, memoranda of law in support of and in opposition to motions are limited to 25 pages, and reply memoranda are limited to 10 pages.
+#+end_quote
+Absent permission, supporting and opposing memoranda are limited to 25 pages and replies to 10 pages.
+
+** Memoranda of 10 or more pages include a table of contents
+:PROPERTIES:
+:RULE_ID: memorandum-table-of-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: 10 pages or more
+:LOCATOR: § 2.B.i, p. 3
+:END:
+#+begin_quote
+Memoranda of 10 pages or more shall contain a table of contents.
+#+end_quote
+Include a table of contents in memoranda at least 10 pages long.
+
+** Memoranda have one-inch margins
+:PROPERTIES:
+:RULE_ID: memorandum-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § 2.B.i, p. 3
+:END:
+#+begin_quote
+one inch margins on all sides.
+#+end_quote
+Use one-inch margins on all sides for memoranda of law.
+
+** Sur-replies require prior permission
+:PROPERTIES:
+:RULE_ID: surreply-permission
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: § 2.B.i, p. 3
+:END:
+#+begin_quote
+Unless prior permission has been granted, sur-reply memoranda will not be accepted.
+#+end_quote
+Do not file a sur-reply without prior permission.
+
+** Summary-judgment opponents reproduce each Rule 56.1 entry and respond beneath it
+:PROPERTIES:
+:RULE_ID: rule-56-1-response-format
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: § 2.C.i, p. 3
+:END:
+#+begin_quote
+Opposing parties must reproduce each entry in the moving party’s Rule 56.1 Statement, and set out the opposing party’s response directly beneath it.
+#+end_quote
+Reproduce each Rule 56.1 entry and put the response immediately beneath it.
+
+** Parties may request oral argument with their motion papers
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § 2.D, p. 3
+:END:
+#+begin_quote
+Parties may request oral argument by letter at the time their moving, opposing or reply papers are filed.
+#+end_quote
+Request oral argument by letter when filing motion, opposition, or reply papers.
+
+** A sealing motion is public and states particular reasons
+:PROPERTIES:
+:RULE_ID: sealing-motion-public
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3.ii, p. 4
+:END:
+#+begin_quote
+The motion must be filed in public view, must explain the particular reasons for seeking to file that information under seal and should not include confidential information sought to be filed under seal.
+#+end_quote
+File sealing motions publicly, explain the specific reasons, and omit the confidential information sought to be sealed.
+
+** Proposed sealed documents are filed at the same time and related to the motion
+:PROPERTIES:
+:RULE_ID: sealed-document-contemporaneous
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3.ii, p. 4
+:END:
+#+begin_quote
+The proposed sealed document must be contemporaneously filed under seal in the ECF system and electronically related to the motion.
+#+end_quote
+File proposed sealed documents contemporaneously under seal and relate them electronically to the motion.
+
+** Civil joint pretrial statement is due within 30 days after discovery completion or decision
+:PROPERTIES:
+:RULE_ID: joint-pretrial-statement-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: § 4.A, p. 5
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, within 30 days after the date for completion of discovery in a civil case, or, if a dispositive motion has been filed, within 30 days after a decision on the motion, the parties shall file a joint pretrial statement, with one courtesy hard copy for chambers.
+#+end_quote
+Unless the Court orders otherwise, file the joint pretrial statement within 30 days after discovery completion, or after decision on a filed dispositive motion.
+
+** Default judgment requests proceed by order to show cause
+:PROPERTIES:
+:RULE_ID: default-judgment-osc
+:TOPIC: other
+:PROPOSED_TOPIC: default-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 6, p. 8
+:END:
+#+begin_quote
+A party that wishes to obtain a default judgment must proceed by way of order to show cause.
+#+end_quote
+Seek default judgment by order to show cause and follow its attached procedure.
 
 * Verification
