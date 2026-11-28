@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-alpine",
+  "robots": {
+    "url": "https://www.alpine.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.alpine.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.alpine.courts.ca.gov/forms-filings/local-rules-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/standing_order_-_no_late_fees\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alpine.courts.ca.gov/forms-filings/local-rules-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/standing_order_-_no_late_fees\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.alpine.courts.ca.gov/system/files/local-rules/local-rules-2024.pdf",
+      "reason": "Local rules are not a standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. The home page lists Court Leadership, including the Presiding Judge and Assistant Presiding Judge; the Local Rules & Standing Orders page links the No Late Fees standing order. robots.txt has no crawl delay."
+}
