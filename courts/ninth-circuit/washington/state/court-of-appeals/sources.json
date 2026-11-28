@@ -1,0 +1,204 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "washctapp",
+  "robots": {
+    "url": "https://www.courts.wa.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/bios/?fa=atc_bios.home&folderid=div1",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/bios/?fa=atc_bios.home&folderid=div2",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/bios/?fa=atc_bios.home&folderid=div3",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders&div=I",
+      "read": {
+        "kind": "links",
+        "match": "[?&]fa=atc\\.genorders_orddisp&ordnumber=(I\\-027|I\\-012|I\\-008|I\\-006|I\\-002)&div=I($|&)"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders&div=I",
+      "read": {
+        "kind": "links",
+        "match": "[?&]fa=atc\\.genorders_orddisp&ordnumber=(I\\-027|I\\-012|I\\-008|I\\-006|I\\-002)&div=I($|&)"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders&div=I",
+      "read": {
+        "kind": "links",
+        "match": "[?&]fa=atc\\.genorders_orddisp&ordnumber=(I\\-027|I\\-012|I\\-008|I\\-006|I\\-002)&div=I($|&)"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-022&div=I",
+      "reason": "court administration order limited to court reporters and transcribers"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-023&div=I",
+      "reason": "court reporters and transcribers"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-017&div=I",
+      "reason": "rescinded by I-027"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-016&div=I",
+      "reason": "superseded by current motion noting order I-027"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-015&div=I",
+      "reason": "rescinded pilot project"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-011&div=I",
+      "reason": "supplemental administrative rule"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-009&div=I",
+      "reason": "videotape records administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-008&div=I",
+      "reason": "reconsideration procedures governed by RAP"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-007&div=I",
+      "reason": "videotape records administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-006&div=I",
+      "reason": "settlement conference administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-005&div=I",
+      "reason": "supplemental administrative rule"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-004&div=I",
+      "reason": "videotape records administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-003&div=I",
+      "reason": "videotape records administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-002&div=I",
+      "reason": "juvenile dependency case administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-001&div=I",
+      "reason": "supplemental administrative rule"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2023_1&div=III",
+      "reason": "expired COVID-19 vaccination requirement"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2020_005&div=III",
+      "reason": "court administration order for pro se fax transmissions"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2020_001&div=III",
+      "reason": "court reporters and transcribers"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2019_001&div=III",
+      "reason": "court administration order for conference call charges"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2002_001&div=III",
+      "reason": "service of reports on criminal defendants"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2001_001&div=III",
+      "reason": "filing proof of service administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=1994_001&div=III",
+      "reason": "mailing of correspondence administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=1978_001&div=III",
+      "reason": "clerk sanctions administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2020_003&div=III",
+      "reason": "COVID-19 emergency order"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2017_001&div=III",
+      "reason": "court reporters and transcribers"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2016_001&div=III",
+      "reason": "juvenile case caption administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2015_003&div=III",
+      "reason": "court reporters and transcribers"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2010_002&div=III",
+      "reason": "juvenile dependency administration"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2009_001&div=III",
+      "reason": "report of proceedings disk format"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2008_001&div=III",
+      "reason": "electronic fax transmissions"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2006_001&div=III",
+      "reason": "conference call charges"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_1993_001&div=III",
+      "reason": "service of briefs on criminal defendants"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=2021_001&div=III",
+      "reason": "expired July 1, 2026 under its own terms"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=R_2010_001&div=III",
+      "reason": "expressly rescinded"
+    },
+    {
+      "url": "https://www.courts.wa.gov/appellate_trial_courts/?fa=atc.genorders_orddisp&ordnumber=I-010&div=I",
+      "reason": "case-specific rulings on identified 1993 WADA continuance motions"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The statewide Court of Appeals has three divisions. Member pages list judges and separate commissioners; only judges were rostered. Division general-order indexes link to query-parameter HTML detail pages that contain the order itself. Judge bios contain no individual chambers rules. The site requests no robots crawl delay; fetch uses 2 seconds between downloads."
+}
