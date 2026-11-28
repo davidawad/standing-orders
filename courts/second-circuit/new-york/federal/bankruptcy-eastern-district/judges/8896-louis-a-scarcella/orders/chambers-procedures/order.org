@@ -17,13 +17,344 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Scarcella’s procedures govern scheduling, adjournments, remote access, filing, emergency matters, proposed orders, discovery, and case-specific deadlines.
 
 * Rules
+** Most Chapter 7 and 13 matters are self-scheduled
+:PROPERTIES:
+:RULE_ID: chapter-7-13-self-scheduling
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Scheduling / Obtaining a Hearing Date
+:END:
+#+begin_quote
+Chapter 7 and 13 Cases. Most motions, applications, and other requests for relief are "self-scheduled”, with the exception of the following:
+#+end_quote
+Most Chapter 7 and 13 matters are self-scheduled, subject to the listed exceptions.
+** Court schedules Chapter 11 matters
+:PROPERTIES:
+:RULE_ID: chapter-11-court-scheduling
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Scheduling / Obtaining a Hearing Date
+:END:
+#+begin_quote
+Chapter 11 Cases. All matters, whether in the main case or in any related adversary proceeding, will be scheduled by the Court.
+#+end_quote
+The court schedules all Chapter 11 matters.
+** Obtain hearing date before filing hearing requests
+:PROPERTIES:
+:RULE_ID: hearing-date-before-filing
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Scheduling / Obtaining a Hearing Date
+:END:
+#+begin_quote
+Requests for relief requiring a hearing that are filed without first obtaining a hearing date will not be acted on.
+#+end_quote
+Obtain a hearing date before filing a request that requires a hearing.
+** Request adjournment by noon on prior business day
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Scheduling / Obtaining a Hearing Date
+:END:
+#+begin_quote
+Requests for adjournment should be made no later than 12:00 p.m. on the business day before the scheduled hearing; requests made after that time will be granted only where good cause exists for the untimely request.
+#+end_quote
+Seek an adjournment by noon on the prior business day unless good cause justifies a later request.
+** Adjournment requires consent or court approval
+:PROPERTIES:
+:RULE_ID: adjournment-consent
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Scheduling / Obtaining a Hearing Date
+:END:
+#+begin_quote
+Adjournments will be granted if:
+  - agreed to by all parties and approved by Chambers, or
+  - after consent is sought and denied, granted by the Court after a request to Chambers (las_hearings@nyeb.uscourts.gov), which request was copied to the other side and stated the basis for the request.
+#+end_quote
+Obtain all parties’ agreement and chambers’ approval, or seek court relief after copying the other side on a request stating the basis.
+** File adjournment confirmation before original hearing
+:PROPERTIES:
+:RULE_ID: adjournment-confirmation-letter
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Scheduling / Obtaining a Hearing Date
+:END:
+#+begin_quote
+If the requested adjournment is granted, a letter confirming the adjournment must be filed on the Electronic Case Filing (ECF) System prior to the original hearing date. A hearing will not be officially adjourned until the confirmation letter is filed on the Electronic Case Filing (ECF) System.
+#+end_quote
+File the confirmation letter before the original hearing date; the hearing is not officially adjourned until filing.
+** File conference request letter no longer than two pages
+:PROPERTIES:
+:RULE_ID: conference-request-letter
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: pages
+:LOCATOR: Conferences
+:END:
+#+begin_quote
+Requests for conferences must be made by letter emailed to the Courtroom Deputy at las_hearings@nyeb.uscourts.gov and must also be filed on the Electronic Case Filing (ECF) System. The letter, no longer than two pages, must include the reason for the conference.
+#+end_quote
+Email and docket a reasoned conference request no longer than two pages.
+** Respond to conference request within 24 hours
+:PROPERTIES:
+:RULE_ID: conference-response-24-hours
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Conferences
+:END:
+#+begin_quote
+Parties wishing to respond to the request shall do so within twenty-four (24) hours with a similar letter filed on Electronic Case Filing (ECF) System.
+#+end_quote
+File a similar response letter within 24 hours.
+** Evidentiary hearings and trials are in person
+:PROPERTIES:
+:RULE_ID: evidentiary-hearings-in-person
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Evidentiary Hearings and Trials
+:END:
+#+begin_quote
+Evidentiary hearings and trials will be held in-person in Judge Scarcella’s courtroom unless the Court orders otherwise.
+#+end_quote
+Appear in person unless the court orders otherwise.
+** Register for remote hearing access
+:PROPERTIES:
+:RULE_ID: remote-registration
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Registering for Appearance Through eCourt Appearance
+:END:
+#+begin_quote
+Anyone wishing to listen to a hearing or participate remotely must register with eCourt Appearances.
+#+end_quote
+Register through eCourt Appearances to listen or participate remotely.
+** Register by noon on day before hearing
+:PROPERTIES:
+:RULE_ID: remote-registration-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Registering for Appearance Through eCourt Appearance
+:END:
+#+begin_quote
+In either case, the party should register on or before 12:00 noon the day prior to the scheduled hearing.
+#+end_quote
+Complete registration by noon on the preceding day.
+** Email Chapter 11 first-day motions and plans
+:PROPERTIES:
+:RULE_ID: chapter-11-electronic-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Copies of Pleadings
+:END:
+#+begin_quote
+For Chapter 11 cases, parties must provide an electronic copy of any First Day Motion and Chapter 11 plans of reorganization and disclosure statements at the time of filing and service, by email to las_hearings@nyeb.uscourts.gov.
+#+end_quote
+Email the electronic copies when filing and serving them.
+** File redline with amended pleadings and orders
+:PROPERTIES:
+:RULE_ID: amended-pleading-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Copies of Pleadings
+:END:
+#+begin_quote
+When filing amended pleadings and proposed orders, including interim and final First Day orders, and amended Chapter 11 plans of reorganization and disclosure statements, counsel must include a redline in pdf format against the prior submission to show changes made.
+#+end_quote
+Include a PDF redline against the prior version.
+** File CNO and proposed order two days before hearing
+:PROPERTIES:
+:RULE_ID: cno-two-days-before
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Unopposed Motions – Certificate of No Objection
+:END:
+#+begin_quote
+Unopposed motions may be granted without the need for an appearance, provided that the moving party files on the Electronic Case Filings (ECF) System a proposed order granting the motion along with a Certificate of No Objection at least two (2) days prior to the scheduled hearing date.
+#+end_quote
+File the CNO and proposed order at least two days before the hearing.
+** Contact chambers before emergency filing
+:PROPERTIES:
+:RULE_ID: emergency-contact-before-filing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Orders to Show Cause / Emergency Motions
+:END:
+#+begin_quote
+Parties must contact Chambers prior to filing an order to show cause, emergency motion, or motion to shorten time.
+#+end_quote
+Contact chambers before filing these emergency requests.
+** Proposed shortened-notice scheduling order is Word format
+:PROPERTIES:
+:RULE_ID: emergency-proposed-order-word
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Orders to Show Cause / Emergency Motions
+:END:
+#+begin_quote
+Counsel should be prepared to submit the following documents for the Court's review: a copy of the underlying motion, a proposed order scheduling hearing on shortened notice (in Word format only), and a supporting affidavit.
+#+end_quote
+Prepare the motion, a Word scheduling order, and an affidavit for review.
+** Use presentment for settlements in Chapter 7 and 13
+:PROPERTIES:
+:RULE_ID: settlement-presentment-ch7-13
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Notices of Presentment
+:END:
+#+begin_quote
+The Court will consider motions by notice of presentment for approval of settlements pursuant to Bankruptcy Rule 9019 in Chapter 7 and 13 cases.
+#+end_quote
+Settlement approval motions may be submitted by notice of presentment in Chapter 7 and 13 cases.
+** No presentment for stay relief involving pro se debtor
+:PROPERTIES:
+:RULE_ID: stay-relief-prose-no-presentment
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Notices of Presentment
+:END:
+#+begin_quote
+The Court will NOT consider any motions for stay relief involving a pro se debtor on notice of presentment.
+#+end_quote
+Do not use notice of presentment for stay-relief motions involving a pro se debtor.
+** Submit proposed orders in Word before hearing
+:PROPERTIES:
+:RULE_ID: proposed-order-submission
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Submission of Orders
+:END:
+#+begin_quote
+Unless otherwise provided by the Court, proposed orders must be submitted via the Electronic Court Filing (ECF) System in Word format, with any exhibits or attachments in PDF format, prior to the hearing date.
+#+end_quote
+File proposed orders in Word with PDF exhibits before the hearing.
+** Submit settled order within 14 days after hearing
+:PROPERTIES:
+:RULE_ID: post-hearing-order-deadline
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 14
+:UNIT: days
+:LOCATOR: Submission of Orders
+:END:
+#+begin_quote
+the motion may be deemed abandoned pursuant to Local Bankruptcy Rule 9072-1 if the proposed order is not settled or submitted, with a Word copy filed on the Electronic Case Filing (ECF) System, within fourteen (14) calendar days of the hearing on the motion, or such other time as ordered by the Court.
+#+end_quote
+Submit the proposed order within 14 days unless the court sets a different deadline.
+** Debtor and counsel attend Chapter 11 case-management conference
+:PROPERTIES:
+:RULE_ID: prose-chapter11-cmc
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Chapter 11 Case Management Conference
+:END:
+#+begin_quote
+Debtor, or an authorized representative of the Debtor, and counsel for the Debtor, shall be present in-person at the Case Management Conference.
+#+end_quote
+The debtor or authorized representative and debtor’s counsel must attend in person.
+** Chapter 13 dismissal opposition due 72 hours before hearing
+:PROPERTIES:
+:RULE_ID: chapter13-dismissal-opposition-72-hours
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 72
+:UNIT: hours
+:LOCATOR: Deadline to Oppose Chapter 13 Trustee’s Motions to Dismiss and to Submit Documents to the Chapter 13 Trustee
+:END:
+#+begin_quote
+All opposition papers must be filed and transmitted so as to be received by the Chapter 13 Trustee at least seventy-two (72) hours in advance of the scheduled hearing.
+#+end_quote
+Ensure the trustee receives opposition at least 72 hours before the hearing.
+** Chapter 11 counsel consult with United States Trustee
+:PROPERTIES:
+:RULE_ID: chapter-11-us-trustee-consult
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: First Day Motions
+:END:
+#+begin_quote
+It is expected that Debtor's counsel will have consulted with the United States Trustee in advance regarding all relief to be requested at the First Day Hearing.
+#+end_quote
+Debtor's counsel should consult with the United States Trustee in advance about requested first-day relief.
 
 * Verification
