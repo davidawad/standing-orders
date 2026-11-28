@@ -17,13 +17,169 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The criminal procedures govern discovery and motion practice, trial conduct, jury selection, exhibits, and jury instructions. They set deadlines for discovery motions, oppositions, continuances, and pretrial submissions.
 
 * Rules
+** Government responds to Rule 16 request within one week
+:PROPERTIES:
+:RULE_ID: discovery-response
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:LOCATOR: I, p. 1
+:END:
+#+begin_quote
+The Government shall file a response within one week of the filing of Defendant’s request.
+#+end_quote
+Respond to a Rule 16 discovery request within one week.
+** Discovery meeting before one week after arraignment
+:PROPERTIES:
+:RULE_ID: discovery-meeting
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I, p. 1
+:END:
+#+begin_quote
+The discovery meeting shall be held as promptly as possible and prior to ONE WEEK AFTER ARRAIGNMENT
+#+end_quote
+Hold the discovery meeting promptly and within one week after arraignment.
+** Motions due within one week after discovery meeting
+:PROPERTIES:
+:RULE_ID: motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+All motions of any kind, by Defendant or by the Government, shall be filed on or before ONE WEEK AFTER THE DISCOVERY MEETING.
+#+end_quote
+File all motions by one week after the discovery meeting.
+** Oppositions filed one week after motions
+:PROPERTIES:
+:RULE_ID: opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+All briefs opposing said motions shall be filed no later than ONE WEEK AFTER MOTIONS ARE FILED.
+#+end_quote
+File opposition briefs within one week after the motion.
+** Replies not filed
+:PROPERTIES:
+:RULE_ID: replies
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+Reply briefs will not be filed.
+#+end_quote
+No reply briefs are permitted.
+** Trial date change motion filed ten days before trial
+:PROPERTIES:
+:RULE_ID: continuance
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+Any motions for a change of the trial date shall be in writing, shall be made at least ten (10) days prior to the scheduled trial date
+#+end_quote
+File a written motion to change the trial date at least ten days before trial.
+** Plea negotiations begin as soon as practicable
+:PROPERTIES:
+:RULE_ID: plea-negotiations
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+shall be commenced as soon as practicable.
+#+end_quote
+Begin plea negotiations as soon as practicable.
+** Notify court promptly of plea agreement
+:PROPERTIES:
+:RULE_ID: plea-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I, p. 2
+:END:
+#+begin_quote
+The parties shall notify the Court promptly if a plea agreement is reached
+#+end_quote
+Promptly notify the Court of a plea agreement.
+** Counsel ask court permission before approaching witness
+:PROPERTIES:
+:RULE_ID: witness-approach
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II, p. 4
+:END:
+#+begin_quote
+Counsel may not approach a witness without first asking the Court’s permission.
+#+end_quote
+Obtain permission before approaching a witness.
+** No argument between counsel
+:PROPERTIES:
+:RULE_ID: no-colloquy
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II, p. 5
+:END:
+#+begin_quote
+Colloquy, or argument between counsel, is not permitted.
+#+end_quote
+Address remarks to the Court rather than arguing with opposing counsel.
+** Proposed jury instructions due fourteen days before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: N, p. 6
+:END:
+#+begin_quote
+Fourteen (14) days before trial, counsel shall electronically file proposed instructions and email the instructions in Microsoft Word format
+#+end_quote
+File and email proposed jury instructions fourteen days before trial.
 
 * Verification
