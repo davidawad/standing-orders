@@ -1,0 +1,96 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ca3",
+  "robots": {
+    "url": "https://www.ca3.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ca3.uscourts.gov/history/judges/status",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.ca3.uscourts.gov/history/judges/status?field_current_status_value=Senior",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.ca3.uscourts.gov/judges-biographies",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ca3.uscourts.gov/standing-orders-0",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Delegation%20to%20Director%20of%20Mediation.pdf",
+      "reason": "internal delegation; no party practice requirement"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Delegation%20to%20the%20Clerk.pdf",
+      "reason": "internal delegation; no party practice requirement"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Implementation%20of%20the%20Criminal%20Justice%20Act%20of%201964.pdf",
+      "reason": "administrative CJA plan"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Privacy.pdf",
+      "reason": "privacy policy, not a court practice order"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Standing_Order_Refund_Policy.pdf",
+      "reason": "payment refund policy, not litigation practice"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Standing%20Order%20on%20Requests%20for%20Leave%20to%20Submit%20Interim%20Vouchers.pdf",
+      "reason": "CJA voucher administration"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/StandingOrderreServiceProviderRequests.pdf",
+      "reason": "service provider administrative requests, not party litigation practice"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/SmartScan.pdf",
+      "reason": "general filing information, not a standing order"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/2011_LAR_Final.pdf",
+      "reason": "base local appellate rules, not a standing order"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/LAR%2026%20and%20Misc.%20LAR%20113%28c%29%20Effective%20July%201%202023.pdf",
+      "reason": "published local-rule supplement; the currently listed adoption order is collected separately"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/IOPs.pdf",
+      "reason": "internal operating procedures, not a party-issued standing order"
+    },
+    {
+      "url": "https://www.ca3.uscourts.gov/sites/ca3/files/Third_Circuit_Local_Rules_Bankuptcy_Judge_Reappointment.pdf",
+      "reason": "administrative appointment procedure for bankruptcy judges"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court has one general Standing Orders index and no judge-specific standing-orders pages linked from its judge listings or biographies. The current-status page lists active judges; the Senior query lists senior judges. Orders are direct PDF links and are recorded as a manual URL list for repeatable refresh. Some listed legacy PDFs are image-only and the pinned pdftotext extractor yields empty text."
+}
