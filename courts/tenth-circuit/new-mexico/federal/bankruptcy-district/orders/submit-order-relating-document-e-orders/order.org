@@ -17,13 +17,54 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+To upload an order related to a docket document, identify the case, related document, and category in E-Orders. Only one related event may be linked, and where multiple motions relate to the order, select the first docketed motion. Use the “Other” order type and leave hearing date and time blank.
 * Rules
+** Link one related event and choose the first docketed motion if multiple apply
+:PROPERTIES:
+:RULE_ID: e-order-single-related-event
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: step 7
+:END:
+#+begin_quote
+Only one related event can be linked to the proposed order. If there are two or more related motions, refer the proposed order to the first docketed motion.
+#+end_quote
+Link only one event, choosing the first docketed motion if more than one is related.
+
+** Use only the “Other” order type
+:PROPERTIES:
+:RULE_ID: e-order-related-type
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: step 8
+:END:
+#+begin_quote
+Select Other from the Order type drop down menu. This is the only selection that should be used at this time.
+#+end_quote
+Select “Other” as the order type for a related-document upload.
+
+** Do not enter hearing date or time
+:PROPERTIES:
+:RULE_ID: e-order-related-no-hearing-date
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: step 8
+:END:
+#+begin_quote
+Do not enter a hearing date and time.
+#+end_quote
+Leave hearing date and time blank for this upload.
 
 * Verification

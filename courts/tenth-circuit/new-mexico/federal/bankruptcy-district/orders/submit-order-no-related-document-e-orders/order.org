@@ -17,13 +17,54 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+For an E-Order without a related docket document, use the stand-alone upload path and the specified order type and description. Do not enter a hearing date or time.
 * Rules
+** Stand-alone order uses only the “Other” order type
+:PROPERTIES:
+:RULE_ID: standalone-order-type
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: steps 1-4
+:END:
+#+begin_quote
+Select Other from the Order type drop down list. This is the only selection that should be used at this time.
+#+end_quote
+For a stand-alone upload, select “Other” as the order type.
+
+** Select Attorney Order description
+:PROPERTIES:
+:RULE_ID: standalone-order-description
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: step 5
+:END:
+#+begin_quote
+Select Attorney Order from the Order description drop down list. The other options are for court use only.
+#+end_quote
+Select “Attorney Order” as the description; other descriptions are reserved for court use.
+
+** Do not enter hearing date or time for stand-alone order
+:PROPERTIES:
+:RULE_ID: standalone-order-no-hearing-date
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: step 6
+:END:
+#+begin_quote
+Do not enter a hearing date and time.
+#+end_quote
+Leave the hearing date and time blank.
 
 * Verification
