@@ -1,0 +1,189 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ilsb",
+  "robots": {
+    "url": "https://www.ilsb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ilsb.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/honorable-[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8798-laura-k-grandy",
+      "url": "https://www.ilsb.uscourts.gov/honorable-laura-k-grandy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-p-gorman",
+      "url": "https://www.ilsb.uscourts.gov/hearing-calendars",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mary-e-lopinot",
+      "url": "https://www.ilsb.uscourts.gov/honorable-mary-e-lopinot",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilsb.uscourts.gov/hearing-information",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ilsb.uscourts.gov/hearing-information"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.ilsb.uscourts.gov/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.ilsb\\.uscourts\\.gov/sites/ilsb/files/.+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ilsb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.ilsb\\.uscourts\\.gov/sites/ilsb/files/general-orders/.+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/GeneralOrder_25-2.pdf",
+      "reason": "Temporary relief for deadlines during the 2025 lapse in federal appropriations; event-specific deadlines have passed."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder_23-6.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/GeneralOrder_22-1.pdf",
+      "reason": "Vacates Temporary General Order 20-3; historical vacatur with no continuing practice requirement."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/GeneralOrder_22-2.pdf",
+      "reason": "Vacates Temporary General Order 20-4; historical vacatur with no continuing practice requirement."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder309.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder285.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/TempGeneralOrder_20-4.pdf",
+      "reason": "Temporary COVID-era order, explicitly vacated by General Order 22-2."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/TempGeneralOrder_20-3.pdf",
+      "reason": "Temporary COVID-era order, explicitly vacated by General Order 22-1 effective January 1, 2023."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/GeneralOrder_20-1.pdf",
+      "reason": "Adopted temporary interim bankruptcy rules for the Small Business Reorganization Act; subsequent Federal Rules amendments supersede this interim packet."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder_238-2.pdf",
+      "reason": "Administrative order about holiday closures; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/GeneralOrder_18-1.pdf",
+      "reason": "Vacates General Order 17-2; historical vacatur with no continuing practice requirement."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/GeneralOrder_17-1.pdf",
+      "reason": "Strikes Local Rule 1006(A); the order removes a requirement rather than setting a continuing practice standard."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder_197.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder_191.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder_166.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/general-orders/AdminOrder_165.pdf",
+      "reason": "Administrative order about court closures, holiday schedules, or temporary CM/ECF availability; not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/LocalRules-BkSoDistrict_12-01-15.pdf",
+      "reason": "Local rules document, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/LocalRules-BkSoDistrict.pdf",
+      "reason": "Local rules document, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/Local_Rules.pdf",
+      "reason": "Local rules document, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/TrRequirements.pdf",
+      "reason": "Trustee requirements document, not court-issued chambers or standing orders."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/CH13Manual10172026.pdf",
+      "reason": "Chapter 13 procedures manual, maintained separately from standing and general orders."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/ecfaddress.pdf",
+      "reason": "Administrative filing reference, not a practice order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/ElectronicFilingRulesSept2021.pdf",
+      "reason": "Electronic filing rules document, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/AdminGuide3-19-2026.pdf",
+      "reason": "Administrative guide for attorney staff, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/OpGuideFaq.pdf",
+      "reason": "Operational FAQ, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/CredMatrixBNCOutage10-2026.pdf",
+      "reason": "Temporary outage instructions, event-specific and not a standing order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/notes_from_court.pdf",
+      "reason": "Informational notes, not a standing or general order."
+    },
+    {
+      "url": "https://www.ilsb.uscourts.gov/sites/ilsb/files/ILSBStyleGuide.pdf",
+      "reason": "Formatting guide for electronic filings, not a standing or general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal menus link Judge Grandy and Chief Judge Lopinot, while the hearing-calendars index also lists Judge Mary P. Gorman (MPG), who has no separate judge page in the menu. Judge pages contain hearing assignments/locations but no linked judge-specific orders. General Orders index mixes active practice orders with historical vacaturs, temporary orders, and administrative notices; excluded links are recorded in ignored. The robots policy requires a 10-second crawl delay."
+}
