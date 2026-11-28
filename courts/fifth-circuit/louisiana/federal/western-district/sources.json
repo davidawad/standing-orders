@@ -1,0 +1,20 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "lawd",
+  "robots": {"url": "https://www.lawd.uscourts.gov/robots.txt", "checked": "2026-11-28", "allows": true, "crawl_delay_s": 10},
+  "pages": [
+    {"role": "judges", "url": "https://www.lawd.uscourts.gov/chambers", "read": {"kind": "links", "match": "^/(content|node)/.+$"}},
+    {"role": "orders-index", "url": "https://www.lawd.uscourts.gov/standing-orders", "read": {"kind": "links", "match": "^/(district-wide-orders|division-specific-orders|judge-specific-orders)$"}},
+    {"role": "orders-index", "url": "https://www.lawd.uscourts.gov/judge-specific-orders", "read": {"kind": "links", "match": "^/sites/lawd/files/UPLOADS/(Cain_Magistrate_Judge_Referrals|Standing_Order_Criminal_Cain|SO_Cain_Motion_For_Extension_of_a_Deadline_2019Aug21|Drel_SO_29_JULY_2004_REFERRAL_TO_MAG_JUDGE|Drell_SO_3_OCT_2005_CASES_REASSIGNED_from_OTHER_DIVISIONS|Drell_SO_11_JAN_2005_SO_of_REFERENCE_dated_12_DEC_1996|Drell_SO_6_NOV_2006_REFERRAL_of_ERISA_CASES_to_MAG_JUDGE|Drell_SO_12_DEC_2007_to_US_ATTY_re_GPs|SO_3\\.111|SO_3\\.311_2021June09|LAWD_JE_SO%203\\.112|JE_Criminal_Standing_Order_03-02-26|SO_3\\.531-1|Hicks_Criminal_Standing_Order_0|SO_3\\.311|StandingOrder\\.Jospeh\\.SummaryJudgement|StandingOrder\\.Joseph\\.MotionsToContinue|Standing_Order_Magistrate_Judge_Referrals_Joseph_approved_by_dcj_06\\.03\\.24|Magistrate%20Judge%20Referrals%20-%20Summerhays_1|SO_3\\.521|Standing_Order_CVB_Perez-Montes|Standing_Order_Bond_Reports_JPM)\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.lawd.uscourts.gov/district-wide-orders", "read": {"kind": "links", "match": "^/sites/lawd/files/UPLOADS/(SO_1\\.14|SO_1\\.15|Standing\\.order\\.sealeddocs\\.final\\.090415|SO_1\\.17_3-2-23|SO_1\\.31|SO_1\\.32|SO_1\\.51|SO_1\\.61_11-19-26|SO_1\\.62_01-28-26|SO_1\\.71|SO%201\\.72%2012-1-22_0|SO_1\\.73_04-10-26_Updated2|SO_1\\.74_07-05-26|SO_1\\.75_09-08-26|SO_1\\.82|SO_1\\.83|SO_1\\.86_032219|SO_1\\.92|SO_1\\.94|SO_1\\.95|SO_1\\.96\\.2017_DEC_08|SO_1\\.98)\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.lawd.uscourts.gov/division-specific-orders", "read": {"kind": "links", "match": "^/sites/lawd/files/UPLOADS/(SO_2\\.1001|Trimble_Cv_Pretrial_Procedures_LC_2015Aug28|Trimble_Cv_Pretrial_Procedures_Alx_Mon_2015Aug28|Shreveport_CV_RICO%20%281%29)\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.lawd.uscourts.gov/general-orders", "read": {"kind": "links", "match": "^/sites/lawd/files/UPLOADS/(General_Order_0001-2024|General_Order_0002-2024|0001-2025%20-%20Sealed%20Documents)\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.lawd.uscourts.gov/local-rules", "read": {"kind": "links", "match": "^/sites/lawd/files/UPLOADS/CivilCrimLRs\\.Barbara\\.updated\\.Ver3\\.030526\\.ppm\\.pdf$"}}
+  ],
+  "ignored": [
+    {"url": "https://www.lawd.uscourts.gov/district-wide-orders", "reason": "Skipped clerk, financial administration, probation, employee, courthouse-access, fee, appointment, retired-judge, one-time case-disposition and collateral-forfeiture administration orders."},
+    {"url": "https://www.lawd.uscourts.gov/division-specific-orders", "reason": "Skipped building-device suspensions, Louisiana Middle District material and the order assigned to inactive Judge Trimble and retired Magistrate Judge Kay."}
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal index pages expose plain PDF links. robots.txt permits court pages and sets Crawl-delay: 10; fetch each document with FETCH_DELAY=10. Judge-specific orders are grouped under headings on one index. Magistrate Judge Kenneth Gale is listed as recalled; Kathleen Kay, Patrick Hanna and Karen Hayes are no longer listed. The live chambers menu also lists David Joseph, Jerry Edwards and Alexander Van Hook and Magistrate Judges David Ayo and Thomas LeBlanc, missing from the seeded roster."
+}
