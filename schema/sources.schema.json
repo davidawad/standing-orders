@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "so.sources/1",
+  "$id": "standing-orders.sources/1",
   "title": "courts/<path>/sources.json: the fetch recipe for one court",
   "type": "object",
   "required": ["schema", "court_id", "robots", "pages", "needs_browser"],
   "additionalProperties": false,
   "properties": {
-    "schema": {"const": "so.sources/1"},
+    "schema": {"const": "standing-orders.sources/1"},
     "court_id": {"type": "string"},
     "robots": {
       "type": "object",

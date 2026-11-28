@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "so.roster/1",
+  "$id": "standing-orders.roster/1",
   "title": "courts/<path>/roster.json: the judges of one court",
   "description": "Top-level judge and position keys are CourtListener people-db column names with CourtListener values. Additions live under service, status, chambers, provenance.",
   "type": "object",
   "required": ["schema", "court_id", "judges"],
   "additionalProperties": false,
   "properties": {
-    "schema": {"const": "so.roster/1"},
+    "schema": {"const": "standing-orders.roster/1"},
     "court_id": {"type": "string", "description": "courts-db / CourtListener court id"},
     "judges": {"type": "array", "items": {"$ref": "#/$defs/judge"}}
   },

@@ -6,9 +6,9 @@ order of work and where it stands.
 ## Done
 
 - **Phase 0, scaffold** (2026-11-28): repo `gitlab.com/davidawad/standing-orders`
-  (private), GPL v3, `tools/so` Rust CLI, registered in dotfiles
-  `projects/registry.json` (id `standing-orders`, beads prefix `so`).
-- **Phase 1, roster** (2026-11-28): `so roster-fetch` + `so roster` from
+  (private), GPL v3, `tools/standing-orders` (Bend logic in `tools/bend/`, shell glue), registered in dotfiles
+  `projects/registry.json` (id `standing-orders`, beads prefix `standing-orders`).
+- **Phase 1, roster** (2026-11-28): `standing-orders roster-fetch` + `standing-orders roster` from
   CourtListener's `people-db-people`/`people-db-positions` bulk CSVs
   (2026-09-30) and FJC's `judges.csv` + `federal-judicial-service.csv`:
   3,477 judges in 303 of formbook's 347 courts after dropping 444 (327
@@ -24,61 +24,41 @@ order of work and where it stands.
   order (`docs/examples/order.org`: Judge Sabraw's civil procedures, 7 rules,
   every quote checked against the text and every page locator against the PDF).
 
+- **Phase 1b, identity in roster.json** (2026-11-28): `tools/roster.sh` (duckdb over the bulk CSVs, then jq)
+  writes one declarative `roster.json` per court (CourtListener field names) and merges by judge id, so a
+  rebuild keeps everything a survey wrote and drops nothing. It is idempotent.
+- **Survey tooling** (2026-11-28), `tools/standing-orders`, with the logic in Bend (`tools/bend/`) and the glue in shell:
+  - `judge <name>`: fuzzy lookup, a staleness warning (no check in 90 days), and where to get the orders.
+  - `views`: a `judge.org` for every judge, STATUS.md, the README judges table and `data/worklist.json`.
+  - `fetch` and `extract-text`: one call per order.
+  - `context survey:<court>`: the pod brief.
+  - `verify survey:<court>`: the gate covering write-set, roster, recipe, headers, hashes and text.
+  - The Bend tests are ground equations checked by the compiler (`just test`).
+
 ## Next
 
-### Phase 1b: move identity to roster.json (mechanical)
+### Phase 2b: the rest of the tower
 
-- `so roster` writes one `courts/<path>/roster.json` per court (schema
-  `so.roster/1`, CourtListener field names: `person_id`, `slug`, `name_*`,
-  `fjc_id`, positions with `id`, `position_type`, `job_title`, `date_start`,
-  `how_selected`, `location_*`) instead of the 3,477 `judges/*/judge.json`
-  files, and removes those files. `judge.json`'s `fjc_nid` was really the FJC
-  jid; it becomes `fjc_id`.
-- Judge folders stay; they will hold `orders/` and the generated `judge.org`.
-- Gate: `so lint roster` on all 347 courts.
+1. Gates and briefs for `extract:<order>` and `verify:<order>`: the order.org rules parser, the quote
+   check with the normalization in `data/policy.json`, the vocabulary checks, and the cross-family check,
+   all in Bend. These are needed before the first extract wave, not before the surveys.
+2. For consumers: `profile` (rules for a judge, a doctype and a case type, with precedence and conflicts)
+   and `check` (re-hash a judge's sources).
+3. For upkeep: `refresh` (follow the recipe, diff links and hashes), extract reuse for byte-identical
+   twins, and a `by topic` section in `judge.org`.
 
-### Phase 2: the tool tower (Rust, `tools/so`), in this order
+### Phase 3-4: pilot
 
-Fan-out needs the first group; the rest follow while pods run.
-
-1. For fan-out: `so parse` (order.org -> `so.order/1` JSON; orgize, as in
-   dotfiles' org-doc crate), `so extract-text`, `so fetch`, `so lint
-   {vocab,roster,sources}`, `so verify <unit>` (write-set, hashes,
-   reproducible text, quote check, vocabulary, cross-family check),
-   `so status`, `so worklist`, `so context <unit>`, `so claim` (formbook's
-   atomic branch claim, ported), `just contribute {pick,claim,brief,verify,submit}`
-   (ported).
-2. For consumers: `so where`, `so profile`, `so check`.
-3. For upkeep: `so refresh` (follow the recipe, diff links and hashes),
-   `so extract --reuse` (byte-identical twins), `so views` (judge.org,
-   index, status, worklist, STATUS.md; master only), `so retopic`.
-
-Each command has `--json`; every error is `SO-E<nnn>` with a fix line in
-docs/ERRORS.md; every verify check has a mutant test (formbook's selftest
-idea).
-
-### Phase 3: reference court, S.D. Cal. (`casd`), by hand
-
-One agent does every unit kind for `casd` (36 judges, 88 linked judge
-documents on one page, plus general orders), checked by David or me
-page by page. It becomes the example `so context` points to for each
-unit kind, and it proves the formats on a whole court.
-
-### Phase 4: pilot, 4 courts of different kinds
-
-`ca9` (circuit), `cal` (state supreme), `nysb` (bankruptcy), `txsd`
-(district on a different site platform). Codex pods, the real loop.
-Measure tokens, wall time and verify-failure rate per unit kind into
-`data/unit-costs.json`, then fix the briefs and the gates before the
-fan-out.
+Before all 347 surveys run, three of them go first on Codex pods, on courts of different kinds and site
+platforms: `casd` (district, a static chambers-rules page), `ca9` (circuit) and `cal` (state supreme). Then
+the brief and the gate are fixed from what they get wrong.
 
 ### Phase 5: fan-out
 
-- The PM (`standing-orders-pm`) loops: `so worklist --ready --json` ->
-  for each ready, unclaimed unit, `bin/newagentpod start` with the
-  codex harness, the unit id, and `so context <unit>` as the prompt.
-  The pod claims, works, runs `so verify <unit>` and lands; the land
-  step runs `so views`.
+- One bead per ready unit in `data/worklist.json` (the project's br store, prefix `so`), launched with
+  `bin/newagentpod start --task <bead> --agent codex`. The pod reads `tools/standing-orders context <unit>`,
+  works, passes `tools/standing-orders verify <unit>` and lands. Generated views (`judge.org`, README
+  table, STATUS.md, worklist) are regenerated on master after landings, never inside a unit.
 - No waves or barriers: a court's extract units are ready as soon as its
   survey lands; a court's verify units as soon as each extract does.
 - No concurrency cap or queue (no-bottlenecks): write-sets are disjoint,
@@ -88,15 +68,14 @@ fan-out.
   family from the extraction.
 - Size: 347 survey units, then about one extract and one verify unit per
   distinct document (thousands; the exact count comes out of the surveys).
-  The pilot's observed cost per unit, times those counts, is the budget
-  estimate to put in front of David before the full launch.
+  The pilot's observed cost per unit, times those counts, is the cost estimate for the extract waves.
 
 ### Phase 6: skill and community
 
 - `skills/standing-orders/SKILL.md`: the consumer loop (`where`,
   `profile`, `check`, refresh and PR on a change), installed like
   formbook's skills.
-- formbook's skill calls `so profile` when the filing names a judge, so
+- formbook's skill calls `standing-orders profile` when the filing names a judge, so
   judge overrides (page limits, format, courtesy copies) reach the render.
   Today formbook's rules.md files say judges' standing orders were not
   fetched (e.g. `courts/first-circuit/massachusetts/federal/district/rules.md:107`).
@@ -105,9 +84,9 @@ fan-out.
 
 ### Phase 7: freshness (scheduled, mechanical)
 
-Weekly `so refresh` over every court with a mechanical recipe; a diff
+Weekly `standing-orders refresh` over every court with a mechanical recipe; a diff
 opens a `refresh:<court>` unit. Courts with `needs_browser` get a refresh
-unit monthly. Quarterly `so roster-fetch && so roster` when CourtListener
+unit monthly. Quarterly `standing-orders roster-fetch && standing-orders roster` when CourtListener
 posts new bulk files; the new and departed judges it finds become survey
 work.
 
