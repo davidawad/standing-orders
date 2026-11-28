@@ -17,13 +17,436 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These practices apply to Judge Sullivan's Southern District of New York cases. They set procedures for communications with chambers, pre-motion conferences, motion briefing, discovery disputes, sealing, pretrial submissions, and appearances. Counsel must observe specific formats, page limits, deadlines, and courtesy-copy requirements.
 
 * Rules
+** Counsel letters to chambers must be docketed and emailed with simultaneous copies to all counsel
+:PROPERTIES:
+:RULE_ID: letters-to-chambers
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+Except as otherwise provided below, communications with chambers shall be by letter, with copies simultaneously delivered to all counsel.
+#+end_quote
+Counsel letters must be filed on ECF and emailed as a PDF to chambers.
+
+** Pro se letters must go to the Pro Se Intake Unit, not chambers
+:PROPERTIES:
+:RULE_ID: pro-se-chambers-letters
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party is self-represented
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+Pro se litigants may send letters by regular mail, but must send all letters to the Pro Se Intake Unit, not to chambers.
+#+end_quote
+Self-represented litigants must direct letters to the Pro Se Intake Unit.
+
+** Do not deliver documents directly to chambers without prior permission
+:PROPERTIES:
+:RULE_ID: direct-delivery
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except orders to show cause
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+Other than orders to show cause, documents should not be delivered directly to chambers without prior permission, including by Assistant United States Attorneys and Federal Defenders.
+#+end_quote
+Direct delivery is not allowed without permission, subject to the stated exception.
+
+** Include caption and docket number in email subject; do not send hard copy
+:PROPERTIES:
+:RULE_ID: chambers-email-subject
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+Counsel shall include the case caption and docket number in the subject line of every e-mail sent to chambers.
+#+end_quote
+Counsel must identify the case in the subject and should not send a paper duplicate.
+
+** Calls to chambers are limited to matters requiring immediate attention
+:PROPERTIES:
+:RULE_ID: chambers-calls
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except situations requiring immediate attention
+:LOCATOR: § 1.B, p. 1
+:END:
+#+begin_quote
+Telephone calls to chambers are permitted only in situations requiring immediate attention.
+#+end_quote
+Routine matters should not be handled by telephone with chambers.
+
+** Extension and adjournment requests must be letters received at least two business days in advance absent emergency
+:PROPERTIES:
+:RULE_ID: extension-request-format-time
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: court-days
+:LOCATOR: § 1.C, p. 1
+:END:
+#+begin_quote
+Requests for adjournments, extensions of time, extensions of page lengths in memoranda, etc., shall be made by letter, and not by stipulation sent through the Orders and Judgments Clerk. Absent an emergency, such requests must be received in chambers at least two business days prior to the scheduled appearance or deadline.
+#+end_quote
+Requests must be submitted by letter with the required lead time unless there is an emergency.
+
+** Extension request must state deadline, reasons, prior requests, and adversary position
+:PROPERTIES:
+:RULE_ID: extension-request-content
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.C, p. 1
+:END:
+#+begin_quote
+All requests for adjournments or extensions of time must state (1) the original date set for the appearance or deadline, (2) the reason(s) for the request, (3) the number of previous requests for adjournment or extension, (4) whether these previous requests were granted or denied, and (5) whether the adversary consents, and, if not, the reasons given by the adversary for refusing to consent.
+#+end_quote
+Attach a proposed revised scheduling order if the request affects other dates.
+
+** Proposed stipulations and orders must be submitted as PDF and Word files
+:PROPERTIES:
+:RULE_ID: proposed-orders-format
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § 1.D, p. 2
+:END:
+#+begin_quote
+Proposed stipulations and orders are to be submitted in both PDF and Word version through the Orders and Judgments Clerk at NYSP_Judgments@nysp.uscourts.gov.
+#+end_quote
+Submit both file formats through the designated clerk.
+
+** Papers in related cases must include both docket numbers
+:PROPERTIES:
+:RULE_ID: related-case-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: case accepted as related to an earlier-filed case
+:LOCATOR: § 1.E, p. 2
+:END:
+#+begin_quote
+After a case has been accepted as related to an earlier-filed case, all future court papers and correspondence must contain the docket number of the new case, as well as the docket number of the case to which it is related
+#+end_quote
+Include both the current and related case numbers on future papers and correspondence.
+
+** Obtain a pre-motion conference before most non-discovery motions
+:PROPERTIES:
+:RULE_ID: pre-motion-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: except motions listed in § 2.A
+:LOCATOR: § 2.A, p. 2
+:END:
+#+begin_quote
+For motions other than discovery motions, a pre-motion conference with the Court is required before making any motion, except motions previously authorized by the Court, motions brought by order to show cause, motions by incarcerated pro se litigants, motions for admission pro hac vice, motions for re-argument or reconsideration, motions for appointment of lead plaintiffs and counsel in class actions, motions for remand, motions for a preliminary injunction, motions brought pursuant to Local Rule 6.3, and motions described in Rule 6(b) of the Federal Rules of Civil Procedure and Rule 4(a)(4)(A) of the Federal Rules of Appellate Procedure.
+#+end_quote
+The listed motion categories are exempt from the conference requirement.
+
+** Pre-motion letter and response are limited to three pages; no reply is allowed
+:PROPERTIES:
+:RULE_ID: pre-motion-letter-limit
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § 2.A, p. 2
+:END:
+#+begin_quote
+To arrange a pre-motion conference, the moving party shall submit a letter in accordance with Rule 1.A, not to exceed three pages in length, setting forth the basis for the anticipated motion.
+#+end_quote
+Responses are due within three business days and also limited to three pages; no reply letter may be submitted.
+
+** Amendment pre-motion letter must attach proposed pleading and blackline
+:PROPERTIES:
+:RULE_ID: amendment-pre-motion-attachments
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: pre-motion letter seeks leave to amend pleading
+:LOCATOR: § 2.A, p. 2
+:END:
+#+begin_quote
+However, when submitting a pre-motion letter regarding a request to amend a pleading, the moving party shall attach: (1) the proposed amended pleading, and (2) a blackline comparison of the operative pleading and proposed amended pleading.
+#+end_quote
+The letter must include both the proposed amendment and a comparison copy.
+
+** Memoranda are limited to 25 pages in support/opposition and 10 pages in reply; sur-replies need permission
+:PROPERTIES:
+:RULE_ID: memorandum-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § 2.B, pp. 2–3
+:END:
+#+begin_quote
+Unless prior permission has been granted, memoranda of law in support of and in opposition to motions are limited to 25 pages, and reply memoranda are limited to 10 pages.
+#+end_quote
+Sur-reply memoranda are not accepted without prior permission.
+
+** Memoranda must use 12-point type, double spacing, and one-inch margins
+:PROPERTIES:
+:RULE_ID: memorandum-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 12
+:UNIT: points
+:LOCATOR: § 2.B, p. 3
+:END:
+#+begin_quote
+All memoranda of law shall (1) be produced in a font size of twelve point or higher, (2) be double-spaced, and (3) have one-inch margins on all sides.
+#+end_quote
+Footnotes must also be at least 12-point and single-spaced with the required separation.
+
+** Provide Westlaw citations and copies of cases unavailable on Westlaw
+:PROPERTIES:
+:RULE_ID: unpublished-case-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.C, p. 3
+:END:
+#+begin_quote
+Westlaw citations shall be provided, if available, to cases not available in an official reporter.
+#+end_quote
+Parties must provide copies of cases that are not available on Westlaw.
+
+** Serve and email courtesy copies of motion papers to chambers
+:PROPERTIES:
+:RULE_ID: motion-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.D, p. 3
+:END:
+#+begin_quote
+Regarding all motion papers, including exhibits submitted in connection with a motion, a party shall submit a hard courtesy copy and, via e-mail, an electronic courtesy copy thereof to chambers at the time the papers are served.
+#+end_quote
+Mark courtesy copies as such; pleadings and correspondence require only an emailed courtesy copy.
+
+** Non-ECF motion papers must be filed promptly after service
+:PROPERTIES:
+:RULE_ID: non-ecf-motion-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.E, p. 3
+:END:
+#+begin_quote
+Motion papers not filed and served via ECF shall be filed promptly after service.
+#+end_quote
+Papers served outside ECF must be filed promptly afterward.
+
+** Discovery disputes require a joint letter after counsel confer
+:PROPERTIES:
+:RULE_ID: discovery-joint-letter
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: § 2.G, p. 3
+:END:
+#+begin_quote
+Unless otherwise directed, and before making any discovery motion, counsel should describe their discovery disputes in a single letter, jointly composed, not to exceed five pages.
+#+end_quote
+The parties must confer first and describe the discussion and each side's positions in the joint letter.
+
+** Party may submit its own discovery letter if opponent does not cooperate within 72 hours
+:PROPERTIES:
+:RULE_ID: discovery-letter-fallback
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 72
+:UNIT: hours
+:LOCATOR: § 2.G, p. 3
+:END:
+#+begin_quote
+If an opposing party refuses to participate in writing a joint letter or does not provide its portion of a joint letter within 72 hours of a party’s request, a party may submit a letter without the opposing party’s contribution and shall attach a copy of the correspondence seeking the opposing party’s contribution.
+#+end_quote
+The submitting party must include evidence of its request for the opponent's contribution.
+
+** Motion affidavits and exhibits are limited in number and length
+:PROPERTIES:
+:RULE_ID: motion-evidence-limits
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 5
+:UNIT: copies
+:LOCATOR: § 2.H, pp. 3–4
+:END:
+#+begin_quote
+Parties are limited to a total of five affidavits each in support of or in opposition to a motion.
+#+end_quote
+Affidavits are limited to ten double-spaced pages; motions are also limited to fifteen exhibits, each ordinarily no more than fifteen pages.
+
+** Obtain a court order before filing documents under seal
+:PROPERTIES:
+:RULE_ID: sealing-order
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3, p. 4
+:END:
+#+begin_quote
+No document may be filed with the Clerk under seal without an order of this Court addressing the specific documents to be sealed.
+#+end_quote
+The sealing application must include supporting affidavit(s), legal memorandum, controlling authority analysis, and proposed public redactions.
+
+** Joint pretrial order must include the required parties, claims, trial, witness, deposition, and exhibit information
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 4.B, pp. 4–5
+:END:
+#+begin_quote
+Prior to trial, the Court will issue an order directing the parties to jointly submit to the Court for its approval a Proposed Pretrial Order that includes the information required by Federal Rule of Civil Procedure 26(a)(3), and the following:
+#+end_quote
+The proposed joint order must supply the listed jurisdiction, claims, jury, witnesses, deposition, exhibit, and stipulation information.
+
+** Jury trial parties must jointly file voir dire, verdict form, instructions, in limine motions, and optional brief
+:PROPERTIES:
+:RULE_ID: jury-pretrial-filings
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 4.C, pp. 5–6
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, in jury cases, the parties shall jointly file the following submissions with the Proposed Pretrial Order:
+#+end_quote
+The listed materials should be prepared jointly; Word copies of proposed questions, forms, and instructions must also be emailed to chambers.
+
+** Non-jury trial parties must jointly file findings, in limine motions, and optional brief
+:PROPERTIES:
+:RULE_ID: bench-trial-pretrial-filings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 4.C, p. 6
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, in non-jury cases, the parties shall jointly file the following submissions with the Proposed Pretrial Order:
+#+end_quote
+The proposed findings must be detailed, cite the record for each fact, and identify disagreements.
+
+** Oppositions to motions in limine and pretrial memorandum arguments are due within one week of pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-oppositions
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: after
+:LOCATOR: § 4.E, p. 6
+:END:
+#+begin_quote
+Parties shall file the following documents within one week of the filing of the pretrial order:
+#+end_quote
+The listed oppositions must be filed within one week after the pretrial order.
+
+** Submit trial exhibit binders to chambers three days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 4.F, pp. 6–7
+:END:
+#+begin_quote
+In jury cases, three days prior to trial, each party shall submit to chambers two sets of tabbed binders containing all documentary exhibits organized by exhibit number.
+#+end_quote
+The manual also specifies the additional documentary evidence and admissibility index required in non-jury cases.
+
+** Principal trial counsel must attend all conferences and each appearing attorney must file notice of appearance
+:PROPERTIES:
+:RULE_ID: conference-appearance
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 5.A, p. 7
+:END:
+#+begin_quote
+The attorney who will serve as principal trial counsel must appear at all conferences with the Court.
+#+end_quote
+Every attorney appearing before the Court must file a notice of appearance.
+
+** Hearing exhibits must be submitted in two tabbed binders before the hearing begins
+:PROPERTIES:
+:RULE_ID: hearing-exhibit-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: copies
+:LOCATOR: § 5.C, p. 7
+:END:
+#+begin_quote
+If a party intends to introduce exhibits at a hearing, that party shall before the hearing begins submit two tabbed binders containing all documentary exhibits organized by exhibit number.
+#+end_quote
+The party must submit two organized exhibit binders before the hearing.
 
 * Verification
