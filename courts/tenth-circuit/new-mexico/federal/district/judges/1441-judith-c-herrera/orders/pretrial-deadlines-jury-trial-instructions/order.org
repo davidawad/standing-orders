@@ -17,13 +17,411 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
+
 * Summary
+These instructions set pretrial deadlines for civil and criminal cases and specify filing, exchange, and courtroom-preparation requirements. Deadlines run from the earlier of initial jury selection or commencement of the trailing docket, with weekend and federal-holiday deadlines moved to the next working day. Counsel must seek extensions by written motion.
 
 * Rules
+** Trial deadlines run from the earlier trial-start date
+:PROPERTIES:
+:RULE_ID: deadline-anchor
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Please Note 1, p. 1
+:END:
+#+begin_quote
+Therefore, all dates operate off of the initial jury selection date or date upon which the trailing docket begins, whichever is sooner.
+#+end_quote
+Calculate pretrial dates from whichever comes first: initial jury selection or the trailing docket's start.
+
+** Seek leave to extend pretrial deadlines by written motion
+:PROPERTIES:
+:RULE_ID: deadline-extension-motion
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Please Note 1, p. 1
+:END:
+#+begin_quote
+Counsel must seek leave of Court in the form of a written motion to extend any pretrial deadlines.
+#+end_quote
+Counsel must move in writing for leave to extend a pretrial deadline.
+
+** Weekend or federal-holiday deadlines move to next working day
+:PROPERTIES:
+:RULE_ID: holiday-deadline
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: deadline falls on a weekend or federal holiday
+:LOCATOR: Please Note 2, p. 1
+:END:
+#+begin_quote
+Where a submission deadline falls on a weekend or a federal holiday, the deadline will be the next working day after the weekend or holiday.
+#+end_quote
+A submission deadline that falls on a weekend or federal holiday moves to the next working day.
+
+** Identify civil witnesses no later than fifteen working days before trial
+:PROPERTIES:
+:RULE_ID: civil-witness-identification
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Witness Identification, p. 1
+:END:
+#+begin_quote
+Fifteen (15) working days Witnesses shall be identified in accordance before trial with the Pretrial Order but, in any event, no later than fifteen (15) working days before trial.
+#+end_quote
+Identify witnesses under the Pretrial Order and no later than 15 working days before trial.
+
+** Mark and identify civil exhibits before trial
+:PROPERTIES:
+:RULE_ID: civil-exhibit-labels
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:LOCATOR: Pretrial Deadlines, Exchange of Exhibits, p. 1
+:END:
+#+begin_quote
+Fifteen (15) working days Exhibits shall be marked and identified prior to before trial trial, with plaintiff’s exhibits identified on yellow labels by number and defendant exhibit’s identified on blue labels by letter.
+#+end_quote
+Mark and identify trial exhibits in advance, using yellow numbered labels for plaintiff and blue lettered labels for defendant.
+
+** State legal grounds for exhibit objections
+:PROPERTIES:
+:RULE_ID: exhibit-objection-authority
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Objections to Exhibits, p. 1
+:END:
+#+begin_quote
+Objections to Exhibits Ten (10) working days before You should specify the Rule of Evidence or trial other legal authority upon which your objection is based.
+#+end_quote
+Explain the evidentiary rule or other authority supporting each exhibit objection, due ten working days before trial.
+
+** File civil motions in limine fifteen working days before trial
+:PROPERTIES:
+:RULE_ID: civil-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Motions in Limine, p. 1
+:END:
+#+begin_quote
+Does not include Daubert motions.
+#+end_quote
+File other admissibility challenges, including motions in limine, 15 working days before trial; Daubert motions follow the Scheduling Order deadline.
+
+** Respond to civil motions in limine eight working days before trial
+:PROPERTIES:
+:RULE_ID: civil-limine-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 8
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Responses to Motions in Limine, p. 1
+:END:
+#+begin_quote
+Responses to Motions in Limine and Other Eight (8) working days before Scheduling Order. Admissibility Issues trial
+#+end_quote
+Responses to civil motions in limine and other admissibility issues are due eight working days before trial.
+
+** File complete civil witness lists with testimony summaries five working days before trial
+:PROPERTIES:
+:RULE_ID: civil-witness-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Witness and Exhibit Lists, p. 1
+:END:
+#+begin_quote
+Witness and Exhibit Lists Five (5) working days before Complete lists of witnesses to be called at trial trial with a brief summary of their testimony are to be filed.
+#+end_quote
+File complete witness lists with brief testimony summaries five working days before trial; an unlisted known witness may not testify.
+
+** File consolidated civil exhibit lists five working days before trial
+:PROPERTIES:
+:RULE_ID: civil-consolidated-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Witness and Exhibit Lists, p. 1
+:END:
+#+begin_quote
+The following shall be filed on the docket by the deadline referenced herein: (a) a consolidated exhibit list identifying all exhibits the parties have stipulated to be admissible; (b) a consolidated exhibit list identifying all exhibits the parties have stipulated to be authentic, but to which there are other objections; and (c) a separate contested exhibit list for those exhibits on which the parties could not reach a stipulation.
+#+end_quote
+File separate consolidated lists for stipulated-admissible exhibits, stipulated-authentic exhibits with other objections, and contested exhibits.
+
+** Confer and submit agreed civil statement of the case five working days before trial
+:PROPERTIES:
+:RULE_ID: civil-joint-case-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Statement of the Case, p. 2
+:END:
+#+begin_quote
+Statement of the Case Five (5) working days before The parties must confer and submit an agreed trial statement of the case to the Court that will be read to the jury panel during jury selection.
+#+end_quote
+Confer and submit an agreed statement for the court to read to the jury panel five working days before trial.
+
+** Notify the court and opposing counsel of intended deposition use
+:PROPERTIES:
+:RULE_ID: deposition-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Depositions, p. 2
+:END:
+#+begin_quote
+Depositions Fifteen (15) working days Notify opposing counsel and the court of such before trial intended use of deposition.
+#+end_quote
+Give opposing counsel and the court notice of intended deposition use 15 working days before trial.
+
+** Mark deposition portions used at trial for the court
+:PROPERTIES:
+:RULE_ID: deposition-highlights
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: deposition used in part, except cross-examination or rebuttal
+:LOCATOR: Pretrial Deadlines, Depositions, p. 2
+:END:
+#+begin_quote
+If a deposition is used in part, counsel shall highlight the parts to be used for the Court.
+#+end_quote
+Highlight the deposition excerpts for the court when using only part of a deposition, except for cross-examination or rebuttal.
+
+** File deposition objections ten working days before trial
+:PROPERTIES:
+:RULE_ID: deposition-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Deposition Objections, p. 2
+:END:
+#+begin_quote
+Deposition Objections Ten (10) working days before Opposing counsel shall file with the Clerk trial objections to any deposition.
+#+end_quote
+Opposing counsel must file any deposition objections ten working days before trial.
+
+** File non-jury findings and conclusions ten working days before trial
+:PROPERTIES:
+:RULE_ID: bench-findings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Non-Jury Trials, p. 2
+:END:
+#+begin_quote
+Non-Jury Trials - Findings of Fact Ten (10) working days before Findings of fact and conclusions of law shall trial be filed with the Clerk, with references to exhibits and proposed testimony.
+#+end_quote
+In non-jury trials, file findings and conclusions with references to exhibits and proposed testimony and email them in Word format ten working days before trial.
+
+** File jury instructions ten working days before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Jury Instructions, p. 2
+:END:
+#+begin_quote
+Jury Instructions Ten (10) working days before Please refer to the attached “Preparation of trial Jury Instructions.”
+#+end_quote
+File jury instructions ten working days before trial and follow the attached preparation requirements.
+
+** Submit numbered instructions with citations on docket and by email
+:PROPERTIES:
+:RULE_ID: jury-instructions-numbered
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Preparation of Jury Instructions 1, p. 4
+:END:
+#+begin_quote
+File a numbered original set of instructions with citations on the docket.
+#+end_quote
+File a numbered, cited original set on the docket and email a Word copy to the chambers address.
+
+** Email unnumbered instructions without citations
+:PROPERTIES:
+:RULE_ID: jury-instructions-uncited
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Preparation of Jury Instructions 2, p. 4
+:END:
+#+begin_quote
+Email an unnumbered original set of instructions in Word format, without citations (Fig. 2) to herreraproposedtext@nmd.uscourts.gov.
+#+end_quote
+Email an unnumbered Word set without citations to chambers.
+
+** Limit proposed instructions to one per page and include a case-caption cover sheet
+:PROPERTIES:
+:RULE_ID: jury-instruction-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Preparation of Jury Instructions 3, 5, p. 4
+:END:
+#+begin_quote
+Submit no more than one instruction per page.
+#+end_quote
+Use one proposed instruction per page and include a cover sheet with the case caption on every set.
+
+** Exchange and submit proposed voir dire five working days before trial
+:PROPERTIES:
+:RULE_ID: proposed-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Proposed Voir Dire, p. 2
+:END:
+#+begin_quote
+Proposed Voir Dire Five (5) working days before In the average case, each counsel will be trial permitted ten (10) minutes to voir dire the venire panel. Do not argue the case or cite Objections to Voir Dire Two (2) working days before legal principles in your voir dire. Requested trial voir dire shall be exchanged between counsel and submitted to the Court by the deadline contained herein.
+#+end_quote
+Exchange requested voir dire between counsel and submit it to the court five working days before trial.
+
+** Raise objections to proposed voir dire two working days before trial
+:PROPERTIES:
+:RULE_ID: voir-dire-objections
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Objections to Voir Dire, p. 2
+:END:
+#+begin_quote
+If counsel cannot agree on proposed voir dire, any objections must be brought to the Court’s attention at least two (2) working days prior to trial.
+#+end_quote
+Bring unresolved objections to proposed voir dire to the court at least two working days before trial.
+
+** Obtain prior court approval before raising possible reversible error in criminal cases
+:PROPERTIES:
+:RULE_ID: criminal-reversible-error-approval
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Pretrial Deadlines, Criminal Cases, p. 3
+:END:
+#+begin_quote
+Counsel will not raise possible areas of 609(b) Evidence trial reversible error without prior Court approval
+#+end_quote
+Counsel may not raise possible reversible error in opening statements or witness examination without prior court approval.
+
+** Raise Daubert challenges by the criminal trial deadline
+:PROPERTIES:
+:RULE_ID: criminal-daubert-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Deadlines, Criminal Cases, Motions in Limine, p. 3
+:END:
+#+begin_quote
+Does not include Daubert motions. Challenges Issues before trial pursuant to Daubert shall be made no later than 30 days before trial.
+#+end_quote
+In criminal cases, make Daubert challenges no later than 30 days before trial.
 
 * Verification
