@@ -17,70 +17,73 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This guide explains filing procedures for non-material and material personal identifiers and other confidential information in criminal cases. It distinguishes redacted public copies from unredacted copies filed for court access, and requires alternate service when ECF does not send a notice.
+Criminal filings with non-material identifiers must be redacted, while filings containing material identifiers generally require both a public redacted version and an unredacted version for the court. Material confidential information requires a motion to seal and separate handling of the unredacted filing. Counsel must serve one another outside ECF when service is required.
 
 * Rules
-** Redact non-material identifiers
+** Redact non-material personal identifiers and do not file an unredacted copy
 :PROPERTIES:
-:RULE_ID: redact-nonmaterial-identifiers
+:RULE_ID: criminal-redact-nonmaterial-identifiers
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: *
+:CASE_TYPES: criminal
 :LOCATOR: p. 1
 :END:
 #+begin_quote
-Any document that contains non-material personal data identifiers must be filed in redacted format
+Any document that contains non-material personal data identifiers must be filed in redacted format, as per Federal Rule of Civil Procedure 5.2 and Federal Rule of Criminal Procedure 49.1. The redacted document will be publicly available. Counsel are not required to file an unredacted version of the document.
 #+end_quote
-File documents with non-material personal identifiers in redacted form; an unredacted version is not required.
+The public version is the only version required for non-material identifiers.
 
-** File redacted and unredacted material identifiers
+** File redacted and unredacted versions containing material personal identifiers
 :PROPERTIES:
-:RULE_ID: file-both-material-identifiers
+:RULE_ID: criminal-material-identifiers-both-versions
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: *
+:CASE_TYPES: criminal
 :LOCATOR: p. 1
 :END:
 #+begin_quote
 Any document that contains material personal data identifiers must be filed in redacted and unredacted formats.
 #+end_quote
-File both versions when the identifiers are material; the unredacted copy is not public and no motion to seal is required.
+The redacted version is public; the unredacted copy is not public, and no motion to seal is required for these identifiers.
 
-** Motion to seal material confidential information
+** File a motion to seal material confidential information
 :PROPERTIES:
-:RULE_ID: seal-other-confidential-content
+:RULE_ID: criminal-seal-material-confidential-information
 :TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: motion-brief
-:LOCATOR: p. 1
+:CASE_TYPES: criminal
+:LOCATOR: pp. 1-3
 :END:
 #+begin_quote
 Any document that does not need to be sealed in its entirety but contains some material confidential information must be filed in redacted and unredacted formats, along with a Motion to Seal.
 #+end_quote
-File public redacted and sealed unredacted versions with a motion to seal when material confidential information is included.
+File the public redacted version and submit the unredacted document with the motion to the Clerk’s Office.
 
-** Serve counsel outside ECF
+** Serve criminal counsel outside ECF when service is required
 :PROPERTIES:
-:RULE_ID: criminal-service-outside-ecf
-:TOPIC: other
-:PROPOSED_TOPIC: service-of-sealed-documents
+:RULE_ID: criminal-confidential-filing-service
+:TOPIC: sealing
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: *
+:CASE_TYPES: criminal
 :LOCATOR: p. 2
 :END:
 #+begin_quote
 If service is required, all counsel must be served in a manner other than through ECF.
 #+end_quote
-Because ECF does not send a filing notice in criminal cases, separately serve counsel when service is required.
+The criminal ECF system does not generate a filing notice to counsel of record.
 
 * Verification

@@ -17,55 +17,43 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The guide warns that visual cover-ups can leave sensitive information recoverable. It recommends removing information from the source document or using PDF redaction software that actually removes the content.
+The guide recommends removing sensitive content from the source document or using PDF redaction software. It warns that changing font color, covering paper, or using visual markup tools may conceal text without removing it.
 
 * Rules
-** Redact content from original document
+** Use redaction methods that remove the sensitive content
 :PROPERTIES:
-:RULE_ID: remove-sensitive-content
+:RULE_ID: remove-sensitive-content-when-redacting
 :TOPIC: document-format
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: *
-:LOCATOR: p. 1
-:END:
-#+begin_quote
-redact the content from the original document.
-#+end_quote
-Remove sensitive content from the source rather than covering it visually.
-
-** Use PDF redaction software
-:PROPERTIES:
-:RULE_ID: use-pdf-redaction-software
-:TOPIC: document-format
-:MODALITY: informs
-:SUBJECT: counsel
-:APPLIES_TO: *
+:CASE_TYPES: all
 :LOCATOR: p. 1
 :END:
 #+begin_quote
 The most reliable way to redact sensitive information from a PDF is to use PDF Redaction software.
 #+end_quote
-Use redaction software that removes information rather than merely hiding it.
+For PDFs, the guide recommends using PDF redaction software.
 
-** Do not redact by changing font color
+** Do not rely on font color or overlay tools to redact information
 :PROPERTIES:
-:RULE_ID: avoid-font-color-redaction
+:RULE_ID: avoid-visual-only-redaction
 :TOPIC: document-format
 :MODALITY: prohibits
 :SUBJECT: counsel
 :APPLIES_TO: *
+:CASE_TYPES: all
 :LOCATOR: p. 2
 :END:
 #+begin_quote
-Do not use plain white paper to cover sensitive data when scanning a document.
+Changing the font color
 #+end_quote
-Changing text color to white leaves the information recoverable and is not proper redaction.
+The guide also warns that paper overlays and graphics or commenting tools may leave the information recoverable.
 
 * Verification
