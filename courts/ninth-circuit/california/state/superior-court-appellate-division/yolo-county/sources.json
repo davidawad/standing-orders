@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-yolo",
+  "robots": {
+    "url": "https://www.yolo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.yolo.courts.ca.gov/divisions/appellate-division",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.yolo.courts.ca.gov/divisions/appellate-division",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yolo.courts.ca.gov/general-information/local-rules-news-notices-orders-and-policies",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-clara-levers",
+      "url": "https://www.yolo.courts.ca.gov/general-information/judicial-profiles/judge-levers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-danette-brown",
+      "url": "https://www.yolo.courts.ca.gov/general-information/judicial-profiles/judge-brown",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-samuel-mcadam",
+      "url": "https://www.yolo.courts.ca.gov/general-information/judicial-profiles/judge-mcadam",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-wolk",
+      "url": "https://www.yolo.courts.ca.gov/general-information/judicial-profiles/judge-wolk",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.yolo.courts.ca.gov/general-information/local-rules-news-notices-orders-and-policies",
+      "reason": "The page lists courtwide policy and assignment documents; the available standing case-assignment order governs trial divisions, not the Appellate Division panel."
+    },
+    {
+      "url": "https://www.yolo.courts.ca.gov/sites/default/files/yolo/default/2026-04/Yolo%20Superior%20Court%20Local%20Rules%20Effective%2001-01-2023.pdf",
+      "reason": "Local rules are not a standalone standing/general order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. The Appellate Division page states the four appointed panel members for fiscal year 2026/27. The current orders index was checked; no appellate-panel standing/chambers order is linked. Courtwide assignment order concerns trial-division assignments, so it is outside this appellate-division survey."
+}
