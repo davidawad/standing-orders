@@ -17,13 +17,442 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets firm deadlines and procedures for discovery, motions, pretrial submissions, and trial. It also establishes courtroom conduct, jury, witness, exhibit, and briefing requirements.
 
 * Rules
+** Meet and confer on discovery
+:PROPERTIES:
+:RULE_ID: discovery-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.A.1, p. 2
+:END:
+#+begin_quote
+As soon as all counsel are identified, but in any event no later than receipt of notice of the Preliminary Pretrial Conference, all counsel shall agree on a date for the discovery conference required by Fed. R. Civ. P. 26(f).
+#+end_quote
+Counsel must agree on a Rule 26(f) conference date by the time notice of the preliminary pretrial conference is received.
+** File preliminary discovery plan at least seven days before the conference
+:PROPERTIES:
+:RULE_ID: discovery-plan-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § II.A.2, p. 2
+:END:
+#+begin_quote
+Following the discovery conference, but not less than seven days before the Preliminary Pretrial Conference, the parties shall file the preliminary discovery plan required by Fed. R. Civ. P. 26(f)(3).
+#+end_quote
+The parties must file their discovery plan at least seven days before the preliminary pretrial conference.
+** Make initial disclosures within fourteen days after discovery conference
+:PROPERTIES:
+:RULE_ID: initial-disclosures-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § II.A.3, p. 2
+:END:
+#+begin_quote
+Unless otherwise agreed in the discovery plan, the parties shall make the disclosures required by Fed. R. Civ. P. 26(a)(1) within fourteen days after the discovery conference.
+#+end_quote
+Unless the plan provides otherwise, initial disclosures are due within fourteen days after the conference.
+** Provide issue summary three days before a requested status conference
+:PROPERTIES:
+:RULE_ID: status-conference-issues
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § II.C, p. 3
+:END:
+#+begin_quote
+Any party wishing to address an issue at the status conference shall provide to the Court and the opposing party, no later than three days before the conference, a summary of each issue the party intends to raise.
+#+end_quote
+A party must provide the court and opponent an issue summary at least three days before the conference.
+** Exhaust extrajudicial efforts before filing discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-meet-confer
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.E.1, p. 4
+:END:
+#+begin_quote
+In accordance with S.D. Ohio Civ. R. 37.1, parties shall not file discovery motions (such as motions to compel or motions for protective order regarding discovery disputes) unless and until they have first exhausted all extrajudicial means for resolving their dispute.
+#+end_quote
+Parties must try to resolve discovery disputes in writing and by phone or in person before filing a discovery motion.
+** Request discovery early enough to complete responses by cutoff
+:PROPERTIES:
+:RULE_ID: discovery-request-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.E.2, p. 4
+:END:
+#+begin_quote
+Discovery requests must be made at such time that responses thereto are due before the discovery deadline.
+#+end_quote
+Discovery requests must be served early enough that responses are due before discovery closes.
+** Email jointly proposed protective order to chambers
+:PROPERTIES:
+:RULE_ID: joint-protective-order
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.E.3, p. 4
+:END:
+#+begin_quote
+If the parties jointly seek Court approval of a protective order, no motion need be filed. Instead, they must email a copy of the proposed order to chambers at Hopkins Chambers@ohsd.uscourts.gov.
+#+end_quote
+A joint protective order is submitted by email to chambers without a motion.
+** Request oral argument in writing
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.F.1, p. 5
+:END:
+#+begin_quote
+all motions shall be submitted without oral argument
+#+end_quote
+A party may request argument by stating the required phrase in its motion or opposition; the court decides whether to hold a hearing.
+** Provide hard copies of dispositive motion papers to chambers
+:PROPERTIES:
+:RULE_ID: dispositive-motion-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.F.2, p. 5
+:END:
+#+begin_quote
+Counsel shall submit to Chambers a hard copy of any dispositive motions, oppositions, and replies thereto.
+#+end_quote
+Each party must submit hard copies of its dispositive motion papers to chambers.
+** Keep briefs within twenty pages unless longer briefing is needed
+:PROPERTIES:
+:RULE_ID: brief-page-preference
+:TOPIC: page-limit
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: pages
+:CASE_TYPES: civil
+:LOCATOR: § II.F.4, p. 5
+:END:
+#+begin_quote
+Briefs and/or memoranda in support should not exceed 20 pages. If more than 20 pages are required to brief the issues adequately, no motion is required, but the parties must comply with the requirements set forth in S.D. Ohio Civ. R. 7.2(a)(3).
+#+end_quote
+Briefs should not exceed twenty pages; longer briefs need no motion but must comply with the cited local rule.
+** File notice with dispositive motion against pro se party
+:PROPERTIES:
+:RULE_ID: pro-se-motion-notice
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.F.5, p. 5
+:END:
+#+begin_quote
+Any represented party filing a dispositive motion against a self-represented (pro se) party shall file and serve, in a separate document, a notice that substantially complies with the form attached as Appendix A to this Order.
+#+end_quote
+A represented movant must separately file and serve the specified notice when moving against a self-represented party.
+** Do not file summary judgment motions before discovery closes without leave
+:PROPERTIES:
+:RULE_ID: summary-judgment-timing
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.F.6.a, p. 6
+:END:
+#+begin_quote
+Motions for summary judgment shall not be filed before the close of discovery without leave of Court.
+#+end_quote
+Summary judgment motions require leave if filed before discovery closes.
+** Attach proposed undisputed facts to summary judgment motion
+:PROPERTIES:
+:RULE_ID: summary-judgment-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.F.6.b, p. 6
+:END:
+#+begin_quote
+To the initial brief in support of a motion for summary judgment, the movant must attach a document entitled “Proposed Undisputed Facts” that sets forth, in separately numbered paragraphs, a concise statement of each material fact as to which the movant contends there is no genuine issue to be tried.
+#+end_quote
+The initial summary judgment brief must include a separately numbered proposed facts statement.
+** Attach a response to proposed undisputed facts to opposition
+:PROPERTIES:
+:RULE_ID: summary-judgment-response-facts
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.F.6.b, p. 6
+:END:
+#+begin_quote
+To every brief in opposition to a motion for summary judgment, the opponent must attach a document entitled “Response to Proposed Undisputed Facts” that states, in separately numbered paragraphs corresponding to the paragraphs contained in the movant’s Proposed Undisputed Facts, whether each of the facts asserted by the moving party is admitted or denied.
+#+end_quote
+The opposition must respond paragraph by paragraph to the proposed undisputed facts.
+** Seek leave before filing documents under seal
+:PROPERTIES:
+:RULE_ID: leave-to-seal
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § II.F.7, p. 7
+:END:
+#+begin_quote
+Parties wishing to file documents under seal must first seek leave of Court to do so.
+#+end_quote
+A party must obtain leave before filing documents under seal.
+** Email final pretrial materials seven days before conference
+:PROPERTIES:
+:RULE_ID: final-pretrial-materials
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § II.G, p. 7
+:END:
+#+begin_quote
+At least seven days before the Final Pretrial Conference, counsel shall email to Hopkins Chambers@ohsd.uscourts.gov the following documents:
+#+end_quote
+Counsel must email the joint final pretrial order and joint statement of facts at least seven days before the conference.
+** Bring a settlement-authorized representative to final pretrial conference
+:PROPERTIES:
+:RULE_ID: settlement-authority-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: § II.G, p. 7
+:END:
+#+begin_quote
+Attorneys must bring the party, principal, or agent with full settlement authority to the Final Pretrial Conference.
+#+end_quote
+Counsel must bring a person with full settlement authority.
+** Be present before each trial session and stand for the jury
+:PROPERTIES:
+:RULE_ID: trial-session-attendance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.B, pp. 8-9
+:END:
+#+begin_quote
+The parties and all counsel shall be present at counsel tables during all sessions before the jury is brought into the courtroom and remain at counsel tables until after the jury leaves the courtroom at the end of all sessions.
+#+end_quote
+Parties and counsel must remain at counsel tables throughout each session and stand for the jury’s entrance and exit.
+** Arrive thirty minutes before trial each morning
+:PROPERTIES:
+:RULE_ID: trial-arrival-time
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: minutes
+:CASE_TYPES: civil
+:LOCATOR: § III.B, p. 9
+:END:
+#+begin_quote
+Counsel and the parties shall be present in the courtroom 30 minutes before the Court convenes trial every morning (for example, at 8:30 a.m. if the Court convenes trial at 9:00 a.m.).
+#+end_quote
+Counsel and parties must arrive thirty minutes before trial each morning.
+** Contact courtroom deputy about hearing technology three days in advance
+:PROPERTIES:
+:RULE_ID: hearing-audio-visual-request
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § III.C, p. 9
+:END:
+#+begin_quote
+For hearings other than trial, counsel shall contact the Courtroom Deputy with any audiovisual requests at least three days before the scheduled hearing.
+#+end_quote
+Counsel must notify the deputy about audiovisual needs at least three days before a nontrial hearing.
+** Address the court as Judge or Your Honor
+:PROPERTIES:
+:RULE_ID: address-court
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § III.E, p. 9
+:END:
+#+begin_quote
+Counsel shall address the Court as “Judge” or “Your Honor.”
+#+end_quote
+Counsel must use these forms of address.
+** Do not argue with opposing counsel before the court
+:PROPERTIES:
+:RULE_ID: no-colloquy
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § III.E, p. 9
+:END:
+#+begin_quote
+Colloquy or argument between counsel is not permitted. All remarks should be addressed to the Court.
+#+end_quote
+Counsel must direct remarks to the court, not each other.
+** File jury instructions and verdict forms seven days before conference
+:PROPERTIES:
+:RULE_ID: civil-jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § III.H, p. 10
+:END:
+#+begin_quote
+At least seven days before the Final Pretrial Conference, the parties shall (1) file proposed jury instructions, juror interrogatories, and verdict forms and (2) email copies (in Word format) to the Court at Hopkins Chambers@ohsd.uscourts.gov.
+#+end_quote
+The parties must file the listed proposed jury materials and email Word copies seven days before the conference.
+** Obtain leave before approaching a witness
+:PROPERTIES:
+:RULE_ID: approach-witness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.I, p. 11
+:END:
+#+begin_quote
+Counsel shall conduct their examination from the lectern and shall not approach a witness without first asking leave of the Court.
+#+end_quote
+Counsel must examine from the lectern and ask permission before approaching a witness.
+** Offer and admit an exhibit before displaying it to the jury
+:PROPERTIES:
+:RULE_ID: admit-before-display
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.K, p. 13
+:END:
+#+begin_quote
+An exhibit to be examined or displayed to the jury must be offered and admitted before examination or display.
+#+end_quote
+Counsel may display an exhibit to the jury only after it is offered and admitted.
+** Submit deposition designations fourteen days before trial
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § III.L, p. 13
+:END:
+#+begin_quote
+Counsel must submit to each other their deposition designations at least 14 days before trial.
+#+end_quote
+The parties must exchange deposition designations at least fourteen days before trial.
+** File proposed findings fourteen days before a bench trial
+:PROPERTIES:
+:RULE_ID: bench-trial-findings
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § III.N, p. 14
+:END:
+#+begin_quote
+In a trial to the Court, the parties shall file Proposed Findings of Fact and Conclusions of Law that the parties believe are necessary to be made to support a favorable judgment. These shall be filed 14 days before trial.
+#+end_quote
+In a bench trial, proposed findings and conclusions are due fourteen days before trial.
+** File motions in limine twenty-one days before trial
+:PROPERTIES:
+:RULE_ID: mil-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 21
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: § III.O, p. 14
+:END:
+#+begin_quote
+Except as set forth below and unless otherwise ordered by the Court, motions in limine must be filed and served no later than 21 days before trial.
+#+end_quote
+Motions in limine are due twenty-one days before trial unless an exception or contrary order applies.
+** Do not file motions during trial
+:PROPERTIES:
+:RULE_ID: no-trial-motions
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: § III.P, p. 14
+:END:
+#+begin_quote
+The Court does not permit motions to be filed during trial.
+#+end_quote
+Motions may not be filed during trial; counsel must try to resolve issues and present them orally if needed.
 
 * Verification

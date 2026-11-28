@@ -17,13 +17,282 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The standing order sets criminal discovery, motion, plea, trial, jury, witness, exhibit, and filing procedures. It establishes deadlines for motion papers and trial submissions and specifies courtroom conduct.
 
 * Rules
+** Follow this standing order
+:PROPERTIES:
+:RULE_ID: follow-criminal-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+All attorneys who enter appearances in cases before Judge Hopkins are charged with knowledge of this Standing Order and are obliged to follow it.
+#+end_quote
+Appearing attorneys must know and follow the order.
+** Attend final pretrial conference in person
+:PROPERTIES:
+:RULE_ID: criminal-fptc-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: criminal
+:LOCATOR: § II.A, p. 2
+:END:
+#+begin_quote
+All trial counsel must appear in person at the Final Pretrial Conference.
+#+end_quote
+Trial counsel must appear in person.
+** Hold discovery meeting within one week after arraignment
+:PROPERTIES:
+:RULE_ID: criminal-discovery-meeting
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: weeks
+:CASE_TYPES: criminal
+:LOCATOR: § II.B, p. 2
+:END:
+#+begin_quote
+The discovery meeting shall be held as promptly as possible and no later than one week after arraignment.
+#+end_quote
+The discovery meeting is due within one week after arraignment.
+** File motion to compel within one week after denial
+:PROPERTIES:
+:RULE_ID: criminal-compel-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: weeks
+:CASE_TYPES: criminal
+:LOCATOR: § II.B, p. 2
+:END:
+#+begin_quote
+Motions to compel shall be filed within one week from the date of a party’s denial of the initial discovery request.
+#+end_quote
+A motion to compel is due within one week of denial.
+** File opposition within one week and reply only with leave
+:PROPERTIES:
+:RULE_ID: criminal-briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: weeks
+:CASE_TYPES: criminal
+:LOCATOR: § II.C.1, p. 2
+:END:
+#+begin_quote
+All briefs opposing said motions shall be filed no later than one week after motions are filed. No reply briefs are permitted without leave of the Court.
+#+end_quote
+Oppositions are due within one week; replies require leave.
+** Consult opposing counsel before specified motions
+:PROPERTIES:
+:RULE_ID: pre-motion-consultation
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § II.C.2, p. 2
+:END:
+#+begin_quote
+Before filing any motion relating to bail or detention or any motion for a continuance of any conference, hearing, deadline, or other date scheduled by the Court, the movant’s counsel must consult with counsel for the opposing side and inquire if the party consents to or intends to oppose the motion.
+#+end_quote
+Counsel must consult opposing counsel before filing the specified motions.
+** Move to continue trial in writing at least one week beforehand
+:PROPERTIES:
+:RULE_ID: criminal-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: weeks
+:CASE_TYPES: criminal
+:LOCATOR: § II.C.3, p. 2
+:END:
+#+begin_quote
+Any motion to continue the trial date shall be made in writing at least one week before the trial is scheduled to begin.
+#+end_quote
+A trial continuance motion must be written and made at least one week before trial.
+** Notify court promptly if plea agreement reached
+:PROPERTIES:
+:RULE_ID: plea-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § II.D, p. 2
+:END:
+#+begin_quote
+The parties shall notify the Court promptly if a plea agreement is reached and a change of plea will be scheduled.
+#+end_quote
+The parties must promptly notify the court upon reaching a plea agreement.
+** Address the court as Judge or Your Honor
+:PROPERTIES:
+:RULE_ID: address-court
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § III.D, p. 4
+:END:
+#+begin_quote
+Counsel shall address the Court as “Judge” or “Your Honor.”
+#+end_quote
+Counsel must use these forms of address.
+** Do not argue with opposing counsel
+:PROPERTIES:
+:RULE_ID: no-colloquy
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § III.D, p. 4
+:END:
+#+begin_quote
+Colloquy or argument between counsel is not permitted. All remarks should be addressed to the Court.
+#+end_quote
+Counsel must address remarks to the court rather than opposing counsel.
+** Refer to prospective jurors by seat number, not name
+:PROPERTIES:
+:RULE_ID: juror-identification
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § III.E, p. 5
+:END:
+#+begin_quote
+During jury selection, counsel shall refer to prospective jurors by their seat number and not by name.
+#+end_quote
+Counsel must use juror seat numbers.
+** File proposed jury instructions fourteen days before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § III.G, p. 6
+:END:
+#+begin_quote
+Counsel must file their proposed jury instructions and email a courtesy copy in Microsoft Word to Hopkins_Chambers@ohsd.uscourts.gov at least 14 days before trial.
+#+end_quote
+Counsel must file and email proposed instructions at least fourteen days before trial.
+** Instruct witnesses to answer courteously
+:PROPERTIES:
+:RULE_ID: witness-courtesy
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § III.H, p. 6
+:END:
+#+begin_quote
+In advance of trial, counsel must instruct their witnesses to answer questions with courtesy.
+#+end_quote
+Counsel must instruct witnesses to answer courteously.
+** Obtain permission before approaching a witness
+:PROPERTIES:
+:RULE_ID: approach-witness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § III.H, p. 7
+:END:
+#+begin_quote
+Counsel may not approach a witness without first asking and obtaining the Court’s permission.
+#+end_quote
+Counsel must obtain permission before approaching witnesses.
+** Mark and deliver exhibits seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § III.J, pp. 7-8
+:END:
+#+begin_quote
+Counsel must provide the original and two copies of exhibits to chambers, and one copy to opposing counsel, at least seven days before the commencement of trial.
+#+end_quote
+Counsel must mark exhibits and provide the required copies at least seven days before trial.
+** Submit government witness list seven days before trial
+:PROPERTIES:
+:RULE_ID: government-witness-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § III.K, p. 8
+:END:
+#+begin_quote
+The government must submit a copy of its witness list to the Court’s chambers at least seven days before the commencement of trial.
+#+end_quote
+The government must submit its witness list by this deadline.
+** Submit stipulations three days before trial
+:PROPERTIES:
+:RULE_ID: stipulation-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § III.M, p. 8
+:END:
+#+begin_quote
+Stipulations shall be submitted to the Court at least three days before the commencement of trial, except upon leave of the Court.
+#+end_quote
+Stipulations are due three days before trial unless leave is granted.
+** Obtain prior court approval to extend deadlines
+:PROPERTIES:
+:RULE_ID: criminal-firm-deadlines
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § III.N, p. 8
+:END:
+#+begin_quote
+All deadlines shall be followed unless the parties have obtained prior approval of the Court granting an extension of time.
+#+end_quote
+Court approval is required before extending deadlines.
 
 * Verification
