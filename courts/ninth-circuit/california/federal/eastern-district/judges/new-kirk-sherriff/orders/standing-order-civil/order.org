@@ -17,13 +17,761 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Civil motions must be noticed for hearing, with no date reservation, and counsel must meet and confer before represented-party motions. Briefs are subject to page and formatting limits; discovery motions and certain specified motions go to the assigned magistrate judge. The order sets procedures for emergency relief, ex parte applications, sealing, pretrial filings, trial exhibits, and courtesy copies. It also requires service of the order and asks parties to check the judge's webpage for updates.
 
 * Rules
+** Notice all motions for hearing
+:PROPERTIES:
+:RULE_ID: notice-motions
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:MODIFIES: E.D. Cal. Local Rule 230
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+All motions shall be noticed for hearing.
+#+end_quote
+Notice every motion for hearing.
+
+** No hearing date reservation or clearance required
+:PROPERTIES:
+:RULE_ID: no-date-reservation
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Hearing dates are not reserved. It is not necessary to clear a date prior to scheduling a civil
+#+end_quote
+Parties do not reserve or clear dates before scheduling a civil motion.
+
+** Check webpage for available hearing dates
+:PROPERTIES:
+:RULE_ID: check-hearing-dates
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Court’s website (www.caed.uscourts.gov) for available dates.
+#+end_quote
+Before filing, parties should review the judge's webpage for available dates.
+
+** Comply with Local Rule 230 and applicable notice requirements
+:PROPERTIES:
+:RULE_ID: motion-notice-compliance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:MODIFIES: E.D. Cal. Local Rule 230
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+with Local Rule 230 and all other applicable rules and notice requirements with respect to
+#+end_quote
+Motion practice must follow Local Rule 230 and all other applicable notice rules.
+
+** Indicate request for decision without oral argument
+:PROPERTIES:
+:RULE_ID: indicate-paper-submission-request
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+The parties shall indicate in their papers if they wish to submit any motion for decision
+#+end_quote
+State in the motion papers if a party wants decision without oral argument.
+
+** Request Zoom appearance one week before hearing
+:PROPERTIES:
+:RULE_ID: zoom-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: I.A, p. 2
+:END:
+#+begin_quote
+Gonzales (vgonzales@caed.uscourts.gov) one week prior to the scheduled hearing.
+#+end_quote
+Email the courtroom deputy a Zoom appearance request one week before the hearing.
+
+** Court may decide motions without oral argument
+:PROPERTIES:
+:RULE_ID: court-paper-submission
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:MODIFIES: E.D. Cal. Local Rule 230(g)
+:LOCATOR: I.A, p. 2
+:END:
+#+begin_quote
+Local Rule 230(g), and will so advise the parties by minute order in advance of any noticed
+#+end_quote
+The court may submit a motion without argument and will notify the parties by minute order.
+
+** Notice specified motions before assigned magistrate judge
+:PROPERTIES:
+:RULE_ID: magistrate-designated-motions
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: guardian ad litem, minor compromise, or class certification or decertification motions
+:LOCATOR: I.A, p. 2
+:END:
+#+begin_quote
+Such motions shall be noticed for hearing before the assigned magistrate judge.
+#+end_quote
+Notice guardian ad litem, minor compromise, and class certification or decertification motions before the assigned magistrate judge.
+
+** Use at least 12-point font in briefs
+:PROPERTIES:
+:RULE_ID: brief-font
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 12
+:UNIT: points
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+All briefs must be submitted using a font of no less than 12 pt. size.
+#+end_quote
+Brief text must be at least 12 points.
+
+** Footnotes may be no more than one size smaller than text
+:PROPERTIES:
+:RULE_ID: footnote-font
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+more than one size smaller than the text size.
+#+end_quote
+Footnotes may be at most one point size smaller than the body text.
+
+** Moving and opposition briefs limited to 25 pages absent leave
+:PROPERTIES:
+:RULE_ID: opening-opposition-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 25
+:UNIT: pages
+:CONDITION: without prior leave of court
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+in civil cases shall not exceed 25 pages without prior leave of court.
+#+end_quote
+Moving and opposition briefs and legal memoranda are limited to 25 pages unless leave is granted.
+
+** Reply briefs limited to 15 pages
+:PROPERTIES:
+:RULE_ID: reply-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 15
+:UNIT: pages
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+parties shall not exceed 15 pages.
+#+end_quote
+Moving parties' reply briefs may not exceed 15 pages.
+
+** Page-limit extension requires good cause
+:PROPERTIES:
+:RULE_ID: page-limit-good-cause
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:CONDITION: application to extend brief page limits
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+The Court will grant an application to extend these page
+#+end_quote
+Show good cause to obtain an extension of the page limits.
+
+** No supplemental briefs or sur-replies without leave
+:PROPERTIES:
+:RULE_ID: supplemental-briefs-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: absent prior leave of court
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+No supplemental briefs or sur-replies shall be filed without prior
+#+end_quote
+Do not file supplemental briefs or sur-replies without prior leave.
+
+** Meet and confer before represented-party motion
+:PROPERTIES:
+:RULE_ID: prefiling-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: parties are represented by counsel
+:LOCATOR: I.C, p. 3
+:END:
+#+begin_quote
+Prior to filing a motion in a case in which the parties are represented by counsel, counsel
+#+end_quote
+Counsel must thoroughly discuss the motion's substance and possible resolution before filing.
+
+** Resolve minor procedural matters during conferral
+:PROPERTIES:
+:RULE_ID: resolve-minor-matters
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C, p. 3
+:END:
+#+begin_quote
+proceed to hearing is directed only to those substantive issues requiring resolution by the Court.
+#+end_quote
+Counsel should resolve minor or non-substantive issues during the conference.
+
+** Certify exhausted conferral efforts in notice of motion
+:PROPERTIES:
+:RULE_ID: meet-and-confer-certification
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C, p. 3
+:END:
+#+begin_quote
+A notice of motion shall contain a certification by counsel that meet and confer efforts have
+#+end_quote
+Include a certification and brief summary of exhausted conferral efforts in the notice of motion.
+
+** No tentative rulings are issued
+:PROPERTIES:
+:RULE_ID: no-tentative-rulings
+:TOPIC: oral-argument
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.D, p. 3
+:END:
+#+begin_quote
+Judge Sherriff does not issue tentative rulings.
+#+end_quote
+The judge does not issue tentative rulings.
+
+** Proposed orders generally not required with civil motions
+:PROPERTIES:
+:RULE_ID: proposed-orders-general
+:TOPIC: proposed-orders
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: civil motion set for hearing before Judge Sherriff, except TRO and preliminary injunction motions
+:LOCATOR: I.E, p. 3
+:END:
+#+begin_quote
+before Judge Sherriff, with the exception that proposed orders shall be submitted with motions for
+#+end_quote
+Proposed orders are generally unnecessary for civil motions, but are required for TRO and preliminary injunction motions.
+
+** Submit proposed consent decree and posttrial findings
+:PROPERTIES:
+:RULE_ID: consent-decree-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: seeking a consent decree or following a bench trial
+:LOCATOR: I.E, p. 3
+:END:
+#+begin_quote
+seeking a consent decree shall provide a proposed consent decree, and parties shall submit
+#+end_quote
+Provide a proposed decree when seeking one and proposed findings and conclusions after a bench trial.
+
+** Email required proposed orders as Word documents
+:PROPERTIES:
+:RULE_ID: proposed-order-delivery
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: I.E, p. 3
+:END:
+#+begin_quote
+proposed order shall be submitted in compliance with Local Rule 137(b) and emailed in
+#+end_quote
+Submit required proposed orders under Local Rule 137(b) and email them in Word format to chambers.
+
+** Deliver lengthy ECF filings and manual filings as courtesy copies
+:PROPERTIES:
+:RULE_ID: courtesy-copy-delivery
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: ECF document exceeds 25 pages including attachments, or document is manually filed
+:LOCATOR: I.F, p. 3
+:END:
+#+begin_quote
+(1st floor) clearly marked courtesy copies of all electronically filed documents that exceed 25
+#+end_quote
+Deliver marked courtesy copies of ECF filings over 25 pages and conformed copies of manual filings, in person or overnight.
+
+** Include ECF stamp on ECF courtesy copies
+:PROPERTIES:
+:RULE_ID: courtesy-copy-ecf-stamp
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: courtesy copy of electronically filed document
+:LOCATOR: I.F, p. 3
+:END:
+#+begin_quote
+documents shall include the ECF date/page stamp at the top of each page.
+#+end_quote
+Each page of an ECF courtesy copy must show the ECF date and page stamp at the top.
+
+** Courtesy copies not needed for answers or shorter pleadings
+:PROPERTIES:
+:RULE_ID: courtesy-copy-exemption
+:TOPIC: courtesy-copies
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: answer
+:CONDITION: answers or shorter pleadings
+:LOCATOR: I.F, p. 3
+:END:
+#+begin_quote
+provide courtesy copies of answers or shorter pleadings.
+#+end_quote
+No courtesy copy is required for an answer or shorter pleading.
+
+** Tell delivery service recipient signature is not required
+:PROPERTIES:
+:RULE_ID: delivery-signature-not-required
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: delivering courtesy copies by delivery service
+:LOCATOR: I.F, p. 3
+:END:
+#+begin_quote
+service that the signature of the recipient is not required.
+#+end_quote
+Tell any delivery service that recipient signature is unnecessary.
+
+** Notice discovery motions before assigned magistrate judge
+:PROPERTIES:
+:RULE_ID: discovery-motions-magistrate
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:MODIFIES: E.D. Cal. Local Rule 302(c)
+:LOCATOR: I.G, p. 4
+:END:
+#+begin_quote
+Pursuant to Local Rule 302(c), all discovery motions shall be noticed before the assigned
+#+end_quote
+Notice discovery motions before the assigned magistrate judge unless the court orders otherwise.
+
+** Follow Rules 65 and 231 for emergency relief
+:PROPERTIES:
+:RULE_ID: emergency-relief-rules
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:MODIFIES: Fed. R. Civ. P. 65; E.D. Cal. Local Rule 231
+:LOCATOR: II, p. 4
+:END:
+#+begin_quote
+Parties seeking emergency or provisional relief shall comply with Federal Rule of Civil
+#+end_quote
+Emergency and provisional relief requests must comply with Rule 65 and Local Rule 231.
+
+** Court generally waits 24 hours after service before ruling on TRO
+:PROPERTIES:
+:RULE_ID: tro-response-period
+:TOPIC: ex-parte-and-emergency
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: ex-parte-application
+:CONDITION: TRO application
+:LOCATOR: II, p. 4
+:END:
+#+begin_quote
+for at least twenty-four (24) hours after the party subject to the requested order has been served;
+#+end_quote
+The court typically allows at least 24 hours after service for the responding party to submit papers before ruling.
+
+** Lodge courtesy copies of TRO and preliminary injunction papers
+:PROPERTIES:
+:RULE_ID: emergency-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:CONDITION: papers concerning proposed TRO or preliminary injunction
+:LOCATOR: II, p. 4
+:END:
+#+begin_quote
+courtesy copy with chambers of all papers relating to proposed TROs and preliminary
+#+end_quote
+Lodge filed, conformed copies of all papers concerning a proposed TRO or preliminary injunction.
+
+** Ex parte applications usually submitted without argument
+:PROPERTIES:
+:RULE_ID: ex-parte-paper-submission
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: ex-parte-application
+:CONDITION: unless otherwise notified
+:LOCATOR: III, p. 4
+:END:
+#+begin_quote
+Ex parte applications are typically taken under submission by the Court without oral
+#+end_quote
+Ex parte applications are usually decided without argument.
+
+** Contact deputy and opposing party before ex parte filing
+:PROPERTIES:
+:RULE_ID: ex-parte-advance-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: III, p. 4
+:END:
+#+begin_quote
+opposing party prior to the filing of the ex parte application to advise that such an application is
+#+end_quote
+Before filing, notify the courtroom deputy and opposing party that an ex parte application will be made.
+
+** State whether opposition will be filed
+:PROPERTIES:
+:RULE_ID: ex-parte-opposition-status
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: III, p. 4
+:END:
+#+begin_quote
+In addition, the document(s) must indicate whether an opposition will be filed.
+#+end_quote
+The application documents must say whether an opposition will be filed.
+
+** Support ex parte request with affidavit addressing three matters
+:PROPERTIES:
+:RULE_ID: ex-parte-affidavit
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: III, p. 4
+:END:
+#+begin_quote
+for the issuance of such an order, (2) the inability of the filer to obtain a stipulation for the
+#+end_quote
+The affidavit must explain the need for relief, why a stipulation could not be obtained, and why the request cannot be noticed on the regular calendar.
+
+** Follow Local Rule 233 for administrative relief
+:PROPERTIES:
+:RULE_ID: administrative-relief-procedure
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:MODIFIES: E.D. Cal. Local Rule 233
+:LOCATOR: IV, p. 4
+:END:
+#+begin_quote
+The parties are required to comply with Local Rule 233 when filing miscellaneous
+#+end_quote
+Administrative motions must comply with Local Rule 233.
+
+** Include proposed order with administrative relief motion
+:PROPERTIES:
+:RULE_ID: administrative-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:MODIFIES: E.D. Cal. Local Rule 233(a)
+:LOCATOR: IV, p. 4
+:END:
+#+begin_quote
+procedural requirements set forth in Local Rule 233, including that a motion for administrative
+#+end_quote
+An administrative relief motion must include a proposed order.
+
+** Obtain court approval before sealing or redacting
+:PROPERTIES:
+:RULE_ID: sealing-prior-approval
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: without prior court approval
+:MODIFIES: E.D. Cal. Local Rules 140 and 141
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+No document will be sealed, nor shall a redacted document be filed, without the prior
+#+end_quote
+Do not seal or file a redacted document without prior court approval.
+
+** Direct sealing request to Judge Sherriff for his motion record
+:PROPERTIES:
+:RULE_ID: sealing-request-assignment
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: requested document relates to record on a motion Judge Sherriff will decide
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+on a motion to be decided by Judge Sherriff, the request to seal or redact should be directed to
+#+end_quote
+Send the sealing or redaction request to Judge Sherriff rather than the magistrate judge when it concerns his motion record.
+
+** File electronic notice and email sealing packet
+:PROPERTIES:
+:RULE_ID: sealing-submission
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:MODIFIES: E.D. Cal. Local Rule 141
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+Pursuant to Local Rule 141, a Notice of Request to Seal Document(s) must be filed
+#+end_quote
+Electronically file the notice and email the request, Word proposed order, and covered documents to chambers.
+
+** Send approved sealed documents to filing address
+:PROPERTIES:
+:RULE_ID: approved-sealed-document-delivery
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: request approved and notice of electronic filing of sealing order received
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+the order must be emailed to approvedsealed@caed.uscourts.gov for filing under seal.
+#+end_quote
+After approval and notice, email all covered documents to the designated address for sealed filing.
+
+** Discovery protective orders do not govern public docket sealing
+:PROPERTIES:
+:RULE_ID: protective-order-not-sealing
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+Protective orders covering the discovery phase shall not govern the filing of sealed or
+#+end_quote
+A discovery protective order does not itself authorize sealing or redaction on the public docket.
+
+** Only proponent may request sealing or redaction
+:PROPERTIES:
+:RULE_ID: sealing-proponent
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+redact filed by the proponent of sealing or redaction.
+#+end_quote
+Only the party advocating sealing or redaction may file the request considered by the court.
+
+** Give advance notice when filing opponent's confidential material
+:PROPERTIES:
+:RULE_ID: notice-confidential-material
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: filing includes material opponent identified as confidential and potentially sealable or redactable
+:LOCATOR: V, p. 5
+:END:
+#+begin_quote
+advance of filing to allow for the seeking of an order of sealing or redaction from the Court.
+#+end_quote
+Give the opponent enough advance notice to seek sealing or redaction before filing its confidential material.
+
+** File and email joint pretrial statement 14 days before conference
+:PROPERTIES:
+:RULE_ID: joint-pretrial-statement-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: Judge Sherriff conducts the Final Pretrial Conference
+:MODIFIES: E.D. Cal. Local Rule 281
+:LOCATOR: VI.A, p. 5
+:END:
+#+begin_quote
+Conference and must also be emailed as a Word document to kesorders@caed.uscourts.gov.
+#+end_quote
+File the joint statement 14 days before the conference and email a Word copy to chambers.
+
+** Separate pretrial statements prohibited except for unrepresented party
+:PROPERTIES:
+:RULE_ID: separate-pretrial-statements
+:TOPIC: joint-filings
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CONDITION: unless a party is not represented by counsel
+:LOCATOR: VI.A, p. 5
+:END:
+#+begin_quote
+Separate pretrial statements are not permitted unless a party is not represented by counsel.
+#+end_quote
+The parties must file jointly unless a party is unrepresented.
+
+** Include required topics and six specified clarifications
+:PROPERTIES:
+:RULE_ID: pretrial-statement-content
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:MODIFIES: E.D. Cal. Local Rule 281
+:LOCATOR: VI.A, pp. 5–6
+:END:
+#+begin_quote
+The Joint Pretrial Statement must cover all topics detailed in Local Rule 281, with the
+#+end_quote
+The joint statement must address Local Rule 281 and the order's listed additions: neutral case statement, joint and party exhibit lists, detailed exhibit descriptions, remaining or abandoned issues, and anticipated motions in limine.
+
+** Do not file motions in limine before pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-timing
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: VI.A, p. 6
+:END:
+#+begin_quote
+The parties shall not file motions in limine prior to the pretrial conference.
+#+end_quote
+Wait until after the pretrial conference to file motions in limine.
+
+** Pretrial order sets trial filing deadlines
+:PROPERTIES:
+:RULE_ID: pretrial-order-deadlines
+:TOPIC: pretrial-conference
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: VI.A, p. 6
+:END:
+#+begin_quote
+pretrial conference, the Court will issue a pretrial order that will set deadlines for the filing of
+#+end_quote
+The court's later pretrial order will set deadlines for motions in limine, exhibits, and other trial filings.
+
+** Arrange courtroom technology training before trial
+:PROPERTIES:
+:RULE_ID: courtroom-technology-training
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: VI.C, p. 6
+:END:
+#+begin_quote
+with court information technology staff prior to trial for training on electronic equipment.
+#+end_quote
+Attorneys should arrange pretrial training on courtroom electronic equipment through the courtroom deputy.
+
+** Plaintiff's counsel serves order immediately, or defendant in removal
+:PROPERTIES:
+:RULE_ID: serve-standing-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: plaintiff's counsel serves unless case came by noticed removal, then defendant serves
+:LOCATOR: VIII, p. 7
+:END:
+#+begin_quote
+parties added to the action in the future, unless this case came to the Court by noticed removal, in
+#+end_quote
+Serve the order immediately on all parties, with the defendant serving in a noticed removal.
+
+** Check judge webpage for order or procedure changes
+:PROPERTIES:
+:RULE_ID: check-order-updates
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VIII, p. 7
+:END:
+#+begin_quote
+case, all parties are encouraged to check Judge Sherriff’s page on the website for the Eastern
+#+end_quote
+Before acting, parties are encouraged to check for updates to the standing order and procedures.
 
 * Verification
