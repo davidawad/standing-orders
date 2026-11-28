@@ -17,13 +17,238 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The pilot describes case-management practices for complex civil matters, including pretrial reports and conferences, discovery procedures, motion practice, and trial submissions. It sets procedures for discovery disputes and motion letters, length limits, and deadlines for joint reports and pretrial filings.
 
 * Rules
+** File initial report seven days before initial conference
+:PROPERTIES:
+:RULE_ID: initial-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+No later than 7 days before the initial pretrial conference, the parties shall file an Initial Report that includes the following:
+#+end_quote
+File the joint initial report at least seven days before the initial conference.
+** Lead counsel attend initial pretrial conference
+:PROPERTIES:
+:RULE_ID: initial-conference-lead-counsel
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § I.B.1, p. 2
+:END:
+#+begin_quote
+Lead counsel for each party must attend.
+#+end_quote
+Each party’s lead counsel must attend the initial conference.
+** Stay non-Rule 34 discovery on specified dispositive motion
+:PROPERTIES:
+:RULE_ID: discovery-stay
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.A, p. 4
+:END:
+#+begin_quote
+following service of a motion to dismiss pursuant to Rule 12(b)(6) or 12(c) (if made immediately after the filing of an answer) of the Federal Rules of Civil Procedure, discovery of documents, electronically stored information and tangible things may proceed pursuant to Rule 34 but all other discovery with respect to any claim that is the subject of the motion is stayed pending the Court’s decision on the motion.
+#+end_quote
+Rule 34 production can continue, but other discovery on claims covered by the specified motion is stayed pending decision.
+** Submit nonprivilege discovery disputes in a letter
+:PROPERTIES:
+:RULE_ID: discovery-letter
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § II.B.1, p. 4
+:END:
+#+begin_quote
+a letter of not more than 3 single-spaced pages setting forth its position and certifying that the movant has in good faith conferred or attempted to confer with the party or person failing to make discovery in an effort to obtain it without court action.
+#+end_quote
+The movant must submit a letter of at most three pages and certify a good-faith effort to resolve the dispute.
+** Respond to discovery dispute letter within three business days
+:PROPERTIES:
+:RULE_ID: discovery-response
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:VALUE: 3
+:UNIT: days
+:LOCATOR: § II.B.2, p. 4
+:END:
+#+begin_quote
+The responding party or person may submit a responsive letter of no more than 3 single-spaced pages within 3 business days with a copy to opposing counsel.
+#+end_quote
+The response may be up to three pages and is due within three business days.
+** Limit requests for admission
+:PROPERTIES:
+:RULE_ID: requests-for-admission-limits
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 50
+:UNIT: copies
+:LOCATOR: § II.F, p. 7
+:END:
+#+begin_quote
+a party may serve on any other party no more than 50 requests for admission pursuant to Federal Rule of Civil Procedure 36(a)(1)(A); no such request for admission may exceed 25 words in length;
+#+end_quote
+Absent stipulation or court order, a party may serve up to 50 requests, each no longer than 25 words.
+** Produce subpoenaed material to all parties
+:PROPERTIES:
+:RULE_ID: subpoena-production
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.G, p. 7
+:END:
+#+begin_quote
+the party responsible for issuing and serving the subpoena shall promptly produce them to, or make them available for inspection and copying by, all parties to the action.
+#+end_quote
+The subpoenaing party must promptly share obtained materials with all parties.
+** Request pre-motion conference before covered motion
+:PROPERTIES:
+:RULE_ID: pre-motion-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § III.A.2, p. 8
+:END:
+#+begin_quote
+A party intending to file a motion governed by the preceding paragraph (other than Rule 12(b) motions) must request by letter no longer than 3 single-spaced pages, a pre-motion conference in advance of filing any such motion.
+#+end_quote
+For covered motions other than Rule 12(b) motions, request a conference by a letter of no more than three pages before filing.
+** Pre-motion letter stays motion deadline
+:PROPERTIES:
+:RULE_ID: pre-motion-stay
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.A.3, p. 8
+:END:
+#+begin_quote
+The filing of a pre-motion letter shall automatically stay the time by which the motion must be made.
+#+end_quote
+Filing the pre-motion letter automatically pauses the motion filing deadline.
+** Motion memorandum page limits
+:PROPERTIES:
+:RULE_ID: motion-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § III.B, p. 9
+:END:
+#+begin_quote
+No memorandum of law in support of or in opposition to a motion may exceed 25 pages (double-spaced).
+#+end_quote
+Opening and opposition memoranda are capped at 25 double-spaced pages; replies at 10 pages.
+** File joint preliminary trial report within 14 days
+:PROPERTIES:
+:RULE_ID: preliminary-trial-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: § IV.A, p. 10
+:END:
+#+begin_quote
+Within 14 days after the completion of fact discovery, the parties shall file a Joint Preliminary Trial Report, unless the Court concludes that such a report is not necessary in a particular case,
+#+end_quote
+The parties must file the report within 14 days after fact discovery ends unless excused.
+** File joint final trial report by trial date deadline
+:PROPERTIES:
+:RULE_ID: final-trial-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV.C, p. 11
+:END:
+#+begin_quote
+On the date set at the Case Management Conference, but in any event not later than 28 days preceding the date set for the commencement of the trial, the parties shall file a Joint Final Trial Report,
+#+end_quote
+File the report on the scheduled date and no later than 28 days before trial.
+** File exhibit objections in joint final report
+:PROPERTIES:
+:RULE_ID: exhibit-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § IV.C.3, p. 12
+:END:
+#+begin_quote
+Any objection not included on this list will be deemed waived, other than for good cause shown.
+#+end_quote
+List specific non-relevance objections to expected exhibits in the joint final report or risk waiver.
+** Oppose motions in limine within seven days; no reply absent leave
+:PROPERTIES:
+:RULE_ID: limine-briefing
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief reply-memorandum
+:VALUE: 7
+:UNIT: days
+:LOCATOR: § IV.D.2, p. 13
+:END:
+#+begin_quote
+Opposition to in limine motions must be filed within 7 days; no reply will be allowed absent leave of court.
+#+end_quote
+Oppositions are due within seven days, and replies require leave.
+** Hold final pretrial conference at least seven days before trial
+:PROPERTIES:
+:RULE_ID: final-pretrial-conference
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § IV.E, p. 13
+:END:
+#+begin_quote
+in no event less than 7 days before the commencement
+     of trial, the Court shall hold a Final Pretrial Conference which must be attended
+#+end_quote
+The final conference occurs at least seven days before trial and requires lead trial counsel attendance.
 
 * Verification
