@@ -17,13 +17,209 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order governs criminal cases before Judge Walton, including communications, interpreter services, extensions, sealing, pleas, discovery disclosures, trial conduct, exhibit lists, and sentencing. It establishes disclosure schedules for Brady and Giglio material and deadlines for trial and sentencing submissions.
 
 * Rules
+** Limit chambers contact to stated purposes
+:PROPERTIES:
+:RULE_ID: walton-criminal-chambers-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I
+:END:
+#+begin_quote
+Counsel shall not contact the Court or chambers,
+#+end_quote
+Contact chambers only for the specified procedural inquiries, emergencies, and other listed purposes; include all counsel in communications.
+** Give advance notice of interpreter needs
+:PROPERTIES:
+:RULE_ID: walton-interpreter-notice
+:TOPIC: other
+:PROPOSED_TOPIC: case-procedure
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+ :PROPOSED_TOPIC: interpreter-services
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: I(a)(2)
+:END:
+#+begin_quote
+to notify her that the defendant and/or any witnesses will require interpretive services provided by the Court—this must be done at least ten (10) days in advance of the relevant court proceeding
+#+end_quote
+Notify the courtroom deputy at least 10 days before a proceeding when court interpreter services are needed.
+** File extension motions at least four days ahead with specified details
+:PROPERTIES:
+:RULE_ID: walton-criminal-extension
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: V
+:END:
+#+begin_quote
+any motions for an extension of time shall be filed at least four (4) days prior to the deadline the motion is seeking to extend. All motions for an extension, regardless of when they are filed, must include the following
+#+end_quote
+File extensions at least four days before the deadline absent emergency and include prior extensions, grounds, deadline impact, requested period, and opposing counsel’s position.
+** Provide redacted version with sealing motion
+:PROPERTIES:
+:RULE_ID: walton-criminal-sealing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: VI
+:END:
+#+begin_quote
+when filing a motion for leave to file under seal, the moving party must not only submit the unredacted version that it seeks to file under seal, but also submit a proposed redacted version of the document for public docketing, if possible.
+#+end_quote
+Provide a proposed redacted public version with any sealing motion when possible.
+** Submit plea materials three days before hearing
+:PROPERTIES:
+:RULE_ID: walton-plea-materials
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: VII
+:END:
+#+begin_quote
+At least three (3) days in advance of the hearing, counsel shall submit to the Court the following documents:
+#+end_quote
+Submit the written plea agreement, offense elements, factual proffer, penalty consequences, citizenship-related notice, and any superseding charging document at least three days before the hearing.
+** Disclose known Brady material within two weeks after indictment
+:PROPERTIES:
+:RULE_ID: walton-brady-known
+:TOPIC: other
+:PROPOSED_TOPIC: case-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VIII(1)
+:END:
+#+begin_quote
+Brady Material known to the Government at the time of indictment—other than purely impeachment materials and information required to be produced pursuant to Giglio v. United States and its progeny (“Giglio Material”)—must be produced to defense counsel no later than two weeks following the date of the filing of the indictment
+#+end_quote
+Produce known non-Giglio Brady material within two weeks after indictment, regardless of plea discussions.
+** Disclose later-acquired Brady material promptly and before trial or plea
+:PROPERTIES:
+:RULE_ID: walton-brady-later
+:TOPIC: other
+:PROPOSED_TOPIC: case-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VIII(2)
+:END:
+#+begin_quote
+Brady Material (other than Giglio Material) that becomes known to the Government following filing of the indictment must be disclosed, absent exceptional circumstances, within two weeks of when it becomes known and, in any event, no later than four weeks prior to any trial or guilty plea.
+#+end_quote
+Disclose later-known Brady material within two weeks and no later than four weeks before trial or plea, absent exceptional circumstances.
+** Disclose Giglio material four weeks before trial
+:PROPERTIES:
+:RULE_ID: walton-giglio-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: case-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VIII(3)
+:END:
+#+begin_quote
+Absent exceptional circumstances, Giglio Material must be disclosed four weeks prior to the date of the start of trial.
+#+end_quote
+Disclose Giglio material four weeks before trial; disclose material developed later immediately.
+** Confer before discovery motion
+:PROPERTIES:
+:RULE_ID: walton-criminal-discovery
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: VIII
+:END:
+#+begin_quote
+The Court requires counsel to meet and confer to attempt to resolve all discovery disputes informally. If counsel must file a motion pertaining to a discovery matter, the motion must comply with Local Criminal Rule 16.1.
+#+end_quote
+Confer informally before raising a discovery dispute; follow Local Criminal Rule 16.1 for any motion.
+** Submit new trial issues by 7 a.m. and responses by 8 a.m.
+:PROPERTIES:
+:RULE_ID: walton-trial-issues
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: XI(h)
+:END:
+#+begin_quote
+Each party must notify the Court and the other parties in writing by no later than 7:00 a.m. each day of any issues that the party will ask the Court to resolve before or during that day of trial.
+#+end_quote
+Provide written notice of trial issues by 7 a.m.; the opposing party’s response is due by 8 a.m.
+** Submit exhibit list three days before trial
+:PROPERTIES:
+:RULE_ID: walton-criminal-exhibit-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: XI(l)
+:END:
+#+begin_quote
+all of the parties’ exhibits are to be marked numerically in advance of trial, and the written list of the exhibits along with a brief description of each exhibit must be submitted to the Court and opposing counsel at least three (3) days before the trial commences.
+#+end_quote
+Mark exhibits numerically and provide the list with descriptions to the court and opposing counsel at least three days before trial.
+** Schedule courtroom technology tutorial five days before trial
+:PROPERTIES:
+:RULE_ID: walton-trial-technology
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: XI(n)
+:END:
+#+begin_quote
+Counsel who intend to use the technical equipment in the courtroom shall schedule a tutorial regarding the use of such equipment with the Courtroom Deputy Clerk no later than five (5) days before trial begins, unless they are already familiar with the equipment.
+#+end_quote
+Arrange a courtroom technology tutorial at least five days before trial unless already familiar with the equipment.
+** File sentencing memorandum five days before sentencing
+:PROPERTIES:
+:RULE_ID: walton-sentencing-memo
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:LOCATOR: XII
+:END:
+#+begin_quote
+If counsel intends to submit a written memorandum in aid of sentencing, counsel shall file it with the Court and serve it on opposing counsel at least five (5) days before the scheduled sentencing date.
+#+end_quote
+File and serve any sentencing memorandum at least five days before sentencing.
+** Submit voir dire questions seven days before trial
+:PROPERTIES:
+:RULE_ID: walton-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: Addendum ¶ 1
+:END:
+#+begin_quote
+Proposed voir dire questions must be submitted to the Court at least seven (7) days before the scheduled trial date electronically in Microsoft Word.
+#+end_quote
+Submit voir dire questions electronically in Word at least seven days before trial.
 
 * Verification
