@@ -1,0 +1,95 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "innb",
+  "robots": {
+    "url": "https://www.innb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.innb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innb.uscourts.gov/court-info"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.innb.uscourts.gov/practice-pointers",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innb.uscourts.gov/frequently-asked-questions-concerning-practice-procedure-cases-assigned-judge-grant",
+          "https://www.innb.uscourts.gov/loss-mitigation-program-cases-assigned-judge-grant",
+          "https://www.innb.uscourts.gov/sites/innb/files/2019%20Atty%20Fee%20Awards%20Bar%20Letter.pdf",
+          "https://www.innb.uscourts.gov/content/paul-e-singleton"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8799-james-r-ahler",
+      "url": "https://www.innb.uscourts.gov/content/james-r-ahler",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8801-robert-e-grant",
+      "url": "https://www.innb.uscourts.gov/content/robert-e-grant",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innb.uscourts.gov/frequently-asked-questions-concerning-practice-procedure-cases-assigned-judge-grant",
+          "https://www.innb.uscourts.gov/loss-mitigation-program-cases-assigned-judge-grant"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-e-singleton",
+      "url": "https://www.innb.uscourts.gov/content/paul-e-singleton",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.innb.uscourts.gov/content/paul-e-singleton"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.innb.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.innb.uscourts.gov/sites/innb/files/general-ordes/GO_2000-01.pdf",
+      "reason": "Rescinded pro hac vice admission order."
+    },
+    {
+      "url": "https://www.innb.uscourts.gov/sites/innb/files/general-ordes/GO_2001-03.pdf",
+      "reason": "Chapter 13 trustee expense order, not a practice order for litigants."
+    },
+    {
+      "url": "https://www.innb.uscourts.gov/sites/innb/files/general-ordes/GO_2013-01.pdf",
+      "reason": "Trustee final report notice order, not judge practice procedures."
+    },
+    {
+      "url": "https://www.innb.uscourts.gov/court-info/local-rules-and-orders/local-rules",
+      "reason": "Local rules reference page; those are not standing orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Drupal practice-pointers page groups judge-specific materials. Judge Singleton’s procedures are in a tab on his profile page, so refresh the full HTML page. The general-orders index links filenames under /general-ordes/ (misspelled on the site). robots.txt requests a 10-second crawl delay; set FETCH_DELAY=10."
+}
