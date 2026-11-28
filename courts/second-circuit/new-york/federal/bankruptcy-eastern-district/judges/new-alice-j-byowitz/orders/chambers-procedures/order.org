@@ -17,13 +17,430 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Byowitz’s procedures address hearing scheduling, adjournments, conferences, remote appearances, and filing requirements. They also set deadlines for Chapter 13 oppositions, emergency motions, briefs, proposed orders, discovery disputes, and case agendas.
 
 * Rules
+** Most matters self-scheduled with listed exceptions
+:PROPERTIES:
+:RULE_ID: self-scheduled-exceptions
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: SCHEDULING / OBTAINING A HEARING DATE
+:END:
+#+begin_quote
+Most motions, applications, and other requests for relief are “self-scheduled,” with the exception of the following:
+#+end_quote
+Most matters are self-scheduled unless an exception applies.
+** Request consensual adjournment two business days ahead
+:PROPERTIES:
+:RULE_ID: adjournment-consent-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: days
+:LOCATOR: Adjournments
+:END:
+#+begin_quote
+A party seeking an adjournment on consent may be made by letter or email request to the Courtroom Deputy at AJB_Hearings@nyeb.uscourts.gov at least two business days before the scheduled hearing date.
+#+end_quote
+Send a consensual adjournment request at least two business days before the hearing.
+** Consensual adjournment request includes reason and agreed terms
+:PROPERTIES:
+:RULE_ID: adjournment-consent-details
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Adjournments
+:END:
+#+begin_quote
+The request must state the reason for the adjournment and must attach, in PDF format, a letter setting forth the terms of the agreed adjournment.
+#+end_quote
+State the reason and attach a PDF letter with the agreed terms.
+** Seek nonconsensual adjournment by motion
+:PROPERTIES:
+:RULE_ID: adjournment-nonconsent-motion
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: days
+:LOCATOR: Adjournments
+:END:
+#+begin_quote
+If an adjournment is not consensual, the party seeking the adjournment must proceed by motion, filed at least two business days before the scheduled hearing date
+#+end_quote
+File a motion at least two business days before the hearing for a nonconsensual adjournment.
+** Late adjournment requests are not considered
+:PROPERTIES:
+:RULE_ID: adjournment-late-requests
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Adjournments
+:END:
+#+begin_quote
+Late adjournment requests will not be considered.
+#+end_quote
+Requests made after the specified deadline will not be considered.
+** Docket and serve granted adjournment
+:PROPERTIES:
+:RULE_ID: adjournment-record-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Adjournments
+:END:
+#+begin_quote
+If an adjournment is granted, the party requesting the adjournment must immediately docket a letter or notice in the official CM/ECF record regarding the adjournment, setting out the date and time to which the hearing has been adjourned
+#+end_quote
+Immediately docket a notice with the new date and time when an adjournment is granted.
+** File settlement adjournment request 24 hours before hearing
+:PROPERTIES:
+:RULE_ID: settlement-adjournment-24h
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 24
+:UNIT: hours
+:LOCATOR: Settlements
+:END:
+#+begin_quote
+The letter requesting must be filed on the CM/ECF system no later than 24 hours before the hearing.
+#+end_quote
+File the settlement adjournment request at least 24 hours before the hearing.
+** Appear in person to announce settlement within 24 hours
+:PROPERTIES:
+:RULE_ID: settlement-within-24h-appearance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Settlements
+:END:
+#+begin_quote
+If a settlement is reached within 24 hours of the hearing, one of the parties must appear at the hearing in person to announce the settlement.
+#+end_quote
+One party must attend in person to announce a settlement reached within 24 hours.
+** Conference request letter limited to two pages
+:PROPERTIES:
+:RULE_ID: conference-letter-two-pages
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 2
+:UNIT: pages
+:LOCATOR: CONFERENCES
+:END:
+#+begin_quote
+The letter, no longer than two pages, must include the reason for the conference.
+#+end_quote
+Give the reason in a request letter of no more than two pages.
+** Respond to conference request within 24 hours
+:PROPERTIES:
+:RULE_ID: conference-response-24h
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 24
+:UNIT: hours
+:LOCATOR: CONFERENCES
+:END:
+#+begin_quote
+Parties wishing to respond to the request shall do so within 24 hours with a similar letter filed on the CM/ECF System.
+#+end_quote
+File a similar response within 24 hours.
+** Hearings are in person except stated exceptions
+:PROPERTIES:
+:RULE_ID: hearing-in-person-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: REMOTE AND IN-PERSON PROCEEDINGS
+:END:
+#+begin_quote
+Except as set forth below, all hearings shall be held in person in Judge Byowitz’ courtroom.
+#+end_quote
+Appear in person unless an exception applies.
+** Request videoconference permission 48 hours ahead
+:PROPERTIES:
+:RULE_ID: video-request-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 48
+:UNIT: hours
+:LOCATOR: Requests to appear by videoconference
+:END:
+#+begin_quote
+For all hearings, except for trials and evidentiary hearings, the Court will consider requests to appear by videoconference if a party requests permission from the Courtroom Deputy by email at AJB_Hearings@nyeb.uscourts.gov, at least 48 hours prior to the hearing, stating the reason that the party seeks to appear via videoconference.
+#+end_quote
+Request permission and state the reason at least 48 hours before the hearing.
+** All participants register for hearings
+:PROPERTIES:
+:RULE_ID: hearing-registration
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: MANDATORY REGISTRATION FOR HEARINGS THROUGH ECOURT APPEARANCES
+:END:
+#+begin_quote
+Regardless of whether a hearing is by telephone, videoconference, or in person, all hearing participants must register with eCourt Appearances in advance of every appearance. Registration for eCourt Appearances is required by attorneys and non-attorneys.
+#+end_quote
+Register in advance for every hearing, regardless of format.
+** Do not share remote access details with unregistered people
+:PROPERTIES:
+:RULE_ID: hearing-links-no-share
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: MANDATORY REGISTRATION FOR HEARINGS THROUGH ECOURT APPEARANCES
+:END:
+#+begin_quote
+SHARING VIDEO LINKS OR DIAL-IN NUMBERS WITH THOSE WHO HAVE NOT REGISTERED WITH eCOURT APPEARANCES IS PROHIBITED.
+#+end_quote
+Do not share hearing links or dial-in numbers with unregistered users.
+** Chapter 13 dismissal opposition due 72 hours before hearing
+:PROPERTIES:
+:RULE_ID: chapter13-dismissal-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 72
+:UNIT: hours
+:LOCATOR: DEADLINE TO OPPOSE CHAPTER 13 TRUSTEE’S MOTION TO DISMISS
+:END:
+#+begin_quote
+All papers in opposition to the Chapter 13 Trustee’s motion to dismiss must be filed and transmitted so as to be received by the Chapter 13 Trustee at least 72 hours in advance of the scheduled hearing.
+#+end_quote
+Ensure the trustee receives opposition papers at least 72 hours before hearing.
+** Email emergency motions immediately after docketing
+:PROPERTIES:
+:RULE_ID: emergency-motion-email
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ORDERS TO SHOW CAUSE / EMERGENCY MOTIONS
+:END:
+#+begin_quote
+Immediately after docketing the motion or application, the movant must email the motion to Judge Byowitz’ Courtroom Deputy at AJB_Hearings@nyeb.uscourts.gov.
+#+end_quote
+Email the motion to the courtroom deputy immediately after docketing.
+** Attach proposed emergency hearing order in Word
+:PROPERTIES:
+:RULE_ID: emergency-order-word
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ORDERS TO SHOW CAUSE / EMERGENCY MOTIONS
+:END:
+#+begin_quote
+A proposed order scheduling hearing in Microsoft Word Document format should be attached to the email.
+#+end_quote
+Attach the proposed scheduling order in Word format.
+** Submit proposed orders before hearing
+:PROPERTIES:
+:RULE_ID: proposed-orders-before-hearing
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: SUBMISSION OF ORDERS
+:END:
+#+begin_quote
+Unless otherwise provided by the Court, proposed orders must be submitted via the CM/ECF system in Microsoft Word Document format, with any exhibits or attachments in PDF format, prior to the hearing date.
+#+end_quote
+Submit proposed orders in Word format, with PDF exhibits, before the hearing.
+** Submit post-hearing order within 14 calendar days
+:PROPERTIES:
+:RULE_ID: post-hearing-order-14-days
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 14
+:UNIT: days
+:LOCATOR: SUBMISSION OF ORDERS
+:END:
+#+begin_quote
+if the proposed order is not settled or submitted, with a Microsoft Word Document copy filed on the CM/ECF system, within 14 calendar days of the hearing on the motion or such other time as ordered by the Court.
+#+end_quote
+Submit the proposed order within 14 calendar days or the court’s alternative deadline.
+** Moving and responsive briefs limited to 30 pages; replies 15
+:PROPERTIES:
+:RULE_ID: brief-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 30
+:UNIT: pages
+:LOCATOR: FORMS AND CONTENTS OF BRIEFS
+:END:
+#+begin_quote
+Except as permitted by the Court, moving and responsive briefs shall be no more than 30 pages in length. Reply briefs shall be no more than 15 pages, exclusive of the table of contents and table of authorities.
+#+end_quote
+Moving and responsive briefs are limited to 30 pages and replies to 15 pages.
+** Briefs searchable and formatted as specified
+:PROPERTIES:
+:RULE_ID: brief-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: FORMS AND CONTENTS OF BRIEFS
+:END:
+#+begin_quote
+Unless ordered otherwise, briefs and motions with embedded argument and citations shall be submitted in text searchable format and, if 10 pages or longer, shall include a table of contents, headings, and a table of authorities. All memoranda shall be double-spaced 12-point font with 1” margins.
+#+end_quote
+Use searchable text and the specified tables and formatting.
+** Email first-day hearing request with case and motion details
+:PROPERTIES:
+:RULE_ID: first-day-motion-hearing-email
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: FIRST DAY MOTIONS
+:END:
+#+begin_quote
+Please include in the subject section of the email that the email pertains to first day motions and the case number(s); please include in the body of the email the date/time the hearing is being requested. Please include in the email either a copy of the motions for which a hearing is being requested or a listing of such motions by docket number.
+#+end_quote
+Include the case numbers, requested time, and motions or docket numbers in the email.
+** Submit written testimony three business days before hearing
+:PROPERTIES:
+:RULE_ID: written-testimony-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 3
+:UNIT: days
+:LOCATOR: EVIDENTIARY HEARINGS AND TRIALS
+:END:
+#+begin_quote
+Such sworn written statements shall be exchanged by the parties and submitted to Chambers no later than three business days before the hearing or trial.
+#+end_quote
+Exchange and submit sworn statements at least three business days before the hearing or trial.
+** Request and attempt discovery conference before motion
+:PROPERTIES:
+:RULE_ID: discovery-motion-prerequisite
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: DISCOVERY DISPUTES
+:END:
+#+begin_quote
+discovery motions in an adversary proceeding may not be filed until the parties have (i) conferred to attempt to resolve the dispute and (ii) requested a discovery conference with the Court that either was denied or which conference did not resolve the dispute.
+#+end_quote
+Confer and request a court conference before filing an adversary discovery motion.
+** CNO may be filed after 48 hours without objection
+:PROPERTIES:
+:RULE_ID: cno-48-hours
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 48
+:UNIT: hours
+:LOCATOR: UNOPPOSED MOTIONS / CERTIFICATES OF NO OBJECTION
+:END:
+#+begin_quote
+If a motion has been filed, appropriate notice has been given, and no objection, responsive pleading, or request for adjournment respecting the motion has been filed or received by the movant within 48 hours after the objection deadline, the movant may file a certificate of no objection (CNO).
+#+end_quote
+A CNO may be filed after 48 hours without objection, response, or adjournment request.
+** File agenda when six or more matters are scheduled
+:PROPERTIES:
+:RULE_ID: chapter11-agenda-six-items
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 24
+:UNIT: hours
+:LOCATOR: AGENDAS
+:END:
+#+begin_quote
+In Chapter 11 cases where six or more matters are scheduled for the same hearing date, counsel for the debtor(s) shall file with the Court no less than 24 hours in advance of the hearing an agenda
+#+end_quote
+File an agenda at least 24 hours before a Chapter 11 hearing with six or more matters.
+** Order caption matches docket
+:PROPERTIES:
+:RULE_ID: order-caption-match
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: FORM ORDERS
+:END:
+#+begin_quote
+Captions must conform to the caption of the case on the docket. Include middle initials, a/k/a, f/k/a, aliases, and punctuation as they appear on the case docket.
+#+end_quote
+Match the docket caption, including names and punctuation.
+** Do not put attorney names or address above caption
+:PROPERTIES:
+:RULE_ID: order-no-attorney-address
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: FORM ORDERS
+:END:
+#+begin_quote
+Do not insert attorney names or addresses above the caption box.
+#+end_quote
+Omit attorney names and addresses above the caption box.
 
 * Verification
