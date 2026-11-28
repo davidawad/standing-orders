@@ -45,6 +45,11 @@
       "role": "court-orders-index",
       "url": "https://www.nmb.uscourts.gov/court-info/local-rules-and-orders/general-orders?page=1",
       "read": {"kind": "links", "match": "^https://www\\.nmb\\.uscourts\\.gov/sites/default/files/general-ordes/.*\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nmb.uscourts.gov/online-manual/submit-proposed-order",
+      "read": {"kind": "links", "match": "^/online-manual/(formatting-orders-submit-e-orders|create-4-inch-margin-e-orders|submit-order-relating-document-e-orders|submit-order-no-related-document-e-orders|replacing-order-submitted-e-orders|check-status-proposed-e-order)$"}
     }
   ],
   "ignored": [
@@ -52,7 +57,7 @@
     {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/subchapterv-chart.pdf", "reason": "Educational reference chart, not an order or practice procedure."},
     {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/Computation_Objection_Period.pdf", "reason": "Educational explanation of deadline computation, not a court procedure."},
     {"url": "https://www.nmb.uscourts.gov/sites/default/files/generalchambers/20_reasons_orders_ret.pdf", "reason": "Clerk's filing guidance, not an order or practice procedure."},
-    {"url": "https://www.nmb.uscourts.gov/sites/default/files/online_atty_manual/Submitting_Proposed_Orders_via_E-Orders_in_CM_ECF.htm", "reason": "The court's link returns HTTP 404; document unavailable at survey time."},
+    {"url": "https://www.nmb.uscourts.gov/sites/default/files/online_atty_manual/Submitting_Proposed_Orders_via_E-Orders_in_CM_ECF.htm", "reason": "The legacy link returns HTTP 404; its current replacement is the Proposed Orders section of the court's online manual, which is included in this recipe."},
     {"url": "https://www.nmb.uscourts.gov/judges-info/general-chambers-procedures/appeartelephone", "reason": "Boilerplate language for hearing notices, rather than a separate procedure."},
     {"url": "https://www.nmb.uscourts.gov/judges-info/general-chambers-procedures/appearconf", "reason": "Boilerplate language for conference-call hearing notices, rather than a separate procedure."},
     {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/12016819622.pdf", "reason": "Administrative order about non-practice subject (23-MC-00004-18)."},
@@ -65,5 +70,5 @@
     {"url": "https://www.nmb.uscourts.gov/sites/default/files/general-ordes/stdorderbms.pdf", "reason": "Administrative order authorizing panel trustees."}
   ],
   "needs_browser": false,
-  "quirks": "The site is Drupal and robots.txt requests a 10-second crawl delay. The current judges menu lists only Chief Judge Jacobvitz; David Thuma's judge page is a memorial notice, and the court's May 9, 2025 news notice records his death. General Chambers' Procedures is a single expandable index that says its procedures apply in all cases; order PDFs and practice pages are direct links, while recommended forms and educational references are mixed into the same index. General and Administrative Orders is paginated, with links under the misspelled general-ordes path. The index also contains old administrative, closure, and shutdown orders."
+  "quirks": "The site is Drupal and robots.txt requests a 10-second crawl delay. The current judges menu lists only Chief Judge Jacobvitz; David Thuma's judge page is a memorial notice, and the court's May 9, 2025 news notice records his death. General Chambers' Procedures is a single expandable index that says its procedures apply in all cases; order PDFs and practice pages are direct links, while recommended forms and educational references are mixed into the same index. The legacy E-Orders document link returns 404; its current Proposed Orders section and linked procedure pages are under /online-manual/. General and Administrative Orders is paginated, with links under the misspelled general-ordes path. The index also contains old administrative, closure, and shutdown orders."
 }
