@@ -18,13 +18,313 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Milling requires counsel to prepare a joint pretrial document and attend the final pretrial conference ready for trial. The order sets requirements for settlement discussions, the conference submission, jury materials, depositions, witnesses, damages, and exhibits; violations may lead to sanctions.
 
 * Rules
+** Joint pretrial document filed seven days before conference
+:PROPERTIES:
+:RULE_ID: joint-document-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § 1
+:END:
+#+begin_quote
+Counsel shall confer and shall jointly prepare a single Joint Pretrial Document in the form attached, which must be filed with the Clerk of Court at least seven (7) calendar days before the Final Pretrial Conference.
+#+end_quote
+Joint pretrial document filed seven days before conference.
+
+** Joint preparation requires good-faith agreement efforts
+:PROPERTIES:
+:RULE_ID: joint-preparation-good-faith
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+“Joint preparation” entails that counsel affirmatively and in good faith attempt to reach agreement on each of the matters required by this Standing Order to be addressed in the Joint Pretrial Document.
+#+end_quote
+Joint preparation requires good-faith agreement efforts.
+
+** Note disagreements and whether a ruling could help
+:PROPERTIES:
+:RULE_ID: record-disagreements
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Matters of good-faith disagreement should be so noted in the Joint Pretrial Document, and should be accompanied by a statement as to whether any specific rulings by the Court on those matters might facilitate the conduct of the trial or ongoing settlement negotiations.
+#+end_quote
+Note disagreements and whether a ruling could help.
+
+** Attendance at pretrial conference is mandatory
+:PROPERTIES:
+:RULE_ID: mandatory-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 2
+:END:
+#+begin_quote
+Participation at the Final Pretrial Conference is mandatory. At least one attorney of record for each party (or, in the case of a pro se party, the party himself or herself) must be physically present at the conference, unless alternative arrangements are made and approved by the Court in advance.
+#+end_quote
+Attendance at pretrial conference is mandatory.
+
+** Additional counsel attendance not required absent order
+:PROPERTIES:
+:RULE_ID: additional-counsel-attendance
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 2
+:END:
+#+begin_quote
+Additional counsel may attend, but are not required to do so unless otherwise ordered in a particular case.
+#+end_quote
+Additional counsel attendance not required absent order.
+
+** Meaningful settlement discussions within 30 days before conference
+:PROPERTIES:
+:RULE_ID: settlement-discussions
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § 3
+:END:
+#+begin_quote
+Counsel shall confer and engage in meaningful settlement discussions within 30 days prior to the Final Pretrial Conference. Merely making a single settlement demand or offer, with no further discussions between the parties, is not sufficient.
+#+end_quote
+Meaningful settlement discussions within 30 days before conference.
+
+** Be prepared to discuss negotiations and ADR
+:PROPERTIES:
+:RULE_ID: settlement-status
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 3
+:END:
+#+begin_quote
+At the Final Pretrial Conference, counsel must be prepared to discuss with the Court the status of those settlement negotiations, and whether any method of Alternative Dispute Resolution may be beneficial to resolving the action before trial.
+#+end_quote
+Be prepared to discuss negotiations and ADR.
+
+** Case statement limited to one page and jury-readable
+:PROPERTIES:
+:RULE_ID: case-statement-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: pages
+:ANCHOR: 
+:RELATION: 
+:LOCATOR: § 4
+:END:
+#+begin_quote
+A brief statement of the action (no more than one page), providing a broad overview of the basic facts and nature of the dispute. The Court will read this statement to the venire during jury selection to qualify prospective jurors as to the events giving rise to the lawsuit; therefore, it should be written so as to be understandable by a typical juror.
+#+end_quote
+Case statement limited to one page and jury-readable.
+
+** List elements and agreed and disputed facts per claim or defense
+:PROPERTIES:
+:RULE_ID: claims-facts-elements
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 4
+:END:
+#+begin_quote
+For each claim or affirmative defense asserted: (1) a listing of its legal elements derived from the pattern jury instructions or applicable and controlling case law; (2) a statement of the agreed facts specifically related to that claim or defense; and (3) a statement of the disputed facts specifically related to the claim or defense.
+#+end_quote
+List elements and agreed and disputed facts per claim or defense.
+
+** Do not submit legal memorandum in claims section
+:PROPERTIES:
+:RULE_ID: no-legal-memorandum
+:TOPIC: pretrial-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Parties should not submit a legal memorandum, but should instead present a simple statement of the legal elements, with citations to supporting authority.
+#+end_quote
+Do not submit legal memorandum in claims section.
+
+** State requested jury size; default eight if no agreement
+:PROPERTIES:
+:RULE_ID: jury-size
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+the parties shall include a statement of their position with regard to the number of jurors they request be selected. If the parties are unable to agree, the Court will cause a jury of eight (8) to be selected.
+#+end_quote
+State requested jury size; default eight if no agreement.
+
+** Voir dire questions limited to 20 per party
+:PROPERTIES:
+:RULE_ID: voir-dire-limit
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Each party shall be limited to twenty (20) questions.
+#+end_quote
+Voir dire questions limited to 20 per party.
+
+** Joint agreed jury instructions due seven days before trial by email
+:PROPERTIES:
+:RULE_ID: instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 4
+:END:
+#+begin_quote
+No later than seven (7) calendar days prior to trial, the parties shall submit to chambers
+#+end_quote
+Joint agreed jury instructions due seven days before trial by email.
+
+** Motions in limine substantially final by conference
+:PROPERTIES:
+:RULE_ID: motions-in-limine-prepared
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Because of the tight time frames involved, it is expected that counsel will have their motions in limine researched, drafted and in substantially final form by the time of the conference.
+#+end_quote
+Motions in limine substantially final by conference.
+
+** Designate deposition excerpts by page and line; exclude impeachment-only
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+A list designating by page and line those relevant portions of depositions which any party wishes read at trial, not including excerpts whose sole purpose is impeachment.
+#+end_quote
+Designate deposition excerpts by page and line; exclude impeachment-only.
+
+** Written deposition objections submitted with joint document
+:PROPERTIES:
+:RULE_ID: deposition-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+All objections to any such testimony shall be made in writing and submitted with the Joint Pretrial Document.
+#+end_quote
+Written deposition objections submitted with joint document.
+
+** Exchange trial exhibits for inspection 14 days before conference
+:PROPERTIES:
+:RULE_ID: exhibits-inspection
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Each party shall furnish opposing counsel, for copying and inspection, all exhibits which are to be offered in evidence, no later than 14 days before the Final Pretrial Conference.
+#+end_quote
+Exchange trial exhibits for inspection 14 days before conference.
+
+** State nature of exhibit objections; unobjected exhibits deemed admitted
+:PROPERTIES:
+:RULE_ID: exhibit-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Objections to exhibits shall be noted in the Joint Pretrial Document, setting forth the nature of the objection. All exhibits to which there is no objection shall be deemed admitted.
+#+end_quote
+State nature of exhibit objections; unobjected exhibits deemed admitted.
+
+** Action must be ready for trial at conference
+:PROPERTIES:
+:RULE_ID: trial-readiness
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 5
+:END:
+#+begin_quote
+Counsel are reminded that the action is to be ready for trial at the time of the Final Pretrial Conference. Submission of the Joint Pretrial Document should mark the conclusion, not the commencement, of the parties’ trial preparations.
+#+end_quote
+Action must be ready for trial at conference.
+
+** Noncompliance or absence may result in sanctions
+:PROPERTIES:
+:RULE_ID: sanctions-noncompliance
+:TOPIC: pretrial-conference
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: § 6
+:END:
+#+begin_quote
+Failure to comply with the provisions of this Order or to attend the Final Pretrial Conference may result in the following sanctions pursuant to Fed.R.Civ.P. 16(f): (a) dismissal of the action for failure to prosecute, if such failure occurs on the part of the plaintiff; (b) entry of default judgment if such failure occurs on the part of the defendant, or (c) any other action as deemed appropriate by the Court.
+#+end_quote
+Noncompliance or absence may result in sanctions.
 
 * Verification
