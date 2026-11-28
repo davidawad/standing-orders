@@ -17,13 +17,209 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These criminal standing orders set motion, discovery, pretrial, trial, and sentencing procedures. They specify document formatting, continuance practice, sealing, expert disclosures, and trial submissions.
 
 * Rules
+** Substantive ex parte communications prohibited
+:PROPERTIES:
+:RULE_ID: no-substantive-ex-parte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II, p. 1
+:END:
+#+begin_quote
+Except in connection with a mediation, ex parte, substantive communication with the Court or its staff is strictly prohibited.
+#+end_quote
+Substantive ex parte communications are prohibited except in connection with mediation.
+** Briefs limited to twenty pages
+:PROPERTIES:
+:RULE_ID: brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: V, p. 2
+:END:
+#+begin_quote
+All briefs and/or memoranda in any action before this Judge are subject to a twentv-paae limit.
+#+end_quote
+Briefs and memoranda are limited to twenty pages without leave.
+** Motions and memoranda filed together
+:PROPERTIES:
+:RULE_ID: motion-and-brief
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: V, p. 2
+:END:
+#+begin_quote
+Motions and the memoranda in support or opposition to such motions shall be filed as one submission on the docket.
+#+end_quote
+File the motion with its supporting or opposing memorandum as one docket submission.
+** Continuance motion filed seven days before trial
+:PROPERTIES:
+:RULE_ID: continuance-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Continuance, p. 3
+:END:
+#+begin_quote
+A motion to continue any hearing or to continue the trial date shall be made in writing and filed on the docket at least seven (7) days prior to the scheduled trial date.
+#+end_quote
+File a written continuance motion at least seven days before trial.
+** Sealing requires leave by docket motion
+:PROPERTIES:
+:RULE_ID: sealing-leave
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Sealing, p. 3
+:END:
+#+begin_quote
+Parties wishing to file documents under seal must first seek leave of Court to do so by way of a motion filed on the docket.
+#+end_quote
+Seek leave by docketed motion before filing under seal.
+** Email sealing motion and document for in-camera review
+:PROPERTIES:
+:RULE_ID: sealing-email
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Sealing, p. 3
+:END:
+#+begin_quote
+Counsel shall email a copy of the motion to seal and a copy of the document for in-camera review to watson_chambers@ohsd. uscourts. gov.
+#+end_quote
+Email chambers copies of the sealing motion and proposed sealed document for in-camera review.
+** Daubert motion filed separately twent da s before pretrial conference
+:PROPERTIES:
+:RULE_ID: daubert-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Daubert Motions, p. 4
+:END:
+#+begin_quote
+any such motion addressed to the admissibility of expert testimony under Daubert v. Merrell Dow Pharmaceuticals, Inc., 113 S. Ct. 2786 (1993) and Federal Rule of Evidence 702, shall be filed separately and at least twent da s prior to the final pretrial conference.
+#+end_quote
+File Daubert motions separately at least twent da s before the final pretrial conference.
+** Daubert response due ten days after motion
+:PROPERTIES:
+:RULE_ID: daubert-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Daubert Motions, p. 4
+:END:
+#+begin_quote
+Responses are due ten days after the motion is filed.
+#+end_quote
+Responses are due within ten days.
+** Daubert replies prohibited absent court order
+:PROPERTIES:
+:RULE_ID: daubert-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: Daubert Motions, p. 4
+:END:
+#+begin_quote
+Replies are not permitted unless ordered by the Court.
+#+end_quote
+Replies require court order.
+** Joint final pretrial order and jury facts statement filed
+:PROPERTIES:
+:RULE_ID: joint-pretrial
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: VI, p. 5
+:END:
+#+begin_quote
+The parties must submit a joint proposed Final Pretrial Order and a joint statement of facts to be read to the jury prior to the FPTC. The joint proposed Final Pretrial Order and the joint statement of facts shall be filed on the docket.
+#+end_quote
+Submit and docket the joint proposed pretrial order and joint statement before the conference.
+** Government discloses Rule 16 materials within ten days of request
+:PROPERTIES:
+:RULE_ID: rule16-disclosure
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: VI, p. 6
+:END:
+#+begin_quote
+Upon a defendant’s request, the Government must disclose all information required by Federal Rule of Criminal Procedure 16(a) within ten (10) days of the defendant’s request.
+#+end_quote
+The Government must disclose Rule 16(a) information within ten days of request.
+** Government expert disclosures thirty days before pretrial conference
+:PROPERTIES:
+:RULE_ID: expert-disclosure
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: VI, p. 6
+:END:
+#+begin_quote
+the Government must disclose to the defendant all information required by Rule 16(a)(1)(G)(iii) as to its expert witnesses at least thirty (30) days prior to the FPTC.
+#+end_quote
+Disclose the required expert information at least thirty days before the final pretrial conference.
+** Sentencing memoranda filed five days before sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-memo
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 5
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: VIII, p. 9
+:END:
+#+begin_quote
+Sentencing Memoranda must be filed on the docket at least five days prior to sentencing.
+#+end_quote
+File sentencing memoranda at least five days before sentencing.
 
 * Verification
