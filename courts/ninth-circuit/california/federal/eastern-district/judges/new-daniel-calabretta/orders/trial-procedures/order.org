@@ -17,13 +17,240 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Civil and criminal jury trials use separate jury sizes, selection procedures, and instruction
+timing. Parties must follow the court's process for jury instructions, including joint filings,
+objections, and requests for additional instructions.
 
 * Rules
+** Civil jury has eight jurors, no alternates; deviation requires motion
+:PROPERTIES:
+:RULE_ID: civil-jury-size
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: deviation by motion
+:LOCATOR: I.A
+:END:
+#+begin_quote
+The jury will consist of 8 jurors with no alternate jurors. Any
+request to deviate from this format must be made by motion.
+#+end_quote
+The civil jury ordinarily has eight members and no alternates; move to change that format.
+
+** Civil jury selection uses 16-person box and court-controlled additional voir dire
+:PROPERTIES:
+:RULE_ID: civil-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:CONDITION: 20 minutes per side typically; challenges for cause outside jury presence; refill if fewer than 14 remain and question new jurors
+:LOCATOR: I.A
+:END:
+#+begin_quote
+The box will be filled with 16 potential jurors. At the Court’s discretion, each side will typically be given 20 minutes to conduct additional voir dire after the Court performs an initial voir dire questioning. Following attorney voir dire, the Court will hear challenges for cause at sidebar or outside the presence of the jury. If fewer than 14 potential jurors remain in the box after challenges for cause are finished, the Court will refill the box until it contains 14 potential jurors. The Court will then inquire about the new potential jurors’ responses to questions asked by the Court during initial voir dire. Attorneys for all parties will then be permitted to briefly conduct additional voir dire only as to any new jurors.
+#+end_quote
+The court starts with 16, usually gives each side 20 minutes, hears cause challenges privately, and may refill to 14 and allow brief questions of new jurors.
+
+** Civil parties receive three peremptory strikes with sequential pass and strike procedures
+:PROPERTIES:
+:RULE_ID: civil-peremptories
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 3
+:UNIT: copies
+:CONDITION: parties may strike or pass, resume strikes after opponent strikes, other side may use at most two additional when one side exhausts; jury empaneled once all pass or exhaust
+:LOCATOR: I.A
+:END:
+#+begin_quote
+Each party will be given 3 preemptory challenges. When using preemptory challenges, parties may choose to strike one of the 8 potential jurors who would otherwise be empaneled or to pass to the other party. If a party passes and the opposing party chooses to strike another juror, the party that passed may then resume using their strikes. Where one party has exercised all of its strikes and the other party has strikes remaining, the other party may only exercise two additional strikes. When all parties pass or no longer have strike available, voir dire is complete, and the jury will be empaneled.
+#+end_quote
+Each side has three strikes and follows the stated sequential strike/pass procedure; empanel when all pass or have no strikes left.
+
+** File proposed instructions jointly in one set after final pretrial conference; note objections and alternatives
+:PROPERTIES:
+:RULE_ID: civil-proposed-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CONDITION: unless otherwise ordered
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Following the Final Pretrial Conference, parties will be ordered to file
+proposed jury instructions. Unless otherwise ordered, proposed jury
+instructions must be filed jointly in a single set. Where a party
+objects to an instruction, that instruction should be included in the
+proposed jury instructions with the opposing party’s objection noted.
+Along with the contested proposed instruction, the opposing party
+may provide a brief statement of the legal basis for that objection
+and propose an alternate jury instruction, as appropriate.
+#+end_quote
+File one joint set after the conference unless otherwise ordered, noting objections and any legal basis or alternate instruction.
+
+** Omit court's listed standard preliminary civil instructions unless modified; include requested additional instructions
+:PROPERTIES:
+:RULE_ID: civil-preliminary-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: I.B
+:END:
+#+begin_quote
+The above listed jury instructions need not be included in the
+proposed jury instructions except where parties are requesting a
+modified version of an instruction be used instead. The Court may also issue additional instructions as appropriate. However, if parties wish specific preliminary instructions to be given beyond the above, such instructions must be included with their proposed jury instructions.
+#+end_quote
+Do not repeat the listed standard instructions unless seeking modification; include any additional preliminary instructions requested.
+
+** Civil final instructions follow evidence before closing; jurors receive copy for deliberations
+:PROPERTIES:
+:RULE_ID: civil-final-instructions
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Final jury instructions will be given at the close of evidence, before
+closing argument. Upon beginning their deliberations, each juror will be provided with
+a written copy of the final jury instructions.
+#+end_quote
+Final instructions are given before closing and provided in writing to jurors at deliberations.
+
+** Criminal jury generally has 12 jurors and two alternates; changes by stipulation or motion
+:PROPERTIES:
+:RULE_ID: criminal-jury-size
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: alternate count may vary with case; parties may stipulate or move to change number
+:LOCATOR: II.A
+:END:
+#+begin_quote
+The jury will consist of 12 jurors. Typically, there will be 2 alternate
+jurors but this may be adjusted based on the penalty for the
+charges, the nature of the case, and any other relevant factor. Parties
+may request that the number of alternate jurors be altered by
+stipulation or by motion.
+#+end_quote
+Criminal juries ordinarily have 12 jurors and two alternates, subject to case-specific adjustment by stipulation or motion.
+
+** Criminal jury box has 22 potential jurors; court controls questioning and cause challenges
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:CONDITION: 20 minutes per side typically; cause challenges outside jury presence; court may permit rehabilitation
+:LOCATOR: II.A
+:END:
+#+begin_quote
+The box will be filled with 22 potential jurors. At the Court’s discretion, each side will typically be given 20 minutes to conduct additional voir dire after the court performs an initial voir dire questioning. Following attorney voir dire, the Court will hear challenges for cause at sidebar or outside the presence of the jury. Further rehabilitation may be permitted at that time where necessary.
+#+end_quote
+The court begins with 22 potential jurors, typically allows 20 minutes per side, and hears cause challenges privately, with possible rehabilitation.
+
+** Criminal peremptory strikes follow Rules 24(b) and 24(c)(4), and panel is replenished after six removals
+:PROPERTIES:
+:RULE_ID: criminal-peremptories
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:CONDITION: number depends on charges, penalty, defendants, and alternate jurors; after six removals court refills front row with six jurors
+:LOCATOR: II.A
+:END:
+#+begin_quote
+The number of preemptory challenges for trial jurors depends on the potential penalty for the charges and the number of defendants. Refer to Federal Rule of Criminal Procedure 24(b). The number of preemptory challenges for alternate jurors depends on the number of alternate jurors used. Refer to Rule 24(c)(4). After 6 potential jurors have been removed by either challenges for cause or preemptory challenges, the Court will consolidate the remaining jurors and refill the front row with 6 new potential jurors. The Court will then inquire about those jurors’ responses to questions asked by the Court during initial voir dire.
+#+end_quote
+Strike counts are governed by Criminal Rules 24(b) and 24(c)(4); after six removals the court replenishes the front row with six and asks its initial questions.
+
+** Criminal parties may strike or pass and resume strikes after opponent strikes
+:PROPERTIES:
+:RULE_ID: criminal-strike-sequence
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: II.A
+:END:
+#+begin_quote
+When using preemptory challenges, parties may choose to strike
+one of the 12 potential jurors who would otherwise be empaneled or
+to pass to the other party. If a party passes and the opposing party
+chooses to strike another juror, the party that passed may then
+resume using their strikes as to any of the 12 potential jurors who
+would be empaneled.
+#+end_quote
+Parties may strike or pass and may resume striking after the other side uses a strike.
+
+** File criminal instructions jointly after trial confirmation and note objections or alternatives
+:PROPERTIES:
+:RULE_ID: criminal-proposed-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CONDITION: unless otherwise ordered
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Following the Trial Confirmation Hearing, parties will be ordered to
+file proposed jury instructions. Unless otherwise ordered, proposed
+jury instructions must be filed jointly in a single set. Where a party
+objects to an instruction, that instruction should be included in the
+proposed jury instructions with the opposing party’s objection noted.
+Along with the contested proposed instruction, the opposing party
+may provide a brief statement of the legal basis for that objection
+and propose an alternate jury instruction, as appropriate.
+#+end_quote
+File one joint instruction set after trial confirmation, noting objections, their basis, and any proposed alternative.
+
+** Omit listed standard criminal preliminaries unless modified; include additional instructions requested
+:PROPERTIES:
+:RULE_ID: criminal-preliminary-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The above listed jury instructions need not be included in the proposed
+jury instructions except where parties are requesting a modified version
+of an instruction be used instead. The Court may also issue additional
+instructions as appropriate. However, if parties wish specific preliminary instructions to be given beyond the above, such instructions must be included with their proposed jury instructions.
+#+end_quote
+Omit standard listed instructions unless modified, and submit any requested additional preliminary instructions.
+
+** Criminal final instructions follow evidence before closing; jurors receive copy for deliberations
+:PROPERTIES:
+:RULE_ID: criminal-final-instructions
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: trial
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Final jury instructions will be given at the close of evidence, before
+closing argument. Upon beginning their deliberations, each juror will be provided with
+a written copy of the final jury instructions.
+#+end_quote
+Final instructions are given before closing and provided to jurors in writing for deliberations.
 
 * Verification
