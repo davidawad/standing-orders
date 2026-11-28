@@ -17,13 +17,47 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This sample civil trial notice template specifies attendance and filing deadlines for trial preparation.
 
 * Rules
+** Trial counsel must attend pretrial conference
+:PROPERTIES:
+:RULE_ID: trial-counsel-conference
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Pretrial Conference
+:END:
+#+begin_quote
+All those who will try the case must
+attend.
+#+end_quote
+All trial counsel must attend the pretrial conference.
+
+** File a trial brief four weeks before trial
+:PROPERTIES:
+:RULE_ID: civil-trial-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 4
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Instructions for All Cases
+:END:
+#+begin_quote
+Each party must file a trial brief by [FOUR WEEKS BEFORE
+TRIAL].
+#+end_quote
+Each party must file a trial brief four weeks before trial.
 
 * Verification
