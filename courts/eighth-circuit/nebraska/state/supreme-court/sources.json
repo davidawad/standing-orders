@@ -1,0 +1,125 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "neb",
+  "robots": {
+    "url": "https://nebraskajudicial.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices",
+      "read": {
+        "kind": "links",
+        "match": "^/courts/hon-[a-z0-9-]+$",
+        "issuer": {
+          "from": "path-segment",
+          "index": 1,
+          "map": "chambers-slug"
+        }
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://nebraskajudicial.gov/supreme-court-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://nebraskajudicial.gov/courts/appellate-courts-offices/clerk-supreme-court-and-court-appeals",
+      "read": {
+        "kind": "links",
+        "match": "Supreme-Court-Administrative-Order.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5009-william-b-cassel",
+      "url": "https://nebraskajudicial.gov/courts/hon-william-b-cassel",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeffrey-j-funke",
+      "url": "https://nebraskajudicial.gov/courts/hon-jeffrey-j-funke-chief-justice",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stephanie-f-stacy",
+      "url": "https://nebraskajudicial.gov/courts/hon-stephanie-f-stacy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-derek-r-vaughn",
+      "url": "https://nebraskajudicial.gov/courts/hon-derek-r-vaughn",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jonathan-j-papik",
+      "url": "https://nebraskajudicial.gov/courts/hon-jonathan-j-papik",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jason-m-bergevin",
+      "url": "https://nebraskajudicial.gov/courts/hon-jason-m-bergevin",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-r-freudenberg",
+      "url": "https://nebraskajudicial.gov/courts/hon-john-r-freudenberg",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "william-b-cassel": "5009-william-b-cassel",
+    "jeffrey-j-funke-chief-justice": "new-jeffrey-j-funke",
+    "stephanie-f-stacy": "new-stephanie-f-stacy",
+    "derek-r-vaughn": "new-derek-r-vaughn",
+    "jonathan-j-papik": "new-jonathan-j-papik",
+    "jason-m-bergevin": "new-jason-m-bergevin",
+    "john-r-freudenberg": "new-john-r-freudenberg"
+  },
+  "ignored": [
+    {
+      "url": "https://nebraskajudicial.gov/supreme-court-rules",
+      "reason": "The page contains codified Nebraska Supreme Court Rules, not a distinct standing or general order; no downloadable court practice order is linked there."
+    },
+    {
+      "url": "https://nebraskajudicial.gov/sites/default/files/content-files/Supreme-Court-Administrative-Order_Hope-Npimnee.pdf",
+      "reason": "Case-specific administrative order for S-26-0215; it does not establish generally applicable filing, motion, or courtroom procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The former supremecourt.nebraska.gov hostname redirects to nebraskajudicial.gov. The Supreme Court Justices page links each sitting justice to an official biography; biographies list State Capitol rooms but publish no chambers rules or case-number initials. The Clerk page is the court’s administrative-order index. Its June 2025 COVID protocol order rescinds emergency protocols; the other listed order is case-specific. Supreme Court Rules are codified HTML and separate from standing orders. No Crawl-delay directive appears in robots.txt."
+}
