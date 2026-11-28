@@ -17,13 +17,534 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These instructions govern case administration, discovery, motions, and trial for cases assigned to Judge Jones. They set filing, conferral, sealing, summary-judgment, and trial-submission procedures, including a disclosure and confidentiality rule for artificial-intelligence use.
 
 * Rules
+** Disclose AI use in preparing any document submitted to the Court
+:PROPERTIES:
+:RULE_ID: disclose-ai-use
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence-use
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.F, p. 5
+:END:
+#+begin_quote
+All counsel and pro se parties must disclose the use of artificial intelligence (AI) in any capacity to prepare documents submitted to the Court.
+#+end_quote
+Disclose any AI use in preparing a filing or submission.
+
+** Include the required certification when disclosing AI use
+:PROPERTIES:
+:RULE_ID: ai-use-certification
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence-use
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: AI was used in any way to prepare a filing or submission to the Court or Chambers
+:LOCATOR: § II.F, p. 5
+:END:
+#+begin_quote
+“This document was generated with the assistance of [identify AI tool name]. I hereby certify under penalty of perjury that, despite reliance on an AI tool, I have independently reviewed this document to confirm accuracy, legitimacy, and use of good and applicable law, pursuant to Rule 11 of the Federal Rules of Civil Procedure.”
+#+end_quote
+Identify the AI tool and certify under penalty of perjury that the document was independently reviewed for accuracy, legitimacy, and applicable law.
+
+** Do not expose information subject to a protective order to an AI tool
+:PROPERTIES:
+:RULE_ID: ai-protected-information
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence-use
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.F, p. 5
+:END:
+#+begin_quote
+Counsel and pro se parties shall not input, upload, or otherwise expose any information subject to a protective order into any artificial intelligence program, tool or application.
+#+end_quote
+Do not enter or expose protective-order information to an AI program, tool, or application.
+
+** Pro se litigants must comply with the Federal Rules of Civil Procedure and the District's Local Rules
+:PROPERTIES:
+:RULE_ID: pro-se-follow-rules
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party appears without counsel
+:LOCATOR: § II.E, p. 4
+:END:
+#+begin_quote
+Parties proceeding pro se (without an attorney) are ADVISED that they must comply with the Federal Rules of Civil Procedure (“Fed. R. Civ. P.”), as well as the Local Rules of the United States District Court for the Northern District of Georgia (“LR, NDGa”).
+#+end_quote
+Self-represented parties must follow the Federal Rules and the Northern District's Local Rules.
+
+** Do not file a surreply unless the Court authorizes it
+:PROPERTIES:
+:RULE_ID: surreply-requires-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: § III.H, p. 9
+:END:
+#+begin_quote
+Though surreplies should not be filed in the normal course, if the Court authorizes a surreply, it should be titled “[name of party filing the surreply]’s Surreply to [name of motion].”
+#+end_quote
+File a surreply only if the Court authorizes it, and use the prescribed title.
+
+** Do not discuss case merits with the courtroom deputy or law clerks
+:PROPERTIES:
+:RULE_ID: no-merits-chambers-staff
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § II.A, p. 3
+:END:
+#+begin_quote
+Neither the parties, nor their counsel, should discuss the merits of the case with Ms. Wright or any of the Court’s law clerks.
+#+end_quote
+Do not discuss case merits with the courtroom deputy or the Court's law clerks.
+
+** Provide requested courtesy copies of motions with voluminous exhibits
+:PROPERTIES:
+:RULE_ID: requested-voluminous-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: Court requests a courtesy copy of a motion with voluminous exhibits
+:LOCATOR: § II.B, pp. 3-4
+:END:
+#+begin_quote
+Courtesy copies of such motions should be hand-delivered to chambers in Room 1967 on the 19th floor of the Richard B. Russell Federal Building or submitted via regular mail to the attention of the Courtroom Deputy Clerk at the above-provided address.
+#+end_quote
+If requested, deliver these copies by hand or regular mail.
+
+** Include the CM/ECF header on requested courtesy copies
+:PROPERTIES:
+:RULE_ID: courtesy-copy-cmecf-header
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: requested courtesy copy of a motion with voluminous exhibits
+:LOCATOR: § II.B, p. 4
+:END:
+#+begin_quote
+The courtesy copies provided shall be stamped filed with the CM/ECF (Case Management/Electronic Case Filing) header.
+#+end_quote
+Mark a requested courtesy copy with its CM/ECF header.
+
+** Register for and participate in CM/ECF, including when admitted pro hac vice
+:PROPERTIES:
+:RULE_ID: counsel-cmecf-registration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 4
+:END:
+#+begin_quote
+All counsel, including counsel admitted pro hac vice, must register with and participate in the Court’s electronic filing system, CM/ECF.
+#+end_quote
+All counsel must register for and use the Court's CM/ECF system.
+
+** File a joint motion rather than stipulating to extend a deadline
+:PROPERTIES:
+:RULE_ID: deadline-extension-joint-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.B, p. 6
+:END:
+#+begin_quote
+extensions of deadlines may not be obtained by stipulation—the Parties must file a joint motion.
+#+end_quote
+The parties must seek deadline extensions by joint motion, not by stipulation.
+
+** Explain extension requests specifically and provide a task-completion timetable
+:PROPERTIES:
+:RULE_ID: extension-request-details
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: seeking an extension of time
+:LOCATOR: § III.B, p. 6
+:END:
+#+begin_quote
+Parties seeking an extension should explain with specificity the unanticipated or unforeseen circumstances necessitating the extension and should set forth a timetable for the completion of the tasks for which the extension is sought.
+#+end_quote
+Explain the unforeseen circumstances and give a schedule for completing the affected tasks.
+
+** File page-limit extension requests at least five days before the filing deadline
+:PROPERTIES:
+:RULE_ID: page-limit-extension-deadline
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CONDITION: seeking additional pages
+:LOCATOR: § III.C, p. 6
+:END:
+#+begin_quote
+Parties seeking an extension of the page limit must do so at least five (5) days in advance of their filing deadline and should explain with specificity the reasons necessitating the extension.
+#+end_quote
+Move for additional pages at least five days before the filing deadline and explain why the additional pages are needed.
+
+** Limit objections and responses to magistrate recommendations to 25 pages absent prior permission
+:PROPERTIES:
+:RULE_ID: magistrate-objection-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § III.D, p. 6
+:END:
+#+begin_quote
+Absent prior permission of the Court, objections to magistrate report and recommendations and opposing party responses are limited in length to twenty-five (25) pages.
+#+end_quote
+Objections and responses are each limited to 25 pages unless the Court grants prior permission.
+
+** File a separate motion for TRO or preliminary injunctive relief
+:PROPERTIES:
+:RULE_ID: tro-separate-motion-and-contact
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.A, p. 5
+:END:
+#+begin_quote
+Any request for a temporary restraining order (“TRO”) or for preliminary injunctive relief must be made by a separate motion.
+#+end_quote
+File this request in a separate motion.
+
+** Contact the courtroom deputy to request expedited review of a TRO or preliminary-injunction motion
+:PROPERTIES:
+:RULE_ID: tro-expedited-review-contact
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.A, p. 5
+:END:
+#+begin_quote
+After filing an appropriate motion, the movant must contact Ms. Wright to request expedited consideration.
+#+end_quote
+After filing, contact the courtroom deputy to ask for expedited consideration.
+
+** Include a proposed order with a TRO or preliminary-injunction motion
+:PROPERTIES:
+:RULE_ID: injunctive-relief-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:CONDITION: motion seeks injunctive or equitable relief
+:LOCATOR: § III.A, p. 5
+:END:
+#+begin_quote
+Any motion for TRO or preliminary injunction which requests injunctive or equitable relief should be accompanied by a proposed order.
+#+end_quote
+Submit a proposed order with a motion seeking injunctive or equitable relief.
+
+** Confer in good faith and contact the courtroom deputy before filing specified discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-conference-before-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: before a motion to compel, motion to quash, or motion for protective order
+:LOCATOR: § III.E, p. 7
+:END:
+#+begin_quote
+Prior to filing a motion to compel discovery, motion to quash, or motion for protective order and only after conferring with opposing counsel in a good faith effort to resolve the discovery dispute by agreement, an attorney (or pro se litigant) must contact Ms. Wright and notify her that there is a discovery dispute.
+#+end_quote
+After a good-faith conference, contact the courtroom deputy about the dispute before filing a motion to compel, quash, or for protection.
+
+** State specific objections to each individual discovery request
+:PROPERTIES:
+:RULE_ID: specific-discovery-objections
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.E, p. 7
+:END:
+#+begin_quote
+Instead, each individual discovery request must be met with specific objections which apply to each request. Any general objections shall be disregarded by the Court.
+#+end_quote
+Tailor objections to each request; the Court disregards general objections.
+
+** Notify the opposing party before moving to seal confidential material
+:PROPERTIES:
+:RULE_ID: seal-motion-notice
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: seeking to seal material identified as confidential
+:LOCATOR: § III.F, p. 7
+:END:
+#+begin_quote
+after notification to the opposing party, may file a motion to seal
+#+end_quote
+Notify the opposing party before moving to seal confidential material.
+
+** Upload each exhibit as a separate, descriptively named attachment
+:PROPERTIES:
+:RULE_ID: separate-labeled-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.G, pp. 8-9
+:END:
+#+begin_quote
+Individual exhibits should be uploaded as separate attachments with file names labeled accordingly. Parties should not upload voluminous attachments that contain multiple exhibits.
+#+end_quote
+Upload individual exhibits separately with descriptive file names, rather than bundling multiple exhibits into one attachment.
+
+** Submit cited deposition excerpts in searchable PDF with necessary context
+:PROPERTIES:
+:RULE_ID: deposition-excerpts
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: submitting deposition testimony with a motion
+:LOCATOR: § III.G, p. 8
+:END:
+#+begin_quote
+the party shall submit excerpts of the specific pages referenced
+#+end_quote
+Provide the cited pages and necessary context in searchable PDF.
+
+** Do not attach the entire deposition transcript unless it is under 30 pages
+:PROPERTIES:
+:RULE_ID: no-full-deposition-attachment
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: submitting deposition testimony with a motion
+:LOCATOR: § III.G, p. 8
+:END:
+#+begin_quote
+The party should not attach to the brief a copy of the entire deposition transcript unless the entire transcript is less than thirty (30) pages.
+#+end_quote
+Do not attach the full transcript unless it is under 30 pages.
+
+** Use the prescribed titles for motion briefs, responses, and replies
+:PROPERTIES:
+:RULE_ID: brief-title-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: § III.H, p. 9
+:END:
+#+begin_quote
+Briefs should be titled on CM/ECF as follows: The initial brief of a movant should be titled “Brief in Support of [state the motion].” The brief of the responding party should be titled “[name of respondent]’s Response in Opposition to [state the motion].” The reply of the moving party should be titled “Reply in Support of [state the motion].”
+#+end_quote
+Use the specified CM/ECF titles for opening, response, and reply briefs.
+
+** Cite record evidence in the summary-judgment brief with pinpoint citations and fact-statement paragraph numbers
+:PROPERTIES:
+:RULE_ID: summary-judgment-evidence-citations
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § III.I, p. 9
+:END:
+#+begin_quote
+The party shall include in the brief, immediately following the evidentiary reference, a citation indicating (1) the paragraph, page, and/or transcript line numbers (if applicable) where the referenced evidence can be found and (2) the paragraph number(s) of the statement of undisputed (or disputed) facts where the fact stated can be found.
+#+end_quote
+Give a pinpoint record cite and identify the corresponding fact-statement paragraph immediately after each evidentiary reference.
+
+** Copy each disputed fact statement into the response and place the response immediately after it
+:PROPERTIES:
+:RULE_ID: summary-judgment-fact-response-format
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: § III.I, p. 9
+:END:
+#+begin_quote
+a party responding to a statement of material facts shall copy into its response document the numbered statement to which it is responding and provide its response to that statement immediately following.
+#+end_quote
+For each numbered material-fact statement, reproduce it and put the response directly after it.
+
+** State specific reasons and issues when requesting oral argument
+:PROPERTIES:
+:RULE_ID: oral-argument-reasons
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.J, p. 9
+:END:
+#+begin_quote
+If oral argument is requested, the party or parties should specify the particular reasons argument may be helpful to the Court and what issues will be the focus of the proposed argument.
+#+end_quote
+Explain why oral argument would help and identify the issues to be addressed.
+
+** Include a proposed order with consent, unopposed, and joint motions
+:PROPERTIES:
+:RULE_ID: proposed-orders-consent-motions
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:CONDITION: motion is consent, unopposed, or joint
+:LOCATOR: § III.K, p. 10
+:END:
+#+begin_quote
+The filing party shall include a proposed order granting the motion for allconsent, unopposed, or joint motions.
+#+end_quote
+Submit a proposed order granting any consent, unopposed, or joint motion.
+
+** File deposition objections no later than 21 calendar days before trial
+:PROPERTIES:
+:RULE_ID: deposition-objection-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § IV.A, p. 10
+:END:
+#+begin_quote
+Any objections to depositions and to any questions or answers in the depositions shall be filed in writing no later than twenty-one (21) calendar days before the date of trial.
+#+end_quote
+File deposition objections in writing at least 21 calendar days before trial or they may be waived or abandoned.
+
+** File motions in limine 14 calendar days before trial and responses seven days before trial
+:PROPERTIES:
+:RULE_ID: limine-deadlines
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:LOCATOR: § IV.B, p. 10
+:END:
+#+begin_quote
+Motions in limine shall be filed with the Clerk no later than fourteen (14) calendar days before the date of trial. Responses to motions in limine shall be filed with the Clerk no later than seven (7) calendar days before the date of trial.
+#+end_quote
+File motions in limine no later than 14 days before trial and responses no later than seven days before trial.
+
+** Request permission before approaching a witness or the bench
+:PROPERTIES:
+:RULE_ID: permission-approach
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § IV.D, p. 11
+:END:
+#+begin_quote
+Attorneys and pro se litigants shall request permission to approach prior to approaching a witness or the bench.
+#+end_quote
+Ask permission before approaching a witness or the bench.
+
+** Number each party's trial exhibits separately and sequentially
+:PROPERTIES:
+:RULE_ID: trial-exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § IV.E, p. 11
+:END:
+#+begin_quote
+Counsel (or the pro se litigant) shall separately and sequentially number each of their exhibits.
+#+end_quote
+Number each party's exhibits in a distinct sequential series.
+
+** File proposed voir dire questions seven calendar days before trial
+:PROPERTIES:
+:RULE_ID: voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: § IV.F.a, p. 11
+:END:
+#+begin_quote
+Proposed voir dire questions shall be filed with the Clerk no later than seven (7) calendar days before the date of trial, if not previously filed as a part of the pretrial order.
+#+end_quote
+File proposed voir dire questions no later than seven days before trial unless already included in the pretrial order.
+
+** File proposed jury charges seven days before trial and email an editable Word version the same day
+:PROPERTIES:
+:RULE_ID: jury-charge-deadline-and-copy
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § IV.F.c, p. 12
+:END:
+#+begin_quote
+Requests to charge shall be filed with the Clerk of Court no later than seven (7) calendar days before the date of trial. An editable, electronic version of the proposed charges (in Microsoft Word) shall be emailed to Ms. Wright on the same day that the proposed charge is filed with the Clerk.
+#+end_quote
+File requested charges at least seven days before trial and email an editable Word version to the courtroom deputy that day.
+
+** File one unified set of proposed jury instructions and identify the position and basis for each disputed charge
+:PROPERTIES:
+:RULE_ID: unified-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § IV.F.c, p. 12
+:END:
+#+begin_quote
+These proposed jury charges shall be a single, unified set of proposed jury instructions. The parties should first list all requested charges that are agreed upon. After the agreed-upon instructions, the parties should list their requested instructions to which opposing counsel objects. The parties should indicate (1) who is proposing the instruction, (2) the legal basis for the instruction, and (3) the basis for the other party’s opposition to the instruction.
+#+end_quote
+Use one set, list agreed charges first, then disputed charges with the proponent, legal basis, and opposition grounds.
+
+** Use applicable Eleventh Circuit pattern charges or the specified alternative sources
+:PROPERTIES:
+:RULE_ID: pattern-jury-charges
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:LOCATOR: § IV.F.c, p. 13
+:END:
+#+begin_quote
+Counsel must use the latest edition of the Eleventh Circuit’s Pattern Jury Instructions, if applicable. If there is no appropriate Eleventh Circuit charge, counsel should use instructions from the latest edition of O’Malley’s Federal Jury Practice and Instructions. If state law applies, counsel shall present the appropriate pattern instruction from the applicable state.
+#+end_quote
+Use the latest applicable Eleventh Circuit pattern instruction, or the named federal or state pattern instructions when appropriate.
+
+** File sentencing memoranda at least 48 hours before sentencing
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:LOCATOR: § IV.G, p. 13
+:END:
+#+begin_quote
+All sentencing memoranda shall be filed at least forty-eight (48) hours prior to the scheduled sentencing date.
+#+end_quote
+File sentencing memoranda no later than 48 hours before the scheduled sentencing.
 
 * Verification
