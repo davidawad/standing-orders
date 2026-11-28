@@ -159,7 +159,9 @@
           "https://www.innd.uscourts.gov/content/judge-simon-does-judge-simon-have-motion-call-day",
           "https://www.innd.uscourts.gov/content/judge-simon-what-should-be-final-pretrial-order",
           "https://www.innd.uscourts.gov/content/judge-simon-who-should-be-present-settlement-conference",
-          "https://www.innd.uscourts.gov/content/judge-simon-what-time-does-court-start-and-end-during-trial"
+          "https://www.innd.uscourts.gov/content/judge-simon-what-time-does-court-start-and-end-during-trial",
+          "https://www.innd.uscourts.gov/sites/innd/files/PPSGeneralCivilVoirDireQuestions.pdf",
+          "https://www.innd.uscourts.gov/sites/innd/files/PPSGeneralCriminalVoirDireQuestions.pdf"
         ]
       }
     },
@@ -236,7 +238,8 @@
       "read": {
         "kind": "manual",
         "urls": [
-          "https://www.innd.uscourts.gov/sites/innd/files/CourtroomProceduresandTrialPracticeBeforeJudgeCristalC.Brisco.pdf"
+          "https://www.innd.uscourts.gov/sites/innd/files/CourtroomProceduresandTrialPracticeBeforeJudgeCristalC.Brisco.pdf",
+          "https://www.innd.uscourts.gov/sites/innd/files/CCB%20Court%27s%20Standard%20Voir%20Dire%20Questions-Criminal%20Trials.pdf"
         ]
       }
     },
@@ -247,7 +250,10 @@
       "read": {
         "kind": "manual",
         "urls": [
-          "https://www.innd.uscourts.gov/sites/innd/files/JM%20courtroom%20video%20policy.pdf"
+          "https://www.innd.uscourts.gov/sites/innd/files/JM%20courtroom%20video%20policy.pdf",
+          "https://www.innd.uscourts.gov/sites/innd/files/Protective%20Order%20Template%20JEM-8-12-24.docx",
+          "https://www.innd.uscourts.gov/sites/innd/files/PartiesPlanningMeeting.docx",
+          "https://www.innd.uscourts.gov/sites/innd/files/MartinSampleProposedFinalPretrialOrder.pdf"
         ]
       }
     },
@@ -258,7 +264,11 @@
       "read": {
         "kind": "manual",
         "urls": [
-          "https://www.innd.uscourts.gov/judge-zanzi-discovery-disputes"
+          "https://www.innd.uscourts.gov/judge-zanzi-discovery-disputes",
+          "https://www.innd.uscourts.gov/sites/innd/files/Report%20of%20Parties%20Planning%20Meeting.docx",
+          "https://www.innd.uscourts.gov/sites/innd/files/Protective%20Order%20Template%20AZ.docx",
+          "https://www.innd.uscourts.gov/sites/innd/files/ZanziGeneralCivilJuryInstructions.pdf",
+          "https://www.innd.uscourts.gov/sites/innd/files/ZanziGeneralCivilVoirDireQuestions.pdf"
         ]
       }
     },
@@ -272,7 +282,9 @@
           "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-preliminary-pretrial",
           "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-consent-proceed-magistrate-judge",
           "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-final-pretrial-conference",
-          "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-trial-procedures"
+          "https://www.innd.uscourts.gov/judges-info/magistrate-judge-christopher-nuechterlein/judge-frankel-trial-procedures",
+          "https://www.innd.uscourts.gov/sites/innd/files/INND%20Protective%20Order%20Template%20SJF.docx",
+          "https://www.innd.uscourts.gov/sites/innd/files/ESI%20Protocol%20SJF.docx"
         ]
       }
     },
@@ -308,9 +320,79 @@
         "kind": "manual",
         "urls": []
       }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.innd.uscourts.gov/usdc-general-orders?page=12",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/innd/files/2022-31\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.innd.uscourts.gov/usdc-general-orders?order=field_go_date_filed&page=1&sort=asc",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/innd/files/2003-21\\.pdf$|^/sites/innd/files/2004-06\\.pdf$"
+      }
     }
   ],
   "chambers_slugs": {},
   "needs_browser": false,
-  "quirks": "Drupal 7 site. The judges-information page links directly to each judge profile. Each judge publishes procedural materials as separately linked HTML tabs and PDFs; the per-judge manual URL lists enumerate every practice page reviewed for this survey. General Orders are on a sortable, paginated index; the recipe filters current generally applicable practice orders by order number. robots.txt allows public pages and requests a 10 second crawl delay."
+  "quirks": "Drupal 7 site. The judges-information page links directly to each judge profile. Each judge publishes procedural materials as separately linked HTML tabs, PDFs, and forms; the per-judge manual URL lists enumerate the practice pages and forms reviewed for this survey. General Orders are on a sortable, paginated index; the recipe pins current practice orders and current magistrate utilization/ADR/case-management orders. Case-specific fee waivers and facility/closure administration are excluded. robots.txt allows public pages and requests a 10 second crawl delay.",
+  "ignored": [
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-25.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-26.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-27.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-28.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-29.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-30.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-31.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-32.pdf",
+      "reason": "Case-specific electronic public access fee exemption; administrative order, not a generally applicable practice rule."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2026-22.pdf",
+      "reason": "Temporary holiday closure order; administrative closure notice."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2003-22.pdf",
+      "reason": "Local Rules advisory committee administration."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2003-24.pdf",
+      "reason": "Courthouse firearms/security policy; facility administration."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2003-26.pdf",
+      "reason": "Courthouse device policy; facility administration."
+    },
+    {
+      "url": "https://www.innd.uscourts.gov/sites/innd/files/2004-12.pdf",
+      "reason": "Prior general rules of practice, superseded by the court’s current local rules."
+    }
+  ]
 }
