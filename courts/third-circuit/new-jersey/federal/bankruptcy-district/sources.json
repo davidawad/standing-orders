@@ -1,0 +1,112 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "njb",
+  "robots": {
+    "url": "https://www.njb.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.njb.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "/content/honorable-[a-z-]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.njb.uscourts.gov/General_Orders_Table",
+      "read": {
+        "kind": "links",
+        "match": ".*(Claims%20Agent%20Protocol|Amended%20General%20Order%20Governing%20Chapter%2011|Standing%20Order%20of%20Reference|General%20Order%20Reinstating|MBK%20-%20Gen%20Order|Third%20Amended%20General%20Order).*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8877-andrew-b-altenburg-jr",
+      "url": "https://www.njb.uscourts.gov/content/honorable-andrew-b-altenburg-jr",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-andrew-b-altenburg-jr"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8880-christine-m-gravelle",
+      "url": "https://www.njb.uscourts.gov/content/honorable-christine-m-gravelle",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-christine-m-gravelle"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8881-michael-b-kaplan",
+      "url": "https://www.njb.uscourts.gov/content/honorable-michael-b-kaplan",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-michael-b-kaplan"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8882-stacey-l-meisel",
+      "url": "https://www.njb.uscourts.gov/content/honorable-stacey-l-meisel",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-stacey-l-meisel"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8883-vincent-f-papalia",
+      "url": "https://www.njb.uscourts.gov/content/honorable-vincent-f-papalia",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-vincent-f-papalia"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "8884-jerrold-n-poslusny-jr",
+      "url": "https://www.njb.uscourts.gov/content/honorable-jerrold-n-poslusny-jr",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-jerrold-n-poslusny-jr"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-e-hall",
+      "url": "https://www.njb.uscourts.gov/content/honorable-mark-e-hall",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-mark-e-hall"]}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-eamonn-j-ohagan",
+      "url": "https://www.njb.uscourts.gov/content/honorable-eamonn-ohagan",
+      "read": {"kind": "manual", "urls": ["https://www.njb.uscourts.gov/content/honorable-eamonn-ohagan"]}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.njb.uscourts.gov/content/honorable-judge-tba", "reason": "Judges index placeholder with no appointed judge or chambers procedures."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/BNCoutageGO10-30-26.pdf", "reason": "Temporary restoration notice for the October 2026 noticing outage; the service was restored October 26, before this survey."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/GeneralOrderBNC2026.pdf", "reason": "Temporary order addressing the October 2026 BNC outage; service was restored October 26, before this survey."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/General%20Order%20Governing%20Chapter%2011%20Case%20Administration%201-3-2024.pdf", "reason": "Replaced by the amended Chapter 11 complex case procedures order dated December 2, 2025."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/General%20Order%20Governing%20Chapter%2011%20Complex%20Case%20Procedures%208-1-2024%20signed%20with%20Procedures%20Exhibit.pdf", "reason": "Superseded by the amended Chapter 11 complex case procedures order dated December 2, 2025."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/USBC%20shutdown%20order%202025%20-%20Reopening%20final%20signed.pdf", "reason": "Temporary government-shutdown order; the stated reopening has passed."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/USBC%20shutdown%20order%202025%20final%20signed.pdf", "reason": "Temporary government-shutdown order for October 2025."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/General%20Order%20Pending%20Amendment%20of%20D.N.J.%201016-1%20Death%20or%20Finding%20of%20Incompetency%20of%20a%20Debtor%202-5-24.pdf", "reason": "Narrow interim order pending amendment of the local rule; no indication it remains operative after rule updates."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/General%20Order%20Pending%20Amendment%20of%20D.N.J.%20LBR%201002-1.%20Commencement%20of%20Case%20effective%209-1-2023%20signed.pdf", "reason": "Interim order superseded by the 2024 vicinage assignment order and local rule updates."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/GO%20re%20Filing%20of%20Final%20Reports%20and%20Accounts%20in%20Cases%20Converted%20from%20Chapter%2013%20to%20Chapter%207%20final%20signed.pdf", "reason": "Narrow case administration order; not a general standing practice order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/GO%20Pending%20Amendment%20of%20DNJ%20LBR%203021-1%20and%20DNJ%20LBR%203022-1%20final.pdf", "reason": "Interim order pending local rule amendments, now addressed by the local rules."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/GO%20Concerning%20Adoption%20of%20LBR%20Amendments%20relating%20to%20Dec%201%202019%20changes%20SIGNED.pdf", "reason": "Interim rule amendment order from 2019, superseded by the current local rules."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/General%20Order%20-%20Signed%20-%20Pending%20Amendment%20of%20DNJ%20LBR%209010-1%20Admission%20of%20Attorney%20to%20Practice.pdf", "reason": "Interim order pending amendment of the local attorney admission rule; current local rules now govern."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/GO%20Pending%20Adoption%20of%20Amendments%20to%20DNJ%20LBR%209013-2.%20Motions%2C%20Filing%20and%20Service%2C%20Hearing%20Date%20%207-12-18.pdf", "reason": "Interim motion procedure order pending local rule amendment; current local rules and judge procedures govern."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2013_11_14_a_Second_Amended_General_Order_Adopting_Loss_Mitigation_Program_and_Procedures_Pending_Adoption_of_Local_Rule_9-19-13.pdf", "reason": "Superseded by the third amended loss mitigation order dated December 17, 2019."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/General_Order_Adopting_Interim_Bankruptcy_Rule_1007-1_Comforming_Time_Computation_Amendment_11-25-093.pdf", "reason": "Interim rule implementation order superseded by adoption of the Federal Rules amendment."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2007_06_Gen_Order_adoting_Crim_referral_Procedures7.pdf", "reason": "Administrative criminal referral procedures, outside bankruptcy case practice orders."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2007_01_04_General_Order_Respecting_727_a-8-and_issuance_of_discharges_per_BOJ_9-14-06._as_of_12-12-068.pdf", "reason": "Narrow case disposition order, not a general practice order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2007_01_04_General_Order_Directing_Diposition_of_Chapter_13_Cases_in_Which_1328f_is_Invoked9.pdf", "reason": "Narrow case disposition order, not a general practice order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2007_01_04_General_Order_Directing_Diposition_of_Chapter_7_Cases_in_Which_727a9i_May_Be_Invoked10.pdf", "reason": "Narrow case disposition order, not a general practice order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/General_Order_re_Pro_Hac_Vice_150_fee13.pdf", "reason": "Fee schedule order, excluded from practice orders."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/General_Order_Permitting_Secured_Creditors_to_Mail_Monthly_Statements14.pdf", "reason": "Narrow substantive automatic stay order, not a general practice order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/06_orderEstabProcedSubDocEx15.pdf", "reason": "Old procedural order with no indication it remains operative; court index entry is archived material."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/085_orderApprovUseTemplate16.pdf", "reason": "Old form approval order, not a current standing practice order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/10_standingOrder17.pdf", "reason": "Original standing order of reference superseded by the June 6, 2025 amended order."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2010_09_20_PacerStandingOrder.pdf", "reason": "Public access fee exemption order, not case practice."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/2004_11_19_Board_of_Judges_Gen_Order_re_Facsimile_Signatures.pdf", "reason": "Electronic filing procedure predating current CM/ECF rules; no current applicability stated."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/07_orderExeChap13StdTrus.pdf", "reason": "Public access fee exemption order, not case practice."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/09_orderExemCh7PanTrust.pdf", "reason": "Public access fee exemption order, not case practice."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/general-orders/RTL_General_Order_Regarding_Motions_for_Relief_From_the_Automatic_Stay-clean.pdf", "reason": "Chapter 13 claims administration procedure, supersession/current status unclear from index; omitted pending confirmation."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/GO%20Pending%20Adoption%20of%20Mandatory%20Local%20Forms%20relating%20to%20the%20SBRA%202-19-2020%20signed.pdf", "reason": "Interim form adoption order, superseded by updated local forms and amended Chapter 11 procedures."},
+    {"url": "https://www.njb.uscourts.gov/sites/njb/files/2005_10_13_JHW_Gen_Order_payment_advices_modified.pdf", "reason": "Substantive case filing requirement from 2005, current status unclear from index."}
+  ],
+  "needs_browser": false,
+  "quirks": "The judges index links to judge pages that contain the chambers procedures as HTML, so each judge page is fetched as an order. The index lists Ferguson, Gambardella, and Sherwood no longer; it lists Hall and O’Hagan newly, plus a TBA placeholder. General_Orders_Table mixes current practice orders with temporary outage notices, interim rules, narrow case orders, fees, and archived material; the links recipe matches the six currently collected practice orders. The court host robots.txt sets a 10 second crawl delay."
+}
