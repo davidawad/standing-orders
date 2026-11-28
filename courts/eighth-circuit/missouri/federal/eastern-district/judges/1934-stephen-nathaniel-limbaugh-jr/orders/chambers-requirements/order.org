@@ -17,13 +17,398 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Limbaugh’s requirements address motion format, courtesy copies, informal conferences, Rule 16 and case-management practice, ADR, proposed orders, and trial preparation. The order also sets courtroom requirements for witness disclosure, exhibits, objections, technology training, and decorum.
 
 * Rules
+** Use 13-point Times New Roman or comparable font in motions and memoranda
+:PROPERTIES:
+:RULE_ID: motion-font
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 13
+:UNIT: points
+:CONDITION: motions and memoranda
+:LOCATOR: § 2
+:END:
+#+begin_quote
+Please use Times New Roman 13 point (or a comparable font) for the text of all motions and memoranda.
+#+end_quote
+Use 13-point Times New Roman or a comparable font for motion and memorandum text.
+
+** Seek leave by short motion if font makes memorandum exceed page limit
+:PROPERTIES:
+:RULE_ID: overlength-motion
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2
+:END:
+#+begin_quote
+counsel may file a short motion
+#+end_quote
+If the required font causes an overlength memorandum, ask leave in a short motion.
+
+** All counsel and self-represented parties sign joint motions
+:PROPERTIES:
+:RULE_ID: joint-motion-signatures
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2
+:END:
+#+begin_quote
+Joint motions shall be signed by counsel for all parties and
+#+end_quote
+All counsel and pro se parties must sign a joint motion in compliance with CM/ECF procedures.
+
+** Submit word-processed documents as searchable PDFs, not scans, except procedural motions
+:PROPERTIES:
+:RULE_ID: searchable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2
+:END:
+#+begin_quote
+manually scanning a paper copy
+#+end_quote
+Convert word-processed documents to searchable PDFs by printing or publishing; manual scans are excepted for procedural motions.
+
+** Submit paper courtesy copies when motion papers and exhibits exceed 50 pages
+:PROPERTIES:
+:RULE_ID: courtesy-copy-over-50
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 50
+:UNIT: pages
+:CONDITION: motion or memorandum plus exhibits
+:LOCATOR: § 3
+:END:
+#+begin_quote
+In both civil and criminal cases, parties shall submit a paper courtesy copy to chambers for any motion and/or memoranda that, together with the exhibits, exceeds 50 pages.
+#+end_quote
+Provide chambers a paper copy when motion or memorandum materials including exhibits exceed 50 pages.
+
+** Schedule informal conference by calling chambers
+:PROPERTIES:
+:RULE_ID: informal-conference
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+An informal matter that requires a short conference should be scheduled by calling chambers to set a conference to be held in chambers or via telephone.
+#+end_quote
+Call chambers to arrange an informal conference in person or by telephone.
+
+** State opposing counsel consent in minor agreed extension motion
+:PROPERTIES:
+:RULE_ID: agreed-extension-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Most minor, agreed deadline changes can be handled in writing by filing a motion to extend the deadline and stating that opposing counsel consents.
+#+end_quote
+An agreed minor extension request should be filed in writing and state opposing counsel consents.
+
+** Trial attorney must attend Rule 16 conference absent permission
+:PROPERTIES:
+:RULE_ID: trial-counsel-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 5
+:END:
+#+begin_quote
+The attorney preparing and trying the case must appear for the conference unless permission is granted by this Court for another to appear.
+#+end_quote
+Trial counsel must attend unless the court permits another attorney to appear.
+
+** Give prior notice to participate in Rule 16 conference by telephone
+:PROPERTIES:
+:RULE_ID: rule16-telephone-notice
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5
+:END:
+#+begin_quote
+Parties may participate in the conference, with prior notice, by telephone.
+#+end_quote
+Telephone participation requires advance notice.
+
+** Submit a motion to amend CMO
+:PROPERTIES:
+:RULE_ID: cmo-amendment-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6
+:END:
+#+begin_quote
+A Case Management Order (CMO) will issue following the Rule 16 Conference. The Scheduling Order portion of the CMO will contain all relevant deadlines for the case.
+#+end_quote
+Consult the CMO throughout the case; it sets applicable deadlines and pretrial obligations.
+
+** Lead counsel coordinates neutral and notifies judicial assistant within 20 days
+:PROPERTIES:
+:RULE_ID: adr-neutral-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:VALUE: 20
+:UNIT: days
+:CONDITION: ADR referral
+:LOCATOR: § 8
+:END:
+#+begin_quote
+Plaintiff’s counsel, or any counsel to whom the parties agree, will be designated as lead counsel who shall work with opposing counsel to select a neutral and notify the judicial assistant of the agreed upon neutral, no later than twenty days from the start of the referral.
+#+end_quote
+Lead counsel must choose a neutral with opposing counsel and tell the judicial assistant within 20 days after referral.
+
+** ADR deadlines may be extended only by court order
+:PROPERTIES:
+:RULE_ID: adr-deadline-extension
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 8
+:END:
+#+begin_quote
+once the case has been referred to ADR, those deadlines are binding and may only be extended by order of the Court.
+#+end_quote
+Parties cannot extend ADR deadlines without a court order.
+
+** Notify court immediately of settlement and file dismissal stipulation or consent judgment within 30 days
+:PROPERTIES:
+:RULE_ID: adr-settlement-filing
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:CONDITION: settlement reached
+:LOCATOR: § 8
+:END:
+#+begin_quote
+If a settlement is reached the Court shall be notified immediately, and the parties shall file a Joint Stipulation for Dismissal in accordance with Federal Rule of Civil Procedure 41(a)(1)(A)(ii) or a proposed consent judgment within thirty days.
+#+end_quote
+Notify the court at once and file the specified dismissal document within 30 days after settlement.
+
+** Submit proposed orders as PDF attachments and email Word versions
+:PROPERTIES:
+:RULE_ID: proposed-order-submission
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: § 9
+:END:
+#+begin_quote
+Any proposed order or proposed judgment must be filed electronically as a PDF attachment to the motion or memorandum to which it pertains in accordance with CM/ECF requirements. Additionally, the proposed order or proposed judgment must be emailed in Word format to chambers at Kimberly_Price@moed.uscourts.gov.
+#+end_quote
+File the proposed order as a PDF attachment and also email its Word version to chambers.
+
+** Protective orders specify definite seal-lift or return date
+:PROPERTIES:
+:RULE_ID: protective-order-date-certain
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10
+:END:
+#+begin_quote
+Proposed protective orders submitted to the Court for approval which contemplate the filing of a file or documents under seal must contain a date certain on which the seal will be lifted or the documents returned to the parties.
+#+end_quote
+A protective order must include a definite date for lifting the seal or returning documents.
+
+** Raise preliminary matters at pretrial conference, not when jury is ready
+:PROPERTIES:
+:RULE_ID: pretrial-preliminary-matters
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 11
+:END:
+#+begin_quote
+Preliminary matters should be raised during pretrial conference and not at the start of the trial day when the jury and all others are ready to proceed.
+#+end_quote
+Raise preliminary issues before trial, not when the jury is ready.
+
+** Submit voir dire questions three days before trial when court conducts voir dire
+:PROPERTIES:
+:RULE_ID: voir-dire-questions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: days
+:CONDITION: court conducts voir dire
+:LOCATOR: § 11
+:END:
+#+begin_quote
+In such cases, counsel will be encouraged to submit voir dire questions to the Court at least three days before trial.
+#+end_quote
+Counsel are encouraged to submit questions at least three days before trial when the court conducts voir dire.
+
+** Do not argue evidentiary objections in jury’s presence
+:PROPERTIES:
+:RULE_ID: evidentiary-objections-outside-jury
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 11
+:END:
+#+begin_quote
+No evidentiary objections shall be argued in the presence of the jury.
+#+end_quote
+Request a bench conference to argue evidentiary objections outside the jury’s hearing.
+
+** Recross only when redirect raises something new
+:PROPERTIES:
+:RULE_ID: recross-limitation
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 11
+:END:
+#+begin_quote
+Recross is not allowed as a matter of right but will be allowed if something new is brought out on redirect.
+#+end_quote
+Recross is allowed only to address new matters from redirect.
+
+** Request courtroom technology training at least one week before trial
+:PROPERTIES:
+:RULE_ID: courtroom-training-request
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:CONDITION: technology training
+:LOCATOR: § 12
+:END:
+#+begin_quote
+Please contact the Case Management Team at least one week prior to trial to request a training session and time to practice with equipment.
+#+end_quote
+Contact the case management team at least one week before trial for courtroom equipment training.
+
+** Stand when jury enters and when counsel speaks; get permission to approach
+:PROPERTIES:
+:RULE_ID: courtroom-standing-approach
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12
+:END:
+#+begin_quote
+Stand when the jury enters the Courtroom, and counsel shall stand when speaking. Ask permission of the Court to approach a witness or the bench.
+#+end_quote
+Stand at the stated times and request permission before approaching a witness or the bench.
+
+** Do not eat, drink other than water, chew gum, or use audible devices in courtroom
+:PROPERTIES:
+:RULE_ID: courtroom-device-ban
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 12
+:END:
+#+begin_quote
+No eating, drinking (other than water), gum chewing, or audible beepers, watches and cell phones allowed in the courtroom.
+#+end_quote
+Food, most drinks, gum, and audible devices are prohibited in the courtroom.
+
+** Direct statements to court and act courteously
+:PROPERTIES:
+:RULE_ID: courtroom-professionalism
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12
+:END:
+#+begin_quote
+Counsel shall treat each other and all witnesses, including adverse witnesses, professionally and courteously. All statements by counsel should be directed to the Court and not to opposing counsel.
+#+end_quote
+Address the court rather than opposing counsel and treat everyone professionally.
+
+** Disclose witness identities and order at least 24 hours before trial day
+:PROPERTIES:
+:RULE_ID: witness-disclosure-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 24
+:UNIT: hours
+:CONDITION: witnesses called at trial
+:LOCATOR: § 12
+:END:
+#+begin_quote
+Counsel shall disclose to the Court the identity and order of witnesses as far in advance as possible, but in no event less than 24 hours before the beginning of the trial day on which the witnesses are to be called.
+#+end_quote
+Tell the court who will testify and in what order no later than 24 hours before the trial day.
+
+** Mark exhibits before trial according to CMO
+:PROPERTIES:
+:RULE_ID: premark-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12
+:END:
+#+begin_quote
+All exhibits should be marked in compliance with the CMO prior to trial.
+#+end_quote
+Mark every exhibit under the CMO before trial.
+
+** Do not signal or react to jury about testimony or rulings
+:PROPERTIES:
+:RULE_ID: no-counsel-table-signaling
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 12
+:END:
+#+begin_quote
+No persons at counsel tables shall convey a personal opinion regarding witness testimony or bench ruling through verbal or non-verbal reactions.
+#+end_quote
+Counsel-table occupants may not signal a personal view about testimony or rulings; signaling a witness may be treated as contempt.
 
 * Verification
