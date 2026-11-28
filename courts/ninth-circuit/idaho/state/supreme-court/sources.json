@@ -1,0 +1,89 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "idaho",
+  "robots": {
+    "url": "https://isc.idaho.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://isc.idaho.gov/about-the-courts/sc-justices",
+      "read": {
+        "kind": "links",
+        "match": "/about-the-courts/sc-justices/[^/]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robyn-m-brody",
+      "url": "https://isc.idaho.gov/about-the-courts/sc-justices/robyn-m-brody",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gregory-w-moeller",
+      "url": "https://isc.idaho.gov/about-the-courts/sc-justices/gregory-w-moeller",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-colleen-d-zahn",
+      "url": "https://isc.idaho.gov/about-the-courts/sc-justices/colleen-d-zahn",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cynthia-kc-meyer",
+      "url": "https://isc.idaho.gov/about-the-courts/sc-justices/cynthia-kc-meyer",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jason-d-scott",
+      "url": "https://isc.idaho.gov/about-the-courts/sc-justices/jason-d-scott",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://isc.idaho.gov/administrative/orders-reports",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "The current justice roster is listed at the justices page; each profile gives chamber contact information but no published chambers rules or standing orders. The Administrative Orders & Reports page is a JavaScript search over the public cms-content-search API and says its database is not exhaustive. It was searched for chambers, courtroom, electronic filing, procedure, and justice; no current general or standing order governing case practice was found. One-off electronic-filing outage notices and committee membership/administrative orders were excluded.",
+  "ignored": [
+    {
+      "url": "https://isc.idaho.gov/rules-procedure",
+      "reason": "The page links general statewide procedural rules and forms, not court-specific standing orders; rules are out of survey scope."
+    },
+    {
+      "url": "https://isc.idaho.gov/about-the-courts/sc-procedures",
+      "reason": "General description of appellate jurisdiction and case flow; it contains no practice requirements or order links."
+    },
+    {
+      "url": "https://isc.idaho.gov/administrative/orders-reports",
+      "reason": "Searched its public dynamic document index for chambers, courtroom, electronic filing, procedure, and justice; the hits were statewide rule amendments, one-off outage notices, committee memberships, and administrative orders, not current general or standing orders governing case practice."
+    }
+  ]
+}
