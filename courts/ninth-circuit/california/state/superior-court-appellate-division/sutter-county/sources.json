@@ -1,0 +1,49 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sutter",
+  "robots": {
+    "url": "https://www.sutter.courts.ca.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sutter.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sutter.courts.ca.gov/general-information/local-rules-court",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/default/files/pdfs/LocalRules/(Local%20Rules.*|electronic%20filing.*)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sutter.courts.ca.gov/general-information/news-and-events/news-and-notices-archive",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.sutter.courts.ca.gov/system/files/local-court-rules-7-1-2017.pdf",
+      "reason": "The same local-rules listing offers a newer amended 2018 Local Rules PDF; this alternate legacy rules copy is not current."
+    },
+    {
+      "url": "https://www.sutter.courts.ca.gov/news/updated-covid-19-information-judicial-order",
+      "reason": "Historical COVID-19 judicial order; no indication it remains in force."
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Judicial Officers lists six elected judges and Commissioner Navneet Singh (not a judge position). The page has no judge links, courtroom assignments, initials, or individual order pages. The Local Rules page links the 2018 amended rules and 2017 electronic filing procedures; the news archive has historical COVID orders but no active standing/general order index."
+}
