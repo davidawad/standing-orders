@@ -1,0 +1,41 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nj",
+  "robots": {
+    "url": "https://www.njcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.njcourts.gov/courts/supreme/about",
+      "read": {"kind": "manual", "urls": ["https://www.njcourts.gov/courts/supreme/about"]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.njcourts.gov/courts/supreme/prac-law-att",
+      "read": {"kind": "manual", "urls": ["https://www.njcourts.gov/sites/default/files/forms/12618_order_restric_ed_crtrm.pdf?cb=0ec57bee"]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.njcourts.gov/attorneys/directives",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.njcourts.gov/attorneys/notices",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.njcourts.gov/sites/default/files/forms/12618_order_restric_ed_crtrm.pdf?cb=0ec57bee", "reason": "download failed from this machine"},
+    {"url": "https://www.njcourts.gov/attorneys/directives", "reason": "Administrative Directives index: administrative directives (skipped by rule); read 2026-11-29, no practice order listed in the text"},
+    {"url": "https://www.njcourts.gov/attorneys/notices", "reason": "Notices to the Bar index: administrative notices and orders (wiretap designations, recess days, ineligible lists); skipped by rule"},
+    {"url": "https://www.njcourts.gov/attorneys/artificial-intelligence-use-courts", "reason": "Judiciary AI guidance and statement of principles, guidance rather than a standing or general order; not fetched"}
+  ],
+  "chambers_slugs": {},
+  "needs_browser": true,
+  "quirks": "njcourts.gov returned 403 to plain curl on the PDF order (the fetch tool), so the court-wide electronic-devices order could not be saved from this machine; it is recorded under ignored. The Supreme Court's justices are listed on /courts/supreme/about with bio links under /public/museum/meet-the-justices/. Justice bio pages carry no standing orders (checked 2026-11-29). Judges page is a body section, not a standalone list, so its URL is the about page. Albin and LaVecchia are no longer on the court's list and are marked left."
+}
