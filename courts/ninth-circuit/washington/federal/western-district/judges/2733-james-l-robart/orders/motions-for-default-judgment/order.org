@@ -18,7 +18,7 @@
 :STATUS: current
 :SUPERSEDES:
 :EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
-:VERIFIED_BY:
+:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-29
 :REVIEWED_BY:
 :END:
 
@@ -113,8 +113,11 @@ State the fee basis and provide counsel’s declaration supporting the amount.
 * Verification
 - default-rule: agree
 - default-declaration: agree
-- default-itemized-amounts: agree
-- default-damages-evidence: agree
+- default-itemized-amounts: disagree -- the quote supports itemizing amounts only; the explanation adds a separate requirement to explain calculations, which appears elsewhere in the source and is missing.
+- default-damages-evidence: disagree -- the quote supports evidence of the principal claim only, but the explanation also claims evidence must support liquidated damages; that requirement is missing.
 - default-interest-calculations: agree
 - default-fees: agree
-
+- missing: Provide a concise explanation of how all amounts were calculated; the Court will not award an amount whose calculation is unclear. p. 1.
+- missing: For a principal claim based on a contract, attach relevant portions; provide any further information needed to determine the amount. p. 1.
+- missing: For liquidated damages, provide evidence of entitlement and information needed to determine the amount. p. 2.
+- missing: If an interest rate other than 28 U.S.C. § 1961 applies, state the rate and reasons. p. 2.
