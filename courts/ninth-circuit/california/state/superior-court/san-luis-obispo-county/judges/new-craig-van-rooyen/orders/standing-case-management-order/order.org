@@ -17,13 +17,157 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+This civil case management order governs routine communications with the courtroom clerk, case management conferences, discovery disputes, pretrial preparation, and trial procedures. It encourages early mediation and sets deadlines and procedures for discovery conferences, trial submissions, and exhibits.
 * Rules
+** Copy all parties on routine clerk communications
+:PROPERTIES:
+:RULE_ID: copy-parties-clerk-email
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.B, p. 1
+:END:
+#+begin_quote
+In any correspondence with the Clerk, all parties shall be copied in order to avoid ex-parte communications.
+#+end_quote
+Copy all parties on correspondence with the courtroom clerk.
+
+** File an answer to a discovery-conference request within five business days
+:PROPERTIES:
+:RULE_ID: discovery-conference-answer-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: days
+:CONDITION: within five business days of receipt
+:LOCATOR: § IV.C.1.b, p. 2
+:END:
+#+begin_quote
+The Answer shall be filed within five (5) business days of receipt of the request.
+#+end_quote
+File the approved-form answer within five business days after receiving the request.
+
+** Limit discovery-conference request and answer to five pages
+:PROPERTIES:
+:RULE_ID: discovery-conference-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: § IV.C.1.b, p. 2
+:END:
+#+begin_quote
+Each document shall be no more than five (5) pages in length.
+#+end_quote
+Each discovery-conference request and answer may be at most five pages.
+
+** Submit no other discovery-conference pleadings or attachments
+:PROPERTIES:
+:RULE_ID: discovery-conference-no-attachments
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § IV.C.1.c, p. 2
+:END:
+#+begin_quote
+No other pleadings, including but not limited to exhibits, declarations, or attachments, will be accepted.
+#+end_quote
+The informal discovery-conference procedure does not accept additional pleadings or attachments.
+
+** File trial briefs at least one week before the readiness conference
+:PROPERTIES:
+:RULE_ID: trial-brief-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § VI.B, p. 3
+:END:
+#+begin_quote
+Trial briefs shall be filed no less than one week prior to the readiness conference.
+#+end_quote
+File trial briefs at least one week before the readiness conference.
+
+** File motions in limine at least one week before the readiness conference
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § VI.C, pp. 3–4
+:END:
+#+begin_quote
+Motions in limine shall be filed no less than one week prior to the readiness conference.
+#+end_quote
+File motions in limine at least one week before the readiness conference.
+
+** File oppositions to motions in limine at least one court day before the readiness conference
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § VI.C, p. 3
+:END:
+#+begin_quote
+Opposition to motions in limine shall be filed no less than one court day prior to the readiness conference.
+#+end_quote
+File any opposition by one court day before the readiness conference.
+
+** Exchange case-in-chief exhibits by the morning of trial
+:PROPERTIES:
+:RULE_ID: exchange-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § VI.D.3, p. 4
+:END:
+#+begin_quote
+The exhibits used in the case-in-chief shall be pre-marked with exhibit labels and exchanged no later than the morning of trial and earlier, if feasible.
+#+end_quote
+Pre-mark and exchange case-in-chief exhibits by the morning trial begins.
+
+** State only the legal basis for objections
+:PROPERTIES:
+:RULE_ID: no-speaking-objections
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § VII.C.5, p. 6
+:END:
+#+begin_quote
+When objections are made, counsel should state only the legal basis, without speaking objections.
+#+end_quote
+Counsel should state the legal basis without making a speaking objection.
 
 * Verification
