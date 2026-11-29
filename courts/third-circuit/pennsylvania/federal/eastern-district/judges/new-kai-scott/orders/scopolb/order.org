@@ -17,13 +17,125 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This default order requires parties to exchange ESI information, designate liaisons, agree on search methods, sequence discovery, preserve materials, return privileged documents, and generally bear their own costs.
 
 * Rules
+** Exchange ESI custodian and system information
+:PROPERTIES:
+:RULE_ID: ediscovery-exchange
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Exchange of e-discovery materials
+:END:
+#+begin_quote
+Prior to                             , the parties shall exchange the following information:
+#+end_quote
+Exchange custodian and system lists, retention policies, liaisons, and anticipated problems before the specified date.
+
+** Designate one e-discovery liaison
+:PROPERTIES:
+:RULE_ID: ediscovery-liaison
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: E-discovery liaison
+:END:
+#+begin_quote
+each party shall designate a single individual through whom all e-discovery requests and responses are made
+#+end_quote
+Designate a knowledgeable e-discovery liaison.
+
+** Agree to search method and terms
+:PROPERTIES:
+:RULE_ID: ediscovery-search
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Search methodology
+:END:
+#+begin_quote
+The parties shall reach agreement as to the method of searching, and the words, terms, and phrases to be searched
+#+end_quote
+Agree on search methods and terms with liaison assistance.
+
+** Search accessible ESI before limited-access materials
+:PROPERTIES:
+:RULE_ID: ediscovery-sequence
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Timing of e-discovery
+:END:
+#+begin_quote
+Electronic searches of documents identified as of limited accessibility shall not be conducted until the initial electronic document search has been completed;
+#+end_quote
+Complete initial search before searching limited-access documents.
+
+** Use image files unless parties agree to production format
+:PROPERTIES:
+:RULE_ID: ediscovery-format
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Format
+:END:
+#+begin_quote
+If the parties cannot agree to the format for document production, electronic documents shall be produced to the requesting party as image files (e.g., PDF or TIFF).
+#+end_quote
+Produce ESI as image files absent agreement; preserve metadata and show particularized need for native files.
+
+** Implement retention procedures within seven days of identifying custodians
+:PROPERTIES:
+:RULE_ID: retention
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Retention
+:END:
+#+begin_quote
+Within seven days of identifying the relevant document custodians, the retention coordinators shall implement the above procedures and each party’s counsel shall file a statement of compliance.
+#+end_quote
+Implement preservation steps and file compliance statements within seven days.
+
+** Return inadvertently produced privileged ESI
+:PROPERTIES:
+:RULE_ID: privilege
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Privilege
+:END:
+#+begin_quote
+Electronic documents that contain privileged information or attorney work product shall be immediately returned if the documents appear on their face to have been inadvertently produced
+#+end_quote
+Return or destroy all copies of inadvertently produced privileged documents.
+
+** Each party bears discovery costs absent good cause
+:PROPERTIES:
+:RULE_ID: discovery-costs
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Costs
+:END:
+#+begin_quote
+Generally, the costs of discovery shall be borne by each party.
+#+end_quote
+Court may apportion ESI costs for good cause.
 
 * Verification
