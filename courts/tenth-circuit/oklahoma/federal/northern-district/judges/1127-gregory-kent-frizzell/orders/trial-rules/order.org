@@ -17,13 +17,310 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The rules set hearing and briefing procedures for civil and criminal matters before Judge Frizzell. They also govern courtroom conduct, trial exhibits, criminal continuance waivers, and notice for guilty pleas.
 
 * Rules
+** Lead counsel attends pretrial conferences
+:PROPERTIES:
+:RULE_ID: lead-counsel-pretrial
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: all
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+In all cases (civil and criminal), the attorney designated as lead counsel shall attend any pretrial conferences, unless excused by the court.
+#+end_quote
+Lead counsel must attend unless excused by the Court.
+
+** Request a civil motion hearing by motion
+:PROPERTIES:
+:RULE_ID: civil-hearing-request
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+If a party believes oral argument would be helpful to the Court in deciding the issues, and a hearing has not been set, the party may file a motion to set a hearing.
+#+end_quote
+A party may move to set a hearing if oral argument would help and none is scheduled.
+
+** Oral argument does not excuse full briefing
+:PROPERTIES:
+:RULE_ID: full-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+An oral argument setting shall not provide an excuse for failure to fully brief the issues.
+#+end_quote
+Fully brief the issues even when oral argument is set.
+
+** Seek an expedited criminal hearing before pretrial conference
+:PROPERTIES:
+:RULE_ID: criminal-evidentiary-hearing
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+If one or more of the parties believe an evidentiary hearing is necessary in advance of the Pretrial Conference, they should file a motion seeking an expedited hearing.
+#+end_quote
+Move for an expedited hearing when an evidentiary hearing is needed before the pretrial conference.
+
+** File motions in limine and Daubert motions under scheduling order
+:PROPERTIES:
+:RULE_ID: limine-schedule
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:CONDITION: civil
+:LOCATOR: § 5.a, p. 1
+:END:
+#+begin_quote
+Motions in Limine and Daubert Motions shall be filed in accordance with the Scheduling Order and are typically addressed at the Pretrial Conference.
+#+end_quote
+Follow the scheduling order for filing these motions.
+
+** Untimely motions in limine require manifest injustice
+:PROPERTIES:
+:RULE_ID: untimely-limine
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:LOCATOR: § 5.a, p. 1
+:END:
+#+begin_quote
+If a motion in limine is not timely filed, it will not be considered absent a showing of manifest injustice.
+#+end_quote
+An untimely motion is not considered without a showing of manifest injustice.
+
+** Motions in limine concern specific evidence
+:PROPERTIES:
+:RULE_ID: specific-evidence-limine
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:LOCATOR: § 5.b, p. 1
+:END:
+#+begin_quote
+Any motion in limine filed should concern specific evidence.
+#+end_quote
+Motions should identify specific evidence rather than broad categories.
+
+** Do not address opposing counsel directly in open court
+:PROPERTIES:
+:RULE_ID: no-direct-opposing-counsel
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 6.a, p. 2
+:END:
+#+begin_quote
+Attorneys shall not directly address opposing counsel in open court.
+#+end_quote
+Do not address opposing counsel directly in open court.
+
+** Do not bring food or drinks during trial
+:PROPERTIES:
+:RULE_ID: trial-food-drink
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 6.c, p. 2
+:END:
+#+begin_quote
+Attorneys and parties shall not bring food or beverages into the courtroom during trials.
+#+end_quote
+During trials, attorneys and parties may not bring food or beverages into the courtroom.
+
+** Lidded water only in nontrial matters
+:PROPERTIES:
+:RULE_ID: courtroom-water
+:TOPIC: trial-procedures
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: nontrial
+:LOCATOR: § 6.c, p. 2
+:END:
+#+begin_quote
+In matters other than trials, the attorneys and parties may bring water into the courtroom, provided it is in a bottle or other lidded container.
+#+end_quote
+In nontrial matters, attorneys and parties may bring water only in a lidded container.
+
+** Prepare four separate exhibit notebooks
+:PROPERTIES:
+:RULE_ID: exhibit-notebooks
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 7.a, p. 2
+:END:
+#+begin_quote
+Counsel shall prepare separate exhibit notebooks for: (1) the witness stand; (2) opposing counsel; (3) the Court; and (4) the Court’s law clerk.
+#+end_quote
+Prepare one notebook for the witness stand, opposing counsel, the Court, and the law clerk.
+
+** Trial continuance requires executed speedy-trial waiver
+:PROPERTIES:
+:RULE_ID: continuance-speedy-trial-waiver
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 8.b, p. 2
+:END:
+#+begin_quote
+If a motion to continue requests an extension of the trial setting, a speedy trial waiver must be filed. The Court will not rule on a motion to continue a trial setting without a correct, executed waiver on file.
+#+end_quote
+File a correct, executed waiver with a motion that seeks to continue the trial setting.
+
+** Speedy-trial waiver specifies excludable dates
+:PROPERTIES:
+:RULE_ID: waiver-excludable-dates
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 8.c, p. 2
+:END:
+#+begin_quote
+The waiver must specifically reference the excludable dates.
+#+end_quote
+Identify the excludable dates in the waiver.
+
+** Multi-defendant continuance needs waiver from each defendant
+:PROPERTIES:
+:RULE_ID: multi-defendant-waiver
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 8.f, p. 2
+:END:
+#+begin_quote
+In a multi-defendant case, a waiver of speedy trial is required from each defendant.
+#+end_quote
+Each defendant must provide a speedy-trial waiver when a continuance is sought.
+
+** Criminal motion response due within seven days
+:PROPERTIES:
+:RULE_ID: criminal-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: criminal
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 9.a, p. 3
+:END:
+#+begin_quote
+Pursuant to LCrR 47-2, any response shall be filed within seven days of any motion’s filing.
+#+end_quote
+File a response within seven days after a criminal motion is filed.
+
+** Criminal reply requires leave and is limited to five pages
+:PROPERTIES:
+:RULE_ID: criminal-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: criminal
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: § 9.b, p. 3
+:END:
+#+begin_quote
+Replies are not permitted without leave of Court. If leave is granted, replies shall be limited to five pages.
+#+end_quote
+A reply requires leave; an allowed reply may not exceed five pages.
+
+** Probation-related motion states probation office position
+:PROPERTIES:
+:RULE_ID: probation-position
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 9.c, p. 3
+:END:
+#+begin_quote
+Motions related to probation/supervised release issues must state the position of the United States Probation Office.
+#+end_quote
+State the Probation Office’s position in probation or supervised-release motions.
+
+** Notify courtroom deputy when defendant is ready to plead guilty
+:PROPERTIES:
+:RULE_ID: plea-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 10.a, p. 3
+:END:
+#+begin_quote
+When a defendant is ready to plead guilty, notify the Court’s courtroom deputy at Karen_Perkins@oknd.uscourts.gov by email.
+#+end_quote
+Email the courtroom deputy when the defendant is ready to plead guilty.
+
+** File superseding information three days before plea hearing
+:PROPERTIES:
+:RULE_ID: superseding-information-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 10.d, p. 3
+:END:
+#+begin_quote
+Absent good cause, any superseding information must be filed at least three (3) days prior to the change of plea hearing.
+#+end_quote
+Absent good cause, file any superseding information at least three days before the plea hearing.
 
 * Verification
