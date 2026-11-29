@@ -17,13 +17,224 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order requires Official Form 113, separate motions and service for requests affecting secured claims, and local terms for mortgage payments, plan amounts, funding, and vesting. It sets service and proof requirements for plans and amendments. After plan payments, debtors required to pay mortgagees directly must file an affidavit certifying those payments; missing affidavit or payments may prevent discharge.
 
 * Rules
+** Use Official Form 113
+:PROPERTIES:
+:RULE_ID: official-form-113
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+all proposed Chapter 13 Plans filed on or after December 1, 2017, must be in the identical form of "Official Form 113"
+#+end_quote
+Plans filed on or after December 1, 2017 must use the identical Official Form 113.
+** File separate motion to affect secured claims and serve it
+:PROPERTIES:
+:RULE_ID: secured-claims-standalone-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+A Chapter 13 Plan that includes attempts to affect secured creditors under § 506 or § 522(f) of the Code, without also serving and filing a stand−alone motion, will not be considered for confirmation.
+#+end_quote
+To affect secured creditors under § 506 or § 522(f), serve and file a separate motion alongside the plan.
+** Debtor serves plan and files proof when not filed with petition or noncompliant
+:PROPERTIES:
+:RULE_ID: plan-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+if the Chapter 13 Plan is not filed with the Petition − or filed but not in compliance with this Order − the Debtor must serve a copy of the Chapter 13 Plan, within the time required under Rule 2002(b) FRBP, on all creditors, the Chapter 13 Trustee, and other parties in interest.
+#+end_quote
+If plan is not filed with the petition or does not comply, serve it within Rule 2002(b)’s time and file the specified proof of service.
+** Postpetition mortgage payments must be direct
+:PROPERTIES:
+:RULE_ID: mortgage-payments-direct
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+a proposal to make payment of post−petition mortgage payments by or through the Trustee is not permitted.
+#+end_quote
+The plan cannot route postpetition mortgage payments through the trustee.
+** Plan provides for direct mortgage payments, treated as plan payments
+:PROPERTIES:
+:RULE_ID: mortgage-direct-payment
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+This section must provide that all post−petition mortgage payments are to be made by the Debtor directly to the mortgagee or its servicer. Such direct payments are considered to be "payments under the Plan".
+#+end_quote
+The debtor pays the mortgagee or servicer directly; those payments count as payments under the plan.
+** Value secured claims by separate § 506 motion
+:PROPERTIES:
+:RULE_ID: secured-value-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+All requests to determine the value of a secured claim must be brought by stand−alone motion under 11 U.S.C. § 506.
+#+end_quote
+Use a standalone § 506 motion to determine secured claim value.
+** § 506 motion timing, service, and certificate
+:PROPERTIES:
+:RULE_ID: 506-motion-procedure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+The motion must be made returnable on a date in advance of the hearing on plan confirmation (or returnable at the confirmation hearing if permitted by the Court on request). Motions under § 506 must be filed and served in the manner provided for in Rule 7004 FRBP. A certificate of service must be promptly filed.
+#+end_quote
+Set the return date before confirmation unless the court permits hearing at confirmation; serve under Rule 7004 and promptly file service certificate.
+** Lien avoidance by separate § 522(f) motion
+:PROPERTIES:
+:RULE_ID: lien-avoidance-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+If a lien is to be avoided, a stand−alone motion must be brought under 11 U.S.C. § 522(f).
+#+end_quote
+Use a standalone § 522(f) motion for lien avoidance.
+** § 522(f) procedure and other lien avoidance
+:PROPERTIES:
+:RULE_ID: lien-avoidance-procedure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+The motion must be made returnable on a date in advance of the hearing on plan confirmation (or returnable at the confirmation hearing if permitted by the Court on request). Motions under § 522(f) must be filed and served in the manner provided for in Rule 7004 FRBP. A certificate of service must be promptly filed. (Lien avoidance under any other provision of the Bankruptcy Code must be sought by adversary proceeding, as required by Rule 7001(b) FRBP.)
+#+end_quote
+Set the return date before confirmation unless the court permits otherwise, serve under Rule 7004, and promptly file proof; use an adversary proceeding under other Code provisions.
+** Use TBD for unknown amount
+:PROPERTIES:
+:RULE_ID: unknown-plan-amounts
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Use "TBD" if the amounts are presently unknown.
+#+end_quote
+Mark presently unknown amounts “TBD”.
+** Use a pot plan with pro rata unsecured creditor payments
+:PROPERTIES:
+:RULE_ID: pot-plan
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Chapter 13 Plans in cases arising in the above−referenced counties must be "pot plans." This section must reflect that unsecured creditors will be paid pro rata.
+#+end_quote
+Plans for the listed counties must be pot plans and provide pro rata payment to unsecured creditors.
+** Estate property vests at confirmation and remains under court jurisdiction
+:PROPERTIES:
+:RULE_ID: vesting
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+This section must provide that Property of the Estate will vest in the Debtor upon plan confirmation, although such Property will remain under the jurisdiction of the Court.
+#+end_quote
+Provide that estate property vests in debtor at confirmation while remaining under court jurisdiction.
+** Serve plan amendments and file proof
+:PROPERTIES:
+:RULE_ID: amended-plan-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+the Debtor must serve a copy of any amendment to the Chapter 13 Plan, within the time specified under Rule 2002(b) FRBP, on all affected creditors. The Debtor must file proof of service of the Amended Chapter 13 Plan, specifying the date, manner of service, and the names and addresses of all parties upon whom the Amended Chapter 13 Plan was served.
+#+end_quote
+Serve amendments on affected creditors within Rule 2002(b)’s time and file detailed service proof.
+** File affidavit certifying direct mortgage payments after plan payments finish
+:PROPERTIES:
+:RULE_ID: direct-payment-affidavit
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+the Debtor is required to file an Affidavit, after plan payments are complete, certifying that all such direct payments have been made as required.
+#+end_quote
+After plan payments are complete, file an affidavit certifying required direct mortgage payments were made.
+** Failure to file affidavit or make direct payments may prevent discharge
+:PROPERTIES:
+:RULE_ID: discharge-consequence
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The failure to file the Affidavit, or the failure to make all required post−petition and post−confirmation direct payments, may result in the closing of the case without entry of a discharge order.
+#+end_quote
+Failure to file the affidavit or make required direct payments may result in closure without discharge.
 
 * Verification
