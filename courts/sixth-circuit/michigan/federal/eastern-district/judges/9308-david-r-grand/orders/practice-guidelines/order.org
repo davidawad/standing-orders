@@ -17,13 +17,321 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The guidelines cover jury selection, conferences, civil motion practice, Social Security cases, pro se matters, discovery disputes, and criminal duty procedures. They set requirements for consent and jury selection, courtesy copies, settlement conference attendance, Social Security service proof, and joint discovery issue lists. They also describe hearing practices, motion procedures, and expectations for cooperative discovery.
 
 * Rules
+** Written consent for jury selection before another judge
+:PROPERTIES:
+:RULE_ID: jury-selection-consent
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: Types of Trials § 2, Jury Selection
+:END:
+#+begin_quote
+Counsel and the parties must consent in writing.
+#+end_quote
+Counsel and the parties must provide written consent when Judge Grand selects a jury for a trial before another judge.
+
+** Exchange voir dire questions in advance
+:PROPERTIES:
+:RULE_ID: voir-dire-exchange
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: Jury Selection
+:END:
+#+begin_quote
+Counsel will exchange voir dire questions in advance.
+#+end_quote
+Counsel must exchange proposed voir dire questions before jury selection.
+
+** Request additional peremptory challenges in advance
+:PROPERTIES:
+:RULE_ID: extra-peremptory-challenges
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: Jury Selection
+:END:
+#+begin_quote
+No additional peremptory challenges are granted unless requested in advance via motion.
+#+end_quote
+A party seeking additional peremptory challenges must request them by motion in advance.
+
+** Request a productive conference through the case manager
+:PROPERTIES:
+:RULE_ID: request-conference
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: Conferences § 1
+:END:
+#+begin_quote
+If counsel believes that any such conference would be productive, counsel may request one by calling the case manager.
+#+end_quote
+Counsel may request a status, scheduling, or discovery conference by calling the case manager when the case is referred for all pretrial proceedings or all discovery.
+
+** Trial counsel and settlement decision makers attend all day
+:PROPERTIES:
+:RULE_ID: settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: Conferences § 2
+:END:
+#+begin_quote
+Trial counsel and all persons with ultimate and final settlement authority must be present.
+#+end_quote
+Trial counsel and everyone with final settlement authority must attend the settlement conference.
+
+** Clear schedules for the full settlement conference day
+:PROPERTIES:
+:RULE_ID: settlement-day
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: Conferences § 2
+:END:
+#+begin_quote
+Counsel's and their clients' schedules should be cleared for the entire day.
+#+end_quote
+Counsel should reserve the full day for themselves and their clients.
+
+** Follow the issued briefing schedule or local rule
+:PROPERTIES:
+:RULE_ID: briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: Civil Motion Practice § 2
+:END:
+#+begin_quote
+In instances where the court has issued a briefing schedule on a motion, that schedule applies. In all other instances, the parties should follow Local Civil Rule 7.1(e).
+#+end_quote
+The parties must follow the court's motion briefing schedule, or Local Civil Rule 7.1(e) if no schedule was issued.
+
+** Provide chambers courtesy copy for motion exhibits over 20 pages
+:PROPERTIES:
+:RULE_ID: motion-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 20
+:UNIT: pages
+:CONDITION: exhibits total more than 20 pages
+:CASE_TYPES: civil
+:LOCATOR: Civil Motion Practice § 3
+:END:
+#+begin_quote
+If a motion, response or reply includes exhibits totaling more than 20 pages, then in addition to the electronically filed copy, a courtesy copy of the motion and exhibits shall be provided to the court’s chambers.
+#+end_quote
+When a motion, response, or reply has more than 20 exhibit pages, counsel must provide chambers a courtesy copy in addition to the electronic filing.
+
+** Highlight relevant portions of lengthy documents
+:PROPERTIES:
+:RULE_ID: highlight-lengthy-documents
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: Civil Motion Practice § 3
+:END:
+#+begin_quote
+Relevant portions of lengthy documents should be highlighted.
+#+end_quote
+Counsel should highlight the relevant portions of lengthy documents submitted as courtesy copies.
+
+** Send chambers copy on filing day or by next business morning
+:PROPERTIES:
+:RULE_ID: chambers-copy-delivery
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: Civil Motion Practice § 3
+:END:
+#+begin_quote
+If not hand-delivered on the day of the filing, the chambers copy must be sent via first class mail the same day the document is e-filed.
+#+end_quote
+If not hand-delivered on filing day, counsel must mail the courtesy copy by first-class mail that day.
+
+** Hand-deliver urgent courtesy copies by next business morning
+:PROPERTIES:
+:RULE_ID: urgent-copy-delivery
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:CONDITION: filing concerns a proceeding within five days or needs immediate attention
+:ANCHOR: motion-filing
+:RELATION: within
+:VALUE: 1
+:UNIT: court-days
+:LOCATOR: Civil Motion Practice § 3
+:END:
+#+begin_quote
+Where a filing relates to a court proceeding scheduled within the next five days or otherwise requires the immediate attention of the court, the chambers copy must be hand-delivered to chambers not later than the morning of the next business day after the document is e-filed.
+#+end_quote
+For an imminent proceeding or a filing requiring immediate attention, counsel must hand-deliver the chambers copy by the next business morning.
+
+** Do not e-file proposed orders
+:PROPERTIES:
+:RULE_ID: no-efile-proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: Civil Motion Practice § 5
+:END:
+#+begin_quote
+Proposed orders should not be e-filed.
+#+end_quote
+Counsel must not e-file proposed orders.
+
+** File proof of service within four weeks
+:PROPERTIES:
+:RULE_ID: social-security-proof-service
+:TOPIC: other
+:PROPOSED_TOPIC: social-security-service
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:VALUE: 4
+:UNIT: weeks
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: Social Security
+:END:
+#+begin_quote
+The court expects that proof of service will be filed within four weeks after the complaint is filed.
+#+end_quote
+In Social Security cases, proof of service should be filed within four weeks after filing the complaint.
+
+** Show good cause for adjournment requests
+:PROPERTIES:
+:RULE_ID: social-security-adjournment
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Social Security
+:END:
+#+begin_quote
+Requests for adjournments must show good cause in order to be considered.
+#+end_quote
+An adjournment request must show good cause for consideration.
+
+** Meet and confer before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+If it becomes necessary to file a motion related to discovery matters, counsel shall meet and confer in accordance with E.D. Mich. LR 37.1 in an attempt to resolve, or at least narrow, the disputed issues.
+#+end_quote
+Before filing a discovery motion, counsel must meet and confer under E.D. Mich. LR 37.1 to resolve or narrow the dispute.
+
+** Prepare a joint list of unresolved discovery issues
+:PROPERTIES:
+:RULE_ID: joint-discovery-issues
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+If counsel are unable to resolve their differences, the movant shall prepare a Joint List of Unresolved Issues setting forth the issues that remain unresolved.
+#+end_quote
+If meet and confer does not resolve the dispute, the movant must prepare a joint list of remaining issues.
+
+** Limit the joint discovery list to five pages
+:PROPERTIES:
+:RULE_ID: joint-discovery-page-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+The Joint List shall not exceed five (5) pages, and should be structured as follows:
+#+end_quote
+The joint list of unresolved discovery issues may not exceed five pages and should use the stated issue-by-issue format.
+
+** File joint discovery list at least two business days before hearing
+:PROPERTIES:
+:RULE_ID: joint-discovery-filing-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+The list should be e-filed at least two (2) business days prior to the hearing.
+#+end_quote
+The movant should e-file the joint list at least two business days before the hearing.
+
+** Do not attach exhibits to the joint discovery list
+:PROPERTIES:
+:RULE_ID: no-discovery-list-attachments
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: Discovery
+:END:
+#+begin_quote
+No exhibits or attachments shall be filed with the Joint List.
+#+end_quote
+The joint list must be filed without exhibits or attachments.
+
+** Do not submit letters as pleadings
+:PROPERTIES:
+:RULE_ID: letters-not-pleadings
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Pro Se and Habeas Corpus
+:END:
+#+begin_quote
+Letters to the court are not pleadings and will be returned.
+#+end_quote
+A letter to the court is not a pleading and will be returned.
 
 * Verification
