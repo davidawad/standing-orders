@@ -17,13 +17,156 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The policy sets deadlines and filing, service, and payment procedures for ordering appellate transcripts. It also governs transcript production, extension requests, and mandatory fee reductions when transcripts are filed late.
 
 * Rules
+** Appellant orders transcripts or certifies none will be ordered within 14 days
+:PROPERTIES:
+:RULE_ID: appellant-transcript-order-deadline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: appellate
+:VALUE: 14
+:UNIT: days
+:CONDITION: within 14 days after the notice of appeal
+:LOCATOR: 1(a)(1), p. 1
+:END:
+#+begin_quote
+Appellants must order transcripts within 14 days of the filing of the notice of appeal, or as otherwise directed by the court, or certify that no transcript will be ordered. FRAP 10 (b)(1).
+#+end_quote
+Within 14 days after the notice of appeal, the appellant must order needed transcripts or certify that none will be ordered.
+
+** Separate transcript order goes to each reporter
+:PROPERTIES:
+:RULE_ID: separate-reporter-orders
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: 1(a)(2), p. 1
+:END:
+#+begin_quote
+A separate order must be made to each court reporter from whom transcripts are being ordered.
+#+end_quote
+Place a separate order with each reporter and include all transcripts requested from that reporter in that order.
+
+** Attorneys electronically file transcript orders in both courts
+:PROPERTIES:
+:RULE_ID: transcript-order-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: 1(a)(5), p. 2
+:END:
+#+begin_quote
+Attorneys must electronically file the transcript order in the court of appeals upon placing the order. At the direction of the clerk, virtual entries may be substituted for electronic document filings. The order must also be filed in the district court.
+#+end_quote
+Attorneys file the transcript order in the court of appeals when placing it and also file it in the district court.
+
+** Transcript orders are served on the reporter and opposing parties
+:PROPERTIES:
+:RULE_ID: transcript-order-service
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: 1(a)(6)-(7), p. 2
+:END:
+#+begin_quote
+The transcript order must be served on the court reporter.
+
+     7.     All transcript orders must be served on opposing parties.
+#+end_quote
+Serve each transcript order on the reporter and all opposing parties.
+
+** Completed transcripts are filed within 30 days after the later trigger
+:PROPERTIES:
+:RULE_ID: transcript-production-deadline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 30
+:UNIT: days
+:CONDITION: within 30 days after the transcript order or financial arrangements, whichever is later
+:LOCATOR: 2(a)(1), p. 3
+:END:
+#+begin_quote
+The transcript shall be filed within thirty (30) days of the date the transcript is ordered, or the date on which financial arrangements are made, whichever is later.
+#+end_quote
+The reporter must file the transcript within 30 days of the later of the order or completed financial arrangements.
+
+** Transcripts filed after 45 days carry a 10 percent fee reduction
+:PROPERTIES:
+:RULE_ID: late-transcript-fee-45
+:TOPIC: other
+:PROPOSED_TOPIC: transcript-fees
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 45
+:UNIT: days
+:CONDITION: filed more than 45 days after the transcript was ordered
+:LOCATOR: 3(a)(1), p. 4
+:END:
+#+begin_quote
+If the transcript is filed more than 45 days after it was ordered, the court reporter must reduce the fee by 10%. 6 Cir. R. 11 (b)(3)(A)
+#+end_quote
+The reporter reduces the fee by 10 percent when the transcript is filed more than 45 days after it was ordered.
+
+** Transcripts filed after 60 days carry a 20 percent fee reduction
+:PROPERTIES:
+:RULE_ID: late-transcript-fee-60
+:TOPIC: other
+:PROPOSED_TOPIC: transcript-fees
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 60
+:UNIT: days
+:CONDITION: filed more than 60 days after the transcript was ordered
+:LOCATOR: 3(a)(2), p. 4
+:END:
+#+begin_quote
+If the transcript is filed more than 60 days after it was ordered, the court reporter must reduce the fee by 20%. 6 Cir. R. 11 (b)(3)(B).
+#+end_quote
+The reporter reduces the fee by 20 percent when the transcript is filed more than 60 days after it was ordered.
+
+** Parties may respond to a reporter's waiver request within 14 days
+:PROPERTIES:
+:RULE_ID: waiver-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: response to a fee reduction waiver request
+:LOCATOR: 3(b)(2), p. 5
+:END:
+#+begin_quote
+The parties affected by the delayed filing of the transcript may file a written response
+     either in support of or opposition to the reporter=s request for waiver of fee reduction.
+     Any response should be filed within 14 days of the filing of the request for waiver.
+#+end_quote
+Affected parties may file a written response supporting or opposing a request to waive a late fee reduction within 14 days.
 
 * Verification
