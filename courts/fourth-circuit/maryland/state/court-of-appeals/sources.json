@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "md",
+  "robots": {
+    "url": "https://www.mdcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mdcourts.gov/scm/justices",
+      "read": {"kind": "manual", "urls": ["https://www.mdcourts.gov/scm/justices"]}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.mdcourts.gov/scm/filinginstructions",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mdcourts.gov/adminorders-categories",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.mdcourts.gov/adminorders-categories", "reason": "Judiciary-wide administrative orders by category (holidays, closings, MDEC, operations, judges, COVID); administrative, not Court of Appeals standing or general orders; skipped by rule"},
+    {"url": "https://www.mdcourts.gov/scm/filinginstructions", "reason": "Clerk filing instructions page, practice guidance rather than an order; not fetched"},
+    {"url": "https://www.mdcourts.gov/scm/baradmissionsorders", "reason": "Bar admission orders (individual admissions and UBE orders nisi); administrative, skipped by rule"},
+    {"url": "https://www.mdcourts.gov/coa", "reason": "Court of Appeals landing page, no judge or order list (its judges link is the judgeselect page)"}
+  ],
+  "chambers_slugs": {},
+  "needs_browser": true,
+  "quirks": "The Supreme Court of Maryland (the Court of Appeals) lists its seven justices on /scm/justices; each name links to a Maryland Manual (msa.maryland.gov) bio, which is the chambers.url. None of the seven bios publishes standing orders (checked 2026-11-29). The mdcourts.gov /coa/judges URL is not a judge list. Six roster entries are not on the court page and are marked left with /scm/justices as left_evidence. Position type for justices is jud (no chief-justice code used)."
+}
