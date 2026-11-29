@@ -17,13 +17,299 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The local rules govern filing and practice before the First Circuit BAP. They add requirements for notices of appeal, elections, motions, briefs, appendices, oral argument, and attorney appearances. Parties must comply with filing, service, and deadline requirements or risk waiver, dismissal, or other consequences.
+
 * Rules
 
+** Notice of appeal identifies parties and counsel
+:PROPERTIES:
+:RULE_ID: notice-appeal-party-counsel
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: L.R. 8003-1(a), p. 7
+:END:
+#+begin_quote
+In addition to the requirements set forth in Fed. R. Bankr. P. 8003(a)(3), the appellant shall include in the notice of appeal the names of all parties to the judgment, order, or decree appealed from and the names, addresses, and telephone numbers of their respective attorneys.
+#+end_quote
+The appellant must identify all parties and counsel contact details in the notice.
+
+** File a separate notice and fee for each appealed judgment
+:PROPERTIES:
+:RULE_ID: separate-notice-each-order
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: L.R. 8003-1(b), p. 7
+:END:
+#+begin_quote
+A separate notice of appeal and filing fee shall be filed for each bankruptcy court judgment, order, or decree being appealed except as provided in Fed. R. Bankr. P. 8002(b)(3).
+#+end_quote
+Each appealed judgment generally requires its own notice and fee.
+
+** Pay or seek waiver of the appeal fee within 14 days
+:PROPERTIES:
+:RULE_ID: appeal-fee-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: L.R. 8003-1(c)(1), p. 7
+:END:
+#+begin_quote
+within 14 days after filing the notice of appeal or the order granting the motion for leave to appeal to pay the filing fee or to file a motion to waive the filing fee
+#+end_quote
+Failure to pay or seek a fee waiver within this period may result in dismissal.
+
+** Appellant makes district-court election in notice
+:PROPERTIES:
+:RULE_ID: appellant-forum-election
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: L.R. 8005-1(b)(1), p. 8
+:END:
+#+begin_quote
+To elect to have the district court hear the appeal, an appellant must indicate the election in the notice of appeal.
+#+end_quote
+The appellant waives the forum election by omitting it from the notice.
+
+** Appellee forum election due within 30 days
+:PROPERTIES:
+:RULE_ID: appellee-forum-election-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: L.R. 8005-1(b)(2), p. 8
+:END:
+#+begin_quote
+An appellee electing to have the district court hear the appeal shall file with the BAP, within 30 days from service of the notice of appeal, a statement of election that conforms substantially to Official Form 17B.
+#+end_quote
+The appellee must file the prescribed election statement with the BAP on time.
+
+** Emergency motion requires advance telephone notice
+:PROPERTIES:
+:RULE_ID: emergency-motion-call
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: L.R. 8013-1(d)(1), p. 11
+:END:
+#+begin_quote
+Before filing an emergency motion, the movant shall telephone the BAP clerk to provide advance notice of the filing.
+#+end_quote
+The movant must call the clerk before filing an emergency motion.
+
+** Emergency motion states requested decision and response dates
+:PROPERTIES:
+:RULE_ID: emergency-motion-time-request
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: L.R. 8013-1(d)(2), p. 11
+:END:
+#+begin_quote
+The motion shall set forth a date or period within which it seeks such determination and request that the period for response be reduced to a specified date or period.
+#+end_quote
+The motion must specify when a ruling is sought and the requested response period.
+
+** Brief includes related-case statement
+:PROPERTIES:
+:RULE_ID: brief-related-cases-statement
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief
+:LOCATOR: L.R. 8014-1(a)(2), p. 11
+:END:
+#+begin_quote
+Any party filing a brief shall file a statement, attached to the last page of its brief and substantially in the form of 1st Cir. BAP L.R. Official Form 1, indicating whether the party knows of a related case pending before the Supreme Court of the United States or any United States Court of Appeals, United States District Court, or BAP.
+#+end_quote
+The statement is excluded from the brief length limit.
+
+** Non-governmental party filing a brief includes interested-party statement
+:PROPERTIES:
+:RULE_ID: brief-interested-parties-statement
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief
+:CONDITION: party is not a governmental party
+:LOCATOR: L.R. 8014-1(a)(3), p. 11
+:END:
+#+begin_quote
+Any party filing a brief, other than governmental parties, shall file a statement, attached to the last page of its brief and substantially in the form of 1st Cir. BAP L.R. Official Form 2, indicating whether the party knows of any interested party who is not listed in the notice of appeal.
+#+end_quote
+The statement identifies interested parties not listed in the notice of appeal.
+
+** Appendix is separate and sequentially paginated
+:PROPERTIES:
+:RULE_ID: appendix-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:LOCATOR: L.R. 8018-1(b), p. 12
+:END:
+#+begin_quote
+an appendix shall be a document separate from the brief, contain a cover page with the case caption, and be sequentially paginated.
+#+end_quote
+Only documents properly before the bankruptcy court may be included in the appendix.
+
+** Brief extension motion is filed before the deadline
+:PROPERTIES:
+:RULE_ID: brief-extension-timely
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: L.R. 8018-1(c)(1), p. 12
+:END:
+#+begin_quote
+be filed within the time limit established by the briefing order for the filing of such brief;
+#+end_quote
+The extension motion must be filed before the briefing deadline expires.
+
+** Brief extension motion includes deadline history and reasons
+:PROPERTIES:
+:RULE_ID: brief-extension-content
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: L.R. 8018-1(c)(1), p. 12
+:END:
+#+begin_quote
+be supported by a declaration setting forth any previous briefing deadlines; how many extensions of time, if any, have been granted; and whether any previous requests for extensions of time have been denied or denied in part;
+#+end_quote
+The motion must also briefly explain why the extension is needed and how much time is requested.
+
+** Brief contains statement about oral argument
+:PROPERTIES:
+:RULE_ID: brief-oral-argument-statement
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief
+:VALUE: 0.5
+:UNIT: pages
+:LOCATOR: L.R. 8019-1(a), p. 13
+:END:
+#+begin_quote
+The parties shall include, either in the opening or answering brief, a statement limited to one-half page setting forth the reasons oral argument should, or need not, be heard
+#+end_quote
+The statement is placed after the tables and before the brief's first page.
+
+** Counsel divide argument time when multiple counsel appear
+:PROPERTIES:
+:RULE_ID: argument-time-allocation
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: L.R. 8019-1(e), p. 13
+:END:
+#+begin_quote
+Where more than one counsel argues on one side of a case, it is their responsibility to assure a fair division of the total time allotted.
+#+end_quote
+Counsel on one side must share the allotted argument time fairly.
+
+** Non-electronic filers and pro se parties report contact changes
+:PROPERTIES:
+:RULE_ID: contact-change-report
+:TOPIC: other
+:PROPOSED_TOPIC: contact-information
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 8020-1(a), p. 13
+:END:
+#+begin_quote
+Attorneys who are not filing electronically and pro se parties shall immediately file with the BAP a statement of any address, telephone number, or facsimile number changes.
+#+end_quote
+Covered filers must promptly report changes to their contact details.
+
+** Rehearing response due within seven days
+:PROPERTIES:
+:RULE_ID: rehearing-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition-for-rehearing
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: L.R. 8022-1(a), p. 14
+:END:
+#+begin_quote
+Parties responding to a motion for rehearing may do so within 7 days after the serving of the motion.
+#+end_quote
+A response may be filed within seven days after service.
+
+** Counsel files appearance when not listed in notice
+:PROPERTIES:
+:RULE_ID: attorney-notice-of-appearance
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: L.R. 9010-1(a), p. 15
+:END:
+#+begin_quote
+An attorney who represents a party in an appeal, and who is not identified in the notice of appeal or a notice of substitution of attorney, shall immediately file and serve a notice of appearance containing the attorney’s name, address, telephone number, bar number, and facsimile number.
+#+end_quote
+Counsel not identified in the appeal notice or substitution must promptly file and serve a complete appearance.
+
+** Attorney may not withdraw without substitution or court approval
+:PROPERTIES:
+:RULE_ID: attorney-withdrawal
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-appearance
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: L.R. 9010-1(c), p. 15
+:END:
+#+begin_quote
+An attorney who has entered an appearance may not withdraw without either:
+#+end_quote
+Counsel must file a substitution notice or obtain an order allowing withdrawal.
+
+** Pro se parties prosecute appeals diligently
+:PROPERTIES:
+:RULE_ID: pro-se-diligent-prosecution
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: L.R. 9010-2, p. 16
+:END:
+#+begin_quote
+Pro se parties shall ensure their appeal is perfected in a manner and within the time limits prescribed in these rules and shall prosecute the appeal with diligence.
+#+end_quote
+Self-represented parties must meet the rules and prosecute the appeal diligently.
+
 * Verification
+
