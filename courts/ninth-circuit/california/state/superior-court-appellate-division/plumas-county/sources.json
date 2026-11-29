@@ -1,0 +1,55 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-plumas",
+  "robots": {
+    "url": "https://plumas.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://plumas.courts.ca.gov/general-information/court-calendars",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://plumas.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "links", "match": "/system/files/local-rules/local-rules-2026\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://plumas.courts.ca.gov/general-information/administrative-and-standing-orders",
+      "read": {"kind": "manual", "urls": [
+        "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-26-01.pdf",
+        "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-26-02.pdf",
+        "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-26-03_1.pdf",
+        "https://plumas.courts.ca.gov/system/files/administrative-orders/auto-color0001.pdf",
+        "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20210721-traffic-fines-20-or-less-uncollectable-discharged.pdf",
+        "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20210630-traffic-defendant-deceased-fines-fees-uncollectable-discharged.pdf",
+        "https://plumas.courts.ca.gov/system/files/local-rules/standing-order-regulating-media-activity-quincy-courthouse.pdf"
+      ]}
+    },
+    {"role": "judge-page", "judge": "new-douglas-prouty", "url": "https://plumas.courts.ca.gov/general-information/court-calendars", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-william-abramson", "url": "https://plumas.courts.ca.gov/general-information/court-calendars", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-nick-boening", "url": "https://plumas.courts.ca.gov/general-information/court-calendars", "read": {"kind": "manual", "urls": []}}
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/admin-order-26-04.pdf", "reason": "Administrative public-hours order; it governs court office hours rather than filing, hearing, or courtroom practice."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/auto-color0063.pdf", "reason": "Administrative drop-box-hours order; it changes office hours rather than court practice."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20191029-arrest-warrant-reports-and-attachments-be-returned-da-safekeeping.pdf", "reason": "Administrative handling of arrest-warrant reports between the clerk and district attorney."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20190320-clerks-authority-signature-stamp-commissioner-rulings-limited-purposes.pdf", "reason": "Administrative delegation to clerical staff."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20170314-clerk-vacate-future-civil-hearings-conditions.pdf", "reason": "Administrative delegation to clerical staff to vacate future hearings."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20170227-clerk-authorized-destroy-traffic-exhibits-after-appeal-period.pdf", "reason": "Administrative authorization for clerk destruction of exhibits."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20160907-clerks-authority-establish-agreement-pay-and-bail-forfeiture-tr-300.pdf", "reason": "Administrative delegation to clerks for payment agreements and bail forfeiture."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20110826-clerk-authorized-destroy-small-claims-or-traffic-exhibits-after-2.pdf", "reason": "Administrative authorization for clerk destruction of exhibits."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20110103-clerk-authorized-sign-order-mediation-w-pleading-change-custody-or.pdf", "reason": "Administrative delegation to clerks."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20100716-clerk-authorized-dismiss-counts-enhancements-or-priors-after-plea.pdf", "reason": "Administrative delegation to clerks."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20091103-clerk-return-exhibits-small-claims-cases-conclusion-trial-or-decision.pdf", "reason": "Administrative exhibit handling by clerks."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20090709-clerk-authorized-sign-order-court-fee-waiver-civil-family-law.pdf", "reason": "Administrative delegation to clerks on fee waivers."},
+    {"url": "https://plumas.courts.ca.gov/system/files/administrative-orders/administrative-order-20080919-clerk-authorized-exonerate-bail-conditions.pdf", "reason": "Administrative delegation to clerks on bail processing."}
+  ],
+  "quirks": "The current court calendar lists the judicial officers and assignments for the current year; there is no separate judicial directory or per-judge practice page. The administrative and standing orders index lists both current standing/practice orders and administrative orders; current traffic-fine and deceased-traffic-defendant orders were retained because they directly govern litigant relief. The July 2026 Local Rules PDF is current; the page also lists a future draft, which was not collected."
+}
