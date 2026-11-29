@@ -17,13 +17,185 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Yolo Superior Court local rules address remote appearances, ex parte applications, court reporters, electronic filing and service, civil case management, and trial preparation. They prescribe specific deadlines and procedures for parties and counsel.
 
 * Rules
-
+** Remote notice
+:PROPERTIES:
+:RULE_ID: remote-notice
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.4(c)(i), p. 3
+:END:
+#+begin_quote
+For non-evidentiary hearings, notice of intent to appear remotely may be provided orally at the start of the hearing, and may cover the duration of the case.
+#+end_quote
+A party may give oral notice at the hearing start, covering the duration of the case.
+** Remote evidentiary default
+:PROPERTIES:
+:RULE_ID: remote-evidentiary-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.4(c)(ii), p. 3
+:END:
+#+begin_quote
+Evidentiary hearings and bench trials will be held remotely, unless otherwise ordered by the Court.
+#+end_quote
+Evidentiary hearings and bench trials are remote unless ordered otherwise.
+** Ex parte scheduling
+:PROPERTIES:
+:RULE_ID: ex-parte-scheduling
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 5.1, p. 9
+:END:
+#+begin_quote
+Any request to set an ex parte application for hearing shall be made to the department for which the case is assigned.
+#+end_quote
+Request the ex parte hearing from the assigned department.
+** Court reporter request
+:PROPERTIES:
+:RULE_ID: court-reporter-request
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-court-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 6.2, p. 10
+:END:
+#+begin_quote
+Parties wishing to have a court reporter present must request the services in writing five (5) court days prior to the calendar date.
+#+end_quote
+Request a reporter in writing at least five court days before the proceeding.
+** Electronic filing
+:PROPERTIES:
+:RULE_ID: electronic-filing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-court-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.2, p. 11
+:END:
+#+begin_quote
+All documents filed in civil, probate and family law cases shall be filed and served electronically, except when personal service is required by statute or rule and excluding ex parte applications.
+#+end_quote
+Civil, probate, and family documents must be filed and served electronically, with the stated exceptions.
+** Efiling provider
+:PROPERTIES:
+:RULE_ID: efiling-provider
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-court-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.4, p. 11
+:END:
+#+begin_quote
+All documents electronically filed, whether mandatory, permissive, by Court order, or by stipulation of parties, must be electronically filed using one of the Court’s approved electronic filing service providers, and must comply with the Court’s electronic filing requirements.
+#+end_quote
+Use a court-approved provider and follow its filing requirements.
+** After hours efiling
+:PROPERTIES:
+:RULE_ID: after-hours-efiling
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-court-procedure
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.5, p. 11
+:END:
+#+begin_quote
+Any electronically filed document received by the Court from 11:59PM to 7:59AM, or filed on a non-court day, will be deemed filed on the first Court day after it is received.
+#+end_quote
+Filings received overnight or on a non-court day are deemed filed the next court day.
+** Efile redaction
+:PROPERTIES:
+:RULE_ID: efile-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.7, p. 12
+:END:
+#+begin_quote
+counsel and parties must refrain from including, or must redact where inclusion is necessary, the personal data identifiers from all documents, including exhibits, filed with the Court under this Rule, such as social security numbers and financial account numbers.
+#+end_quote
+Do not include, or redact when necessary, personal identifiers in electronically filed documents and exhibits.
+** Trial preparation deadline
+:PROPERTIES:
+:RULE_ID: trial-preparation-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 15
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 13.2, p. 18
+:END:
+#+begin_quote
+Not later than fifteen (15) calendar days before the first day of trial, each party shall file and serve:
+#+end_quote
+File and serve trial statements and motions in limine at least fifteen days before trial.
+** Limine opposition deadline
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 13.2(c), p. 18
+:END:
+#+begin_quote
+Oppositions shall be filed seven (7) calendar days before the first day of trial.
+#+end_quote
+File opposition to motions in limine at least seven days before trial.
+** Mark exhibits
+:PROPERTIES:
+:RULE_ID: mark-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 13.3, p. 18
+:END:
+#+begin_quote
+Counsel shall arrange with the courtroom clerk to pre-mark exhibits outside the presence of the judge or jury before the trial begins on the day those exhibits are to be used.
+#+end_quote
+Arrange to pre-mark trial exhibits with the clerk outside the judge’s and jury’s presence.
+** Lodge deposition
+:PROPERTIES:
+:RULE_ID: lodge-deposition
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 13.4, p. 18
+:END:
+#+begin_quote
+If a deposition is planned to be used at trial, the proponent of this evidence shall lodge the original deposition with the courtroom clerk before the trial begins.
+#+end_quote
+Lodge the original deposition with the clerk before trial if it will be used.
 * Verification
