@@ -1,0 +1,340 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txed",
+  "robots": {
+    "url": "https://www.txed.uscourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txed.uscourts.gov/?q=eastern-district-judges",
+      "read": {
+        "kind": "links",
+        "match": "\\?q=judge/[^&]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.txed.uscourts.gov/?q=rules-and-orders",
+      "read": {
+        "kind": "links",
+        "match": "\\?q=general-orders$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txed.uscourts.gov/?q=general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/goFiles/.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8541-j-campbell-barker",
+      "url": "https://www.txed.uscourts.gov/?q=judge/judge-campbell-barker",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "633-ron-clark",
+      "url": "https://www.txed.uscourts.gov/?q=judge/senior-judge-ron-clark",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "764-marcia-a-crone",
+      "url": "https://www.txed.uscourts.gov/?q=judge/district-judge-marcia-crone",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1211-james-rodney-gilstrap",
+      "url": "https://www.txed.uscourts.gov/?q=judge/district-judge-rodney-gilstrap",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "10282-zack-hawthorn",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-zack-hawthorn",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14410-sean-d-jordan",
+      "url": "https://www.txed.uscourts.gov/?q=judge/judge-sean-jordan",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8591-jeremy-daniel-kernodle",
+      "url": "https://www.txed.uscourts.gov/?q=judge/district-judge-jeremy-kernodle",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9561-john-d-love",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-john-love",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2093-amos-louis-mazzant-iii",
+      "url": "https://www.txed.uscourts.gov/?q=judge/chief-district-judge-amos-mazzant-iii",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9562-katie-nicole-mitchell",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-nicole-mitchell",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9564-roy-s-payne",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-roy-payne",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2858-richard-a-schell",
+      "url": "https://www.txed.uscourts.gov/?q=judge/district-judge-richard-schell",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2872-robert-william-schroeder-iii",
+      "url": "https://www.txed.uscourts.gov/?q=judge/district-judge-robert-schroeder-iii",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8643-michael-joseph-truncale",
+      "url": "https://www.txed.uscourts.gov/?q=judge/judge-michael-truncale",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christine-stetson",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-christine-stetson",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-boone-baxter",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-boone-baxter",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aileen-goldman-durrett",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-aileen-goldman-durrett",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bill-davis",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-bill-davis",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-don-bush",
+      "url": "https://www.txed.uscourts.gov/?q=judge/magistrate-judge-don-bush",
+      "read": {
+        "kind": "links",
+        "match": "^https://www\\.txed\\.uscourts\\.gov/sites/default/files/judge[Ff]iles/.*\\.(pdf|docx|dotx)$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "judge-campbell-barker": "8541-j-campbell-barker",
+    "senior-judge-ron-clark": "633-ron-clark",
+    "district-judge-marcia-crone": "764-marcia-a-crone",
+    "district-judge-rodney-gilstrap": "1211-james-rodney-gilstrap",
+    "magistrate-judge-zack-hawthorn": "10282-zack-hawthorn",
+    "judge-sean-jordan": "14410-sean-d-jordan",
+    "district-judge-jeremy-kernodle": "8591-jeremy-daniel-kernodle",
+    "magistrate-judge-john-love": "9561-john-d-love",
+    "chief-district-judge-amos-mazzant-iii": "2093-amos-louis-mazzant-iii",
+    "magistrate-judge-nicole-mitchell": "9562-katie-nicole-mitchell",
+    "magistrate-judge-roy-payne": "9564-roy-s-payne",
+    "district-judge-richard-schell": "2858-richard-a-schell",
+    "district-judge-robert-schroeder-iii": "2872-robert-william-schroeder-iii",
+    "judge-michael-truncale": "8643-michael-joseph-truncale",
+    "magistrate-judge-christine-stetson": "new-christine-stetson",
+    "magistrate-judge-boone-baxter": "new-boone-baxter",
+    "magistrate-judge-aileen-goldman-durrett": "new-aileen-goldman-durrett",
+    "magistrate-judge-bill-davis": "new-bill-davis",
+    "magistrate-judge-don-bush": "new-don-bush"
+  },
+  "ignored": [
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/judgeFiles/Protective_Order_Form_1-14-2016.pdf",
+      "reason": "PDF alternative of the same judge form collected in Word format."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/judgeFiles/6-14-17Beaumont%20OGP.pdf",
+      "reason": "PDF alternative of the same judge form collected in Word format."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/judgeFiles/6-14-17%20OGP-%20LUFKIN.pdf",
+      "reason": "PDF alternative of the same judge form collected in Word format."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/judgeFiles/6-14-17%20Scheduling%20Order.pdf",
+      "reason": "PDF alternative of the same judge form collected in Word format."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/judgeFiles/Final%20Status%20Conference%20Dates.pdf",
+      "reason": "Calendar date list, not an order or practice form."
+    },
+    {
+      "url": "http://dpl.txed.circ5.dcn/sites/default/files/judgeFiles/JL_Biography.pdf",
+      "reason": "Judge biography, not a practice order."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/judgeFiles/JDL-Patent_Protective_Order.doc",
+      "reason": "Legacy binary Word .doc file; fetch cannot ingest it or reproduce its text."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/General%20Order%2026-09.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2026-07%20Divisional%20Assignment%20and%20Apportionment%20of%20Cases%20Among%20MJs%209.1.2026.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2026-06%20Assigning%20Civil%20and%20Criminal%20Actions%209.01.2026.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2026-05%20Appointing%20Marianne%20Laine%20as%20Magistrate%20Judge.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2026-04%20%20Appointment%20of%20Merit%20Selection%20-%20USDC%20Magistrate%20Judge%204.6.2026.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2026-03%20Assigning%20Civil%20and%20Criminal%20Actions.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/Amending%20Local%20Rules%20%28GO%2026-02%29%20.pdf",
+      "reason": "Historical local-rule amendment; a newer 2026 amendment is listed and collected."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/General%20Order%2026-01.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2025-07%20Amending%20Local%20Rules.pdf",
+      "reason": "Historical local-rule amendment; a newer 2026 amendment is listed and collected."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2025-05%20%20Court%20Operations%20in%20the%20Absence%20of%20Appropriations%20modified.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2025-03%20Divisional%20Assignment%20and%20Apportionment%20of%20Cases%20Among%20Magistrate%20Judges.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2025-02%20Assigning%20Civil%20and%20Criminal%20Actions.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2025-01%20Final%20CJA%20List%202025_signed.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2024-07%20Divisional%20Assignment%20and%20Apportionment%20of%20Cases%20Among%20MJs.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2024-06%20Transferring%20Cases.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2024-05%20Collateral%20Forfeiture%20Schedule%20for%20Dept%20of%20VA.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/General%20Order%2024-03%20Appointing%20Bill%20Davis%20as%20Magistrate%20Judge.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/General%20Order%2024-02.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/General%20Order%2024-01_Appointing%20CJA%20Panel.pdf",
+      "reason": "Administrative appointment, court operations, assignment, jury fee, CJA, or fee-schedule order; not a current practice requirement."
+    },
+    {
+      "url": "https://www.txed.uscourts.gov/sites/default/files/goFiles/GO%2023-11%20Amending%20Local%20Rules%20Effective%20December%201%2C%202023.pdf",
+      "reason": "Historical local-rule amendment; a newer 2026 amendment is listed and collected."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal query URLs are stable; default curl User-Agent works. robots.txt permits these pages with Crawl-delay: 10. The judges index lists every active judge; each page links directly to its documents. The recipe matches PDF and DOCX order links mechanically. Judge pages also contain administrative attachments, biographies and alternative file formats; these are recorded in ignored. Judge Davis and Judge Baxter state additional chambers procedures directly in their page HTML. Judge Love links one legacy .doc protective-order form which fetch does not support; its source and limitation are recorded in ignored."
+}
