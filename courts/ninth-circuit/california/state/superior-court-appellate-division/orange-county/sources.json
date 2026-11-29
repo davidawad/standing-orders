@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-orange",
+  "robots": {
+    "url": "https://www.occourts.org/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.occourts.org/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.occourts.org/divisions/appeals/appellate-appearance-procedure-and-information",
+      "read": {
+        "kind": "links",
+        "match": "(?:administrativeorder21_01appellatedivisionvideoconferencingorder|appellate-division-administrative-order-no-2601-use-generative-artificial-intelligence|appearance_procedure_and_information-appellate_division)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.occourts.org/forms-filing/rules-court",
+      "read": {
+        "kind": "links",
+        "match": "20div5\\.pdf$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judicial Officers page lists the county bench and department assignment, without individual chambers links or appellate case initials. The Appellate Division page links its procedure sheet and current appellate orders; the rules page lists Division 5 appellate local rules. The page is Drupal HTML with direct PDF links."
+}
