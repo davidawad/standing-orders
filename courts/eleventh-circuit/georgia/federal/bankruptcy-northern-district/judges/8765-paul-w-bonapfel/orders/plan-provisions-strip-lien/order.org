@@ -17,13 +17,90 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This replacement Chapter 13 plan provision describes payment treatment for retained real-property liens. It provides direct ongoing mortgage payments, trustee payment of arrears, and unsecured treatment with no direct payments for a second lien if the court grants lien stripping.
 
 * Rules
+** Debtor pays retained first mortgage directly
+:PROPERTIES:
+:RULE_ID: plan-direct-mortgage-payments
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+Debtor will
+make all post-petition mortgage payments directly to [NAME OF HOLDER OF FIRST
+PRIORITY SECURITY DEED].
+#+end_quote
+The plan provides for direct postpetition payments to the first-priority mortgage holder.
+** Postpetition mortgage payments begin on first postfiling due date
+:PROPERTIES:
+:RULE_ID: plan-mortgage-payment-start
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+These regular monthly mortgage
+payments, which may be adjusted up or down as provided for under the loan documents, are due
+beginning the first due date after the case is filed and continuing each month thereafter, unless
+this Plan provides otherwise.
+#+end_quote
+Begin monthly direct payments on the first due date after filing, unless the plan states otherwise.
+** Trustee pays allowed arrearage at plan rate
+:PROPERTIES:
+:RULE_ID: plan-trustee-arrearage-payments
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+Trustee may pay each allowed arrearage claim at the monthly rate indicated below until paid in full.
+#+end_quote
+The trustee pays each allowed arrearage at the specified monthly rate until paid.
+** Pay interest on arrearage when requested unless disallowed
+:PROPERTIES:
+:RULE_ID: plan-arrearage-interest
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+Trustee will pay interest on the mortgage arrearage if the creditor requests
+interest, unless an objection to the claim is filed and an order is entered disallowing the requested
+interest.
+#+end_quote
+The trustee pays requested arrearage interest unless an objection is sustained by an order disallowing it.
+** No direct payments on stripped second lien
+:PROPERTIES:
+:RULE_ID: no-direct-payment-stripped-lien
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+Accordingly, the Plan will
+treat [NAME OF HOLDER OF SECOND PRIORITY SECURITY DEED]’s claim as a general
+unsecured claim, governed by paragraph 7 of this plan, and Debtor will make no direct payments
+to [NAME OF HOLDER OF SECOND PRIORITY SECURITY DEED].
+#+end_quote
+If the lien-strip motion is granted, treat the second lien claim as general unsecured and make no direct payments to that creditor.
+
 
 * Verification

@@ -17,13 +17,54 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order grants a debtor’s motion to strip a wholly unsecured junior lien in a Chapter 13 case. It makes the lien void upon discharge, preserves it if the case is dismissed or converted, and directs service of the order.
 
 * Rules
+** Strip-lien order takes effect upon discharge
+:PROPERTIES:
+:RULE_ID: strip-lien-effective-at-discharge
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: Order
+:END:
+#+begin_quote
+the lien on the Real Property held by ABC Mortgage Company records on DATE at Book XXXX, Pages XXXX, Instrument No. XXXX of the official records of COUNTY, STATE, shall be deemed void with respect to Debtor’s interest in the Real Property and shall be extinguished automatically, without further court order, upon entry of Debtor’s discharge in this Chapter 13 case.
+#+end_quote
+Under the proposed order, the lien is extinguished automatically upon entry of discharge.
+** Dismissal or conversion leaves lien unaffected
+:PROPERTIES:
+:RULE_ID: strip-lien-dismissal-conversion-effect
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: Order
+:END:
+#+begin_quote
+In the event the Debtor’s case is dismissed or converted, the lien of ABC Mortgage Company shall not be affected by this Order in accordance with 11 U.S.C. § 349(b)(1)(C) or § 348(f)(1)(B), as applicable.
+#+end_quote
+The proposed order leaves the lien unaffected if the case is dismissed or converted.
+** Clerk serves lien-strip order on listed recipients
+:PROPERTIES:
+:RULE_ID: strip-lien-order-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Order
+:END:
+#+begin_quote
+The Clerk is directed to serve a copy of this Order on Debtor, counsel for Debtor, Respondent, [counsel for Respondent] and the Chapter 13 Trustee.
+#+end_quote
+The clerk serves the order on debtor, debtor’s counsel, respondent and counsel, and the Chapter 13 trustee.
+
 
 * Verification
