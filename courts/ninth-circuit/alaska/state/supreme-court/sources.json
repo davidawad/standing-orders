@@ -1,0 +1,54 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "alaska",
+  "robots": {
+    "url": "https://courts.alaska.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://courts.alaska.gov/judges/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://courts.alaska.gov/judges/index.htm"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://courts.alaska.gov/rules/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://courts.alaska.gov/rules/index.htm"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://courts.alaska.gov/appellate/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://courts.alaska.gov/appellate/index.htm"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://courts.alaska.gov/judges/docs/SCJSH.pdf",
+      "reason": "justice biography (Jennifer S. Henderson), not an order"
+    },
+    {
+      "url": "https://courts.alaska.gov/judges/docs/scjp.pdf",
+      "reason": "justice biography (Jude Pate and Aimee Oravec), not an order"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judges page lists the Supreme Court justices by name with bio PDFs only; no chambers pages, case initials or standing orders. Same apex host as the Court of Appeals (www.courts.alaska.gov fails TLS). Roster entries for this court (Bolger, Fabe, Maassen, Stowers, Winfree) are not on the current Supreme Court page and are marked left. No Supreme Court standing or general orders found on the pages checked 2026-11-29."
+}
