@@ -17,13 +17,192 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The policies require evidentiary support for motions and applications, correct service, and specific procedures for emergency and shortened-notice requests. They set in-person attendance rules for Chapter 13 confirmation, pretrial conferences, trials, reaffirmations, and debtor exams, along with exhibit-binder and courtroom-conduct requirements. Remote access is limited and subject to the court’s conditions; judge’s copies are not required.
 
 * Rules
+** Support every motion and application with declarations
+:PROPERTIES:
+:RULE_ID: motion-declaration-required
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+All motions and applications must be supported by declaration(s).
+#+end_quote
+Support each motion or application with declarations; unsupported pleadings are likely to be denied.
+
+** Authenticate an appraisal with a declaration from the appraiser
+:PROPERTIES:
+:RULE_ID: appraisal-authentication
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: appraisal submitted in support of a pleading
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+the appraisal must be authenticated by a declaration of the appraiser or the appraisal will not be considered.
+#+end_quote
+An appraiser’s declaration must authenticate any appraisal offered in support of a pleading.
+
+** For a no-hearing motion, file a declaration stating that no opposition was served during the objection period
+:PROPERTIES:
+:RULE_ID: no-hearing-no-opposition-declaration
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion under LBR 9013-1(o) or otherwise not requiring a hearing absent objection and hearing request
+:LOCATOR: § I.B, p. 1
+:END:
+#+begin_quote
+the moving party MUST file a declaration stating that no opposition to the motion has been served within the objection period.
+#+end_quote
+File the no-opposition declaration for a motion proceeding without a hearing.
+
+** Attach the current court creditor mailing matrix to proofs of service where service on all creditors is required
+:PROPERTIES:
+:RULE_ID: creditor-matrix-service
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion requires service on all creditors
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+The movant MUST use the Court’s creditor mailing matrix dated the date of service, which can be found on CM/ECF, and attach the same to the proof of service on all motions that require service on all creditors.
+#+end_quote
+Use the CM/ECF matrix dated on the service date and attach it to the proof of service; do not substitute a self-created creditor list.
+
+** Provide the required case and emergency details before calling about a hearing within 48 hours
+:PROPERTIES:
+:RULE_ID: emergency-hearing-call-details
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CONDITION: true emergency requiring less than 48 hours’ notice
+:LOCATOR: § III.A.1–2, pp. 1–2
+:END:
+#+begin_quote
+Before calling chambers, be prepared with (1) the name of the debtor, (2) applicable bankruptcy case or adversary proceeding number, (3) identity and role of party seeking relief, (4) name of the motion and relief to be requested in the motion, (5) specific need for the motion to be heard within 48 hours, and (6) requested hearing date.
+#+end_quote
+Have the listed debtor, case, party, motion, urgency, and date information ready before calling chambers.
+
+** For shortened notice, file the motion and application and lodge the proposed order; do not call chambers
+:PROPERTIES:
+:RULE_ID: shortened-notice-filing-steps
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief ex-parte-application proposed-order
+:CONDITION: hearing is not needed within 48 hours
+:LOCATOR: § III.B, p. 2
+:END:
+#+begin_quote
+If you do not need a hearing within 48 hours, do not call Chambers. Compliance with LBR 9075-1(b) is mandatory.
+#+end_quote
+File the underlying motion and required shortened-notice application, lodge the prescribed order, and state the specific need and requested hearing date.
+
+** Debtor’s counsel of record must appear at Chapter 13 confirmation hearings
+:PROPERTIES:
+:RULE_ID: chapter-13-confirmation-counsel
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:CONDITION: Chapter 13 confirmation hearing; appearance attorneys may not appear
+:LOCATOR: § IV, p. 2
+:END:
+#+begin_quote
+Debtor’s counsel of record must appear at the confirmation hearing.
+#+end_quote
+The debtor’s counsel of record must attend; appearance attorneys are not permitted.
+
+** Bring three trial exhibit binders to the clerk’s intake window by 4:00 p.m. the day before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-binder-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § VI, p. 2
+:END:
+#+begin_quote
+Three (3) trial exhibit binders must be submitted to the clerk’s office intake window by 4:00 p.m. the day before trial.
+#+end_quote
+Submit three binders, in addition to the opposing party’s binder, by 4:00 p.m. on the preceding day; the parties exchange their own binders.
+
+** In-person attendance is required for trials and reaffirmation hearings
+:PROPERTIES:
+:RULE_ID: trial-and-reaffirmation-in-person
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial hearing
+:LOCATOR: §§ VI–VII, p. 2
+:END:
+#+begin_quote
+All trials are held in-person. Counsel and all witnesses must appear in-person.
+#+end_quote
+Counsel and witnesses must attend trials in person, and debtors must appear in person at reaffirmation hearings.
+
+** Use the court-approved California form to request a judgment-debtor examination order
+:PROPERTIES:
+:RULE_ID: judgment-debtor-exam-form
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: seeking an order for a judgment-debtor examination
+:LOCATOR: § Judgment Debtor Exams, p. 2
+:END:
+#+begin_quote
+A party seeking an order to appear for examination MUST file the applicable form approved by the Judicial Council of California for use in California courts over the counter with the clerk’s office.
+#+end_quote
+File the applicable Judicial Council form over the counter with the clerk’s office.
+
+** Do not send judge’s copies
+:PROPERTIES:
+:RULE_ID: no-judge-copies
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § X, p. 3
+:END:
+#+begin_quote
+Judge Clifford does NOT require judge’s copies. Do not send judge’s copies.
+#+end_quote
+Do not deliver judge’s copies.
+
+** Do not use electronic devices that ring or buzz in the courtroom
+:PROPERTIES:
+:RULE_ID: courtroom-device-prohibition
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § XI, p. 3
+:END:
+#+begin_quote
+The use of electronic devices (e.g., pagers, cellular phones, and other devices subject to ring or buzz) in the courtroom are strictly prohibited.
+#+end_quote
+Do not use a device that rings or buzzes in the courtroom.
 
 * Verification
