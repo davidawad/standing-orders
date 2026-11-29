@@ -17,13 +17,195 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order adopts Texas Rule of Appellate Procedure 31.8, which creates an expedited State appeal process for certain bail orders. It sets short filing and service deadlines, record requirements, brief limits and expedited appellate review.
 
 * Rules
+** Expedited bail appeal applies to specified charges
+:PROPERTIES:
+:RULE_ID: bail-appeal-scope
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: government
+:APPLIES_TO: *
+:LOCATOR: Rule 31.8(a)
+:END:
+#+begin_quote
+This rule applies to an appeal by the State of an order granting bail, in an amount considered insufficient by the prosecuting attorney, to a defendant who:
+#+end_quote
+The procedure applies to State appeals of bail amounts considered insufficient in the specified felony cases.
+** State notice identifies expedited appeal
+:PROPERTIES:
+:RULE_ID: bail-notice-contents
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Rule 31.8(b)(1)
+:END:
+#+begin_quote
+The State’s notice of appeal must comply with Code of Criminal Procedure Article 44.01 and expressly state that the appeal is an expedited appeal under Articles 44.01(a)(7), (f-1), and (f-2) and this rule.
+#+end_quote
+The notice must satisfy Article 44.01 and identify the expedited appeal basis.
+** File State notice within ten days
+:PROPERTIES:
+:RULE_ID: bail-notice-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: notice-of-appeal
+ :VALUE: 10
+:UNIT: days
+:LOCATOR: Rule 31.8(b)(2)
+:END:
+#+begin_quote
+Within 10 days after an order is signed granting bail in an amount considered insufficient by the prosecuting attorney, the State must file the notice of appeal with the district clerk.
+#+end_quote
+File the notice with the district clerk within 10 days of the bail order.
+** Immediately serve notice and rule
+:PROPERTIES:
+:RULE_ID: bail-notice-service
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Rule 31.8(b)(3)
+:END:
+#+begin_quote
+The State must immediately serve on the defendant, or counsel if the defendant is represented, the notice of appeal and a copy of this rule.
+#+end_quote
+Immediately serve the defendant or counsel with the notice and rule.
+** File certified record appendix with notice
+:PROPERTIES:
+:RULE_ID: bail-record-appendix
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:LOCATOR: Rule 31.8(c)(1)
+:END:
+#+begin_quote
+The State must file with its notice of appeal a bookmarked appendix containing a certified or sworn copy of:
+#+end_quote
+The State must file a bookmarked, certified or sworn appendix containing the listed bail materials with its notice.
+** Defendant may supplement the record
+:PROPERTIES:
+:RULE_ID: bail-record-supplement
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: defendant
+:APPLIES_TO: *
+:LOCATOR: Rule 31.8(c)(2)
+:END:
+#+begin_quote
+The defendant may supplement the State’s record with a certified or sworn copy of any additional material filed with or presented to the magistrate that the State failed to provide.
+#+end_quote
+The defendant may supplement omitted material from the magistrate record.
+** Prepare reporter record within five days
+:PROPERTIES:
+:RULE_ID: bail-record-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+ :VALUE: 5
+:UNIT: days
+:LOCATOR: Rule 31.8(d)
+:END:
+#+begin_quote
+The magistrate must ensure that any reporter’s record from a bail hearing is prepared within 5 days of the State’s requesting the record and arranging for payment.
+#+end_quote
+The magistrate must ensure preparation within five days after request and payment arrangements.
+** Notify court of subsequent bail action
+:PROPERTIES:
+:RULE_ID: bail-subsequent-action
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:LOCATOR: Rule 31.8(e)
+:END:
+#+begin_quote
+While the appeal is pending, the State must immediately notify the court of appeals and supplement the record if any subsequent action has been taken on the bail order.
+#+end_quote
+Immediately notify the appellate court and supplement the record after later action on bail.
+** Briefs capped at 3,000 words
+:PROPERTIES:
+:RULE_ID: bail-brief-length
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief opposition-brief
+ :VALUE: 3000
+:UNIT: words
+:LOCATOR: Rule 31.8(f)(1)
+:END:
+#+begin_quote
+A brief must not exceed 3,000 words.
+#+end_quote
+Each brief is limited to 3,000 words.
+** No briefing extensions
+:PROPERTIES:
+:RULE_ID: bail-no-extensions
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief opposition-brief
+:LOCATOR: Rule 31.8(f)(2)
+:END:
+#+begin_quote
+No extensions of time will be granted.
+#+end_quote
+The rule bars extensions.
+** File State brief within five days
+:PROPERTIES:
+:RULE_ID: bail-state-brief
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: opening-brief
+ :VALUE: 5
+:UNIT: days
+:LOCATOR: Rule 31.8(f)(3)
+:END:
+#+begin_quote
+The State must file a brief within 5 days after filing the notice of appeal.
+#+end_quote
+The State’s brief is due five days after the notice.
+** File defendant response within five days
+:PROPERTIES:
+:RULE_ID: bail-defendant-brief
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: defendant
+:APPLIES_TO: opposition-brief
+ :VALUE: 5
+:UNIT: days
+:LOCATOR: Rule 31.8(f)(4)
+:END:
+#+begin_quote
+The defendant’s brief, if any, should respond to the State’s brief. The defendant’s brief must be filed within 5 days after the State’s brief is filed.
+#+end_quote
+Any defendant brief should respond to the State and is due within five days.
+** Court of appeals issues expedited order
+:PROPERTIES:
+:RULE_ID: bail-appellate-review
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+ :VALUE: 20
+:UNIT: days
+:LOCATOR: Rule 31.8(h)(1)
+:END:
+#+begin_quote
+The court of appeals must conduct a de novo review of all issues presented, expedite the appeal, and issue an order within 20 days after the date the appeal is filed.
+#+end_quote
+The court must conduct de novo review and issue an order within 20 days.
 
 * Verification

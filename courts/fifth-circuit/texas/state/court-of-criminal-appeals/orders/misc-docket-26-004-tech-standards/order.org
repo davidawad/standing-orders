@@ -17,13 +17,150 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order approves Technology Standards version 11.0 for electronically filed documents. It establishes requirements for PDF documents and digital media and defines access permissions in the statewide document access system.
 
 * Rules
+** Comply with technology standards for e-filed documents
+:PROPERTIES:
+:RULE_ID: technology-standards-scope
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Order
+:END:
+#+begin_quote
+The Technology Standards apply to documents filed electronically under Texas Rule of Civil Procedure 21 and Texas Rule of Appellate Procedure 9.
+#+end_quote
+The standards govern documents filed electronically under the cited rules.
+** Submit searchable PDF documents
+:PROPERTIES:
+:RULE_ID: efile-text-searchable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.1(A)
+:END:
+#+begin_quote
+An e-filed document must be in text-searchable PDF, using fonts specified in the PDF specification, on 8.5x11 page size, with the content appropriately rotated.
+#+end_quote
+E-filed documents must be searchable PDFs on letter-sized pages with proper orientation.
+** Scan documents at 300 DPI
+:PROPERTIES:
+:RULE_ID: scan-resolution
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 300
+:UNIT: points
+:LOCATOR: § 3.1(C)
+:END:
+#+begin_quote
+Prior to being filed electronically, a scanned document must have a resolution of 300 DPI.
+#+end_quote
+Scanned documents must be 300 DPI before filing.
+** Do not encrypt or restrict e-filed documents
+:PROPERTIES:
+:RULE_ID: efile-security-restrictions
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.1(D)
+:END:
+#+begin_quote
+An e-filed document may not contain any security or feature restrictions including password protection or encryption and may not contain embedded multi-media video, audio, or programming.
+#+end_quote
+Do not password-protect, encrypt or embed multimedia or programming in an e-filed document.
+** Submit each document as a single PDF
+:PROPERTIES:
+:RULE_ID: single-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.1(E)
+:END:
+#+begin_quote
+Each document must be a single PDF.
+#+end_quote
+Submit each document as one PDF file.
+** Use compliant PDF filenames
+:PROPERTIES:
+:RULE_ID: filename-limits
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :LOCATOR: § 3.1(F)
+:END:
+#+begin_quote
+Any e-filed document filename should contain only alphanumeric characters that are part of the Latin1_General character set. No special characters are allowed and the length of the filename should be restricted to 50 characters.
+#+end_quote
+Use only permitted alphanumeric characters and filenames no longer than 50 characters.
+** Do not convert natively supported media
+:PROPERTIES:
+:RULE_ID: native-media-format
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.2(B)
+:END:
+#+begin_quote
+When an audio/video file is natively supported by at least one media player listed in these standards, the file must not be converted into another format.
+#+end_quote
+Leave supported audio or video in its native format.
+** Submit original and requirements for unsupported media
+:PROPERTIES:
+:RULE_ID: unsupported-media-original
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.2(C)
+:END:
+#+begin_quote
+If an audio/video file is not natively supported by at least one media player listed in these standards, the file must be converted to another format supported by at least one media player listed. The original, any hardware requirements, and software needed to view/hear the original must be submitted as well.
+#+end_quote
+Convert unsupported media to an approved format and include the original plus necessary hardware and software.
+** Role 6 access limited to allowed public records
+:PROPERTIES:
+:RULE_ID: document-access-roles
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+ :PROPOSED_TOPIC: electronic-record-access
+:LOCATOR: § 5.1, Role 6
+:END:
+#+begin_quote
+Documents in these cases are charged the set document access fees.
+#+end_quote
+Registered users may access statewide records permitted by the matrix, excluding confidential or sealed material.
+** Accepted filing download window
+:PROPERTIES:
+:RULE_ID: efile-download-window
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+ :PROPOSED_TOPIC: electronic-filing
+:VALUE: 30
+:UNIT: days
+:LOCATOR: § 3.1(G)
+:END:
+#+begin_quote
+Once accepted, an eFiled document remains available to the filer for download for 30 days.
+#+end_quote
+The filing remains available for download for 30 days after acceptance.
 
 * Verification
