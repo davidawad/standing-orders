@@ -17,13 +17,234 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These procedures describe how the Wisconsin Supreme Court handles appellate, original, and rule-making matters. They advise counsel on briefing and oral argument, explain how motions and reconsideration are handled, and describe indigency filings. The document says it is descriptive and may be changed or suspended by the court.
 
 * Rules
+** Do not incorporate prior briefs by reference
+:PROPERTIES:
+:RULE_ID: no-incorporation-by-reference
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: III.B.1, p. 6
+:END:
+#+begin_quote
+A party shall not, in any new brief filed, incorporate by
+reference any portion of a Court of Appeals brief or a brief submitted with
+or in response to the petition for review.
+#+end_quote
+A party filing a new brief may not incorporate portions of the identified earlier briefs by reference.
+
+** Nonparty brief should provide significant value through special knowledge or experience
+:PROPERTIES:
+:RULE_ID: nonparty-brief-special-knowledge
+:TOPIC: other
+:PROPOSED_TOPIC: amicus-briefs
+:MODALITY: default
+:SUBJECT: amicus
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: III.B.6.c, p. 15
+:END:
+#+begin_quote
+A motion to file a brief by a person not a party to a proceeding
+is assigned to the commissioner to whom the matter has been assigned
+for analysis, who may grant the motion if it appears that the movant has
+a special knowledge or experience in the matter at issue in the
+proceedings so as to render a brief from the movant of significant value
+to the court.
+#+end_quote
+A nonparty seeking leave to file a brief should show special knowledge or experience that would make the brief significantly valuable to the court.
+
+** Be present and prepared to argue at the indicated time
+:PROPERTIES:
+:RULE_ID: counsel-ready-at-argument-time
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: III.D, p. 18
+:END:
+#+begin_quote
+Attorneys are to be
+present and prepared to argue at the time indicated, which is the earliest
+time at which their case may be called.
+#+end_quote
+Counsel should be ready to argue at the time on the calendar because the case may be called then.
+
+** Oral argument ordinarily allows each side 30 minutes
+:PROPERTIES:
+:RULE_ID: oral-argument-time
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 30
+:UNIT: minutes
+:LOCATOR: III.D, p. 18
+:END:
+#+begin_quote
+At oral argument, each side is allowed 30 minutes or such other
+period of time as the court may grant to present argument supplementing
+or clarifying arguments set forth in the briefs, to present argument on
+issues specified by the court prior to oral argument and to discuss
+developments in applicable law that have occurred subsequent to the
+filing of the briefs.
+#+end_quote
+Each side has 30 minutes by default to address the specified subjects, unless the court grants another period.
+
+** Request additional oral argument time in writing to the clerk
+:PROPERTIES:
+:RULE_ID: request-additional-argument-time
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: III.D, p. 18
+:END:
+#+begin_quote
+Requests for additional time for oral argument are to
+be made in writing to the clerk, but such requests are rarely granted.
+#+end_quote
+A request for more argument time must be submitted to the clerk in writing; the court rarely grants such requests.
+
+** Agree on time division in a cross-appeal
+:PROPERTIES:
+:RULE_ID: cross-appeal-time-division
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: cross-appeal
+:LOCATOR: III.D.1, p. 19
+:END:
+#+begin_quote
+appeal is to be agreed to by the parties;
+#+end_quote
+The parties should agree on how to divide oral argument time in a cross-appeal.
+
+** Reserve no more than five minutes for rebuttal
+:PROPERTIES:
+:RULE_ID: rebuttal-time-limit
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 5
+:UNIT: minutes
+:CONDITION: cross-appeal
+:LOCATOR: III.D.1, p. 19
+:END:
+#+begin_quote
+no more than five minutes may be reserved for rebuttal.
+#+end_quote
+No more than five minutes may be reserved for rebuttal.
+
+** Opening argument has 25 minutes, leaving five for rebuttal
+:PROPERTIES:
+:RULE_ID: opening-argument-time
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 25
+:UNIT: minutes
+:LOCATOR: III.D.1, p. 19
+:END:
+#+begin_quote
+Twenty-five minutes are allotted for
+opening argument, leaving five minutes for rebuttal.
+#+end_quote
+Opening argument generally uses 25 minutes, leaving five minutes for rebuttal.
+
+** A party may cede part of its argument time to an amicus
+:PROPERTIES:
+:RULE_ID: cede-time-to-amicus
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: III.D.1, p. 19
+:END:
+#+begin_quote
+A party may cede part of its time to an amicus.
+#+end_quote
+A party may give an amicus part of its oral argument time.
+
+** Complete an indigency affidavit within ten days of the order
+:PROPERTIES:
+:RULE_ID: indigency-affidavit-deadline
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: *
+:CONDITION: no prior indigency determination
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:LOCATOR: III.L.2, p. 28
+:END:
+#+begin_quote
+The affidavit is accompanied by a form order
+requiring completion and filing of the affidavit within 10 days of the date
+of the order or, failing which, ordering the dismissal of the proceedings.
+#+end_quote
+A person who receives this order must complete and file the affidavit within ten days or the proceeding may be dismissed.
+
+** Pay the fee or submit a complete, credible indigency affidavit within five days
+:PROPERTIES:
+:RULE_ID: cure-indigency-affidavit
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: *
+:CONDITION: affidavit incomplete or not credible
+:CASE_TYPES: appellate
+:VALUE: 5
+:UNIT: days
+:LOCATOR: III.L.2, p. 28
+:END:
+#+begin_quote
+requiring the person either
+       to pay the appropriate filing fee or submit a credible and completed
+affidavit within five days of the date of the order, failing which the
+proceedings will be dismissed.
+#+end_quote
+After an order rejects an incomplete or noncredible affidavit, the person must pay the fee or submit an acceptable affidavit within five days.
+
+** Reconsideration is granted only for an overlooked controlling matter
+:PROPERTIES:
+:RULE_ID: reconsideration-overlooked-matter
+:TOPIC: other
+:PROPOSED_TOPIC: reconsideration
+:MODALITY: default
+:SUBJECT: petitioner
+:APPLIES_TO: motion-brief
+:CONDITION: motion for reconsideration
+:CASE_TYPES: appellate
+:LOCATOR: III.J, p. 27
+:END:
+#+begin_quote
+A change of decision on reconsideration will ensue only when
+the court has overlooked controlling legal precedent or important policy
+considerations or has overlooked or misconstrued a controlling or
+significant fact appearing in the record.
+#+end_quote
+A change on reconsideration occurs only when the court overlooked controlling precedent or policy, or overlooked or misconstrued a significant fact in the record.
 
 * Verification
