@@ -1,0 +1,15 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "pasuperct",
+  "robots": {"url": "https://www.pacourts.us/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.pacourts.us/courts/superior-court/superior-court-judges",
+     "read": {"kind": "manual", "urls": ["https://www.pacourts.us/courts/superior-court/superior-court-judges"]}},
+    {"role": "court-orders-index", "url": "https://www.pacourts.us/courts/superior-court",
+     "read": {"kind": "manual", "urls": []}}
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "ignored": [],
+  "quirks": "Judges page lists judges as plain text with no per-judge pages and no standing orders. No Superior Court standing or general orders page is linked from the court landing page. Senior judges are listed under a Senior Judges heading. Roster entries not on the page are marked left."
+}
