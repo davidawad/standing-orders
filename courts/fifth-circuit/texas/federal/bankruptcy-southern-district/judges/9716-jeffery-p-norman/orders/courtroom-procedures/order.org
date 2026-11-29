@@ -17,13 +17,290 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Norman requires pleadings for case communications and generally bars direct chamber contacts, with specified motion and hearing procedures. Most main-case motions, applications, and objections are self-calendared with required notice; emergency motions must satisfy strict content and service rules. The procedures also prescribe proposed-order content, Chapter 11 and Subchapter V materials, remote appearances, exhibit filing, fee applications, and adversary scheduling.
 
 * Rules
+** Case communications must be pleadings; direct contact is limited
+:PROPERTIES:
+:RULE_ID: pleadings-only-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Communications with the Court should be in the form of pleadings filed with the clerk of court.
+#+end_quote
+Use filed pleadings for case communications and observe the stated exceptions for contact through the case manager.
+
+** Main-case motions are generally self-calendared; adversary motions are set by the Court
+:PROPERTIES:
+:RULE_ID: main-versus-adversary-calendar
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+Most non-emergency main case motions/applications/objections should be self-calendared for hearing. Adversary motions should not be self-calendared and will always be set by the Court.
+#+end_quote
+Self-calendar ordinary main-case matters; the court sets adversary motions.
+
+** Give minimum negative notice for motions and claim objections
+:PROPERTIES:
+:RULE_ID: negative-notice-periods
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief objection-to-claim
+:CONDITION: 24 days for most applications, objections, and motions; at least 33 days for claim objections
+:LOCATOR: § 4, p. 3
+:END:
+#+begin_quote
+Applications/Objections/Motions (other than motions for relief from the automatic stay) require a minimum of 24 days’ negative notice (21 days, plus three extra days if mailed pursuant to Fed. R. Bank. P. 9006(f)); however, claim objections require a minimum of 33 days’ negative notice (30 days pursuant to Bankruptcy Rule 3007, plus three extra days for mailing pursuant to Fed. R. Bank. P. 9006(f)).
+#+end_quote
+Provide at least 24 days' notice for ordinary matters and 33 days for claim objections.
+
+** Set stay-relief hearings at least 17 days after filing
+:PROPERTIES:
+:RULE_ID: stay-relief-hearing-minimum
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-relief-from-stay
+:VALUE: 17
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 4, p. 3
+:END:
+#+begin_quote
+Motions for Relief from the Automatic Stay must comply with BLR 4001-1. In addition, hearings on motions for relief from the automatic stay must be set at least 17 days after the motion is filed.
+#+end_quote
+Set a stay-relief hearing no earlier than 17 days after filing.
+
+** File emergency motions with a title, deadline, reasons, certification, and required notice language
+:PROPERTIES:
+:RULE_ID: emergency-motion-requirements
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: emergency motion; court sets hearing and emergency motions may not be self-calendared
+:LOCATOR: § 4, pp. 3–4
+:END:
+#+begin_quote
+Emergency motion must contain the word “Emergency” in the title of the motion. The motion must include a detailed statement why an emergency exists and the date relief is needed to avoid the consequences of the emergency. The motion seeking an emergency hearing must be certified for its accuracy by the party seeking the emergency relief or by its counsel.
+#+end_quote
+Do not self-calendar an emergency hearing; include the emergency title, factual explanation, needed date, certification, and BLR-required language.
+
+** Accompany each motion, application, objection, and response with a proposed order
+:PROPERTIES:
+:RULE_ID: proposed-order-each-pleading
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: § 4, p. 4
+:END:
+#+begin_quote
+Each motion, application, objection, and response filed with the court must be accompanied by a proposed order pursuant to BLR 9013-1(h).
+#+end_quote
+File a proposed order with every motion, application, objection, and response.
+
+** State specific grounds and requested relief in written motions
+:PROPERTIES:
+:RULE_ID: written-motion-specificity
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4, p. 4
+:END:
+#+begin_quote
+All motions, except those made at trial, must be made in writing and state with particularity the grounds supporting the motion and the relief or order sought.
+#+end_quote
+Put each issue, supporting facts and law, and the specific requested relief in the written motion.
+
+** Give at least 48 hours' notice of emergency cash-collateral and DIP motions
+:PROPERTIES:
+:RULE_ID: cash-collateral-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: emergency cash-collateral or DIP financing motion and expedited hearing
+:LOCATOR: Chapter 11 Practice, p. 6
+:END:
+#+begin_quote
+Debtor must provide no less than 48 hours’ notice of the motion and any expedited hearing thereon to the United States Trustee and Subchapter V Trustee [if appointed], debtor’s twenty largest unsecured creditors, the attorneys for any committee that may be appointed by the Court, any creditor asserting a secured claim or other interest in cash collateral against debtor (and its attorneys if known), and the Internal Revenue Service, any potentially affected taxing authorities, and any other creditor or party in interest directly affected by the relief sought on an emergency or first day basis.
+#+end_quote
+Serve the listed stakeholders at least 48 hours before an emergency cash-collateral or DIP motion and expedited hearing.
+
+** File Subchapter V ballot summary and proposed confirmation order three working days before confirmation
+:PROPERTIES:
+:RULE_ID: subchapter-v-confirmation-filings
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: Subchapter V confirmation hearing; working days
+:LOCATOR: Chapter 11 Practice, p. 8
+:END:
+#+begin_quote
+A Ballot Summary and proposed Confirmation Order must be filed at least three working days prior to the scheduled confirmation hearing.
+#+end_quote
+File both items at least three working days before the confirmation hearing.
+
+** File witness and exhibit lists three business days before contested Subchapter V confirmation
+:PROPERTIES:
+:RULE_ID: subchapter-v-contested-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: contested confirmation hearing; business days
+:LOCATOR: Chapter 11 Practice, p. 8
+:END:
+#+begin_quote
+A Witness and Exhibit List is not required for uncontested confirmation hearings. A Witness and Exhibit List should be filed for contested confirmation hearings at least three business days prior to the confirmation hearing.
+#+end_quote
+For a contested confirmation, file the witness and exhibit list at least three business days beforehand.
+
+** Use video for remote appearances and appear in person for contested evidentiary proceedings
+:PROPERTIES:
+:RULE_ID: remote-appearance-type
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: uncontested or unopposed proceedings may be hybrid; contested or opposed evidentiary hearings and trials are in person
+:LOCATOR: § 9, p. 11
+:END:
+#+begin_quote
+All NON-EVIDENTIARY, UNCONTESTED OR UNOPPOSED EVIDENTIARY hearings will be held on a HYBRID BASIS. Parties may appear either remotely or in person unless the Court orders otherwise. Remote participants must appear by video. Non-video, telephone only, appearances are not permitted.
+#+end_quote
+Remote attendance is by video for eligible hybrid proceedings; contested or opposed evidentiary matters are in person.
+
+** File electronic exhibits with the exhibit list at least 24 hours before a hearing
+:PROPERTIES:
+:RULE_ID: electronic-exhibit-filing
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 9, p. 11
+:END:
+#+begin_quote
+Exhibits that are to be entered as evidence must be filed on CM/ECF with an exhibit list prior to the hearing. Exhibits must be referenced at trial by ECF filing number. Exhibits should be filed as attachments to the Exhibit List. By example if an Exhibit List is filed at ECF No. 100, then exhibits shall be filed at ECF No. 100-1, 100-2, 100-3 etc. Exhibits not filed electronically at least 24 hours to hearing may not be presented at trial.
+#+end_quote
+File exhibits electronically as attachments to the exhibit list, cite ECF numbers, and meet the 24-hour cutoff.
+
+** File the required Chapter 13 fixed-fee disclosure within 20 days
+:PROPERTIES:
+:RULE_ID: chapter-13-fixed-fee-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: fee-application-content
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 20
+:UNIT: days
+:CONDITION: attorney represents debtor on a fixed fee basis; deadline runs from petition or conversion to Chapter 13
+:LOCATOR: Chapter 13 Practice, p. 9
+:END:
+#+begin_quote
+Attorneys representing debtors on a fixed fee basis must complete and file the required “Bankruptcy Rule 2016(b) Disclosure and Application for Approval of Fixed Fee Agreement” not later than the 20th day following the date of the Chapter 13 petition or conversion to Chapter 13.
+#+end_quote
+File the fixed-fee disclosure by the twentieth day after the petition or conversion.
+
+** File fee applications with the required case, time, and expense information
+:PROPERTIES:
+:RULE_ID: fee-application-content
+:TOPIC: other
+:PROPOSED_TOPIC: fee-application-content
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:LOCATOR: § 8, pp. 10–11
+:END:
+#+begin_quote
+Fee applications must recite the following:
+
+a. The date the debtor filed the petition;
+b. The date the court authorized the employment of the applicant (where required);
+c. Whether this is the first, second, etc., or final application;
+d. If it is the first application, it shall recite the retainer received by the applicant. If it is a subsequent application, it shall state the date of all prior applications and the amounts approved by the court;
+e. A list of extraordinary circumstances involved in the case.
+#+end_quote
+Include the specified case dates, application sequence, retainer or prior fee history, extraordinary circumstances, professional experience, time entries, and itemized expenses.
+
+** Request mediation only by agreement of all parties
+:PROPERTIES:
+:RULE_ID: mediation-by-agreement
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: court-ordered mediation
+:LOCATOR: § 14, p. 13
+:END:
+#+begin_quote
+The Court will only order mediation upon the agreement of all the parties.
+#+end_quote
+Mediation will be ordered only if all parties agree.
+
+** Obtain the Chapter 12 or 13 trustee's signature on consent orders
+:PROPERTIES:
+:RULE_ID: trustee-signature-consent-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CONDITION: Chapter 12 or 13 case
+:LOCATOR: § 15, p. 13
+:END:
+#+begin_quote
+Consent or agreed orders in Chapter 12 or 13 cases require the signature of the Chapter 12 or 13 Trustee.
+#+end_quote
+Obtain the trustee's signature before submitting an agreed order in a Chapter 12 or 13 case.
+
+** Seek amendment of a signed order by motion with the proposed amended order
+:PROPERTIES:
+:RULE_ID: amend-signed-order-by-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: § 16, p. 13
+:END:
+#+begin_quote
+Parties may only request that a signed order be amended through filing a motion to amend. Merely submitting a proposed amended order is insufficient. The motion to amend should be filed with the proposed amended order. The motion should also state the exact factual or legal grounds for an amended order.
+#+end_quote
+File a motion stating exact grounds and attach the proposed amended order.
 
 * Verification
