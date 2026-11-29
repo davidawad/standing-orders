@@ -1,0 +1,105 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wis",
+  "robots": {
+    "url": "https://www.wicourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/index.htm",
+      "read": {
+        "kind": "links",
+        "match": "/courts/supreme/justices/[a-z]+\\.htm$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6080-annette-k-ziegler",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/ziegler.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jill-karofsky",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/karofsky.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-crawford",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/crawford.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rebecca-dallet",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/dallet.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brian-hagedorn",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/hagedorn.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-janet-protasiewicz",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/protasiewicz.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-chris-taylor",
+      "url": "https://www.wicourts.gov/courts/supreme/justices/taylor.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wicourts.gov/courts/supreme/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wicourts.gov/sc/IOPSC.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wicourts.gov/courts/supreme/justices/retired/index.htm",
+      "reason": "former justices, used only to mark departures"
+    },
+    {
+      "url": "https://www.wicourts.gov/scrules/orders.htm",
+      "reason": "supreme court rule-petition orders and case orders, not standing orders"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Seven justices. The index lists Karofsky (chief), Crawford, Dallet, Hagedorn, Protasiewicz, Taylor and Ziegler. Six CourtListener entries are on the retired list. No justice page publishes standing orders."
+}
