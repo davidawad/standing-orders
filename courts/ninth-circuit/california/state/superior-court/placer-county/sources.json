@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-placer",
+  "robots": {
+    "url": "https://www.placer.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.placer.courts.ca.gov/forms-filing/local-rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.placer.courts.ca.gov/forms-filing/local-rules-court",
+      "reason": "Local Rules index reviewed; no separate judge chambers procedures or standing orders were linked from the judicial assignments page."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments contains a judicial directory listing current judges and assignments. Site is reachable with curl default User-Agent."
+}
