@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mc",
+  "robots": {
+    "url": "https://www.mc.mil/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mc.mil/About-Us/USCMCR-Judges",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.mc.mil/About-Us/USCMCR-Judges"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mc.mil/Legal-Resources/OMC-Documents",
+      "read": {
+        "kind": "links",
+        "match": "CMCR%20Rules%20of%20Practice"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.mc.mil/Portals/0/pdfs/CMCR%20Rules%20of%20Practice%20(Feb%203%202016).pdf",
+      "reason": "download failed from this machine"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "mc.mil sits behind Akamai: curl and the fetch tool get 403 on every page (robots.txt returns 404 in a browser, read as no restrictions). Judges page has no per-judge pages, so no judge-page entries. Court-wide candidate: USCMCR Rules of Practice (Feb 3 2016) linked from OMC Documents; BrowserOS download timed out twice, so it is ignored. USCMCR Information page links a different copy (email addresses updated Dec 13 2022, ?ver= param) not attempted. OMC Documents also lists MCTJ trial-judiciary rules, which belong to another court and were not collected. The judges page gives no case initials and no courtroom; service 'active' is inferred from the page listing them as sitting judges, not stated by the court. Judge none_published pages are the three court pages checked on 2026-11-29."
+}
