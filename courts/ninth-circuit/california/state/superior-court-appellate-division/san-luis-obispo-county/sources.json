@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sanluisobispo",
+  "robots": {
+    "url": "https://www.slo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.slo.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "links",
+        "match": "judicial-assignments-effective-january-2-2026\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.slo.courts.ca.gov/forms-filing/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "local-rules-be-effective-july-1-2026_0\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.slo.courts.ca.gov/forms-filing/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The January 2, 2026 Judicial Assignments PDF names the Appellate Division presiding judge, two regular judges, and two alternates. The current July 1, 2026 local rules govern shared appellate procedure (Chapter 14). No individual chambers rules or separate appellate general orders were found."
+}
