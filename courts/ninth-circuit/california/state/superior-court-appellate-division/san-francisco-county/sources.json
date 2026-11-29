@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sanfrancisco",
+  "robots": {
+    "url": "https://sf.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://sf.courts.ca.gov/divisions/appellate-division",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://sf.courts.ca.gov/general-information/san-francisco-local-rules-court",
+      "read": {
+        "kind": "links",
+        "match": "final-proposed-changes-lrsf-effective-july-1-2026-submitted\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://sf.courts.ca.gov/divisions/appellate-division",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Appellate Division page names the current four-judge panel and gives Department 622 as the shared courtroom. All four judges use shared appellate procedures; the current July 1, 2026 local rules are linked from the Local Rules page. No individual chambers orders were found on the division page or local-rules index. The county robots.txt allows crawling and gives no delay."
+}
