@@ -17,13 +17,55 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This sample ERISA case management order sets early case deadlines for joint issues, the administrative record, and settlement. It also limits discovery absent a prompt motion to expand it.
 
 * Rules
+** ERISA threshold issues due within 60 days
+:PROPERTIES:
+:RULE_ID: erisa-threshold-issues-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: I
+:END:
+#+begin_quote
+Within 60 days of the date of this Order, the parties shall file a (1) joint stipulation, (2) statement, or (3) motion for summary judgment or other dispositive motion as to the following issues:
+#+end_quote
+Within sixty days, the parties file a joint paper or dispositive motion addressing the specified ERISA issues.
+
+** Administrative record deadline
+:PROPERTIES:
+:RULE_ID: erisa-record-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:LOCATOR: II
+:END:
+#+begin_quote
+Within 60 days of the date of this Order, Defendant shall file: (A) a complete copy of the employee benefit plan and summary plan description, and (B) a copy of the complete administrative record concerning Plaintiff’s claim for benefits.
+#+end_quote
+Defendant files the plan and administrative record within sixty days.
+
+** Schedule settlement conference
+:PROPERTIES:
+:RULE_ID: erisa-settlement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: VI
+:END:
+#+begin_quote
+The parties must contact the assigned magistrate judge within 30 days
+#+end_quote
+Contact the magistrate judge within thirty days and hold the settlement conference within 180 days.
 
 * Verification
