@@ -1,0 +1,190 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "alnd",
+  "robots": {
+    "url": "https://www.alnd.uscourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.alnd.uscourts.gov/us-district-court-judicial-officers",
+      "read": {
+        "kind": "links",
+        "match": "^/content/(chief-judge|senior-judge|judge-|magistrate-judge)[^\"?#]*$"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.alnd.uscourts.gov/",
+      "read": {
+        "kind": "links",
+        "match": "^/sites/alnd/files/Public%20Notice%20-%20Welcome.*Greg.*Cook.*\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1323-madeline-hughes-haikala",
+      "url": "https://www.alnd.uscourts.gov/content/chief-judge-madeline-h-haikala",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8537-annemarie-carney-axon",
+      "url": "https://www.alnd.uscourts.gov/content/judge-annemarie-carney-axon",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8557-liles-clifton-burke",
+      "url": "https://www.alnd.uscourts.gov/content/judge-liles-c-burke",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8600-corey-landon-maze",
+      "url": "https://www.alnd.uscourts.gov/content/judge-corey-l-maze",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15384-anna-marie-manasco",
+      "url": "https://www.alnd.uscourts.gov/content/judge-anna-m-manasco",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-harold-mooty",
+      "url": "https://www.alnd.uscourts.gov/content/judge-harold-d-mooty-iii",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-edmund-lacour",
+      "url": "https://www.alnd.uscourts.gov/content/judge-edmund-g-lacour-jr",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "295-sharon-lovelace-blackburn",
+      "url": "https://www.alnd.uscourts.gov/content/senior-judge-sharon-l-blackburn",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3002-charles-lynwood-smith-jr",
+      "url": "https://www.alnd.uscourts.gov/content/senior-judge-c-lynwood-smith-jr",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8528-john-h-england-iii",
+      "url": "https://www.alnd.uscourts.gov/content/magistrate-judge-john-h-england-iii",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8527-staci-g-cornelius",
+      "url": "https://www.alnd.uscourts.gov/content/magistrate-judge-staci-g-cornelius",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8530-herman-n-johnson-jr",
+      "url": "https://www.alnd.uscourts.gov/content/magistrate-judge-herman-n-johnson-jr",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8524-gray-m-borden",
+      "url": "https://www.alnd.uscourts.gov/content/magistrate-judge-gray-m-borden",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nicholas-danella",
+      "url": "https://www.alnd.uscourts.gov/content/magistrate-judge-nicholas-a-danella",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(order|standing|rule|procedure|requirement|scheduling|hipaa|fee).*\\.(pdf|docx)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alnd.uscourts.gov/general-orders-sorted-title",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(general%20order%2021-0001|general%20order%2026-0001|limited%20appearance|standing%20order%20regarding%20miscellaneous%20filings|general%20order%20of%20referral%20to%20mag%20judges).*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alnd.uscourts.gov/general-orders-sorted-date-and-title",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(general%20order%2021-0001|general%20order%2026-0001|limited%20appearance|standing%20order%20regarding%20miscellaneous%20filings|general%20order%20of%20referral%20to%20mag%20judges).*\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.alnd.uscourts.gov/policies-and-procedures",
+      "read": {
+        "kind": "links",
+        "match": "(?i)^/sites/alnd/files/.*(procedure|practice|standing|order).*\\.(pdf|docx)$"
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal judge directory lists direct profile pages; each profile includes case-management and procedural templates in tabular PDF/Word links. The title-sorted General Orders index is HTML and mixes current orders with superseded, vacated, pandemic, fee and administrative orders; consult titles and date index before fetching. The 2026-11-23 homepage notice confirms new Judge Gregory C. Cook, but the judicial-officers directory has not yet added a profile or orders link. Common magistrate forms are linked from multiple profiles. Preserve the 10-second crawl delay.",
+  "ignored": [
+    {
+      "url": "https://www.alnd.uscourts.gov/general-orders-sorted-date-and-title",
+      "reason": "duplicate chronological index; title-sorted index is the recipe source"
+    },
+    {
+      "url": "https://www.alnd.uscourts.gov/local-rules",
+      "reason": "local rules are base rules, not standing orders"
+    }
+  ]
+}
