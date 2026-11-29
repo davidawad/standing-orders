@@ -1,0 +1,29 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mdctspecapp",
+  "robots": {
+    "url": "https://www.mdcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.mdcourts.gov/acm/judges",
+      "read": {"kind": "manual", "urls": ["https://www.mdcourts.gov/acm/judges"]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.mdcourts.gov/acm",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.mdcourts.gov/adminorders-categories", "reason": "Judiciary-wide administrative orders by category; administrative, not Appellate Court standing or general orders; skipped by rule"},
+    {"url": "https://www.mdcourts.gov/sites/default/files/rules/order/ro227th.pdf", "reason": "Rules Order amending the Maryland Rules; codified court rules rather than a standing or general order; not fetched"}
+  ],
+  "chambers_slugs": {},
+  "needs_browser": true,
+  "quirks": "This court is now the Appellate Court of Maryland (the folder keeps its old name). Its judges page /acm/judges lists 15 judges (Chief Judge Wells first); each name links to a Maryland Manual bio on msa.maryland.gov, which is the chambers.url. None of the 15 bios publishes standing orders (checked 2026-11-29). Five roster entries (Eyler, Christopher Kehoe, Krauser, Motz, Woodward) are not on the page and are marked left. Stephen H. Kehoe is listed; he is a new entry, not the roster's Christopher Kehoe. Plain curl to mdcourts.gov was not used; the page was read through BrowserOS neo."
+}
