@@ -18,7 +18,7 @@
 :STATUS: current
 :SUPERSEDES:
 :EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
-:VERIFIED_BY:
+:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-29
 :REVIEWED_BY:
 :END:
 
@@ -404,3 +404,39 @@ The recording, photographing, broadcasting, or televising of any session of the 
 Do not record, photograph, broadcast, or televise proceedings without court authorization.
 
 * Verification
+- appellate-service-at-filing: agree
+- appellate-electronic-filing: agree
+- appellate-sealed-filing-email: agree
+- appellate-one-document-email: agree
+- appellate-pdf-metadata: disagree -- the quoted passage supports PDF format, but the explanation also requires removing metadata, which is not established by this quote.
+- appellate-notice-appearance: agree
+- appellant-opening-brief-deadline: disagree -- the structured anchor `motion-filing` does not match the trigger, which is counsel's notification that the record was referred.
+- government-answer-brief-deadline: disagree -- the structured anchor `motion-filing` does not match the trigger, which is filing the accused's brief and assignments of error.
+- appellant-reply-deadline: disagree -- the structured anchor `motion-filing` does not match the trigger, which is filing the Government's response brief.
+- no-accused-pro-se-filings: agree
+- appellate-document-layout: disagree -- the quote only establishes page numbering, not the layout, margins, spacing, and typeface stated in the explanation.
+- appellate-brief-word-limits: agree
+- appellate-privacy-redaction: agree
+- appellate-sealed-sensitive-information: agree
+- appellate-unauthorized-pleading-leave: agree
+- appellate-motion-content: agree
+- appellate-motion-opposition-deadline: disagree -- the structured anchor `motion-filing` does not match the trigger, which is receipt of the motion by the opposing party.
+- appellate-enlargement-motion-deadline: agree
+- appellate-enlargement-motion-content: agree
+- appellate-reconsideration-deadline: agree
+- appellate-oral-argument-request: agree
+- appellate-oral-argument-time: agree
+- appellate-no-outside-record: agree
+- appellate-recording-prohibited: agree
+- missing: Rule 13.2(b)(1), p. 20 -- nonsealed filings must be emailed to the Court and filed in its case-management system; the rule covers both methods.
+- missing: Rule 13.2(b)(2)(A)-(E), pp. 22-24 -- filing email subject, recipient, size and format requirements for sealed and unsealed submissions.
+- missing: Rule 15, pp. 26-27 -- time computation rules, including weekends, holidays, and additional time after service.
+- missing: Rule 17, pp. 27-30 -- citation and writing-style requirements, pseudonym tables, and formatting requirements beyond those captured above.
+- missing: Rule 18(d), pp. 34-35 -- the Government's answer deadline runs from filing the accused's brief and assignments of error; the extracted rule's quote omits that trigger.
+- missing: Rule 19, pp. 36-40 -- extraordinary-relief petitions have specific contents and service requirements.
+- missing: Rule 20, pp. 40-44 -- government appeals have distinct filing and briefing deadlines.
+- missing: Rule 21, pp. 44-45 -- petitions for new trial have distinct filing and service requirements.
+- missing: Rule 22, p. 45 -- amicus briefs require leave and follow prescribed content and timing requirements.
+- missing: Rule 23.2(a), pp. 49-50 -- enlargement motions must include a certificate of service and, when applicable, opposing counsel's position.
+- missing: Rule 27, pp. 55-56 -- en banc suggestions have specific grounds, timing, and content requirements.
+- missing: Rule 30, pp. 59-61 -- orders and decisions have publication and precedential-status rules.
