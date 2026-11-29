@@ -1,0 +1,53 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "moctapp",
+  "robots": {
+    "url": "https://www.courts.mo.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.mo.gov/page.jsp?id=134",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.mo.gov/page.jsp?id=212",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.courts.mo.gov/page.jsp?id=229",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.mo.gov/page.jsp?id=161",
+      "reason": "district local rules (practice rules adopted for the district), not judges' standing orders or general orders; not fetched in the 2026-11-29 pass"
+    },
+    {
+      "url": "https://www.courts.mo.gov/page.jsp?id=224",
+      "reason": "district local rules (practice rules adopted for the district), not judges' standing orders or general orders; not fetched in the 2026-11-29 pass"
+    },
+    {
+      "url": "https://www.courts.mo.gov/page.jsp?id=243",
+      "reason": "district local rules (practice rules adopted for the district), not judges' standing orders or general orders; not fetched in the 2026-11-29 pass"
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Court of Appeals judges are listed per district on Meet Your Judges pages: Eastern id=134 (13 judges), Southern id=212 (7), Western id=229 (9). Judge bios are page.jsp?id=<n> and contain no standing orders. The three district Local Rules pages (ids 161, 224, 243) are practice rules, listed in ignored. Roster 'left' entries are judges absent from all three district pages; left_evidence cites the Eastern page (id=134) and absence was also confirmed on the Southern (212) and Western (229) pages. Robots: User-agent * disallows only specific paths (none of the pages used); Google-Extended and GTPBot are disallowed site-wide. The operator approved a one-time BrowserOS pass on 2026-11-29 that overrode the AI-crawler rule in robots.txt, recorded here."
+}
