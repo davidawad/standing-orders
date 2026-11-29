@@ -17,13 +17,58 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The sample scheduling order sets deadlines for pleadings, expert reports, witness and exhibit lists, discovery, motions, trial materials, and conferences.
 
 * Rules
+** Raise expert reliability objections within 14 days
+:PROPERTIES:
+:RULE_ID: snow-expert-objections-14-days
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:MODIFIES: Fed. R. Evid. 702
+:LOCATOR: ¶ 2, Expert Reports
+:END:
+#+begin_quote
+Any objections to the reliability of an expert’s proposed testimony under Federal Rule of Evidence 702 shall be made by motion, specifically stating the basis for the objection and identifying the objectionable testimony, not later than 14 days of receipt of the written report of the expert’s proposed testimony or not later than 14 days of the expert’s deposition, if a deposition is taken, whichever is later.
+#+end_quote
+Move with the basis and challenged testimony identified within 14 days after the report or deposition, whichever occurs later; failure to comply waives the objection.
+** Change scheduling dates only for good cause and written order
+:PROPERTIES:
+:RULE_ID: snow-scheduling-order-modification
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Further Order of the Court
+:END:
+#+begin_quote
+no date set by this Order can be changed except for good cause and upon written Order of this Court prior to the date scheduled.
+#+end_quote
+A scheduling-order date may be changed only for good cause by a written court order entered before that date.
+** Trial attorneys must attend pretrial conference
+:PROPERTIES:
+:RULE_ID: snow-pretrial-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Further Order of the Court
+:END:
+#+begin_quote
+all attorneys who will participate in the trial of this case shall be required to attend the Pretrial Conference unless their non-attendance is authorized in advance by the Court.
+#+end_quote
+Trial counsel must attend the pretrial conference unless the court authorizes absence in advance.
 
 * Verification
