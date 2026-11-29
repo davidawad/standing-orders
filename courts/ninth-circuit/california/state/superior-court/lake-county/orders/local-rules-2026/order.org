@@ -17,13 +17,406 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The 2026 Lake County Local Rules govern filing, ex parte applications, criminal proceedings, general civil case management, settlement, trial settings and remote proceedings. They require proposed orders with motions, impose service, pleading, conference and trial preparation deadlines, and set procedures for discovery disputes and emergency requests. Criminal rules require counsel and defendants at specified mandatory appearances and prescribe pretrial conference preparation. Civil rules establish case management statements, discovery cooperation, trial readiness and remote participation duties.
 
 * Rules
+** Proposed order with motion
+:PROPERTIES:
+:RULE_ID: proposed-order-with-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: Rule 3.2(B), p. 10
+:END:
+#+begin_quote
+shall provide a form of order, ruling, or judgment consistent with the relief requested
+#+end_quote
+The moving party must submit a proposed form of order consistent with the requested relief.
+
+** Submit proposed order with moving papers
+:PROPERTIES:
+:RULE_ID: proposed-order-timing
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: Rule 3.2(B), p. 10
+:END:
+#+begin_quote
+This form is to be provided at the same time that the motion, petition or demurrer is presented to the court.
+#+end_quote
+Submit the proposed order at the same time as the motion, petition or demurrer.
+
+** Uncontested matter proposed judgment due four court days before hearing
+:PROPERTIES:
+:RULE_ID: uncontested-proposed-judgment-deadline
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:VALUE: 4
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.3, p. 11
+:END:
+#+begin_quote
+an original and one copy of the proposed judgment, decree or order sought in the proceeding shall be presented to the clerk’s office no later than four (4) court days prior to the calendared hearing date.
+#+end_quote
+For an uncontested proceeding, deliver the original and one copy of the proposed judgment or order to the clerk at least four court days before the hearing.
+
+** Ex parte hearing scheduling
+:PROPERTIES:
+:RULE_ID: contested-ex-parte-scheduling
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: contested ex parte matter requiring appearance
+:LOCATOR: Rule 3.5(B), p. 11
+:END:
+#+begin_quote
+Such matters must be scheduled for hearing by the department one judicial assistant as early as possible before the requested hearing, but not later than 9:00 a.m. of the preceding court day unless good cause is shown.
+#+end_quote
+Applicants must schedule contested ex parte matters requiring an appearance with the department one judicial assistant by 9:00 a.m. on the preceding court day, absent good cause.
+
+** Ex parte applicant must give notice
+:PROPERTIES:
+:RULE_ID: ex-parte-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:CONDITION: contested matter requiring appearance
+:LOCATOR: Rule 3.5(B), p. 11
+:END:
+#+begin_quote
+The applicant is responsible for contacting the judicial assistant to schedule the hearing, and for giving notice thereof.
+#+end_quote
+The applicant must arrange the hearing and give notice of it.
+
+** Ex parte papers submitted before hearing
+:PROPERTIES:
+:RULE_ID: ex-parte-papers-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:VALUE: 2
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.5(C), p. 11
+:END:
+#+begin_quote
+Copies of the application or moving papers must be submitted to the court no later than two (2) hours prior to the scheduled time of the hearing;
+#+end_quote
+Submit copies of the application or moving papers to the court at least two hours before the hearing.
+
+** Good cause declaration for shortened time
+:PROPERTIES:
+:RULE_ID: shortened-time-good-cause
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: Rule 3.5, p. 12
+:END:
+#+begin_quote
+A request for an order shortening time for service, hearing or a continuance of a scheduled hearing will not be granted unless supported by a declaration demonstrating good cause why the matter cannot be heard on regular notice.
+#+end_quote
+Support a request to shorten service or hearing time, or continue a scheduled hearing, with a declaration showing good cause why regular notice is insufficient.
+
+** Meet and confer before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: discovery motion
+:LOCATOR: Rule 4.1, p. 20
+:END:
+#+begin_quote
+Counsel shall meet and confer before the hearing of any discovery motion in a good faith effort to resolve or narrow the dispute issues.
+#+end_quote
+Before a discovery motion hearing, counsel must meet and confer in good faith to resolve or narrow the dispute.
+
+** Discovery motions limited to specific disputed items
+:PROPERTIES:
+:RULE_ID: discovery-motion-specific-items
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: discovery motion
+:LOCATOR: Rule 4.1, p. 20
+:END:
+#+begin_quote
+Motions for discovery shall be focused upon specific items which remain in dispute after presentation of informal requests.
+#+end_quote
+Discovery motions must address specific items still disputed after informal requests.
+
+** Authorized attendees at criminal settlement conference
+:PROPERTIES:
+:RULE_ID: criminal-settlement-authority
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: criminal
+:LOCATOR: Rule 4.4(A), p. 21
+:END:
+#+begin_quote
+Attorneys and parties attending the settlement and trial readiness conference must have the authority to settle the case.
+#+end_quote
+Counsel and parties attending the criminal settlement and trial readiness conference must have settlement authority.
+
+** Exchange formal offers before criminal readiness conference
+:PROPERTIES:
+:RULE_ID: criminal-offers-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 4.4(B), p. 21
+:END:
+#+begin_quote
+Both parties are required to exchange formal authorized offers one week prior to the conference.
+#+end_quote
+Both parties must exchange authorized formal offers one week before the conference.
+
+** File trial readiness checklist
+:PROPERTIES:
+:RULE_ID: trial-readiness-checklist
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:VALUE: 5
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Rule 4.4(D), p. 21
+:END:
+#+begin_quote
+At least five (5) days prior to the conference counsel shall file the Trial Readiness Checklist form (LK-910).
+#+end_quote
+Counsel must file form LK-910 at least five days before the conference.
+
+** Motions in limine in criminal cases
+:PROPERTIES:
+:RULE_ID: criminal-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: criminal
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: at earliest opportunity and before trial assignment hearing begins
+:LOCATOR: Rule 4.4(E), p. 21
+:END:
+#+begin_quote
+Any motions in limine must be in writing and filed and served at the earliest opportunity, but not later than the commencement of the trial assignment hearing.
+#+end_quote
+File and serve written criminal motions in limine as early as possible and no later than the start of the trial assignment hearing.
+
+** Notice before withdrawing criminal time waiver
+:PROPERTIES:
+:RULE_ID: criminal-time-waiver-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 4.9, p. 23
+:END:
+#+begin_quote
+Prior to withdrawing a time waiver in open court pursuant to Penal Code section 1382, a defendant shall provide two days’ written notice to the prosecution.
+#+end_quote
+A defendant must give the prosecution two days’ written notice before withdrawing a time waiver in open court.
+
+** File time-waiver notice and proof of service
+:PROPERTIES:
+:RULE_ID: criminal-time-waiver-filing
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 4.9, p. 23
+:END:
+#+begin_quote
+The written notice and proof of service thereof shall be filed with the court prior to withdrawal of the time waiver.
+#+end_quote
+File the notice and proof of service before withdrawing the time waiver.
+
+** Serve complaint within 60 days
+:PROPERTIES:
+:RULE_ID: summons-service-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:VALUE: 60
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: Rule 8.3, p. 39
+:END:
+#+begin_quote
+Summons and complaint will be served no later than 60 days after the filing of the complaint, unless an extension is procured by an ex parte application to the presiding judge.
+#+end_quote
+Serve the summons and complaint within 60 days after filing unless the presiding judge grants an extension on ex parte application.
+
+** File proof of service within 10 days
+:PROPERTIES:
+:RULE_ID: proof-of-service-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:VALUE: 10
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: Rule 8.3, p. 39
+:END:
+#+begin_quote
+Proof of service of the summons and complaint will be filed with the clerk no later than 10 days after the event of service.
+#+end_quote
+File proof of service within ten days after service.
+
+** Responsive pleading deadline
+:PROPERTIES:
+:RULE_ID: responsive-pleading-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: answer
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: Rule 8.3, p. 39
+:END:
+#+begin_quote
+Responsive pleadings (answer, demurrer, defendant's or cross-defendant's initial motion, cross-complaint) will be served upon each party entitled to service no later than 30 days after service of the complaint or cross-complaint upon such party
+#+end_quote
+Serve a responsive pleading no later than 30 days after service of the complaint or cross-complaint, subject to the listed extension options.
+
+** Case management statement deadline
+:PROPERTIES:
+:RULE_ID: c-m-c-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 15
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Rule 8.5, p. 41
+:END:
+#+begin_quote
+No later than 15 days prior to the first case management conference all parties are required to file a case management conference statement on a form approved by the Judicial Council.
+#+end_quote
+All parties must file the Judicial Council case management statement at least 15 days before the first conference.
+
+** Parties attend first case management conference
+:PROPERTIES:
+:RULE_ID: c-m-c-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: Rule 8.4, p. 40
+:END:
+#+begin_quote
+Counsel for each party in the action and each party, when not represented by counsel, will attend the conference
+#+end_quote
+Counsel for each party must attend; an unrepresented party attends personally.
+
+** Trial dates are firm
+:PROPERTIES:
+:RULE_ID: civil-trial-dates-firm
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Rule 9.4(A), p. 43
+:END:
+#+begin_quote
+Dates For Trial Are Firm
+#+end_quote
+Trial dates are firm under the local rule.
+
+** Parties appear for settlement conference
+:PROPERTIES:
+:RULE_ID: settlement-conference-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Rule 10.2, p. 44
+:END:
+#+begin_quote
+Every civil proceeding in which the trial is estimated to be one day or more
+#+end_quote
+Civil matters estimated to require at least one trial day are subject to the settlement conference rule.
+
+** Lodge settlement conference brief ten days before conference
+:PROPERTIES:
+:RULE_ID: settlement-brief-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 10
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 10.5(A), p. 45
+:END:
+#+begin_quote
+each party shall lodge with the clerk and serve upon all parties or their counsel, a detailed settlement conference statement composed in accordance with CRC § 3.1380(c).
+#+end_quote
+Each party must lodge a settlement conference brief at least ten days before the conference.
+
+** Remote appearance participants may not record
+:PROPERTIES:
+:RULE_ID: remote-recording-prohibited
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 16.5(K), p. 57
+:END:
+#+begin_quote
+Each party and counsel are strictly prohibited from the recording, in any
+#+end_quote
+Parties and counsel are prohibited from recording remote proceedings.
 
 * Verification
