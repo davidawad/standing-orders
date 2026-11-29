@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-napa",
+  "robots": {
+    "url": "https://www.napa.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.napa.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.napa.courts.ca.gov/general-information/covid-19-information/local-orders-issued-napa-superior-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.napa.courts.ca.gov/general-information/local-rules",
+      "reason": "Local Rules are maintained at a separate index and are not a standing order. The local orders archive lists pandemic-related orders, including a vacated order, but no active general practice order."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments lists current judges by division and department. Local Orders archive was checked; its listed April 2020 standing order was vacated. Site is reachable with curl default User-Agent."
+}
