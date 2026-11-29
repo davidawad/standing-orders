@@ -1,0 +1,12 @@
+{
+  "schema":"standing-orders.sources/1",
+  "court_id":"calsuperct-kings",
+  "robots":{"url":"https://www.kings.courts.ca.gov/robots.txt","checked":"2026-11-29","allows":true,"crawl_delay_s":0},
+  "pages":[
+    {"role":"judges","url":"https://www.kings.courts.ca.gov/locations","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://www.kings.courts.ca.gov/general-information/local-rules","read":{"kind":"links","match":"kingscountylocalrules_07-01-26\\.pdf$"}},
+    {"role":"orders-index","url":"https://www.kings.courts.ca.gov/","read":{"kind":"links","match":"2026-18-standing-order-re-reassignment-cases-involving-disqualifications-and-recusals-and-non-stipulation-commissioners-updated-2026_0\\.pdf$"}}
+  ],
+  "needs_browser":false,
+  "quirks":"The Locations page lists seven judges and two commissioners by department. The home page links its current Standing Order; Local Rules & Standing Orders links the July 1, 2026 local rules PDF. No separate per-judge orders were linked on the judicial directory."
+}
