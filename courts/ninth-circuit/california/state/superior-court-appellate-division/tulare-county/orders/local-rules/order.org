@@ -17,13 +17,456 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+The rules govern scheduling, service, case management, settlement conferences, motion practice, and proposed orders in civil cases. They also set procedures for criminal matters, family-law hearings, and probate filings, including notice, appearance, and evidence requirements. Several provisions allow remote appearances and set deadlines for filing and serving materials.
 * Rules
+** Telephonic appearance requests and notice are due five court days before hearing
+:PROPERTIES:
+:RULE_ID: telephonic-appearance-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 108(b), p. 28
+:END:
+#+begin_quote
+the request to appear telephonically must be made directly to CourtCall at 888-882-6878, no later than five court days prior to the hearing. The party must give notice to the court and other parties of their plans to appear telephonically.
+#+end_quote
+The party must request the appearance through CourtCall and notify the court and other parties at least five court days before the hearing.
+
+** Civil hearing dates must be cleared before motion notice
+:PROPERTIES:
+:RULE_ID: clear-civil-hearing-date
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 301(a)(1), p. 36
+:END:
+#+begin_quote
+Before filing or serving notice of a motion and/or hearing, the moving party must clear and reserve a hearing date with the appropriate calendar clerk.
+#+end_quote
+The moving party must reserve a hearing date with the calendar clerk before filing or serving notice of a motion or hearing.
+
+** Moving party must confer and coordinate before setting a hearing
+:PROPERTIES:
+:RULE_ID: pre-motion-resolution-and-coordination
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 301, p. 36
+:END:
+#+begin_quote
+Prior to setting any matter for hearing, the moving party must make a reasonable and good faith attempt to resolve the matter. If resolution is not possible, the moving party must attempt to coordinate hearing dates with the opposing parties prior to contacting the court.
+#+end_quote
+Before setting a hearing, the moving party must try in good faith to resolve the matter and, if unresolved, try to coordinate the date with opposing parties.
+
+** Civil CMC notice must be served with summons and complaint
+:PROPERTIES:
+:RULE_ID: cmc-notice-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:LOCATOR: Rule 600(a)(1), p. 38
+:END:
+#+begin_quote
+At the time the complaint is filed, the clerk will issue a hearing date for the Case Management Conference (CMC) to plaintiff that is no less than 120 days after the filing of the complaint. Plaintiff must serve a Notice of CMC on each defendant along with the summons and complaint.
+#+end_quote
+The plaintiff must serve each defendant with the CMC notice together with the summons and complaint.
+
+** CMC proof of service is due within 60 days
+:PROPERTIES:
+:RULE_ID: cmc-proof-of-service-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: within
+:LOCATOR: Rule 600(a)(4), p. 38
+:END:
+#+begin_quote
+Proof of service of Notice of the CMC must be filed with the court within 60 days from the date the complaint is filed and may be included in the proof of service of the summons and complaint or cross-complaint.
+#+end_quote
+The plaintiff must file proof of service of the CMC notice within 60 days after filing the complaint.
+
+** Parties must meet and confer about mediation before CMC
+:PROPERTIES:
+:RULE_ID: mediation-planning-before-cmc
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 600(a)(5), p. 38
+:END:
+#+begin_quote
+This court has found that mediation is highly desirable and orders the parties to meet and confer prior to the CMC date regarding an agreed upon mediator and mediation date and time.
+#+end_quote
+The parties must confer before the CMC to select a mediator and a mediation date and time.
+
+** Each party must file and serve a CMC statement 15 days before CMC
+:PROPERTIES:
+:RULE_ID: cmc-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Rule 600(a)(6), p. 38
+:END:
+#+begin_quote
+no later than 15 calendar days before the date set for the CMC, each party must file a CMC statement and serve it on all other parties in the case.
+#+end_quote
+Each party must file and serve the required CMC statement no later than 15 calendar days before the conference.
+
+** Counsel and self-represented parties must attend CMC with authority
+:PROPERTIES:
+:RULE_ID: cmc-attendance-and-authority
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 600(b), p. 39
+:END:
+#+begin_quote
+Counsel and unrepresented parties are required to be present
+#+end_quote
+Counsel and unrepresented parties must attend in an authorized manner and have sufficient case knowledge and settlement authority.
+
+** Settlement conference statements are due five court days before conference
+:PROPERTIES:
+:RULE_ID: civil-settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 606, p. 41
+:END:
+#+begin_quote
+Counsel for each party must comply with California Rules of Court, rule 3.1380, and deliver to the civil calendar clerk and all other counsel, no later than 5 court days prior to the conference, a written statement including:
+#+end_quote
+Counsel must provide the court and opposing counsel a written settlement statement at least five court days before the conference, with the required case facts, legal contentions, authority, and damages information.
+
+** Interested parties and authorized representatives must attend settlement conference
+:PROPERTIES:
+:RULE_ID: settlement-authority-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 606, p. 41
+:END:
+#+begin_quote
+Since any settlement requires the consent of all the interested parties, all interested parties or their representatives with authority to bind the parties must be present in the courtroom.
+#+end_quote
+All interested parties or representatives with authority to bind them must attend the settlement conference.
+
+** Law and motion matters may be continued only by stipulation and clerk approval
+:PROPERTIES:
+:RULE_ID: civil-motion-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 607(a), p. 42
+:END:
+#+begin_quote
+Matters set for hearing may be continued with agreement from opposing parties or counsel and permission from the calendar clerk. A written stipulation by the parties or counsel must be sent to the calendar clerk.
+#+end_quote
+Parties seeking a continuance of a hearing must obtain the calendar clerk's permission and send a written stipulation.
+
+** Pretrial motions in longer trials are due five court days before trial
+:PROPERTIES:
+:RULE_ID: pretrial-motion-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: trials estimated for five or more days
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 608(a), p. 42
+:END:
+#+begin_quote
+In cases estimated for five or more days of trial, counsel must file and serve at least five court days prior to trial date, all motions expected to be made prior to trial or during trial.
+#+end_quote
+For trials estimated to last at least five days, counsel must file and serve pretrial and trial motions at least five court days before trial.
+
+** Civil ex parte hearings must be scheduled with the clerk
+:PROPERTIES:
+:RULE_ID: civil-ex-parte-scheduling
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: Rule 704, p. 47
+:END:
+#+begin_quote
+It is the responsibility of the attorney wishing to set a matter for ex parte consideration to contact the judge’s clerk to reserve the date and time for the hearing.
+#+end_quote
+The applicant must schedule a civil ex parte matter with the assigned department's clerk.
+
+** Proposed orders and judgments must be submitted separately
+:PROPERTIES:
+:RULE_ID: separate-written-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Rule 501, p. 39
+:END:
+#+begin_quote
+All orders must be on a separate document, for entry on the docket upon the judge’s signature.
+#+end_quote
+Each order must be a separate document for docket entry after signature.
+
+** Proposed orders submitted for endorsement require approval or rule 3.1312 declaration
+:PROPERTIES:
+:RULE_ID: order-endorsement-approval
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: Rule 500, p. 39
+:END:
+#+begin_quote
+All documents submitted for a judge’s endorsement must also bear opposing counsel’s or party’s approval as to form, or a declaration of the one seeking the judge’s endorsement that he or she has complied with California Rules of Court, rule 3.1312.
+#+end_quote
+Documents submitted for a judge's endorsement must include opposing counsel's or party's approval as to form, or the required declaration of compliance.
+
+** Criminal motions must be in writing
+:PROPERTIES:
+:RULE_ID: criminal-motion-writing
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 805, p. 48
+:END:
+#+begin_quote
+All motions must be in writing and must comply with California Rules of Court as to motion practice (Cal. Rules of Court, rule 4.111 under rules for criminal cases in superior court).
+#+end_quote
+All criminal motions must be written and comply with the California Rules of Court governing criminal motion practice.
+
+** Criminal continuances require proof of necessity in open court
+:PROPERTIES:
+:RULE_ID: criminal-pretrial-continuance
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: Rule 811(b), p. 50
+:END:
+#+begin_quote
+Continuances of criminal pretrial conferences will not be granted except upon affirmative proof in open court that the ends of justice require a continuance within the meaning of Penal Code section 1050.
+#+end_quote
+The court will not continue a criminal pretrial conference without affirmative proof in open court that the ends of justice require it.
+
+** Family case management counsel must know the case and party positions
+:PROPERTIES:
+:RULE_ID: family-cmc-preparation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 906(b), p. 53
+:END:
+#+begin_quote
+At the Case Management Conference counsel for each party and each self-represented litigant must be familiar with the case and must be prepared to discuss the party’s positions on the issues.
+#+end_quote
+Counsel and self-represented litigants must know the case and be prepared to discuss their positions at the family case management conference.
+
+** Family emergency hearing requests must be filed with the clerk
+:PROPERTIES:
+:RULE_ID: family-emergency-filing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: Rule 907(a), p. 54
+:END:
+#+begin_quote
+All parties requesting an emergency short notice hearing must file the required pleadings with the clerk in Room 201 of the Tulare County Superior Court in Visalia or the Counter Clerk at the South County Justice Center in Porterville, depending upon where the case has previously been filed or is being filed concurrently with the request.
+#+end_quote
+Parties requesting an emergency short-notice hearing must file the required pleadings with the clerk at the courthouse for the case.
+
+** Family evidentiary hearing witness lists are due 10 days before hearing
+:PROPERTIES:
+:RULE_ID: family-witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 938(b)(1), p. 65
+:END:
+#+begin_quote
+Unless otherwise ordered by the judicial officer scheduled to hear the evidentiary hearing, Witness Lists shall be filed with the court and served to the opposing party or their attorney of record at least 10 calendar days prior to the date the evidentiary hearing is set to begin.
+#+end_quote
+Unless the judicial officer orders otherwise, each party must file and serve its witness list at least ten calendar days before an evidentiary hearing.
+
+** Family evidentiary hearing exhibits must be filed and served or uploaded 10 days ahead
+:PROPERTIES:
+:RULE_ID: family-exhibits-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 938(c)(1), p. 65
+:END:
+#+begin_quote
+Unless otherwise ordered by the judicial officer scheduled to hear the evidentiary hearing, at least 10 calendar days prior to the date the evidentiary hearing is set to begin each party must either:
+#+end_quote
+Unless ordered otherwise, each party must file and serve an exhibit list and exhibits, or upload and serve exhibits through the Omnigo portal, at least ten days before the hearing.
+
+** Probate moving pleadings are due 15 days before hearing
+:PROPERTIES:
+:RULE_ID: probate-pleading-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 1000(b), p. 68
+:END:
+#+begin_quote
+All required moving pleadings in probate matters must be filed with the superior court clerk at least 15 days prior to the hearing date.
+#+end_quote
+Required probate moving pleadings must be filed at least fifteen days before the hearing.
+
+** Probate contested matters require a face-to-face meet and confer
+:PROPERTIES:
+:RULE_ID: probate-contested-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: Rule 1002(a), p. 70
+:END:
+#+begin_quote
+If any probate petition is contested or opposed, the parties or attorneys must make a reasonable and good faith attempt to informally resolve the controversy, at a face-to-face conference, before any hearing of the contested petition.
+#+end_quote
+The parties or counsel must meet face-to-face and make a good faith effort to resolve a contested probate petition before its hearing.
+
+** Probate contested parties must file and serve issues statements two court days before hearing
+:PROPERTIES:
+:RULE_ID: probate-issues-statement-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 1002(a), p. 70
+:END:
+#+begin_quote
+At least two court days before the hearing date, each party must either (1) notify the calendar clerk in the court administrator’s office that the controversy has been resolved, or (2) file and serve the Statement of Issues.
+#+end_quote
+At least two court days before hearing, each party must notify the clerk that the dispute is resolved or file and serve its issues statement.
+
+** Probate objections must be verified and written
+:PROPERTIES:
+:RULE_ID: probate-written-objections
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: petition
+:CASE_TYPES: civil
+:LOCATOR: Rule 1002(c), p. 70
+:END:
+#+begin_quote
+Any opponent to a petition, accounting, or other matter scheduled for hearing, except contested LPS conservatorship petitions, must file verified, written objections stating the grounds for such objections prior to the hearing.
+#+end_quote
+An opponent must file verified written objections stating the grounds before the hearing, except in the stated LPS matters.
+
+** Probate ex parte petition must include emergency facts and personal-knowledge foundation
+:PROPERTIES:
+:RULE_ID: probate-ex-parte-facts
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: Rule 1003(a), p. 70
+:END:
+#+begin_quote
+All petitions for an ex parte order must be verified by the petitioner and must contain sufficient evidentiary facts of the emergency nature of the petition to justify issuing the order.
+#+end_quote
+The petitioner must verify the petition and provide facts showing an emergency that justifies relief.
+
+** Probate ex parte applicant must give six business hours' notice when hearing opportunity is warranted
+:PROPERTIES:
+:RULE_ID: probate-ex-parte-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:VALUE: 6
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: when the court considers an opportunity to be heard apparent
+:LOCATOR: Rule 1003(c), p. 71
+:END:
+#+begin_quote
+moving counsel must give at least six business hours’ notice of the nature of the application and the time and place of the hearing to counsel for other interested parties or to unrepresented interested parties.
+#+end_quote
+When the court determines an opportunity to be heard is warranted, moving counsel must give the interested parties at least six business hours' notice and declare the notice efforts.
 
 * Verification
