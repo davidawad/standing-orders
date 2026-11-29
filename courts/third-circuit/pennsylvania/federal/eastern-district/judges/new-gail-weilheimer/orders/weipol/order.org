@@ -17,13 +17,434 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Weilheimer requires substantive communication before disputes are brought to the court, and imposes deadlines and formats for discovery, motions, sealed filings, settlement, and trial. The policies also specify briefing limits, removal deadlines, exhibit preparation, and courtroom conduct.
 
 * Rules
+** Discuss disputes verbally five days before covered motions
+:PROPERTIES:
+:RULE_ID: pre-motion-conf
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: covered motions
+:LOCATOR: Meet and Confer Certification
+:END:
+#+begin_quote
+This communication must occur at least five days prior to the filing of the Motion.
+#+end_quote
+Confer substantively by verbal communication at least five days before discovery, Rule 12(b), or other dispositive motions.
+
+** Certify meet-and-confer details with motion
+:PROPERTIES:
+:RULE_ID: meet-certification
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Meet and Confer Certification
+:END:
+#+begin_quote
+the filing party shall file a Certification indicating that they have communicated
+#+end_quote
+Certify dates, duration, and a one-sentence description of each issue discussed.
+
+** Rule 26(f) report due five days before Rule 16
+:PROPERTIES:
+:RULE_ID: rule26f-report
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: Rule 16 Conference
+:END:
+#+begin_quote
+Five days in advance of the Rule 16 Conference, the parties shall jointly submit a Rule 26(f) report.
+#+end_quote
+Submit the joint report five days before Rule 16.
+
+** Begin discovery on Rule 16 scheduling order
+:PROPERTIES:
+:RULE_ID: discovery-start
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 16 Conference
+:END:
+#+begin_quote
+This Court expects discovery to commence immediately upon the issuance of the Order scheduling the Rule 16 Conference—not from the date of the Conference itself.
+#+end_quote
+Begin discovery when the scheduling order issues.
+
+** Extensions by motion and good cause
+:PROPERTIES:
+:RULE_ID: extensions
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Requests for Extensions
+:END:
+#+begin_quote
+Even with the agreement of all parties, good cause must be shown for the Court to consider a request to extend any deadlines provided in the Scheduling Order.
+#+end_quote
+File an extension motion and show good cause, including for joint requests.
+
+** Joint answer extension may not exceed 30 days
+:PROPERTIES:
+:RULE_ID: answer-extension
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: answer
+:LOCATOR: Requests for Extensions
+:END:
+#+begin_quote
+The parties may jointly stipulate to extend the time to Answer or make a motion with respect to an initial Complaint by no more than 30 days.
+#+end_quote
+Joint stipulation may extend answer or initial complaint motion time up to 30 days.
+
+** Jointly extend discovery absent impact on dispositive motion date
+:PROPERTIES:
+:RULE_ID: discovery-extension
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Requests for Extensions
+:END:
+#+begin_quote
+The parties may also jointly agree to extend discovery deadlines provided such agreement does not alter the dispositive motion deadline.
+#+end_quote
+Joint discovery extension need not be filed if it does not affect the dispositive motion deadline.
+
+** Discovery motions answered within seven days
+:PROPERTIES:
+:RULE_ID: discovery-response
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: Discovery Matters
+:END:
+#+begin_quote
+Responses to discovery motions are due seven days after the filing of the Motion.
+#+end_quote
+Respond to discovery motions within seven days.
+
+** Confidentiality orders require good cause and court reservation language
+:PROPERTIES:
+:RULE_ID: confidentiality
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Confidentiality Agreements
+:END:
+#+begin_quote
+All such orders must contain the following language: “The Court retains the right to allow disclosure of any subject covered by this stipulation or to modify this stipulation at any time in the interest of justice.”
+#+end_quote
+Show good cause and include the court’s retained-power language.
+
+** Sealed filings require contemporaneous motion absent standing confidentiality order
+:PROPERTIES:
+:RULE_ID: seal-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Filing Under Seal and Redactions
+:END:
+#+begin_quote
+If no such confidentiality order has been entered, any filing placed under seal must be accompanied by a contemporaneous motion to seal.
+#+end_quote
+File a motion to seal with sealed documents unless an existing confidentiality order applies.
+
+** Public redacted version due within seven days
+:PROPERTIES:
+:RULE_ID: redacted-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Filing Under Seal and Redactions
+:END:
+#+begin_quote
+Within seven days of the docketing of anything filed under seal (or, in the case of a motion, within seven days of the close of briefing on a given motion), a filing party of any sealed submission shall publicly file a redacted version of the filing(s).
+#+end_quote
+File the public redacted version within seven days of docketing or briefing close.
+
+** Courtesy copy of filings with over 20 exhibit pages within 48 hours
+:PROPERTIES:
+:RULE_ID: large-filing-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Courtesy Copy
+:END:
+#+begin_quote
+When the total number of pages in the exhibits/attachments to any filing exceeds 20 pages, within 48 hours of the docketing of the filing, one hard copy of the exhibits is to be provided to Chambers.
+#+end_quote
+Deliver one hard copy within 48 hours when attachments exceed 20 pages.
+
+** Motions briefs limited to 25 pages
+:PROPERTIES:
+:RULE_ID: brief-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions Practice, Documents Length/Formatting
+:END:
+#+begin_quote
+With the exceptions of motions in limine, briefs and memoranda filed in support of or in opposition to a motion are limited to 25 pages in length.
+#+end_quote
+Limit motion briefs and memoranda to 25 pages except motions in limine.
+
+** Documents use 12 point Times New Roman and searchable PDF
+:PROPERTIES:
+:RULE_ID: document-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Motions Practice, Documents Length/Formatting
+:END:
+#+begin_quote
+All documents shall be filed in 12-point Times New Roman font, double spaced with one-inch margins and numbered pages.
+#+end_quote
+Use 12 point Times New Roman, double spacing, one-inch margins, page numbers, and searchable PDFs.
+
+** File exhibits as separately numbered descriptive attachments
+:PROPERTIES:
+:RULE_ID: exhibits-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Motions Practice, Exhibits
+:END:
+#+begin_quote
+All exhibits must be filed as a separately numbered attachment to the main document and must be clearly titled with an objective description of the document
+#+end_quote
+Number and objectively describe separate exhibit attachments.
+
+** Reply brief requires leave; motion due in five days
+:PROPERTIES:
+:RULE_ID: reply-leave
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: Motions Practice, Reply Briefs
+:END:
+#+begin_quote
+Motions for Leave to file a Reply shall be docketed within five days of the docketing of the response
+#+end_quote
+Seek leave within five days of the response.
+
+** Joint summary judgment facts conference at least 28 days before motion
+:PROPERTIES:
+:RULE_ID: jsuf-meet
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions Practice, Motions for Summary Judgment
+:END:
+#+begin_quote
+At least 28 days in advance of a motion for summary judgment, all parties are required to meet and confer regarding the possibility of entering into a joint statement of undisputed facts
+#+end_quote
+Confer at least 28 days before summary judgment about a joint undisputed facts statement.
+
+** Do not unilaterally file statement of undisputed facts
+:PROPERTIES:
+:RULE_ID: no-unilateral-facts
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions Practice, Motions for Summary Judgment
+:END:
+#+begin_quote
+But no party shall unilaterally file a “Statement of Undisputed Facts" setting forth its interpretation of the record.
+#+end_quote
+Do not file a unilateral statement of undisputed facts.
+
+** Opposition to summary judgment due in 30 days if no court deadline
+:PROPERTIES:
+:RULE_ID: sj-response
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: Motions Practice, Motions for Summary Judgment, Time to Respond
+:END:
+#+begin_quote
+In the absence of a deadline set by the Court in a Scheduling Order, parties have 30 days to respond to a motion for summary judgment.
+#+end_quote
+Respond within 30 days unless the scheduling order sets another deadline.
+
+** Removed party files state answer within 21 days
+:PROPERTIES:
+:RULE_ID: removal-answer
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: answer
+:LOCATOR: Procedure for Removal
+:END:
+#+begin_quote
+Any party who has already filed an Answer in the underlying State Court Action must docket that Answer without revision within 21 days of removal.
+#+end_quote
+Docket the state-court answer unchanged within 21 days of removal.
+
+** Removed party refile motions or answer within 21 days
+:PROPERTIES:
+:RULE_ID: removal-motions
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Procedure for Removal
+:END:
+#+begin_quote
+Any party who has Preliminary Objections or some other dispositive motions pending in the State Court Action at the time of removal must, within 21 days, either:
+#+end_quote
+Within 21 days, reformat pending dispositive motions for federal court or answer and withdraw them.
+
+** Confidential settlement memo due seven days before conference
+:PROPERTIES:
+:RULE_ID: settlement-memo
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Settlement Conferences
+:END:
+#+begin_quote
+Seven days in advance of the conference the parties will be required to submit a confidential Settlement Conference Memorandum.
+#+end_quote
+Submit the confidential memo seven days before conference; do not docket it or share with opposing counsel.
+
+** Lead counsel attends substantive pretrial conference
+:PROPERTIES:
+:RULE_ID: pretrial-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Pretrial Conference
+:END:
+#+begin_quote
+This will be a substantive conference, not just a scheduling conference and lead trial counsel is required to attend.
+#+end_quote
+Lead counsel must attend.
+
+** Pretrial conference memo due seven days before
+:PROPERTIES:
+:RULE_ID: pretrial-memo
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Pretrial Conference
+:END:
+#+begin_quote
+Seven days prior to the Pretrial Conference counsel shall submit Pretrial Conference Memorandum
+#+end_quote
+Submit the pretrial memorandum seven days before conference.
+
+** Trial exhibit copies in three-ring binder
+:PROPERTIES:
+:RULE_ID: trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Trial, Exhibits
+:END:
+#+begin_quote
+Exhibits shall be placed in a three-ring binder, pre-marked and tabbed with a table of contents.
+#+end_quote
+Provide three exhibit copies in a premarked, tabbed binder with table of contents.
+
+** Do not approach witness or jury without leave
+:PROPERTIES:
+:RULE_ID: approach-witness
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Trial, Courtroom Presentation
+:END:
+#+begin_quote
+Counsel may not approach a witness or the jury without leave of court.
+#+end_quote
+Obtain leave before approaching a witness or juror.
+
+** Speaking objections prohibited
+:PROPERTIES:
+:RULE_ID: speaking-objections
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Trial, Objections
+:END:
+#+begin_quote
+Speaking objections are prohibited.
+#+end_quote
+State only “objection” and the succinct basis.
+
+** Opening exhibits notice five business days ahead
+:PROPERTIES:
+:RULE_ID: opening-exhibits-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Trial, Use of Exhibits During Opening Statements
+:END:
+#+begin_quote
+No less than five business days before opening statements, a party wishing to display exhibits in their opening statement must inform all other parties of that intention
+#+end_quote
+Give notice and a complete exhibit list five business days before opening.
+
+** Parties notify court at end of each day of next witnesses
+:PROPERTIES:
+:RULE_ID: order-of-proof
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Trial, Order of Proof
+:END:
+#+begin_quote
+At the end of each day, Counsel will inform the Court and opposing counsel of the witnesses expected to be called to testify the following day.
+#+end_quote
+Notify the court and opposing counsel of the next day’s witnesses.
+
+** Jurors may take notes during evidence, not argument or instructions
+:PROPERTIES:
+:RULE_ID: juror-notes
+:TOPIC: trial-procedures
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Trial, Note Taking by Jurors
+:END:
+#+begin_quote
+Judge Weilheimer permits note taking by jurors during the presentation of evidence. Jurors are not permitted to take notes during argument or the Court’s instruction on the law.
+#+end_quote
+Jurors may take notes during evidence, but not argument or instructions.
 
 * Verification
