@@ -17,13 +17,202 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+For jury trials, Judge Melgren generally uses JERS to let deliberating jurors view admitted exhibits. Counsel must provide readable electronic exhibits in specified formats and naming conventions, usually on removable media at least one week before trial. The guidelines also govern conventional exhibits, corrections, late submissions, and release of admitted exhibits to the jury.
 
 * Rules
+** JERS used for jury trials unless otherwise directed
+:PROPERTIES:
+:RULE_ID: jers-jury-trials
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § A, p. 1
+:END:
+#+begin_quote
+Unless directed otherwise by Judge Melgren, JERS will be used for each jury trial.
+#+end_quote
+JERS is the default system for jurors to view exhibits during deliberations in jury trials.
+
+** Provide electronic exhibits on labeled storage media
+:PROPERTIES:
+:RULE_ID: electronic-exhibits-media
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § B, p. 1
+:END:
+#+begin_quote
+Electronic exhibits shall be provided to the court on a data storage device, such as a Flashdrive, USB, DVD, or CD. The device should be labeled with the case name, case number, and name of submitting party.
+#+end_quote
+Provide electronic exhibits on a storage device labeled with the case name, number, and submitting party.
+
+** Electronic exhibit file types
+:PROPERTIES:
+:RULE_ID: electronic-exhibit-file-types
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § B, p. 1
+:END:
+#+begin_quote
+Documents should be submitted in .pdf; .jpg; .bmp; .tif format. Video/Audio files should be submitted in .avi; .wmv; .mpg; .mp3; .mp4; .wav format.
+#+end_quote
+Submit documents in one of the listed image or PDF formats and audio or video in a listed media format.
+
+** Use the prescribed electronic exhibit naming convention
+:PROPERTIES:
+:RULE_ID: exhibit-naming-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § C(a), p. 1
+:END:
+#+begin_quote
+<exhibit number>-<exhibit part>_<exhibit description>.<file extension>
+#+end_quote
+Name each electronic exhibit using its number, optional part, description, and extension in that order.
+
+** Limit exhibit naming field lengths
+:PROPERTIES:
+:RULE_ID: exhibit-field-lengths
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § C(b), p. 1
+:END:
+#+begin_quote
+The maximum number of characters that may be used in the Exhibit Number and the Exhibit Part fields is 4 each. The maximum number of characters that may be used in the Exhibit Description field is 200.
+#+end_quote
+The exhibit number and part may each have at most four characters; the description may have at most 200.
+
+** Do not use excluded characters or numbers in exhibit parts
+:PROPERTIES:
+:RULE_ID: exhibit-name-character-limitations
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § C(c), p. 2
+:END:
+#+begin_quote
+NOTE: You cannot use the following characters when naming the exhibit-JERS will not accept them: \ / : * ? “ < >
+
+Also, you cannot use numbers in the Exhibit Part field – JERS only accepts letters
+#+end_quote
+Do not use the listed special characters in a filename or digits in the exhibit part field.
+
+** Incorrectly labeled exhibit media will be returned
+:PROPERTIES:
+:RULE_ID: return-misnamed-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § C(c), p. 2
+:END:
+#+begin_quote
+If the court receives the electronic device with exhibits labeled in any other way than instructed above, the device will be returned to counsel to reformat all exhibits correctly.
+#+end_quote
+The court returns media with incorrectly labeled exhibits to counsel for correction.
+
+** Verify exhibit readability before submission
+:PROPERTIES:
+:RULE_ID: verify-exhibit-readability
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § E, p. 3
+:END:
+#+begin_quote
+The parties are required to verify the readability of the exhibits before submitting them electronically to the Court.
+#+end_quote
+The parties must check that electronic exhibits are readable before sending them to the court.
+
+** Submit exhibits at least one week before trial
+:PROPERTIES:
+:RULE_ID: exhibit-submission-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § F(a), p. 3
+:END:
+#+begin_quote
+Exhibits should be submitted on a flash drive, DVD, CD or any removable media in the format as stated above, and submitted no later than 1 week before trial.
+#+end_quote
+Submit exhibits in the required format on removable media no later than one week before trial.
+
+** Late PDF exhibits may be emailed with chambers' consent
+:PROPERTIES:
+:RULE_ID: late-pdf-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CONDITION: last-minute PDF exhibit and insufficient time for removable media
+:LOCATOR: § F(b), p. 3
+:END:
+#+begin_quote
+For those instances, if the exhibit is a PDF document and if there isn’t time to submit the exhibit on a flash drive, DVD, CD, upon the consent of chambers you can email the PDF document to chambers email account and chambers will be able to add it to JERS.
+#+end_quote
+With chambers' consent, a late PDF may be emailed when there is insufficient time to submit removable media.
+
+** Clearly communicate exhibit modifications or corrections
+:PROPERTIES:
+:RULE_ID: exhibit-modification-communication
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § F(c), p. 3
+:END:
+#+begin_quote
+Any modifications or corrections to already submitted exhibits will require clear communication from the party to the court.
+#+end_quote
+Tell the court clearly about any correction or modification to an exhibit already submitted.
+
+** Do not release unadmitted exhibits to the jury
+:PROPERTIES:
+:RULE_ID: release-admitted-exhibits-only
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § F(d), p. 3
+:END:
+#+begin_quote
+If an exhibit is not used during the trial, and not admitted as evidence, it should not be Released to the jury, the “admitted” box will not be checked and it will not be Released for the jury to see.
+#+end_quote
+Exhibits that are not used and admitted must not be released for jurors to view.
+
+** Confirm admitted exhibits before release to JERS
+:PROPERTIES:
+:RULE_ID: confirm-exhibits-before-release
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § G(c), p. 3
+:END:
+#+begin_quote
+Prior to deliberations counsel and the law clerk/CRD should confirm all admitted exhibits. Only after confirmation by all parties should the exhibits be Released to the JERS system.
+#+end_quote
+Before deliberations, counsel and the law clerk or CRD confirm admitted exhibits, and release follows confirmation by all parties.
 
 * Verification
