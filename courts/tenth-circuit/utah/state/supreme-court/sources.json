@@ -3,7 +3,7 @@
   "court_id": "utah",
   "robots": {
     "url": "https://www.utcourts.gov/robots.txt",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "allows": true,
     "crawl_delay_s": 0
   },
@@ -22,20 +22,28 @@
       "read": {
         "kind": "manual",
         "urls": [
-          "https://legacy.utcourts.gov/rules/urapdocs/9.pdf",
-          "https://legacy.utcourts.gov/rules/urapdocs/10.pdf",
-          "https://legacy.utcourts.gov/rules/urapdocs/12.pdf",
-          "https://legacy.utcourts.gov/rules/urapdocs/17.pdf",
-          "https://legacy.utcourts.gov/rules/urapdocs/18.pdf",
-          "https://legacy.utcourts.gov/rules/urapdocs/19.pdf"
+          "https://legacy.utcourts.gov/rules/urap-scso.php",
+          "https://legacy.utcourts.gov/rules/urapdocs/17.pdf"
         ]
       }
     }
   ],
-  "needs_browser": false,
+  "needs_browser": true,
   "ignored": [
     {
-      "url": "https://legacy.utcourts.gov/rules/urapdocs/7.pdf",
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/01.pdf",
+      "reason": "Standing Order 1 withdrawn by Supreme Court order November 28, 2005."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/08.pdf",
+      "reason": "Standing Order 8 withdrawn by Supreme Court order May 1, 2024."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/11.pdf",
+      "reason": "Repeal notice for Standing Order 11 (filing by email, now URAP 21); no standing practice of its own."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/07.pdf",
       "reason": "Standing Order 7 establishes a professionalism counseling program, not a filing or case-management procedure."
     },
     {
@@ -53,7 +61,15 @@
     {
       "url": "https://legacy.utcourts.gov/rules/urapdocs/16.pdf",
       "reason": "Authorizes a housing stability legal advocate pilot program."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/18.pdf",
+      "reason": "Temporary order on how the court sits in divisions while vacancies are filled (court organization, not practice)."
+    },
+    {
+      "url": "https://legacy.utcourts.gov/rules/urapdocs/19.pdf",
+      "reason": "Clarifies Standing Order 18 (court organization, not practice)."
     }
   ],
-  "quirks": "The current site serves the justices index and biographies under /en/courts/other-court-info/judges-bios. Its robots.txt allows those biography paths and specifies no crawl delay. Courtwide appellate standing orders remain on legacy.utcourts.gov/rules/urap-scso.php. The legacy host and its robots.txt timed out from this pod during the survey, so its linked orders could not be downloaded. No individual chambers procedures or case-number initials were published on the justices' pages."
+  "quirks": "www.utcourts.gov answers curl with 406; the justices index and bios were read through BrowserOS (2026-11-29). legacy.utcourts.gov answers curl normally (the 2026-11-28 pod timeout did not recur). The standing orders index page is HTML: Standing Orders 2-6, 9, 10, 12 and 14 are inline text in the page, so the page itself is stored as the document; PDFs are stored separately only for Standing Order 17. Bios carry no standing orders or chambers procedures; no case-number initials were published."
 }
