@@ -17,13 +17,347 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These rules govern courtroom conduct, voir dire, exhibits, witness examination, deposition designations, and trial preparation. They require advance notice and coordination, limit certain jury-facing conduct, and set the procedure for motions in limine and juror notebooks.
 
 * Rules
+** Follow local courtroom-conduct rule
+:PROPERTIES:
+:RULE_ID: local-courtroom-conduct
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+You are expected to be familiar with Local General Rule 3 concerning courtroom behavior and adhere strictly to each of the requirements of this rule.
+#+end_quote
+Know and follow Local General Rule 3.
+
+** Leave courtroom during trial only with leave
+:PROPERTIES:
+:RULE_ID: leave-courtroom
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Do not leave the courtroom while trial is in progress without leave of court.
+#+end_quote
+Obtain leave before leaving during trial.
+
+** Counsel route computer use through courtroom deputy
+:PROPERTIES:
+:RULE_ID: computer-use
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Computers may be used by counsel, as long as such use is unobtrusive and is cleared through the courtroom deputy prior to the morning of trial.
+#+end_quote
+Computer use must be unobtrusive and cleared before trial.
+
+** Give advance notice of difficult legal or evidentiary questions
+:PROPERTIES:
+:RULE_ID: advance-issue-notice
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+If you anticipate a difficult question of law or evidence arising at trial, give the court as much advance notice as possible, either in a trial brief or at the pretrial conference.
+#+end_quote
+Provide advance notice in a trial brief or at the conference.
+
+** Do not use voir dire to preview evidence or law
+:PROPERTIES:
+:RULE_ID: voir-dire-limits
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:CASE_TYPES: all
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+Voir dire examination may not be conducted in a manner designed to inform the jury of the anticipated evidence, applicable law, or other information normally included in the opening statement.
+#+end_quote
+Do not use voir dire to preview evidence, law, or opening-statement material.
+
+** Voir dire serves informed juror challenges
+:PROPERTIES:
+:RULE_ID: voir-dire-purpose
+:TOPIC: jury-instructions
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:CASE_TYPES: all
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+The only purpose of voir dire examination is to gain knowledge about a prospective juror that will aid in making an informed challenge.
+#+end_quote
+Use voir dire to gather information for informed challenges.
+
+** Do not disguise statements as questions in voir dire
+:PROPERTIES:
+:RULE_ID: no-disguised-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:CASE_TYPES: all
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+A statement disguised as a question will not be permitted.
+#+end_quote
+Do not disguise statements as questions.
+
+** No hypothetical voir dire questions or burden explanation
+:PROPERTIES:
+:RULE_ID: voir-dire-hypothetical
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:CASE_TYPES: all
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+Counsel may not ask a question based on a hypothetical statement of the facts or the law.
+#+end_quote
+Do not ask fact or law hypotheticals or explain the burden of proof during voir dire.
+
+** Do not seek verdict promises from jurors
+:PROPERTIES:
+:RULE_ID: voir-dire-verdict-commitment
+:TOPIC: jury-instructions
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:CASE_TYPES: all
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+Do not attempt to elicit promises or assurances from jurors.
+#+end_quote
+Do not ask jurors to commit to a verdict.
+
+** Supplemental voir dire limited to 15 minutes per side
+:PROPERTIES:
+:RULE_ID: voir-dire-time
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:CASE_TYPES: all
+:VALUE: 15
+:UNIT: minutes
+:LOCATOR: § 4, p. 1
+:END:
+#+begin_quote
+Each side is limited to 15 minutes unless additional time is approved prior to trial.
+#+end_quote
+Each side has 15 minutes unless the Court approves more time.
+
+** Opening statements limited to 20 minutes per party
+:PROPERTIES:
+:RULE_ID: opening-statement-time
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 20
+:UNIT: minutes
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+Unless the case is unusually complex, each party will be limited to 20 minutes per side.
+#+end_quote
+Each side has 20 minutes unless complexity warrants otherwise; opening statements outline evidence, not argue.
+
+** Complete exhibit marking before court session
+:PROPERTIES:
+:RULE_ID: premark-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: all
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Court time may not be used for marking exhibits. This must be done in advance of the court session.
+#+end_quote
+Mark exhibits before the court session.
+
+** Advise opposing counsel of exhibits in advance
+:PROPERTIES:
+:RULE_ID: exhibit-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: all
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Advise opposing counsel of the exhibits to be used in advance of the day’s court session.
+#+end_quote
+Tell opposing counsel which exhibits will be used before the court day.
+
+** Pre-admit uncontested exhibits before trial
+:PROPERTIES:
+:RULE_ID: pre-admit-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: all
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Exhibits for either party to which there is no objection, and which will certainly be used, shall be pre-admitted before the commencement of trial.
+#+end_quote
+Pre-admit certain uncontested exhibits before trial.
+
+** Witness examination generally has one redirect and recross
+:PROPERTIES:
+:RULE_ID: witness-examination-limits
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Examination of a witness will include direct examination, cross examination
+#+end_quote
+The default examination sequence allows one redirect and one recross.
+
+** Interruptions limited to objections
+:PROPERTIES:
+:RULE_ID: interruptions
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Attorneys will not interrupt each other or a witness except to assert an objection. Attorneys will not interrupt the court for any reason.
+#+end_quote
+Do not interrupt counsel, witnesses, or the Court except to object as allowed.
+
+** Do not state personal opinions or facts outside the evidence
+:PROPERTIES:
+:RULE_ID: no-personal-opinion
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+Never assert your personal opinion as to the credibility of a witness or the culpability of a civil litigant. Do not assert personal knowledge of a fact in issue or a fact not in evidence.
+#+end_quote
+Do not state personal views or facts outside the evidence.
+
+** Deposition designations filed without transcripts
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+Deposition designations and counter designations are exchanged between counsel and are FILED as a pleading pursuant to Fed. R. Civ. P. 26(a)(3)(ii) with the name of the witness, page, line number, and basis for the objection (not the transcript itself).
+#+end_quote
+File designations with witness, page, line, and objection basis; do not file the transcript.
+
+** Meet personally to resolve deposition objections before filing
+:PROPERTIES:
+:RULE_ID: deposition-objections-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: all
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+Objections to any deposition designations and counter designations will be considered by the court only after a good faith effort to resolve such objections by means of a personal meeting between counsel.
+#+end_quote
+Meet personally in good faith before raising deposition designation objections.
+
+** File one omnibus motion in limine
+:PROPERTIES:
+:RULE_ID: omnibus-limine
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:LOCATOR: § 10, p. 4
+:END:
+#+begin_quote
+Parties must file one omnibus motion in limine addressing every issue, rather than multiple motions in limine.
+#+end_quote
+Address all limine issues in one omnibus motion.
+
+** Resolve videotape objections early enough to edit
+:PROPERTIES:
+:RULE_ID: video-objections
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 11, p. 4
+:END:
+#+begin_quote
+Objections to, and rulings on, admissibility of videotaped testimony should be made sufficiently in advance of its presentation to the jury to permit it to be edited to reflect the court’s ruling.
+#+end_quote
+Raise objections early enough to edit video testimony to reflect the Court’s ruling.
+
+** Confer on juror notebook contents before trial
+:PROPERTIES:
+:RULE_ID: juror-notebook-conference
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: § 12, p. 4
+:END:
+#+begin_quote
+Counsel are required to confer on the contents of the notebooks prior to commencement of the trial.
+#+end_quote
+Confer about notebook contents before trial and promptly raise disagreements with the Court.
 
 * Verification
