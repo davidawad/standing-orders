@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nd",
+  "robots": {
+    "url": "https://www.ndcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.ndcourts.gov/supreme-court/justices",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ndcourts.gov/supreme-court/justices"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.ndcourts.gov/supreme-court/filing",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.ndcourts.gov/Media/Default/public-notice/Public-Notice-Regarding-Use-of-AI.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.ndcourts.gov/supreme-court/committees/joint-procedure-committee",
+      "reason": "committee page, not an order"
+    },
+    {
+      "url": "https://www.ndcourts.gov/legal-resources/rules",
+      "reason": "court rules (ND R. App. P., Civ. P., Crim. P.), not standing orders"
+    },
+    {
+      "url": "https://www.ndcourts.gov/supreme-court/filing",
+      "reason": "administrative personnel documents and self-help forms"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Current justices are on one page (no per-justice pages or orders). Four former roster judges (Crothers, Kapsner, Sandstrom, VandeWalle) are not listed. Court-wide AI public notice fetched."
+}
