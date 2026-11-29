@@ -1,0 +1,27 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-lassen",
+  "robots": {
+    "url": "https://www.lassen.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.lassen.courts.ca.gov/system/files/public-notice/public-notice-baseline-budget-fy26-27_p.pdf",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.lassen.courts.ca.gov/general-information/general-standing-orders",
+      "read": {"kind": "links", "match": "/system/files/(general-information|general-orders)/[^\"]+\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.lassen.courts.ca.gov/general-information/local-rules", "reason": "The local rules are court-wide general procedure rules, not separately issued standing orders."}
+  ],
+  "needs_browser": false,
+  "quirks": "The orders index links directly to PDF files. General orders on the index are mixed with administrative orders; review titles and content for practice requirements. Court leadership is shown in the FY 2026-2027 public notice."
+}
