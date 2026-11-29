@@ -17,13 +17,230 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order adopts amended bankruptcy rules and appendices effective July 13, 2026. The changes address chapter 13 attorney fee applications, unclaimed funds, post-confirmation plan modifications, and court fees. The attachments also prescribe notice, service, supporting-document, and payment procedures for the affected applications.
 
 * Rules
+** Serve simplified chapter 13 fee applications and provide a 21-day objection deadline
+:PROPERTIES:
+:RULE_ID: chapter13-fee-application-notice
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-fees
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 21
+:UNIT: days
+:CONDITION: after service of application and notice
+:LOCATOR: Rule 2016-3(a), p. 2
+:END:
+#+begin_quote
+The application shall be served on parties in interest not electronically served and the notice shall be served on all creditors not electronically served.
+#+end_quote
+Serve the application on parties in interest and notice on creditors who are not electronically served; the notice must allow 21 days to object.
 
+** File chapter 13 fee application within 30 days after confirmation
+:PROPERTIES:
+:RULE_ID: chapter13-fee-application-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-fees
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 30
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:CONDITION: after plan confirmation
+:LOCATOR: Rule 2016-3(f), p. 4
+:END:
+#+begin_quote
+An attorney for the debtor shall, within 30 days after a plan is confirmed, file an application for fees incurred through the date of confirmation.
+#+end_quote
+Debtor's counsel must apply for fees incurred through confirmation within 30 days after confirmation.
+
+** Submit proposed fee orders by email
+:PROPERTIES:
+:RULE_ID: fee-proposed-order-email
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: Rule 2016-3(g), p. 4
+:END:
+#+begin_quote
+The applicant shall submit, to proposed_orders@sdb.uscourts.gov, a proposed order awarding fees from the estate that conforms to Bankr. D.S.D. R. 9072-1(a) and (b)(1) and the sample at Appendix 2P-2.
+#+end_quote
+Send the conforming proposed order awarding estate fees to the court's designated email address.
+
+** File an affidavit before depositing more than $500 in unclaimed funds
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-trustee-affidavit
+:TOPIC: other
+:PROPOSED_TOPIC: unclaimed-funds
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 500
+:UNIT: copies
+:CONDITION: before depositing unclaimed funds exceeding this total amount
+:LOCATOR: Rule 3011-1, p. 12
+:END:
+#+begin_quote
+Prior to depositing with the Court under Fed.R.Bankr.P. 3011 and 11 U.S.C. §347(a) any unclaimed funds exceeding the total amount of $500.00 in a case, a trustee shall file, along with the list required by Fed.R.Bankr.P. 3011, an affidavit or verified statement describing the efforts the trustee made to attempt to locate claimants who did not cash their checks or whose checks were returned undeliverable, or otherwise explain why the funds are being deposited.
+#+end_quote
+Before depositing over $500 of unclaimed funds, the trustee must file an affidavit or verified statement about efforts to find claimants or explain the deposit.
+
+** Complete, sign, date, and file an unclaimed-funds application
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-application
+:TOPIC: other
+:PROPOSED_TOPIC: unclaimed-funds
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Rule 3011-1(a), p. 13
+:END:
+#+begin_quote
+An applicant shall fully complete, sign, date, and file an application for payment of unclaimed funds that substantially conforms to Appendix 3H, which is a fillable version of Director's Form 1340.
+#+end_quote
+Applicants must submit a completed and signed application substantially conforming to Appendix 3H.
+
+** Provide supporting documents and redact personal identifying information
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-supporting-documents
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Rule 3011-1(b), p. 13
+:END:
+#+begin_quote
+The applicant shall provide supporting documents establishing the claimant's entitlement to the funds.
+#+end_quote
+Attach or identify documents that establish the claimant's entitlement; redact personal identifying information from filed supporting documents.
+
+** Serve the unclaimed-funds application on the U.S. Attorney and claim holders
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-service
+:TOPIC: other
+:PROPOSED_TOPIC: unclaimed-funds
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Rule 3011-1(d), p. 14
+:END:
+#+begin_quote
+The applicant shall serve a copy of the application, the supporting documents, and the required identifying information on the United States Attorney for the District of South Dakota at Post Office Box 2638, Sioux Falls, SD 57101-
+2638, and shall serve a copy of the application on the current and any prior holder or owner of the claim.
+#+end_quote
+Serve the application package on the U.S. Attorney and the application on current and former holders or owners.
+
+** File a modified plan and motion to modify on the same day
+:PROPERTIES:
+:RULE_ID: postconfirmation-modification-filing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Rule 3015-5(a)-(b), p. 18
+:END:
+#+begin_quote
+A motion to modify a confirmed chapter 12 or chapter 13 plan shall be filed on the same day as the Modified Plan Post-Confirmation
+#+end_quote
+File the motion on the same day as the modified plan.
+
+** State affected creditors, plan changes, income, expenses, liquidation, and payment dates
+:PROPERTIES:
+:RULE_ID: postconfirmation-modification-contents
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Rule 3015-5(b), p. 18
+:END:
+#+begin_quote
+(1) the name of each affected creditor or class of creditors;
+(2) a detailed description of each proposed change to the confirmed plan or a
+redline version of the Modified Plan Post-Confirmation, attached to the motion
+as an exhibit, showing each proposed change;
+(3) statements of the debtor's current and prior years' actual income and
+expenses;
+(4) a statement of the debtor's projected income and expenses for the
+remaining term of the plan;
+(5) a current liquidation analysis; and
+(6) a statement of any change to the first plan payment date or the last plan
+payment date.
+#+end_quote
+The motion must identify affected creditors, explain or show each proposed change, provide current and prior income and expenses, projected finances, a liquidation analysis, and any payment-date changes.
+
+** Set a 21-day objection deadline for a confirmed-plan modification motion
+:PROPERTIES:
+:RULE_ID: postconfirmation-modification-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:VALUE: 21
+:UNIT: days
+:CONDITION: after service of motion and notice
+:LOCATOR: Rule 3015-5(c), p. 19
+:END:
+#+begin_quote
+The notice of a motion to modify a confirmed chapter 12 or chapter 13 plan shall conform to Bankr. D.S.D. R. 2002-1(a) and shall set forth a last date (month, day, year) for filing an objection or other response that is 21 days after service of the motion and the notice of motion.
+#+end_quote
+The notice must set an objection deadline 21 days after service of the motion and notice.
+
+** Pay filing fees when the document is filed
+:PROPERTIES:
+:RULE_ID: filing-fee-due
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: unless otherwise ordered
+:LOCATOR: Rule 5080-1(a), p. 23
+:END:
+#+begin_quote
+any fee due under 28 U.S.C. § 1930 for the filing of a particular document is due when the document is filed.
+#+end_quote
+Pay a filing fee when filing the document unless the Court orders otherwise.
+
+** Pay unpaid fees within 14 days after dismissal
+:PROPERTIES:
+:RULE_ID: fees-after-dismissal
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:CONDITION: unless otherwise ordered; fees remain owed when case is dismissed
+:LOCATOR: Rule 5080-1(b), p. 23
+:END:
+#+begin_quote
+any fee still owed to the Clerk by a debtor or debtor in possession when a case is dismissed shall be paid by the debtor or debtor in possession within 14 days after the order dismissing the case is entered.
+#+end_quote
+A debtor or debtor in possession must pay outstanding Clerk fees within 14 days after dismissal, absent a different order.
 * Verification
