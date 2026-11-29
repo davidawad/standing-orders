@@ -1,0 +1,100 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "mo",
+  "robots": {
+    "url": "https://www.courts.mo.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.mo.gov/page.jsp?id=133",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.mo.gov/page.jsp?id=103124",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4932-zel-fischer",
+      "url": "https://www.courts.mo.gov/page.jsp?id=27084",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robin-ransom",
+      "url": "https://www.courts.mo.gov/page.jsp?id=57484",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4955-paul-c-wilson",
+      "url": "https://www.courts.mo.gov/page.jsp?id=59001",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kelly-c-broniec",
+      "url": "https://www.courts.mo.gov/page.jsp?id=57485",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ginger-k-gooch",
+      "url": "https://www.courts.mo.gov/page.jsp?id=190353",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4944-mary-rhodes-russell",
+      "url": "https://www.courts.mo.gov/page.jsp?id=203",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-w-brent-powell",
+      "url": "https://www.courts.mo.gov/page.jsp?id=113629",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.mo.gov/page.jsp?id=128693",
+      "reason": "Orders for Rules: Supreme Court rule-amendment orders (MAI, Court Operating Rules, forms), not judges' or court standing orders"
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Supreme Court judges page (id=133) lists 7 current judges; each judge page is a biography with no standing orders. Robots: User-agent * disallows only specific paths (none of the pages used); Google-Extended and GTPBot are disallowed site-wide. Judge pages are page.jsp?id=<n>; the judges page was reached from About the Courts (id=103114) and Supreme Court (id=27). The operator approved a one-time BrowserOS pass on 2026-11-29 that overrode the AI-crawler rule in robots.txt, recorded here."
+}
