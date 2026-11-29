@@ -17,13 +17,141 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This sample nonpatent civil docket control order establishes deadlines for pretrial submissions, expert and dispositive motions, discovery, mediation, and trial. It also controls discovery motions, schedule amendments, deposition evidence, and trial appearances.
 
 * Rules
+** Proposed DCO and discovery order due
+:PROPERTIES:
+:RULE_ID: dco-proposed-orders
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: 2 weeks after scheduling conference
+:END:
+#+begin_quote
+The Proposed Docket Control Order and Proposed Discovery Order shall be filed as separate motions with the caption indicating whether or not the proposed order is opposed in any part.
+#+end_quote
+File the proposed DCO and discovery order separately within two weeks after the scheduling conference.
+
+** Proposed protective order due
+:PROPERTIES:
+:RULE_ID: dco-protective-order
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: weeks
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: 3 weeks after scheduling conference
+:END:
+#+begin_quote
+The Proposed Protective Order shall be filed as a separate motion with the caption indicating whether or not the proposed order is opposed in any part.
+#+end_quote
+File the proposed protective order separately within three weeks.
+
+** Motions in limine limited to incurable prejudice
+:PROPERTIES:
+:RULE_ID: dco-limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 8
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: 8 weeks before jury selection
+:END:
+#+begin_quote
+The parties shall limit their motions in limine to issues that if improperly introduced at trial would be so prejudicial that the Court could not alleviate the prejudice by giving appropriate instructions to the jury.
+#+end_quote
+Raise only issues where jury instructions could not cure the prejudice.
+
+** Joint mediation notice within 14 days of fact discovery
+:PROPERTIES:
+:RULE_ID: dco-mediation-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: Mediation
+:END:
+#+begin_quote
+the Court ORDERS the Parties to file a Joint Notice indicating whether the case should be referred for mediation within fourteen days of the completion of fact discovery.
+#+end_quote
+File a joint notice about mediation within 14 days after fact discovery ends.
+
+** Motion to compel requires good faith conference
+:PROPERTIES:
+:RULE_ID: dco-motion-compel-conf
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Motions to Compel
+:END:
+#+begin_quote
+The Court will refuse to entertain any motion to compel discovery filed after the date of this Order unless the movant advises the Court within the body of the motion that counsel for the parties have first conferred in a good faith attempt to resolve the matter.
+#+end_quote
+State that counsel have first conferred in good faith.
+
+** Amended DCO shows all remaining dates
+:PROPERTIES:
+:RULE_ID: dco-amend-dates
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Amendments to the DCO
+:END:
+#+begin_quote
+Any motion to alter any date on the DCO shall take the form of a motion to amend the DCO.
+#+end_quote
+Use a motion to amend the DCO and show all remaining dates and changes.
+
+** Edit deposition testimony for trial
+:PROPERTIES:
+:RULE_ID: dco-edit-depositions
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Depositions as Evidence
+:END:
+#+begin_quote
+All depositions to be read into evidence as part of the parties’ case-in-chief shall be EDITED so as to exclude all unnecessary, repetitious, and irrelevant testimony; ONLY those portions which are relevant to the issues in controversy shall be read into evidence.
+#+end_quote
+Edit deposition testimony to include only relevant portions.
+
+** Parties appear in person at trial
+:PROPERTIES:
+:RULE_ID: dco-trial-attendance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Trial
+:END:
+#+begin_quote
+All parties must appear in person at trial.
+#+end_quote
+All parties must appear in person at trial.
 
 * Verification

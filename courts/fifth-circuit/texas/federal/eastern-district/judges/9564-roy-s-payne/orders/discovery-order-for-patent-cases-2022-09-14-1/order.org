@@ -17,13 +17,119 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This sample patent discovery order governs disclosures, discovery limits, privilege logs, dispute procedures, courtesy copies, and compliance with court standing orders. It modifies patent disclosures for certain software claim elements and specifies that agreed protective orders will be entered.
 
 * Rules
+** Initial disclosures
+:PROPERTIES:
+:RULE_ID: patent-initial-disclosures
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Initial Disclosures
+:END:
+#+begin_quote
+each party shall disclose to every other party the following information:
+#+end_quote
+Each party must make the listed initial disclosures.
+
+** Software limitation source code disclosure timing
+:PROPERTIES:
+:RULE_ID: software-claim-code
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Additional Disclosures ¶ 3(a)(i)
+:END:
+#+begin_quote
+If a party claiming patent infringement asserts that a claim element is a software limitation, the party need not comply with P.R. 3-1 for those claim elements until 30 days after source code for each Accused Instrumentality is produced by the opposing party.
+#+end_quote
+For software claim elements, infringement contentions may be deferred until 30 days after source code production.
+
+** Patent discovery limits
+:PROPERTIES:
+:RULE_ID: patent-discovery-limits
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Discovery Limitations
+:END:
+#+begin_quote
+The discovery in this cause is limited to the disclosures described in Paragraphs 1-3 together with:
+#+end_quote
+Discovery is limited to the listed disclosures and specified interrogatories, admissions, and depositions, subject to good-cause modification.
+
+** Exchange privilege logs by DCO deadline
+:PROPERTIES:
+:RULE_ID: patent-privilege-logs
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Privileged Information
+:END:
+#+begin_quote
+By the deadline set in the Docket Control Order, the parties shall exchange privilege logs identifying the documents or information and the basis for any disputed claim of privilege
+#+end_quote
+Exchange privilege logs by the Docket Control Order deadline.
+
+** Discovery motion page limits
+:PROPERTIES:
+:RULE_ID: patent-discovery-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: Discovery Disputes ¶ (b)
+:END:
+#+begin_quote
+An opposed discovery related motion, or any response thereto, shall not exceed 7 pages. Attachments to a discovery related motion, or a response thereto, shall not exceed 5 pages. No further briefing is allowed absent a request or order from the Court.
+#+end_quote
+Discovery motions and responses have seven-page limits, attachments five pages; no further briefing without leave.
+
+** Prehearing discovery conference
+:PROPERTIES:
+:RULE_ID: patent-discovery-conf
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:VALUE: 72
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: Discovery Disputes ¶ (c)
+:END:
+#+begin_quote
+Within 72 hours of the Court setting any discovery motion for a hearing, each party’s lead attorney (see Local Rule CV-11(a)) and local counsel shall meet and confer in person or by telephone, without the involvement or participation of other attorneys, in an effort to resolve the dispute without Court intervention.
+#+end_quote
+Lead and local counsel must confer within 72 hours after hearing is set.
+
+** Courtesy copies only on request
+:PROPERTIES:
+:RULE_ID: patent-courtesy-request
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Filings
+:END:
+#+begin_quote
+Only upon request from chambers shall counsel submit to the court courtesy copies of any filings.
+#+end_quote
+Provide courtesy copies only when chambers requests them.
 
 * Verification

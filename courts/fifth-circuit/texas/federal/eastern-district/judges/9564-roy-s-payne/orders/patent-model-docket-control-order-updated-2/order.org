@@ -17,13 +17,127 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model docket control order for patent cases sets deadlines relative to jury selection, including final claim and invalidity disclosures, pretrial submissions, dispositive and expert motions, discovery, and trial preparation. It also requires meet and confer, constrains motions in limine, and requires parties to appear in person at trial.
 
 * Rules
+** Final invalidity theories seven days before jury selection
+:PROPERTIES:
+:RULE_ID: final-invalidity-theories
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: schedule, 7 days before jury selection
+:END:
+#+begin_quote
+Defendant to disclose final invalidity theories, final prior art references/combinations, and final equitable defenses with notice of the same filed with the Court.
+#+end_quote
+Defendant must disclose final invalidity theories, references, and equitable defenses and file notice seven days before jury selection.
+
+** Final asserted claims ten days before jury selection
+:PROPERTIES:
+:RULE_ID: final-asserted-claims
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: schedule, 10 days before jury selection
+:END:
+#+begin_quote
+Plaintiff to disclose final election of Asserted Claims with notice of the same filed with the Court.
+#+end_quote
+Plaintiff must disclose the final asserted claims and file notice ten days before jury selection.
+
+** Joint pretrial filings six weeks before jury selection
+:PROPERTIES:
+:RULE_ID: joint-pretrial-filings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 6
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: schedule, 6 weeks before jury selection
+:END:
+#+begin_quote
+File Joint Pretrial Order, Joint Proposed Jury Instructions, Joint Proposed Verdict Form, Responses to Motions in Limine, Updated Exhibit Lists, Updated Witness Lists, and Updated Deposition Designations
+#+end_quote
+File the listed joint pretrial materials and updated lists six weeks before jury selection.
+
+** Motions in limine limited to incurable prejudice
+:PROPERTIES:
+:RULE_ID: limine-prejudice
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 8
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: schedule, 8 weeks before jury selection
+:END:
+#+begin_quote
+The parties shall limit their motions in limine to issues that if improperly introduced at trial would be so prejudicial that the Court could not alleviate the prejudice by giving appropriate instructions to the jury.
+#+end_quote
+Raise only issues where jury instructions could not cure the prejudice.
+
+** Mediation attendance
+:PROPERTIES:
+:RULE_ID: mediation-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Additional Requirements, Mediation
+:END:
+#+begin_quote
+the Court ORDERS the Parties to file a Joint Notice indicating whether the case should be referred for mediation within fourteen days of the issuance of the Court’s claim construction order.
+#+end_quote
+Named individuals or fully authorized entity representatives and lead counsel must attend mediation in person.
+
+** Motions to compel require good faith conference
+:PROPERTIES:
+:RULE_ID: motion-to-compel-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Additional Requirements, Motions to Compel
+:END:
+#+begin_quote
+The parties are ordered to meet and confer on any outstanding objections or motions in limine.
+#+end_quote
+A motion to compel must state that counsel first conferred in good faith.
+
+** In person attendance at trial
+:PROPERTIES:
+:RULE_ID: trial-attendance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Additional Requirements, Trial
+:END:
+#+begin_quote
+All parties must appear in person at trial.
+#+end_quote
+All parties must appear in person at trial.
 
 * Verification
