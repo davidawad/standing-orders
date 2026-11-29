@@ -1,0 +1,176 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wisctapp",
+  "robots": {
+    "url": "https://www.wicourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/index.htm",
+      "read": {
+        "kind": "links",
+        "match": "/courts/appeals/judges/[a-z]+\\.htm$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8475-brian-w-blanchard",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/blanchard.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8493-mark-d-gundrum",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/gundrum.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8496-thomas-m-hruz",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/hruz.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8498-joanne-f-kloppenburg",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/kloppenburg.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8505-lisa-s-neubauer",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/neubauer.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8508-paul-f-reilly",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/reilly.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8514-lisa-k-stark",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/stark.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-brash",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/brash.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-donald",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/donald.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-fitzpatrick",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/fitzpatrick.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gregory-gill",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/gill.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rachel-graham",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/graham.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shelley-grogan",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/grogan.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-nashold",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/nashold.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dugan",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/dugan.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-white",
+      "url": "https://www.wicourts.gov/courts/appeals/judges/white.htm",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wicourts.gov/courts/appeals/filing.htm",
+      "reason": "e-filing guidelines and forms, not standing orders"
+    },
+    {
+      "url": "https://www.wicourts.gov/courts/appeals/function.htm",
+      "reason": "court description, no orders"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judges index lists 16 sitting judges. Judge pages for Blanchard, Neubauer, Dugan and White return 404; chambers.url is null for them and their none_published rests on the index listing. Dugan and White are listed by surname only, so their first names are blank. Titles on the Brash and Donald pages read Chief Judge; Graham reads Deputy Chief Judge/Presiding Judge; Stark reads Presiding Judge. No court-wide standing or general orders found on the court's pages (court-wide SCR chapter 60 rules are Supreme Court rules and were not read)."
+}
