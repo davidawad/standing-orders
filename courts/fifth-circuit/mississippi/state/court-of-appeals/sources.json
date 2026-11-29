@@ -1,0 +1,121 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "missctapp",
+  "robots": {
+    "url": "https://courts.ms.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://courts.ms.gov/appellatecourts/coa/coajudges.php",
+      "read": {
+        "kind": "links",
+        "match": "/appellatecourts/[a-z]+/bios/judge[^/]+\\.php$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7668-donna-m-barnes",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgebarnes.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7669-virginia-c-carlton",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgecarlton.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16241-john-h-emfinger",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgeEmfinger.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16238-anthony-n-lawrence-iii",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgeLawrence.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16239-david-neil-mccarty",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgeMcCarty.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16237-deborah-mcdonald",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgeMcDonald.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16236-latrice-a-westbrooks",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgewestbrooks.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "16234-jack-l-wilson",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgewilson.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-d-weddle",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgeWeddle.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amy-lassitter-st-pe",
+      "url": "https://courts.ms.gov/appellatecourts/coa/bios/judgeSt.%20Pe'.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://courts.ms.gov/research/rules/rules.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [],
+  "needs_browser": true,
+  "quirks": "courts.ms.gov refused plain curl for this survey; pages were read in BrowserOS on 2026-11-29. Judge bios carry no order links. Bio for St. Pe is short but loads. Ishee and Griffis moved to the Supreme Court (see that court's roster)."
+}
