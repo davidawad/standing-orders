@@ -17,13 +17,13 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: okwd/orders/general-order-24-8
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This order continues the magistrate judge consent notice program and directs the Clerk to notify parties in civil cases.
+This order continues the program notifying parties in civil cases of the option to consent to a magistrate judge. The Clerk distributes and records consent notices, while parties return forms privately within 21 days. A case proceeds before a magistrate judge only with unanimous party consent and district judge approval; the order also addresses later-added parties and missed deadlines.
 
 * Rules
 ** Clerk sends magistrate consent notices
@@ -41,8 +41,225 @@ The Clerk shall utilize the following procedure to notify the parties in all civ
 The clerk must notify parties of the consent option.
 
 
+** Record consent notice distribution on the docket
+:PROPERTIES:
+:RULE_ID: consent-notice-docket-entry
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ (a), p. 2
+:END:
+#+begin_quote
+Distribution of the form and notice shall be indicated by the Court Clerk's Office on the docket sheet.
+#+end_quote
+The Clerk records that the consent notice and form were distributed.
+
+** Social Security cases use their separate consent procedure
+:PROPERTIES:
+:RULE_ID: consent-program-social-security-exclusion
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ (a), p. 2
+:END:
+#+begin_quote
+This procedure shall not apply to Social Security cases governed by General Order 23-1.
+#+end_quote
+Social Security appeals follow General Order 23-1 instead.
+
+** Return the consent form within 21 days and do not file it in the case
+:PROPERTIES:
+:RULE_ID: consent-form-return
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 21
+:UNIT: days
+:LOCATOR: ¶ (b), p. 2
+:END:
+#+begin_quote
+A party must return the consent form within twenty-one days of receipt from the Clerk following the instructions contained in the Notice. The parties should not file the form in the case.
+#+end_quote
+Return the form privately to the Clerk within 21 days of receipt; do not file it on the public docket.
+
+** Keep consent forms confidential unless all parties consent
+:PROPERTIES:
+:RULE_ID: consent-form-confidentiality
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: unless all parties consent
+:LOCATOR: ¶ (b), p. 2
+:END:
+#+begin_quote
+No consent form will be made publicly available, nor will the contents thereof be made known to any judicial officer unless all parties have consented to the assignment ofthe case to a Magistrate Judge.
+#+end_quote
+The forms and their contents remain confidential unless consent is unanimous.
+
+** Unanimous consent is subject to district judge approval
+:PROPERTIES:
+:RULE_ID: consent-transfer-approval
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶¶ (c), (j), pp. 2, 4
+:END:
+#+begin_quote
+The District Judge has discretion on whether to transfer the case to a Magistrate Judge after being advised that all parties have returned forms indicating unanimous consent to Magistrate Judge jurisdiction.
+#+end_quote
+Unanimous party consent does not itself transfer the case; the assigned district judge decides whether to approve transfer.
+
+** Added parties must return their consent form within 21 days
+:PROPERTIES:
+:RULE_ID: added-party-consent-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 21
+:UNIT: days
+:LOCATOR: ¶ (h), p. 3
+:END:
+#+begin_quote
+The form shall be returned within twenty-one days ofreceipt.
+#+end_quote
+A newly added party must return the consent form within 21 days of receipt.
+
+** Transfer to the district judge if an added party declines consent
+:PROPERTIES:
+:RULE_ID: added-party-no-consent
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: added party does not consent within 21 days
+:LOCATOR: ¶ (h), p. 3
+:END:
+#+begin_quote
+Ifthe added party does not consent to Magistrate Judge jurisdiction within twenty-one days the action shall be transferred to the previously assigned District Judge.
+#+end_quote
+If the added party does not consent within 21 days, the case returns to its previously assigned district judge.
+
+** Allow an additional 10 days after the Clerk’s reminder to return an overdue form
+:PROPERTIES:
+:RULE_ID: overdue-consent-reminder
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: ¶ (i), p. 3
+:END:
+#+begin_quote
+Thereafter, the party will have an additional 10 days from the date of the Clerk's notice to submit the consent form.
+#+end_quote
+After notifying a party that its form is overdue, the Clerk allows 10 more days for submission.
+
+** A declining party remains before the district judge
+:PROPERTIES:
+:RULE_ID: consent-declined-district-judge
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ (d), p. 3
+:END:
+#+begin_quote
+If any party declines to consent to Magistrate Judge jurisdiction, the form should be returned indicating that the party declines to consent pursuant to the directions contained in the Notice; the action will remain assigned to the District Judge.
+#+end_quote
+A party may decline consent, and the action remains with the district judge.
+
+** No adverse consequence follows from declining consent
+:PROPERTIES:
+:RULE_ID: consent-no-adverse-consequence
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ (e), p. 3
+:END:
+#+begin_quote
+There is no adverse consequence if the parties decline to consent to Magistrate Judge jurisdiction.
+#+end_quote
+Declining consent has no adverse consequence.
+
+** Consent is irrevocable after all parties consent, subject to the statute
+:PROPERTIES:
+:RULE_ID: consent-irrevocable
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ (e), p. 3
+:END:
+#+begin_quote
+once all parties have consented, consent is irrevocable other than as permitted by 28 U.S.C. § 636(c)(4).
+#+end_quote
+Once unanimous consent is given, it cannot be withdrawn except as allowed by 28 U.S.C. § 636(c)(4).
+
+** Parties may consent during the case even after initially choosing a district judge
+:PROPERTIES:
+:RULE_ID: later-magistrate-consent
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ (g), p. 3
+:END:
+#+begin_quote
+Notwithstanding an initial decision to proceed before the District Judge,the parties may consent to Magistrate Judge jurisdiction during the pendency of a case.
+#+end_quote
+Parties may choose magistrate judge jurisdiction later in the case.
+
+** Give a newly added party notice of the consent requirement
+:PROPERTIES:
+:RULE_ID: added-party-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ (h), p. 3
+:END:
+#+begin_quote
+shall be notified by the Clerk of the obligation to complete and return the consent form.
+#+end_quote
+The Clerk notifies each newly added party when the existing parties had already returned consent forms.
+
+** The Clerk gives an overdue party a reminder before further action
+:PROPERTIES:
+:RULE_ID: overdue-consent-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ (i), p. 3
+:END:
+#+begin_quote
+If a party fails to return the form within the referenced period, the Clerk shall advise the party of the requirements of this General Order and request that the form be submitted.
+#+end_quote
+The Clerk first advises the party that the form is required and requests its submission.
+
+** The Court may require an explanation if the form remains overdue
+:PROPERTIES:
+:RULE_ID: overdue-consent-show-cause
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ (i), p. 3
+:END:
+#+begin_quote
+If any party thereafter fails to return a consent form, the Court may enter a show cause order directing a response.
+#+end_quote
+If the form remains unreturned after the additional period, the Court may issue a show-cause order.
+
 * Verification
-- magistrate-consent-notice: agree
-- missing: ¶ (a): notice delivery by case/representation type; Clerk records distribution; Social Security excluded.
-- missing: ¶ (b): return within 21 days; do not file the form; confidentiality absent unanimous consent.
-- missing: ¶¶ (c)-(j): judge approval, nonconsent, revocation, later/additional-party consent, missed deadlines, and no-response consequences.
+# Written by a verify unit (an independent re-read of the original):
+# one line per RULE_ID, agree | disagree: <why> | missing: <passage>.
+# Empty here: this extract has not been independently cross-verified.
