@@ -1,0 +1,54 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "alaskactapp",
+  "robots": {
+    "url": "https://courts.alaska.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://courts.alaska.gov/judges/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://courts.alaska.gov/judges/index.htm"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://courts.alaska.gov/appellate/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://courts.alaska.gov/appellate/index.htm"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://courts.alaska.gov/rules/index.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://courts.alaska.gov/rules/index.htm"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://courts.alaska.gov/judges/cua.htm",
+      "reason": "cases under advisement reports (six-month rule protocol), not standing orders"
+    },
+    {
+      "url": "https://courts.alaska.gov/courtdir/app.htm",
+      "reason": "appellate court directory (addresses, clerk, calendars); no orders"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "www.courts.alaska.gov fails TLS (certificate CN alaska.gov, no SAN for www) under curl and under BrowserOS (ERR_CERT_COMMON_NAME_INVALID); use courts.alaska.gov (apex), which serves the same pages and redirects www to apex. Judges page lists Court of Appeals judges by name only, with no per-judge chambers pages or order links; Retd. judges are marked. No Court of Appeals standing or general orders found on the appellate, rules or court-directory pages checked 2026-11-29."
+}
