@@ -17,13 +17,74 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The scheduling order sets discovery, witness disclosure, motion, mediation, pretrial, and trial dates. It requires supporting evidence and an indexed appendix for summary judgment filings. Discovery extensions may be stipulated only when they do not affect later dates.
 
 * Rules
+** Disclose witnesses one month before discovery cutoff
+:PROPERTIES:
+:RULE_ID: witness-disclosure
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 1
+:UNIT: months
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: II.A
+:END:
+#+begin_quote
+The Court requires disclosure of both expert and
+#+end_quote
+Parties must disclose expert and non-expert witnesses one month before discovery closes.
+
+** Do not conduct discovery after cutoff
+:PROPERTIES:
+:RULE_ID: discovery-cutoff-enforced
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C
+:END:
+#+begin_quote
+This Court will not order discovery to take place subsequent to the discovery cutoff date.
+#+end_quote
+The court will not order discovery after the cutoff.
+
+** Stipulate discovery extension only if later dates unaffected
+:PROPERTIES:
+:RULE_ID: discovery-extension
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C
+:END:
+#+begin_quote
+Discovery can be extended both before and after the discovery cutoff date by stipulation only if the extension of time does not affect the motion cutoff, final pretrial conference, or trial dates; no motion is required.
+#+end_quote
+Parties may stipulate to extend discovery if the extension does not affect the motion cutoff, final pretrial, or trial dates.
+
+** Support material facts and file indexed appendix
+:PROPERTIES:
+:RULE_ID: summary-judgment-evidence
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:LOCATOR: IV.B
+:END:
+#+begin_quote
+Facts stated in the statement of material facts must be supported with citations to either the pleadings, interrogatories, admissions, depositions, affidavits, or documentary exhibits.
+#+end_quote
+Summary judgment facts must cite record evidence; the full cited source text must be filed in an indexed appendix.
 
 * Verification
