@@ -1,0 +1,11 @@
+{
+  "schema":"standing-orders.sources/1",
+  "court_id":"calsuperct-humboldt",
+  "robots":{"url":"https://www.humboldt.courts.ca.gov/robots.txt","checked":"2026-11-29","allows":true,"crawl_delay_s":0},
+  "pages":[
+    {"role":"judges","url":"https://www.humboldt.courts.ca.gov/general-information/remote-and-telephonic-appearances/judicial-assignmentscalendars","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://www.humboldt.courts.ca.gov/forms-filings/local-rules","read":{"kind":"links","match":"05-16-2025-local-rules-effective-july-1-2025\\.pdf$"}}
+  ],
+  "needs_browser":false,
+  "quirks":"The Judicial Assignments/Calendars page has the judicial directory as a rendered table; it lists eight officers. Local Rules links the current rules PDF directly. No per-judge procedures pages or orders were linked from the directory or the rules index."
+}
