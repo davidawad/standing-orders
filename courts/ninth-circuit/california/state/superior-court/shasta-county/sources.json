@@ -1,0 +1,66 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-shasta",
+  "robots": {
+    "url": "https://shasta.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://shasta.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://shasta.courts.ca.gov/online-services/remote-appearance-information",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://shasta.courts.ca.gov/system/files/general/d42-remote-appearance.docx",
+          "https://shasta.courts.ca.gov/system/files/general/d43-remote-appearance-procedure.docx",
+          "https://shasta.courts.ca.gov/system/files/general/d44-remote-appearance-procedure.docx",
+          "https://shasta.courts.ca.gov/system/files/general/d63-remote-appearance-procedure.docx",
+          "https://shasta.courts.ca.gov/system/files/general/d64-remote-appearance-procedure.docx"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://shasta.courts.ca.gov/general-information/court-appearance-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://shasta.courts.ca.gov/general-information/court-appearance-rules"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://shasta.courts.ca.gov/general-information/news-media-corner",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://shasta.courts.ca.gov/general-information/news-media-corner"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://shasta.courts.ca.gov/general-information/local-rules-court",
+      "reason": "Local Rules are a separate code, not standing orders."
+    },
+    {
+      "url": "https://shasta.courts.ca.gov/general-information/news-notices?page=0",
+      "reason": "Administrative courthouse reopening/closure orders and scheduling notices are not current practice orders."
+    }
+  ],
+  "quirks": "The 2026 judicial assignments PDF is linked from one assignments page and lists 11 judges and two commissioners. Remote appearance instructions include direct DOCX procedures for departments 42, 43, 44, 63 and 64. The court appearance and news-media rules are HTML pages. A court-wide practice order page is not separate from these."
+}
