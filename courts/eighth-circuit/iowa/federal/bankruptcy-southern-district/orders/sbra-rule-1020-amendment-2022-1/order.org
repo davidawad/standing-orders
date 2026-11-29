@@ -17,13 +17,93 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: iasb/orders/sbra-interim-rules-2020-4
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order adopts amended Interim Bankruptcy Rule 1020 for small-business and Subchapter V Chapter 11 cases. Debtors must state their small-business or Subchapter V status, and parties in interest may object within the rule’s deadline; objections and determination requests follow Rule 9014 and must be served on listed participants.
 
 * Rules
+** Voluntary Chapter 11 debtor must state its small-business status and Subchapter V election
+:PROPERTIES:
+:RULE_ID: chapter-11-voluntary-designation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CASE_TYPES: bankruptcy
+:LOCATOR: Interim Rule 1020(a), lines 4-8
+:END:
+#+begin_quote
+In a voluntary chapter 11 case, the debtor shall state in the petition whether the debtor is a small business debtor or a debtor as defined in § 1182(1) of the Code and, if the latter so, whether the debtor elects to have subchapter V of chapter 11 apply.
+#+end_quote
+The petition must state whether the debtor qualifies as a small-business debtor or under § 1182(1), and whether it elects Subchapter V when applicable.
+
+** Involuntary Chapter 11 debtor must file status statement within 14 days after relief order
+:PROPERTIES:
+:RULE_ID: chapter-11-involuntary-designation
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:CONDITION: within 14 days after entry of order for relief
+:LOCATOR: Interim Rule 1020(a), lines 8-13
+:END:
+#+begin_quote
+In an involuntary chapter 11 case, the debtor shall file within 14 days after entry of the order for relief a statement as to whether the debtor is a small business debtor or a debtor as defined in § 1182(1) of the Code and, if the latter so, whether the debtor elects to have subchapter V of chapter 11 apply.
+#+end_quote
+Within 14 days after the order for relief, the debtor must file the same small-business and Subchapter V status information.
+
+** Case status follows debtor’s statement until the court finds it incorrect
+:PROPERTIES:
+:RULE_ID: case-status-per-debtor-statement
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Interim Rule 1020(a), lines 13-17
+:END:
+#+begin_quote
+The status of the case as a small business case or a case under subchapter V of chapter 11 shall be in accordance with the debtor’s statement under this subdivision, unless and until the court enters an order finding that the debtor’s statement is incorrect.
+#+end_quote
+The debtor’s statement controls the case’s status until the court orders otherwise.
+
+** U.S. Trustee or party in interest may object to the debtor’s designation within 30 days
+:PROPERTIES:
+:RULE_ID: objection-to-chapter-11-designation
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: government
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:LOCATOR: Interim Rule 1020(b), lines 18-23
+:END:
+#+begin_quote
+The United States trustee or a party in interest may file an objection to the debtor’s statement under subdivision (a) no later than 30 days after the conclusion of the meeting of creditors held under § 341(a) of the Code, or within 30 days after any amendment to the statement, whichever is later.
+#+end_quote
+The U.S. Trustee or a party in interest may object by 30 days after the creditor meeting or an amendment to the statement, whichever is later.
+
+** Govern designation objections and determination requests by Rule 9014
+:PROPERTIES:
+:RULE_ID: chapter-11-objection-procedure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Interim Rule 1020(c), lines 24-31
+:END:
+#+begin_quote
+Any objection or request for a determination under this rule shall be governed by Rule 9014 and served on: the debtor; the debtor’s attorney; the United States trustee; the trustee; the creditors included on the list filed under Rule 1007(d) or, if a committee has been appointed under § 1102(a)(3), the committee or its authorized agent; and any other entity as the court directs.
+#+end_quote
+Objections and determination requests follow Rule 9014 and must be served on the debtor, counsel, U.S. Trustee, trustee, listed creditors or committee, and any additional entities the court directs.
 
 * Verification

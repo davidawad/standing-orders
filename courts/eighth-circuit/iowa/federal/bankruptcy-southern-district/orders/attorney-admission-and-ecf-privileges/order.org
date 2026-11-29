@@ -17,13 +17,62 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Attorneys seeking new CM/ECF credentials to appear in the Bankruptcy Court must first be admitted to the District Court. Existing CM/ECF users who lack that admission must provide proof of admission or good standing, and failure to comply may result in loss of filing privileges.
 
 * Rules
+** District Court admission is required for new CM/ECF access
+:PROPERTIES:
+:RULE_ID: district-admission-for-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-admission
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: attorney has not previously registered for CM/ECF and seeks to appear in Bankruptcy Court
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+any attorneys that have not previously registered for user name and password for CM/ECF access and wish to appear before the Bankruptcy Court must be admitted to the District Court to obtain CM/ECF filing privileges.
+#+end_quote
+An attorney without prior CM/ECF registration must obtain District Court admission to receive filing credentials.
+
+** Existing users lacking admission must provide a certificate within 60 days
+:PROPERTIES:
+:RULE_ID: existing-user-admission-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-admission
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:CONDITION: registered CM/ECF user is not admitted to the District Court
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Attorneys that have previously registered for CM/ECF access and appear before the Bankruptcy Court and are not currently admitted to practice in the District Court shall have 60 days from the date of this Order to provide a certificate of admission or certificate of good standing issued by the District Court to the following email address: Bankruptcy_Court@iasb.uscourts.gov.
+#+end_quote
+An existing user without District Court admission must email a District Court admission or good-standing certificate within 60 days of the order.
+
+** Failure to meet admission requirements results in revocation of CM/ECF privileges
+:PROPERTIES:
+:RULE_ID: ecf-privilege-revocation
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-admission
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Failure to be admitted to practice in the District Court and comply with the provisions contained herein will result in revocation of CM/ECF filing privileges.
+#+end_quote
+Noncompliance with the admission requirements results in revocation of Bankruptcy Court CM/ECF filing privileges.
 
 * Verification
