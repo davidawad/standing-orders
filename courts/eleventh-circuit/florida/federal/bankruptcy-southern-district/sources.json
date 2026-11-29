@@ -1,0 +1,193 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "flsb",
+  "robots": {
+    "url": "https://www.flsb.uscourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.flsb.uscourts.gov/judges",
+      "read": {
+        "kind": "links",
+        "match": "^/judges/[^?#]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8753-scott-m-grossman",
+      "url": "https://www.flsb.uscourts.gov/judges/chief-judge-scott-m-grossman",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/chief-judge-scott-m-grossman"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8757-robert-mark",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-robert-mark",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-robert-mark",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/General_Procedures_for_Hearings_by_Video_Conference_%28rev.06.03.2025%29.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-corali-lopez-castro",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-corali-lopez-castro",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-corali-lopez-castro",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Order_Setting_Requirements_for_Trial_%283.28.2025%29.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-peter-d-russin",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-peter-d-russin",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-peter-d-russin"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-craig-pugatch",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-craig-pugatch",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-craig-pugatch"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8756-erik-p-kimball",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-erik-p-kimball",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-erik-p-kimball"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8758-mindy-a-mora",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-mindy-mora",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-mindy-mora",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Cross-Motion_for_Summary_Judgment_Briefing_Order_0.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/MSJ_briefing_order_6-3-21.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/MTD_briefing_order_6-3-21.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Main_bankruptcy_case_briefing_order_6-3-21.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Form_Order_Setting_Evidentiary_Hearing_%28rev.07.06.26%29.docx",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Order_Continuing_Evidentiary_Hearing_%28rev.07.06.26%29.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8754-paul-g-hyman-jr",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-paul-g-hyman-jr-recall",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-paul-g-hyman-jr-recall"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8755-laurel-m-isicoff",
+      "url": "https://www.flsb.uscourts.gov/judges/judge-laurel-m-isicoff-recall",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/judges/judge-laurel-m-isicoff-recall"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.flsb.uscourts.gov/clerk%E2%80%99s-instructions-and-court%E2%80%99s-guidelines",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines%20for%20Preparing%20Submitting%20and%20Serving%20Orders%20%28CG-5%29_1.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines%20for%20ESI%20Conferences%20%28CG-14%29_0.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_instructions/Clerk%27s_Instructions_for_Electronically_Filing_Evidentiary_Exhibits_%28CI-10%29_0.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines_on_Electronic_Availability_of_Transcripts_and_Procedures_for_Transcripts_Redaction%20%28CG-11%29_0.pdf",
+          "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines%20for%20Chapter%2013%20Secured%20Creditors%20Attorneys%20Fees%20Claims%20%28CG-13%29_0.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.flsb.uscourts.gov/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site serves judge procedures and linked orders as static HTML and direct file links. The court index lists active judges and two recalled judges; honor the 10-second robots crawl delay. The general-orders index displayed no order links on 2026-11-29.",
+  "ignored": [
+    {
+      "url": "https://www.flsb.uscourts.gov/general-orders",
+      "reason": "Checked current administrative and general orders index; no linked general-order documents were listed."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/local-rules",
+      "reason": "Base local rules, not a standing or general order; checked to identify the current rule link."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines%20for%20Reimbursement%20of%20Expenses%20to%20Chapter%207%20Trustees%20Without%20Prior%20Court%20Approval%20%28CG-4%29_0.pdf",
+      "reason": "Administrative reimbursement guideline for Chapter 7 trustees."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines%20for%20Compensation%20for%20Professional%20Services%20or%20Reimbursement%20of%20Expenses%20by%20Attorneys%20for%20Chapter%2013%20Debtors%20%28CG-6%29_0.pdf",
+      "reason": "Fee compensation guideline, not a general case-practice standing order."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/clerks_guidelines/Guidelines_for_Communication_and_Cooperation_Between_Courts_in_Cross-Border_Insolvency_Matters%20%28CG-12%29_0.pdf",
+      "reason": "Specialized cross-border court-cooperation guideline, not general practice."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Order_Setting_Evidentiary_Hearing_and_Establishing_Related_Deadlines_%28New%29.docx",
+      "reason": "Case-specific proposed-order template, not a standing order or practice procedure."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Order_Approving_Fee_Application_%28New%29.docx",
+      "reason": "Case-specific proposed-order template, not a standing order or practice procedure."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/SubV_%28Individual%29_Order_Setting_Confirmation_%28New%29.docx",
+      "reason": "Case-specific proposed-order template, not a standing order or practice procedure."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/SubV_%28Corporate%29_Order_Setting_Confirmation_%28New%29.docx",
+      "reason": "Case-specific proposed-order template, not a standing order or practice procedure."
+    },
+    {
+      "url": "https://www.flsb.uscourts.gov/sites/flsb/files/documents/judges/Order_Continuing_Scheduling_Conference_%28New%29.doc",
+      "reason": "Case-specific proposed-order template, not a standing order or practice procedure."
+    }
+  ]
+}
