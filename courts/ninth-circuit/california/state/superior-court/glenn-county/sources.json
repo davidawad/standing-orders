@@ -1,0 +1,30 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-glenn",
+  "robots": {
+    "url": "https://www.glenn.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.glenn.courts.ca.gov/general-information/judicial-assignments",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.glenn.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "links", "match": "glenn-county-local-rules-court-effective-1-1-2026\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.glenn.courts.ca.gov/news/proposed-changes-local-rules-court-effective-1-1-2026",
+      "reason": "Proposal notice; the current adopted rules are linked directly from the Local Rules index."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judicial assignments page lists two judges and Child Support Commissioner Nicholas L. Boening, with departments but no individual chambers pages. The Local Rules page links the current rules PDF; these are the court's only published practice requirements found."
+}
