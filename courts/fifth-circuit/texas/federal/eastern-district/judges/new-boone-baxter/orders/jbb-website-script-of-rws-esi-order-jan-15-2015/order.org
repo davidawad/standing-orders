@@ -17,13 +17,105 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order standardizes ESI production formats, metadata, email discovery, search limits, and privilege treatment. It permits requested native files and generally excuses restoration of backup media and collection of mobile devices absent good cause.
 
 * Rules
+** Jointly submit modifications within 30 days
+:PROPERTIES:
+:RULE_ID: esi-modifications
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The parties shall jointly submit any proposed modifications within 30 days after the Federal Rule of Civil Procedure 16 conference.
+#+end_quote
+Submit any agreed or competing modifications jointly within 30 days after the Rule 16 conference.
+
+** General ESI requests exclude metadata
+:PROPERTIES:
+:RULE_ID: esi-metadata
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Absent a showing of good cause, general ESI production requests under Federal Rules of Civil Procedure 34 and 45, or compliance with a mandatory disclosure requirement of this Court, shall not include metadata.
+#+end_quote
+Do not include metadata in general ESI requests absent good cause, subject to listed date, time, and distribution fields.
+
+** ESI production in single-page TIFF
+:PROPERTIES:
+:RULE_ID: esi-tiff-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5(A)
+:END:
+#+begin_quote
+Each electronic document shall be produced in single-page Tagged Image File Format (“TIFF”) format.
+#+end_quote
+Produce electronic documents as single-page TIFFs with unique production numbering.
+
+** Email requests limited to eight custodians
+:PROPERTIES:
+:RULE_ID: email-custodian-limit
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 8
+:UNIT: copies
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+Each requesting party shall limit its e-mail production requests to a total of eight custodians per producing party for all such requests.
+#+end_quote
+Limit email requests to eight custodians per producing party unless modified by agreement or order.
+
+** Email requests limited to ten search terms per custodian
+:PROPERTIES:
+:RULE_ID: email-search-term-limit
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: copies
+:LOCATOR: ¶ 9
+:END:
+#+begin_quote
+Each requesting party shall limit its e-mail production requests to a total of ten search terms per custodian per party.
+#+end_quote
+Limit email requests to ten narrowly tailored search terms per custodian.
+
+** No privilege waiver for inadvertent ESI production
+:PROPERTIES:
+:RULE_ID: esi-privilege-nonwaiver
+:TOPIC: protective-orders
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+the inadvertent production of a privileged or work product protected ESI is not a waiver in the pending case or in any other federal or state proceeding.
+#+end_quote
+Inadvertent production of protected ESI is not a waiver.
 
 * Verification
