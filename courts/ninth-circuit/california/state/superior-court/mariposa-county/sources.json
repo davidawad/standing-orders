@@ -1,0 +1,13 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-mariposa",
+  "robots": {"url": "https://www.mariposa.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.mariposa.courts.ca.gov/", "read": {"kind": "manual", "urls": []}},
+    {"role": "orders-index", "url": "https://www.mariposa.courts.ca.gov/general-information/news-and-events", "read": {"kind": "manual", "urls": ["https://www.mariposa.courts.ca.gov/news/standing-order-misdemeanor-diversion-program-21-002"]}},
+    {"role": "court-orders-index", "url": "https://www.mariposa.courts.ca.gov/news/standing-order-misdemeanor-diversion-program-21-002", "read": {"kind": "links", "match": "/system/files/standingorder[^\"]+\\.pdf$"}}
+  ],
+  "ignored": [{"url": "https://www.mariposa.courts.ca.gov/general-information/local-rules", "reason": "The local rules page lists general local rules, separately from the court's standing order documents."}],
+  "needs_browser": false,
+  "quirks": "The home page identifies the presiding and assistant presiding judge. Standing orders appear as individual news posts with direct PDF links; the news index must be checked manually."
+}
