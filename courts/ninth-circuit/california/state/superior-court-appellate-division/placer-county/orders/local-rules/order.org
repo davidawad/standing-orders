@@ -57,6 +57,9 @@ Emergency requests are excepted; present a written application, supporting mater
 ** Include a declaration describing ex parte notice
 :PROPERTIES:
 :RULE_ID: exparte-notice-declaration
+:VALUE: 6
+:UNIT: hours
+:CONDITION: notice is less than this amount
 :TOPIC: ex-parte-and-emergency
 :MODALITY: requires
 :SUBJECT: movant
@@ -183,6 +186,9 @@ The documents must be viewable in standard PDF software.
 ** Bookmark e-filed documents of 15 or more pages or with multiple sections
 :PROPERTIES:
 :RULE_ID: efiling-bookmarks
+:VALUE: 15
+:UNIT: pages
+:CONDITION: or filing contains multiple exhibits or sections
 :TOPIC: document-format
 :MODALITY: requires
 :SUBJECT: parties
@@ -197,6 +203,9 @@ Bookmark titles should match the section or exhibit.
 ** Deliver a same-day paper courtesy copy for filings over 50 pages
 :PROPERTIES:
 :RULE_ID: efiling-courtesy-50
+:VALUE: 50
+:UNIT: pages
+:CONDITION: when the total submitted pages exceed this amount
 :TOPIC: courtesy-copies
 :MODALITY: requires
 :SUBJECT: parties
@@ -239,6 +248,10 @@ Cross-complainants serve the notice with a cross-complaint on newly added partie
 ** File and serve CM-110 between 30 and 15 days before the first CMC
 :PROPERTIES:
 :RULE_ID: cmc-statement
+:VALUE: 15
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
 :TOPIC: case-management
 :MODALITY: requires
 :SUBJECT: parties
@@ -253,6 +266,10 @@ Include proof of service.
 ** File and serve settlement statement 10 days before conference
 :PROPERTIES:
 :RULE_ID: settlement-statement-deadline
+:VALUE: 10
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
 :TOPIC: settlement-conference
 :MODALITY: requires
 :SUBJECT: parties
@@ -365,6 +382,11 @@ Moving counsel must promptly notify the calendar clerk when a matter is dropped 
 ** Request oral argument by 4 p.m. the court day before hearing
 :PROPERTIES:
 :RULE_ID: civil-tentative-argument
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: request no later than 4 p.m.
 :TOPIC: oral-argument
 :MODALITY: default
 :SUBJECT: parties
@@ -393,6 +415,10 @@ The notice must state how to access the tentative ruling and request oral argume
 ** Submit proposed order to opposing counsel within five days of ruling
 :PROPERTIES:
 :RULE_ID: posthearing-order-approval
+:VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
 :TOPIC: proposed-orders
 :MODALITY: requires
 :SUBJECT: parties
@@ -533,6 +559,11 @@ Attempt to resolve contested issues.
 ** File juvenile motions 10 court days before hearing when no statutory timeline applies
 :PROPERTIES:
 :RULE_ID: juvenile-motion-deadline
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: when no statutory deadline applies
 :TOPIC: briefing-schedule
 :MODALITY: requires
 :SUBJECT: parties
@@ -547,6 +578,9 @@ Follow the applicable service and format rules.
 ** Serve juvenile travel notice five court days before trips of at least 14 days
 :PROPERTIES:
 :RULE_ID: juvenile-travel-notice
+:VALUE: 5
+:UNIT: court-days
+:CONDITION: before the scheduled trip
 :TOPIC: hearing-scheduling
 :MODALITY: requires
 :SUBJECT: parties
@@ -575,6 +609,9 @@ Applies when filing a brief in the appellate division.
 ** File local oral-argument form within seven days after notice
 :PROPERTIES:
 :RULE_ID: appellate-oral-argument-form
+:VALUE: 7
+:UNIT: days
+:CONDITION: after service of oral argument notice
 :TOPIC: oral-argument
 :MODALITY: requires
 :SUBJECT: parties
@@ -754,6 +791,75 @@ Counsel’s response period begins when counsel receives the complaint.
 For travel of fourteen (14) consecutive days or more, the Department shall file a “Notice of Travel” with the court notifying the court of the travel plans and steps taken to notify the parents. The Notice shall be served on all attorneys of record at least five (5) court days prior to the scheduled trip.
 #+end_quote
 The Department files notice with the court and describes plans and parent notification.
+** Do not email judicial officers unless authorized
+:PROPERTIES:
+:RULE_ID: no-judicial-email
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 10.21, p. 18
+:END:
+#+begin_quote
+an attorney or party may communicate by electronic mail with a judicial officer only as authorized by and at the discretion of the judicial officer.
+#+end_quote
+Whether an electronic communication is permitted is at the judicial officer’s discretion.
+
+** Format appellate briefs under the cited California rules
+:PROPERTIES:
+:RULE_ID: appellate-brief-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: Rule 100.4.1, p. 80
+:END:
+#+begin_quote
+All filed briefs must comply with the requirements of CRC Rules 8.883(c) and 8.928(c).
+#+end_quote
+All filed briefs must comply with the appellate brief-format requirements.
+
+** Attach the required stipulation to an election to use electronic recording
+:PROPERTIES:
+:RULE_ID: traffic-appeal-record-election
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Rule 100.6(A), p. 80
+:END:
+#+begin_quote
+The appellant must attach a copy of the stipulation required under California Rule of Court, rule 8.917(c) to his/her notice of appellant election.
+#+end_quote
+Applies to traffic-infraction appeals electing the official recording as the record.
+
+** Use the original trial court file instead of a clerk’s transcript
+:PROPERTIES:
+:RULE_ID: appellate-court-file-record
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: notice-of-appeal
+:LOCATOR: Rule 100.1.1, p. 80
+:END:
+#+begin_quote
+The original trial court file shall be used in any limited jurisdiction civil, misdemeanor, or infraction appeal in lieu of a clerk’s transcript.
+#+end_quote
+Applies to limited civil, misdemeanor, or infraction appeals.
+
+** Attach a copy of each document an elisor is asked to sign
+:PROPERTIES:
+:RULE_ID: elisor-document-copy
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 10.22, p. 18
+:END:
+#+begin_quote
+The order must expressly identify the document(s) being signed and a copy of the document(s) must be attached to the proposed order.
+#+end_quote
+The proposed order must identify the documents and the copy should mark signature locations.
 * Verification
 # Written by a verify unit (an independent re-read of the original):
 # one line per RULE_ID, agree | disagree: <why> | missing: <passage>.
