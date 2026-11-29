@@ -17,13 +17,338 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This form establishes a case schedule with a trial-ready date, discovery and expert deadlines, and motion briefing dates. It also sets requirements for pretrial submissions, courtesy copies, and settlement participation. The court fills in dates in the final plan.
 
 * Rules
+** Be ready for trial by the date set in the plan
+:PROPERTIES:
+:RULE_ID: trial-ready-date
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Opening paragraph
+:END:
+#+begin_quote
+The Court requires that this case shall be ready for trial on
+#+end_quote
+The parties must be ready for trial by the date the court inserts in the plan.
+** Join additional parties by the set date
+:PROPERTIES:
+:RULE_ID: joinder-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: B
+:END:
+#+begin_quote
+Joinder     of   additional    parties   must     be    accomplished     by
+#+end_quote
+Complete joinder of additional parties by the date entered in the plan.
+** Amend pleadings without leave by set date
+:PROPERTIES:
+:RULE_ID: amended-pleadings-deadline
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: C
+:END:
+#+begin_quote
+Amended pleadings may be ﬁled without leave of Court until
+#+end_quote
+Amend pleadings without leave through the date entered in the plan.
+** Serve document requests no later than 30 days before discovery closes
+:PROPERTIES:
+:RULE_ID: document-request-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.1
+:END:
+#+begin_quote
+served later than 30 days prior to the date of the close of discovery as set
+forth in item 6, below
+#+end_quote
+Serve document requests before the 30-day cutoff.
+** Serve permitted interrogatories by the set date
+:PROPERTIES:
+:RULE_ID: interrogatories-lcr33-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.2
+:END:
+#+begin_quote
+Interrogatories pursuant to LCvR 33-1 of the Local Civil Rules must be served by
+#+end_quote
+Serve Rule 33 interrogatories by the date entered in the plan.
+** Obtain permission for other interrogatories
+:PROPERTIES:
+:RULE_ID: no-other-interrogatories
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.2
+:END:
+#+begin_quote
+No other interrogatories are permitted except upon prior express permission of the Court.
+#+end_quote
+Do not serve other interrogatories without prior express court permission.
+** Make expert disclosures by the dates in the plan
+:PROPERTIES:
+:RULE_ID: expert-disclosure-deadlines
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.3
+:END:
+#+begin_quote
+Every party-proponent of a claim or defense (including
+any counterclaim, cross claim, or third-party claim) that intends to oﬀer
+expert testimony in respect of such claim or defense must make the
+#+end_quote
+Serve Rule 26(a)(2) disclosures by the applicable dates entered in the plan.
+** Obtain permission for undisclosed or out-of-scope expert testimony
+:PROPERTIES:
+:RULE_ID: expert-testimony-scope
+:TOPIC: pretrial-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.3
+:END:
+#+begin_quote
+No expert testimony (whether designated as “rebuttal” or otherwise)
+will be permitted by other experts or beyond the scope of the opinions
+covered by the aforesaid disclosures except upon prior express
+#+end_quote
+Absent prior permission requested within ten days after the applicable disclosure date, experts may not offer undisclosed or out-of-scope testimony.
+** Complete expert depositions within the deposition period
+:PROPERTIES:
+:RULE_ID: expert-deposition-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.3
+:END:
+#+begin_quote
+All experts may be deposed, but such depositions must occur within the time limit for all depositions set forth below.
+#+end_quote
+Complete expert depositions within the plan’s deposition deadline.
+** Complete depositions by the set date
+:PROPERTIES:
+:RULE_ID: deposition-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.4
+:END:
+#+begin_quote
+All depositions (including any expert depositions, see item 3 above) must be completed by
+#+end_quote
+Complete all depositions by the date entered in the plan.
+** Do not begin depositions before initial disclosures or four weeks
+:PROPERTIES:
+:RULE_ID: deposition-start
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.4
+:END:
+#+begin_quote
+Unless
+counsel agree otherwise or the Court so orders, depositions shall not
+commence until all parties have completed the initial disclosures
+#+end_quote
+Unless the parties agree or the court orders otherwise, depositions begin after disclosures or four weeks, whichever comes first.
+** Take depositions concurrently with no priority
+:PROPERTIES:
+:RULE_ID: deposition-concurrent
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.4
+:END:
+#+begin_quote
+Depositions shall proceed concurrently, with no party having priority
+#+end_quote
+No party has priority in scheduling depositions.
+** Limit depositions to one business day absent leave
+:PROPERTIES:
+:RULE_ID: deposition-day-limit
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.4
+:END:
+#+begin_quote
+no deposition shall extend beyond one business day without prior leave of the Court.
+#+end_quote
+A deposition may not exceed one business day without prior court permission.
+** Serve requests to admit by the plan date
+:PROPERTIES:
+:RULE_ID: requests-to-admit-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.5
+:END:
+#+begin_quote
+Requests to Admit, if any, must be served by
+#+end_quote
+Serve any requests to admit by the date entered in the plan, which must be no later than 30 days before discovery closes.
+** Complete discovery by the set date
+:PROPERTIES:
+:RULE_ID: discovery-completion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D.6
+:END:
+#+begin_quote
+All discovery is to be completed by
+#+end_quote
+Complete discovery by the date entered in the plan.
+** Extend interim discovery dates by consent if the close date remains achievable
+:PROPERTIES:
+:RULE_ID: interim-deadline-extension
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D
+:END:
+#+begin_quote
+Interim deadlines for items 1–5 above may be extended by the parties on
+     consent without application to the Court, provided the parties are
+#+end_quote
+The parties may extend interim discovery dates by consent if they can still complete discovery on time.
+** Extend discovery completion only for extraordinary circumstances
+:PROPERTIES:
+:RULE_ID: discovery-close-extension
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: D
+:END:
+#+begin_quote
+The discovery completion date may be adjourned only upon a showing to the Court of extraordinary circumstances and may not be extended on consent.
+#+end_quote
+The parties cannot extend the discovery-completion date by consent; seek an extension based on extraordinary circumstances.
+** File summary-judgment and limine motions on the plan schedule
+:PROPERTIES:
+:RULE_ID: post-discovery-motion-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: E
+:END:
+#+begin_quote
+Post-discovery summary judgment motions in the form prescribed by
+the Court’s Local Rules and motions in limine may be brought without
+#+end_quote
+File these motions by the date entered in the plan; the response and reply dates are also set there, and the reply date must be within six weeks after discovery closes.
+** File motion papers with the clerk when served
+:PROPERTIES:
+:RULE_ID: motion-papers-same-day-filing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: E
+:END:
+#+begin_quote
+Each party must ﬁle its
+respective papers with the Clerk of the Court on the same date that such
+#+end_quote
+File each paper on the date it is served.
+** Deliver hard courtesy copies when motion papers are served
+:PROPERTIES:
+:RULE_ID: motion-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: E
+:END:
+#+begin_quote
+on the same date that any papers are served and
+ﬁled, counsel ﬁling and serving the papers must arrange to deliver courtesy
+non-electronic hard copies to the Courthouse for delivery to Chambers
+#+end_quote
+Arrange hard-copy delivery to chambers on the date motion papers are served and filed.
+** Attend final pretrial and summary-judgment argument on court-set date
+:PROPERTIES:
+:RULE_ID: pretrial-conference-date
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: F
+:END:
+#+begin_quote
+A ﬁnal pre-trial conference, as well as oral argument on any post
+#+end_quote
+The court sets the final pretrial conference and summary-judgment argument date in the plan.
+** Follow individual practice rules for pretrial submissions
+:PROPERTIES:
+:RULE_ID: pretrial-submissions-follow-practice-rules
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: F
+:END:
+#+begin_quote
+The timing and other requirements for the Joint Pretrial Order and/or other pre-trial submissions shall be governed by the Court’s Individual Rules of Practice.
+#+end_quote
+Follow the judge’s individual rules for the timing and content of pretrial submissions.
+** Follow the judge’s practice rules for motions and applications
+:PROPERTIES:
+:RULE_ID: motions-follow-individual-rules
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: G
+:END:
+#+begin_quote
+All motions and applications shall be governed by Judge Russell’s
+#+end_quote
+Check and follow Judge Russell’s individual practice rules for motions.
+** Participate in settlement or private mediation by the plan date
+:PROPERTIES:
+:RULE_ID: settlement-conference-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: H
+:END:
+#+begin_quote
+The parties must participate in a settlement conference or private
+#+end_quote
+Participate in a settlement conference or private mediation by the date entered in the plan.
 
 * Verification
