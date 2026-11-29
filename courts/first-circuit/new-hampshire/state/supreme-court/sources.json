@@ -1,0 +1,86 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nh",
+  "robots": {
+    "url": "https://www.courts.nh.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.nh.gov/our-courts/supreme-court/about/justices",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.nh.gov/our-courts/supreme-court/about/justices"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patrick-donovan",
+      "url": "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/senior-associate-justice-patrick-e-donovan",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/senior-associate-justice-patrick-e-donovan"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-melissa-countway",
+      "url": "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/associate-justice-melissa-countway",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/associate-justice-melissa-countway"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bryan-gould",
+      "url": "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/associate-justice-bryan-k-gould",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/associate-justice-bryan-k-gould"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-will",
+      "url": "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/associate-justice-daniel-e-will",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.courts.nh.gov/our-courts/supreme-court/about/justices/associate-justice-daniel-e-will"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.courts.nh.gov/resources/court-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire",
+      "reason": "HTML rule page, not a file; fetch refused (403) and BrowserOS save not attempted"
+    },
+    {
+      "url": "https://www.courts.nh.gov/supplemental-rules-supreme-court-new-hampshire-electronic-filing",
+      "reason": "HTML rule page, not a file; fetch refused (403) and BrowserOS save not attempted"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "courts.nh.gov sits behind a firewall that 403s curl and the fetch tool on every page; robots.txt (read in a browser) allows all except /admin, /search, /user and Drupal core paths, no Crawl-delay. The justices page lists 4 sitting justices (Donovan, Countway, Gould, Will) and no Chief Justice, though it says the Court has one; not invented. The page labels Donovan 'Senior Associate Justice', a seniority title, not senior status, so service is active. Former judges (Bassett, Conboy, Dalianis, Hicks, Lynn, Marconi) are status left, evidenced by the Recent retirements list on the justices page. Individual justice bio pages carry no standing orders. Court-wide candidates are the Supreme Court Rules and the Supplemental Rules for Electronic Filing: both are HTML rule pages, not PDFs, and ignored: fetch is refused and no BrowserOS save was attempted for these HTML pages. Orders-index read is manual with no URLs since none of the court-rules links are orders."
+}
