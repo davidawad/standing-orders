@@ -17,13 +17,462 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order governs civil proceedings and sets deadlines for planning, discovery, mediation, motion practice, and summary judgment. It also specifies electronic filing, courtesy-copy, communication, and document-format requirements. Appendices set detailed summary-judgment and motion-in-limine procedures.
 
 * Rules
+** Rule 26(f) conference within 30 days
+:PROPERTIES:
+:RULE_ID: rule-26f-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+Rule 26(f) requires the parties to confer “as soon as practicable,” which, in this action, is no later than 30 days from the first appearance of a defendant.
+#+end_quote
+Hold the planning conference no later than 30 days after a defendant first appears.
+
+** Report jointly filed within 14 days
+:PROPERTIES:
+:RULE_ID: planning-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+Within 14 days after the planning conference, the parties shall jointly file a report with the Clerk of Court
+#+end_quote
+Jointly file the planning report within 14 days after the conference.
+
+** Planning report includes required chart and precise dates
+:PROPERTIES:
+:RULE_ID: planning-report-chart
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+The report should include precise dates for all deadlines.
+#+end_quote
+Include precise dates for all deadlines and the required Appendix III chart; the court will return a report without it.
+
+** Trial readiness within 12 months
+:PROPERTIES:
+:RULE_ID: trial-ready-12-months
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+the case should be ready for trial within 12 months from the date of service of the complaint, unless extraordinary circumstances exist.
+#+end_quote
+The case should generally be ready for trial within 12 months after service.
+
+** Explain need for trial beyond 12 months
+:PROPERTIES:
+:RULE_ID: explain-extended-trial-time
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+the burden lies on the parties to explain why the case cannot be tried within that time frame.
+#+end_quote
+The parties must explain why trial cannot occur within that time.
+
+** Mediation before dispositive motions absent objection
+:PROPERTIES:
+:RULE_ID: mediation-before-dispositive-motions
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § I.D, p. 3
+:END:
+#+begin_quote
+In the absence of an objection by any of the parties, the court will order this case to mediation before the submission of dispositive motions.
+#+end_quote
+Unless a party objects, the court will require mediation before dispositive motions are submitted.
+
+** Immediately forward order to clients
+:PROPERTIES:
+:RULE_ID: forward-order-to-client
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.D, p. 4
+:END:
+#+begin_quote
+Each attorney is directed to immediately forward a copy of the initial order to his or her client.
+#+end_quote
+Each attorney must promptly give the client a copy.
+
+** Plaintiff counsel immediately discuss settlement
+:PROPERTIES:
+:RULE_ID: plaintiff-settlement-discussion
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: § I.D, p. 4
+:END:
+#+begin_quote
+Plaintiff(s)’ attorneys are ordered to immediately discuss the feasibility of settlement with the Defendant(s)’ attorneys.
+#+end_quote
+Plaintiff counsel must immediately discuss settlement feasibility with defense counsel.
+
+** Discovery begins after report filing
+:PROPERTIES:
+:RULE_ID: discovery-after-report
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.E, p. 4
+:END:
+#+begin_quote
+The parties are authorized to commence discovery pursuant to the terms of Rule 26 immediately after the required report has been filed.
+#+end_quote
+The parties may begin Rule 26 discovery immediately after filing the required report.
+
+** File initial and supplemental disclosures
+:PROPERTIES:
+:RULE_ID: disclosures-filed
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.E, p. 4
+:END:
+#+begin_quote
+The court directs the parties to file with the court all initial disclosures and supplemental disclosures under Rules 26(a)(1)(A) and 26(e).
+#+end_quote
+File initial and supplemental disclosures with the court.
+
+** Unserved defendants may be dismissed after 90 days
+:PROPERTIES:
+:RULE_ID: service-90-days
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: complaint
+:LOCATOR: § I.F, p. 4
+:END:
+#+begin_quote
+Any defendant who has not been served with a summons and complaint within 90 days after the filing of the complaint (or within 90 days after the party was added to the action) may be dismissed without further order of the court unless the party required to serve shows good cause why service has not been perfected.
+#+end_quote
+Unserved defendants may be dismissed after 90 days absent good cause.
+
+** Courtesy copy for submissions over 30 pages within three business days
+:PROPERTIES:
+:RULE_ID: large-submission-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:LOCATOR: § I.G, p. 4
+:END:
+#+begin_quote
+For all submissions exceeding 30 pages (including exhibits), the filing party must submit, within three (3) business days of filing, an exact courtesy copy of the submission
+#+end_quote
+Send an exact courtesy copy of submissions exceeding 30 pages within three business days.
+
+** Email filed briefs to chambers with opposing counsel copied
+:PROPERTIES:
+:RULE_ID: email-filed-brief
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.G, p. 4
+:END:
+#+begin_quote
+The parties must also email a copy of any filed brief to maze_chambers@alnd.uscourts.gov, with opposing counsel copied on the email.
+#+end_quote
+Email filed briefs to chambers and copy opposing counsel.
+
+** Digital copies in Word; hard copies double-sided and bound
+:PROPERTIES:
+:RULE_ID: copy-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.G, p. 4
+:END:
+#+begin_quote
+All digital copies should be sent in Microsoft Word format.
+#+end_quote
+Send digital copies in Word; make hard copies double-sided and securely bound.
+
+** CM/ECF filings in PDF
+:PROPERTIES:
+:RULE_ID: ecf-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.H.1, p. 5
+:END:
+#+begin_quote
+Documents must be filed through CM/ECF in PDF (Portable Document Format)
+#+end_quote
+File CM/ECF documents as PDFs, except pro se parties file with the Clerk.
+
+** Redact personal identifiers
+:PROPERTIES:
+:RULE_ID: redact-identifiers
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.H.2, p. 5
+:END:
+#+begin_quote
+Counsel are reminded to comply with the court’s Administrative Procedures Manual for electronic filing with respect to redacting personal identifiers
+#+end_quote
+Redact personal identifiers and sensitive information under the manual.
+
+** Email proposed orders in Word
+:PROPERTIES:
+:RULE_ID: email-proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: § I.H.3, p. 5
+:END:
+#+begin_quote
+Counsel must e-mail copies of all proposed orders in Microsoft Word Format.
+#+end_quote
+Email every proposed order to chambers in Word format.
+
+** No ex parte chambers communications
+:PROPERTIES:
+:RULE_ID: no-ex-parte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.H.3, p. 5
+:END:
+#+begin_quote
+Ex parte communications with the judge or chambers are not allowed.
+#+end_quote
+Do not communicate ex parte with the judge or chambers.
+
+** Copy opposing counsel visibly on chambers emails
+:PROPERTIES:
+:RULE_ID: visible-copy-opposing-counsel
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.H.3, p. 5
+:END:
+#+begin_quote
+In cases featuring opposing counsel, all communications to the chambers’ e-mail address must copy all opposing counsel.
+#+end_quote
+Copy all opposing counsel visibly; do not blind copy them.
+
+** Motion to dismiss discovery dispute requires leave
+:PROPERTIES:
+:RULE_ID: leave-for-discovery-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.C, p. 8
+:END:
+#+begin_quote
+Parties must seek leave of the court before filing a motion about a discovery dispute.
+#+end_quote
+Seek leave before filing a discovery dispute motion.
+
+** Opposition to discovery motion for leave due in three days
+:PROPERTIES:
+:RULE_ID: discovery-leave-response
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 3
+:UNIT: days
+:LOCATOR: § IV.C, p. 8
+:END:
+#+begin_quote
+If the motion for leave is opposed, opposing counsel may file a response within three (3) days.
+#+end_quote
+Opposing counsel may respond to an opposed motion for leave within three days.
+
+** Discovery motion for leave states dispute and resolution steps
+:PROPERTIES:
+:RULE_ID: discovery-leave-content
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.C, p. 8
+:END:
+#+begin_quote
+The motion for leave of the court must specify the nature of the discovery dispute and the steps the parties have taken to resolve that dispute.
+#+end_quote
+Describe the dispute and steps taken to resolve it; legal argument and citations are unnecessary.
+
+** Other motions limited to 15 pages
+:PROPERTIES:
+:RULE_ID: other-motion-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: pages
+:LOCATOR: § IV.B, p. 8
+:END:
+#+begin_quote
+All other motions shall be electronically filed via CM/ECF and shall not exceed 15 pages, double spaced.
+#+end_quote
+Other motions must be filed electronically, double-spaced, and no longer than 15 pages.
+
+** Confer before most motions and state opposed status
+:PROPERTIES:
+:RULE_ID: motion-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.B, p. 8
+:END:
+#+begin_quote
+Before filing a motion (other than a motion to remand or motion for summary judgment), moving counsel shall contact the opposing counsel and determine if counsel opposes the motion.
+#+end_quote
+Confer before filing except summary-judgment or remand motions, and label each motion opposed or unopposed.
+
+** Opposed motion first paragraph summarizes resolution efforts
+:PROPERTIES:
+:RULE_ID: motion-conferral-summary
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.B, p. 8
+:END:
+#+begin_quote
+The first paragraph shall briefly summarize the parties’ attempts to resolve the issue(s) and set forth areas of agreement and disagreement.
+#+end_quote
+State resolution efforts and points of agreement and disagreement in the first paragraph.
+
+** Withdrawal requires motion and court permission
+:PROPERTIES:
+:RULE_ID: withdrawal-motion
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-withdrawal
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.D, p. 8
+:END:
+#+begin_quote
+Instead, the attorney must file a motion stating the specific grounds for withdrawal and seeking permission of the court to do so.
+#+end_quote
+An attorney may not withdraw by notice alone; move for permission and state specific grounds.
+
+** Court filings use 14-point Times New Roman and one-inch margins
+:PROPERTIES:
+:RULE_ID: filing-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: points
+:LOCATOR: § IV.E, p. 9
+:END:
+#+begin_quote
+The Court requires that all documents submitted to the Court be in Times New Roman, 14-point type, except that footnotes may be in Times New Roman, 12-point type.
+#+end_quote
+Use 14-point Times New Roman (12-point footnotes) and one-inch margins.
+
+** Motion in limine consolidated into a single motion
+:PROPERTIES:
+:RULE_ID: limine-consolidated
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:LOCATOR: Appendix IV, p. 25
+:END:
+#+begin_quote
+All motions in limine must be consolidated in a single motion.
+#+end_quote
+Consolidate all motions in limine into one motion.
+
+** Opposition to motion in limine due in seven days
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Appendix IV, p. 25
+:END:
+#+begin_quote
+The opposing party shall file its brief opposing the motion in limine 7 days after the moving party files its motion in limine.
+#+end_quote
+File the opposition within seven days.
+
+** Motion in limine replies due in two business days
+:PROPERTIES:
+:RULE_ID: limine-reply-deadline
+:TOPIC: motions-in-limine
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:LOCATOR: Appendix IV, p. 25
+:END:
+#+begin_quote
+The moving party may (but is not required to) file a reply brief in support of its motion in limine.
+#+end_quote
+A reply is optional and, if filed, due two business days after the opposition.
+
+** Motion in limine page limits
+:PROPERTIES:
+:RULE_ID: limine-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief reply-brief
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: Appendix IV, p. 25
+:END:
+#+begin_quote
+Motions in limine cannot exceed 20 pages.
+#+end_quote
+Motions in limine and oppositions are limited to 20 pages; replies to 10.
 
 * Verification
