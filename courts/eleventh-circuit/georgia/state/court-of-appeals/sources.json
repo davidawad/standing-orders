@@ -1,0 +1,203 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "gactapp",
+  "robots": {
+    "url": "https://www.gaappeals.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.gaappeals.gov/judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.gaappeals.gov/senior-appellate-judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.gaappeals.gov/rules-1-8/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.gaappeals.gov/wp-content/uploads/2026/03/COA-Rules-Complete-Eff-26-March-26.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7136-anne-elizabeth-barnes",
+      "url": "https://www.gaappeals.gov/anne-elizabeth-barnes/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7151-stephen-louis-a-dillard",
+      "url": "https://www.gaappeals.gov/stephen-dillard/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7152-sara-doyle",
+      "url": "https://www.gaappeals.gov/sara-l-doyle/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7166-christopher-mcfadden",
+      "url": "https://www.gaappeals.gov/christopher-mcfadden/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7170-m-yvette-miller",
+      "url": "https://www.gaappeals.gov/m-yvette-miller/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amanda-mercier",
+      "url": "https://www.gaappeals.gov/amanda-h-mercier/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-trenton-brown",
+      "url": "https://www.gaappeals.gov/e-trenton-brown-iii/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-elizabeth-gobeil",
+      "url": "https://www.gaappeals.gov/elizabeth-gobeil/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paige-reese-whitaker",
+      "url": "https://www.gaappeals.gov/paige-reese-whitaker/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-j-wade-padgett",
+      "url": "https://www.gaappeals.gov/j-wade-padgett/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-trea-pipkin",
+      "url": "https://www.gaappeals.gov/john-a-pipkin/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-todd-markle",
+      "url": "https://www.gaappeals.gov/todd-markle/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kenneth-hodges",
+      "url": "https://www.gaappeals.gov/kennneth-hodges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeffrey-a-watkins",
+      "url": "https://www.gaappeals.gov/jeffrey-a-watkins/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeffrey-davis",
+      "url": "https://www.gaappeals.gov/jeffrey-davis/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brian-epps",
+      "url": "https://www.gaappeals.gov/judge-brian-epps/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-c-andrew-fuller",
+      "url": "https://www.gaappeals.gov/c-andrew-fuller/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.gaappeals.gov/all-judges/",
+      "reason": "past and present judges, used only to mark departures"
+    },
+    {
+      "url": "https://www.gaappeals.gov/court-term-dates/",
+      "reason": "calendar"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judges page lists 15 current judges; senior judges page lists C. Andrew Fuller (page says 2023-2024 assignment) and M. Yvette Miller (service senior). Judge pages carry no standing orders. Court-wide complete rules PDF was fetched. Judge page slug for Kenneth Hodges is misspelled (kennneth-hodges). Judge page slug for Trea Pipkin is john-a-pipkin."
+}
