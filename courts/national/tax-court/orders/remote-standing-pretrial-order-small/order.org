@@ -17,13 +17,232 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This standing order sets deadlines for motions, settlement submissions, pretrial memoranda, stipulated facts and exhibits. It also requires participation in trial proceedings and sets expectations for remote access and readiness.
 
 * Rules
+** Participate in pretrial matters and attend trial
+:PROPERTIES:
+:RULE_ID: trial-session-participation
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Readiness for Trial and Participation
+:END:
+#+begin_quote
+The parties are ORDERED to (1) participate in pre-trial matters, including conference calls and pretrial conferences scheduled by the Judge, and (2) attend the trial.
+#+end_quote
+The parties must be ready when the judge schedules trial.
+** Summary judgment deadline
+:PROPERTIES:
+:RULE_ID: summary-judgment-deadline
+:TOPIC: summary-judgment
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 60
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Relevant Deadlines
+:END:
+#+begin_quote
+If a party wants to ask the Judge to decide all or part of the case without trial, the party may file a Motion for Summary Judgment.
+#+end_quote
+A party may seek summary judgment by 60 days before the first day of the session.
+** Discovery and stipulation motions deadline
+:PROPERTIES:
+:RULE_ID: discovery-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 45
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Relevant Deadlines
+:END:
+#+begin_quote
+The parties should file any motions related to discovery or stipulations.
+#+end_quote
+File discovery or stipulation motions by 45 days before the session.
+** Continuance motion deadline
+:PROPERTIES:
+:RULE_ID: continuance-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 31
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Relevant Deadlines
+:END:
+#+begin_quote
+The parties may file any Motions for Continuance (postponement of trial), which the Judge will grant only in exceptional circumstances.
+#+end_quote
+A continuance motion may be filed by 31 days before the session and is granted only exceptionally.
+** Remote trial motion deadline
+:PROPERTIES:
+:RULE_ID: remote-motion-deadline
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 31
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Relevant Deadlines
+:END:
+#+begin_quote
+If either party wants to proceed remotely (using Zoomgov) instead of having an in-person trial, that party may file a Motion to Proceed Remotely.
+#+end_quote
+Move to proceed remotely by 31 days before the session.
+** Pretrial filing deadline
+:PROPERTIES:
+:RULE_ID: pretrial-filing-deadline
+:TOPIC: pretrial-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Relevant Deadlines
+:END:
+#+begin_quote
+The parties should file one of the following: a Proposed Stipulated Decision, a Pretrial Memorandum, a Motion to Dismiss for Lack of Prosecution, or a Status Report.
+#+end_quote
+By 21 days before the session, submit the applicable settlement or trial-preparation filing.
+** Report settlement and delay
+:PROPERTIES:
+:RULE_ID: settlement-status-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Settlement
+:END:
+#+begin_quote
+they must file a joint Status Report including a summary of the basis of settlement no later than 21 days before the first day of the trial session.
+#+end_quote
+If additional time is needed for the stipulated decision, file a joint status report with the settlement basis and reasons for delay by 21 days before the session.
+** File pretrial memoranda and identify witnesses
+:PROPERTIES:
+:RULE_ID: pretrial-memo
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Memoranda
+:END:
+#+begin_quote
+each party should file a Pretrial Memorandum no later than 21 days before the first day of the trial session.
+#+end_quote
+Each party must file its memorandum by 21 days before the session; witnesses and anticipated testimony must be identified.
+** File stipulation of facts
+:PROPERTIES:
+:RULE_ID: stipulations-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Stipulation of Facts and Exhibits
+:END:
+#+begin_quote
+The parties must file a Stipulation of Facts together with all stipulated documents.
+#+end_quote
+File the stipulation and stipulated documents by 14 days before the session.
+** Exchange proposed exhibits
+:PROPERTIES:
+:RULE_ID: proposed-exhibits-exchange
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Proposed Trial Exhibits
+:END:
+#+begin_quote
+All documents or materials (except impeachment documents or materials) that a party expects to use at trial that are not in the Stipulation of Facts should be exchanged as Proposed Trial Exhibits no later than 14 days before the first day of the trial session.
+#+end_quote
+Exchange non-stipulated trial exhibits with the other party.
+** File supplemental stipulation or exhibits
+:PROPERTIES:
+:RULE_ID: supplemental-stipulation-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Relevant Deadlines
+:END:
+#+begin_quote
+parties should file with the Court either a Supplemental Stipulation of Facts with any agreed Proposed Trial Exhibits or any unagreed Proposed
+#+end_quote
+File the supplemental stipulation and agreed exhibits or unagreed exhibits by 7 days before the session.
+** Report case status changes
+:PROPERTIES:
+:RULE_ID: case-status-change
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Change in Case Status
+:END:
+#+begin_quote
+A Status Report must be filed to inform the Court if the status of the case changes at any time before the trial date and after a Pretrial Memorandum, Motion to Dismiss for Lack of Prosecution, or Status Report is filed.
+#+end_quote
+File a status report if the case status changes after one of the listed filings and before trial.
+** Test remote connection
+:PROPERTIES:
+:RULE_ID: remote-access-test
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 30
+:UNIT: minutes
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Remote Proceeding Access
+:END:
+#+begin_quote
+The parties should log on and test their connections at least 30 minutes before a remote proceeding is scheduled to begin.
+#+end_quote
+Log in and test connections at least 30 minutes before the proceeding.
+** Be ready during trial session
+:PROPERTIES:
+:RULE_ID: trial-readiness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Time of Trial
+:END:
+#+begin_quote
+All parties must be prepared for trial at any time during the trial session unless a specific date and time has been previously set by the Court.
+#+end_quote
+Be prepared for trial throughout the session unless the court sets a specific time.
 
 * Verification
