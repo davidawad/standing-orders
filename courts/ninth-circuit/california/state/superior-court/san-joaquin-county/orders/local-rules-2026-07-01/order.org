@@ -17,13 +17,349 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These local rules cover criminal, civil and probate proceedings in San Joaquin County. They set requirements for motion timing, settlement conference preparation, remote appearances, ex parte applications, courtesy copies and proposed orders. Probate rules also set filing deadlines, tentative ruling procedures and meet-and-confer duties.
 
 * Rules
+** Pretrial motions in felony cases must be filed before the first readiness conference
+:PROPERTIES:
+:RULE_ID: felony-pretrial-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 2-101(A), p. 25
+:END:
+#+begin_quote
+Except for good cause, all pre-trial motions shall be filed and served within sufficient time to be heard and determined prior to the date of the first readiness conference.
+#+end_quote
+File and serve felony pretrial motions early enough for the court to hear and decide them before the first readiness conference, unless good cause supports an exception.
+
+** Felony pretrial statements are due two days before the conference
+:PROPERTIES:
+:RULE_ID: felony-pretrial-statement-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:VALUE: 2
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: Rule 2-105(B), p. 29
+:END:
+#+begin_quote
+In felony cases, the People and the Defendant shall file with the court, and serve on opposing counsel, a pretrial statement two (2) days prior to the scheduled pretrial conference.
+#+end_quote
+Both sides must file and serve a pretrial statement two days before the scheduled felony pretrial conference.
+
+** Settlement conference statements are due ten days before the hearing
+:PROPERTIES:
+:RULE_ID: settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:VALUE: 10
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-104, § 1, p. 41
+:END:
+#+begin_quote
+Each party must file with the court and serve all other parties with a Settlement Conference Statement at least ten (10) calendar days prior to the hearing.
+#+end_quote
+Each party must file and serve its settlement conference statement at least ten calendar days before the hearing.
+
+** Settlement statements must address disputed and agreed matters
+:PROPERTIES:
+:RULE_ID: settlement-statement-content
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-104, § 1, p. 41
+:END:
+#+begin_quote
+In addition to the items required by California Rules of Court, Rule 3.1380(c), the Settlement Conference Statement shall contain a concise summary of the case, a description of the matters agreed upon and the matters in dispute, and the factual and legal contentions as to the matters in dispute.
+#+end_quote
+The statement must summarize the case, identify agreed and disputed matters, and state the factual and legal contentions on disputed matters.
+
+** Discovery and valuation work should be completed before settlement conferences
+:PROPERTIES:
+:RULE_ID: settlement-preparation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-104, § 2, p. 41
+:END:
+#+begin_quote
+All discovery should be completed prior to the hearing. If there is a dispute which requires an accounting, the accounting should be completed. If there is a material dispute as to the value of property, appraisals must be completed.
+#+end_quote
+The rule calls for completing discovery and any required accounting before the settlement conference, and completing appraisals when property value is materially disputed.
+
+** Civil settlement and evidentiary proceedings require in-person appearance absent written approval
+:PROPERTIES:
+:RULE_ID: civil-trial-in-person
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-103(D), p. 40
+:END:
+#+begin_quote
+in person, unless the party or attorney requests and receives express written authorization to appear remotely by the judicial officer.
+#+end_quote
+Parties must appear in person for the listed proceedings unless the judicial officer expressly authorizes remote appearance in writing.
+
+** Remote appearance requests for specified civil proceedings are due ten court days ahead
+:PROPERTIES:
+:RULE_ID: civil-remote-request-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial settlement-conference
+:VALUE: 10
+:UNIT: court-days
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-103(D)(a), p. 40
+:END:
+#+begin_quote
+A party may request to appear remotely by filing and serving a Notice of Remote Appearance Form RA-010 with the Court no later than10 court days before the Evidentiary Hearing, Settlement Conference, Bench or Court Trial, Jury Trial, or Order to Show Cause.
+#+end_quote
+A party seeking remote attendance at a listed proceeding must file and serve Form RA-010 at least ten court days before it.
+
+** Courtesy copies are required for substantive motions and trial documents
+:PROPERTIES:
+:RULE_ID: civil-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-117, p. 51
+:END:
+#+begin_quote
+Courtesy copies are required for all substantive motions, all trial documents, and additionally on a case-by-case basis per the assigned judge’s request.
+#+end_quote
+Provide courtesy copies for substantive motions and trial documents, and when the assigned judge requests them in a particular case.
+
+** Courtesy copies must be marked and delivered to the designated drop box
+:PROPERTIES:
+:RULE_ID: civil-courtesy-copy-delivery
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-117, p. 51
+:END:
+#+begin_quote
+Such courtesy copies shall be stamped with “Courtesy Copy” and shall be delivered directly to the Courtesy Copy Drop Box on the 10th floor or 11th floor.
+#+end_quote
+Mark each copy “Courtesy Copy” and deliver it to the drop box on the tenth or eleventh floor.
+
+** Civil ex parte matters must be scheduled with the Law and Motion Judge before filing
+:PROPERTIES:
+:RULE_ID: civil-ex-parte-scheduling
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-106, p. 45
+:END:
+#+begin_quote
+Ex parte matters must be approved and scheduled by the Law and Motion Judge by his or her clerk prior to filing documents in the clerk’s office.
+#+end_quote
+Obtain the Law and Motion Judge’s approval and schedule the ex parte matter through the clerk before filing the papers.
+
+** Civil ex parte papers and filing fees are due at least 24 hours before the requested hearing
+:PROPERTIES:
+:RULE_ID: civil-ex-parte-filing-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:VALUE: 24
+:UNIT: hours
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-106, p. 45
+:END:
+#+begin_quote
+The party shall file the moving papers and any applicable filing fee due no later than 24 hours prior to the requested hearing date and time.
+#+end_quote
+File the moving papers and any applicable fee at least 24 hours before the requested hearing.
+
+** Civil ex parte applications require proof of service before the hearing
+:PROPERTIES:
+:RULE_ID: civil-ex-parte-proof-of-service
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-106, p. 45
+:END:
+#+begin_quote
+Proof of Service must be on file with the Superior Court Clerk’s Office prior to the scheduled hearing.
+#+end_quote
+Ensure proof of service is on file before the scheduled ex parte hearing.
+
+** Civil proposed orders follow California Rule of Court 3.1312 unless ordered otherwise
+:PROPERTIES:
+:RULE_ID: civil-proposed-order-format
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: Rule 3-105, p. 44
+:END:
+#+begin_quote
+Unless otherwise ordered by the court, the preparation of the order of finding, order, judgment or decree shall be in accordance with Rule 3.1312 of the California Rules of Court.
+#+end_quote
+Prepare proposed findings, orders, judgments and decrees under California Rule of Court 3.1312 unless the court orders otherwise.
+
+** Probate petition papers are due thirty calendar days before the hearing
+:PROPERTIES:
+:RULE_ID: probate-petition-filing-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: all
+:LOCATOR: Rule 4-101(C)(1), p. 61
+:END:
+#+begin_quote
+Petitions with all supporting papers, except the Notice of Hearing and or proof of service, shall be on file thirty (30) calendar days before the hearing date.
+#+end_quote
+File the petition and supporting papers, apart from the notice and proof of service, thirty calendar days before the hearing.
+
+** Initial probate petition notice and proofs of service are due ten court days before the hearing
+:PROPERTIES:
+:RULE_ID: probate-initial-notice-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: court-days
+:CASE_TYPES: all
+:LOCATOR: Rule 4-101(C)(2), p. 61
+:END:
+#+begin_quote
+Notice of Hearing and or proofs of service for the initial petition shall be filed with the Clerk at least ten (10) court days prior to the day of hearing.
+#+end_quote
+File the initial petition’s notice and proofs of service at least ten court days before the hearing.
+
+** Probate proofs of publication are due five court days before the hearing
+:PROPERTIES:
+:RULE_ID: probate-publication-proof-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: court-days
+:CASE_TYPES: all
+:LOCATOR: Rule 4-101(C)(3), p. 61
+:END:
+#+begin_quote
+Proofs of Publication shall be filed with the Clerk at least five (5) court days prior to the day of hearing.
+#+end_quote
+File proofs of publication at least five court days before the hearing.
+
+** Probate ex parte requests generally require the local notice form
+:PROPERTIES:
+:RULE_ID: probate-ex-parte-notice-form
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Rule 4-106(C), p. 63
+:END:
+#+begin_quote
+“Notice of Ex Parte Request” Local Form SJPR/MH-008 shall be filed and served with any ex parte application, unless otherwise stated.
+#+end_quote
+File and serve Form SJPR/MH-008 with an ex parte application unless an exception applies.
+
+** Probate ex parte applications need a sworn factual showing
+:PROPERTIES:
+:RULE_ID: probate-ex-parte-factual-showing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief declaration
+:CASE_TYPES: all
+:LOCATOR: Rule 4-106(E), p. 63
+:END:
+#+begin_quote
+The Probate Court will not entertain any ex parte application that does not comply with California Rules of Court 3.1200 through 3.1206, and is not accompanied by a declaration that makes "an affirmative factual showing… containing competent testimony based on personal knowledge of irreparable harm, immediate danger, or any other statutory basis for granting relief ex parte."
+#+end_quote
+A probate ex parte request must comply with Rules 3.1200–3.1206 and include a declaration with competent, personal-knowledge facts establishing irreparable harm, immediate danger or another statutory basis for relief.
+
+** Counsel must notify the court and other parties of an objection to a probate tentative ruling by 4 p.m. the prior court day
+:PROPERTIES:
+:RULE_ID: probate-tentative-ruling-objection-deadline
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:ANCHOR: hearing
+:RELATION: before
+:VALUE: 4
+:UNIT: hours
+:CONDITION: by 4:00 p.m. on the prior court day
+:CASE_TYPES: all
+:LOCATOR: Rule 4-110(B), p. 66
+:END:
+#+begin_quote
+Counsel or SRL is responsible for reviewing the tentative ruling and notifying the superior court and all other counsel and SRL no later than 4:00 p.m. on the first court day preceding the scheduled hearing of his or her intent to appear to argue and shall include the item(s) he or she is contesting.
+#+end_quote
+Counsel or a self-represented litigant who wants to argue must notify the court and all other counsel or self-represented parties by 4 p.m. on the court day before the hearing, identifying the contested items.
+
+** Probate parties must meet and confer about objections and attempts to resolve them
+:PROPERTIES:
+:RULE_ID: probate-objection-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 4-116(A), p. 68
+:END:
+#+begin_quote
+In the event of any contest or objection to any petition on the probate calendar, the parties or their respective attorneys shall make a reasonable and good-faith attempt to informally resolve the controversy at a face-to-face conference or video conference, if possible, otherwise by telephone conference, before any hearing of the contested petition.
+#+end_quote
+Before a hearing on a contested probate petition, parties or counsel must make a reasonable, good-faith effort to resolve the dispute through an in-person or video conference when possible, or by telephone.
+
+** Probate parties must file a joint meet-and-confer statement within 45 days
+:PROPERTIES:
+:RULE_ID: probate-joint-meet-confer-statement
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:VALUE: 45
+:UNIT: days
+:CASE_TYPES: all
+:LOCATOR: Rule 4-116(C), p. 69
+:END:
+#+begin_quote
+The parties must file a joint Meet and Confer Statement (parties may use local form SJPR-002) within 45 days after service of the responsive pleading.
+#+end_quote
+File a joint meet-and-confer statement within 45 days after service of the responsive pleading.
 
 * Verification
