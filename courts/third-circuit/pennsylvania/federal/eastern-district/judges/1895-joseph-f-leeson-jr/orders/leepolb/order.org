@@ -17,13 +17,176 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets default procedures for e-discovery when the parties have not reached agreement. It requires early consultation and preservation work, specifies disclosures and liaison responsibilities, and sets limits on searching, inspection, production, and handling privileged documents.
 
 * Rules
+** Parties discuss e-discovery within 10 days
+:PROPERTIES:
+:RULE_ID: ediscovery-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The parties shall discuss the parameters of their anticipated e-discovery within ten (10) calendar days of the date of this Order.
+#+end_quote
+Discuss anticipated e-discovery within ten calendar days.
+
+** Parties negotiate preservation agreement within 20 days
+:PROPERTIES:
+:RULE_ID: ediscovery-preservation-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 20
+:UNIT: days
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Within twenty (20) calendar days of the date of this Order, the parties shall negotiate an agreement that outlines the steps each party shall take to segregate and preserve the integrity of all relevant electronic documents.
+#+end_quote
+Negotiate preservation steps within 20 days.
+
+** Counsel certify preservation compliance within seven days of custodian identification
+:PROPERTIES:
+:RULE_ID: ediscovery-preservation-certification
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:LOCATOR: ¶ 3(c), p. 1
+:END:
+#+begin_quote
+Within seven (7) calendar days of identifying the relevant document custodians, implement the above procedures and each party’s counsel shall file a statement of compliance with the Court.
+#+end_quote
+Implement preservation practices and file a compliance statement within seven days.
+
+** Parties exchange listed ESI information within 30 days
+:PROPERTIES:
+:RULE_ID: ediscovery-information-exchange
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Within thirty (30) calendar days of the date of this Order, the parties shall exchange the following information:
+#+end_quote
+Exchange custodian and system lists, accessibility information, retention contacts and policies, liaisons, and anticipated issues within 30 days.
+
+** Each party designates one e-discovery liaison
+:PROPERTIES:
+:RULE_ID: ediscovery-liaison
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+each party shall designate a single individual through whom all e-discovery requests and responses are made
+#+end_quote
+The liaison must understand the party’s systems and technical e-discovery, participate in dispute resolution, and organize discovery.
+
+** Limited-access ESI searched only after initial search
+:PROPERTIES:
+:RULE_ID: limited-access-search
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6(b), p. 3
+:END:
+#+begin_quote
+Electronic searches of documents identified as limited accessibility shall not be
+#+end_quote
+Complete the initial search before searching limited-access ESI.
+
+** Limited-access ESI requests must be narrow and fact-supported
+:PROPERTIES:
+:RULE_ID: limited-access-request
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6(c), p. 3
+:END:
+#+begin_quote
+documents must be narrowly focused with a factual basis supporting the request
+#+end_quote
+Make narrowly tailored requests supported by facts.
+
+** On-site ESI inspections require exceptional circumstances and good cause
+:PROPERTIES:
+:RULE_ID: onsite-inspection
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6(d), p. 3
+:END:
+#+begin_quote
+On-site inspections of electronic media under Fed. R. Civ. P. 34(b) shall not be permitted, absent exceptional circumstances where good cause and specific need have been demonstrated.
+#+end_quote
+On-site inspection is unavailable without exceptional circumstances, good cause, and specific need.
+
+** Parties agree on search method and search terms
+:PROPERTIES:
+:RULE_ID: ediscovery-search-method
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7, p. 3
+:END:
+#+begin_quote
+The parties shall reach agreement as to the method of searching, and the words, terms, and phrases to be searched with the assistance of the respective e-discovery liaisons,
+#+end_quote
+Agree on the method, terms, and timing for any additional searches.
+
+** ESI production preserves metadata and document integrity
+:PROPERTIES:
+:RULE_ID: ediscovery-format
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8, p. 4
+:END:
+#+begin_quote
+When the image file is produced, the producing party must preserve the integrity of the electronic document’s contents, i.e., the original formatting of the document, its metadata, and, where applicable, its revision history.
+#+end_quote
+Produce ESI in maintained or reasonably usable form and preserve its formatting, metadata, and revision history.
+
+** Receiving party returns or destroys inadvertently produced privileged ESI
+:PROPERTIES:
+:RULE_ID: privileged-esi-return
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9, p. 4
+:END:
+#+begin_quote
+Electronic documents that contain privileged information or attorney work product shall be immediately returned if the documents appear on their face to have been inadvertently produced or if there is notice of the inadvertent production.
+#+end_quote
+Immediately return or destroy all copies when inadvertent privileged production is apparent or noticed.
+
 
 * Verification
