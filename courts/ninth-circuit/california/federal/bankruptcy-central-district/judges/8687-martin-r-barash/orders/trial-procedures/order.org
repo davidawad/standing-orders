@@ -17,13 +17,477 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Trial briefs and a joint pretrial stipulation are required before trial, and the parties must meet and confer about exhibit authenticity and admissibility. The order sets deadlines for trial evidence, objections, exhibits, and registers, and provides special procedures when direct testimony is presented by declaration or trial is held remotely. Continuances require good cause and a properly noticed motion; counsel must report trial status shortly before trial, and settlement stipulations must be filed and delivered to chambers.
 
 * Rules
+** File a trial brief seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-brief-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: unless otherwise ordered by the court
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, trial briefs are required. Pursuant to Local Bankruptcy Rule (“LBR”) 9013-2, trial briefs must be filed not later than seven days before the trial date.
+#+end_quote
+Unless the court orders otherwise, trial briefs are required and must be filed at least seven days before trial.
+
+** Do not file supplemental trial briefs unless the court requests them
+:PROPERTIES:
+:RULE_ID: no-supplemental-trial-briefs
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CONDITION: unless specifically requested by the court
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+Unless specifically requested by the Court, no supplemental trial briefs may be filed and none will be considered.
+#+end_quote
+Supplemental trial briefs may not be filed or considered unless the court specifically requests them.
+
+** Prepare a joint pretrial stipulation and order
+:PROPERTIES:
+:RULE_ID: joint-pretrial-stipulation
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CONDITION: unless otherwise ordered by the court
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, the parties must prepare a written joint pretrial stipulation and order pursuant to LBR 7016-1(b) through (f).
+#+end_quote
+Unless the court directs otherwise, the parties must prepare a written joint pretrial stipulation and order under LBR 7016-1(b) through (f).
+
+** Lodge the proposed pretrial stipulation and order and file and serve its notice fourteen days before the conference
+:PROPERTIES:
+:RULE_ID: pretrial-stipulation-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+The proposed stipulation and order should be lodged, and a Notice of Lodgment filed and served (with the stipulation and order attached thereto), not later than fourteen days before the pretrial conference.
+#+end_quote
+Lodge the proposed stipulation and order and file and serve a notice with it attached at least fourteen days before the pretrial conference.
+
+** Meet and confer about exhibit authenticity and admissibility twenty-eight days before the conference
+:PROPERTIES:
+:RULE_ID: evidentiary-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+the parties must meet and confer not later than twenty-eight days before the pretrial conference to attempt to stipulate to the authenticity and admissibility of the documents exchanged (without the necessity for live testimony).
+#+end_quote
+At least twenty-eight days before the conference, the parties must try in good faith to stipulate to the authenticity and admissibility of exchanged documents.
+
+** Present trial evidence by live testimony unless the court orders otherwise
+:PROPERTIES:
+:RULE_ID: live-testimony-default
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: unless the court orders otherwise on its own initiative or at a party's request
+:LOCATOR: § III, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court (on its own initiative or at the request of a party), all evidence at trial shall be presented by way of live testimony.
+#+end_quote
+Trial evidence is presented through live testimony unless the court orders otherwise.
+
+** Trial attorneys appearing by ZoomGov must use both audio and video
+:PROPERTIES:
+:RULE_ID: remote-trial-attorney-audio-video
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: trial conducted by ZoomGov videoconference
+:LOCATOR: § III.a, p. 1
+:END:
+#+begin_quote
+Any attorney that plans to participate in the trial must appear using both audio and video (i.e., an attorney appearing by way of an audio-only connection will not be permitted to participate in the trial).
+#+end_quote
+An attorney may not participate in a ZoomGov trial using audio only.
+
+** A witness declaration is admissible only if the witness attends by audio and video and can be cross-examined
+:PROPERTIES:
+:RULE_ID: remote-witness-declaration-admissibility
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: timely written objections may be filed; trial is by ZoomGov
+:LOCATOR: § III.b, p. 1
+:END:
+#+begin_quote
+The declaration of a witness for a party will be admissible at trial, subject to timely filed written objections, only if the declarant is present at trial
+#+end_quote
+At a ZoomGov trial, a witness's declaration is admissible, subject to timely objections, only if the witness attends with audio and video and is available for cross-examination.
+
+** Parties must equip ZoomGov witnesses and provide their listed trial exhibits
+:PROPERTIES:
+:RULE_ID: remote-witness-technology-and-exhibits
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: trial conducted by ZoomGov videoconference
+:LOCATOR: § III.c, pp. 1–2
+:END:
+#+begin_quote
+Each party is responsible for ensuring that their witnesses have a copy of all of the trial exhibits listed in the Pretrial Order.
+#+end_quote
+Each witness must participate from a quiet space by computer with adequate internet, camera, microphone, speaker, and the ability to run ZoomGov and Acrobat Reader; each party must provide the witness with all listed exhibits and have the witness's working email address.
+
+** If direct evidence by declaration is ordered, submit declarations with separately numbered facts and opinions
+:PROPERTIES:
+:RULE_ID: direct-testimony-declarations
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: court orders direct evidence by declaration
+:LOCATOR: § IV.A, p. 2
+:END:
+#+begin_quote
+Each party must present the direct testimony of its witnesses, including the testimony of expert witnesses, through written declarations given under penalty of perjury.
+#+end_quote
+When the court orders declaration testimony, each party must submit its direct testimony, including expert testimony, by sworn declaration, with each factual or opinion statement separately numbered.
+
+** A declaration witness must attend trial and be available for cross-examination
+:PROPERTIES:
+:RULE_ID: declaration-witness-attendance
+:TOPIC: trial-procedures
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: direct evidence is presented by declaration
+:LOCATOR: § IV.B, p. 2
+:END:
+#+begin_quote
+The declaration of a witness for a party will be admissible at trial, subject to timely objections, only if the declarant is present at trial and subject to cross-examination.
+#+end_quote
+A declaration is admissible only if its witness attends trial and is available for cross-examination, subject to timely objections.
+
+** Present cross-examination, rebuttal, sur-rebuttal, and appropriate impeachment by live testimony
+:PROPERTIES:
+:RULE_ID: live-cross-and-rebuttal
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: direct evidence is presented by declaration
+:LOCATOR: § IV.C, p. 2
+:END:
+#+begin_quote
+All cross-examination, rebuttal, sur-rebuttal, and appropriate impeachment evidence must be given by live testimony.
+#+end_quote
+Under the declaration procedure, cross-examination, rebuttal, sur-rebuttal, and appropriate impeachment must be presented live.
+
+** Identify declaration exhibits and establish their foundation in the declaration
+:PROPERTIES:
+:RULE_ID: declaration-exhibit-foundation
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: direct evidence is presented by declaration
+:LOCATOR: § IV.D, p. 2
+:END:
+#+begin_quote
+If a witness refers in a declaration to an exhibit to be admitted into evidence, the exhibit must be identified in the declaration by exhibit number or letter.
+#+end_quote
+The declaration must identify each referenced exhibit by number or letter; unless the parties stipulate to admission, it must establish foundation for exhibits other than impeachment or rebuttal, and each referenced exhibit must be offered with the declaration.
+
+** If a witness declaration cannot be obtained, file a counsel declaration by the witness declaration deadline
+:PROPERTIES:
+:RULE_ID: unavailable-witness-declaration
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CONDITION: party unable to obtain witness declaration
+:LOCATOR: § IV.E, pp. 2–3
+:END:
+#+begin_quote
+counsel for that party must file (by the applicable deadline for the filing of the witness’s declaration) a declaration stating the name of the witness and a detailed summary of the expected testimony and why counsel was unable to obtain the witness’s declaration.
+#+end_quote
+If counsel cannot obtain a witness declaration, counsel must timely file a declaration naming the witness, summarizing expected testimony, and explaining why the declaration could not be obtained.
+
+** Make reasonable efforts and timely subpoena a hostile witness
+:PROPERTIES:
+:RULE_ID: hostile-witness-subpoena
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: party seeks testimony of a hostile or uncooperative witness
+:LOCATOR: § IV.E, p. 3
+:END:
+#+begin_quote
+Any party that seeks the testimony of a hostile (i.e., uncooperative) witness at trial is responsible for properly and timely issuing a subpoena to such witness to appear at trial.
+#+end_quote
+A party seeking a hostile witness's trial testimony must make reasonable efforts to obtain a declaration and properly and timely subpoena the witness.
+
+** Authenticate an authorized deposition transcript and comply with the local filing requirements
+:PROPERTIES:
+:RULE_ID: deposition-direct-evidence
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: direct deposition evidence authorized under the cited federal rules
+:LOCATOR: § IV.F, p. 3
+:END:
+#+begin_quote
+the party offering such transcript must file a declaration authenticating the transcript and demonstrating that the requirements of these Rules have been satisfied.
+#+end_quote
+The offering party must file an authentication declaration, comply with LBR 7030-1(b)(2)–(4), and file the marked copy by the witness declaration deadline.
+
+** Plaintiff must file and deliver its case-in-chief exhibits and declarations twenty-eight days before trial
+:PROPERTIES:
+:RULE_ID: plaintiff-trial-evidence-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: trial
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: unless otherwise ordered by the court
+:LOCATOR: § V.A, p. 3
+:END:
+#+begin_quote
+Plaintiff must file and deliver to opposing counsel all exhibits and declarations (if applicable) comprising Plaintiff’s case in chief
+#+end_quote
+Unless the court orders otherwise, plaintiff must file and deliver its case-in-chief exhibits and declarations at least twenty-eight days before trial.
+
+** Defendant must file and deliver its evidence and plaintiff objections twenty-one days before trial
+:PROPERTIES:
+:RULE_ID: defendant-trial-evidence-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: includes written objections to plaintiff's exhibits and declaration testimony
+:LOCATOR: § V.B, p. 3
+:END:
+#+begin_quote
+Defendant must file and deliver to opposing counsel all exhibits and declarations (if applicable) comprising Defendant’s case, together with any written objections to the admission of any of Plaintiff’s exhibits or declaration testimony, not later than twenty-one days before the trial date.
+#+end_quote
+Defendant must file and deliver its case evidence and any written objections to plaintiff's evidence at least twenty-one days before trial.
+
+** Plaintiff must file and deliver objections to defendant evidence fourteen days before trial
+:PROPERTIES:
+:RULE_ID: plaintiff-objection-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.C, p. 3
+:END:
+#+begin_quote
+Plaintiff must file and deliver to opposing counsel any written objections to the admission of any of Defendant’s exhibits or declaration testimony not later than fourteen days before the trial date.
+#+end_quote
+Plaintiff must file and deliver written objections to defendant's exhibits or declaration testimony at least fourteen days before trial.
+
+** Email trial exhibits to chambers and other parties seven days before trial using separate, labeled PDF files
+:PROPERTIES:
+:RULE_ID: email-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.D, p. 3
+:END:
+#+begin_quote
+Not later than seven days before the trial date, all exhibits must be emailed to the Court (Chambers_MBarash@cacb.uscourts.gov) and, if they have not done so already, to all other parties.
+#+end_quote
+At least seven days before trial, email exhibits to chambers and any parties not already served. Each PDF must be a separate exhibit file named for its assigned number or letter; plaintiff numbers exhibits, defendant letters them, and joint exhibits use joint numbering.
+
+** Be prepared to stipulate to admission of all undisputed exhibits at trial
+:PROPERTIES:
+:RULE_ID: stipulate-undisputed-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § V.E, p. 4
+:END:
+#+begin_quote
+At the commencement of trial, the parties must be prepared to stipulate to admission of all undisputed exhibits.
+#+end_quote
+At trial's start, parties must be prepared to stipulate to admitting undisputed exhibits.
+
+** Complete and file the exhibit register within one court day after trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-register
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: § V.F, p. 4
+:END:
+#+begin_quote
+Immediately after the trial’s conclusion, the parties must complete the exhibit register to indicate the date each exhibit was admitted, how it was admitted, and how the exhibit was actually used during trial. Each completed exhibit register must be filed within one Court day after the conclusion of the trial.
+#+end_quote
+Immediately after trial, parties must complete the exhibit register with admission and use information and file it within one court day.
+
+** Timely object to declaration testimony or waive the objection
+:PROPERTIES:
+:RULE_ID: waiver-of-untimely-objection
+:TOPIC: exhibits-and-witnesses
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § V.G, p. 4
+:END:
+#+begin_quote
+Any evidentiary objections to testimony contained in a written declaration that are not raised in a written objection filed within the applicable time limit set forth above shall be deemed waived.
+#+end_quote
+An objection to declaration testimony is waived if it is not raised in a written objection by the applicable deadline.
+
+** Do not offer unauthorized or untimely declarations or non-rebuttal direct evidence
+:PROPERTIES:
+:RULE_ID: limits-on-trial-declarations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: declaration procedure applies
+:LOCATOR: § V.H, p. 4
+:END:
+#+begin_quote
+No declarations other than those authorized under Section IV above, and timely filed pursuant to this Section V will be allowed.
+#+end_quote
+Only authorized, timely declarations may be used; under the declaration procedure, additional evidence must be true rebuttal evidence and direct testimony offered as rebuttal may be excluded.
+
+** File non-impeachment discovery excerpts by the applicable evidence deadline
+:PROPERTIES:
+:RULE_ID: discovery-excerpt-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: excerpts are offered other than for impeachment or rebuttal
+:LOCATOR: § VI.B, p. 4
+:END:
+#+begin_quote
+Excerpts from interrogatories, requests for admissions, or other discovery documents to be offered at trial, other than those used for impeachment or rebuttal, must be filed pursuant to LBR 7026-2(c) not later than the applicable deadline for submission of declarations, exhibits and evidentiary objections set forth in Section V.
+#+end_quote
+File non-impeachment or rebuttal discovery excerpts under LBR 7026-2(c) by the applicable evidence submission deadline.
+
+** Seek a trial continuance by properly noticed motion supported by good cause and persuasive evidence
+:PROPERTIES:
+:RULE_ID: trial-continuance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: good cause
+:LOCATOR: § VII, p. 5
+:END:
+#+begin_quote
+Trial dates will not be continued or vacated absent good cause, on a properly noticed motion, supported by competent and persuasive evidence.
+#+end_quote
+A trial date will be continued or vacated only for good cause on a properly noticed motion supported by competent, persuasive evidence.
+
+** Counsel for plaintiff must report trial status five days before trial
+:PROPERTIES:
+:RULE_ID: pretrial-status-call
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § VIII, p. 5
+:END:
+#+begin_quote
+Not later than five days before the trial date, counsel for Plaintiff must telephone Julie Cetulio at (818) 587-2863 (for San Fernando Valley cases) or Brad Handy at (805) 884-4884 (for Santa Barbara cases) to report (1) whether the parties intend to go forward with trial as scheduled; (2) if settlement is imminent; (3) whether the time reserved for trial is realistic; and (4) any other relevant information.
+#+end_quote
+Plaintiff's counsel must call the listed contact at least five days before trial and report whether trial will proceed, settlement status, time estimates, and other relevant information.
+
+** File and email a written, executed settlement stipulation before trial
+:PROPERTIES:
+:RULE_ID: trial-settlement-stipulation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § VIII, p. 5
+:END:
+#+begin_quote
+Stipulations for settlement must be in writing, executed by each party or its counsel, filed and emailed to chambers before the date of trial.
+#+end_quote
+Before trial, settlement stipulations must be written, signed by each party or counsel, filed, and emailed to chambers.
+
+** If a written settlement cannot be completed before trial, advise chambers and appear to recite it on the record
+:PROPERTIES:
+:RULE_ID: oral-settlement-at-trial
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: time constraints prevent reducing settlement to writing before trial
+:LOCATOR: § VIII, p. 5
+:END:
+#+begin_quote
+If time constraints prevent reducing a settlement to writing prior to trial, all of the parties or their counsel
+#+end_quote
+If the parties cannot put the settlement in writing before trial, they must notify chambers and appear at the scheduled trial time to state the stipulation on the record.
 
 * Verification
