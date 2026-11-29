@@ -1,0 +1,163 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-santaclara",
+  "robots": {
+    "url": "https://santaclara.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/general-information/judicial-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/downtown-superior-court-dts",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/old-courthouse",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/hall-justice-hoj",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/family-justice-center-courthouse-fjcc",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/palo-alto-courthouse",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/santa-clara-courthouse",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/location/south-county-morgan-hill-courthouse",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://santaclara.courts.ca.gov/divisions/juvenile-division/juvenile-justice",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://santaclara.courts.ca.gov/divisions/civil-division/civil-trial-judges",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/civil/dept-(3|5)-ctj\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://santaclara.courts.ca.gov/general-information/local-rules-court",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/general/(standing-order-use-recording-devices-courthouse-facilities|expressive-activity-order|code-professionalism|resolution-and-general-order-re-mandatory-electronic-filing)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://santaclara.courts.ca.gov/divisions/juvenile-division/standing-orders-juvenile",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/juvenile/(standing-order-audio-and-video-recording-county|451djuv_dependency|4djuvdependency|275djuvdependency|11djuvdependency|262djuvdependency)\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://santaclara.courts.ca.gov/divisions/traffic-division/traffic-division-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/(criminal/6-15-26-order-re-stay-imposition-civil-assmts|traffic/standingorderonfeesstatedintrafficnotices03-12-19)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-panteha-saban",
+      "url": "https://santaclara.courts.ca.gov/divisions/civil-division/civil-trial-judges",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/civil/dept-3-ctj\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-frederick-chung",
+      "url": "https://santaclara.courts.ca.gov/divisions/civil-division/civil-trial-judges",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/civil/dept-5-ctj\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lori-pegg",
+      "url": "https://santaclara.courts.ca.gov/divisions/civil-division/civil-trial-judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://santaclara.courts.ca.gov/divisions/civil-division/civil-trial-judges",
+      "reason": "Department 21 link states that the civil trial judge does not have department rules published yet; not an order."
+    },
+    {
+      "url": "https://santaclara.courts.ca.gov/divisions/juvenile-division/standing-orders-juvenile",
+      "reason": "Older linked juvenile orders concern dated events, named data-sharing/research authorizations, individual record-access requests, or discrete programs; they are not current general courtroom procedures."
+    },
+    {
+      "url": "https://santaclara.courts.ca.gov/divisions/traffic-division/traffic-division-standing-orders",
+      "reason": "The remaining links concern purging or dismissing traffic cases with violation dates before 2017/2021, which are time-limited cleanup orders."
+    },
+    {
+      "url": "https://santaclara.courts.ca.gov/general-information/local-rules-court",
+      "reason": "Excluded linked administrative form revisions, temporary judge exception policy, and the rescinded electronic-recording general order; retained current orders governing filing, courtroom recording, courthouse activity, and attorney conduct."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial officers are listed by department on courthouse pages linked from Judicial Information; the site has no unified name directory or stable individual judge pages. Civil trial procedures are direct PDFs. The juvenile standing-orders index retains decades of program-specific files; current courtroom procedures are separated from expired events, research/data-sharing authorizations and older case-specific orders. Traffic index still lists old case-purging orders whose violation-date limits have passed."
+}
