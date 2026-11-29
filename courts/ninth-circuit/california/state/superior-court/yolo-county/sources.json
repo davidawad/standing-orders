@@ -1,0 +1,71 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-yolo",
+  "robots": {
+    "url": "https://www.yolo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.yolo.courts.ca.gov/general-information/yolo-superior-court-judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.yolo.courts.ca.gov/general-information/judicial-profiles",
+      "read": {
+        "kind": "links",
+        "match": "^/general-information/judicial-profiles/[^/]+$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.yolo.courts.ca.gov/general-information/local-rules-news-notices-orders-and-policies",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.yolo.courts.ca.gov/general-information/local-rules-news-notices-orders-and-policies",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.yolo.courts.ca.gov/online-services/video-appearance/local-rules-video-appearances",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.yolo.courts.ca.gov/online-services/video-appearance/local-rules-video-appearances"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.yolo.courts.ca.gov/self-help/self-help-topics/restraining-orders",
+      "reason": "self-help resources, not judicial standing orders or practice procedures"
+    },
+    {
+      "url": "https://www.yolo.courts.ca.gov/general-information/local-rules-news-notices-orders-and-policies/notice-intent-award-october-8-2026",
+      "reason": "procurement notice"
+    },
+    {
+      "url": "https://www.yolo.courts.ca.gov/general-information/local-rules-news-notices-orders-and-policies/yolo-superior-court-press-release",
+      "reason": "grand-jury recruitment press release"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The 2026 judicial assignments page names the sitting judicial officers and departments; judicial profile pages expose no separate chambers rules or procedures. A profile path labeled judge-hohenwarter currently displays Judge Catherine A. Rayhill. The commissioner is listed only as Commissioner Taylor, without a first name. The court local-rules index currently links a PDF titled Effective 01-01-2023, uploaded April 2026. The video-appearance local rule is an HTML page."
+}
