@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-amador",
+  "robots": {
+    "url": "https://amador.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://amador.courts.ca.gov/general-information/judicial-officers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://amador.courts.ca.gov/forms-local-rules/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules/[^/]+local-rules-court-accessible\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://amador.courts.ca.gov/forms-local-rules/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://amador.courts.ca.gov/divisions/appeals",
+      "reason": "appeals information points to the Local Rules; no separate judge practice pages found"
+    },
+    {
+      "url": "https://amador.courts.ca.gov/system/files/local-rules/proposed-local-rules-court-2027-01-01.pdf",
+      "reason": "proposed future rules not in effect as of survey date"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Officers page lists two judges and one commissioner; only judges are entered. The Appellate Division procedures are included in the court-wide local rules PDF."
+}
