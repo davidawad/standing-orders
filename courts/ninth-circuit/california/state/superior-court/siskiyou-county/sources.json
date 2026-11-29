@@ -1,0 +1,40 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-siskiyou",
+  "robots": {
+    "url": "https://www.siskiyou.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.siskiyou.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.siskiyou.courts.ca.gov/general-information/local-rules-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/system/files/general/.+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.siskiyou.courts.ca.gov/system/files/general/jury-payment-diem-expenses.pdf",
+      "reason": "Jury per diem and grand-jury expenses are administrative compensation, not a practice order."
+    },
+    {
+      "url": "https://www.siskiyou.courts.ca.gov/system/files/general/order-re-standing-orders-list.pdf",
+      "reason": "This order identifies which earlier orders remain in effect; it imposes no practice requirements."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court site has no separate judges directory or individual chambers pages. Its homepage lists the presiding and assistant presiding judges. The Local Rules & Standing Orders index links the court-wide orders that its June 24, 2025 order says remain in effect; other prior orders were rescinded. The daily court calendar is a single PDF and does not identify individual judicial officers."
+}
