@@ -17,13 +17,224 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The procedures govern routine chambers communications, filing and sealing requirements, civil scheduling and motion practice, discovery, trial, and criminal proceedings. They specify formats and deadlines for submissions and require counsel to follow the court’s conference and trial protocols.
+
 * Rules
+
+** Include case name and docket number in email subject
+:PROPERTIES:
+:RULE_ID: email-case-caption
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Emails to Judge Wolson must include the case name and docket number in the subject line.
+#+end_quote
+Identify the case in email subjects.
+
+** Use required extension subject phrase
+:PROPERTIES:
+:RULE_ID: email-extension-subject
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Letters seeking extensions                   “request for extension”
+#+end_quote
+Use “request for extension” in the subject line.
+
+** Submit each exhibit separately
+:PROPERTIES:
+:RULE_ID: exhibits-separate-files
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.C.1
+:END:
+#+begin_quote
+When submitting exhibits via ECF, parties should submit each exhibit as a separate document on the CM/ECF system, rather than as a single file.
+#+end_quote
+File each exhibit separately.
+
+** Exhibits must be text searchable
+:PROPERTIES:
+:RULE_ID: exhibits-searchable
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.C.4
+:END:
+#+begin_quote
+All exhibits must be text searchable.
+#+end_quote
+Ensure exhibits are searchable.
+
+** File sealing motion with sealed material
+:PROPERTIES:
+:RULE_ID: seal-contemporaneous-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.D.2
+:END:
+#+begin_quote
+A party that seeks to file material under seal must file a sealing motion when it files the material that it seeks to seal.
+#+end_quote
+File a sealing motion contemporaneously.
+
+** Provide public redacted version
+:PROPERTIES:
+:RULE_ID: seal-public-redacted-version
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.D.2
+:END:
+#+begin_quote
+Judge Wolson requires parties to file a redacted version of any sealed document on the public record, unless the redactions would be so extensive as to render the document unreadable.
+#+end_quote
+File a public redacted version unless it would be unreadable.
+
+** Use court Rule 26(f) form
+:PROPERTIES:
+:RULE_ID: rule26-sample-form
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: II.A.2
+:END:
+#+begin_quote
+parties must use Judge Wolson’s sample Rule 26(f) form that will be attached to the order scheduling the Rule 16 conference.
+#+end_quote
+Use the court’s Rule 26(f) form.
+
+** Lead counsel participates and attends
+:PROPERTIES:
+:RULE_ID: lead-counsel-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: II.A.2
+:END:
+#+begin_quote
+Lead counsel shall participate in the Rule 26 conference, attend the Rule 16 conference
+#+end_quote
+Lead counsel must participate in both conferences.
+
+** Briefs must be text searchable
+:PROPERTIES:
+:RULE_ID: briefs-searchable
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: II.B.1
+:END:
+#+begin_quote
+must file text-searchable versions of their briefs on the CM/ECF system.
+#+end_quote
+File searchable briefs.
+
+** No substantive arguments in footnotes
+:PROPERTIES:
+:RULE_ID: no-footnote-arguments
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: II.B.1
+:END:
+#+begin_quote
+The parties shall not include substantive arguments in footnotes.
+#+end_quote
+Do not put substantive arguments in footnotes.
+
+** Reply and surreply deadline
+:PROPERTIES:
+:RULE_ID: replies-seven-days
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: II.B.2
+:END:
+#+begin_quote
+replies or sur-replies must be filed as soon as practicable, but in any event, no later than seven days after the previous filing.
+#+end_quote
+File replies within seven days.
+
+** Co-parties file joint motions
+:PROPERTIES:
+:RULE_ID: joint-motions-co-parties
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: II.B.6
+:END:
+#+begin_quote
+When multiple plaintiffs or defendants appear in a case, they must file joint motions with their co-parties unless there are clear conflicts in their position.
+#+end_quote
+Co-parties must file jointly absent a clear conflict.
+
+** Government pretrial memo deadline
+:PROPERTIES:
+:RULE_ID: criminal-memo-seven
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: III.D
+:END:
+#+begin_quote
+At least seven days prior to the trial date, the Government must file a pre-trial memorandum setting forth the essential elements of the offense(s), the facts that it intends to present, the identity of each witness it intends to call
+#+end_quote
+File the criminal pretrial memo at least seven days before trial.
+
+** Sentencing memoranda deadline
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-seven
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: III.F
+:END:
+#+begin_quote
+Each party must file its sentencing memorandum no later than seven days prior to the scheduled sentencing date.
+#+end_quote
+File sentencing memoranda at least seven days before sentencing.
+
 
 * Verification
