@@ -1,0 +1,50 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ohioctapp",
+  "robots": {
+    "url": "https://www.supremecourt.ohio.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {"role": "judges", "url": "https://firstdistrictcoa.org/", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://www.seconddistrictcoa.org/judges/index.php", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://www.third.courts.state.oh.us/judges/current-judges/", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://4thdistrictappeals.com/judges/index.php", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://fifthdistrictohcoa.gov/government/legal_judicial/fifth_district_court_of_appeals/judges.php", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://www.co.lucas.oh.us/2540/Judges", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://www.mahoningcountyoh.gov/1136/Judges", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://appeals.cuyahogacounty.gov/about-us/judges", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "http://www.ninth.courts.state.oh.us/index.htm", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://www.tenthdistrictcourt.org/About/Members-of-the-Bench", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://www.co.trumbull.oh.us/11thcourt/ed_judges.html", "read": {"kind": "manual", "urls": []}},
+    {"role": "judges", "url": "https://12thdca.com/judges.html", "read": {"kind": "manual", "urls": []}},
+    {
+      "role": "court-orders-index",
+      "url": "https://supremecourt.ohio.gov/courts/judicial-system/ohio-court-of-appeals",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://firstdistrictcoa.org/wp-content/uploads/2026/01/First-District-Local-Rules-Eff-2-1-2026-1.pdf",
+          "https://cms2.revize.com/revize/osdca/document_center/Ohio%20Court%20Rules/Second%20District%20Local%20Rules%20rev.%209-2026.pdf",
+          "https://www.third.courts.state.oh.us/ohio-rules-laws/local-rules-of-third-appellate-district/",
+          "https://co.lucas.oh.us/DocumentCenter/View/91906/6th-District-Court-of-Appeals-Revised-Local-Rules-2026",
+          "https://www.seventh.courts.state.oh.us/rules--forms",
+          "https://appeals.cuyahogacounty.gov/docs/default-source/default-document-library/localrules.pdf?sfvrsn=75998b84_7",
+          "http://www.ninth.courts.state.oh.us/localrules.htm",
+          "https://tenthdistrictcourt.org/local-rules",
+          "https://www.co.trumbull.oh.us/11thcourt/ed_courtrules.html",
+          "https://12thdca.com/rules.html"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.4thdistrictappeals.com/_files/ugd/5b0e16_91a8a469f0bf4b0794e4aee719e47021.pdf", "reason": "download failed from this machine (HTTP 404 on the linked Fourth District local rules file; the district page still links it)"},
+    {"url": "https://cms7files1.revize.com/starkcountyoh/Document_center/Government/Legal%20&%20Judicial/Fifth%20District%20Court%20of%20Appeals/Schedule%20of%20cases/LOCAL%20RULES%20EFFECTIVE%20251215%20v3.pdf", "reason": "download failed from this machine (HTTP 404 on the linked Fifth District local rules file)"},
+    {"url": "https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/superintendence/Superintendence.pdf", "reason": "Superintendence Rule 5 text, a rule of superintendence not a standing order; read and skipped"}
+  ],
+  "needs_browser": true,
+  "quirks": "Roster was stale: 38 of 48 entries are not on any of the 12 district judges pages (checked 2026-11-29) and are marked left with the Ohio Court of Appeals index as evidence; 67 sitting judges added or matched (10 matched by name, 57 new). Judges per district are on the district sites: 1st 6, 2nd 5, 3rd 4, 4th 3, 5th 6, 6th 5, 7th 4, 8th 12, 9th 5, 10th 8, 11th 5, 12th 4. The 4th District page lists only 3 judges (Smith, Hess, Wilkin); recheck against the district's own roster. 8104 William Hoffman matched to the Fifth District's William B. Hoffman by name. The 3rd District Waldick bio link slug is judge-stephen-r-shaw (the page content is Judge Waldick). Judge bio pages are inside the district sites (no order links found on any of them, 2026-11-29). Local rules for the 10 districts with a working link are kept as court-wide practice-standard orders (ISSUED_BY court). The district sites are served through BrowserOS (the judges pages are JavaScript accordions and menus); the robots.txt of the individual district sites was not checked, only supremecourt.ohio.gov's."
+}
