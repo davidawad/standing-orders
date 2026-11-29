@@ -17,13 +17,160 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The default order requires the parties to exchange e-discovery information, designate liaisons, agree on searches, preserve documents, and follow staged production rules.
+
 * Rules
+
+** Exchange e-discovery information
+:PROPERTIES:
+:RULE_ID: ediscovery-exchange
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+Prior to                             , the parties shall exchange the following information:
+#+end_quote
+Exchange the listed information by the date set in the order.
+
+** Designate e-discovery liaison
+:PROPERTIES:
+:RULE_ID: ediscovery-liaison
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2
+:END:
+#+begin_quote
+each party shall designate a single individual through whom all
+#+end_quote
+Each party designates one liaison.
+
+** Disclose search restrictions in 30 days
+:PROPERTIES:
+:RULE_ID: ediscovery-disclose-search
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 30
+:UNIT: days
+:LOCATOR: § 3
+:END:
+#+begin_quote
+the parties shall disclose, within thirty days, any restrictions as to the scope and the method which might affect their ability to conduct a complete electronic search of the electronic documents.
+#+end_quote
+Disclose search restrictions within thirty days.
+
+** Agree on search method and terms
+:PROPERTIES:
+:RULE_ID: ediscovery-agree-search
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3
+:END:
+#+begin_quote
+The parties shall reach agreement as to the method of searching, and the words, terms, and phrases to be searched
+#+end_quote
+Agree on search method and terms.
+
+** Delay limited access search
+:PROPERTIES:
+:RULE_ID: ediscovery-limited-search
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+Electronic searches of documents identified as of limited accessibility shall not be conducted until the initial electronic document search has been completed;
+#+end_quote
+Do not search limited-access sources until the first search is complete.
+
+** No onsite inspection absent exceptional circumstances
+:PROPERTIES:
+:RULE_ID: ediscovery-onsite
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+On-site inspections of electronic media under Rule 34(b) shall not be permitted, absent exceptional circumstances where good cause and specific need have been demonstrated.
+#+end_quote
+Onsite inspection requires exceptional circumstances, good cause, and specific need.
+
+** Native production requires particularized need
+:PROPERTIES:
+:RULE_ID: ediscovery-native
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5
+:END:
+#+begin_quote
+After initial production in image file format is complete, a party must demonstrate particularized need for production of electronic documents in their native format.
+#+end_quote
+Show particularized need before native production.
+
+** Retention procedures in seven days
+:PROPERTIES:
+:RULE_ID: ediscovery-retention-seven
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: days
+:LOCATOR: § 6
+:END:
+#+begin_quote
+Within seven days of identifying the relevant document custodians, the retention coordinators shall implement the above procedures and each party’s counsel shall file a statement of compliance.
+#+end_quote
+Implement preservation steps and file compliance statements within seven days.
+
+** Return inadvertently produced privileged files
+:PROPERTIES:
+:RULE_ID: ediscovery-privilege-return
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7
+:END:
+#+begin_quote
+Electronic documents that contain privileged information or attorney work product shall be immediately returned if the documents appear on their face to have been inadvertently produced or if there is notice of the inadvertent production.
+#+end_quote
+Return inadvertently produced privileged material immediately.
+
+** Each party bears costs absent good cause
+:PROPERTIES:
+:RULE_ID: ediscovery-costs
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8
+:END:
+#+begin_quote
+Generally, the costs of discovery shall be borne by each party.
+#+end_quote
+Each party generally bears its costs.
+
 
 * Verification
