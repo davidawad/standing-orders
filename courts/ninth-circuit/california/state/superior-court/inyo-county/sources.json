@@ -1,0 +1,12 @@
+{
+  "schema":"standing-orders.sources/1",
+  "court_id":"calsuperct-inyo",
+  "robots":{"url":"https://www.inyo.courts.ca.gov/robots.txt","checked":"2026-11-29","allows":true,"crawl_delay_s":0},
+  "pages":[
+    {"role":"judges","url":"https://www.inyo.courts.ca.gov/","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://www.inyo.courts.ca.gov/forms-filings/local-rules","read":{"kind":"links","match":"inyo-local-rules-court-7-1-2025-final\\.pdf$"}},
+    {"role":"orders-index","url":"https://www.inyo.courts.ca.gov/news/standing-order-re-use-recording-and-photography-devices-courthouse-facilities","read":{"kind":"links","match":"standing-order-26-060\\.pdf$"}}
+  ],
+  "needs_browser":false,
+  "quirks":"The home page lists the two current judges. A court-wide standing order posted November 24, 2026 was found in News; the Local Rules page links the current rules PDF. The order concerns courtroom recording and photography."
+}
