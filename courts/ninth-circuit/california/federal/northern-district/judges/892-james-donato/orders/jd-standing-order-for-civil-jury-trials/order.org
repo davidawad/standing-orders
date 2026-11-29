@@ -17,13 +17,371 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets the civil jury trial schedule and the required pretrial filings, jury materials, exhibit and witness procedures, trial timekeeping, and courtroom practices. It also governs trial motions, settlement timing, and continuances.
 
 * Rules
+** Meet and confer and attend final pretrial conference
+:PROPERTIES:
+:RULE_ID: pretrial-meeting-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 30
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Lead trial counsel must meet and confer about the preparation of the joint pretrial materials no later than 30 days before they are due.
+#+end_quote
+Lead trial counsel and a primary party representative must personally attend the final pretrial conference.
+
+** File pretrial materials and provide chambers copies on schedule
+:PROPERTIES:
+:RULE_ID: pretrial-filings-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The parties must file these pretrial documents no later than 14 days before the final pretrial conference
+#+end_quote
+Deliver two double-sided, three-hole-punched chambers copies by noon the day after filing.
+
+** File a joint pretrial statement with the required contents
+:PROPERTIES:
+:RULE_ID: joint-pretrial-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: ¶ 3, pp. 1-2
+:END:
+#+begin_quote
+The parties will file a joint pretrial statement, signed and vetted by all lead trial counsel, that contains the following information:
+#+end_quote
+Include claims and defenses, relief, undisputed and disputed facts and law, stipulations, bifurcation, settlement, and trial length.
+
+** File a trial brief no longer than ten pages
+:PROPERTIES:
+:RULE_ID: trial-brief-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+Each party will serve and file a trial brief, not to exceed 10 pages, specifying each cause of action and defense remaining to be tried along with a statement of the applicable legal standard.
+#+end_quote
+Each party's trial brief is limited to ten pages and identifies remaining claims, defenses, and legal standards.
+
+** Limit motions in limine to eight per side and use required briefing schedule
+:PROPERTIES:
+:RULE_ID: limine-number-and-schedule
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: ¶ 5, pp. 2-3
+:END:
+#+begin_quote
+If disputes remain, the Court will allow up to 8 motions in limine per side, each addressing a single specific evidentiary issue
+#+end_quote
+Serve opening papers 14 days before pretrial filings are due and oppositions four days before; file paired sets with other pretrial materials.
+
+** Limit motion-in-limine briefing to three pages and do not file replies
+:PROPERTIES:
+:RULE_ID: limine-page-limit
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: ¶ 5, p. 3
+:END:
+#+begin_quote
+No brief in support or opposition of a motion in limine may exceed 3 pages in length, and proposed orders need not be prepared. Reply briefs are not permitted.
+#+end_quote
+Each moving or opposition brief has a three-page cap and no reply is allowed.
+
+** Do not use motions in limine for dispositive or Daubert relief without approval
+:PROPERTIES:
+:RULE_ID: limine-purpose
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: ¶ 6, p. 3
+:END:
+#+begin_quote
+Motions in limine may not be used to request summary judgment or raise Daubert challenges unless the Court has specifically granted prior approval.
+#+end_quote
+Use motions in limine for advance evidentiary rulings, not dispositive or expert-exclusion motions absent prior approval.
+
+** File joint proposed jury instructions and verdict form
+:PROPERTIES:
+:RULE_ID: joint-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: ¶¶ 7-10, pp. 3-4
+:END:
+#+begin_quote
+The parties must file a joint set of proposed jury instructions, arranged in the order the parties propose the Court give the instructions.
+#+end_quote
+Use Ninth Circuit model instructions where possible, identify stipulated and disputed versions as directed, and provide brief explanations of disputes.
+
+** Email Word versions of instructions and verdict form by noon after filing deadline
+:PROPERTIES:
+:RULE_ID: jury-materials-email
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:VALUE: 1
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: after
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+The parties must e-mail a Microsoft Word version of the proposed jury instructions and verdict form to jdpo@cand.uscourts.gov by noon the day after the pretrial filings due date.
+#+end_quote
+Send editable Word versions by the stated noon deadline.
+
+** File proposed voir dire questions jointly and email Word version
+:PROPERTIES:
+:RULE_ID: voir-dire-questions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: ¶¶ 12-13, p. 4
+:END:
+#+begin_quote
+If the parties would like the Court to consider particular voir dire questions, they should file a joint set of proposed questions.
+#+end_quote
+Explain any disagreement in no more than one page per party and email the Word version by noon the day after pretrial filings are due.
+
+** File joint witness list and exhibit charts by pretrial filings due date
+:PROPERTIES:
+:RULE_ID: witness-exhibit-pretrial-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:LOCATOR: ¶¶ 14-15, p. 4
+:END:
+#+begin_quote
+The parties must file by the pretrial filings due date a joint list of all witnesses who are likely to be called at trial
+#+end_quote
+The list includes testimony substance and estimated duration; file separate agreed and disputed exhibit charts with objections, responses, authority, purpose, and sponsoring witness.
+
+** Prepare jury notebooks by first day of trial
+:PROPERTIES:
+:RULE_ID: jury-notebooks
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: ¶ 16, pp. 4-5
+:END:
+#+begin_quote
+the parties will jointly prepare by the first day of trial notebooks for the jury’s use.
+#+end_quote
+Provide the specified binder and 50 pages of lined paper; prepare any glossary jointly and obtain court approval.
+
+** Deliver two exhibit sets to court on first day of trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: ¶ 21, p. 5
+:END:
+#+begin_quote
+These sets must be delivered to the Court on the morning of the first day of trial.
+#+end_quote
+Deliver two formatted and tabbed exhibit sets on trial's first morning.
+
+** Meet and confer in person about exhibit numbers and objections
+:PROPERTIES:
+:RULE_ID: exhibit-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: ¶ 22, p. 5
+:END:
+#+begin_quote
+Prior to the final pretrial conference, counsel must meet and confer in person over all exhibit numbers and objections and to weed out duplicate exhibits and confusion over the precise exhibit.
+#+end_quote
+Resolve numbering, duplication, identity, and authenticity issues in advance.
+
+** Mark and refer to exhibits by a single trial exhibit number
+:PROPERTIES:
+:RULE_ID: trial-exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: ¶¶ 23-24, pp. 5-6
+:END:
+#+begin_quote
+all exhibits shall be marked and referred to as “Trial Exhibit No. __,” and not as “Plaintiff’s Exhibit” or “Defendant’s Exhibit.”
+#+end_quote
+Use numbers, avoid duplicate numbering, and ensure the jury hears the exhibit's trial number.
+
+** Jointly prepare official trial exhibit set and update evidence list
+:PROPERTIES:
+:RULE_ID: official-exhibit-set
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: ¶¶ 26-28, pp. 6-7
+:END:
+#+begin_quote
+The parties must jointly prepare a single set of all trial exhibits
+#+end_quote
+Coordinate with the deputy daily about admitted exhibits and jointly provide a revised, nonargumentative list of admitted exhibits before closing arguments.
+
+** Disclose trial witnesses and direct-examination exhibits two days in advance
+:PROPERTIES:
+:RULE_ID: witness-disclosure-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 29, p. 7
+:END:
+#+begin_quote
+A party must disclose the identity of the witnesses it plans to call -- as well as the exhibits to be used during the direct examination of any witness -- by 4 p.m. two calendar days before calling the witness to the stand.
+#+end_quote
+Disclose witnesses and their direct exhibits by the specified deadline; raise objections promptly.
+
+** Have upcoming witnesses ready at courthouse
+:PROPERTIES:
+:RULE_ID: witnesses-ready
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: ¶ 31, p. 7
+:END:
+#+begin_quote
+The parties must have all upcoming witnesses for the trial day available in the courthouse and ready to testify.
+#+end_quote
+Failure to have the next witness or evidence ready will usually constitute resting.
+
+** File deposition designations and objections before trial
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 32, p. 7
+:END:
+#+begin_quote
+no later than 5 days before trial is set to begin, the parties must jointly file all excerpts of deposition testimony or other discovery responses that will be offered by any party at trial for any reason other than impeachment or rebuttal.
+#+end_quote
+Meet and confer on designations at least 21 days before trial and submit counter-designations and objections by the five-day deadline.
+
+** Designate a timekeeper for each side
+:PROPERTIES:
+:RULE_ID: trial-timekeeping
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: ¶ 34, p. 8
+:END:
+#+begin_quote
+Each side must designate an official “timekeeper” who will keep track of the number of minutes and hours of trial time used by each side.
+#+end_quote
+Timekeepers compare daily with the court's count and report discrepancies to the deputy.
+
+** Discuss proposed trial motions with court before filing
+:PROPERTIES:
+:RULE_ID: trial-motion-discussion
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 36, p. 8
+:END:
+#+begin_quote
+Prior to filing any motions during trial, the moving party must first discuss the proposed motion with the Court.
+#+end_quote
+Discuss a proposed trial motion with the court before filing it.
+
+** State only legal grounds when objecting
+:PROPERTIES:
+:RULE_ID: trial-objections
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: ¶ 37, p. 8
+:END:
+#+begin_quote
+When making objections, counsel should stand and state only the legal grounds for the objection and must withhold all further comment or argument unless elaboration is requested by the Court.
+#+end_quote
+Stand and state the legal basis without further comment unless asked.
+
+** Do not seek sidebar while jury is present
+:PROPERTIES:
+:RULE_ID: no-sidebar
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: ¶ 38, p. 8
+:END:
+#+begin_quote
+The Court does not permit sidebars or other distractions when the jury is present.
+#+end_quote
+Raise pressing issues during a break or outside the jury's presence.
+
+** Proceed with scheduled trial despite settlement in principle
+:PROPERTIES:
+:RULE_ID: settlement-notice-and-trial
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: ¶ 39, p. 9
+:END:
+#+begin_quote
+Unless and until a stipulated dismissal or judgment is filed or placed on the record, all parties must be prepared to proceed with the final pretrial conference as scheduled and/or proceed to trial on the trial date.
+#+end_quote
+Only a court-approved continuance or filed/recorded dismissal or judgment relieves parties from proceeding.
 
 * Verification
