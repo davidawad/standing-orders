@@ -17,13 +17,132 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Requests to participate by video in Judge Kobayashi's VTC hearings must use the form and arrive at least 24 hours before the proceeding. Approved participants must remain muted, may not copy the proceeding, and may not share access details; the court may deny or limit access for disruption or capacity, with family members receiving priority in criminal cases.
 
 * Rules
+** Submit video participation request at least 24 hours ahead
+:PROPERTIES:
+:RULE_ID: video-request-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+Requests for video access to hearings held by video telephone conference (VTC) before Judge Leslie E. Kobayashi must be made using the Request for Video Participation form at least 24 hours before the time of the VTC proceeding.
+#+end_quote
+Use the form to request video access at least 24 hours before the hearing.
+
+** Submit request by email or hard copy to chambers
+:PROPERTIES:
+:RULE_ID: video-request-submission
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+The form may be submitted via email to Kobayashi_orders@hid.uscourts.gov or in hard copy mailed or hand-delivered to chambers.
+#+end_quote
+Submit the form by the stated email address or in hard copy to chambers.
+
+** Mute audio for the entire proceeding
+:PROPERTIES:
+:RULE_ID: video-mute-audio
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: when video access is granted
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+Those granted video access must mute their audio during the entirety of the proceeding.
+#+end_quote
+Approved participants must stay muted throughout the proceeding.
+
+** Disruptive conduct results in denial of video access
+:PROPERTIES:
+:RULE_ID: video-disruption
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: hearing
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+Disruptive behavior will result in denial of video access.
+#+end_quote
+Disruptive behavior results in denial of access.
+
+** Court may limit video participants for capacity
+:PROPERTIES:
+:RULE_ID: video-capacity
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: hearing
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+The court may limit the number of those granted video access depending on the total capacity for effective video and audio quality.
+#+end_quote
+The court may limit the number of approved participants to preserve effective video and audio quality.
+
+** Give criminal-case video priority to defendant's family
+:PROPERTIES:
+:RULE_ID: criminal-family-video-priority
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+In criminal cases, priority for video access permission shall be given to family members of any defendant.
+#+end_quote
+In criminal cases, defendant family members receive priority for video access.
+
+** Do not copy the proceeding
+:PROPERTIES:
+:RULE_ID: no-video-copying
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+No copying of the proceeding in any manner is permitted.
+#+end_quote
+Participants may not copy the proceeding in any manner.
+
+** Do not share video access credentials
+:PROPERTIES:
+:RULE_ID: no-sharing-video-credentials
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: when access is granted
+:LOCATOR: Form instructions, p. 1
+:END:
+#+begin_quote
+If access is granted, the log-in access information shall not be shared in any form with others who have not sought and received court permission for video access to any VTC hearing.
+#+end_quote
+Do not share login information with anyone who lacks court permission.
 
 * Verification
