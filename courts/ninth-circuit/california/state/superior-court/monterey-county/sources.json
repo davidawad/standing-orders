@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-monterey",
+  "robots": {
+    "url": "https://www.monterey.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.monterey.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.monterey.courts.ca.gov/general-information/local-rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.monterey.courts.ca.gov/system/files/general/25-03-suspension-efiling-111725-002.pdf",
+      "reason": "Standing Order 25-03 temporarily suspended local e-filing only from January 4 to January 20, 2026; its stated effective period has ended."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments identifies current judges by department. A search of the court site found Standing Order 25-03; it expired by its own terms in January 2026 and was not collected as current. The Local Rules page is separate from judge chambers rules. Site is reachable with curl default User-Agent."
+}
