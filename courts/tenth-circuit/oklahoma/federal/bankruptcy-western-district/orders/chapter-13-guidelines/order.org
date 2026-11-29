@@ -17,13 +17,158 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Chapter 13 Guidelines require debtors to file specified income records and the local plan as a separate document with service certification. They set objection timing, require service of confirmation orders, and provide procedures concerning claims, mortgages, and attorney compensation.
 
 * Rules
+** File six months of income records within 14 days of petition
+:PROPERTIES:
+:RULE_ID: chapter13-income-records
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-initial-document-deadline
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:VALUE: 14
+:UNIT: days
+:CONDITION: Chapter 13 case; applicable pay stubs, paychecks, fixed income statements for the six months before bankruptcy, or profit and loss statements for the prior two quarters
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+all debtors must file Local Form 1007-1.D with copies of the debtors’ pay stubs,
+paychecks, and/or fixed income statements, if applicable, for the six months immediately prior to
+bankruptcy, or if applicable, copies of profit and loss statements for the two quarters immediately
+prior to bankruptcy within fourteen (14) days of filing the petition.
+#+end_quote
+File Local Form 1007-1.D with the applicable six months of income records or prior two quarters of profit and loss statements within 14 days after the petition.
+
+** File local Chapter 13 plan separately and certify mailing date
+:PROPERTIES:
+:RULE_ID: chapter13-plan-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § III, p. 1
+:END:
+#+begin_quote
+Local Form 3015-1 shall be filed as a separate document.
+Filing a certificate of service attesting to the date of mailing for the plan is required.
+#+end_quote
+Use Local Form 3015-1 as a separate filing and file a certificate of service stating the mailing date.
+
+** File written confirmation objections by later of seven days before creditors' meeting or 21 days after plan filing
+:PROPERTIES:
+:RULE_ID: chapter13-confirmation-objection-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 21
+:UNIT: days
+:CONDITION: Chapter 13 plan confirmation; deadline is also seven days before the section 341 meeting, whichever is later
+:LOCATOR: § IV.D, p. 2
+:END:
+#+begin_quote
+The deadline for the filing of written objections to confirmation is seven (7) days prior to the date set for the
+Meeting of Creditors, or no later than twenty-one (21) days from the date of filing of the plan, whichever is later.
+#+end_quote
+Written confirmation objections are due by the later of the two specified dates. A party that first raises an oral objection at the meeting must still file a written objection at least seven days afterward.
+
+** Serve confirmation order on matrix parties, notice requesters, and assistant U.S. Trustee
+:PROPERTIES:
+:RULE_ID: chapter13-confirmation-order-service
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-order-service
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CONDITION: confirmation order entered
+:LOCATOR: § IV.H, p. 2
+:END:
+#+begin_quote
+Upon entry of the confirmation order, it shall be timely served by the debtor(s). The confirmation order shall
+        be served upon all parties listed on the mailing matrix, all parties who have filed a request
+        for notices, and the assistant United States Trustee, and a certificate of service shall be filed
+        pursuant to Local Rule 9007-1.D.
+#+end_quote
+The debtor must timely serve the confirmation order on all listed recipients and file a certificate of service.
+
+** Creditor must file proof of claim to receive trustee distribution
+:PROPERTIES:
+:RULE_ID: chapter13-proof-of-claim
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-claim-distribution
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:LOCATOR: § VI.A, p. 3
+:END:
+#+begin_quote
+To receive disbursement from the Trustee, a
+         creditor must file a proof of claim in the case.
+#+end_quote
+A creditor must file a proof of claim to receive trustee distributions; secured claims must attach evidence of perfection, and a claim seeking post-petition interest must clearly state the rate.
+
+** Creditor serves claim on self-represented debtor and files service certificate
+:PROPERTIES:
+:RULE_ID: chapter13-pro-se-claim-service
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CONDITION: debtor is self-represented
+:LOCATOR: § VI.B, p. 3
+:END:
+#+begin_quote
+If the debtor(s) is / are pro se, the creditor must
+         serve a copy of the claim on the debtor(s) by U.S. Mail and file a certificate of service.
+#+end_quote
+Mail a copy of the claim to a self-represented debtor and file a certificate of service.
+
+** Obtain court approval for debtor's attorney fees and expenses
+:PROPERTIES:
+:RULE_ID: chapter13-attorney-fee-approval
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-compensation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § VII.B, p. 3
+:END:
+#+begin_quote
+All requests for fees or expenses by debtors’ attorneys shall be
+         approved by the Court.
+#+end_quote
+Requests for debtor counsel's fees or expenses require court approval; hourly compensation requests must include a fee application with time records.
 
 * Verification
+# Checked against original.pdf by a different model family from the extractor.
+- chapter13-income-records: agree
+- chapter13-plan-filing: agree
+- chapter13-confirmation-objection-deadline: agree
+- chapter13-confirmation-order-service: agree
+- chapter13-proof-of-claim: agree
+- chapter13-pro-se-claim-service: agree
+- chapter13-attorney-fee-approval: agree
+- missing: § IV.A–C, p. 1 — initial confirmation hearings may be concurrent with the section 341 meeting; notice must cover both, and objections must comply with the stated concurrent-hearing process.
+- missing: § IV.E–F, p. 2 — the meeting may be continued under the stated procedure, and debtors must remain current on required payments.
+- missing: § IV.G, p. 2 — the standard confirmation order contains operative requirements beyond the separately extracted service rule.
+- missing: § V.A–B, pp. 2–3 — delinquent mortgage payments are treated through the plan, and first postpetition mortgage payments follow the guideline’s specified treatment.
+- missing: § VI.C, p. 3 — claims in converted cases are subject to the guideline’s separate treatment.
+- missing: § VII.A, C–L, pp. 3–5 — ethics, fee disclosures, pre- and post-petition retainers, prevailing-party fees, presumptive fee amounts and covered services, conversion/dismissal fees, and fee reduction for attorney neglect are addressed.
+- missing: § VIII.A–J, pp. 5–6 — adequate-protection payment frequency, when a motion/order is required, priority, vehicle calculation, amount, objection procedure, proof-of-claim conditions, surrender treatment, and collateral insurance are specified.
+- missing: § IX.A, p. 6 — a prepetition-repossessed vehicle not retitled is presumptively estate property; plan treatment is required for return, and agreement is encouraged.
+- missing: § X.A–E, pp. 7 — stay-relief hearing scheduling, continuation by agreement, continued trustee payments absent an express order, comfort-order contents/service, bar on comfort orders during a pending stay motion, and a 14-day delay are specified.
+- missing: § XI.A–B, p. 7 — real-property valuation requires a motion; personal-property cramdown valuation must be indicated in specified plan boxes.
+- missing: § XII.A–F, p. 8 — plan payments generally use automatic methods; wage earners, self-employed/debtors on benefits, direct-payment motions, counsel assistance, and existing-case defaults have specific procedures.
+- missing: § XIII.A–B, p. 8 — confirmed-plan modifications require a motion with reasons, changes and distribution effects; required income records and amended Schedules I and J must accompany it.
+- missing: § XIV.A–C, p. 9 — new debt (except medical debt) requires prior approval, trustee consultation, and a motion with specified disclosures.
+- missing: § XV, p. 9 — after conversion to Chapter 7, the Chapter 13 Trustee files the final report after administering funds and clearing checks.
+- missing: § XVI.A–D, pp. 9–10 — confirmation docket scheduling, advance efforts to resolve objections, witness/exhibit lists, exhibit binders and electronic exhibit exchange have deadlines.
+- missing: § XVII.A–D, p. 10 — motion docket scheduling, good-faith resolution, proposed-order submission to the Trustee by noon the prior day, witness/exhibit lists, and exhibit binders/exchange have procedures.

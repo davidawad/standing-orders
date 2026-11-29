@@ -17,13 +17,196 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The Chapter 12 procedures set deadlines and content requirements for valuation motions, plan confirmation, objections, and discharge motions. They require prompt scheduling and notice of confirmation hearings, prescribe information that must be included in a plan, and require trustee documentation for a discharge.
 
 * Rules
+** File secured-claim valuation motion within 20 days after creditors' meeting concludes
+:PROPERTIES:
+:RULE_ID: valuation-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: days
+:CONDITION: Chapter 12 secured-claim valuation motion; measured from conclusion of the section 341(a) meeting of creditors
+:LOCATOR: § II.A, p. 1
+:END:
+#+begin_quote
+Motions to value secured claims pursuant
+             to 11 U.S.C. § 506 must be filed not later than twenty (20) days following the
+             conclusion of the meeting of creditors conducted pursuant to 11 U.S.C. § 341(a).
+#+end_quote
+File a motion to value a secured claim no later than 20 days after the section 341(a) meeting concludes.
+
+** Valuation motion states property, asserted value, basis, and valuation efforts
+:PROPERTIES:
+:RULE_ID: valuation-motion-content
+:TOPIC: other
+:PROPOSED_TOPIC: valuation-motion-content
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § II.B, p. 1
+:END:
+#+begin_quote
+A motion to value shall include, at a minimum, the following: a detailed description
+             of the property to be valued, the valuation asserted by the party, the basis therefor,
+             and the actions taken by the party and/or its attorney to ascertain the basis for the
+             value asserted.
+#+end_quote
+Include a detailed property description, the proposed value and its basis, and the steps taken to determine that value.
+
+** Give valuation hearing at least 40 days after motion filing
+:PROPERTIES:
+:RULE_ID: valuation-hearing-lead-time
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 40
+:UNIT: days
+:LOCATOR: § II.C, p. 2
+:END:
+#+begin_quote
+It shall be the duty of the party filing a motion to value a secured claim
+     to (i) notify the Courtroom Deputy Clerk of the appropriate Bankruptcy Judge of
+     the need for a hearing pursuant to Bankruptcy Rule 3012(a) and (ii) give notice of
+     the hearing to all interested parties. The hearing shall be no less than forty (40)
+     days after the filing of the motion.
+#+end_quote
+The movant must notify the judge's courtroom deputy and interested parties, and set the hearing at least 40 days after filing.
+
+** File valuation-motion response within 14 days
+:PROPERTIES:
+:RULE_ID: valuation-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 14
+:UNIT: days
+:LOCATOR: § II.D, p. 2
+:END:
+#+begin_quote
+A response to a motion to value a secured claim
+     must be filed within fourteen (14) days after the filing of the motion.
+#+end_quote
+File a response within 14 days after the valuation motion is filed, regardless of service method.
+
+** Schedule Chapter 12 confirmation hearing 30 to 45 days after plan filing and serve notice with plan
+:PROPERTIES:
+:RULE_ID: chapter12-confirmation-hearing
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:VALUE: 30
+:UNIT: days
+:CONDITION: Chapter 12 plan; hearing no more than 45 days after plan filing unless court orders otherwise for cause
+:LOCATOR: § III.A, p. 3
+:END:
+#+begin_quote
+Concurrently
+             with the filing of a Chapter 12 plan, the debtor shall file and serve on all parties in
+             interest a written notice of the confirmation hearing and the deadline for filing
+             objections to the confirmation of the Chapter 12 plan in accordance with
+             Bankruptcy Rule 2002 and file a certificate of service in compliance with Local
+             Rule 9007-1.D. The hearing shall be no less than thirty (30) days and no more than
+             (45) days after the filing of the Chapter 12 plan unless otherwise ordered by the
+             Court for cause in accordance with 11 U.S.C. § 1224.
+#+end_quote
+Obtain the hearing date promptly, and file and serve notice of the hearing and objection deadline with the plan; schedule the hearing 30 to 45 days after filing unless the Court orders otherwise for cause.
+
+** Serve Chapter 12 plan-confirmation objections within 21 days after plan filing
+:PROPERTIES:
+:RULE_ID: chapter12-confirmation-objection-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 21
+:UNIT: days
+:CONDITION: Chapter 12 plan confirmation; unless the Court sets a different response time
+:LOCATOR: § III.B, p. 3
+:END:
+#+begin_quote
+Any party in interest may object to confirmation of
+             a Chapter 12 plan within twenty-one (21) days after the filing of the Chapter 12
+             plan [Note: -- this is a flat twenty-one (21) days regardless of the manner of
+             service.] unless an order of the Court provides a different response time).
+#+end_quote
+An objecting party must serve the debtor, Standing Chapter 12 Trustee, and other parties in interest, and file a service certificate or affidavit.
+
+** Chapter 12 plan includes required financial and liquidation information
+:PROPERTIES:
+:RULE_ID: chapter12-plan-content
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-plan-content
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:LOCATOR: § III.D, pp. 3–4
+:END:
+#+begin_quote
+The requirements of 11 U.S.C. § 1225(a)(4),
+             (a)(5)(B) and (a)(6) may not be deemed to be satisfied if the Chapter 12 plan does
+             not contain, at a minimum, the following:
+
+             1.     A detailed statement of the debtor’s assets and liabilities;
+
+             2.     A cash flow projection for the year immediately following
+                    confirmation of the proposed plan, including, without limitation,
+                    statements identifying farm and non-farm income sources;
+
+             3.     Assumptions upon which the cash flow projection are based with
+                    historical or other data justifying the assumptions;
+#+end_quote
+The plan must provide a basis to determine compliance with section 1225 and include the enumerated information, including the full required payment schedule, tax consequences, secured-property valuation, and liquidation analysis.
+
+** Discharge motion includes trustee certification or debtor affidavit
+:PROPERTIES:
+:RULE_ID: chapter12-discharge-support
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-discharge-motion
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CONDITION: motion seeks Chapter 12 discharge
+:LOCATOR: § V, p. 4
+:END:
+#+begin_quote
+Discharges in Chapter 12 cases will be granted only on
+motion after notice to the Standing Chapter 12 Trustee and all other parties in interest. Any
+motion seeking the discharge of a Chapter 12 debtor shall be accompanied by (i) a
+certificate of the Chapter 12 Standing Trustee that all payments required by the confirmed
+plan have been made and that the trustee's fees thereon have been paid or (ii) an affidavit
+of the debtors that the Standing Chapter 12 Trustee refused to issue such certificate and the
+reason therefor.
+#+end_quote
+Give notice to the Standing Chapter 12 Trustee and all parties in interest, and attach the trustee's payment certificate or the debtors' affidavit explaining the trustee's refusal.
 
 * Verification
+# Checked against original.pdf by a different model family from the extractor.
+- valuation-motion-deadline: agree
+- valuation-motion-content: agree
+- valuation-hearing-lead-time: agree
+- valuation-response-deadline: agree
+- chapter12-confirmation-hearing: agree
+- chapter12-confirmation-objection-deadline: agree
+- chapter12-plan-content: agree
+- chapter12-discharge-support: agree
+- missing: § II.A, p. 1 — if no timely valuation motion is filed, the debtor’s scheduled asset value controls confirmation unless the parties agree otherwise.
+- missing: § II.B, pp. 1–2 — a valuation motion must use the specified title and include the prescribed notice of opportunity for hearing, response deadline, service language, and conditional hearing notice.
+- missing: § II.E, p. 2 — an objection must state the objector’s asserted value, its basis, and steps taken to determine that value.
+- missing: § II.F, p. 2 — if no timely response is filed and served, the movant must upload a proposed order and notify the Court that the hearing may be stricken.
+- missing: § II.H, p. 2 — the Court may appoint an appraiser and direct payment of the appraisal cost.
+- missing: § III.A, p. 3 — debtor must promptly obtain the confirmation date; failure to timely obtain it and serve notice results in the plan being stricken.
+- missing: § III.B, p. 3 — plan-confirmation objections must be served on the debtor, Standing Chapter 12 Trustee, and all other parties in interest, with proof of service.
+- missing: § IV, p. 4 — Local Rules 4001-1, 9007-1, 9013-1, and 9014-1 apply to Chapter 12 stay-relief motions and objections.
