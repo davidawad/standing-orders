@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-madera",
+  "robots": {
+    "url": "https://www.madera.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.madera.courts.ca.gov/general-information/judiciary-court-staff",
+      "read": {"kind": "manual", "urls": [
+        "https://www.madera.courts.ca.gov/system/files/general/2026-misc-order-no-3-3rd-amended.pdf",
+        "https://www.madera.courts.ca.gov/system/files/general/2026-misc-order-no-5.pdf",
+        "https://www.madera.courts.ca.gov/system/files/general/2026-misc-order-no-4-2nd-amended.pdf",
+        "https://www.madera.courts.ca.gov/system/files/general/2026-misc-order-no-6-1st-amended.pdf"
+      ]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.madera.courts.ca.gov/language-access-interpreter-services/request-interpreter",
+      "read": {"kind": "links", "match": "/system/files/general/(general-order|notice)-[^\"]+\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.madera.courts.ca.gov/general-information/local-rules", "reason": "Local Rules are published separately from standalone court orders; this survey records standalone orders and judge-specific orders."}
+  ],
+  "needs_browser": false,
+  "quirks": "The judiciary page combines judge names and courtroom assignments. Its four misc-order links contain civil, criminal, and juvenile disqualification assignments rather than standing orders. The interpreter page links General Order 2025-02 and a companion notice; the source PDF filename misspells 'language' as 'lanugage'."
+}
