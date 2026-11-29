@@ -1,0 +1,105 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ohio",
+  "robots": {
+    "url": "https://www.supremecourt.ohio.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/",
+      "read": {
+        "kind": "links",
+        "match": "/justices-overview/[a-z-]+/$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5374-sharon-l-kennedy",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/sharon-kennedy/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-hawkins",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/daniel-hawkins/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-brunner",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/jennifer-brunner/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-joseph-deters",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/joseph-deters/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-megan-shanahan",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/megan-shanahan/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patrick-fischer",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/patrick-fischer/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-patrick-dewine",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/patrick-dewine/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/practice/rulesofpractice.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.supremecourt.ohio.gov/courts/courts-rules/rules-of-superintendence-restructuring/",
+      "reason": "Rules of Superintendence for trial courts, not a judge or court standing order"
+    },
+    {
+      "url": "https://www.supremecourt.ohio.gov/laws-rules/ohio-rules-of-court/",
+      "reason": "rule sets (court-wide rules), not standing or general orders; not read"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Seven justices (chief plus six). CourtListener roster had 6 former justices, all status left. Justice pages carry no standing orders. Rules of Practice PDF is court-wide, effective 2026-11-01."
+}
