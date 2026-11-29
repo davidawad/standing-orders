@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sandiego",
+  "robots": {
+    "url": "https://www.sdcourt.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sdcourt.ca.gov/index.php/sdcourt/appeals2",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sdcourt.ca.gov/index.php/sdcourt/generalinformation/localrulesofcourt",
+      "read": {
+        "kind": "links",
+        "match": "division_vii_-_appellate_2026\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sdcourt.ca.gov/sdcourt/generalinformation/localrulesofcourt/generalorders",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The appellate division page describes filing and oral argument but does not identify assigned appellate judges or per-judge orders. The judge assignment page lists trial departments; no Appellate Division roster is published. Division VII of the 2026 local rules is the only appellate-specific procedure document found. General Orders index was checked; no appellate-specific order was listed. robots.txt allows reference use; no crawl delay is stated."
+}
