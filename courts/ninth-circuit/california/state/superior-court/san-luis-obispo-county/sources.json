@@ -1,0 +1,60 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sanluisobispo",
+  "robots": {
+    "url": "https://www.slo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.slo.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.slo.courts.ca.gov/system/files/general/judicial-assignments-effective-january-2-2026.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.slo.courts.ca.gov/divisions/civil",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://drive.google.com/uc?export=download&id=1j5K149IUUpfYCmDiNIO1Gj0OqUAzSki6",
+          "https://drive.google.com/uc?export=download&id=1-HOoK45IN9EJs1gZosaA17G0hni85DnK",
+          "https://drive.google.com/uc?export=download&id=1TRcbME9hi7JYsj1ZHvQy99OxUteKJpxA"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.slo.courts.ca.gov/forms-filing/local-forms",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.slo.courts.ca.gov/system/files/forms-and-filings/standing-order.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.slo.courts.ca.gov/system/files/local-rules/local-rules-be-effective-july-1-2026.pdf",
+      "reason": "Local Rules are not standing or general orders."
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1ieOU9qm4ApWmi857_NToLzybcbDocdCj",
+      "reason": "D4 folder contains one standing case management order and jury templates; templates are court forms, not practice orders."
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1_yMRCYmtcMOK3xVBVg5UTVkPe9eqKIa3",
+      "reason": "D2 folder also has discovery-conference forms, jury questionnaire and templates; these are not standing orders."
+    }
+  ],
+  "quirks": "Judicial assignments and department resources are on a Drupal page. The D2, D4 and P2 case-management PDFs are in publicly viewable Google Drive folders; the recipe records stable direct download URLs. The court announced Erin M. Childs and Jacquelyn H. Duffy will exchange departments effective 2026-11-30; at this 2026-11-29 confirmation the published assignment page remains the source. The family-law Initial Standing Order is a court-wide PDF linked from Local Forms."
+}
