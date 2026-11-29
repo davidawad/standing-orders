@@ -17,13 +17,814 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local rules cover filing, communications, civil case management, settlement, criminal matters, family and juvenile proceedings, probate, and appeals. They require specific forms, service, notice, appearance, and filing steps, and authorize sanctions for noncompliance. Hearing and settlement procedures vary by case type; civil law and motion matters use tentative rulings, and many proceedings allow or require particular forms of remote appearance.
 
 * Rules
+** Filing papers must conform to California formatting rules
+:PROPERTIES:
+:RULE_ID: filing-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2.1(a), p. 3
+:END:
+#+begin_quote
+All papers submitted for filing shall conform to the California Rules of Court, Rule 2.100 through 2.119.
+#+end_quote
+Papers submitted for filing must conform to the cited California Rules of Court.
+
+** Court will reject pink or yellow filings absent leave
+:PROPERTIES:
+:RULE_ID: colored-paper
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless leave of court has been granted
+:LOCATOR: § 2.1(b), p. 3
+:END:
+#+begin_quote
+Except where leave of court has been granted, the clerk shall not accept for filing any papers, documents, exhibits or dividers presented on pink or yellow paper.
+#+end_quote
+Filings on pink or yellow paper require leave of court.
+
+** Drop box filings before 4 p.m. are filed on deposit date
+:PROPERTIES:
+:RULE_ID: drop-box-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 4
+:UNIT: hours
+:CONDITION: document is appropriate for filing and deposited on a court business day
+:LOCATOR: § 2.1(d), p. 3
+:END:
+#+begin_quote
+Any document deposited in the drop box before 4:00 p.m. will be deemed filed on the date of deposit, provided they are appropriate for filing.
+#+end_quote
+An appropriate document placed in the drop box before 4 p.m. on a court business day is deemed filed that day.
+
+** Immediate matters must not be placed in the drop box
+:PROPERTIES:
+:RULE_ID: no-emergency-drop-box
+:TOPIC: ex-parte-and-emergency
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:CONDITION: matter requires immediate judicial attention
+:LOCATOR: § 2.1(d), p. 3
+:END:
+#+begin_quote
+Matters requiring immediate judicial attention such as restraining order requests should never be placed in the drop box.
+#+end_quote
+Do not use the drop box for matters requiring immediate attention, including restraining order requests.
+
+** Direct fax filing requires exceptional circumstances and leave
+:PROPERTIES:
+:RULE_ID: direct-fax-filing
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless exceptional circumstances and leave of court
+:LOCATOR: § 2.2, p. 3
+:END:
+#+begin_quote
+The court does not accept the direct fax filing of documents pursuant to California Rules of Court, Rule 2.304 except upon exceptional circumstances and after obtaining leave of court.
+#+end_quote
+Direct fax filing is not accepted without exceptional circumstances and leave.
+
+** Applications for fee waiver must be separate for each case
+:PROPERTIES:
+:RULE_ID: separate-fee-waiver
+:TOPIC: other
+:PROPOSED_TOPIC: prerogative-writs
+:PROPOSED_TOPIC: appellate-brief-copies
+:PROPOSED_TOPIC: miscellaneous-filing-requirement
+:PROPOSED_TOPIC: appeal-transcript-deposit
+:PROPOSED_TOPIC: appeal-transcript
+:PROPOSED_TOPIC: jury-deposit
+:PROPOSED_TOPIC: reporter-services
+:PROPOSED_TOPIC: fee-waiver-status
+:PROPOSED_TOPIC: jury-fee-waiver
+:PROPOSED_TOPIC: fee-waiver-application
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:LOCATOR: § 2.3(a), p. 3
+:END:
+#+begin_quote
+Each party applying for a waiver of court fees / costs shall submit a separate application for each case.
+#+end_quote
+Submit a separate fee waiver application for each case.
+
+** Additional fee waiver request uses form FW-002
+:PROPERTIES:
+:RULE_ID: additional-fees-form
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:LOCATOR: § 2.3(a), p. 4
+:END:
+#+begin_quote
+Waiver of Additional Court Fees and Costs (FW-002)
+#+end_quote
+Requests to waive additional fees must be filed on form FW-002 with the appropriate judge.
+
+** Jury fee waiver request is due 25 days before trial
+:PROPERTIES:
+:RULE_ID: jury-fee-waiver-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-1
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:VALUE: 25
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: unlawful detainer proceedings have a five-day deadline
+:LOCATOR: § 2.3(a), p. 4
+:END:
+#+begin_quote
+If the relief sought is the waiver of jury fees, the application shall be made at least 25 days prior to the commencement of the trial for which the relief from fees imposed is sought, or at least five days in unlawful detainer proceedings.
+#+end_quote
+Apply to waive jury fees at least 25 days before trial, or five days before an unlawful detainer trial.
+
+** Fee waiver recipient must report financial changes
+:PROPERTIES:
+:RULE_ID: fee-waiver-financial-change
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-2
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:LOCATOR: § 2.3(d), p. 4
+:END:
+#+begin_quote
+The party requesting a waiver must immediately notify the court of any change in financial status that would affect the party’s ability to pay court fees/costs.
+#+end_quote
+A fee waiver recipient must immediately report a financial change that affects ability to pay court costs.
+
+** Ex parte applicants must notify other parties
+:PROPERTIES:
+:RULE_ID: ex-parte-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 2.4(b), p. 4
+:END:
+#+begin_quote
+must make diligent efforts to notify all other parties;
+#+end_quote
+Before a permitted ex parte request, make diligent efforts to notify every other party.
+
+** Ex parte applicant must accommodate others and avoid known absences
+:PROPERTIES:
+:RULE_ID: ex-parte-accommodation
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § 2.4(b), p. 4
+:END:
+#+begin_quote
+must make reasonable efforts to accommodate the schedule of all other parties
+#+end_quote
+The moving party must reasonably accommodate other parties and may not exploit a known absence.
+
+** Confidential filing captions must state the governing law
+:PROPERTIES:
+:RULE_ID: confidential-caption
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: confidentiality is required by law
+:LOCATOR: § 2.5, p. 5
+:END:
+#+begin_quote
+For all records filed where confidentiality is required by law, the document caption or title shall state “CONFIDENTIAL” with an accompanying citation to the applicable law requiring such confidentiality.
+#+end_quote
+When law requires confidentiality, identify the filing as confidential and cite the law.
+
+** Sealing request requires a proposed order without confidential information
+:PROPERTIES:
+:RULE_ID: public-sealing-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:CONDITION: request to seal a court record
+:LOCATOR: § 2.5, p. 5
+:END:
+#+begin_quote
+The party requesting a record be sealed must submit a proposed order containing no confidential information as this order will be filed in the public portion of the file.
+#+end_quote
+Submit a proposed sealing order that contains no confidential information.
+
+** Interpreter requester must arrange service and file INT-300
+:PROPERTIES:
+:RULE_ID: interpreter-request
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-3
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial
+:LOCATOR: § 2.6(a), p. 5
+:END:
+#+begin_quote
+counsel or self-represented litigants requiring the assistance of a court interpreter for a non-English speaking party or witness at hearing or trial must make all necessary arrangements prior to the trial or hearing for the presence of an appropriate interpreter. The requesting party is required to file Judicial Council form Request for Interpreter (Civil) (INT-300).
+#+end_quote
+Arrange an interpreter before the proceeding and file form INT-300.
+
+** Cancel interpreter request immediately when no longer needed
+:PROPERTIES:
+:RULE_ID: interpreter-cancellation
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-4
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial
+:LOCATOR: § 2.6(c), p. 5
+:END:
+#+begin_quote
+Counsel or the party must immediately notify the court upon learning that the services of the interpreter are not required.
+#+end_quote
+Notify the court immediately when an interpreter is no longer needed.
+
+** Party seeking reporter in other proceedings must arrange and pay
+:PROPERTIES:
+:RULE_ID: party-reporter
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-5
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial
+:CONDITION: proceeding outside felony and juvenile cases
+:LOCATOR: § 2.7(b), p. 6
+:END:
+#+begin_quote
+a party desiring a court reporter in any other matter must make arrangements for the presence of a court reporter and that party is responsible to pay all costs associated with the court reporter.
+#+end_quote
+Outside felony and juvenile proceedings, the requesting party arranges and pays for a reporter.
+
+** Hearing calendar requests must be written and filed
+:PROPERTIES:
+:RULE_ID: calendar-request-writing
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: except traffic arraignments
+:LOCATOR: § 2.8, p. 6
+:END:
+#+begin_quote
+All requests to place matters on the court’s calendar for hearing, except traffic arraignments, must be made in writing and filed with the clerk.
+#+end_quote
+File written calendar requests with the clerk, except for traffic arraignments.
+
+** Court equipment for demonstrative evidence requires advance approval
+:PROPERTIES:
+:RULE_ID: demonstrative-equipment-approval
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 2.11, p. 7
+:END:
+#+begin_quote
+Any such equipment proposed to be used in court shall be approved by the court in advance of set up and use.
+#+end_quote
+Obtain court approval before setting up or using presentation equipment.
+
+** Bulky and hazardous exhibits are not accepted by the clerk
+:PROPERTIES:
+:RULE_ID: bulky-hazardous-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 2.12(a), p. 7
+:END:
+#+begin_quote
+The Executive Officer/Clerk of the Calaveras County Court will not accept or retain exhibits that are bulky 1, heavy 2 or designated as hazardous waste material 3.
+#+end_quote
+The clerk will not retain bulky, heavy, or hazardous exhibits.
+
+** Submit exhibit page counts before marking and admission
+:PROPERTIES:
+:RULE_ID: exhibit-page-count
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 2.12(f), p. 8
+:END:
+#+begin_quote
+Prior to marking and admitting exhibits into evidence, the submitting party is required to disclose the number of pages of each exhibit to the court clerk and opposing party or counsel to ensure no pages are missing.
+#+end_quote
+Before exhibits are marked and admitted, disclose each exhibit’s page count to the clerk and opposing side.
+
+** Turn off cameras and recording devices on court premises absent written order
+:PROPERTIES:
+:RULE_ID: courthouse-recording
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-6
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless expressly permitted by written court order
+:LOCATOR: § 2.14(b), p. 9
+:END:
+#+begin_quote
+Cameras and recording devices, of any kind, including but not limited to cameras and recording devices incorporated into eyewear, watches, a laptop or tablet computers, cell phones or “smart” phones, shall be turned off on court premises, unless expressly permitted by written Court order.
+#+end_quote
+Recording devices must be off on court premises unless a written court order permits their use.
+
+** Do not photograph or record jurors
+:PROPERTIES:
+:RULE_ID: no-record-jurors
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-7
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 2.14(e), p. 10
+:END:
+#+begin_quote
+Photographing and/or filming any juror or summoned prospective juror is prohibited.
+#+end_quote
+Photographing or filming jurors and prospective jurors is prohibited.
+
+** Law and motion evidence is by written submission absent good cause
+:PROPERTIES:
+:RULE_ID: written-motion-evidence
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3.3(b), p. 14
+:END:
+#+begin_quote
+Evidence received in law and motion hearings is by written declaration, affidavit or request for judicial notice only, without oral testimony or cross-examination, except as allowed in the court’s discretion for good cause shown.
+#+end_quote
+Law and motion evidence is submitted in writing unless the court allows testimony or cross-examination for good cause.
+
+** Law and motion continuances require court approval and good cause
+:PROPERTIES:
+:RULE_ID: motion-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3.3(c), p. 14
+:END:
+#+begin_quote
+Law and Motion matters may not be continued, even by stipulation of the parties, except upon approval by the court for good cause shown.
+#+end_quote
+The parties cannot continue a law and motion matter by stipulation without court approval for good cause.
+
+** Civil motions must be served under statutory notice periods
+:PROPERTIES:
+:RULE_ID: civil-motion-service-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:MODIFIES: Code of Civil Procedure § 1005(b)
+:LOCATOR: § 3.3(d), pp. 14-15
+:END:
+#+begin_quote
+Most motions must be served on the opposing party in accordance with the Code of Civil Procedure § 1005(b) timelines
+#+end_quote
+Serve most motions within the time periods specified by Code of Civil Procedure section 1005(b).
+
+** Moving party must notify court promptly of continuance request
+:PROPERTIES:
+:RULE_ID: notify-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3.3.5, p. 16
+:END:
+#+begin_quote
+If a motion for continuance is to be made in court, the court shall be notified at the earliest opportunity prior to the hearing.
+#+end_quote
+Give the court notice at the earliest opportunity before seeking a continuance in court.
+
+** Notice law and motion tentative ruling procedure
+:PROPERTIES:
+:RULE_ID: tentative-ruling-notice
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3.3.7, p. 16
+:END:
+#+begin_quote
+All matters noticed for the Law & Motion calendar shall include the following language in the notice:
+#+end_quote
+The notice for each law and motion matter must include the local tentative ruling language printed in section 3.3.7.
+
+** Notify court and other sides by 4 p.m. to contest tentative ruling
+:PROPERTIES:
+:RULE_ID: tentative-ruling-objection
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 4
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: court day preceding hearing
+:LOCATOR: § 3.3.7, p. 16
+:END:
+#+begin_quote
+The tentative ruling shall become the ruling of the court, unless a party desiring to be heard so advises the Court no later than 4:00 p.m. on the court day preceding the hearing including advising that all other sides have been notified of the intention to appear by calling 209-754-6285.
+#+end_quote
+To be heard, notify the court and all other sides by 4 p.m. on the preceding court day.
+
+** File and serve case management statement 15 days before each conference
+:PROPERTIES:
+:RULE_ID: cmc-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 15
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: § 3.4.5(a), p. 17
+:END:
+#+begin_quote
+Not less than 15 calendar days before each Case Management Conference, each party shall file with the court and serve on all other parties a Case Management Conference Statement (Judicial Council form CM-110).
+#+end_quote
+File and serve form CM-110 at least 15 calendar days before every case management conference.
+
+** Serve cross-defendants with case management conference notice
+:PROPERTIES:
+:RULE_ID: cross-defendant-cmc-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 3.4.4, p. 17
+:END:
+#+begin_quote
+Cross-complainants shall serve all new party cross-defendants with a copy of the initial document required under Local Rule 3.4.3 along with notice of any other pending Case Management Conference hearing date.
+#+end_quote
+Serve new cross-defendants with the initial delay reduction notice and any pending conference date.
+
+** Jury demand requires advance jury fee deposit
+:PROPERTIES:
+:RULE_ID: jury-fee-deposit
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-8
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 3.4.7, p. 18
+:END:
+#+begin_quote
+Any party may demand a jury and be responsible for the jury deposit consistent with the procedures for jury trial set forth in the Code of Civil Procedure §631(b).
+#+end_quote
+A party demanding a jury must make the required jury deposit.
+
+** General civil settlement conference is set at least 15 days before trial
+:PROPERTIES:
+:RULE_ID: settlement-before-trial
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: settlement-conference
+:VALUE: 15
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: general civil matter
+:LOCATOR: § 3.6.1, p. 19
+:END:
+#+begin_quote
+In all general civil matters, at the time the court sets the case for trial, a settlement conference shall also be set at least 15 days prior to the trial date.
+#+end_quote
+Set a settlement conference no later than 15 days before trial in general civil matters.
+
+** Settlement conference attendees must have authority to settle
+:PROPERTIES:
+:RULE_ID: settlement-authority
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 3.6.2(b), p. 19
+:END:
+#+begin_quote
+Present at the settlement conference must be persons having full authority to settle the case.
+#+end_quote
+Persons with full settlement authority must attend the conference.
+
+** Settlement conference statement due five court days before conference
+:PROPERTIES:
+:RULE_ID: settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: § 3.6.3(a), p. 20
+:END:
+#+begin_quote
+It is mandatory that all counsel shall, at least five court days prior to the scheduled Settlement Conference, submit to the court and serve on all parties a Settlement Conference Statement not to exceed five pages.
+#+end_quote
+Counsel must serve and submit a statement of no more than five pages at least five court days before the conference.
+
+** Parties must exchange settlement offers before conference
+:PROPERTIES:
+:RULE_ID: exchange-settlement-offers
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 3.6.3(b), p. 20
+:END:
+#+begin_quote
+In all cases, prior to the Settlement Conference, the parties shall have communicated their settlement requests and offers to each other.
+#+end_quote
+Exchange settlement demands and offers before the settlement conference.
+
+** Unlawful detainer trial request uses form UD-150
+:PROPERTIES:
+:RULE_ID: ud-trial-request-form
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: at least one defendant has answered
+:LOCATOR: § 3.7, p. 21
+:END:
+#+begin_quote
+A request or counter-request to set a case for trial must be completed on Judicial Council form UD-150 where at least one defendant has filed an answer.
+#+end_quote
+Use form UD-150 to request or counter-request trial when a defendant has answered.
+
+** Civil remote appearance notice must be in papers or filed forms
+:PROPERTIES:
+:RULE_ID: remote-appearance-notice
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: non-evidentiary law and motion, probate, or case management hearing
+:LOCATOR: § 3.8(b), p. 21
+:END:
+#+begin_quote
+Counsel and unrepresented litigants choosing to appear remotely under this rule shall place the phrase “Remote Appearance” below the title of the moving or opposing papers or file Judicial Council forms Notice of Remote Appearance (RA-010) and Order Regarding Remote Appearance (RA-020).
+#+end_quote
+For eligible remote appearances, include “Remote Appearance” on the papers or file forms RA-010 and RA-020.
+
+** Appear in person for excluded hearings absent court permission
+:PROPERTIES:
+:RULE_ID: remote-ineligible-hearings
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: listed excluded hearing absent prior court permission
+:LOCATOR: § 3.8(c), pp. 21-22
+:END:
+#+begin_quote
+The following hearings are unsuitable for remote appearances and personal appearances are required unless prior permission is obtained through application and order of the court:
+#+end_quote
+Listed matters, including evidentiary hearings and mandatory settlement conferences, require personal appearance unless the court grants prior permission.
+
+** Criminal continuances require statutory grounds
+:PROPERTIES:
+:RULE_ID: criminal-continuance
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § 4.2, p. 23
+:END:
+#+begin_quote
+No criminal matter will be continued, even by stipulation of the parties, except pursuant to Penal Code § 1050.
+#+end_quote
+A criminal matter may be continued only under Penal Code section 1050.
+
+** Bail and own-recognizance motions must be made in open court
+:PROPERTIES:
+:RULE_ID: bail-motion-open-court
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4.6(a), p. 23
+:END:
+#+begin_quote
+Motions for own recognizance release or bail modification shall be made in open court.
+#+end_quote
+Make bail modification and own-recognizance motions in open court.
+
+** Infraction trial by declaration request precedes initial appearance
+:PROPERTIES:
+:RULE_ID: infraction-declaration-request
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 4.7(a), p. 24
+:END:
+#+begin_quote
+Trial by declaration is available to any defendant who wishes to contest the citation and who requests trial by declaration, either by mail or in person, prior to the date set for his or her initial appearance in court.
+#+end_quote
+Request trial by declaration before the initial appearance date.
+
+** Infraction trial declaration and bail are due by assigned date
+:PROPERTIES:
+:RULE_ID: infraction-declaration-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:LOCATOR: § 4.7(b), p. 24
+:END:
+#+begin_quote
+A defendant who has requested trial by declaration must file the declaration, under penalty of perjury, and post the required bail on or before the hearing date assigned by the Clerk.
+#+end_quote
+File the sworn declaration and post required bail by the clerk’s assigned date.
+
+** Request trial de novo within 20 days after decision notice
+:PROPERTIES:
+:RULE_ID: infraction-trial-de-novo
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:VALUE: 20
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: § 4.7(d), p. 24
+:END:
+#+begin_quote
+A request for a trial de novo shall be made by the defendant personally at the office of the Clerk, or in a writing received by the Clerk, no later than twenty (20) days after the date the written notice of decision is mailed by the Clerk to the defendant.
+#+end_quote
+Request trial de novo within 20 days after the decision notice is mailed.
+
+** Obtain prior written approval for criminal expert services
+:PROPERTIES:
+:RULE_ID: criminal-expert-approval
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: before expert or investigator services are provided
+:LOCATOR: § 4.8(a), p. 24
+:END:
+#+begin_quote
+no payment shall be authorized for the services of an investigator, a scientist, or a forensic expert without the written approval of the judge of the department in which the matter is pending.
+#+end_quote
+Get the assigned judge’s written approval before criminal expert or investigator work begins.
+
+** Infraction continuance request due ten days before trial
+:PROPERTIES:
+:RULE_ID: infraction-continuance-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 4.10, p. 27
+:END:
+#+begin_quote
+Requests for continuances must be based on good cause and submitted on the local form “Notice of Motion to Continue Trial” at least 10 days prior to the date of trial.
+#+end_quote
+A continuance request must show good cause and use the local form at least 10 days before trial.
+
+** Appellant designates civil appeal transcript within ten days
+:PROPERTIES:
+:RULE_ID: appeal-transcript-designation
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-9
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 8.3(b), p. 54
+:END:
+#+begin_quote
+Appellant must file a notice of designation with the court clerk within ten (10) days after filing the notice of appeal.
+#+end_quote
+File the transcript designation within ten days after the notice of appeal.
+
+** Respondent designates additional transcript papers within ten days
+:PROPERTIES:
+:RULE_ID: respondent-transcript-designation
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-10
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: notice-of-appeal
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 8.3(c), p. 54
+:END:
+#+begin_quote
+Respondent may file a notice designating additional papers for inclusion in the clerk's transcript within ten (10) days of service of the appellant's designation.
+#+end_quote
+Respondent may designate additional papers within ten days after service of appellant’s designation.
+
+** Appellant pays $100 transcript deposit with notice of appeal
+:PROPERTIES:
+:RULE_ID: appeal-transcript-deposit
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-11
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:VALUE: 100
+:UNIT: copies
+:LOCATOR: § 8.3(e), p. 55
+:END:
+#+begin_quote
+Appellants must post a $100.00 deposit with the court clerk at the time of filing the notice of appeal.
+#+end_quote
+Pay the $100 transcript deposit when filing the notice of appeal.
+
+** Appellant files original and three copies of each appellate brief
+:PROPERTIES:
+:RULE_ID: appeal-brief-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:VALUE: 3
+:UNIT: copies
+:LOCATOR: § 8.5(a), p. 55
+:END:
+#+begin_quote
+An original and three copies of each brief shall be filed with the clerk.
+#+end_quote
+File one original and three copies of each appellate brief.
+
+** Extension request must show good cause and be filed before deadline
+:PROPERTIES:
+:RULE_ID: appeal-extension
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: § 8.5(c), p. 55
+:END:
+#+begin_quote
+Such request shall include a separate declaration providing good cause for the extension of time and a proposed order. The request shall be filed prior to the expiration of the applicable filing deadline.
+#+end_quote
+An appellate extension motion needs a separate good-cause declaration and proposed order, and must be filed before the deadline.
+
+** Serve verified writ petition before filing
+:PROPERTIES:
+:RULE_ID: writ-service-before-filing
+:TOPIC: other
+:PROPOSED_TOPIC: rule-topic-12
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-writ
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: § 8.6(a), p. 56
+:END:
+#+begin_quote
+Code of Civil Procedure §1107 requires service of the verified petition before it is filed
+#+end_quote
+Serve the verified writ petition before filing it.
 
 * Verification
