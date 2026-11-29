@@ -17,13 +17,526 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These rules govern court administration, electronic filing and remote appearances, civil case management and motion practice, and specialized family and criminal procedures in Imperial County Superior Court. They set filing formats and deadlines, service and hearing procedures, trial submissions, and requirements for family law mediation, declarations, and proposed orders. The rules apply according to their stated case type and subject matter, alongside applicable California Rules of Court.
 
 * Rules
+** Assigned judge must appear on subsequent civil papers
+:PROPERTIES:
+:RULE_ID: civil-assigned-judge-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.1.1, p. 9
+:END:
+#+begin_quote
+Thereafter, it shall be the duty of the parties
+#+end_quote
+After assignment, parties must identify the assigned judge in the specified place on the first page of every later filing.
+
+** Case management statement must include proof of service
+:PROPERTIES:
+:RULE_ID: civil-case-management-proof-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.1.18, p. 11
+:END:
+#+begin_quote
+Proof of Service listing parties served must
+#+end_quote
+A case management statement must be accompanied by a proof listing parties served.
+
+** Trial briefs and case statement due before trial
+:PROPERTIES:
+:RULE_ID: civil-trial-brief-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 3.1.7, p. 10
+:END:
+#+begin_quote
+be submitted to the Court at least five (5) court days before the Trial Management
+#+end_quote
+Parties must submit trial briefs and a case statement five court days before the trial management conference for jury trials or before the court trial date.
+
+** Proposed jury instructions due on trial date
+:PROPERTIES:
+:RULE_ID: civil-jury-instructions-trial-date
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: civil
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Rule 3.1.8, p. 10
+:END:
+#+begin_quote
+On the scheduled trial date, the parties shall
+#+end_quote
+Parties must submit the full text of their proposed jury instructions on the scheduled trial date.
+
+** Juror questionnaires due before trial
+:PROPERTIES:
+:RULE_ID: juror-questionnaires-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: if parties wish to use juror questionnaires
+:LOCATOR: Rule 3.1.9, p. 10
+:END:
+#+begin_quote
+Court for review two (2) court days prior to
+#+end_quote
+If using juror questionnaires, the parties must submit them for court review at least two court days before trial.
+
+** Motions in limine and opposition deadlines
+:PROPERTIES:
+:RULE_ID: civil-limine-deadlines
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 3.1.10, p. 10
+:END:
+#+begin_quote
+the trial date in the case of a court trial. Written opposition must be submitted to the
+#+end_quote
+Written motions in limine are due five court days before the trial management conference or court trial, and opposition is due two court days before that date.
+
+** Certain in limine motions are automatically granted
+:PROPERTIES:
+:RULE_ID: civil-automatic-limine-rulings
+:TOPIC: motions-in-limine
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.1.10, p. 10
+:END:
+#+begin_quote
+granted and need not be put in writing: (1) motions to exclude evidence of a collateral
+#+end_quote
+Motions to exclude collateral source evidence and settlement offers or discussions are automatically granted and need not be written.
+
+** Jury fee deposit notice must be served
+:PROPERTIES:
+:RULE_ID: jury-fee-deposit-service
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.1.5, p. 10
+:END:
+#+begin_quote
+a notice of jury fee deposit, which shall be
+#+end_quote
+A jury fee deposit must include a notice, and the notice must be served on all parties.
+
+** Taking a civil trial off calendar requires notice and settlement conditions
+:PROPERTIES:
+:RULE_ID: civil-trial-off-calendar
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.1.11, p. 11
+:END:
+#+begin_quote
+If the plaintiff decides to take a trial off calendar, the remaining parties need to be
+#+end_quote
+The plaintiff must promptly contact the remaining parties. The trial may be taken off calendar only if the stated dismissal and full-settlement conditions are met.
+
+** Judgment after court trial due within 30 days
+:PROPERTIES:
+:RULE_ID: civil-posttrial-judgment-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Rule 3.1.12, p. 11
+:END:
+#+begin_quote
+prevailing party (or the party designated by the Court) shall file the judgment with the
+#+end_quote
+After a court trial, the prevailing party or court-designated party must file the judgment within 30 days of the award.
+
+** Proof of service accompanies civil case management statement
+:PROPERTIES:
+:RULE_ID: civil-cms-service-detail
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.1.18, p. 11
+:END:
+#+begin_quote
+The list must include counsel of record that was served and the party they represent.
+#+end_quote
+The proof of service accompanying the case management statement must identify served counsel and the party each represents.
+
+** Civil ex parte supporting documents due before hearing
+:PROPERTIES:
+:RULE_ID: civil-exparte-papers-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.3.1, p. 16
+:END:
+#+begin_quote
+All documents in support of an ex parte
+#+end_quote
+Supporting documents for a civil ex parte application must be filed 24 hours before the hearing.
+
+** Civil ex parte application requires fees or fee waiver
+:PROPERTIES:
+:RULE_ID: civil-exparte-fee
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: Rule 3.3.1, p. 16
+:END:
+#+begin_quote
+Filing fees must be paid, or an application of
+#+end_quote
+Before the court hears a civil ex parte application, the moving party must pay filing fees or file a fee waiver application.
+
+** Meet and confer before family law hearing
+:PROPERTIES:
+:RULE_ID: family-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.2(b), p. 34
+:END:
+#+begin_quote
+good faith effort to resolve all pending issues.
+#+end_quote
+Before a family law hearing, parties must make a good faith effort to resolve all pending issues through a meet and confer.
+
+** Family law emergency orders must comply with state rules and local forms
+:PROPERTIES:
+:RULE_ID: family-emergency-order-documents
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.1(a)-(b), p. 33
+:END:
+#+begin_quote
+moving papers must include a completed Request for Hearing (local
+#+end_quote
+A family law request for temporary emergency orders must include the three specified local forms in addition to state-required documents.
+
+** Family law mediation referral requires attendance and participation
+:PROPERTIES:
+:RULE_ID: family-mediation-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.4(b), p. 34
+:END:
+#+begin_quote
+A referral of a party to mediation is a court order, and each party is required
+#+end_quote
+Each party must attend and participate when the court refers the matter to mediation.
+
+** Reschedule family mediation at least five court days ahead
+:PROPERTIES:
+:RULE_ID: family-mediation-reschedule
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: all
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 5.1.4(c), p. 34
+:END:
+#+begin_quote
+reschedule shall be made at least five
+#+end_quote
+A party may reschedule mediation once by requesting it at least five court days in advance through the Civil Department.
+
+** Family mediation nonattendance may result in sanctions
+:PROPERTIES:
+:RULE_ID: family-mediation-sanctions
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: all
+:VALUE: 300
+:UNIT: copies
+:LOCATOR: Rule 5.1.4(d), p. 34
+:END:
+#+begin_quote
+to attend and participate in mediation, may subject the party to monetary
+#+end_quote
+Failure to timely cancel or reschedule and failure to participate may result in sanctions up to $300 per occurrence.
+
+** Custody matters in default or uncontested judgment require recent contact declaration
+:PROPERTIES:
+:RULE_ID: family-default-custody-contact
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.24, p. 39
+:END:
+#+begin_quote
+child(ren) during the last six months at the time the proposed judgment is entered.
+#+end_quote
+A party seeking a default or uncontested judgment involving custody or visitation must declare the extent of parent-child contact during the prior six months.
+
+** Updated custody jurisdiction declaration required after child residence change
+:PROPERTIES:
+:RULE_ID: family-updated-custody-declaration
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: any change to the residence of the child
+:LOCATOR: Rule 5.1.24, p. 39
+:END:
+#+begin_quote
+of an updated Declaration Under Child Custody Jurisdiction and Enforcement
+#+end_quote
+When a child’s residence changes, the party must file an updated FL-105 declaration.
+
+** Fee request requires current income declaration and detailed supporting declaration
+:PROPERTIES:
+:RULE_ID: family-fee-request-documents
+:TOPIC: other
+:PROPOSED_TOPIC: family-law-fee-requests
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.25, p. 40
+:END:
+#+begin_quote
+If request is made for an order for attorney's fees and costs, the requesting party shall file
+#+end_quote
+A request for attorney fees and costs must include a current FL-150 and the supporting information required by the rule.
+
+** Proposed family judgment must be served within five court business days
+:PROPERTIES:
+:RULE_ID: family-proposed-judgment-service
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Rule 5.1.28, p. 42
+:END:
+#+begin_quote
+five (5) court business days of trial unless the
+#+end_quote
+Unless ordered otherwise, the party preparing a judgment after trial must serve it within five court business days.
+
+** Opposing party has ten days to object to proposed family judgment
+:PROPERTIES:
+:RULE_ID: family-proposed-judgment-objection
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:CONDITION: calendar days from mailing of proposed judgment
+:LOCATOR: Rule 5.1.28, p. 42
+:END:
+#+begin_quote
+have ten (10) calendar days from the date of mailing to review the order and notify the
+#+end_quote
+The other party must send written objections within ten calendar days after mailing or the draft is deemed approved.
+
+** Moving party must provide proposed family findings and orders with motion
+:PROPERTIES:
+:RULE_ID: family-proposed-findings
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.29, p. 42
+:END:
+#+begin_quote
+and Orders After Hearing at the time of filing.
+#+end_quote
+A moving party filing a motion or request for order must submit proposed findings and orders after hearing with the filing.
+
+** E-filing documents must be submitted as separate complete documents
+:PROPERTIES:
+:RULE_ID: electronic-document-separation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 2.20, p. 7
+:END:
+#+begin_quote
+electronic documents that contain pieces of a
+#+end_quote
+Each electronic submission must be a single separate complete document; combined documents or partial-document uploads are rejected.
+
+** E-filed documents must be text searchable and bookmarked when required
+:PROPERTIES:
+:RULE_ID: electronic-document-accessibility
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: documents over 15 pages or containing multiple exhibits or sections must be bookmarked
+:LOCATOR: Rule 2.18, p. 6
+:END:
+#+begin_quote
+3) Also, all documents electronically
+#+end_quote
+Electronic documents must be text searchable. Documents over 15 pages or with multiple exhibits or sections must also have bookmarks named for their sections or exhibits.
+
+** Remote appearances require registration at least five business days before hearing
+:PROPERTIES:
+:RULE_ID: remote-appearance-registration
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: business days
+:LOCATOR: Rule 2.21(e), p. 8
+:END:
+#+begin_quote
+less than 5 business days before the
+#+end_quote
+Remote participants must register online at least five business days before the hearing; same-day registration is barred.
+
+** Contested remote appearances must use video
+:PROPERTIES:
+:RULE_ID: remote-contested-video
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: contested matters
+:LOCATOR: Rule 2.21(c), p. 7
+:END:
+#+begin_quote
+Contested Matters. Remote through the Court's website. The Appearances on contested matters collected remote appearance fee must be video appearances.
+#+end_quote
+A remote appearance in a contested matter must be by video.
+
+** Remote participants may not record or share meeting link
+:PROPERTIES:
+:RULE_ID: remote-no-recording
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 2.21(h), p. 8
+:END:
+#+begin_quote
+by the Court to appear in the remote
+#+end_quote
+Remote participants may not record proceedings or share the meeting link with unauthorized people.
+
+** Family court filings seeking protective orders must disclose existing orders
+:PROPERTIES:
+:RULE_ID: family-protective-order-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: protective-order-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.27(a)(1), p. 40
+:END:
+#+begin_quote
+parties must disclose to the Court all
+#+end_quote
+Counsel and self-represented parties must disclose all known existing protective, restraining, or custody and visitation orders involving the parties or children.
+
+** Proposed judgment after trial must be served for review and objections
+:PROPERTIES:
+:RULE_ID: family-judgment-objection-effect
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1.28, p. 42
+:END:
+#+begin_quote
+within the time required shall be deemed an
+#+end_quote
+If the opposing party does not give written objections within the rule’s review period, the proposed judgment is deemed approved.
 
 * Verification
