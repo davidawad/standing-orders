@@ -17,13 +17,233 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Tehama County's local rules supplement statewide rules and set filing requirements for civil, family, and juvenile matters. They govern notice when motions are unopposed or dropped, court reporter requests, recording, ex parte applications, e-filing, settlements, and case management conferences. The rules also prescribe custody mediation and juvenile dependency counsel procedures.
 
 * Rules
+** Notify opposing counsel and the court when a motion is unopposed or dropped
+:PROPERTIES:
+:RULE_ID: notify-unopposed-or-dropped
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 2, p. 5
+:END:
+#+begin_quote
+If a party and/or attorney will not oppose a motion filed by opposing counsel or if the moving counsel decides to drop the matter from calendar, that party and/or attorney shall promptly so notify opposing counsel and the Court via the appropriate written filing.
+#+end_quote
+Promptly notify opposing counsel and the court by written filing when a motion will be unopposed or the moving party drops it from calendar.
+
+** Give advance notice whether a civil-trial reporter is requested
+:PROPERTIES:
+:RULE_ID: civil-trial-reporter-request
+:TOPIC: other
+:PROPOSED_TOPIC: court-reporter-requests
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 3(B), p. 6
+:END:
+#+begin_quote
+each party to a civil trial as defined in said rule must serve and file a statement at least ten calendar days in advance of the trial date, or as soon as practicable if the proceeding is set with less than 10 days’ notice, stating whether that party requests the presence of an official court reporter.
+#+end_quote
+Each civil-trial party must serve and file a statement at least ten calendar days before trial stating whether it requests an official reporter, or as soon as practicable when notice is shorter.
+
+** Obtain written approval before photographing or recording a court proceeding
+:PROPERTIES:
+:RULE_ID: written-approval-to-record-proceeding
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 4, p. 7
+:END:
+#+begin_quote
+Photographing or recording any court proceeding is prohibited unless a written request made in advance of the proceeding is provided to and approved by the Judicial Officer overseeing the hearing, pursuant to law and CRC 1.150.
+#+end_quote
+Recording or photographing a proceeding is prohibited without an advance written request approved by the judicial officer.
+
+** Give ex parte notice by 10 a.m. on the prior court day
+:PROPERTIES:
+:RULE_ID: ex-parte-notice-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: notice by 10:00 a.m. on the preceding court day
+:LOCATOR: Rule 5(2), pp. 7-8
+:END:
+#+begin_quote
+A party seeking an ex-parte order must notify all parties
+#+end_quote
+Notify all parties by 10:00 a.m. on the court day before an ex parte appearance unless exceptional circumstances justify shorter notice.
+
+** Identify prior unexpired restraining orders in the first paper
+:PROPERTIES:
+:RULE_ID: disclose-prior-restraining-orders
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: petition
+:LOCATOR: Rule 5(3), p. 8
+:END:
+#+begin_quote
+Any party seeking a restraining order (temporary, preliminary or permanent and including but not limited to Domestic Violence and Harassment restraining orders) shall in its first filed paper identify any unexpired restraining orders [criminal, family law, juvenile, and orders of any other court] in which any party requesting relief has: (1) previously obtained a restraining order against any other party and (2) previously been restrained by any other party.
+#+end_quote
+In the first paper seeking a restraining order, identify unexpired orders the requesting party obtained against another party or under which the requesting party was restrained.
+
+** E-file unlimited civil matters except civil harassment
+:PROPERTIES:
+:RULE_ID: efile-unlimited-civil
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 7(A)(1), p. 10
+:END:
+#+begin_quote
+All Unlimited Civil matters excluding Civil Harassment.
+#+end_quote
+The court requires e-filing in unlimited civil cases, excluding civil-harassment matters.
+
+** Do not e-file listed document types
+:PROPERTIES:
+:RULE_ID: efile-prohibited-document-types
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 7(A)(4), p. 11
+:END:
+#+begin_quote
+notwithstanding any other provision of law or this rule, the following items may not be electronically filed:
+#+end_quote
+Wills and codicils, bonds, subpoenas and subpoenaed documents, exhibits, copy requests, writs and abstracts, and specified family-law default filings may not be e-filed.
+
+** Immediately notify clerk and file written settlement notice
+:PROPERTIES:
+:RULE_ID: notify-civil-settlement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CONDITION: civil case settlement
+:LOCATOR: Rule 8, p. 12
+:END:
+#+begin_quote
+Whenever a case settles, each plaintiff and any other party seeking affirmative relief must immediately notify the clerk by telephone and must immediately file written notice of the settlement by filing Notice of Settlement in compliance with California Rule of Court 3.1385.
+#+end_quote
+When a case settles, each plaintiff and other party seeking affirmative relief must immediately call the clerk and file a Notice of Settlement.
+
+** Attend mandatory settlement conference with settlement authority
+:PROPERTIES:
+:RULE_ID: mandatory-settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Rule 10(A), p. 13
+:END:
+#+begin_quote
+These conferences are mandatory and shall be attended by the parties, by the trial attorney, and by any person(s) who has (have) full authority to settle the case.
+#+end_quote
+The parties, trial attorney, and anyone with full settlement authority must attend the mandatory settlement conference.
+
+** Serve and file settlement statement five days before conference
+:PROPERTIES:
+:RULE_ID: settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 10(A)(1), p. 13
+:END:
+#+begin_quote
+At least five days before the settlement conference, each party shall serve and file a settlement conference statement, which shall identify the positions of the various parties, shall include settlement positions and demands, shall itemize economic and noneconomic damages, and shall recite a brief summary of the facts and law upon which the filing party relies.
+#+end_quote
+Each party must serve and file a statement at least five days before the conference with positions, demands, damages, and a brief factual and legal summary.
+
+** File CMC statement five days before the conference
+:PROPERTIES:
+:RULE_ID: civil-cmc-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 5
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Rule 10(B), p. 14
+:END:
+#+begin_quote
+All parties who have appeared in a case must file a Case Management Conference Statement (CM-110) 5 days prior to the date for the case management conference.
+#+end_quote
+Every appearing party must file Form CM-110 five days before the CMC.
+
+** Attend custody mediation and make a good-faith effort to agree
+:PROPERTIES:
+:RULE_ID: attend-custody-mediation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: custody or visitation referred to mediation
+:LOCATOR: Rule 14(B), p. 16
+:END:
+#+begin_quote
+Parties referred to mediation shall attend the Parent Orientation class and shall promptly keep all appointments with the mediator and make a good faith effort to come to an agreement on custody and visitation.
+#+end_quote
+Parties referred to custody mediation must attend parent orientation, keep mediator appointments, and make a good-faith effort to agree.
+
+** Serve permitted ex parte mediator communications on the opposing party
+:PROPERTIES:
+:RULE_ID: serve-mediator-ex-parte-communication
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: communication outside those expressly permitted
+:LOCATOR: Rule 14(D), p. 16
+:END:
+#+begin_quote
+any such communications outside of those as described in the Rule or Family Code Section shall be in writing and shall be served on the opposing party.
+#+end_quote
+Communications with the mediator outside the specifically permitted categories must be written and served on the opposing party.
+
+** Juvenile dependency attorneys must meet competency standards
+:PROPERTIES:
+:RULE_ID: juvenile-counsel-competency
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-counsel-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: juvenile dependency proceedings
+:LOCATOR: Rule 16(A), p. 22
+:END:
+#+begin_quote
+All attorneys appearing in juvenile dependency proceedings shall, at a minimum, comply with the standards of competence required by California Rules of Court, Rule 5.660 and related standards of training and experience.
+#+end_quote
+Attorneys appearing in juvenile dependency proceedings must meet the stated statewide competence, training, and experience standards.
 
 * Verification
