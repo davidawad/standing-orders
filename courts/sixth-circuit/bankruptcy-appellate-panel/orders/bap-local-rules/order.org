@@ -17,13 +17,207 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The local rules supplement the Federal Rules of Bankruptcy Procedure for Sixth Circuit BAP appeals. They set requirements for electronic filing, briefing and oral argument, permit dismissal for non-prosecution, and provide for pre-argument conferences and mediation.
+
 * Rules
+
+** Move to dismiss for untimely notice of appeal within fourteen days
+:PROPERTIES:
+:RULE_ID: notice-appeal-dismiss-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 8002-1
+:END:
+#+begin_quote
+a party intending to invoke the mandatory deadline must raise the issue by a motion to dismiss within 14 days after expiration of the time prescribed by 28 U.S.C. § 158(c)(1).
+#+end_quote
+A party seeking dismissal based on the notice deadline must file within this period.
+
+** Cure a noticed default within fourteen days
+:PROPERTIES:
+:RULE_ID: cure-default-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 8003-1(a)
+:END:
+#+begin_quote
+the appeal or cross-appeal will be dismissed for non-prosecution unless the default is remedied within fourteen days.
+#+end_quote
+The panel clerk dismisses if the default is not cured within fourteen days.
+
+** Filing a paper waives party’s district-court election
+:PROPERTIES:
+:RULE_ID: election-waived-by-filing
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 8005-1(a)
+:END:
+#+begin_quote
+The filing by any other party to the appeal of any paper (other than a notice of appearance) with the BAP waives the right of that party to elect to have the appeal heard by the district court.
+#+end_quote
+A party wishing to elect district-court review must do so before filing another paper with the BAP.
+
+** Attorneys file electronically
+:PROPERTIES:
+:RULE_ID: attorney-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 8011-1
+:END:
+#+begin_quote
+The BAP requires attorneys to file documents electronically.
+#+end_quote
+Electronic filings are governed by the adopted Sixth Circuit Guide to Electronic Filing.
+
+** Emergency motion is filed electronically with relevant documents
+:PROPERTIES:
+:RULE_ID: emergency-motion-electronic
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 8013-2
+:END:
+#+begin_quote
+An emergency motion pursuant to Rule 8013(d) shall be electronically filed.
+#+end_quote
+The movant must attach all documents relevant to the motion.
+
+** Brief includes a one-page oral-argument statement
+:PROPERTIES:
+:RULE_ID: oral-argument-statement
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief
+:VALUE: 1
+:UNIT: pages
+:LOCATOR: Rule 8014-1(b)
+:END:
+#+begin_quote
+The brief of the appellant and the brief of the appellee shall include a statement, not exceeding one page, explaining why oral argument should, or need not, be permitted.
+#+end_quote
+The statement follows the table of authorities and is excluded from the brief page limit.
+
+** Briefs use double spacing, 12-point type, and one-inch margins
+:PROPERTIES:
+:RULE_ID: brief-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: Rule 8014-1(d)
+:END:
+#+begin_quote
+Briefs shall be double-spaced in a font not less than 12 points in size with margins of not less than one inch.
+#+end_quote
+Briefs must meet all three formatting requirements.
+
+** Brief extension requires motion and good cause
+:PROPERTIES:
+:RULE_ID: brief-extension-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 8014-1(e)
+:END:
+#+begin_quote
+Extensions of time for the filing of briefs must be sought by motion and for good cause shown.
+#+end_quote
+The party must request an extension by motion and show good cause.
+
+** Motion to postpone hearing requires good cause
+:PROPERTIES:
+:RULE_ID: postpone-hearing-good-cause
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 8019-1(b)
+:END:
+#+begin_quote
+After a case has been set for hearing, postponement must be sought by motion for good cause shown.
+#+end_quote
+A party must move and show good cause to postpone a set hearing.
+
+** A party without a brief may not argue orally
+:PROPERTIES:
+:RULE_ID: oral-argument-brief-required
+:TOPIC: oral-argument
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 8019-1(c)(1)
+:END:
+#+begin_quote
+Oral argument will not be heard on behalf of any party for whom a brief has not been filed unless otherwise directed by the panel.
+#+end_quote
+The panel may direct otherwise.
+
+** Amicus argument requires party consent or advance motion
+:PROPERTIES:
+:RULE_ID: amicus-oral-argument
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: amicus
+:APPLIES_TO: *
+:LOCATOR: Rule 8019-1(c)(2)
+:END:
+#+begin_quote
+An amicus curiae may, with the consent of a party, argue orally on the side of such party, provided that the time permitted for oral argument on behalf of that party will not thereby be exceeded.
+#+end_quote
+Without consent, amicus argument requires a motion to the panel before the hearing.
+
+** Parties may request pre-argument conference by motion
+:PROPERTIES:
+:RULE_ID: request-preargument-conference
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 8027-1(a)
+:END:
+#+begin_quote
+conference may be conducted by a judge or a staff attorney.
+#+end_quote
+The BAP reviews appeals to determine whether such a conference may assist.
+
+** Parties attend a pre-argument conference when required
+:PROPERTIES:
+:RULE_ID: attend-preargument-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 8027-1(b)
+:END:
+#+begin_quote
+Any party may be required to attend a pre-argument conference, in person or by telephone.
+#+end_quote
+Conference topics may include settlement and simplification of issues.
 
 * Verification
