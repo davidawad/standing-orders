@@ -1,0 +1,13 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-tuolumne",
+  "robots": {"url":"https://www.tuolumne.courts.ca.gov/robots.txt","checked":"2026-11-29","allows":true,"crawl_delay_s":null},
+  "pages": [
+    {"role":"judges","url":"https://www.tuolumne.courts.ca.gov/general-information/judicial-assignments","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://www.tuolumne.courts.ca.gov/forms-filings-rules/local-rules","read":{"kind":"links","match":"\\.pdf$"}}
+  ],
+  "chambers_slugs": {},
+  "ignored": [],
+  "needs_browser": false,
+  "quirks": ["Judicial assignments and departments are listed on one page; no separate chambers pages or judge orders were linked there. The local-rules page links the current rules PDF; older revisions are superseded and skipped."]
+}
