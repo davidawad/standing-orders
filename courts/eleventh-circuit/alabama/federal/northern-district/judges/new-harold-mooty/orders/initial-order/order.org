@@ -17,13 +17,279 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order governs civil proceedings and sets deadlines for case planning, discovery, mediation, motions, and trial preparation. It establishes filing, communication, and document-format rules, with detailed summary-judgment procedures in an appendix.
 
 * Rules
+** Rule 26(f) conference within 21 days
+:PROPERTIES:
+:RULE_ID: rule26f-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 21
+:UNIT: days
+:LOCATOR: § I.A, p. 1
+:END:
+#+begin_quote
+no later than twenty-one days from the date of this order, the parties are ORDERED to conduct a Rule 26(f) conference.
+#+end_quote
+Hold the conference within 21 days of this order.
+
+** Planning report due within 14 days
+:PROPERTIES:
+:RULE_ID: report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+ :VALUE: 14
+:UNIT: days
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+Within fourteen days of the planning conference, the parties must jointly file a report with the Clerk of Court
+#+end_quote
+File the joint report within 14 days.
+
+** Report synopsis limited to one page
+:PROPERTIES:
+:RULE_ID: report-synopsis
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+ :VALUE: 1
+:UNIT: pages
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+Such synopsis must not exceed one page.
+#+end_quote
+Limit the synopsis to one page.
+
+** Trial ready within 15 months
+:PROPERTIES:
+:RULE_ID: trial-readiness
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+ :VALUE: 15
+:UNIT: months
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+this case should be ready for trial within fifteen months from the date of service of the complaint.
+#+end_quote
+The case should be ready for trial within 15 months after service.
+
+** Give specific grounds for deadlines beyond 15 months
+:PROPERTIES:
+:RULE_ID: extended-schedule-grounds
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § I.B, p. 2
+:END:
+#+begin_quote
+the parties must state with specificity their grounds for suggesting deadlines beyond that time frame.
+#+end_quote
+Explain any proposed schedule longer than 15 months.
+
+** Discovery starts after report
+:PROPERTIES:
+:RULE_ID: discovery-start
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § I.E, p. 4
+:END:
+#+begin_quote
+The parties are authorized to commence discovery pursuant to the terms of Federal Rule of Civil Procedure 26 immediately after the required planning report has been filed.
+#+end_quote
+Discovery may begin after filing the planning report.
+
+** Mediation at least once before trial
+:PROPERTIES:
+:RULE_ID: mediation-before-trial
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: § I.D, p. 3
+:END:
+#+begin_quote
+The parties should expect the court to order this case to mediation at least once prior to trial.
+#+end_quote
+Expect mediation at least once before trial.
+
+** Email motions and briefs in Word to chambers
+:PROPERTIES:
+:RULE_ID: email-motions-briefs
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 5
+:END:
+#+begin_quote
+Counsel must e-mail a copy of any filed motion or brief, and any proposed order, to Mooty_chambers@alnd.uscourts.gov.
+#+end_quote
+Email Word copies of filed motions, briefs, and proposed orders to chambers.
+
+** Copy opposing parties on chambers emails
+:PROPERTIES:
+:RULE_ID: copy-opposing
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § II.C, p. 5
+:END:
+#+begin_quote
+All communications to the chambers e-mail address must show a copy to opposing counsel or pro se parties.
+#+end_quote
+Copy opposing counsel or pro se parties on chambers communications.
+
+** Motion and brief format
+:PROPERTIES:
+:RULE_ID: filing-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.A, p. 6
+:END:
+#+begin_quote
+The parties’ motions and briefs must be in Times New Roman font and
+#+end_quote
+Use the order’s prescribed Times New Roman type, spacing, and citation format.
+
+** Other motions show opposed status
+:PROPERTIES:
+:RULE_ID: motion-status
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.A, p. 6
+:END:
+#+begin_quote
+For all motions other than summary judgment motions, an indication whether the motion is opposed or unopposed must appear in both the title and the caption of the motion.
+#+end_quote
+Mark non-summary-judgment motions opposed or unopposed in both title and caption.
+
+** Separate exhibits in CM/ECF
+:PROPERTIES:
+:RULE_ID: separate-exhibits
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.B, p. 7
+:END:
+#+begin_quote
+each exhibit must be separately filed in CM/ECF as its own sub-document to the motion, brief, or response thereto
+#+end_quote
+File each exhibit as its own CM/ECF sub-document.
+
+** Proposed orders filed and emailed in Word
+:PROPERTIES:
+:RULE_ID: proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § III.C, p. 7
+:END:
+#+begin_quote
+All proposed orders must be both filed in CM/ECF
+#+end_quote
+File proposed orders as sub-documents and email Word versions to chambers.
+
+** Non-dispositive response due in 14 days
+:PROPERTIES:
+:RULE_ID: response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+ :VALUE: 14
+:UNIT: days
+:LOCATOR: § III.E, p. 8
+:END:
+#+begin_quote
+Any party who desires to file a response to a non-dispositive motion shall file the response within fourteen days of the motion.
+#+end_quote
+Responses are due within 14 days.
+
+** Replies due within seven days
+:PROPERTIES:
+:RULE_ID: reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+ :VALUE: 7
+:UNIT: days
+:LOCATOR: § III.E, p. 8
+:END:
+#+begin_quote
+Any corresponding reply shall be filed within seven days thereafter.
+#+end_quote
+Replies are due within seven days of a response.
+
+** Sur-replies require leave
+:PROPERTIES:
+:RULE_ID: sur-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-brief
+:LOCATOR: § III.E, p. 8
+:END:
+#+begin_quote
+Sur-replies are not permitted without leave of court.
+#+end_quote
+Sur-replies require leave.
+
+** Seek leave before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-leave
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § III.F, p. 8
+:END:
+#+begin_quote
+Parties must seek leave of the court before filing a motion about a discovery dispute.
+#+end_quote
+Obtain leave before a discovery motion.
+
+** Extensions filed at least three days early
+:PROPERTIES:
+:RULE_ID: extension-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+ :VALUE: 3
+:UNIT: days
+:LOCATOR: § III.H, p. 9
+:END:
+#+begin_quote
+any motion for an extension of any deadline must be filed three or more days before the deadline sought to be extended.
+#+end_quote
+File extension requests at least three days before deadline.
 
 * Verification
