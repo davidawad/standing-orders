@@ -1,0 +1,11 @@
+{
+  "schema":"standing-orders.sources/1",
+  "court_id":"calsuperct-lake",
+  "robots":{"url":"https://lake.courts.ca.gov/robots.txt","checked":"2026-11-29","allows":true,"crawl_delay_s":0},
+  "pages":[
+    {"role":"judges","url":"https://lake.courts.ca.gov/general-information/courtrooms-and-holidays","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://lake.courts.ca.gov/forms-filings","read":{"kind":"links","match":"local-rules-january-2026_v2\\.pdf$"}}
+  ],
+  "needs_browser":false,
+  "quirks":"Courtrooms & Holidays lists four judges serving in Lakeport and Commissioner Jacqueline M. Snyder at Clearlake. The forms page links the current local rules. No separate standing-order index or judge-specific order pages were linked from these pages."
+}
