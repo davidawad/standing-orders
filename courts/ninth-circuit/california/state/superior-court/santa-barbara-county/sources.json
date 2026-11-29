@@ -1,0 +1,52 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-santabarbara",
+  "robots": {
+    "url": "https://www.santabarbara.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.santabarbara.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.santabarbara.courts.ca.gov/general-information/court-orderspoliciesrules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.santabarbara.courts.ca.gov/system/files/general/genai-policy-12152025.pdf",
+          "https://www.santabarbara.courts.ca.gov/system/files/general/zoom-information-civil.pdf",
+          "https://www.santabarbara.courts.ca.gov/system/files/general/civil-remote-exhibit-protocol.pdf",
+          "https://www.santabarbara.courts.ca.gov/system/files/general/commissioner-elizabeth-diaz-exhibit-protocol.pdf",
+          "https://www.santabarbara.courts.ca.gov/system/files/general/amended-general-order-re-photography-filming-recording-and-broadcasting.pdf",
+          "https://www.santabarbara.courts.ca.gov/system/files/general/standing-order-re-appointment-minors-counsel.pdf",
+          "https://www.santabarbara.courts.ca.gov/system/files/general/general-order-presiding-judge-re-removal-tentative-rulings-public-court-website.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.santabarbara.courts.ca.gov/forms-filing/local-rules",
+      "reason": "Local Rules are a separate code and are not orders."
+    },
+    {
+      "url": "https://www.santabarbara.courts.ca.gov/system/files/general/zoom-instructions-civil-spanish.pdf",
+      "reason": "Spanish translation of Zoom Hearing/Appearance Information; English document is collected."
+    },
+    {
+      "url": "https://www.santabarbara.courts.ca.gov/system/files/general/notice-reduced-hours-2.pdf",
+      "reason": "Temporary holiday schedule notice, not a practice order."
+    }
+  ],
+  "quirks": "The judicial assignments page uses accordion sections and lists current named judicial officers but no per-judge practice-document links. Court-wide policies and general orders are on Court Orders/Policies/Rules. Vacant departments and the temporary visiting-judge slot are not roster entries. A Zoom appearance instruction is also published in Spanish; the English version is collected."
+}
