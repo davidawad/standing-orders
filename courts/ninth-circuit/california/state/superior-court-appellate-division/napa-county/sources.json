@@ -1,0 +1,52 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-napa",
+  "robots": {
+    "url": "https://www.napa.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.napa.courts.ca.gov/general-information/judicial-assignments",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.napa.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "links", "match": "^/system/files/general/local-rules-effective-.*\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.napa.courts.ca.gov/general-information/covid-19-information/local-orders-issued-napa-superior-court",
+      "read": {"kind": "links", "match": "^/system/files/local-order-re-facial-coverings\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.napa.courts.ca.gov/divisions/juvenile",
+      "read": {"kind": "links", "match": "^/system/files/(intercounty-transfer-protocol|napa-county-juvenile-competency-protocol-2019-final)\\.pdf$"}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.napa.courts.ca.gov/system/files/local-rules/memorandumofproposedchangetoapprovedchangestolocalruleseffectivejanuary12027.pdf", "reason": "Memorandum about proposed 2027 rule changes, not an effective practice rule."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/local-rules/localrulesproposedrevisionstolocalrulesforjanuary-12027.pdf", "reason": "Proposed 2027 revisions, not effective/current."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/general-order-01072022.pdf", "reason": "Emergency relief implementation order dated 2022-01-20; historical emergency order."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/feb-emergency-order.pdf", "reason": "Emergency relief implementation order dated 2021-02-03; historical emergency order."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/covid19pj_124order_.pdf", "reason": "Emergency relief implementation order dated 2021-01-06; historical emergency order."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/emergbail_schd_620final_.pdf", "reason": "Revised emergency bail schedule effective 2020-06-20; historical emergency measure."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/covid-19-amended-temp-emergency-order-modifying-dependency-court-ordered-visitation-2020-06-01.pdf", "reason": "Temporary juvenile dependency visitation order from 2020, superseded by later court procedure and pandemic measures."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/juvenile-dependency-visitation-order-p0001-p0003.pdf", "reason": "Juvenile dependency visitation order from 2020-05-01; temporary pandemic measure."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/local-order-vacating-standing-order.pdf", "reason": "Order expressly vacates the April 8, 2020 restraining/protective order."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/covid-19-re-implementation-jc-order-4-8-20.pdf", "reason": "Emergency relief implementation order dated 2020-04-09; historical emergency order."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/covid-19-re-implementation-chief-justice-3-30-20.pdf", "reason": "Emergency relief implementation order dated 2020-04-09; historical emergency order."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/order-re-ext-rest-pro-orders-2020-04-08.pdf", "reason": "Restraining/protective order extension was expressly vacated on 2020-04-20."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/april-6-order.pdf", "reason": "Juvenile dependency visitation order from 2020-04-06; temporary pandemic measure."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/3-20-20-juv-dep-visitation-order.pdf", "reason": "Juvenile dependency visitation order from 2020-03-20; temporary pandemic measure."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/general-order.pdf", "reason": "General emergency order dated 2020-03-18; historical pandemic response."},
+    {"url": "https://www.napa.courts.ca.gov/system/files/standing-order.pdf", "reason": "Standing emergency order dated 2020-03-18; historical pandemic response."}
+  ],
+  "needs_browser": false,
+  "quirks": "The judicial assignments page and division pages are the only current judge information found; the court publishes no individual judge pages or separate chambers rules. The Local Orders page is a COVID-era archive; its 2022 facial-covering order says it remains effective pending further order, while the other linked emergency orders are historical, temporary, or vacated. Juvenile procedure protocols are linked from the Juvenile Division page."
+}
