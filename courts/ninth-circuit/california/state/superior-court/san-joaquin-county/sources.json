@@ -1,0 +1,42 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sanjoaquin",
+  "robots": {
+    "url": "https://www.sjcourts.org/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sjcourts.org/judicial-assignments-court-calendars",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sjcourts.org/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.sjcourts.org/sites/default/files/2026-06/Local%20Rules%20eff.%207-1-26.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sjcourts.org/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.sjcourts.org/sites/default/files/2026-06/Local%20Rules%20eff.%207-1-26.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judicial assignments page renders in a JavaScript application; its public /api/judicial-assignments endpoint lists current departments and judges. Current local rules PDF is linked from /local-rules and includes the roster; no stable per-judge chambers pages or individual standing orders were found on the court pages checked."
+}
