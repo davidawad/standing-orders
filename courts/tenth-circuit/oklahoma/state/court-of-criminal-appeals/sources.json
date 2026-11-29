@@ -1,0 +1,105 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "oklacrimapp",
+  "robots": {
+    "url": "https://www.okcca.net/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.okcca.net/judges/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okcca.net/judges/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5418-david-b-lewis",
+      "url": "https://www.okcca.net/judges/david-b-lewis/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okcca.net/judges/david-b-lewis/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5420-gary-leonard-lumpkin",
+      "url": "https://www.okcca.net/judges/gary-l-lumpkin/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okcca.net/judges/gary-l-lumpkin/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-musseman",
+      "url": "https://www.okcca.net/judges/william-musseman/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okcca.net/judges/william-musseman/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-hudson",
+      "url": "https://www.okcca.net/judges/robert-l-hudson/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okcca.net/judges/robert-l-hudson/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-scott-rowland",
+      "url": "https://www.okcca.net/judges/scott-rowland/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.okcca.net/judges/scott-rowland/"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.okcca.net/rules/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.okcca.net/rules/",
+      "reason": "court rules (OCCA Rules of Appellate Procedure, including Rule 1.17 on generative AI) are rules, not standing orders; not fetched"
+    },
+    {
+      "url": "https://www.okcca.net/orders-division/",
+      "reason": "case-level orders division page"
+    },
+    {
+      "url": "https://www.okcca.net/notice-to-attorneys/",
+      "reason": "filing fees and copy requirements; no standing orders"
+    },
+    {
+      "url": "https://www.okcca.net/judge-marion-fry-appointed-to-succeed-gary-lumpkin-on-oklahoma-court-of-criminal-appeals/",
+      "reason": "news that Marion Fry was appointed to succeed Lumpkin; the judges page does not list Fry, so Fry is not added"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judges page is the roster source. Lumpkin is still listed; a retirement announcement and a succession news item exist. Judge pages contain only shared template PDFs. Rules page is rules only."
+}
