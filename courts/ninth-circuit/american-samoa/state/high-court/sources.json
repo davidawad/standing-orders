@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "amsamoa",
+  "robots": {
+    "url": "https://hcas.weebly.com/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.pacificjudicialcouncil.org/jurisdictions/american-samoa",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://hcas.weebly.com/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://hcas.weebly.com/meet-the-staff.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://hcas.weebly.com/forms--fees.html",
+      "read": {
+        "kind": "links",
+        "match": "^/uploads/.+\\.(pdf|doc|docx)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://hcas.weebly.com/recent-decisions.html",
+      "read": {
+        "kind": "links",
+        "match": "^/uploads/.+\\.(pdf|doc|docx)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://hcas.weebly.com/links.html",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://hcas.weebly.com/meet-the-staff.html",
+      "reason": "The court page says Under Construction and provides no judge profiles."
+    },
+    {
+      "url": "https://hcas.weebly.com/forms--fees.html",
+      "reason": "The page lists generic court forms and fees, not judge-issued or courtwide standing orders; the fee PDF is dated 2008."
+    },
+    {
+      "url": "https://hcas.weebly.com/recent-decisions.html",
+      "reason": "The linked files are case-specific slip opinions and orders, not standing orders."
+    },
+    {
+      "url": "https://hcas.weebly.com/links.html",
+      "reason": "The Rules of Court link points to the American Samoa Bar Association’s base court rules, not standing orders."
+    },
+    {
+      "url": "https://www.pacificjudicialcouncil.org/robots.txt",
+      "reason": "Checked for the external roster source; no judge-order links are listed there."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The High Court site is a simple Weebly site. Its Meet the Staff page says Under Construction; no judge directory, judge pages, standing-orders index, or general-orders page is published there. The current roster is taken from the Pacific Judicial Council jurisdiction page, checked 2026-11-29; that page lists High Court members and separately lists District Court-only judges, who are not in this High Court roster. PJC robots.txt was also checked and permits crawling with no crawl delay. The High Court Recent Decisions page contains case-specific slip opinions, not standing orders. Forms & Fees lists general forms and a 2008 fee schedule."
+}
