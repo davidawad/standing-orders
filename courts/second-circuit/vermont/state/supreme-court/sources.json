@@ -1,0 +1,85 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "vt",
+  "robots": {
+    "url": "https://www.vtcourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.vtcourts.gov/supreme-court",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtcourts.gov/supreme-court"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nancy-jear-waples",
+      "url": "https://www.vtcourts.gov/people/honorable-nancy-jear-waples",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtcourts.gov/people/honorable-nancy-jear-waples"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christina-nolan",
+      "url": "https://www.vtcourts.gov/people/honorable-christina-nolan",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtcourts.gov/people/honorable-christina-nolan"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-p-drescher",
+      "url": "https://www.vtcourts.gov/people/honorable-michael-p-drescher",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtcourts.gov/people/honorable-michael-p-drescher"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5895-harold-e-eaton-jr",
+      "url": "https://www.vtcourts.gov/people/honorable-harold-e-eaton-jr",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtcourts.gov/people/honorable-harold-e-eaton-jr"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5908-paul-l-reiber",
+      "url": "https://www.vtcourts.gov/people/honorable-paul-l-reiber",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.vtcourts.gov/people/honorable-paul-l-reiber"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.vtcourts.gov/standing-orders",
+      "reason": "lists trial-court standing orders (Civil Division, Environmental Division, Rutland criminal, a Superior Court judge); none issued by Supreme Court justices; belongs to the superior court folders"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Supreme Court justices are on one page with name then title; the judge pages carry no standing orders. Standing orders on the site are trial-court orders. Reiber is Chief Justice per the page. Former justices Crawford, Dooley, Robinson, Skoglund are not on the current page."
+}
