@@ -17,13 +17,339 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order covers service, discovery, magistrate-judge review, motion practice, filing formats, ex parte applications, continuances, and removed actions. It specifies filing schedules, meet-and-confer requirements, evidence handling, and limits for motion papers.
 
 * Rules
+** Serve the order immediately and serve the complaint promptly
+:PROPERTIES:
+:RULE_ID: service-orders-and-complaint
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: complaint
+:LOCATOR: § I.A-B, p. 1
+:END:
+#+begin_quote
+Counsel for plaintiff(s) shall serve this Order immediately on all parties and/or their counsel, including any new parties to the action.
+#+end_quote
+Plaintiff’s counsel must immediately serve this order on all parties, including later-added parties; in removed cases the removing defendants must serve it.
+
+** File proofs of service for the complaint
+:PROPERTIES:
+:RULE_ID: complaint-proof-of-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:LOCATOR: § I.B, p. 1
+:END:
+#+begin_quote
+Plaintiff shall promptly serve the complaint in accordance with Fed. R. Civ. P. 4 and 5 and file the proofs of service pursuant to Local Rule 5-3.1.2.
+#+end_quote
+Promptly serve the complaint and file proofs of service under the cited rules.
+
+** Discovery may begin after the first answer or dismissal motion and is not stayed by pending motions
+:PROPERTIES:
+:RULE_ID: discovery-start-and-no-stay
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § III.A, p. 2
+:END:
+#+begin_quote
+The court allows discovery to commence as soon as the first answer or motion to dismiss is filed.
+#+end_quote
+Discovery may start when the first answer or motion to dismiss is filed and, absent a court order, continues while motions are pending.
+
+** Route discovery matters to the magistrate judge and label discovery filings
+:PROPERTIES:
+:RULE_ID: discovery-magistrate-routing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: § III.B, p. 2
+:END:
+#+begin_quote
+All discovery-related documents must include the words “DISCOVERY MATTER” in the caption to ensure proper routing.
+#+end_quote
+Discovery disputes go to the assigned magistrate judge; label related documents “DISCOVERY MATTER” and follow that judge’s hearing procedures.
+
+** File magistrate-judge review motions within 14 days
+:PROPERTIES:
+:RULE_ID: magistrate-review-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § III.C, p. 2
+:END:
+#+begin_quote
+Any party may file and serve a motion for review of the magistrate judge’s decision within fourteen (14) days of service of a written ruling or an oral ruling that the magistrate judge states will not be followed by a written ruling.
+#+end_quote
+File and serve a review motion within 14 days of service of the qualifying ruling, with a memorandum identifying the challenged portions.
+
+** Motions are heard Thursdays at 10 a.m.; holiday settings move to the next Thursday
+:PROPERTIES:
+:RULE_ID: motion-hearing-day
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.A.1, p. 3
+:END:
+#+begin_quote
+The court hears motions on Thursdays, beginning at 10:00 a.m. unless otherwise ordered by the court.
+#+end_quote
+Motions are heard Thursday at 10 a.m. unless ordered otherwise; a national holiday shifts the hearing to the next Thursday.
+
+** Confer at least seven days before filing a motion
+:PROPERTIES:
+:RULE_ID: motion-prefiling-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: § IV.A.2, p. 4
+:END:
+#+begin_quote
+The conference must take place in person, by telephone, or via video conference at least 7 days prior to the filing of the motion.
+#+end_quote
+Confer in person, by phone, or video at least seven days before filing; letters and email do not satisfy the requirement.
+
+** Confer at least five days before a preliminary-injunction motion
+:PROPERTIES:
+:RULE_ID: preliminary-injunction-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:CONDITION: preliminary injunction motion
+:LOCATOR: § IV.A.2.b, p. 4
+:END:
+#+begin_quote
+counsel contemplating a preliminary injunction motion are required to meet and confer, in substantive compliance with Local Rule 7-3, at least five (5) days prior to the filing of such a motion.
+#+end_quote
+Counsel must meet and confer at least five days before filing a preliminary-injunction motion.
+
+** Limit motion memoranda to 7,000 words and seek leave before supplemental briefs
+:PROPERTIES:
+:RULE_ID: memorandum-word-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 7000
+:UNIT: words
+:LOCATOR: § IV.A.3, p. 4
+:END:
+#+begin_quote
+Local Rule 11-6.1 limits all memoranda of points and authorities to “7,000 words,
+#+end_quote
+Memoranda are limited to 7,000 words under the stated counting rules; supplemental briefs require prior leave.
+
+** Bind and index motion evidence over 50 pages; use a binder and OCR files above 300
+:PROPERTIES:
+:RULE_ID: motion-evidence-binders
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CONDITION: documentary evidence exceeds 50 pages
+:LOCATOR: § IV.A.3, p. 4
+:END:
+#+begin_quote
+If documentary evidence in support of or in opposition to a motion exceeds 50 pages, the evidence must be separately bound and tabbed and include an index.
+#+end_quote
+Separately bind, tab, and index evidence exceeding 50 pages; evidence over 300 pages also requires a three-ring binder and OCR searchable PDF on a flash drive.
+
+** Include pinpoint citations and specific statutory references
+:PROPERTIES:
+:RULE_ID: citation-specificity
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.A.4, p. 4
+:END:
+#+begin_quote
+Citations to case law must identify not only the case cited but the specific page referenced.
+#+end_quote
+Case citations need pinpoint pages; cite statutes by specific section and subsection, and secondary sources by volume, section, and pages.
+
+** Verify AI-assisted filing content
+:PROPERTIES:
+:RULE_ID: ai-content-verification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § IV.A.5, p. 4
+:END:
+#+begin_quote
+If any party or attorney uses an artificial intelligence tool in the preparation of any filing, the submission of that document signifies that the individual responsible for the filing has certified that she/he reviewed all source material and verified the accuracy of any AI content.
+#+end_quote
+The person responsible for an AI-assisted filing certifies review of source material and accuracy of AI content.
+
+** Cite docket numbers when citing the record
+:PROPERTIES:
+:RULE_ID: record-citations
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.A.6, p. 4
+:END:
+#+begin_quote
+Counsel should cite to docket numbers (and sub-numbers) when citing to the record.
+#+end_quote
+Use docket numbers and sub-numbers for record citations.
+
+** Serve and lodge proposed orders when filing motion papers
+:PROPERTIES:
+:RULE_ID: proposed-order-with-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § IV.A.7, p. 5
+:END:
+#+begin_quote
+Each party filing or opposing a motion or seeking the determination of any matter shall serve and lodge – at the time the moving or opposition papers are filed – a proposed order setting forth the relief or action sought and a brief statement of the rationale for the decision with appropriate citations.
+#+end_quote
+Serve and lodge a proposed order with the motion or opposition papers and email a Word or WordPerfect copy to chambers that day.
+
+** Motions to amend pleadings must identify and redline changes
+:PROPERTIES:
+:RULE_ID: motion-to-amend-particulars
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.B.2, p. 7
+:END:
+#+begin_quote
+In addition to complying with Local Rule 15-1, all motions to amend pleadings shall: (1) state the effect of the amendment; and (2) identify the page and line number(s) and wording of any proposed change or addition of material.
+#+end_quote
+State the amendment’s effect, identify page, line, and wording changes, name the proposed pleading sequentially, and attach a redline.
+
+** Limit summary-judgment motions to one per side
+:PROPERTIES:
+:RULE_ID: summary-judgment-motion-count
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § IV.B.3, p. 7
+:END:
+#+begin_quote
+Each side is allowed one motion for summary judgment pursuant to Fed. R. Civ. P. 56, regardless of whether such motion is denominated as a motion for summary judgment.
+#+end_quote
+Each side may file one Rule 56 motion.
+
+** File ex parte oppositions within 24 hours, or 48 hours for parties not previously appeared
+:PROPERTIES:
+:RULE_ID: ex-parte-opposition-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: ex-parte-application
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: § V, p. 8
+:END:
+#+begin_quote
+Following service of the ex parte papers, the moving party shall notify the opposing party that its opposition papers must be filed no later than twenty-four (24) hours (or one court day) following service, except in cases where the opposing party has not previously appeared.
+#+end_quote
+Opposition is due within 24 hours for appearing parties; for a party not previously appeared, the order provides 48 hours.
+
+** Deliver chambers copies by noon the following business day
+:PROPERTIES:
+:RULE_ID: mandatory-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § VI, p. 9
+:END:
+#+begin_quote
+A copy of all papers filed with the court shall be delivered to the Clerk’s Office on the 4th Floor of the First Street Courthouse, no later than 12:00 noon the following business day.
+#+end_quote
+Deliver copies of all filed papers by noon on the following business day in compliance with Local Rules 11-3 and 11-4.1.1.
+
+** Request continuances or extensions at least five court days before expiration
+:PROPERTIES:
+:RULE_ID: continuance-request-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: court-days
+:CONDITION: before expiration of the scheduled date
+:LOCATOR: § VII, p. 9
+:END:
+#+begin_quote
+Counsel must submit any request for a continuance or extension of time no later than five (5) court days prior to the expiration of the scheduled date.
+#+end_quote
+Submit the request at least five court days before the scheduled date expires and support a continuance stipulation with a detailed good-cause declaration and proposed order.
+
+** Refile state-court documents and provide a compliant answer in removed cases
+:PROPERTIES:
+:RULE_ID: removed-case-refiling
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:LOCATOR: § VIII, p. 10
+:END:
+#+begin_quote
+All documents filed in state court, including documents appended to the complaint, answers and motions, must be re-filed in this court as a supplement to the notice of removal.
+#+end_quote
+Refile state-court documents as a supplement to the notice; the defendant must file a federal-rule-compliant answer or responsive pleading.
+
+** Replace form pleadings within 21 days after removal notice
+:PROPERTIES:
+:RULE_ID: removed-form-pleading-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:VALUE: 21
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: removed action contains a form pleading
+:LOCATOR: § VIII, p. 10
+:END:
+#+begin_quote
+If the removed action contains a form pleading (i.e., a pleading in which boxes are checked), the party or parties using the form pleading must file an appropriate pleading with this court within twenty-one (21) days of receipt of the notice of removal.
+#+end_quote
+File a replacement pleading complying with the cited Federal Rules within 21 days after receiving the removal notice.
 
 * Verification
