@@ -1,0 +1,63 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nyappdiv",
+  "robots": {
+    "url": "https://www.nycourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nycourts.gov/courts/AD1/justicesofthecourt/index.shtml",
+      "read": {"kind": "manual", "urls": ["https://www.nycourts.gov/courts/AD1/justicesofthecourt/index.shtml"]}
+    },
+    {
+      "role": "judges",
+      "url": "https://www.nycourts.gov/courts/ad2/justices.shtml",
+      "read": {"kind": "manual", "urls": ["https://www.nycourts.gov/courts/ad2/justices.shtml"]}
+    },
+    {
+      "role": "judges",
+      "url": "https://www.nycourts.gov/ad3/about/justices-of-the-court.shtml",
+      "read": {"kind": "manual", "urls": ["https://www.nycourts.gov/ad3/about/justices-of-the-court.shtml"]}
+    },
+    {
+      "role": "judges",
+      "url": "https://ad4.nycourts.gov/publications/justices",
+      "read": {"kind": "manual", "urls": ["https://ad4.nycourts.gov/publications/justices"]}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nycourts.gov/courts/AD1/Practice&Procedures/index.shtml",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nycourts.gov/courts/ad2/Rules_of_Practice.shtml",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nycourts.gov/ad3/clerk/rules-of-practice.shtml",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://ad4.nycourts.gov/rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.nycourts.gov/courts/AD1/Practice&Procedures/index.shtml", "reason": "codified court rules and forms index, not standing orders; not fetched in the 2026-11-29 survey"},
+    {"url": "https://www.nycourts.gov/courts/ad2/Rules_of_Practice.shtml", "reason": "codified Appellate Division rules of practice, not standing orders; not fetched"},
+    {"url": "https://www.nycourts.gov/courts/ad2/pdf/Local_Rules.pdf", "reason": "Second Department local rules, codified court rules, not standing orders; not fetched"},
+    {"url": "https://www.nycourts.gov/courts/ad2/pdf/efilingrules.pdf", "reason": "e-filing rules, codified court rules, not standing orders; not fetched"},
+    {"url": "https://www.nycourts.gov/ad3/clerk/rules-of-practice.shtml", "reason": "codified Third Department rules of practice, not standing orders; not fetched"},
+    {"url": "https://ad4.nycourts.gov/rules", "reason": "codified Fourth Department rules of practice, not standing orders; not fetched"}
+  ],
+  "chambers_slugs": {},
+  "needs_browser": true,
+  "quirks": "Judge pages on nycourts.gov sit behind a Cloudflare challenge that refuses plain curl (403); the 2026-11-29 survey read them through BrowserOS neo. Four department pages list the justices: AD1 (17 justices, PJ Renwick), AD2 (24 incl. PJ LaSalle), AD3 (12, PJ Garry), AD4 (11 current, PJ Whalen). Each justice's bio page is the chambers.url; none of the 64 bio pages publishes standing orders or chambers rules (checked 2026-11-29). AD2 justice_*.shtml pages and AD1 Justice_*.shtml pages sit under the same per-department paths. Paul Wooten's AD2 bio is a PDF. The 15 roster entries not on any department page are marked left, with the AD1 page as left_evidence (the four department pages were checked together). Court-wide practice rules are codified rules, not standing orders, and are listed under ignored."
+}
