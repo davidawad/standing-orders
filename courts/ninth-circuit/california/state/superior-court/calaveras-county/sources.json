@@ -1,54 +1,15 @@
 {
   "schema": "standing-orders.sources/1",
   "court_id": "calsuperct-calaveras",
-  "robots": {
-    "url": "https://www.calaveras.courts.ca.gov/robots.txt",
-    "checked": "2026-11-28",
-    "allows": true,
-    "crawl_delay_s": 0
-  },
+  "robots": {"url": "https://www.calaveras.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
   "pages": [
-    {
-      "role": "judges",
-      "url": "https://www.calaveras.courts.ca.gov/general-information/current-judicial-assignments",
-      "read": {"kind": "manual", "urls": []}
-    },
-    {
-      "role": "court-orders-index",
-      "url": "https://www.calaveras.courts.ca.gov/general-information/general-orders",
-      "read": {
-        "kind": "manual",
-        "urls": [
-          "https://www.calaveras.courts.ca.gov/system/files/local-rules/26-03-2026-order-meaningful-access-official-verbatim-record-proceedings.pdf"
-        ]
-      }
-    },
-    {
-      "role": "orders-index",
-      "url": "https://www.calaveras.courts.ca.gov/general-information/local-rules",
-      "read": {"kind": "manual", "urls": []}
-    }
+    {"role": "judges", "url": "https://www.calaveras.courts.ca.gov/general-information/current-judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "orders-index", "url": "https://www.calaveras.courts.ca.gov/general-information/general-orders", "read": {"kind": "manual", "urls": ["https://www.calaveras.courts.ca.gov/system/files/local-rules/26-03-2026-order-meaningful-access-official-verbatim-record-proceedings.pdf"]}},
+    {"role": "court-orders-index", "url": "https://www.calaveras.courts.ca.gov/general-information/local-rules", "read": {"kind": "manual", "urls": []}}
   ],
   "ignored": [
-    {"url": "https://www.calaveras.courts.ca.gov/general-information/local-rules", "reason": "The current local rules are baseline rules adopted by the court, not a standing or judge-specific practice order."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/special-matter-order-26-01.pdf", "reason": "Delegation of duties under the California Rules of Court; administrative assignment."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/ubps-2026-final_0.pdf", "reason": "Uniform bail schedule, not a standing practice order."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/transfer-funds-deposit-gc680841.pdf", "reason": "Transfer of funds order, administrative."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/amended-order-relieving-jomo-stewart-as-minors-cousel-appointing-jennifer-lothert_0.pdf", "reason": "Appointment of minors' counsel, case-specific personnel order."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/local-rules/25-08-order-presiding-judge-discharging-deliquent-debt.pdf", "reason": "Delinquent debt discharge order, administrative."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/25-01-2025-uniform-bail-schedule.pdf", "reason": "Uniform bail schedule, not a standing practice order."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/25-03-corrected-uniform-bail-schedule.pdf", "reason": "Uniform bail schedule, not a standing practice order."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/25-04-juvenile-counsel-compensation.pdf", "reason": "Compensation schedule, administrative."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/25-05-calaveras-public-guardian-deputy-public-guardians-appointed-conseverator.pdf", "reason": "Appointment of conservators, administrative."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/25-06-criminal-counsel-compensation.pdf", "reason": "Compensation schedule, administrative."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/25-07-criminal-defense-investigator-compensation.pdf", "reason": "Compensation schedule, administrative."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/24-01-bail-schedule_0.pdf", "reason": "Superseded bail schedule."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/24-02-acpd-2024-misprinted-citations.pdf", "reason": "Administrative correction to citations."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/23-01-bail-schedule.pdf", "reason": "Superseded bail schedule."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/23-03-delegation-duties-under-ca-rule-ct.pdf", "reason": "Delegation of duties under the California Rules of Court; administrative assignment."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/23-04-adopting-revised-local-rules.pdf", "reason": "Adoption of revised local rules; the current rules are linked on the local rules page."},
-    {"url": "https://www.calaveras.courts.ca.gov/system/files/general/23-05-agreement-with-ftb-for-unpaid-fines.pdf", "reason": "Agreement concerning fine collection, administrative."}
+    {"url": "https://www.calaveras.courts.ca.gov/general-information/local-rules", "reason": "Reviewed the index; the local rules PDF is local rules rather than a standing or general order and is out of this order survey."}
   ],
   "needs_browser": false,
-  "quirks": "The judicial assignments page lists Judges David M. Sanders and Timothy S. Healy and Commissioner Daniel K. Richardson; it has no individual chambers links. The General Orders page lists a mix of current practice and administrative/history documents. General Order 26-03 is a scanned one-page PDF, so the fetch text is empty. Older numbered orders remain listed without descriptive titles and were not treated as current standing orders; review their contents if the court identifies them as active."
+  "quirks": "General Orders is a long index of current and archived PDFs. Current page links include older numbered orders; administrative schedules, compensation orders, appointments, and other administrative items are skipped."
 }
