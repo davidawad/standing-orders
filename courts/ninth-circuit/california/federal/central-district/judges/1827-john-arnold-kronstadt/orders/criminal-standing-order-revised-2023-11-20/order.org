@@ -17,13 +17,431 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets criminal-case filing, discovery, sealing, hearing, motion, trial-preparation, and courtroom procedures. It requires early discovery production and reporting, structured sealing requests, pretrial witness and exhibit submissions, and specific trial-conduct practices.
 
 * Rules
+** Name applicable defendants in pleading captions and titles
+:PROPERTIES:
+:RULE_ID: pleading-defendant-names
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § A.1, p. 2
+:END:
+#+begin_quote
+The caption title of every pleading shall contain the name of the first-listed defendant if the pleading applies to all defendants.
+#+end_quote
+Include the first-listed defendant in the caption; identify the defendants to which a pleading applies in its title.
+
+** Deliver required chambers copies by noon the following day
+:PROPERTIES:
+:RULE_ID: criminal-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § A.2, pp. 2-3
+:END:
+#+begin_quote
+Mandatory chambers’ copies must be delivered to the Clerk's Office, Room 181-L, no later than 12:00 p.m. on the day following the filing of the document.
+#+end_quote
+Submit copies of materials not on this case’s electronic docket by noon the next day, printed from CM/ECF with its header unobscured.
+
+** Government produce current discovery within seven days of PIA hearing
+:PROPERTIES:
+:RULE_ID: government-discovery-production
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: § B, p. 3
+:END:
+#+begin_quote
+The Court orders the Government to produce the discovery it currently has in its possession within seven (7) days from the date of the PIA Hearing.
+#+end_quote
+Produce current discovery, including specified surveillance, informant, and Brady material, within seven days after the PIA hearing.
+
+** Confer and file a joint discovery report within 14 days of PIA hearing
+:PROPERTIES:
+:RULE_ID: discovery-joint-report
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: § B, p. 3
+:END:
+#+begin_quote
+Counsel are ordered to confer and file a joint report no later than fourteen (14) days from the date of the PIA Hearing,
+#+end_quote
+Report discovery status and disputes, anticipated motions, trial-date expectations, and estimated trial length.
+
+** Produce trial-related discovery at least two weeks before trial
+:PROPERTIES:
+:RULE_ID: trial-discovery-disclosure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § B, p. 3
+:END:
+#+begin_quote
+The Government shall produce to defendant(s) the discovery related to evidence it seeks to introduce at trial no later than two (2) weeks prior to the scheduled trial date.
+#+end_quote
+Produce discovery related to trial evidence at least two weeks before trial; later evidence is excluded absent approved ex parte relief.
+
+** Submit continuance requests at least seven days before the scheduled date
+:PROPERTIES:
+:RULE_ID: continuance-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § C, p. 4
+:END:
+#+begin_quote
+Counsel shall submit requests for a continuance at least seven (7) calendar days prior to the scheduled date.
+#+end_quote
+File a compliant application or stipulation with detailed grounds and a proposed order at least seven days before the date; it is effective only upon court approval and entry of an order.
+
+** Meet and confer in person or by telephone seven days before a sealing application
+:PROPERTIES:
+:RULE_ID: sealing-meet-confer
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: § D, p. 4
+:END:
+#+begin_quote
+Counsel are ordered to meet and confer in person or by telephone at least seven (7) calendar days prior to the filing of an application
+#+end_quote
+Discuss the sealing basis at least seven calendar days before filing; the application must explain why confidentiality outweighs public access.
+
+** Provide sealing response within two days after conferral
+:PROPERTIES:
+:RULE_ID: sealing-response-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:VALUE: 2
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § D, p. 4
+:END:
+#+begin_quote
+Not later than two (2) calendar days after the meet and confer process has concluded, the non-proposing party shall confirm whether it agrees to having such information designated as confidential or whether it opposes an under seal filing.
+#+end_quote
+The non-proposing party must state whether it agrees or opposes within two calendar days after the conference concludes.
+
+** Identify the proposed disposition if sealing is denied
+:PROPERTIES:
+:RULE_ID: sealing-denial-disposition
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § D.1.b, p. 5
+:END:
+#+begin_quote
+Indicate which of the three following actions will be taken if the application is denied:
+#+end_quote
+State whether counsel will publicly file the documents, retrieve chambers copies within 24 hours, or request their destruction.
+
+** Email searchable PDFs and editable proposed orders to chambers for sealing requests
+:PROPERTIES:
+:RULE_ID: sealing-email-package
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:LOCATOR: § D.1.c, p. 5
+:END:
+#+begin_quote
+The subject line of the email should include: (a) the case number; (b) the name of the represented party; and (c) the words “UNDER SEAL REQUEST.”
+#+end_quote
+Email the application PDF, editable proposed order, and sealed-document PDF with a marked caption page, using the specified subject line.
+
+** File searchable PDFs and mark confidential portions
+:PROPERTIES:
+:RULE_ID: sealed-document-format
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § D.3.e-g, p. 6
+:END:
+#+begin_quote
+All PDF documents shall be searchable.
+#+end_quote
+Clearly mark confidential or privileged material, make PDFs searchable, and verify that documents have no missing pages.
+
+** Hear criminal matters Thursdays at 8:30 a.m.
+:PROPERTIES:
+:RULE_ID: criminal-hearing-day
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: § E, p. 7
+:END:
+#+begin_quote
+All criminal hearings are heard on Thursdays at 8:30 a.m.
+#+end_quote
+Criminal hearings are set for Thursday at 8:30 a.m.
+
+** File sentencing briefs 14 days before the sentencing hearing
+:PROPERTIES:
+:RULE_ID: sentencing-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 14
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: § E.1, p. 7
+:END:
+#+begin_quote
+Both parties will be permitted to file a sentencing brief, which is due no later than fourteen (14) days before the sentencing hearing.
+#+end_quote
+File any sentencing brief no later than 14 days before the hearing; notify the CRD at least 14 days ahead if no brief will be filed.
+
+** File motions 14 days before hearing and oppositions seven days before
+:PROPERTIES:
+:RULE_ID: criminal-motion-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § F, p. 8
+:END:
+#+begin_quote
+All motions shall be filed fourteen (14) days prior to the hearing date.
+#+end_quote
+File motions 14 days before the hearing and oppositions seven days before; replies are optional, due three days before at noon, and limited to five pages.
+
+** File the statement of the case no later than 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: criminal-case-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § G.1, p. 9
+:END:
+#+begin_quote
+Counsel shall file the joint statement of the case no later than fourteen (14) calendar days prior to the Final Pretrial Conference.
+#+end_quote
+File an agreed joint statement 14 days before FPTC; if the parties cannot agree, file each proposed version with a redline.
+
+** File proposed voir dire questions 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § G.2, p. 9
+:END:
+#+begin_quote
+Each party may file their respective questions fourteen (14) calendar days prior to the Final Pretrial Conference.
+#+end_quote
+Each party may file trial-specific voir dire questions by the 14-day deadline.
+
+** File witness list 14 days before FPTC and email lists by noon Friday before trial
+:PROPERTIES:
+:RULE_ID: criminal-witness-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: witness-list
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § G.3, pp. 9-10
+:END:
+#+begin_quote
+The Government shall file in camera a witness list no later than fourteen (14) calendar days prior to the Final Pretrial Conference.
+#+end_quote
+File the government’s in camera list with testimony order, time estimates, and summaries; both sides email Word witness lists by noon the Friday before trial.
+
+** Exchange jury instructions 28 days before FPTC and objections 21 days before
+:PROPERTIES:
+:RULE_ID: criminal-jury-instruction-exchange
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § G.4, pp. 10-11
+:END:
+#+begin_quote
+Counsel shall exchange proposed jury instructions (general and special) twenty-eight (28) calendar days prior to the Final Pretrial Conference.
+#+end_quote
+Exchange proposed instructions 28 days before FPTC, objections 21 days before, and file agreed and disputed sets 14 days before.
+
+** File proposed verdict forms 14 days before FPTC
+:PROPERTIES:
+:RULE_ID: criminal-verdict-form
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: verdict-form
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § G.5, p. 11
+:END:
+#+begin_quote
+Counsel shall file a proposed verdict form(s) no later than fourteen (14) calendar days prior to the Final Pretrial Conference.
+#+end_quote
+Attempt agreement and file a proposed verdict form by the 14-day deadline; file competing forms with a redline and bases for dispute if needed.
+
+** Meet and confer about exhibits 21 days before FPTC and file government list 14 days before
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-list-schedule
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: exhibit-list
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § G.6.a, p. 12
+:END:
+#+begin_quote
+Counsel shall meet and confer at least twenty-one (21) calendar days before the Final Pretrial Conference to discuss and seek to agree, to the extent possible, on issues including foundation and admissibility of proposed exhibits by the Government.
+#+end_quote
+Confer 21 days before FPTC; the government files its exhibit list 14 days before, and both sides email their lists by noon the Friday before trial.
+
+** Present exhibit binders on the first trial day
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:VALUE: 2
+:UNIT: copies
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: § G.6.b, p. 13
+:END:
+#+begin_quote
+One (1) original (witness copy) and one (1) copy (bench copy) shall be presented to the Courtroom Deputy Clerk on the first day of trial.
+#+end_quote
+Present an original and bench copy in a binder, labeled by case, party, and volume, with bate-stamped exhibits in separate numbered dividers.
+
+** File a glossary of case-specific terms one week before trial
+:PROPERTIES:
+:RULE_ID: trial-glossary
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § G.7, p. 13
+:END:
+#+begin_quote
+At least one week before trial, the parties much confer and file a glossary of terms for the court reporter
+#+end_quote
+Confer and file a glossary of relevant medical, scientific, technical, gang, slang, and case-specific terms at least one week before trial.
+
+** Email specified trial materials to chambers before the first trial day
+:PROPERTIES:
+:RULE_ID: trial-materials-email
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § H.1.a, p. 14
+:END:
+#+begin_quote
+Prior to the first day of trial, counsel shall email Word versions of the following documents to the Court’s Chambers’ email (jak_chambers@cacd.uscourts.gov):
+#+end_quote
+Email Word copies of witness lists, jury instructions, verdict form, exhibit list, proposed voir dire, and any case statement before trial.
+
+** Use only the lectern for openings, witness examination, and summation
+:PROPERTIES:
+:RULE_ID: lectern-for-presentations
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § H.2.b, p. 15
+:END:
+#+begin_quote
+Opening statements, examination of witnesses and summation will be from the lectern only.
+#+end_quote
+Make openings, examine witnesses, and give summation from the lectern.
+
+** Give opposing counsel next-day witness information at each day’s end
+:PROPERTIES:
+:RULE_ID: next-day-witness-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § H.2.b, p. 15
+:END:
+#+begin_quote
+At the end of each day, counsel presenting his or her case shall advise opposing counsel of the witnesses expected to testify the following day, with an estimate of the length of direct examination for each witness.
+#+end_quote
+Give opposing counsel the next day’s witnesses and estimated direct examination time each day.
 
 * Verification

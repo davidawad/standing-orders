@@ -17,13 +17,396 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This compilation incorporates Judge Kronstadt’s civil-case, patent-case, scheduling, trial, protective-order, and filing-format procedures. It sets deadlines and standards for service, discovery, motions, sealing, pretrial submissions, and courtroom conduct; parties must consult the court’s website for the currently operative version.
 
 * Rules
+** Serve the complaint promptly and file proof of service
+:PROPERTIES:
+:RULE_ID: complaint-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:LOCATOR: Exhibit A § 1, pp. 4-5
+:END:
+#+begin_quote
+The plaintiff shall promptly serve the complaint in accordance with Fed. R. Civ. P. 4 and file the proofs of service using the Court’s Civil Form CV-001 pursuant to Local Rule 5-3.
+#+end_quote
+Promptly serve the complaint and file proof using the specified court form; show good cause to extend service beyond 90 days.
+
+** Lead trial counsel attend scheduled conferences
+:PROPERTIES:
+:RULE_ID: lead-counsel-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference pretrial-conference settlement-conference
+:LOCATOR: Exhibit A § 2, p. 5
+:END:
+#+begin_quote
+Lead trial counsel shall attend any scheduling, pretrial, or settlement conference set by the Court unless engaged in trial.
+#+end_quote
+Lead counsel must attend unless in trial; request an alternate or co-counsel by application with proposed order. Special appearances are not permitted.
+
+** Use ex parte applications only for extraordinary relief
+:PROPERTIES:
+:RULE_ID: ex-parte-extraordinary
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:LOCATOR: Exhibit A § 3, p. 5
+:END:
+#+begin_quote
+Ex parte applications are solely for extraordinary relief and should be used with discretion.
+#+end_quote
+Use ex parte applications only for extraordinary relief and comply with Local Rule 7-19, including stating opposing counsel’s position.
+
+** Give ex parte opposition notice and serve the papers
+:PROPERTIES:
+:RULE_ID: ex-parte-notice-and-service
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: Exhibit A § 3, p. 5
+:END:
+#+begin_quote
+give notice to the moving party that opposing papers must be filed no later than 24 hours (or one court day) following service.
+#+end_quote
+Serve the papers by the required method and notify the opposing party that opposition is due within 24 hours or one court day.
+
+** File continuance requests with a proposed order and detailed good-cause support
+:PROPERTIES:
+:RULE_ID: continuance-good-cause
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Exhibit A § 4, pp. 5-6
+:END:
+#+begin_quote
+Counsel requesting a continuance must electronically file any application or stipulation with a proposed order, including a detailed declaration of the grounds for the requested continuance or extension of time.
+#+end_quote
+Explain why the date change is essential and include a proposed order; stipulations take effect only when approved and ordered.
+
+** Submit continuance requests at least seven days before the date
+:PROPERTIES:
+:RULE_ID: continuance-timing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Exhibit A § 4, p. 6
+:END:
+#+begin_quote
+Counsel should avoid submitting requests for a continuance less than at least seven (7) calendar days prior to the scheduled date that is the subject of the request.
+#+end_quote
+Submit a continuance request at least seven calendar days before the affected date and update the corresponding deadline schedule.
+
+** Include proof of service with emergency-relief applications and contact the CRD promptly
+:PROPERTIES:
+:RULE_ID: tro-service-and-crd-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: ex-parte-application
+:LOCATOR: Exhibit A § 5, p. 6
+:END:
+#+begin_quote
+The application shall include a proof of service which complies with the Court’s requirements for ex parte applications or a separate request for service to be excused.
+#+end_quote
+Include proof of service or separately seek to excuse service; call the CRD within 30 minutes after e-filing.
+
+** Refile state-court documents in removed cases
+:PROPERTIES:
+:RULE_ID: removed-case-filings
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:LOCATOR: Exhibit A § 6, p. 6
+:END:
+#+begin_quote
+All documents filed in state court, including documents appended to the complaint, answers, and motions, must be re-filed in this Court as a supplement to the notice of removal.
+#+end_quote
+Refile state-court documents as a supplement to the removal notice and renotice pending motions under the cited local rules.
+
+** Replace form pleadings within 30 days after removal notice
+:PROPERTIES:
+:RULE_ID: removed-form-pleading
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: removed case contains a form pleading
+:LOCATOR: Exhibit A § 6, p. 7
+:END:
+#+begin_quote
+within 30 days of receipt of the Notice of Removal.
+#+end_quote
+Replace a checkbox form pleading with a pleading that complies with the listed Federal Rules within 30 days after receipt of the removal notice.
+
+** Identify and serve fictitious defendants within 90 days after removal
+:PROPERTIES:
+:RULE_ID: fictitious-defendants-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: notice-of-removal
+:VALUE: 90
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: diversity action with fictitiously named defendants
+:LOCATOR: Exhibit A § 7, p. 7
+:END:
+#+begin_quote
+Plaintiff is expected to ascertain the identity of, and serve, any fictitiously named defendant, within 90 days of the removal of the action to this Court.
+#+end_quote
+Identify and serve fictitious defendants within 90 days; request an extension by ex parte application describing specific efforts and reasons.
+
+** Route discovery matters to the magistrate judge and label filings
+:PROPERTIES:
+:RULE_ID: discovery-routing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: Exhibit A § 8.a, p. 8
+:END:
+#+begin_quote
+All discovery-related documents must include the words “DISCOVERY MATTER” in the caption to ensure proper routing.
+#+end_quote
+Discovery matters are referred to the assigned magistrate judge; label papers “DISCOVERY MATTER” and deliver required copies to that judge.
+
+** Seek magistrate-judge review within 14 days
+:PROPERTIES:
+:RULE_ID: magistrate-review-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: Exhibit A § 8.a, pp. 8-9
+:END:
+#+begin_quote
+The moving party must file and serve the motion within 14 days of service of a written ruling or within 14 days of an oral ruling that the Magistrate Judge states will not be followed by a written ruling.
+#+end_quote
+File and serve review within 14 days, specifying the challenged portions and supporting them with points and authorities.
+
+** Begin discovery before the scheduling conference
+:PROPERTIES:
+:RULE_ID: early-discovery
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Exhibit A § 8.b, p. 9
+:END:
+#+begin_quote
+Discovery is not stayed prior to the Scheduling Conference or after dates have been set unless otherwise ordered by the Court.
+#+end_quote
+Actively conduct discovery and comply with Rule 26(a) before the scheduling conference; discovery is not stayed unless ordered.
+
+** Motions are heard Mondays at 8:30 a.m.; holiday dates move to the next Monday
+:PROPERTIES:
+:RULE_ID: motion-hearing-schedule
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Exhibit A § 9.a, p. 9
+:END:
+#+begin_quote
+In general, this Court hears motions on Mondays, beginning at 8:30 a.m.
+#+end_quote
+Motions are generally heard Monday at 8:30 a.m.; if Monday is a national holiday, they are heard the following Monday.
+
+** Use the court’s motion briefing schedule based on hearing distance
+:PROPERTIES:
+:RULE_ID: motion-briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: Exhibit A § 9.b, pp. 9-10
+:END:
+#+begin_quote
+Any motion that is filed and set for a hearing between 35 and 70 days from the date of the filing of the motion: (i) any opposition must be filed no later than 14 days after the filing of the motion; and (ii) any reply must be filed no later than 21 days after the filing of the motion.
+#+end_quote
+For a hearing 35–70 days after filing, opposition is due 14 days and reply 21 days after filing; the order sets later deadlines for hearings more than 70 days out.
+
+** Meet and confer before filing a motion
+:PROPERTIES:
+:RULE_ID: motion-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Exhibit A § 9.c, p. 10
+:END:
+#+begin_quote
+The in propria persona status of one or more parties does not alter this requirement.
+#+end_quote
+Confer about the motion’s substance and possible resolution before filing; pro se status does not change this requirement.
+
+** Limit motion memoranda and oppositions to 25 pages and replies to 10
+:PROPERTIES:
+:RULE_ID: motion-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: Exhibit A § 9.d, p. 11
+:END:
+#+begin_quote
+Memoranda of points and authorities shall not exceed 25 pages and all footnotes shall be in the same type size pursuant to Local Rule 11-3.
+#+end_quote
+Memoranda and oppositions are limited to 25 pages; replies to 10; supplemental briefs require prior leave.
+
+** Put motion evidence over 100 pages in indexed binders
+:PROPERTIES:
+:RULE_ID: motion-evidence-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CONDITION: documentary evidence exceeds 100 pages
+:LOCATOR: Exhibit A § 9.d, p. 11
+:END:
+#+begin_quote
+If documentary evidence in support of or in opposition to a motion or application exceeds 100 pages, the documents shall be placed in a binder, with an index and with each item of evidence separated by a tab divider.
+#+end_quote
+Use an indexed tabbed binder for evidence over 100 pages; over 200 pages use a Slant D-Ring binder.
+
+** File searchable, selectable-text PDFs
+:PROPERTIES:
+:RULE_ID: searchable-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Exhibit A § 9.d, p. 11
+:END:
+#+begin_quote
+Further, all documents shall be filed in a format so that text can be selected, copied, and pasted directly from the document.
+#+end_quote
+Ensure filed PDFs are searchable and have selectable, copyable text.
+
+** File amended pleadings with required particulars and redline
+:PROPERTIES:
+:RULE_ID: amended-pleading-particulars
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Exhibit A § 10.b, p. 13
+:END:
+#+begin_quote
+All motions to amend pleadings shall: (1) state the effect of the amendment and (2) identify the page and line number(s) and wording of any proposed change or addition of material.
+#+end_quote
+State the amendment’s effect, identify proposed changes by page, line, and wording, and attach a redline.
+
+** File summary-judgment statements in the required separate format
+:PROPERTIES:
+:RULE_ID: summary-judgment-statements
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: Exhibit A § 10.c.i, pp. 13-15
+:END:
+#+begin_quote
+The Statement of Uncontroverted Facts, as required by Local Rule 56-1, shall be separately filed and identify each claim for relief on which the moving party seeks summary judgment and the legal grounds for summary judgment.
+#+end_quote
+File the separate statement in the required two-column format with sequential facts and pinpoint record citations; the opposing party and movant must file matching dispute and response statements.
+
+** File motions in limine 14 days before FPTC and oppositions seven days before
+:PROPERTIES:
+:RULE_ID: limine-schedule
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Exhibit A § 10.d, p. 17
+:END:
+#+begin_quote
+Motions in limine are heard at the date and time of the Final Pretrial Conference and shall be e-filed fourteen (14) calendar days before the Final Pretrial Conference.
+#+end_quote
+File motions in limine 14 calendar days before FPTC and oppositions seven days before; supporting papers and oppositions are limited to 10 pages.
+
+** Meet and confer seven days before sealing requests
+:PROPERTIES:
+:RULE_ID: seal-meet-confer
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: Exhibit A § 11, pp. 18-19
+:END:
+#+begin_quote
+Counsel are ordered to meet and confer in person or by telephone at least seven (7) calendar days prior to the filing of an application in which the basis for the requested sealing is stated to determine if they can agree on the proposed under seal filing.
+#+end_quote
+Explain why confidentiality outweighs public access and confer seven days before filing; the non-proposing party must state its position within two days after conferral.
+
+** File initiating pleadings as separate documents and redline amended pleadings
+:PROPERTIES:
+:RULE_ID: pleading-separate-and-redlined
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: Exhibit A §§ 12-13, p. 21
+:END:
+#+begin_quote
+All initiating pleadings, including third-party complaints, amended complaints, complaints in intervention, counterclaims, and cross claims, shall be filed as a separate document.
+#+end_quote
+Do not combine an initiating pleading with an answer; number amended pleadings sequentially and attach a redline of changes.
+
+** Serve this order and serve non-electronic parties the same day
+:PROPERTIES:
+:RULE_ID: order-and-efile-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Exhibit A § 15, p. 22
+:END:
+#+begin_quote
+Any document that is e-filed shall be served by mail that same day on any party or attorney who is not permitted or has not consented to electronic service, with a proof of service to be filed within 24 hours.
+#+end_quote
+Mail e-filed papers to parties not receiving electronic service the same day and file proof within 24 hours; plaintiff or removing defendant must serve this order.
 
 * Verification
