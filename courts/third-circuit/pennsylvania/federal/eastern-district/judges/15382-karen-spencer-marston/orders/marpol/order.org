@@ -17,13 +17,296 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Marston’s procedures address court communications, electronic filing, civil discovery, motion practice, and trial preparation. They set conference, motion, and page deadlines and specify filing and exhibit requirements.
 
 * Rules
+** Routine communications directed to Courtroom Deputies or Chambers
+:PROPERTIES:
+:RULE_ID: routine-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Counsel and pro se parties should direct communications concerning administrative or procedural matters to Courtroom Deputies or Chambers.
+#+end_quote
+Letters should be limited to routine uncontested matters, copy the other side, and responses are submitted only on request.
+
+** No direct communications with law clerks
+:PROPERTIES:
+:RULE_ID: no-law-clerk-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Direct communications with law clerks is prohibited.
+#+end_quote
+Do not contact law clerks directly.
+
+** Parties may not record conferences or proceedings
+:PROPERTIES:
+:RULE_ID: no-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: I.B, p. 1
+:END:
+#+begin_quote
+Counsel and parties are prohibited from recording any conferences or proceedings, including via any artificial intelligence tool.
+#+end_quote
+Do not record conferences or proceedings, including by AI.
+
+** No ex parte communication on substantive matters
+:PROPERTIES:
+:RULE_ID: no-ex-parte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.B, p. 2
+:END:
+#+begin_quote
+Under no circumstances may any party or counsel communicate ex parte with any Chambers personnel concerning substantive matters.
+#+end_quote
+Substantive matters may not be raised ex parte.
+
+** Pro hac vice motion must be filed by local counsel with required contents
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: I.D, p. 2
+:END:
+#+begin_quote
+Motions for pro hac vice admission should be made as soon as possible and must be filed by an attorney
+#+end_quote
+Use counsel admitted and in good standing before this court whose appearance is entered; describe client need and positions of counsel, and attach each applicant’s sworn affidavit.
+
+** Opposition to pro hac vice motion due within three business days
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-opposition
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: I.D, p. 2
+:END:
+#+begin_quote
+If any counsel opposes the motion, they must file their opposition papers within three (3) business days of the motion’s filing.
+#+end_quote
+File opposition within three business days.
+
+** Official filings submitted directly through ECF
+:PROPERTIES:
+:RULE_ID: ecf-filing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.E, p. 3
+:END:
+#+begin_quote
+All official filings submitted to the Clerk of Court must be filed directly by the filing attorney onto ECF.
+#+end_quote
+Register for ECF and file official documents directly unless excused in writing.
+
+** ECF exhibits submitted separately with identifying names
+:PROPERTIES:
+:RULE_ID: ecf-exhibit-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.E, p. 3
+:END:
+#+begin_quote
+When submitting exhibits via ECF, parties should submit each exhibit as a separate document on the ECF system, rather than as a single file.
+#+end_quote
+File exhibits separately and label each document to identify its contents.
+
+** Pro se litigant discloses substantive lawyer assistance
+:PROPERTIES:
+:RULE_ID: pro-se-assistance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:LOCATOR: I.F, p. 4
+:END:
+#+begin_quote
+Pro se litigants who are not being formally represented by lawyers, but have received substantive assistance
+#+end_quote
+Identify the lawyer, their contribution, and the scope of limited representation in the filing.
+
+** Joint Rule 26(f) status report due seven days before Rule 16 conference
+:PROPERTIES:
+:RULE_ID: rule26f-report
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: II.A.2, p. 5
+:END:
+#+begin_quote
+A joint status report pursuant to Fed. R. Civ. P. 26(f) is due at least seven (7) days prior to the Rule 16 conference
+#+end_quote
+Email the joint status report using the court’s sample form at least seven days before the conference.
+
+** Discovery begins without waiting for Rule 16 conference
+:PROPERTIES:
+:RULE_ID: discovery-start
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A.2, p. 5
+:END:
+#+begin_quote
+The parties should begin discovery as soon as permitted under the applicable rules, without waiting for the Rule 16 conference
+#+end_quote
+Begin discovery even if a motion is pending; request any stay in person at Rule 16, which is granted only in extraordinary circumstances.
+
+** Scheduling order dates changed only for compelling reason
+:PROPERTIES:
+:RULE_ID: continuance-good-cause
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A.3, p. 6
+:END:
+#+begin_quote
+Parties are expected to adhere to all dates contained in the Scheduling Order and set by the Federal Rules unless there is a compelling reason to justify a change.
+#+end_quote
+Notify the court immediately and detail the reason, positions, and requested delay; trial or dispositive deadlines require extraordinary circumstances and a request at least seven days beforehand absent good cause.
+
+** Stipulations and proposed orders emailed to Chambers
+:PROPERTIES:
+:RULE_ID: stipulations-to-chambers
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A.7, p. 7
+:END:
+#+begin_quote
+all stipulations and proposed orders must be e-mailed to Chambers rather than sent to the Clerk of Court.
+#+end_quote
+Send stipulations and proposed orders to Chambers.
+
+** Rule 12(b)(6) movant confers at least seven days before filing
+:PROPERTIES:
+:RULE_ID: 12b6-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: II.B.1, p. 8
+:END:
+#+begin_quote
+counsel shall first contact opposing counsel to discuss the substance of the contemplated motion
+#+end_quote
+Confer substantively by phone or in person at least seven days before filing; certify the conference if no resolution is reached.
+
+** Summary judgment parties submit responsive numbered fact statements
+:PROPERTIES:
+:RULE_ID: summary-judgment-statements
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: II.B.1, pp. 8–9
+:END:
+#+begin_quote
+The movant shall file a Statement of Undisputed Facts which sets forth, in numbered paragraphs, each material fact which the movant contends is undisputed
+#+end_quote
+Respond to each numbered paragraph and identify and support additional facts; facts not specifically controverted may be deemed admitted.
+
+** Opening briefs limited to 25 pages; replies and sur-replies limited to 10 and 7
+:PROPERTIES:
+:RULE_ID: brief-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: II.B.5, p. 10
+:END:
+#+begin_quote
+Opening briefs in support of and in opposition to a motion shall not exceed twenty-five
+#+end_quote
+Replies are limited to 10 pages and sur-replies to seven; requests to exceed a limit are due four days before filing.
+
+** Replies and sur-replies may be filed without leave
+:PROPERTIES:
+:RULE_ID: reply-leave
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: II.B.4, p. 10
+:END:
+#+begin_quote
+Reply and sur-reply briefs may be filed without leave of Court.
+#+end_quote
+Obtain leave before filing a reply or sur-reply.
+
+** Motions in limine are limited to five per party and five pages each
+:PROPERTIES:
+:RULE_ID: limine-limits
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: II.F.7, p. 16
+:END:
+#+begin_quote
+Any brief or memorandum filed in support of or in opposition to a motion in limine must be limited to five (5) pages of double-spaced 12-point font.
+#+end_quote
+Each brief is limited to five pages and a party may not file more than five motions without leave.
+
+** Exhibits premarked, exchanged, and assembled in joint book
+:PROPERTIES:
+:RULE_ID: exhibit-book
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: II.F.13, p. 17
+:END:
+#+begin_quote
+Exhibits must be pre-marked and exchanged in advance of trial.
+#+end_quote
+Prepare a joint exhibit book and list, and provide a hard copy and thumb drive at final pretrial conference.
+
 
 * Verification
