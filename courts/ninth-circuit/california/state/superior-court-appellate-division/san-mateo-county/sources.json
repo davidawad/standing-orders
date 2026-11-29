@@ -1,0 +1,29 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sanmateo",
+  "robots": {
+    "url": "https://sanmateo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://sanmateo.courts.ca.gov/general-information/judges/directory-judges",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://sanmateo.courts.ca.gov/general-information/local-rules",
+      "read": {"kind": "links", "match": "localrules\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://sanmateo.courts.ca.gov/general-information/current-and-past-standing-orders",
+      "read": {"kind": "links", "match": "/system/files/forms-filings/order-[^/]+\\.pdf$"}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The judges directory marks the current Appellate Presiding Judge and Appellate Judges; Michael K. Wendler is listed as the alternate. Local Rule Division I sets shared hearings in Courtroom 2M. The current 2026 standing-orders index lists Order 26-188, which concerns access to criminal-case exhibits for Court of Appeal-appointed counsel."
+}
