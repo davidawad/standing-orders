@@ -17,13 +17,180 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Counsel must complete guilty-plea preparation by the day before the hearing. The order also sets advance notice and materials for detention issues and a deadline for the government to email the plea agreement or Rule 11 letter.
 
 * Rules
+** Complete plea preparation by the day before the hearing
+:PROPERTIES:
+:RULE_ID: plea-preparation-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+The preparations for a guilty plea hearing are to be completed as soon as practicable, but not later than the day before the plea hearing.
+#+end_quote
+Counsel may not use the hearing time to prepare the defendant; preparation must be complete by the preceding day.
+
+** Notify chambers and opposing counsel of detention issues three business days before the plea hearing
+:PROPERTIES:
+:RULE_ID: detention-issue-notice
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+No later than three business days prior to the plea hearing, a party should notify chambers and opposing counsel if the party intends to seek a change in Defendant’s detention status or to present evidence on the issue of detention pending sentencing.
+#+end_quote
+A party intending to seek a detention-status change or present detention evidence should notify chambers and opposing counsel at least three business days before the plea hearing.
+
+** Provide witness and time estimates for detention evidence
+:PROPERTIES:
+:RULE_ID: detention-evidence-estimates
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: party intends to present detention evidence
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The party should provide an estimate of the number of anticipated witnesses and the length of time needed to present evidence.
+#+end_quote
+The party should estimate the number of witnesses and time needed for detention evidence.
+
+** Government should email the plea agreement by noon on the last business day before the hearing
+:PROPERTIES:
+:RULE_ID: plea-agreement-email-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: written plea agreement exists
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+By 12:00 p.m. on the last business day prior to the plea hearing, the government should provide the Court and opposing counsel, by email (to ecfmail@iand.uscourts.gov and to Judge Strand’s Judicial Assistant), a copy of the written plea agreement (where there is one).
+#+end_quote
+The government should email the written plea agreement to the court and opposing counsel by noon on the last business day before the plea hearing.
+
+** Government should email the Rule 11 letter by noon on the last business day before the hearing
+:PROPERTIES:
+:RULE_ID: rule-11-letter-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+By 12:00 p.m. on the last business day prior to the plea hearing, the government should provide the Court and opposing counsel, by email (to ecfmail@iand.uscourts.gov and to Judge Strand’s Judicial Assistant), the Rule 11 letter (LCrR 11(b)).
+#+end_quote
+The government should email the Rule 11 letter to the court and opposing counsel by noon on the last business day before the plea hearing.
+
+** State the offense-elements source in the Rule 11 letter
+:PROPERTIES:
+:RULE_ID: rule-11-elements-source
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 4(a)
+:END:
+#+begin_quote
+Reference the source upon which the government is relying to establish the elements of the offense.
+#+end_quote
+The letter must identify the source supporting the offense elements; when possible the government should use the Eighth Circuit Pattern Criminal Jury Instructions.
+
+** Identify collateral consequences in the Rule 11 letter
+:PROPERTIES:
+:RULE_ID: rule-11-collateral-consequences
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 4(b)
+:END:
+#+begin_quote
+Identify all collateral consequences resulting from a guilty plea, including whether defendant: (a) is waiving appeal rights; (b) may be subject to deportation or other immigration consequences; (c) may have to pay restitution; (d) may have to register as a sex offender; and (e) will be forfeiting property.
+#+end_quote
+The Rule 11 letter must identify the listed collateral consequences when applicable.
+
+** State forfeiture nexus in the Rule 11 letter
+:PROPERTIES:
+:RULE_ID: rule-11-forfeiture-nexus
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:CONDITION: forfeiture sought
+:LOCATOR: ¶ 4(c)
+:END:
+#+begin_quote
+Set forth the factual nexus between the crime(s) of conviction and the property the government seeks to forfeit (if the government is seeking forfeiture of property as a result of the guilty plea).
+#+end_quote
+When seeking forfeiture, the government must explain the factual connection between the offense and property.
+
+** Tell the court whether victims wish to speak
+:PROPERTIES:
+:RULE_ID: rule-11-victim-address
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 4(d)
+:END:
+#+begin_quote
+Inform the court whether any victims of the offense(s) wish to address the court at the hearing.
+#+end_quote
+The letter must state whether any victims want to address the court.
+
+** Address mandatory detention and exceptional circumstances
+:PROPERTIES:
+:RULE_ID: rule-11-detention
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 4(e)
+:END:
+#+begin_quote
+Address whether detention pending sentencing is mandatory and if so, whether any exceptional circumstances may exist for the court to determine the issue of detention pending sentencing.
+#+end_quote
+The Rule 11 letter must address whether detention is mandatory and any potentially relevant exceptional circumstances.
+
+** A plea agreement covering each listed topic may replace the Rule 11 letter
+:PROPERTIES:
+:RULE_ID: plea-agreement-substitute
+:TOPIC: sentencing
+:MODALITY: permits
+:SUBJECT: government
+:APPLIES_TO: hearing
+:CONDITION: plea agreement addresses every listed Rule 11 letter item
+:LOCATOR: concluding paragraph
+:END:
+#+begin_quote
+If the parties have entered into a plea agreement and the plea agreement addresses each of the items listed above, the government need only provide a copy of the plea agreement, and not a Rule 11 letter, in advance of the plea hearing.
+#+end_quote
+When the plea agreement addresses every listed item, the government may submit it instead of a separate Rule 11 letter.
 
 * Verification
