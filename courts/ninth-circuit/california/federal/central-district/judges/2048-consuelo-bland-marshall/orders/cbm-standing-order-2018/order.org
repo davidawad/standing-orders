@@ -17,13 +17,248 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order requires prompt service of the complaint, lead counsel attendance, and a personal Rule 26(f) meeting followed by a detailed joint report. It sets settlement selection, discovery routing, motion practice, courtesy-copy, proposed-order, continuance, and chambers-communication procedures.
 
 * Rules
+** Serve complaint promptly
+:PROPERTIES:
+:RULE_ID: complaint-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:LOCATOR: § 1, p. 2
+:END:
+#+begin_quote
+The Plaintiff shall promptly serve the Complaint in accordance with Federal Rule of Civil Procedure 4 and shall comply with Local Rule 5-3 with respect to all proofs of service.
+#+end_quote
+Plaintiff must promptly serve the complaint and file proofs of service under the cited rules.
+
+** Lead trial counsel attend every proceeding
+:PROPERTIES:
+:RULE_ID: lead-counsel-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+Lead trial counsel shall attend any proceeding before this Court, including all status and settlement conferences.
+#+end_quote
+Lead trial counsel must attend all proceedings before the Court.
+
+** Meet personally under Rule 26(f)
+:PROPERTIES:
+:RULE_ID: rule-26f-personal-meeting
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:MODIFIES: Fed. R. Civ. P. 26(f)
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+Counsel for the parties shall meet personally pursuant to Federal Rule of Civil Procedure 26(f) and applicable Local Rules in anticipation of the court-ordered scheduling conference.
+#+end_quote
+Counsel must meet personally before the scheduling conference.
+
+** File a joint Rule 26(f) report seven days before the conference
+:PROPERTIES:
+:RULE_ID: joint-rule-26f-report-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+Unless otherwise ordered, no later than seven (7) days before the Scheduling Conference, counsel shall file a Joint Report of Rule 26(f) Meeting.
+#+end_quote
+Counsel must file the joint report at least seven days before the scheduling conference.
+
+** Include the enumerated subjects in the joint report
+:PROPERTIES:
+:RULE_ID: joint-report-required-content
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 4, pp. 2-3
+:END:
+#+begin_quote
+The Joint Rule 26(f) Report shall address the matters set forth in Federal Rule of Civil Procedure 26(f) (some of which are enumerated below), and shall also contain the following:
+#+end_quote
+The report must cover Rule 26(f) subjects and the additional topics listed in the order, including jurisdiction, legal issues, damages, discovery, motions, settlement, and trial.
+
+** File settlement-procedure selection by the court's deadline
+:PROPERTIES:
+:RULE_ID: settlement-selection
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:LOCATOR: § 5, p. 3
+:END:
+#+begin_quote
+In conformity with the Local Rules, counsel shall file the settlement procedure selection by the date given by the Court at the time of the Scheduling Conference.
+#+end_quote
+Counsel must file their selected settlement procedure by the deadline set at the scheduling conference.
+
+** Route discovery disputes and documents to the magistrate judge
+:PROPERTIES:
+:RULE_ID: discovery-routing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 6, pp. 3-4
+:END:
+#+begin_quote
+All discovery documents must include the words “DISCOVERY MATTER”
+#+end_quote
+Discovery matters are handled by the assigned magistrate judge; discovery filings must say “DISCOVERY MATTER” in the caption.
+
+** Do not deliver discovery courtesy copies to the district judge
+:PROPERTIES:
+:RULE_ID: no-discovery-copies-district-judge
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 6, p. 4
+:END:
+#+begin_quote
+Please do not deliver courtesy copies of discovery documents to the District Judge.
+#+end_quote
+Do not send discovery courtesy copies to the district judge.
+
+** No supplemental motion brief without leave
+:PROPERTIES:
+:RULE_ID: supplemental-brief-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7(a), p. 4
+:END:
+#+begin_quote
+No supplemental brief shall be filed without prior leave of Court.
+#+end_quote
+Supplemental briefs require prior leave of Court.
+
+** Meet and confer before filing a motion
+:PROPERTIES:
+:RULE_ID: motion-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7(b), p. 4
+:END:
+#+begin_quote
+Counsel should take note of Local Rule 7-3, which requires “counsel contemplating the filing of any motion” to “first contact opposing counsel to discuss thoroughly, preferably in person, the substance of the contemplated motion and any potential resolution.”
+#+end_quote
+Before filing a motion, counsel must confer with opposing counsel about its substance and possible resolution.
+
+** Motion memoranda limited to 25 pages and replies to 10
+:PROPERTIES:
+:RULE_ID: motion-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: § 7(c), p. 4
+:END:
+#+begin_quote
+Memoranda of Points and Authorities in support of or in opposition to motions shall not exceed twenty-five (25) pages, absent leave of Court. Replies shall not exceed ten (10) pages.
+#+end_quote
+Supporting and opposing memoranda are limited to 25 pages and replies to 10 pages, absent leave.
+
+** Motions in limine have no reply absent leave
+:PROPERTIES:
+:RULE_ID: limine-no-replies
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:LOCATOR: § 7(e), p. 5
+:END:
+#+begin_quote
+Motions in limine shall be noticed for hearing no later than the final pretrial conference date. No replies shall be filed, absent leave of Court.
+#+end_quote
+No reply may be filed on a motion in limine without leave of Court.
+
+** Submit mandatory courtesy copies by noon the following business day
+:PROPERTIES:
+:RULE_ID: courtesy-copy-deadline
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 8, pp. 5-6
+:END:
+#+begin_quote
+mandatory chambers copies of all filed documents, including Ex Parte or Temporary Restraining Order documents, must be delivered to the courtesy copy boxes next to the Customer Service window, at 350 W. 1st Street, Attention: Yolanda Skipper, on the 4th floor of the U.S. Courthouse, no later than 12:00 noon the following business day.
+#+end_quote
+Deliver the required chambers copies to the specified courthouse box by noon on the next business day, prominently marked “CHAMBERS COPY.”
+
+** Lodge proposed orders and email them in Word format
+:PROPERTIES:
+:RULE_ID: proposed-orders-format
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § 9, pp. 5-6
+:END:
+#+begin_quote
+Each party filing or opposing a motion or seeking the determination of any matter shall serve and lodge a Proposed Order setting forth the relief or action sought and a brief statement of the rationale for the decision with appropriate citations.
+#+end_quote
+Serve and lodge a proposed order stating the requested relief and rationale; email it to chambers in Microsoft Word format.
+
+** Lodge continuance requests before the date and show good cause
+:PROPERTIES:
+:RULE_ID: continuance-request
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: § 11, p. 6
+:END:
+#+begin_quote
+Counsel requesting a continuance must lodge - - prior to the date to be continued - - a Proposed Stipulation and Order including a detailed declaration of the grounds for the requested continuance or extension of time.
+#+end_quote
+Lodge a proposed stipulation and order with a detailed declaration before the date to be continued; the Court requires good cause.
+
+** Do not contact chambers ex parte
+:PROPERTIES:
+:RULE_ID: no-ex-parte-chambers-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 12, p. 6
+:END:
+#+begin_quote
+Counsel shall not attempt to contact the Court or its chambers staff by telephone or by any other ex parte means, although counsel may contact the Courtroom Deputy, Yolanda Skipper, at: yolanda_skipper@cacd.uscourts.gov, with appropriate inquiries.
+#+end_quote
+Counsel may make appropriate inquiries to the courtroom deputy but must not contact the Court or chambers staff ex parte.
 
 * Verification
