@@ -1,0 +1,12 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-mendocino",
+  "robots": {"url": "https://www.mendocino.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.mendocino.courts.ca.gov/general-information/court-operations/judicial-assignments", "read": {"kind": "manual", "urls": ["https://www.mendocino.courts.ca.gov/system/files/forms-and-filings/calendar_plan.pdf"]}},
+    {"role": "court-orders-index", "url": "https://www.mendocino.courts.ca.gov/general-information/court-rules-orders", "read": {"kind": "links", "match": "/system/files/local-rules/2026-[0-9]{2}\\.pdf$"}}
+  ],
+  "ignored": [{"url": "https://www.mendocino.courts.ca.gov/system/files/local-rules/localrules.pdf", "reason": "The local rules are a separate corpus; this index separately lists the current standing orders."}],
+  "needs_browser": false,
+  "quirks": "The rules and orders index labels rescinded 2026-01 and 2026-02 orders but leaves them linked; 2026-03 is current. Order PDFs are scanned and pdftotext returns no body text. The judiciary page says eight judges and one commissioner but its 2026 assignment table names seven distinct judges and one commissioner; the eighth judge is not identified on the page and needs follow-up."
+}
