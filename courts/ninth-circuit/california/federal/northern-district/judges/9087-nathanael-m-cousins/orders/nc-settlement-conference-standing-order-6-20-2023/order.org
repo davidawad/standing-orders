@@ -17,13 +17,187 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets settlement conference scheduling and participation requirements. Parties must request remote participation within seven days of referral, and a party seeking a continuance must first confer with opposing counsel and show compelling reason. All parties and counsel must attend in person with the required settlement authority. Each party must submit and serve a settlement conference statement seven days before the conference.
 
 * Rules
+** Request remote participation within seven days of referral
+:PROPERTIES:
+:RULE_ID: remote-settlement-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: within
+:CONDITION: after settlement conference referral
+:LOCATOR: SCHEDULING
+:END:
+#+begin_quote
+Requests for conference participation by Zoom or telephone must be made within 7 days after a settlement conference referral.
+#+end_quote
+A party seeking to participate remotely must request it within seven days after referral.
+
+** Request continuance after conferring and show compelling reason
+:PROPERTIES:
+:RULE_ID: settlement-continuance-request
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: SCHEDULING
+:END:
+#+begin_quote
+A party seeking to continue a settlement conference must file a request in ECF as soon as
+possible after meeting and conferring with opposing counsel. The request must demonstrate a
+compelling reason for the continuance and state whether the opposing parties object to the
+continuance.
+#+end_quote
+A continuance request must follow a meet and confer, be filed promptly in ECF, explain the compelling reason, and state the other parties' positions.
+
+** Oppose continuance within two days
+:PROPERTIES:
+:RULE_ID: continuance-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 2
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: objection to settlement conference continuance
+:LOCATOR: SCHEDULING
+:END:
+#+begin_quote
+Any party that objects to the continuance must file an opposition in ECF within
+two days of the filing date of the request.
+#+end_quote
+An objecting party must file its opposition within two days after the continuance request is filed.
+
+** Notify courtroom deputy immediately if case settles before conference
+:PROPERTIES:
+:RULE_ID: notify-settlement-before-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: SCHEDULING
+:END:
+#+begin_quote
+Contact courtroom deputy Lili Harrell immediately if the case settles before the settlement conference.
+#+end_quote
+If the case settles before the conference, contact the courtroom deputy immediately.
+
+** Parties and counsel attend settlement conference in person
+:PROPERTIES:
+:RULE_ID: settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: PERSONS REQUIRED TO ATTEND SETTLEMENT CONFERENCE
+:END:
+#+begin_quote
+All parties and their counsel are required to attend the settlement conference in person, not by telephone.
+#+end_quote
+Every party and its counsel must attend in person.
+
+** Non-natural person representative must have unlimited settlement authority
+:PROPERTIES:
+:RULE_ID: corporate-settlement-authority
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: non-natural person party
+:LOCATOR: PERSONS REQUIRED TO ATTEND SETTLEMENT CONFERENCE
+:END:
+#+begin_quote
+Non-natural persons must be represented by a person with unlimited authority to negotiate a settlement.
+#+end_quote
+An entity must send a representative with unlimited settlement negotiation authority.
+
+** Insured party must bring carrier representative with authority to coverage limits
+:PROPERTIES:
+:RULE_ID: insured-carrier-authority
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: insured party
+:LOCATOR: PERSONS REQUIRED TO ATTEND SETTLEMENT CONFERENCE
+:END:
+#+begin_quote
+An insured party must appear with a representative of the carrier with full
+authority to negotiate up to the limits of coverage.
+#+end_quote
+An insured party must appear with a carrier representative authorized to negotiate up to the coverage limits.
+
+** Submit and serve settlement statement seven days before conference
+:PROPERTIES:
+:RULE_ID: settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: SETTLEMENT CONFERENCE STATEMENT
+:END:
+#+begin_quote
+No later than seven days prior to the conference, each party must submit a settlement conference statement via email in PDF format to ncpo@cand.uscourts.gov. Each party must also serve its statement on opposing counsel.
+#+end_quote
+Each party must email its PDF statement to chambers and serve opposing counsel no later than seven days before the conference.
+
+** Do not file settlement conference statement in ECF
+:PROPERTIES:
+:RULE_ID: settlement-statement-not-filed
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: SETTLEMENT CONFERENCE STATEMENT
+:END:
+#+begin_quote
+The statement must not be filed in ECF.
+#+end_quote
+The settlement conference statement is submitted by email and service, not filed on ECF.
+
+** Include listed information in settlement conference statement
+:PROPERTIES:
+:RULE_ID: settlement-statement-contents
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: SETTLEMENT CONFERENCE STATEMENT
+:END:
+#+begin_quote
+The statement must include:
+
+(a)    the identity of the attorney(s) and clients attending the settlement conference;
+(b)    a brief statement of the facts of the case;
+(c)    a brief statement of the claims and defenses raised, including statutory or other grounds
+       upon which the claims are founded;
+(d)    a candid evaluation of the parties’ likelihood of prevailing on the claims and defenses;
+(e)   a description of the major issues in dispute and any discrete issue that, if resolved, would
+      facilitate the resolution of the case;
+(f)   a summary of the proceedings to date;
+(g)   a listing of all pending motions;
+(h)   the relief sought;
+(i)   the party’s position on settlement, including present demands, offers, and a history of past
+      settlement discussions.
+#+end_quote
+The statement must identify attendees, summarize the case and proceedings, assess claims and defenses, identify disputed issues and requested relief, list pending motions, and describe settlement positions and history.
 
 * Verification
