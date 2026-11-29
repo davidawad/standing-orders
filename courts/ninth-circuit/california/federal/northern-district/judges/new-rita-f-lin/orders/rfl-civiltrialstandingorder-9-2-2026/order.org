@@ -17,13 +17,343 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets civil trial preparation and courtroom procedures for jury and bench trials. It specifies deadlines and formats for pretrial submissions, motions in limine, exhibits, witness and deposition designations, and trial conduct.
 
 * Rules
+** Attend final pretrial conference and meet and confer 28 days in advance
+:PROPERTIES:
+:RULE_ID: final-pretrial-conference
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Final Pretrial Conference, p. 3
+:END:
+#+begin_quote
+Lead trial counsel for each party shall attend.
+#+end_quote
+The parties should meet and confer at least 28 days before the final pretrial conference.
+
+** Upload all pretrial filings to chambers Box storage
+:PROPERTIES:
+:RULE_ID: pretrial-upload
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Pretrial Filings, p. 3
+:END:
+#+begin_quote
+All pretrial filings shall be uploaded to that link.
+#+end_quote
+Use the court's Box form, exact docket details, ECF-stamped attachments, and separate submissions for sealed documents.
+
+** Upload only unredacted sealed attachments with correct docket naming
+:PROPERTIES:
+:RULE_ID: sealed-pretrial-upload
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Pretrial Filings, pp. 3-4
+:END:
+#+begin_quote
+only the unredacted versions of the attachments should be uploaded to Box.com.
+#+end_quote
+Name files with both redacted and unredacted docket numbers and organize attachments in logical order.
+
+** File up to nine supplemental juror questions 21 days before pretrial conference
+:PROPERTIES:
+:RULE_ID: juror-questionnaire-questions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Pretrial Filings, p. 4
+:END:
+#+begin_quote
+the parties should propose nine other questions.
+#+end_quote
+File the questions on the docket and email Word format without argument.
+
+** File joint proposed jury instructions 21 days before pretrial conference
+:PROPERTIES:
+:RULE_ID: proposed-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Pretrial Filings, pp. 4-5
+:END:
+#+begin_quote
+The parties shall file a joint set of proposed jury instructions, arranged in the order the parties propose the Court give the instructions.
+#+end_quote
+Use Ninth Circuit model instructions where possible and identify modifications with highlighting or tracked changes.
+
+** Label agreed and disputed instructions and explain disputes
+:PROPERTIES:
+:RULE_ID: instruction-labels
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Pretrial Filings, pp. 5-6
+:END:
+#+begin_quote
+Instructions upon which the parties agree shall be identified as “Stipulated Instruction No. ____ Re ___________,” with the blanks filled in as appropriate.
+#+end_quote
+Provide competing versions of disputed instructions with the same number and explain disputes as the order directs.
+
+** File joint pretrial conference statement with specified contents
+:PROPERTIES:
+:RULE_ID: joint-pretrial-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: Pretrial Filings, pp. 6-8
+:END:
+#+begin_quote
+The parties shall file a Joint Pretrial Conference Statement that contains the following:
+#+end_quote
+Include remaining claims, relief, facts, witnesses and testimony topics, and any narrowly supported request to seal trial testimony.
+
+** Limit motions in limine to ten per party
+:PROPERTIES:
+:RULE_ID: limine-count
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: Pretrial Filings, p. 8
+:END:
+#+begin_quote
+each party is limited to bringing ten motions in limine.
+#+end_quote
+Each motion addresses one topic; seek relief from the limit at least 35 days before the pretrial conference.
+
+** Limit motions in limine to five pages and do not file replies
+:PROPERTIES:
+:RULE_ID: limine-brief-limit
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: Pretrial Filings, p. 8
+:END:
+#+begin_quote
+The memoranda in support of and in opposition to each motion in limine shall be no longer than five pages.
+#+end_quote
+The moving party may not file a reply brief.
+
+** Serve motions in limine 28 days and oppositions 21 days before pretrial conference
+:PROPERTIES:
+:RULE_ID: limine-briefing-schedule
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: Pretrial Filings, pp. 8-9
+:END:
+#+begin_quote
+At least 28 calendar days before the final pretrial conference, the moving party shall serve, but not file, the opening brief.
+#+end_quote
+Serve opposition 21 days before and file the paired motion and opposition at least 14 days before the conference.
+
+** Count Daubert motions toward ten-motion limit
+:PROPERTIES:
+:RULE_ID: daubert-limine-limit
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Pretrial Filings, p. 9
+:END:
+#+begin_quote
+Daubert motions may be noticed for the pre-trial conference and will count toward the ten-motion limit.
+#+end_quote
+Use the same process, with ten-page opening and opposition briefs.
+
+** File joint involved-individuals list seven days before pretrial conference
+:PROPERTIES:
+:RULE_ID: involved-individuals-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Pretrial Filings, p. 9
+:END:
+#+begin_quote
+The parties shall jointly file, and send in Word format to rflpo@cand.uscourts.gov, a list of people involved in the case.
+#+end_quote
+List counsel, legal team at counsel table, parties, potential witnesses, and other significantly involved people alphabetically by last name.
+
+** File joint exhibit list in required table without boilerplate objections
+:PROPERTIES:
+:RULE_ID: joint-exhibit-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:VALUE: 7
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Pretrial Filings, p. 10
+:END:
+#+begin_quote
+The parties shall file a joint exhibit list in tabular form with the following columns:
+#+end_quote
+List description, purpose, sponsoring witness, objections, responses, and a court-use column; blanket objections are disregarded.
+
+** Send trial exhibits to chambers five days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibit-upload
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Exhibits, p. 11
+:END:
+#+begin_quote
+No later than 5 days before trial, the parties shall send exhibits to Judge Lin’s chambers’ Box.com storage.
+#+end_quote
+Upload each exhibit as a separate sequentially named file.
+
+** Number exhibits sequentially and mark each document only once
+:PROPERTIES:
+:RULE_ID: exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: Exhibits, p. 11
+:END:
+#+begin_quote
+Exhibits shall be sequentially numbered (not lettered).
+#+end_quote
+Do not re-mark the same document; different versions require separate numbers.
+
+** Announce exhibit number and confer daily about admitted exhibits
+:PROPERTIES:
+:RULE_ID: announce-and-track-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits, p. 12
+:END:
+#+begin_quote
+The parties must clearly announce the number of any exhibit used during the proceedings, even if it has already been admitted.
+#+end_quote
+Confer with each other and the deputy at each day's end about evidence and limitations.
+
+** Provide agreed transcript for audio or video exhibit by offer date
+:PROPERTIES:
+:RULE_ID: audio-video-transcript
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits, p. 12
+:END:
+#+begin_quote
+The parties must provide agreed-upon written transcripts of the content of any audio or video exhibit to be used at trial.
+#+end_quote
+Without an agreed transcript by the day offered, the exhibit cannot be admitted.
+
+** File deposition designations and objections seven days before trial
+:PROPERTIES:
+:RULE_ID: deposition-designations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Deposition and Discovery Designations, p. 13
+:END:
+#+begin_quote
+no later than 7 days before trial begins, the parties shall jointly file all designations of deposition testimony or other discovery it wishes to offer
+#+end_quote
+Attach excerpts and counter-designations or objections, and email the Word chart with a blank court-ruling column.
+
+** Arrange daily transcript 14 days before trial
+:PROPERTIES:
+:RULE_ID: daily-transcript
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Pretrial Arrangements, p. 13
+:END:
+#+begin_quote
+Should a daily transcript and/or real-time reporting be desired, the parties shall make arrangements with the Supervisor of the Court Reporting Services, at (415) 522-2079, at least 14 days before the trial date.
+#+end_quote
+Arrange the reporting in advance if desired.
+
+** Exchange witness list and direct exhibits at close of trial day
+:PROPERTIES:
+:RULE_ID: next-day-witness-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Witnesses, pp. 16-17
+:END:
+#+begin_quote
+At the close of each trial day, the parties shall exchange a list of witnesses for the next two full court days
+#+end_quote
+Within 24 hours, exchange objections and cross-examination exhibits.
+
+** Do not use speaking objections and limit trial argument on objections
+:PROPERTIES:
+:RULE_ID: trial-objections
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: Objections, p. 15
+:END:
+#+begin_quote
+Speaking objections are strictly forbidden.
+#+end_quote
+State only legal grounds and withhold further comment unless the court requests it.
 
 * Verification
