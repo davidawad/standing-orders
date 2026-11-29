@@ -17,13 +17,265 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The supplement requires trial briefs, joint pretrial stipulations, witness declarations, and timely exhibit and objection submissions. It sets specific deadlines for each side’s evidence, exhibit email and lodging, discovery excerpts, and pretrial meet-and-confers. Trial continuances require good cause and a noticed motion; plaintiff’s counsel must report trial status shortly before trial.
 
 * Rules
+** File trial briefs at least 14 days before trial and deliver the judge’s copy on the filing date
+:PROPERTIES:
+:RULE_ID: trial-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+Trial briefs must be filed at least fourteen (14) calendar days before trial.
+#+end_quote
+File trial briefs at least 14 calendar days before trial and deliver the judge’s copy the same day.
+
+** Do not file additional trial briefs unless requested by the court
+:PROPERTIES:
+:RULE_ID: no-additional-trial-briefs
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CONDITION: unless specifically requested by the court
+:LOCATOR: § I, p. 1
+:END:
+#+begin_quote
+Unless specifically requested by the court, no additional trial briefs will be considered.
+#+end_quote
+Additional trial briefs will not be considered unless the court requests them.
+
+** File a joint pretrial stipulation 14 days before the pretrial conference or trial
+:PROPERTIES:
+:RULE_ID: joint-pretrial-stipulation-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 14
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: if no pretrial conference is ordered, deadline runs before trial
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+the parties must prepare and file a written joint pretrial stipulation pursuant to Local Bankruptcy Rule (“LBR”) 7016-1(b) through (f), not later than fourteen days before the pretrial conference (if one is ordered) or the trial date.
+#+end_quote
+File the joint stipulation 14 days before the conference, or before trial if no conference is set; deliver the judge’s copy on the filing date.
+
+** Meet and confer 28 days before the pretrial conference or 35 days before trial
+:PROPERTIES:
+:RULE_ID: pretrial-evidence-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:CONDITION: if no pretrial conference is ordered, meet and confer 35 days before trial
+:LOCATOR: § II, p. 1
+:END:
+#+begin_quote
+the parties must meet and confer not later than twenty-eight days before the pretrial conference (if one is ordered) or thirty-five days before the trial date (if no pretrial conference is ordered)
+#+end_quote
+Confer about authenticity and admissibility by the applicable 28-day or 35-day deadline and make good-faith efforts to resolve evidentiary issues.
+
+** Present direct testimony through admissible sworn declarations with separately numbered statements
+:PROPERTIES:
+:RULE_ID: direct-testimony-declarations
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § III.A, p. 2
+:END:
+#+begin_quote
+each party must present the direct testimony of all of its witnesses, including expert witnesses, through the declarations of said witnesses, under penalty of perjury
+#+end_quote
+Declarations must set out the direct testimony and separately number each statement of fact or opinion, limited to admissible matters.
+
+** Present cross-examination, rebuttal, surrebuttal, and appropriate impeachment by live testimony
+:PROPERTIES:
+:RULE_ID: live-cross-rebuttal-and-impeachment
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § III.B, p. 2
+:END:
+#+begin_quote
+All cross-examination, rebuttal, surrebuttal and appropriate impeachment evidence must be given by live testimony.
+#+end_quote
+Cross-examination, rebuttal, surrebuttal, and appropriate impeachment must be live; a party’s oral direct testimony is otherwise limited to rebuttal or testimony specifically requested by the court.
+
+** Ensure a declaration witness attends trial and is available for cross-examination
+:PROPERTIES:
+:RULE_ID: declaration-witness-attendance
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: party offers a witness declaration
+:LOCATOR: § III.F, p. 2
+:END:
+#+begin_quote
+The declaration of a witness for a party will be admissible at trial, subject to timely objections, only if the declarant is present at trial and subject to cross-examination.
+#+end_quote
+A witness declaration is admissible only if its declarant attends trial and is available for cross-examination.
+
+** File plaintiff’s case-in-chief declarations and exhibits 28 days before trial
+:PROPERTIES:
+:RULE_ID: plaintiff-evidence-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: trial
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.A, p. 3
+:END:
+#+begin_quote
+Plaintiff must file and submit to opposing counsel all declarations and exhibits comprising plaintiff’s case in chief not later than twenty-eight days before the trial date.
+#+end_quote
+File and serve plaintiff’s case-in-chief declarations and exhibits by the 28-day deadline and provide the judge’s copy on the same date.
+
+** Submit defendant’s evidence and objections to plaintiff’s evidence 21 days before trial
+:PROPERTIES:
+:RULE_ID: defendant-evidence-and-objections-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.B, p. 3
+:END:
+#+begin_quote
+Defendant must submit to opposing counsel all declarations and exhibits comprising the defendant’s case, together with any written objections to the admission of any of plaintiff’s exhibits or to the testimony contained in any of plaintiff’s witness declarations, not later than twenty-one (21) days before the trial date.
+#+end_quote
+Submit defense declarations and exhibits and objections to plaintiff’s evidence at least 21 days before trial.
+
+** Submit plaintiff’s objections to defendant’s evidence 14 days before trial
+:PROPERTIES:
+:RULE_ID: plaintiff-objections-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: trial
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.C, p. 3
+:END:
+#+begin_quote
+Plaintiff must submit to opposing counsel any written objections to the admission of any of defendant’s exhibits or to the testimony contained in any of defendant’s witness declarations not later than fourteen (14) days before the trial date.
+#+end_quote
+Submit plaintiff’s written objections to defense exhibits and declarations at least 14 days before trial.
+
+** Email trial exhibits to chambers and the other parties seven days before trial
+:PROPERTIES:
+:RULE_ID: email-exhibits-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.E, p. 3
+:END:
+#+begin_quote
+not later than seven days before the trial date, all exhibits must be emailed to the Court (Chambers_MPerryIsaacson@cacb.uscourts.gov) and, if they have not done so already, to all other parties.
+#+end_quote
+Email all exhibits as separate PDF files named for their assigned exhibit number or letter at least seven days before trial.
+
+** Lodge exhibit binders with the courtroom deputy seven days before trial
+:PROPERTIES:
+:RULE_ID: lodge-exhibit-binders-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § V.F, p. 3
+:END:
+#+begin_quote
+Each party must lodge sufficient copies for all parties, the witness stand, and the court recorder.
+#+end_quote
+Lodge the exhibit binders with sufficient copies at least seven days before trial.
+
+** File non-impeachment discovery excerpts by the applicable evidence deadline
+:PROPERTIES:
+:RULE_ID: discovery-excerpts-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: excerpts are offered other than for impeachment or rebuttal
+:LOCATOR: § VI.A–B, p. 4
+:END:
+#+begin_quote
+Excerpts from interrogatories, requests for admissions, or other discovery documents to be offered at trial, other than those to be used for impeachment or rebuttal, must be filed pursuant to LBR 7026-2(c)
+#+end_quote
+File non-impeachment discovery excerpts by the relevant evidence deadline; deposition excerpts require the original transcript and marked excerpts.
+
+** Seek a trial continuance by noticed motion supported by good cause and competent evidence
+:PROPERTIES:
+:RULE_ID: trial-continuance-good-cause
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: good cause
+:LOCATOR: § VII, p. 4
+:END:
+#+begin_quote
+Trial dates are not continued or vacated absent good cause, on noticed motion, supported by competent evidence.
+#+end_quote
+A trial continuance requires good cause, a noticed motion, and competent evidence.
+
+** Plaintiff’s counsel must report trial status five days before trial
+:PROPERTIES:
+:RULE_ID: plaintiff-trial-status-call
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § VIII, p. 4
+:END:
+#+begin_quote
+Not later than five (5) calendar days before the trial date, counsel for Plaintiff must telephone the Courtroom Deputy at (951)-774-1021
+#+end_quote
+Plaintiff’s counsel must report whether trial will proceed, settlement likelihood, time estimates, and other relevant information five calendar days before trial.
 
 * Verification
