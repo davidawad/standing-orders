@@ -17,13 +17,84 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The model order restricts public access to a document containing personal identifiers and requires the filer to submit an identical redacted replacement within seven days.
+
 
 * Rules
+** Restrict public access to original document
+:PROPERTIES:
+:RULE_ID: restrict-original
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Order ¶ 1
+:END:
+#+begin_quote
+Upon entry of this Order, the Clerk of Court shall restrict public access to the original document.
+#+end_quote
+The clerk restricts public access when the order enters.
+
+** Ref file redacted original within seven days
+:PROPERTIES:
+:RULE_ID: redacted-refiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Order ¶ 2
+:END:
+#+begin_quote
+The filer of the original document shall re-file the original document with all personal identifiers redacted as required by Fed. R. Bankr. P 9037 within seven (7) days of the entry of this order.
+#+end_quote
+The original filer must submit the redacted version within seven days.
+
+** Do not seek action on restricted original before redacted filing
+:PROPERTIES:
+:RULE_ID: no-action-before-redacted
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Order ¶ 2
+:END:
+#+begin_quote
+The Court will not take any requested action on the restricted original document unless and until a properly redacted document is filed with the Court.
+#+end_quote
+The court will not act on the original until the redacted replacement is filed.
+
+** Make replacement identical except for redactions
+:PROPERTIES:
+:RULE_ID: identical-replacement
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Order ¶ 3
+:END:
+#+begin_quote
+The replacement document shall be identical to the original document it replaces, except for the redacted information.
+#+end_quote
+Change only the redacted information.
+
+** Notify parties who received original document
+:PROPERTIES:
+:RULE_ID: notice-of-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Order, notice
+:END:
+#+begin_quote
+MOVANT TO NOTIFY ALL PARTIES RECEIVING THE ORIGINAL DOCUMENT OF THE ENTRY OF THIS ORDER
+#+end_quote
+Notify all recipients of the original document.
 
 * Verification

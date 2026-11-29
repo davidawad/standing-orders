@@ -17,13 +17,56 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The model order requires the original claim filer to replace a claim with a redacted identical copy within seven days and preserves specified access rights.
+
 
 * Rules
+** Ref file redacted claim within seven days
+:PROPERTIES:
+:RULE_ID: claim-refiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:LOCATOR: Order ¶ 1
+:END:
+#+begin_quote
+The Claim shall be refiled by the original filer within seven (7) days of the entry of this order
+#+end_quote
+The original filer must refile the redacted claim within seven days.
+
+** Make replacement claim identical except for redactions
+:PROPERTIES:
+:RULE_ID: claim-identical-replacement
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: objection-to-claim
+:LOCATOR: Order ¶ 1
+:END:
+#+begin_quote
+shall be identical to the original document it replaces, with the exception of the redacted information required by Fed. R. Bankr. P 9037.
+#+end_quote
+Change only the required redactions.
+
+** Notify parties who received original claim
+:PROPERTIES:
+:RULE_ID: claim-notice
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: Order, notice
+:END:
+#+begin_quote
+MOVANT TO NOTIFY ALL PARTIES RECEIVING THE ORIGINAL DOCUMENT OF THE ENTRY OF THIS ORDER
+#+end_quote
+Notify all original recipients when the order enters.
 
 * Verification
