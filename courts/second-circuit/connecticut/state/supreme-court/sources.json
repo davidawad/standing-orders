@@ -1,0 +1,80 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "conn",
+  "robots": {
+    "url": "https://www.jud.ct.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.jud.ct.gov/external/supapp/supjustices.htm",
+      "read": {
+        "kind": "links",
+        "match": "/external/supapp/[^/]*[Jj]ustice[^/]*\\.html?$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-raheem-l-mullins",
+      "url": "https://www.jud.ct.gov/external/supapp/justice_Mullins.htm",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-andrew-j-mcdonald",
+      "url": "https://www.jud.ct.gov/external/supapp/justice_mcdonald.html",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gregory-t-dauria",
+      "url": "https://www.jud.ct.gov/external/supapp/justice_D'Auria.html",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-steven-d-ecker",
+      "url": "https://www.jud.ct.gov/external/supapp/justiceEcker.html",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nora-r-dannehy",
+      "url": "https://www.jud.ct.gov/external/supapp/justice_dannehy.htm",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-h-bright-jr",
+      "url": "https://www.jud.ct.gov/external/supapp/justiceBright.html",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-melanie-l-cradle",
+      "url": "https://www.jud.ct.gov/external/supapp/SupJustice_cradle.htm",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.jud.ct.gov/supremecourt/",
+      "read": {
+        "kind": "links",
+        "match": "\\.[Pp][Dd][Ff]$"
+      }
+    }
+  ],
+  "ignored": [
+    {"url": "https://jud.ct.gov/WebDocs/2026/WC000000014338.PDF", "reason": "case-specific order in SC 250398 (generative AI), not a standing order"},
+    {"url": "https://www.jud.ct.gov/HomePDFs/GreensteinOrder.pdf", "reason": "case-specific hearing notice (SC 21291)"},
+    {"url": "https://jud.ct.gov/WebDocs/2026/WC000000014336.PDF", "reason": "case-specific order (SC 21291)"},
+    {"url": "https://jud.ct.gov/WebDocs/2026/WC000000014328.PDF", "reason": "case-specific order re attorney sanctions (SC 250160, SC 21183, SC 250164, SC 21184)"},
+    {"url": "https://www.jud.ct.gov/LegalResources/Docs/LJDocs/Misc/2026/29/pblj_8803.pdf", "reason": "Practice Book rule amendments, not a standing order"},
+    {"url": "https://www.jud.ct.gov/homepdfs/DocketsAssignmentDates2026-2027CourtYr.pdf", "reason": "administrative docket posting dates"}
+  ],
+  "needs_browser": false,
+  "quirks": "Roster was stale: 5 former justices (Eveleigh, Palmer, Rogers, Vertefeuille, Zarella) marked left; 7 sitting justices added from supjustices.htm. Bio pages checked 2026-11-29 for standing orders: none published. Site returns 404 on guessed judge paths and 403 on /directory/ to plain fetches; the judges list is at /external/supapp/supjustices.htm. Robots.txt disallows named AI crawlers (GPTBot, ClaudeBot, anthropic-ai and others); this one-time pass ran under David's documented override of 2026-11-29. Judges' bio pages have no link-based order list, so judge-page reads are manual with no URLs."
+}
