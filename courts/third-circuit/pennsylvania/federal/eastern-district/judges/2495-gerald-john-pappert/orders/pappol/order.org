@@ -17,13 +17,420 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The order requires disclosure and citation verification when generative AI is used in filings, limits direct communications with chambers, and sets procedures for civil and criminal cases. Counsel must meet and confer before discovery disputes, follow scheduling-order dates, and comply with stated limits and submission requirements for motions, trial, and sentencing.
+
 * Rules
+
+** Disclose generative AI use
+:PROPERTIES:
+:RULE_ID: genai-disclosure
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+Any attorney or pro se party who uses generative artificial intelligence (“A.I.”) to prepare any complaint, answer, motion, brief or other paper filed with the Court shall: (1) disclose that generative artificial intelligence was used to prepare the filing;
+#+end_quote
+Disclose AI use in a filed paper.
+
+** Identify AI-generated portions and tool
+:PROPERTIES:
+:RULE_ID: genai-content-identification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+identify precisely what portion or portions of the document contain the generated content; (3) identify the specific tool used and how it was used;
+#+end_quote
+Identify generated portions and the tool and its use.
+
+** Certify citations were checked
+:PROPERTIES:
+:RULE_ID: genai-citation-certification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+certify that each any every citation to the law or the record in the filing was verified as accurate in accordance with the obligations set forth in Rule 11 of the Federal Rules of Civil Procedure.
+#+end_quote
+Certify verification of every legal and record citation.
+
+** No direct law-clerk communications
+:PROPERTIES:
+:RULE_ID: law-clerk-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Direct communication with law clerks is prohibited.
+#+end_quote
+Do not communicate directly with law clerks.
+
+** No cell phones on court conferences
+:PROPERTIES:
+:RULE_ID: cell-phone-conference
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Counsel may not use cell phones on any telephone conferences with the Court.
+#+end_quote
+Do not use cell phones during telephone conferences.
+
+** Movant initiates civil conference call
+:PROPERTIES:
+:RULE_ID: civil-conference-initiator
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: I.C
+:END:
+#+begin_quote
+In a civil case, counsel for the moving party will be responsible for initiating the telephone conference and contacting Judge Pappert through his Civil Deputy Clerk after all parties are present on the call.
+#+end_quote
+The moving party initiates the call after all parties join.
+
+** Use court pro hac vice form
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-form
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-for-leave
+:LOCATOR: I.E
+:END:
+#+begin_quote
+Counsel seeking admission pro hac vice should use the form available on the Courts website at https://www.paed.uscourts.gov/forms/forms-miscellaneous.
+#+end_quote
+Use the court’s designated form.
+
+** Fee required for pro hac vice
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-fee
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-for-leave
+ :PROPOSED_TOPIC: pro-hac-vice-admissions
+:LOCATOR: I.E
+:END:
+#+begin_quote
+Judge Pappert will deny pro hac vice motions for which no fee is submitted.
+#+end_quote
+Submit the required fee with the motion.
+
+** CM/ECF registration within seven days
+:PROPERTIES:
+:RULE_ID: pro-hac-registration-seven-days
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+ :PROPOSED_TOPIC: cmecf-registration
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: I.E
+:END:
+#+begin_quote
+Any lawyer admitted pro hac vice must register for the Court’s CM/ECF system within seven days of the Order.
+#+end_quote
+Register within seven days after the order.
+
+** Joint Rule 26(f) report before conference
+:PROPERTIES:
+:RULE_ID: rule26f-report
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+ :VALUE: 3
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: II.A
+:END:
+#+begin_quote
+At least three business days prior to the pretrial conference, counsel must submit to chambers a joint report of the Rule 26(f) meeting with a proposed discovery plan.
+#+end_quote
+Submit the joint report and plan at least three business days before the conference.
+
+** Lead trial counsel attends Rule 16
+:PROPERTIES:
+:RULE_ID: lead-counsel-attend
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: II.A
+:END:
+#+begin_quote
+Lead trial counsel must attend the Rule 16 conference.
+#+end_quote
+Lead trial counsel must attend.
+
+** Extensions require compelling reason
+:PROPERTIES:
+:RULE_ID: extension-compelling-reason
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Parties are expected to adhere to all dates contained in the Scheduling Order unless there is a compelling reason to justify a change.
+#+end_quote
+Keep scheduling-order dates absent a compelling reason.
+
+** Proportional discovery
+:PROPERTIES:
+:RULE_ID: discovery-proportional
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C.2
+:END:
+#+begin_quote
+Discovery must be proportional to the needs of the case and should focus specifically on obtaining information truly necessary to resolve the litigation.
+#+end_quote
+Limit discovery to what is proportional and necessary.
+
+** Try to resolve disputes first
+:PROPERTIES:
+:RULE_ID: discovery-conferral
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C.2
+:END:
+#+begin_quote
+The parties, however, shall make a reasonable effort to resolve discovery disputes before seeking Court intervention.
+#+end_quote
+Make reasonable efforts to resolve disputes before seeking the Court’s help.
+
+** Discovery motion five-page limit
+:PROPERTIES:
+:RULE_ID: discovery-motion-five-pages
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+ :VALUE: 5
+:UNIT: pages
+:LOCATOR: II.C.2
+:END:
+#+begin_quote
+the motion and any supporting memorandum, together, shall not exceed 5 pages of double-spaced 12-point font.
+#+end_quote
+The motion and memo together may not exceed five pages.
+
+** Discovery response deadline
+:PROPERTIES:
+:RULE_ID: discovery-response-five-days
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+ :VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: II.C.2
+:END:
+#+begin_quote
+The responding party may file a response within 5 days, also limited to 5 pages of double-spaced 12-point font.
+#+end_quote
+A response may be filed within five days and is limited to five pages.
+
+** Protective order requires good cause
+:PROPERTIES:
+:RULE_ID: protective-order-good-cause
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C.3
+:END:
+#+begin_quote
+The Court will approve protective orders, confidentiality agreements and stipulated protective orders, where absolutely necessary and for good cause shown.
+#+end_quote
+Use protective agreements only when necessary and supported by good cause.
+
+** Consolidate grounds in one motion
+:PROPERTIES:
+:RULE_ID: motion-single-comprehensive
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: II.D.1
+:END:
+#+begin_quote
+All grounds for relief should be set forth in a single, comprehensive motion.
+#+end_quote
+Include all grounds for relief in one motion.
+
+** Brief page limit
+:PROPERTIES:
+:RULE_ID: brief-limit-25
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+ :VALUE: 25
+:UNIT: pages
+:LOCATOR: II.D.3
+:END:
+#+begin_quote
+any brief or memorandum filed in support of or in opposition to a motion must be limited to 25 pages of double-spaced 12-point font, excluding the table of contents, table of authorities, and any attachments or exhibits.
+#+end_quote
+Supporting and opposing briefs are limited to 25 pages with listed exclusions.
+
+** Reply deadline and limit
+:PROPERTIES:
+:RULE_ID: reply-seven-days
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: II.D.3
+:END:
+#+begin_quote
+Reply briefs are permitted, except for motions in limine. See Section II. I. 7. Reply briefs must be filed within seven days of the date that a non-moving party files its opposition brief, may not exceed ten pages, and must be limited to issues newly raised in the opposing party’s response.
+#+end_quote
+Replies are due in seven days, at most ten pages, and limited to new issues; they are unavailable for motions in limine.
+
+** Surreply requires leave
+:PROPERTIES:
+:RULE_ID: surreply-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D.3
+:END:
+#+begin_quote
+Sur-reply briefs are not permitted unless leave to file is granted upon motion of a party.
+#+end_quote
+Obtain leave by motion before filing a surreply.
+
+** Joint voir dire questions due
+:PROPERTIES:
+:RULE_ID: voir-dire-questions-seven-days
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: II.I.4
+:END:
+#+begin_quote
+Counsel should submit one unified and agreed upon set of voir dire questions in writing seven days before the trial date.
+#+end_quote
+Submit agreed written voir dire questions seven days before trial.
+
+** Motions in limine briefing limit
+:PROPERTIES:
+:RULE_ID: limine-five-pages
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:LOCATOR: II.I.7
+:END:
+#+begin_quote
+Any brief or memorandum filed in support of or in opposition to a motion in limine must be limited to 5 pages of double-spaced 12-point font.
+#+end_quote
+Limit motion in limine briefing to five pages.
+
+** No reply briefs on motions in limine
+:PROPERTIES:
+:RULE_ID: limine-no-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: II.I.7
+:END:
+#+begin_quote
+Reply briefs are not permitted.
+#+end_quote
+No reply brief may be filed.
+
+** Joint exhibit book
+:PROPERTIES:
+:RULE_ID: joint-exhibit-book
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.I.13
+:END:
+#+begin_quote
+In civil cases, the parties will prepare one joint exhibit book with all exhibits that counsel may use at trial.
+#+end_quote
+Prepare one joint exhibit book for trial.
+
+** Remain near courthouse during deliberations
+:PROPERTIES:
+:RULE_ID: jury-deliberation-ten-minutes
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II.J.4
+:END:
+#+begin_quote
+Unless excused by the Court, counsel must remain in the general vicinity of the courthouse and be available on ten minutes’ notice during jury deliberations.
+#+end_quote
+Remain nearby and available within ten minutes, unless excused.
+
+** Sentencing memoranda per notice
+:PROPERTIES:
+:RULE_ID: sentencing-report
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:LOCATOR: III.D
+:END:
+#+begin_quote
+Judge Pappert requires the parties to submit objections to the Pre-Sentence Investigation Report and sentencing memoranda in accordance with the Notice of Sentencing, which will be issued shortly after the entry of a guilty plea or conviction.
+#+end_quote
+Submit objections and sentencing memoranda under the Notice of Sentencing.
+
 
 * Verification
