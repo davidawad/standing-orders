@@ -1,0 +1,17 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-butte",
+  "robots": {"url": "https://www.butte.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.butte.courts.ca.gov/general-information/judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "orders-index", "url": "https://www.butte.courts.ca.gov/forms-filing/local-rules-and-forms", "read": {"kind": "links", "match": "local-rules-january-2026-final-edit_san\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.butte.courts.ca.gov/forms-filing/local-rules-and-forms", "read": {"kind": "links", "match": "local-rules-january-2026-final-edit_san\\.pdf$"}}
+  ],
+  "ignored": [
+    {"url": "https://www.butte.courts.ca.gov/system/files/general/bcsc-2026-ao-01-order-2026-court-assignments.pdf", "reason": "2026 department and case-assignment order used to confirm current judges; administrative assignment order, not a standing practice order."},
+    {"url": "https://www.butte.courts.ca.gov/divisions/appeals", "reason": "Appeals page points to Appellate Division rules in the local-rules PDF; no additional judge procedures or appellate orders are linked."},
+    {"url": "https://www.butte.courts.ca.gov/forms-filing/local-rules-and-forms", "reason": "Other links on this index are local forms; the single full local-rules PDF is fetched as the court-wide practice document."}
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments links the current department assignments as a scanned PDF order; it names 11 judges and two commissioners. Only the judges are rostered. The same Local Rules and Forms page links the current full local-rules PDF, including Local Rule 22 on appellate division procedure; the many linked forms are not separate orders. No individual judge procedure pages or published chambers orders were found. The assignment order is administrative and should not be fetched as a practice order."
+}
