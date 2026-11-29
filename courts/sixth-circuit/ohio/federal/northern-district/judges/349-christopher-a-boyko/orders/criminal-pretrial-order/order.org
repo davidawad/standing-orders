@@ -17,13 +17,283 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This order sets criminal plea, discovery-notice, motion, and trial-document deadlines. It also addresses courtroom technology, exhibit exchange and marking, and written continuance requests.
+
 * Rules
+** Complete plea agreement no later than one day before trial
+:PROPERTIES:
+:RULE_ID: boyko-crim-plea-deadline
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+the Court will not accept a plea agreement which is submitted later than one day prior to the trial date.
+#+end_quote
+Complete plea agreement no later than one day before trial.
+
+** Immediately report failure to provide discovery in writing
+:PROPERTIES:
+:RULE_ID: boyko-crim-discovery-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Counsel shall immediately notify the Court in writing of any failure to provide discovery material.
+#+end_quote
+Immediately report failure to provide discovery in writing.
+
+** File pretrial motions 14 days before final pretrial and opposition seven days before
+:PROPERTIES:
+:RULE_ID: boyko-crim-pretrial-motions
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Pretrial motions, including motions to suppress, shall be filed on or before , (14 days prior to final pretrial). Briefs In Opposition shall be filed on or before ,( 7 days prior to final pretrial).
+#+end_quote
+File pretrial motions 14 days before final pretrial and opposition seven days before.
+
+** State substantial foundation for each motion
+:PROPERTIES:
+:RULE_ID: boyko-crim-motion-foundation
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Every motion filed shall be supported by a substantial foundation, explicitly stated pursuant to Local Rule 12.1.
+#+end_quote
+State substantial foundation for each motion.
+
+** Government responds in writing to suppression motions
+:PROPERTIES:
+:RULE_ID: boyko-crim-suppression-response
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: opposition-brief
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Counsel for Government shall respond in writing to a motion to suppress.
+#+end_quote
+Government responds in writing to suppression motions.
+
+** Submit all trial documents by 4 p.m. two working days before final pretrial
+:PROPERTIES:
+:RULE_ID: boyko-crim-trial-documents
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The following trial documents shall be submitted to the Court not later than 4:00 p.m., two working days prior to the final pretrial.
+#+end_quote
+Submit all trial documents by 4 p.m. two working days before final pretrial.
+
+** Confer and submit signed written stipulations
+:PROPERTIES:
+:RULE_ID: boyko-crim-stipulations
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: joint-statement
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Counsel for the parties are directed to confer in person, agree upon stipulations, and reduce them to writing.
+#+end_quote
+Confer and submit signed written stipulations.
+
+** Confer and submit complete jury instructions and support disputes
+:PROPERTIES:
+:RULE_ID: boyko-crim-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Counsel for the parties shall confer in person and, to the extent possible, agree upon and submit to the court a complete set of jury instructions.
+#+end_quote
+Confer and submit complete jury instructions and support disputes.
+
+** Submit written voir dire questions
+:PROPERTIES:
+:RULE_ID: boyko-crim-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Counsel for the parties shall submit to the Court, in writing, a list of voir dire questions.
+#+end_quote
+Submit written voir dire questions.
+
+** Submit supported memoranda on anticipated trial issues
+:PROPERTIES:
+:RULE_ID: boyko-crim-legal-brief
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Counsel for the parties shall submit to the Court appropriate memoranda, with citations to legal authority, in support of evidentiary questions and any other legal issues which may reasonably be anticipated to arise at trial.
+#+end_quote
+Submit supported memoranda on anticipated trial issues.
+
+** Submit estimated trial length
+:PROPERTIES:
+:RULE_ID: boyko-crim-estimate
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Counsel for the parties shall submit to the Court an estimate of the length of trial.
+#+end_quote
+Submit estimated trial length.
+
+** Arrange courtroom technology help three business days before trial
+:PROPERTIES:
+:RULE_ID: boyko-crim-tech-help
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Any counsel requesting assistance on the use of the equipment shall make arrangements with the staff no later than three business days prior to trial.
+#+end_quote
+Arrange courtroom technology help three business days before trial.
+
+** Exchange demonstratives two days before trial
+:PROPERTIES:
+:RULE_ID: boyko-crim-demonstratives
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+Counsel shall exchange demonstrative evidence, such as models or sketches, no later than two days prior to the date of trial.
+#+end_quote
+Exchange demonstratives two days before trial.
+
+** Mark exhibits according to Local Rule 23.2
+:PROPERTIES:
+:RULE_ID: boyko-crim-mark-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+All exhibits must be marked before trial in accordance with Local Rule 23.2.
+#+end_quote
+Mark exhibits according to Local Rule 23.2.
+
+** Submit indexed binder of trial exhibits by trial morning
+:PROPERTIES:
+:RULE_ID: boyko-crim-court-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+One copy of all trial exhibits shall be submitted to the Court in a binder, along with an index of the exhibits, not later than the morning of the trial.
+#+end_quote
+Submit indexed binder of trial exhibits by trial morning.
+
+** Get ruling admitting exhibits before showing them to jury
+:PROPERTIES:
+:RULE_ID: boyko-crim-exhibit-approval
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+counsel must have received a prior ruling of the court that the exhibits are admissible.
+#+end_quote
+Get ruling admitting exhibits before showing them to jury.
+
+** Seek continuance by written motion stating reason
+:PROPERTIES:
+:RULE_ID: boyko-crim-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 4
+:END:
+#+begin_quote
+The Court will not grant a continuance of a trial or hearing without a written motion stating the reason for the continuance.
+#+end_quote
+Seek continuance by written motion stating reason.
+
+** Attach conflicting assignment to continuance motion
+:PROPERTIES:
+:RULE_ID: boyko-crim-conflict-assignment
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: p. 4
+:END:
+#+begin_quote
+The Court will not consider any motion for a continuance due to a conflict of trial assignment dates unless a copy of the conflicting assignment is attached thereto.
+#+end_quote
+Attach conflicting assignment to continuance motion.
+
 
 * Verification
