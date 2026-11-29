@@ -17,68 +17,167 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This order governs criminal cases before Judge Donato, including continuances, chambers copies, sealed filings, and change-of-plea submissions. Counsel must file a proposed order before seeking a continuance and deliver plea documents by the day-before deadline.
+The order sets the criminal motion calendar and procedures for placing in-custody matters and continuances on the calendar. It requires chambers copies, advance delivery of plea materials, compliance with criminal discovery rules, and timely filing and service of any optional sentencing memorandum.
 
 * Rules
-** Request hearing continuance by Monday at 10:00 a.m. with proposed order
+** Comply with governing criminal rules
 :PROPERTIES:
-:RULE_ID: donato-criminal-continuance
-:TOPIC: hearing-scheduling
-:MODALITY: requires
-:SUBJECT: counsel
-:APPLIES_TO: hearing
-:CASE_TYPES: criminal
-:LOCATOR: paragraph 4
-:END:
-#+begin_quote
-To request a continuance of a scheduled hearing, counsel must file a proposed
-order, preferably by stipulation, including whether time under the Speedy Trial Act should be
-excluded, by no later than 10:00 a.m. the Monday prior to the scheduled hearing. Continuances
-are not granted unless and until the Court so orders.
-#+end_quote
-Counsel must include whether Speedy Trial Act time should be excluded; a continuance is effective only when ordered.
-** Lodge one marked paper chambers copy of each ECF filing
-:PROPERTIES:
-:RULE_ID: donato-criminal-chambers-copy
-:TOPIC: courtesy-copies
-:MODALITY: requires
-:SUBJECT: parties
-:APPLIES_TO: *
-:CASE_TYPES: criminal
-:VALUE: 1
-:UNIT: copies
-:LOCATOR: paragraph 5
-:END:
-#+begin_quote
-The parties are required to lodge for chambers one paper copy of each document
-that is filed electronically.
-#+end_quote
-Copies must be three-hole punched, carry the ECF stamp, be marked “Chambers Copy -- Do Not File,” and be delivered to San Francisco chambers.
-** Deliver plea documents to chambers by 10:00 a.m. the day before plea
-:PROPERTIES:
-:RULE_ID: donato-criminal-plea-documents
+:RULE_ID: comply-criminal-rules
 :TOPIC: criminal-motions
 :MODALITY: requires
 :SUBJECT: counsel
 :APPLIES_TO: *
-:CASE_TYPES: criminal
-:VALUE: 1
-:UNIT: days
-:ANCHOR: hearing
-:RELATION: before
-:LOCATOR: paragraph 7
+:LOCATOR: ¶ 1, p. 1
 :END:
 #+begin_quote
-If a plea is being entered pursuant to a plea agreement, counsel for the government
-shall deliver a copy of the plea agreement to chambers on the 19th Floor in San Francisco by
-10:00 a.m. the day before the plea is to be entered.
+Counsel are expected to consult and comply with all provisions of the Federal and Local Rules of Criminal Procedure relating to disclosure and discovery, motions, continuances, and all other matters, unless specifically superseded by this Standing Order.
 #+end_quote
-For an open plea or an agreement not yet finalized, defense counsel must notify the Courtroom Deputy and deliver the plea application by the same deadline.
+Follow the federal and local criminal rules unless this order specifically supersedes them.
+
+** Notify chambers about an in-custody defendant's calendar matter
+:PROPERTIES:
+:RULE_ID: custody-calendar-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+If a party would like to have a matter placed on the Court’s calendar for a defendant in custody, counsel must advise the Courtroom Deputy at (415) 522-2066, by 10:00 a.m. the day before the defendant is to be transported to the Court by the United States Marshal.
+#+end_quote
+Counsel must notify the Courtroom Deputy by the stated deadline to calendar a matter for a defendant in custody.
+
+** Seek continuance by proposed order before deadline
+:PROPERTIES:
+:RULE_ID: continuance-proposed-order
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+To request a continuance of a scheduled hearing, counsel must file a proposed order, preferably by stipulation, including whether time under the Speedy Trial Act should be excluded, by no later than 10:00 a.m. the Monday prior to the scheduled hearing.
+#+end_quote
+The request must include the Speedy Trial Act exclusion position and should be stipulated if possible.
+
+** Continuance effective only by court order
+:PROPERTIES:
+:RULE_ID: continuance-court-order
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+Continuances are not granted unless and until the Court so orders.
+#+end_quote
+A requested continuance does not change the hearing unless the court grants it.
+
+** Lodge chambers copies of electronically filed documents
+:PROPERTIES:
+:RULE_ID: criminal-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+The parties are required to lodge for chambers one paper copy of each document that is filed electronically.
+#+end_quote
+Lodge one paper chambers copy of each electronically filed document.
+
+** Deliver chambers copies to San Francisco chambers
+:PROPERTIES:
+:RULE_ID: chambers-copy-location
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+All chambers copies must be submitted to this Court’s San Francisco chambers; please do not deliver chambers copies to the Oakland Courthouse.
+#+end_quote
+Chambers copies go to San Francisco, not the Oakland courthouse.
+
+** Lodge sealed documents with Oakland Clerk and chambers copy in San Francisco
+:PROPERTIES:
+:RULE_ID: sealed-document-lodging
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+All documents under seal should be lodged with the Oakland Clerk’s Office.
+#+end_quote
+Lodge sealed documents with the Oakland Clerk and send a chambers copy to San Francisco.
+
+** Deliver plea agreement before change of plea
+:PROPERTIES:
+:RULE_ID: plea-agreement-delivery
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+If a plea is being entered pursuant to a plea agreement, counsel for the government shall deliver a copy of the plea agreement to chambers on the 19th Floor in San Francisco by 10:00 a.m. the day before the plea is to be entered.
+#+end_quote
+Government counsel must deliver the plea agreement to chambers by the stated deadline.
+
+** Notify chambers and deliver application for an open plea
+:PROPERTIES:
+:RULE_ID: open-plea-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+If the plea is not pursuant to a plea agreement or if the specifics of the agreement are not yet finalized, counsel for the defendant shall notify the Courtroom Deputy of the entry of an open plea, and shall deliver a copy of the application for entry of plea to chambers by 10:00 a.m. the day before the plea is to be entered.
+#+end_quote
+Defense counsel must notify the deputy and deliver the plea application by the prior day deadline.
+
+** Comply with criminal discovery rules
+:PROPERTIES:
+:RULE_ID: criminal-discovery-compliance
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+The procedures for disclosure and discovery set forth in the Local Criminal Rules, in particular Criminal Local Rule 16-1, and the Federal Rules of Criminal Procedure will be strictly enforced.
+#+end_quote
+The court will strictly enforce the federal and local disclosure and discovery procedures.
+
+** File and serve optional sentencing memorandum under local rules
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-procedure
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+If a party chooses to submit a Sentencing Memorandum to the Court, it must be filed and served in accordance with the Criminal Local Rules.
+#+end_quote
+Any optional sentencing memorandum must follow the Criminal Local Rules for filing and service.
 
 * Verification

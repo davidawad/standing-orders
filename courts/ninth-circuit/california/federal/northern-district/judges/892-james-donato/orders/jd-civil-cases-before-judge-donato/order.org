@@ -17,36 +17,347 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This order governs civil pretrial practices before Judge Donato and directs counsel to comply with its related discovery and jury-trial orders. It sets requirements for case-management statements and conference submissions. The parties must file a joint statement on time or explain why they could not prepare one.
+This order sets civil case management, discovery, motion, submission, sealing, communications, and courtroom procedures. It requires timely joint filings and chambers copies, limits motion submissions, and provides detailed sealing procedures.
 
 * Rules
-** File joint case management statement seven days before conference
+** Serve this order as supplementary material
 :PROPERTIES:
-:RULE_ID: donato-joint-cmc-statement
+:RULE_ID: serve-standing-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+The parties are reminded that this Standing Order is included in the “Supplementary Material” that must be served in accordance with Civil Local Rules 4-2 and 16-2.
+#+end_quote
+Serve the order with the supplementary material required by the local rules.
+
+** File a joint case management statement at least seven days before conference
+:PROPERTIES:
+:RULE_ID: joint-case-management-statement
 :TOPIC: case-management
 :MODALITY: requires
 :SUBJECT: parties
 :APPLIES_TO: joint-statement
-:CASE_TYPES: civil
 :VALUE: 7
 :UNIT: days
 :ANCHOR: case-management-conference
 :RELATION: before
-:LOCATOR: paragraph 3
+:LOCATOR: ¶ 3, p. 1
 :END:
 #+begin_quote
-The parties must file a joint case management statement addressing the
-standardized items required by the Standing Order for All Judges of the Northern District of
-California: Contents of Joint Case Management Statements. The joint statement must be filed at
-least seven calendar days prior to the case management conference. Failure to file a joint
-statement must be accompanied by a signed declaration explaining the grounds for that failure.
+The joint statement must be filed at least seven calendar days prior to the case management conference.
 #+end_quote
-Absent good cause, failure may result in sanctions. Separate statements are permitted only when a party is unrepresented and after a good-faith effort to prepare a joint statement.
+The joint statement addresses the district's standardized items and is due seven calendar days before the conference.
+
+** Explain failure to file a joint statement by signed declaration
+:PROPERTIES:
+:RULE_ID: statement-failure-declaration
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Failure to file a joint statement must be accompanied by a signed declaration explaining the grounds for that failure.
+#+end_quote
+Any failure to file jointly must be explained in a signed declaration.
+
+** Prepare separate statements only after good-faith effort when a party is unrepresented
+:PROPERTIES:
+:RULE_ID: separate-case-statements
+:TOPIC: joint-filings
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+If either party is not represented by counsel, separate statements may be filed, but only after the parties have made a good faith effort to prepare a joint statement.
+#+end_quote
+Separate statements are allowed in this circumstance only after a good-faith attempt to prepare a joint statement.
+
+** Plan case schedule backward from trial and generally budget no more than 18 months
+:PROPERTIES:
+:RULE_ID: case-schedule-trial-date
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 4, p. 2
+:END:
+#+begin_quote
+In proposing a case schedule, the parties should agree on a trial date and work backward from that date to ensure adequate time for dispositive and Daubert motions, class certification motions, expert discovery and other events.
+#+end_quote
+Counsel should generally budget no more than 18 months from the initial conference to trial and be ready to justify a longer period.
+
+** Appear through prepared lead counsel at case management conference
+:PROPERTIES:
+:RULE_ID: lead-counsel-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+Failure of lead counsel to appear may result in sanctions.
+#+end_quote
+Lead counsel must appear prepared and authorized to bind the party.
+
+** Obtain prior approval for telephonic appearance at least three court days before
+:PROPERTIES:
+:RULE_ID: telephone-appearance-approval
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Telephonic appearances are rarely permitted at case management conferences or motion hearings, except in exceptional circumstances and with the Court’s prior approval issued at least three court days before the appearance date.
+#+end_quote
+Only exceptional circumstances support telephone appearance, and approval must be obtained by the deadline.
+
+** Request conference rescheduling in writing at least ten days before
+:PROPERTIES:
+:RULE_ID: reschedule-case-management
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Any request to reschedule a case management conference must be made in writing, by stipulation if possible, not less than 10 calendar days before the conference date.
+#+end_quote
+Show good cause; a stipulation alone does not change the conference date.
+
+** Do not initiate formal discovery before Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: discovery-after-26f
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+formal discovery should not be served or initiated by any party until after the parties have conferred as required by FRCP 26(f), except by stipulation or court order, or as provided for in FRCP 26(d)(2) or other rules.
+#+end_quote
+Formal discovery follows the Rule 26(f) conference except where an identified exception applies.
+
+** Preserve relevant evidence once litigation is anticipated
+:PROPERTIES:
+:RULE_ID: preserve-evidence
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8, pp. 2-3
+:END:
+#+begin_quote
+The Court expects that as soon as any party reasonably anticipates or knows of litigation, it will take the necessary, affirmative steps to preserve evidence related to the issues presented by the action
+#+end_quote
+Preserve relevant evidence, including stopping destruction or erasure programs.
+
+** Lodge one chambers copy of specified filings
+:PROPERTIES:
+:RULE_ID: civil-chambers-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9, p. 3
+:END:
+#+begin_quote
+the parties are required to lodge for chambers one paper copy of the following: (a) complaints; (b) notices of removal; (c) case management conference statements; (d) stipulations; (e) all motion papers, including the opening, opposition, and reply briefs, as well as any supporting declarations and exhibits; and (f) discovery dispute letters that are filed pursuant to this Court’s Standing Order for Discovery in Civil Cases.
+#+end_quote
+Only the listed categories require chambers copies; do not submit copies of other electronic filings.
+
+** Prepare chambers copies in the specified format
+:PROPERTIES:
+:RULE_ID: chambers-copy-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10, p. 3
+:END:
+#+begin_quote
+All chambers copies must be double-sided, three-hole punched at the left margin and marked with the ECF stamp (case number, document number, date and page number).
+#+end_quote
+Mark copies as chambers copies, package them in a labeled envelope, and deliver under the local rule.
+
+** Notice non-discovery motions for Thursday calendar
+:PROPERTIES:
+:RULE_ID: non-discovery-motion-calendar
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 11, p. 3
+:END:
+#+begin_quote
+Counsel need not request a motion hearing date and may notice non-discovery motions for any Thursday (excepting holidays) at 10:00 a.m. consistent with the 35-day notice period in Civil Local Rule 7-2(a) or other appropriate timeline.
+#+end_quote
+Non-discovery motions may be noticed on the Thursday calendar consistent with applicable notice periods.
+
+** Do not file separate undisputed-facts statements
+:PROPERTIES:
+:RULE_ID: no-separate-undisputed-facts
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: ¶ 14, p. 4
+:END:
+#+begin_quote
+Separate statements of “undisputed facts” may not be filed.
+#+end_quote
+Joint statements are optional and helpful only if fully agreed.
+
+** Do not raise new points in reply or file sur-replies
+:PROPERTIES:
+:RULE_ID: reply-and-surreply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: ¶ 15, p. 4
+:END:
+#+begin_quote
+Sur-replies are not permitted.
+#+end_quote
+Replies cannot introduce points available earlier, and sur-replies are barred.
+
+** Put hearing or conference date and time on submission cover sheet
+:PROPERTIES:
+:RULE_ID: submission-hearing-cover
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 17, p. 4
+:END:
+#+begin_quote
+All submissions filed with the Court must include the date and time of the hearing or conference on the cover sheet.
+#+end_quote
+Include the scheduled event's date and time on each filing's cover.
+
+** Observe motion brief page limits
+:PROPERTIES:
+:RULE_ID: motion-brief-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: ¶ 18, p. 4
+:END:
+#+begin_quote
+Except for summary judgment and class certification motions, opening and opposition briefs may not exceed 15 pages, and reply briefs may not exceed 10 pages.
+#+end_quote
+The paragraph sets separate limits for summary judgment and class certification motions.
+
+** Identify potentially related actions
+:PROPERTIES:
+:RULE_ID: related-actions-disclosure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 20, p. 4
+:END:
+#+begin_quote
+The parties are reminded that they must inform the Court of any potentially related actions pending in this District or any other federal or state court in accordance with Civil Local Rules 3-12 and 3-13.
+#+end_quote
+Inform the court of potentially related cases as required by the local rules.
+
+** Support sealing requests with specific authority and particularized reasons
+:PROPERTIES:
+:RULE_ID: sealing-showing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 26, pp. 6-7
+:END:
+#+begin_quote
+The declaration and proposed order required by Civil Local Rule 79-5(d)(1) must establish, with reference to appropriate authority, that each of the following requirements is met:
+#+end_quote
+The declaration and proposed order must establish sealability under the applicable standard with document-specific reasons.
+
+** Mark sealed portions on unredacted submissions
+:PROPERTIES:
+:RULE_ID: mark-sealed-portions
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 30, p. 7
+:END:
+#+begin_quote
+The Court emphasizes this requirement, because it is usually ignored.
+#+end_quote
+Clearly mark every portion requested to be sealed in the unredacted version.
+
+** Do not send letters to chambers except discovery-dispute letters
+:PROPERTIES:
+:RULE_ID: no-chambers-letters
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 32, p. 8
+:END:
+#+begin_quote
+Please do not send any letters to the Court except for discovery disputes as detailed in the Court’s Standing Order for Discovery in Civil Cases.
+#+end_quote
+Identify the represented party in any permitted letter; route deliveries through the Clerk.
+
+** Do not contact chambers staff ex parte
+:PROPERTIES:
+:RULE_ID: no-ex-parte-chambers-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 33, p. 8
+:END:
+#+begin_quote
+Except for the letters described above, please do not attempt to make contact by telephone or any other ex parte means with chambers staff.
+#+end_quote
+Only appropriate inquiries may go to the courtroom deputy; other ex parte contact is barred.
+
+** Observe courtroom decorum and turn off electronic devices
+:PROPERTIES:
+:RULE_ID: courtroom-conduct
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 34, p. 8
+:END:
+#+begin_quote
+Cell phones and all other electronic devices must be turned off; no texting, e-mailing, or other electronic communications are permitted.
+#+end_quote
+Maintain decorum, do not communicate electronically, and direct statements to the court once a case is called.
 
 * Verification

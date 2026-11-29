@@ -17,69 +17,171 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This order limits email discovery in patent cases. Email must be requested through targeted requests for specific issues after initial disclosures and basic patent-related documentation, with limits on custodians and search terms. The parties may jointly propose modifications, but court approval is required before a modification takes effect.
+This patent case order governs electronically stored information production, with the focus on targeted email discovery. It requires staged and narrowly scoped requests, identifies limits on custodians and search terms, and permits court-approved modifications and cost shifting.
 
 * Rules
-** Do not include email in general ESI requests
+** Modifications require court approval
 :PROPERTIES:
-:RULE_ID: patent-email-discovery-specific-requests
-:TOPIC: discovery-disputes
-:MODALITY: prohibits
-:SUBJECT: parties
-:APPLIES_TO: discovery-letter
-:CASE_TYPES: civil
-:LOCATOR: paragraphs 6-8
-:END:
-#+begin_quote
-General ESI production requests under Federal Rules of Civil Procedure 34 and 45
-shall not include email or other forms of electronic correspondence (collectively “email”). To
-obtain email parties must propound specific email production requests.
-#+end_quote
-Email requests must concern specific issues, not general discovery about a product or business, and are phased after the parties exchange initial disclosures and basic case documentation.
-** Identify custodian, search terms, and timeframe; limit requests
-:PROPERTIES:
-:RULE_ID: patent-email-request-limits
-:TOPIC: discovery-disputes
+:RULE_ID: esi-modification-approval
+:TOPIC: patent-cases
 :MODALITY: requires
 :SUBJECT: parties
-:APPLIES_TO: discovery-letter
-:CASE_TYPES: civil
-:VALUE: 5
-:UNIT: copies
-:LOCATOR: paragraphs 9-11
-:END:
-#+begin_quote
-Email production requests must identify the custodian, search terms, and time
-frame. The parties will cooperate to identify the proper custodians, proper search terms and
-proper timeframe as set forth in the Guidelines.
-#+end_quote
-Each requesting party is limited to five custodians per producing party and five search terms per custodian, unless the parties agree or the Court grants more.
-** Obtain court approval before implementing a modification
-:PROPERTIES:
-:RULE_ID: patent-es-discovery-modification
-:TOPIC: discovery-disputes
-:MODALITY: prohibits
-:SUBJECT: parties
 :APPLIES_TO: *
-:CASE_TYPES: civil
 :VALUE: 30
 :UNIT: days
 :ANCHOR: case-management-conference
 :RELATION: after
-:LOCATOR: paragraph 2
+:LOCATOR: ¶ 2, p. 1
 :END:
 #+begin_quote
-The parties
-shall jointly submit any proposed modifications within 30 days after the Federal Rule of Civil
-Procedure 16 Conference. No modification will be implemented unless first approved by the
-Court.
+The parties shall jointly submit any proposed modifications within 30 days after the Federal Rule of Civil Procedure 16 Conference. No modification will be implemented unless first approved by the Court.
 #+end_quote
-Parties may stipulate to a proposed change but it does not take effect without Court approval.
+Submit proposed changes jointly within 30 days after the Rule 16 conference; they take effect only with court approval.
+
+** Cost shifting may account for disproportionate requests and discovery tactics
+:PROPERTIES:
+:RULE_ID: esi-cost-shifting
+:TOPIC: patent-cases
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶¶ 3-4, p. 1
+:END:
+#+begin_quote
+As in all cases, costs may be shifted for disproportionate ESI production requests pursuant to Federal Rule of Civil Procedure 26. In addition, a party’s nonresponsive or dilatory discovery tactics may be cost-shifting considerations.
+#+end_quote
+The court may consider disproportionate requests and nonresponsive or dilatory tactics when allocating ESI costs.
+
+** Follow district E-discovery guidelines
+:PROPERTIES:
+:RULE_ID: follow-esi-guidelines
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+The parties are expected to comply with the District’s E-Discovery Guidelines (“Guidelines”) and are encouraged to employ the District’s Model Stipulated Order Re: the Discovery of Electronically Stored Information and Checklist for Rule 26(f) Meet and Confer regarding Electronically Stored Information.
+#+end_quote
+The parties are expected to follow the district guidelines and are encouraged to use the model order and checklist.
+
+** General ESI requests exclude email
+:PROPERTIES:
+:RULE_ID: general-esi-excludes-email
+:TOPIC: patent-cases
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 6, p. 1
+:END:
+#+begin_quote
+General ESI production requests under Federal Rules of Civil Procedure 34 and 45 shall not include email or other forms of electronic correspondence (collectively “email”).
+#+end_quote
+Requests under Rules 34 and 45 cannot seek email as part of a general ESI request.
+
+** Email requests must address specific issues
+:PROPERTIES:
+:RULE_ID: specific-issue-email-requests
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+Email production requests may be propounded only for specific issues, rather than general discovery of a product or business.
+#+end_quote
+Email discovery must target specific issues, not broad product or business discovery.
+
+** Phase email requests after initial patent disclosures and basic documents
+:PROPERTIES:
+:RULE_ID: phased-email-discovery
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+Email production requests will be phased to occur after the parties have exchanged initial disclosures and basic documentation about the patents, the prior art, the accused instrumentalities, and the relevant finances.
+#+end_quote
+Email requests come after the specified initial disclosures and basic patent case documents are exchanged.
+
+** Identify custodian, search terms, and timeframe
+:PROPERTIES:
+:RULE_ID: email-request-particulars
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+Email production requests must identify the custodian, search terms, and time frame.
+#+end_quote
+Each email request must specify these three search parameters.
+
+** Limit email discovery to five custodians per producing party
+:PROPERTIES:
+:RULE_ID: email-custodian-limit
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+Each requesting party must limit its email production requests to a total of five custodians per producing party for all such requests.
+#+end_quote
+Each requesting party is limited to five custodians for each producing party, subject to agreement or court leave.
+
+** Limit email requests to five search terms per custodian per party
+:PROPERTIES:
+:RULE_ID: email-search-term-limit
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 11, p. 2
+:END:
+#+begin_quote
+Each requesting party must limit its email production requests to a total of five search terms per custodian per party.
+#+end_quote
+The limit can be changed by agreement or court order; search terms must be narrowly tailored to particular issues.
+
+** Use narrowly tailored search terms and account for term combinations
+:PROPERTIES:
+:RULE_ID: tailored-email-search-terms
+:TOPIC: patent-cases
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 11, p. 2
+:END:
+#+begin_quote
+The search terms shall be narrowly tailored to particular issues. Indiscriminate terms, such as the producing company’s name or its product name, are inappropriate unless combined with narrowing search criteria that sufficiently reduce the risk of overproduction.
+#+end_quote
+Tailor terms to specific issues and avoid broad company or product terms unless narrowed enough to prevent overproduction.
+
+** Parties may use technology-assisted review
+:PROPERTIES:
+:RULE_ID: technology-assisted-review
+:TOPIC: patent-cases
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 12, p. 3
+:END:
+#+begin_quote
+Nothing in this Order prevents the parties from agreeing to use technology assisted review and other techniques insofar as their use improves the efficacy of discovery.
+#+end_quote
+The parties may agree to use technology-assisted review and other effective discovery techniques.
 
 * Verification
