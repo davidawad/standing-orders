@@ -1,0 +1,56 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "tex",
+  "robots": {
+    "url": "https://www.txcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.txcourts.gov/supreme/about-the-court/justices/",
+      "read": {
+        "kind": "links",
+        "match": "/supreme/about-the-court/justices/[a-z0-9-]+/$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.txcourts.gov/rules-forms/local-rules-forms-and-standing-orders/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.txcourts.gov/supreme/orders-opinions/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.txcourts.gov/supreme/administrative-orders/",
+      "reason": "administrative orders (skipped by rule)"
+    },
+    {
+      "url": "https://www.txcourts.gov/supreme/orders-opinions/",
+      "reason": "case orders and opinions, not standing or general orders"
+    },
+    {
+      "url": "https://www.txcourts.gov/supreme/practice-before-the-court/filing-requirements/",
+      "reason": "no orders; page links only to a finance and forms list"
+    },
+    {
+      "url": "https://www.txcourts.gov/rules-forms/local-rules-forms-and-standing-orders/",
+      "reason": "OCA search portal; its listing is script-loaded and was not read"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Justices page lists 9 sitting justices; roster was CourtListener bulk data and its 5 judges are not on the court's page (marked left). Justice pages have no standing orders. Justice case initials not published."
+}
