@@ -17,13 +17,174 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The default electronic-discovery order establishes early information exchange, search, production, preservation, privilege, and cost rules.
+
 * Rules
+
+** Exchange information before Rule 26(f)
+:PROPERTIES:
+:RULE_ID: ediscovery-exchange
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: § 2
+:END:
+#+begin_quote
+Prior to the Rule 26(f) conference, the parties shall exchange the following information:
+#+end_quote
+Exchange the listed custodian, system, and retention information before the Rule 26(f) conference.
+
+** Designate a single e-discovery liaison
+:PROPERTIES:
+:RULE_ID: ediscovery-liaison
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4
+:END:
+#+begin_quote
+each party shall designate a single individual through whom all e-discovery requests and responses are made (“the e-discovery liaison”).
+#+end_quote
+Designate one liaison per party.
+
+** Agree on search methods and terms
+:PROPERTIES:
+:RULE_ID: ediscovery-search-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5
+:END:
+#+begin_quote
+The parties shall reach agreement as to the method of searching, and the words, terms, and phrases to be searched
+#+end_quote
+Agree on the method and terms used for searches.
+
+** Search ordinary documents first
+:PROPERTIES:
+:RULE_ID: ediscovery-basic-first
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6
+:END:
+#+begin_quote
+after receiving requests for document production, the parties shall search their documents, other than those identified as limited accessibility electronic documents, and produce responsive electronic documents in accordance with Fed. R. Civ. P. 26(b)(2);
+#+end_quote
+Search and produce ordinary electronic documents first.
+
+** Delay limited-access searches
+:PROPERTIES:
+:RULE_ID: ediscovery-limited-search-later
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6
+:END:
+#+begin_quote
+electronic searches of documents identified as of limited accessibility shall not be conducted until the initial electronic document search has been completed;
+#+end_quote
+Do not search limited-access documents until the initial search is complete.
+
+** Produce image files if format not agreed
+:PROPERTIES:
+:RULE_ID: ediscovery-image-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7
+:END:
+#+begin_quote
+If, during the course of the Rule 26(f) conference, the parties cannot agree to the format for document production, electronic documents shall be produced to the requesting party as image files (e.g., PDF or TIFF).
+#+end_quote
+Use image files when parties cannot agree on format.
+
+** Native format requires particularized need
+:PROPERTIES:
+:RULE_ID: ediscovery-native-need
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7
+:END:
+#+begin_quote
+After initial production in image file format is complete, a party must demonstrate particularized need for production of electronic documents in their native format.
+#+end_quote
+Show particularized need for native production.
+
+** Negotiate preservation agreement within thirty days
+:PROPERTIES:
+:RULE_ID: ediscovery-preservation-thirty
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 30
+:UNIT: days
+:LOCATOR: § 8
+:END:
+#+begin_quote
+Within the first thirty (30) days of discovery, the parties shall negotiate an agreement that outlines the steps each party shall take to segregate and preserve the integrity of all relevant electronic documents.
+#+end_quote
+Negotiate a preservation agreement within thirty days.
+
+** Implement preservation within seven days
+:PROPERTIES:
+:RULE_ID: ediscovery-implement-seven
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: days
+:LOCATOR: § 8
+:END:
+#+begin_quote
+Within seven (7) days of identifying the relevant document custodians, the retention coordinators shall implement the above procedures and each party’s counsel shall file a statement of compliance.
+#+end_quote
+Implement procedures and file compliance statement within seven days.
+
+** Return inadvertently produced privileged documents
+:PROPERTIES:
+:RULE_ID: ediscovery-return-privilege
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9
+:END:
+#+begin_quote
+Electronic documents that contain privileged information or attorney work product shall be immediately returned if the documents appear on their face to have been inadvertently produced or if there is notice of the inadvertent production.
+#+end_quote
+Return inadvertently produced privileged material immediately.
+
+** Each party bears discovery costs
+:PROPERTIES:
+:RULE_ID: ediscovery-costs
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10
+:END:
+#+begin_quote
+Generally, the costs of discovery shall be borne by each party.
+#+end_quote
+Each party generally bears its discovery costs.
+
 
 * Verification
