@@ -17,13 +17,94 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order sets a deadline for filing prepetition claims in a Chapter 11 case in the Atlanta Division. It explains when a scheduled claim need not be filed, when creditors must file, and the consequences of missing the deadline.
 
 * Rules
+** File required prepetition claims by the bar date
+:PROPERTIES:
+:RULE_ID: bar-date-proof-of-claim
+:TOPIC: other
+:PROPOSED_TOPIC: claim-filing-deadlines
+ :PROPOSED_TOPIC: claim-filing-deadlines
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order and Notice, p. 1
+:END:
+#+begin_quote
+Unless barred by previous order of the Bankruptcy Court, creditors and parties-in-interest whose Prepetition Claims are not scheduled, are scheduled in an incorrect amount, or are scheduled as disputed, contingent, or unliquidated and who desire to participate in the case and share in any distribution must file proofs of claim ON OR BEFORE THE BAR DATE.
+#+end_quote
+Creditors seeking participation must file by the bar date when claims are unscheduled, misstated, disputed, contingent, or unliquidated.
+** A correctly scheduled undisputed claim need not be filed
+:PROPERTIES:
+:RULE_ID: scheduled-claim-no-filing
+:TOPIC: other
+:PROPOSED_TOPIC: claim-filing-deadlines
+:MODALITY: permits
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order and Notice, p. 1
+:END:
+#+begin_quote
+Any creditor and any party-in-interest whose Prepetition Claim is set forth in the Schedules in the correct amount and is not shown as disputed, contingent, or unliquidated as to amount, MAY, BUT NEED NOT, file a proof of claim in this case.
+#+end_quote
+A creditor with a correctly scheduled, undisputed and liquidated claim may rely on the schedules.
+** Late prepetition claims are barred from assertion and plan participation
+:PROPERTIES:
+:RULE_ID: late-claim-bar
+:TOPIC: other
+:PROPOSED_TOPIC: claim-filing-deadlines
+:MODALITY: prohibits
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order and Notice, p. 1
+:END:
+#+begin_quote
+ANY CREDITOR AND ANY PARTY-IN-INTEREST REQUIRED TO FILE A PROOF OF CLAIM WHO FAILS TO DO SO BY THE BAR DATE SHALL BE FOREVER BARRED, ESTOPPED, AND ENJOINED FROM ASSERTING THE PREPETITION CLAIM AGAINST THE DEBTOR AND THE DEBTOR’S ESTATE AND SHALL BE BARRED FROM PARTICIPATING IN ANY PLAN OF REORGANIZATION AS MAY BE CONFIRMED IN THIS CHAPTER 11 CASE WITH REGARD TO SUCH PREPETITION CLAIM.
+#+end_quote
+A required claimant who misses the bar date cannot assert the claim or participate in a confirmed plan on it.
+** File rejection claims within 30 days, but not before the bar date
+:PROPERTIES:
+:RULE_ID: rejection-claim-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: claim-filing-deadlines
+ :VALUE: 30
+:UNIT: days
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order and Notice, p. 1
+:END:
+#+begin_quote
+Any creditor whose Prepetition Claim arises from the rejection of an executory contract or unexpired lease after the date of this Order, but prior to the entry of an Order by the Bankruptcy Court confirming the plan of reorganization for the Debtor, MUST FILE a Proof of Claim within thirty (30) days from the date of entry of the Order rejecting the contract or lease; however, in no event shall the deadline set forth in this paragraph be EARLIER THAN THE BAR DATE.
+#+end_quote
+File a rejection claim within 30 days of the rejection order, subject to the bar date floor.
+** Debtor’s counsel serves the order and files a service certificate
+:PROPERTIES:
+:RULE_ID: bar-date-order-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+ :VALUE: 72
+:UNIT: hours
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order and Notice, p. 2
+:END:
+#+begin_quote
+Counsel for the Debtor is hereby directed to serve a copy of this Order and Notice upon all creditors and parties-in-interest within seventy-two (72) hours of entry, and to file the appropriate certificate of service with this Court within three (3) business days thereafter.
+#+end_quote
+Serve all creditors and parties-in-interest within 72 hours and file proof within three business days.
 
 * Verification

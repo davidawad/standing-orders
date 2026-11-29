@@ -17,13 +17,113 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This page sets formatting and service rules for email to Judge Baisier’s chambers. It requires case-identifying subject lines, a named recipient, copies to affected parties when required, and restricts attachments, proposed orders, pleadings, and routine inquiries.
 
 * Rules
+** Begin each email subject with case number, debtor, and subject
+:PROPERTIES:
+:RULE_ID: chambers-email-subject
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+The subject line of every message must begin with the case or adversary proceeding number, followed by the name of the Debtor, followed by a brief description of the subject matter.
+#+end_quote
+Identify the case or adversary, debtor, and subject in every email subject.
+** Begin email body with the intended chambers recipient
+:PROPERTIES:
+:RULE_ID: chambers-email-recipient
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+For almost all communications, this will either be the Courtroom Deputy Clerk or the Law Clerk.
+#+end_quote
+Name the intended clerk or law clerk at the beginning of the email.
+** Copy parties on case-related emails when Rule 9003 requires service
+:PROPERTIES:
+:RULE_ID: chambers-email-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Every message sent to Chambers must be sent to all parties in the contested matter or adversary proceeding (or specific dispute in an adversary proceeding), where Rule 9003 would require that a communication to Chambers sent by conventional means be served on other parties.
+#+end_quote
+Copy all parties who would need service of the same communication by conventional means.
+** Keep email attachments under 25 MB and use Word for editable documents
+:PROPERTIES:
+:RULE_ID: chambers-email-attachments
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+Keep attachments under 25MB in total. The primary word processing software used by the court is Microsoft Word. Please submit all documents in Word.
+#+end_quote
+Keep total attachments below 25 MB and submit editable documents in Word.
+** Do not email proposed orders unless the Judge directs it
+:PROPERTIES:
+:RULE_ID: email-proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: n. 1, p. 1
+:END:
+#+begin_quote
+Unless directed to do so by the Judge, attorneys may not use e-mail to submit proposed orders, but should instead upload the orders via ECF.
+#+end_quote
+Upload proposed orders through ECF unless the Judge directs email submission.
+** Do not use email instead of filing a pleading
+:PROPERTIES:
+:RULE_ID: email-not-substitute-for-filing
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+Attorneys are not to use e-mail as a substitute for filing appropriate motions in the case.
+#+end_quote
+File appropriate motions; email is not a substitute.
+** Do not email routine information available on ECF
+:PROPERTIES:
+:RULE_ID: routine-email-limit
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+Attorneys may use e-mail to communicate with the Courtroom Deputy Clerk about routine non-substantive matters but should not send e-mails to inquire regarding whether a matter is on the calendar, whether an order has been entered, or for such other information that can be ascertained on ECF.
+#+end_quote
+Use ECF to check calendar status and entered orders rather than emailing Chambers.
 
 * Verification

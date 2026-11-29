@@ -17,13 +17,90 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model Chapter 13 order approves employment of special counsel subject to objection. It requires court approval and notice for settlements, sets a 21-day objection period, and governs compensation and service.
 
 * Rules
+** Object to employment order within 21 days of entry
+:PROPERTIES:
+:RULE_ID: special-counsel-objection-period
+:TOPIC: briefing-schedule
+ :VALUE: 21
+:UNIT: days
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Subject to objection filed by the United States Trustee,
+#+end_quote
+A party in interest may object within 21 days after entry.
+** Obtain court approval before settling or releasing the claim
+:PROPERTIES:
+:RULE_ID: special-counsel-settlement-approval
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order ¶ 2, p. 1
+:END:
+#+begin_quote
+Any compromise or settlement of claims relating to the Matter is subject to approval of this Court after notice to creditors and an opportunity to be heard with regard thereto.
+#+end_quote
+Do not settle or release the claim without court approval after notice and an opportunity to be heard.
+** Serve settlement application and notice on required recipients
+:PROPERTIES:
+:RULE_ID: special-counsel-settlement-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order ¶ 2, p. 1
+:END:
+#+begin_quote
+If a compromise is reached, Special Counsel or counsel for Debtor shall file an application to approve same
+#+end_quote
+File a settlement application and serve notice on the identified parties.
+** Serve any objection on the listed parties
+:PROPERTIES:
+:RULE_ID: special-counsel-objection-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order ¶ 4, p. 2
+:END:
+#+begin_quote
+Any objection to this Order shall be served on the United States Trustee, Special Counsel, the Chapter 13 Trustee, and counsel for Debtor.
+#+end_quote
+Serve an objection on all listed recipients.
+** Do not pay compensation before court allowance after application
+:PROPERTIES:
+:RULE_ID: special-counsel-compensation-approval
+:TOPIC: other
+:PROPOSED_TOPIC: professional-employment
+ :PROPOSED_TOPIC: professional-fees
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order ¶ 3, p. 2
+:END:
+#+begin_quote
+No compensation shall be paid to Special Counsel until the Court has allowed such compensation in accordance with 11 U.S.C. §§ 330 and 331 and FED. R. BANKR. P. 2016, after notice and a hearing on an appropriate application for compensation, copies of which shall be served on the Chapter 13 Trustee and the United States Trustee.
+#+end_quote
+Obtain the Court’s allowance after notice and hearing before paying compensation.
 
 * Verification

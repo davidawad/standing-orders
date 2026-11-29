@@ -17,13 +17,60 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order approves employment of counsel for a Chapter 7 trustee subject to objection. Compensation requires a later application and court allowance, and any objection must be served on listed parties.
 
 * Rules
+** Object to employment within 21 days after entry
+:PROPERTIES:
+:RULE_ID: trustee-counsel-objection-period
+:TOPIC: briefing-schedule
+ :VALUE: 21
+:UNIT: days
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Subject to objection filed by the United States Trustee or any other party in interest in this case
+#+end_quote
+File an objection within 21 days after entry.
+** Trustee counsel may not be paid before court allowance after application
+:PROPERTIES:
+:RULE_ID: trustee-counsel-compensation
+:TOPIC: other
+:PROPOSED_TOPIC: professional-fees
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order ¶ 2, p. 1
+:END:
+#+begin_quote
+No compensation shall be paid to Trustee’s Counsel until the Court has allowed such compensation in accordance with 11 U.S.C. §§ 330 and 331 and FED. R. BANKR. P. 2016, after notice and a hearing on an appropriate application for compensation, copies of which shall be served on the Trustee and the United States Trustee.
+#+end_quote
+Obtain court allowance after notice and hearing before payment.
+** Serve objections and set a hearing if one is timely filed
+:PROPERTIES:
+:RULE_ID: trustee-counsel-objection-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order ¶ 3, p. 2
+:END:
+#+begin_quote
+Any objection to this Order shall be served on the United States Trustee, the Trustee, and Trustee’s Counsel. If an objection is timely filed, the Trustee shall schedule a hearing on the Application and such objection pursuant to the Court’s Instructions for Self-Selecting Hearing Dates
+#+end_quote
+Serve all named recipients; if timely objected, the Trustee schedules a hearing.
 
 * Verification
