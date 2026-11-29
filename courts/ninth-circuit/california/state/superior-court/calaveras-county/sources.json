@@ -1,0 +1,15 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-calaveras",
+  "robots": {"url": "https://www.calaveras.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.calaveras.courts.ca.gov/general-information/current-judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "orders-index", "url": "https://www.calaveras.courts.ca.gov/general-information/general-orders", "read": {"kind": "manual", "urls": ["https://www.calaveras.courts.ca.gov/system/files/local-rules/26-03-2026-order-meaningful-access-official-verbatim-record-proceedings.pdf"]}},
+    {"role": "court-orders-index", "url": "https://www.calaveras.courts.ca.gov/general-information/local-rules", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://www.calaveras.courts.ca.gov/general-information/local-rules", "reason": "Reviewed the index; the local rules PDF is local rules rather than a standing or general order and is out of this order survey."}
+  ],
+  "needs_browser": false,
+  "quirks": "General Orders is a long index of current and archived PDFs. Current page links include older numbered orders; administrative schedules, compensation orders, appointments, and other administrative items are skipped."
+}
