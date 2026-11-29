@@ -17,13 +17,401 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These local rules supplement the California Rules of Court and govern electronic
+filing, general civil case management, family custody procedures, and juvenile cases.
+They establish deadlines for civil conferences and juvenile discovery, report, witness,
+and settlement procedures. They also restrict courthouse weapons and recording.
 
 * Rules
+** Weapons prohibited in courthouse and courtrooms
+:PROPERTIES:
+:RULE_ID: prohibited-weapons
+:TOPIC: other
+:PROPOSED_TOPIC: courtroom-security
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 2.1, p. 3
+:END:
+#+begin_quote
+To ensure the security of the courthouse and courtrooms, no person, except those authorized to do so, shall enter the courthouse or any courtroom carrying, or in possession of, any weapon or device as described in Penal Code section 171b, or any other item that may reasonably be used as a weapon.
+#+end_quote
+Do not bring weapons or other items reasonably usable as weapons into the courthouse or courtrooms unless authorized.
+
+** E-file and electronically serve civil, probate, and family documents
+:PROPERTIES:
+:RULE_ID: efile-civil-probate-family
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented parties and non-parties are exempt; an attorney may request exemption for undue hardship or significant prejudice
+:LOCATOR: Rule 2.2(b), p. 4
+:END:
+#+begin_quote
+Documents filed in all civil cases, probate cases, and family law cases must be filed and served electronically.
+#+end_quote
+E-file and e-serve documents in civil, probate, and family cases unless exempt; attorneys seeking an exemption must file and serve Forms EFS-007 and EFS-008.
+
+** Use an approved service provider for e-filing
+:PROPERTIES:
+:RULE_ID: approved-efile-provider
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 2.2(d), p. 4
+:END:
+#+begin_quote
+All documents electronically filed, whether mandatory, permissive, by court order, or by stipulation of parties, must be electronically filed with the court using one of the court's approved electronic filing service providers, and must comply with the court's electronic filing requirements.
+#+end_quote
+Use a court-approved e-filing provider and follow the court’s e-filing requirements.
+
+** A filing is effective only when accepted by the clerk
+:PROPERTIES:
+:RULE_ID: electronic-filing-acceptance
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 2.2(e), p. 4
+:END:
+#+begin_quote
+No document transmitted electronically is deemed filed unless it is accepted for filing by the Clerk.
+#+end_quote
+Check that the clerk accepted the electronic submission; transmission alone does not constitute filing.
+
+** Redact personal identifiers and confidential information
+:PROPERTIES:
+:RULE_ID: efiling-redaction
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 2.2(g), p. 4
+:END:
+#+begin_quote
+Counsel and parties are solely responsible for redacting personal identifiers and privileged and/or confidential information.
+#+end_quote
+Counsel and parties must redact personal identifiers and privileged or confidential information before filing.
+
+** File and serve notice when manually lodging an exempt document
+:PROPERTIES:
+:RULE_ID: manual-filing-notice
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document or exhibit is unavailable electronically, infeasible to convert, or cannot be comprehensively viewed electronically
+:LOCATOR: Rule 2.2(h), p. 5
+:END:
+#+begin_quote
+specifically describing the document or exhibit, and setting forth the reason the document or exhibit cannot be filed electronically.
+#+end_quote
+If an eligible document or exhibit is filed manually, electronically file and serve a notice describing it and explaining why it cannot be filed electronically.
+
+** E-file trial documents by the next court day
+:PROPERTIES:
+:RULE_ID: trial-manual-document-efiling
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Rule 2.2(h), p. 5
+:END:
+#+begin_quote
+During trial, aparty may submit to the courtroom clerk and serve by hand any documents, as long as the documents are also filed electronically before the close of business no later than the following court day.
+#+end_quote
+Documents handed to the courtroom clerk during trial must also be electronically filed by close of business the following court day.
+
+** Update changed electronic service address
+:PROPERTIES:
+:RULE_ID: update-electronic-service-address
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 2.2, Obligation to Keep Information Current, p. 5
+:END:
+#+begin_quote
+A parly whose electronic notification address changes while the action or proceeding is pending must promptly file a Notice of Change of Address with the court electronically and must serve this notice on all other parties or their attorneys of record.
+#+end_quote
+Promptly e-file and serve a notice of change when an electronic notification address changes during the case.
+
+** Do not photograph, record, or broadcast in court facilities without authorization
+:PROPERTIES:
+:RULE_ID: no-recording-court-facilities
+:TOPIC: other
+:PROPOSED_TOPIC: courtroom-conduct
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except as authorized by the court or permitted by California Rules of Court, rule 1.150
+:LOCATOR: Photographing, Recording, and Broadcasting on Court Grounds, p. 6
+:END:
+#+begin_quote
+are strictly prohibited in the courthouse and/or any courthouse facility
+#+end_quote
+Do not photograph, record, or broadcast in courthouse facilities unless authorized by the court or allowed by rule 1.150.
+
+** File and serve e-file exemption request with supporting proposed order
+:PROPERTIES:
+:RULE_ID: attorney-efile-exemption-request
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: attorney shows undue hardship or significant prejudice; inability to pay e-filing fees does not qualify
+:LOCATOR: Rule 2.2(b), p. 4
+:END:
+#+begin_quote
+An attorney representing a party may request to be excused from the mandatory electronic filing and service requirement by showing undue hardship or significant prejudice.
+#+end_quote
+An attorney may seek an exemption by filing and serving EFS-007 with proposed order EFS-008; inability to pay e-filing fees is not undue hardship.
+
+** File a case management statement in each general civil case
+:PROPERTIES:
+:RULE_ID: civil-case-management-statement
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Case Management Conference, p. 8
+:END:
+#+begin_quote
+Each party must file a case management statement pursuant to CRC 3.725.
+#+end_quote
+Each party in a general civil case must file a case management statement under California Rule of Court 3.725.
+
+** Serve notice of the initial civil CMC with the complaint
+:PROPERTIES:
+:RULE_ID: civil-cmc-notice-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Case Management Conference, p. 8
+:END:
+#+begin_quote
+It is the responsibility of the filing party to serve all other parties with notice of the case management conference date at the time the complaint is served.
+#+end_quote
+The filing party must serve every other party with the conference date when serving the complaint.
+
+** Attend and prepare for the civil CMC
+:PROPERTIES:
+:RULE_ID: civil-cmc-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: Case Management Conference, p. 8
+:END:
+#+begin_quote
+Counsel for each party and each self-represented party appearing in the action shall attend the Case Management Conference and shall be familiar with the case and be fully prepared to discuss all matters stated in CRC 3.724 and CRC 3.127 .
+#+end_quote
+Counsel and self-represented parties must attend the CMC prepared to discuss the matters listed in the cited rules.
+
+** Meet and confer before juvenile discovery motion
+:PROPERTIES:
+:RULE_ID: juvenile-discovery-meet-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:CONDITION: before filing a juvenile pre-hearing discovery motion
+:LOCATOR: Rule 5.1(a)(ii), p. 14
+:END:
+#+begin_quote
+All parties shall meet and confer in good faith on any and all discovery issues prior to filing a pre-hearing discovery motion.
+#+end_quote
+Before seeking a juvenile discovery motion, the parties must meet and confer in good faith and exhaust informal methods.
+
+** File and serve juvenile discovery motion five court days before hearing
+:PROPERTIES:
+:RULE_ID: juvenile-discovery-motion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1(a)(ii), p. 14
+:END:
+#+begin_quote
+A discovery motion under this Rule shall be filed and served on all parties at least five (5) court days before the hearing.
+#+end_quote
+File and serve the juvenile discovery motion on all parties at least five court days before its hearing.
+
+** Serve juvenile discovery responses two court days before hearing
+:PROPERTIES:
+:RULE_ID: juvenile-discovery-response-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1(a)(ii), p. 14
+:END:
+#+begin_quote
+Any responsive papers shall be filed and served two (2) court days prior to the hearing.
+#+end_quote
+File and serve any response to a juvenile discovery motion two court days before the hearing.
+
+** Serve juvenile experts’ names and reports ten days before hearing
+:PROPERTIES:
+:RULE_ID: juvenile-expert-disclosure-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:CONDITION: calendar days
+:LOCATOR: Rule 5.1(b), p. 15
+:END:
+#+begin_quote
+The names of experts to be called by any party and copies of their reports shall be provided to all counsel at least ten (10) calendar days before the hearing.
+#+end_quote
+Provide all counsel the names of testifying experts and their reports at least ten calendar days before the hearing.
+
+** File and serve juvenile witness lists 48 hours before hearing
+:PROPERTIES:
+:RULE_ID: juvenile-witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1(b), p. 15
+:END:
+#+begin_quote
+Witness lists shall be filed with the court and provided to all counsel at least 48 hours prior to the hearing.
+#+end_quote
+File juvenile witness lists with the court and provide them to counsel at least 48 hours before hearing.
+
+** Confer about contested juvenile issues one court day before hearing
+:PROPERTIES:
+:RULE_ID: juvenile-prehearing-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:LOCATOR: Rule 5.1(b), p. 15
+:END:
+#+begin_quote
+In order to eliminate unnecessary delays, counsel shall confer regarding contested issues at least one court day prior to the hearing.
+#+end_quote
+Counsel must confer about contested issues at least one court day before a juvenile hearing.
+
+** Attorneys and clients must attend juvenile settlement conferences
+:PROPERTIES:
+:RULE_ID: juvenile-settlement-conference-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: all
+:CONDITION: unless excused by the court
+:LOCATOR: Rule 5.1(c), p. 15
+:END:
+#+begin_quote
+The trial attomeys and their clients shall be present at the settlement conference, unless excused by the court.
+#+end_quote
+Trial counsel and their clients must attend a juvenile settlement conference unless excused by the court.
+
+** Certification due within ten days of juvenile dependency appointment
+:PROPERTIES:
+:RULE_ID: juvenile-dependency-certification
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:CASE_TYPES: all
+:CONDITION: first appointment in a dependency matter
+:LOCATOR: Representation of Parties in Dependency Proceedings, pp. 10-11
+:END:
+#+begin_quote
+Any attomey appointed by the court in a dependency matter must complete and submit to the court a Certification of Competence on Local Form JV-05 within 10 days of his or her first appointment.
+#+end_quote
+An attorney appointed in a dependency matter must submit the JV-05 competency certification within ten days of the first appointment.
+
+** Juvenile dependency attorneys must complete continuing education every three years
+:PROPERTIES:
+:RULE_ID: juvenile-dependency-continuing-education
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-qualification
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 8
+:UNIT: hours
+:CASE_TYPES: all
+:CONDITION: each three-year period
+:LOCATOR: Representation of Parties in Dependency Proceedings, p. 11
+:END:
+#+begin_quote
+Every three years, attorneys who meet the education or experience requirements set forth in subsection (c)(i) must complete at least eight (8) hours of continuing education related to dependency and must submit a new Certification of Competence to the court in order to be appointed to represent parties.
+#+end_quote
+To remain eligible for appointment, dependency counsel must complete eight related education hours every three years and submit a new certification.
+
+** Juvenile counsel must report a dependent child’s other legal interests
+:PROPERTIES:
+:RULE_ID: juvenile-report-child-interest
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-procedure
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: counsel becomes aware of a child’s interest or right to protect or pursue in another forum
+:LOCATOR: Procedures for Informing the Court of the Interests of a Dependent Child, p. 12
+:END:
+#+begin_quote
+If counsel for the minor becomes aware that the minor may have such a right or interest, counsel for the minor shall notify the court as soon as reasonably possible.
+#+end_quote
+Notify the juvenile court as soon as reasonably possible when counsel learns the child may have an interest or right requiring action in another forum.
 
 * Verification
