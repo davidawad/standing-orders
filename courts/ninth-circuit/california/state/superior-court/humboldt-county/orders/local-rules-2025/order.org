@@ -17,13 +17,684 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Humboldt County’s local rules cover general, civil, criminal, probate, juvenile, family, and appellate practice. They specify procedures for filings, court reporter requests, remote appearances, ex parte relief, trial and settlement submissions, motion practice, criminal hearings, probate matters, dependency discovery, and family law proceedings. The rules also define deadlines and required forms for pretrial disclosures, custody recommending counseling, and requests for relief.
 
 * Rules
+** Court reporter request for proceedings not normally reported
+:PROPERTIES:
+:RULE_ID: reporter-request
+:TOPIC: other
+:PROPOSED_TOPIC: court-reporters
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: requesting a reporter where normally unavailable
+:LOCATOR: Rule 1.7.2(d), p. 9
+:END:
+#+begin_quote
+It is the responsibility of the party desiring court reporting services, at least five (5) court days prior to the date initially scheduled for the proceeding, to file a written statement requesting a court reporter and to pay the fee for proceedings at which a court reporter is normally unavailable or normally not provided (see Local Rule 1.7.1).
+#+end_quote
+Request a reporter in writing and pay the fee at least five court days before the scheduled proceeding when reporters are not normally available.
+
+** No ex parte communications outside authorized procedures
+:PROPERTIES:
+:RULE_ID: ex-parte-communication
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 1.9, p. 10
+:END:
+#+begin_quote
+The Court will not consider any ex parte communications from counsel or self-represented parties unless made in the manner prescribed by these Rules, by the California Rules of Court, or by the laws of this State.
+#+end_quote
+Communicate ex parte with the court only through procedures authorized by the rules or state law.
+
+** Remote appearances for evidentiary hearings require notice form
+:PROPERTIES:
+:RULE_ID: remote-evidentiary-notice
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: requesting remote appearance at an evidentiary hearing
+:LOCATOR: Rule 1.13, p. 12
+:END:
+#+begin_quote
+Parties requesting approval to appear remotely at evidentiary hearings must comply with California Rules of Court 3.672. Notice to the court must be given by filing the mandatory Judicial Council form “Notice of Remote Appearance” (JC Form #RA-010)
+#+end_quote
+For remote appearance at an evidentiary hearing, file the required RA-010 notice and comply with California Rule of Court 3.672.
+
+** Remote connection problems do not excuse failure to appear
+:PROPERTIES:
+:RULE_ID: remote-connection
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 1.13, p. 12
+:END:
+#+begin_quote
+A failure to appear because of difficulties with connecting to the courtroom remotely is not good cause for failing to appear.
+#+end_quote
+Ensure your equipment and connection work; connection trouble is not good cause for nonappearance.
+
+** Trial continuance requires noticed motion and supporting declarations
+:PROPERTIES:
+:RULE_ID: trial-continuance-motion
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Rule 2.4, p. 20
+:END:
+#+begin_quote
+A party seeking a continuance, whether contested or uncontested, shall serve and file a notice of motion, together with supporting declarations, for hearing on the civil law and motion calendar.
+#+end_quote
+A stipulation alone is insufficient to continue a civil trial; file and serve a noticed motion with supporting declarations.
+
+** Settlement conference request made 30 to 60 days before trial
+:PROPERTIES:
+:RULE_ID: settlement-conference-window
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: request no sooner than 60 and no later than 30 days before trial
+:LOCATOR: Rule 2.5(a), p. 20
+:END:
+#+begin_quote
+All requests must be made no sooner than sixty (60) days before trial, and no later than thirty (30) days before trial.
+#+end_quote
+Request a civil settlement conference within the 60-to-30-day period before trial, using the court website; also file the request and statements on paper.
+
+** Settlement conference statements due five court days before conference
+:PROPERTIES:
+:RULE_ID: settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 2.5(b), p. 21
+:END:
+#+begin_quote
+Each party shall prepare a Settlement Conference Statement, which shall be filed with the Court no less than five (5) court days prior to the conference.
+#+end_quote
+File each party’s settlement conference statement at least five court days before the conference.
+
+** Settlement conference damage statement provided five court days before conference
+:PROPERTIES:
+:RULE_ID: settlement-damages-list
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: party claims damages
+:LOCATOR: Rule 2.5(b), p. 21
+:END:
+#+begin_quote
+each party claiming damages shall furnish to all other parties as least five (5) court days before the Settlement Conference an itemized list of the special damages and the amount of general damages claimed
+#+end_quote
+A party claiming damages supplies an itemized special-damages list and amount of general damages five court days before the settlement conference.
+
+** Counsel confer before settlement conference
+:PROPERTIES:
+:RULE_ID: settlement-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 2.5(b), p. 21
+:END:
+#+begin_quote
+Not less than two (2) court days before the Settlement Conference, opposing counsel will discuss their mutual contentions based on the Settlement Conference Statements.
+#+end_quote
+Opposing counsel discuss their contentions at least two court days before the settlement conference and identify areas of agreement and disagreement.
+
+** Civil pretrial statements due seven court days before trial
+:PROPERTIES:
+:RULE_ID: civil-pretrial-statements
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 2.6(a), p. 22
+:END:
+#+begin_quote
+No later than seven (7) court days prior to trial, the attorneys shall file and serve their respective Pretrial Conference Statements.
+#+end_quote
+File and serve each civil pretrial conference statement at least seven court days before trial with the items required by the rule.
+
+** Civil trial memoranda due seven court days before trial, within page limits
+:PROPERTIES:
+:RULE_ID: civil-trial-memorandum
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: pages
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 2.6(b), p. 23
+:END:
+#+begin_quote
+Each party may submit a trial memorandum, not to exceed seven (7) pages, setting forth a statement of the nature of the case, the general contentions of the party submitting the statement and a memorandum of points and authorities (not to exceed fifteen (15) pages) upon any unusual questions of law anticipated to be presented.
+#+end_quote
+A civil trial memorandum is limited to seven pages, with a separate points-and-authorities section limited to 15 pages, and is due seven court days before trial.
+
+** Civil motions in limine due 14 court days before trial; opposition due seven
+:PROPERTIES:
+:RULE_ID: civil-limine-deadlines
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine opposition-brief
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 2.6(d), p. 23
+:END:
+#+begin_quote
+Unless otherwise agreed to by the court, counsel must file and serve motions in limine and opposition thereto no later than fourteen (14) court days and seven (7) court days, respectively, prior to the scheduled date of trial.
+#+end_quote
+Unless the court agrees otherwise, serve and file motions in limine 14 court days before trial and oppositions seven court days before trial.
+
+** Civil law-and-motion arguments limited to 15 minutes total
+:PROPERTIES:
+:RULE_ID: motion-argument-limit
+:TOPIC: oral-argument
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: minutes
+:LOCATOR: Rule 2.7.1, p. 24
+:END:
+#+begin_quote
+In no event shall the total presentation, combining all parties’ time, exceed fifteen (15) minutes.
+#+end_quote
+Combined presentation time on a civil law-and-motion calendar cannot exceed 15 minutes; longer matters are specially set.
+
+** Civil complaint served with Notice of Inclusion
+:PROPERTIES:
+:RULE_ID: delay-reduction-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:LOCATOR: Rule 2.8.2, p. 25
+:END:
+#+begin_quote
+Said notice shall be served by the filing party with the complaint.
+#+end_quote
+Serve the Notice of Inclusion in the Delay Reduction Program with the complaint.
+
+** Civil ex parte pleadings received by noon for next court-day calendar
+:PROPERTIES:
+:RULE_ID: ex-parte-noon-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:VALUE: 12
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: pleadings received before noon to appear next court day
+:LOCATOR: Rule 2.9(d)(2), p. 26
+:END:
+#+begin_quote
+All pleadings from the party making the ex parte request must be received by the Court prior to 12:00 p.m. (noon) in order for an ex parte matter to appear on the next court day’s calendar.
+#+end_quote
+Submit ordinary civil ex parte pleadings before noon to be considered on the next court day; later submissions are calendared no earlier than two court days after receipt.
+
+** Ex parte opposition due two hours before hearing
+:PROPERTIES:
+:RULE_ID: ex-parte-opposition-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 2.9(d)(3), p. 26
+:END:
+#+begin_quote
+Any opposition or responsive pleadings must be filed no later than two (2) hours prior to the ex parte hearing.
+#+end_quote
+File ex parte opposition or response no later than two hours before the hearing.
+
+** Emergency stay caption and declaration of emergency facts
+:PROPERTIES:
+:RULE_ID: emergency-stay-caption
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: Rule 2.9(e), p. 27
+:END:
+#+begin_quote
+Applications for emergency stays or other emergency matters should be submitted with the words “EMERGENCY STAY REQUESTED” in the caption of the document.
+#+end_quote
+Caption the filing “EMERGENCY STAY REQUESTED” and state facts showing both the emergency and why the ordinary timing requirements cannot be met.
+
+** Authorities cited to court include official reporter citations
+:PROPERTIES:
+:RULE_ID: citation-authority
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Rule 2.11, p. 27
+:END:
+#+begin_quote
+Citations to an official reporter must be provided for any legal authority which counsel wishes the Court to review.
+#+end_quote
+Provide official reporter citations for authorities, or submit complete hard copies when no official reporter citation exists.
+
+** Unlawful-detainer proof of service due within 60 days or action dismissed
+:PROPERTIES:
+:RULE_ID: unlawful-detainer-proof-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: unlawful detainer case
+:LOCATOR: Rule 2.12, p. 27
+:END:
+#+begin_quote
+If proof of service of the summons in an unlawful detainer matter has not been filed within sixty (60) days of the filing of the complaint, the court will dismiss the action without prejudice, pursuant to Code of Civil Procedure section 1167.1.
+#+end_quote
+File proof of summons service within 60 days of filing an unlawful-detainer complaint to avoid dismissal without prejudice.
+
+** Dismiss all non-defaulting parties before requesting civil default judgment
+:PROPERTIES:
+:RULE_ID: default-judgment-parties
+:TOPIC: other
+:PROPOSED_TOPIC: default-judgments
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 2.13, p. 28
+:END:
+#+begin_quote
+To obtain a default judgment in any civil matter, all non-defaulting parties, including all Does, must be dismissed prior to or contemporaneously with requesting the default judgment.
+#+end_quote
+Dismiss all non-defaulting parties, including Doe defendants, before or with a civil default-judgment request.
+
+** Hearing date change requires stipulation and order, ex parte application, or court action
+:PROPERTIES:
+:RULE_ID: hearing-date-change
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 2.14, p. 28
+:END:
+#+begin_quote
+Once a hearing date is noticed, it may be changed only by (1) Stipulation by the parties and Order signed by a judge; (2) a properly noticed ex parte application; or (3) sua sponte by the Court.
+#+end_quote
+A noticed hearing date can be changed only by a party stipulation with signed order, proper ex parte application, or the court; an amended notice cannot change it.
+
+** Criminal out-of-custody arraignment complaints filed ten court days in advance
+:PROPERTIES:
+:RULE_ID: criminal-arraignment-filing
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:CASE_TYPES: criminal
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: defendant out of custody
+:LOCATOR: Rule 3.1(b), p. 29
+:END:
+#+begin_quote
+All Complaints and Petitions pertaining to arraignments for persons who are out-of-custody must be filed ten court days prior to the date set for arraignment.
+#+end_quote
+File criminal complaints and petitions for out-of-custody arraignments ten court days before the arraignment.
+
+** Criminal hearing notice includes supporting papers and proof of service
+:PROPERTIES:
+:RULE_ID: criminal-hearing-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 3.2(a), p. 29
+:END:
+#+begin_quote
+Have a memorandum of points and authorities and any supporting declarations or documents attached, including any substantiating documentation for the Court’s consideration; and
+#+end_quote
+A criminal hearing notice must include supporting authority and evidence, be served on all parties, and include filed proof of service.
+
+** Criminal motion hearing requires 10 court days’ notice
+:PROPERTIES:
+:RULE_ID: criminal-hearing-notice-period
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.2(b)(1), p. 30
+:END:
+#+begin_quote
+The hearing date must comply with the service and notice requirements of Rule of Court 4.111 (ten court days prior to hearing).
+#+end_quote
+Set criminal motion hearings with the required ten court days of notice.
+
+** Written plea forms required in felony and misdemeanor matters
+:PROPERTIES:
+:RULE_ID: criminal-written-plea
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 3.3, p. 30
+:END:
+#+begin_quote
+Written plea forms are required for all misdemeanor and felony matters, with the exception of probation violations where the form of plea is at the discretion of the Court.
+#+end_quote
+Use written plea forms in misdemeanor and felony cases except probation violations, where the court decides.
+
+** Proposed order accompanies requests for court relief
+:PROPERTIES:
+:RULE_ID: proposed-order-with-motion
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order motion-brief
+:CASE_TYPES: all
+:LOCATOR: Rule 3.5, p. 31
+:END:
+#+begin_quote
+An original proposed order, with sufficient conforming copies for all the parties to the case, must be submitted with all motions, petitions, and other requests for relief or action by the Court.
+#+end_quote
+Submit an original proposed order and enough conforming copies with each motion, petition, or other request for relief.
+
+** Criminal trial submissions due by trial assignment
+:PROPERTIES:
+:RULE_ID: criminal-trial-submissions
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Rule 3.6(a), p. 31
+:END:
+#+begin_quote
+No later than the day of trial assignment, the attorneys or parties proceeding in pro per shall file and serve trial submissions including the following:
+#+end_quote
+File and serve criminal trial submissions by the day of trial assignment, including the rule’s listed motions, instructions, verdict forms, witness list, and exhibits.
+
+** Probate papers and proposed orders due five court days before hearing
+:PROPERTIES:
+:RULE_ID: probate-filing-deadline
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 6.3, p. 36
+:END:
+#+begin_quote
+All papers relating to a previously set probate hearing, including the proposed order prepared by the moving party, shall be filed or lodged with the Clerk’s Office at 421 I Street in Eureka at least five (5) court days before the date of the hearing.
+#+end_quote
+File or lodge probate papers and the proposed order at least five court days before a previously set hearing.
+
+** Handwritten will petition accompanied by typewritten copy
+:PROPERTIES:
+:RULE_ID: probate-handwritten-will
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition
+:CASE_TYPES: civil
+:LOCATOR: Rule 6.2, p. 36
+:END:
+#+begin_quote
+A typewritten copy of the will or codicil shall accompany the petition for probate if the document is handwritten.
+#+end_quote
+Attach a typewritten copy of any handwritten will or codicil to the probate petition; foreign-language instruments require a qualified translator’s signed translation and declaration.
+
+** Dependency discovery informal first; motion declaration documents efforts
+:PROPERTIES:
+:RULE_ID: dependency-discovery-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: all
+:LOCATOR: Rule 7.15(b), p. 42
+:END:
+#+begin_quote
+Only after all informal means have been exhausted may a party move the Court for an order requiring disclosure.
+#+end_quote
+Exhaust informal discovery first; a motion must specify the information sought, relevance, prior efforts, and be supported by a declaration documenting the request and meet-and-confer.
+
+** Juvenile service logs made available five court days before contested hearing
+:PROPERTIES:
+:RULE_ID: juvenile-service-logs
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: all
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: contested juvenile proceeding
+:LOCATOR: Rule 7.15(a), p. 42
+:END:
+#+begin_quote
+In contested proceedings, the social worker delivered service logs shall be made available to all counsel five (5) court days before the hearing unless otherwise ordered by the Court.
+#+end_quote
+Make social-worker service logs available to counsel five court days before a contested juvenile hearing unless the court orders otherwise.
+
+** Juvenile civil discovery requires judge approval
+:PROPERTIES:
+:RULE_ID: juvenile-civil-discovery
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: all
+:LOCATOR: Rule 7.15(d), p. 43
+:END:
+#+begin_quote
+there shall be no depositions, interrogatories, subpoenas of juvenile records, or other similar types of civil discovery without approval of a judge of the Juvenile Court upon noticed motion.
+#+end_quote
+Do not use civil discovery methods for juvenile records without a noticed motion and juvenile-court judge approval.
+
+** Family law Request for Order requires compliance with meet-and-confer orders
+:PROPERTIES:
+:RULE_ID: family-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 8.5, p. 61
+:END:
+#+begin_quote
+All parties and all attorneys are to comply with the Court’s Meet and Confer Orders (see Appendix 8.5) prior to a hearing on a Request for Order (FL-300) as required in California Rules of Court.
+#+end_quote
+Before an FL-300 hearing, parties and attorneys comply with the court’s meet-and-confer orders.
+
+** Mandatory settlement conference attendance in person unless excused
+:PROPERTIES:
+:RULE_ID: family-settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 8.9(a), p. 62
+:END:
+#+begin_quote
+Absent a written court order allowing a party to appear by telephone, both parties and their counsel of record must personally attend the Mandatory Settlement Conference.
+#+end_quote
+Both parties and counsel attend the mandatory family-law settlement conference in person unless a written order permits telephone appearance.
+
+** Exchange settlement demands and final disclosures 14 calendar days before conference
+:PROPERTIES:
+:RULE_ID: family-settlement-exchange
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 8.9(b)(1)(a), p. 63
+:END:
+#+begin_quote
+No later than fourteen (14) calendar days before the Mandatory Settlement Conference, the parties shall exchange good faith settlement demands and final declarations of disclosure.
+#+end_quote
+Exchange good-faith settlement demands and final declarations of disclosure no later than 14 calendar days before the mandatory settlement conference.
+
+** Family settlement statement due ten calendar days before conference or trial
+:PROPERTIES:
+:RULE_ID: family-settlement-statement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference trial
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 8.9(d), p. 63
+:END:
+#+begin_quote
+When a matter is set for contested trial, both parties shall file and serve a “Statement of Issues, Contentions and Proposed Disposition of the Case” (see Appendix 8.9) no later than ten (10) calendar days prior to the settlement conference or ten (10) calendar days prior to the trial date, whichever is greater.
+#+end_quote
+In a contested family trial, file and serve the issues, contentions, and proposed disposition statement at least ten days before the later of the conference or trial date.
+
+** Custody mediation parties complete online orientation and file certificate
+:PROPERTIES:
+:RULE_ID: custody-orientation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 8.10(a), p. 64
+:END:
+#+begin_quote
+All parties ordered to a CCRC are required to complete the online orientation program and file a certificate of completion prior to a CCRC appointment.
+#+end_quote
+Parties ordered to child custody recommending counseling complete the online orientation and file its certificate before the appointment.
+
+** Custody declarations submitted to counselor limited to ten pages each
+:PROPERTIES:
+:RULE_ID: custody-declaration-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: Rule 8.10(g)(1), p. 65
+:END:
+#+begin_quote
+No single declaration shall exceed 10 pages in length nor shall the total number of pages submitted by or on behalf of any parent.
+#+end_quote
+A custody declaration for the recommending counselor may not exceed ten pages; the rule also limits the total pages submitted per parent.
+
+** Custody counselor testimony subpoenaed ten court days in advance
+:PROPERTIES:
+:RULE_ID: custody-counselor-testimony
+:TOPIC: other
+:PROPOSED_TOPIC: counselor-testimony
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 8.10(h), p. 65
+:END:
+#+begin_quote
+A party seeking testimony at a hearing or trial from the Child Custody Recommending Counselor must pay a deposit, subpoena the counselor and provide at least ten (10) court days advanced notice to the Counselor.
+#+end_quote
+To obtain counselor testimony, pay the required deposit and subpoena the counselor with at least ten court days’ notice.
 
 * Verification
