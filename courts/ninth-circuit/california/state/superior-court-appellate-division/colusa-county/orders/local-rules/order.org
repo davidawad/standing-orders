@@ -17,13 +17,727 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The rules govern courtroom conduct, civil case management and trials, criminal calendars, family law, probate, and related matters. They set service and filing deadlines, impose meet-and-confer and appearance duties, prescribe procedures for ex parte and motion practice, and establish case-specific requirements for trial preparation and remote appearances. The court may impose sanctions for noncompliance.
 
 * Rules
+** Counsel must timely appear and remain until proceedings conclude
+:PROPERTIES:
+:RULE_ID: timely-counsel-appearance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 1.07(A)-(B), p. 2
+:END:
+#+begin_quote
+once an attorney has made a general appearance in any matter, civil or criminal, that attorney shall appear in the department to which the matter has been assigned at or before the time set for any proceeding in that matter.
+#+end_quote
+Counsel must appear by the scheduled time and remain through the conclusion of the scheduled proceedings.
+
+** Counsel who will be late must notify the clerk before the matter is set
+:PROPERTIES:
+:RULE_ID: late-counsel-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 1.07(E), p. 2
+:END:
+#+begin_quote
+If counsel cannot be present at or before the time the matter is set, counsel shall notify the clerk of the bench officer who normally sits in the assigned department prior to the time the matter is set.
+#+end_quote
+Tell the assigned department clerk before the scheduled time and provide the reason and estimated arrival.
+
+** Counsel must notify opposing counsel and clerk when motion is unopposed
+:PROPERTIES:
+:RULE_ID: unopposed-motion-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 1.08(A), p. 3
+:END:
+#+begin_quote
+If an attorney will not oppose a motion filed by opposing counsel, that attorney shall promptly so notify opposing counsel and the clerk of the bench officer before whom the matter is set.
+#+end_quote
+Promptly notify opposing counsel and the clerk if the motion will not be opposed.
+
+** Calendar matter must be promptly withdrawn with notice
+:PROPERTIES:
+:RULE_ID: drop-calendar-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:LOCATOR: Rule 1.08(B), p. 3
+:END:
+#+begin_quote
+If an attorney has calendared a proceeding and decides to request the matter be dropped from calendar, the attorney shall promptly notify opposing counsel and the clerk of the bench officer before whom the matter is set.
+#+end_quote
+Promptly notify opposing counsel and the clerk when seeking to drop a calendared matter.
+
+** Counsel must advise clients and witnesses of courtroom rules
+:PROPERTIES:
+:RULE_ID: courtroom-decorum-advice
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 1.09(C)(4), p. 3
+:END:
+#+begin_quote
+Make reasonable efforts to advise clients, witnesses, and others accompanying them of these rules, and make a reasonable attempt to see that such persons abide by these rules.
+#+end_quote
+Counsel should explain courtroom decorum requirements to clients, witnesses, and companions.
+
+** No communications with court about pending litigation off the record
+:PROPERTIES:
+:RULE_ID: no-off-record-court-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 1.12(A), p. 4
+:END:
+#+begin_quote
+they shall have no communication with the Court touching upon any subject of the pending litigation, except on the record with all counsel or parties appearing in propria persona present.
+#+end_quote
+Communications about pending litigation must occur on the record with all sides present.
+
+** No communications with jurors
+:PROPERTIES:
+:RULE_ID: no-juror-contact
+:TOPIC: other
+:PROPOSED_TOPIC: no-juror-contact
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Rule 1.12(B), p. 4
+:END:
+#+begin_quote
+they shall have no communication with any juror or alternate juror.
+#+end_quote
+Parties, staff, associates, and witnesses may not communicate with jurors.
+
+** Obtain permission before approaching a witness
+:PROPERTIES:
+:RULE_ID: approach-witness-permission
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Rule 1.15, p. 5
+:END:
+#+begin_quote
+a party shall request permission from the Court before approaching a witness for any purpose.
+#+end_quote
+Ask the court before approaching a witness.
+
+** All-purpose civil cases are assigned to one judge
+:PROPERTIES:
+:RULE_ID: all-purpose-assignment
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Rule 3.02(A), p. 12
+:END:
+#+begin_quote
+Cases which are subject to Rule 3.01 shall be assigned to a judge for all purposes.
+#+end_quote
+General civil cases are assigned to a single judge for all purposes.
+
+** Plaintiff serves defendants and files proof within 60 days
+:PROPERTIES:
+:RULE_ID: civil-service-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:VALUE: 60
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: Rule 3.03, p. 12
+:END:
+#+begin_quote
+Plaintiffs must serve all named defendants with the summons, the complaint, and the notice of status conference and file proof of service within 60 days after the complaint has been filed.
+#+end_quote
+Serve the summons, complaint, and status conference notice and file proof within 60 days after filing the complaint.
+
+** Serve intervention and interpleader notice within ten days
+:PROPERTIES:
+:RULE_ID: intervenor-notice-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: Rule 3.03, p. 12
+:END:
+#+begin_quote
+Plaintiffs must serve the notice on any intervenor or interpleader within 10 days
+#+end_quote
+Serve the status notice within ten days after service of a complaint in intervention or interpleader.
+
+** Cross-complainants serve status notice with cross-complaint
+:PROPERTIES:
+:RULE_ID: cross-complaint-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:LOCATOR: Rule 3.03, p. 12
+:END:
+#+begin_quote
+All cross-complainants must serve the notice upon each cross-defendant at the time the cross-complaint is served.
+#+end_quote
+Serve each cross-defendant with the status conference notice when serving the cross-complaint.
+
+** Ex parte applications require at least 24 hours notice
+:PROPERTIES:
+:RULE_ID: exparte-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:VALUE: 24
+:UNIT: hours
+:LOCATOR: Rule 3.07, p. 14
+:END:
+#+begin_quote
+All ex parte applications for temporary relief, request for order, orders shortening time, or other kinds of orders shall be heard upon the availability of the court with at least 24 hours’ notice to the opposing party or counsel.
+#+end_quote
+Give opposing counsel or party at least 24 hours notice of an ex parte application.
+
+** Ex parte submissions include fee and written supporting declaration
+:PROPERTIES:
+:RULE_ID: exparte-documents
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: Rule 3.07, p. 14
+:END:
+#+begin_quote
+Ex parte applications and supporting documents shall be filed with the proper filing fee at the clerk’s office.
+#+end_quote
+File the application and support with the proper fee at the clerk’s office.
+
+** Ex parte declaration addresses representation, contact, and urgency
+:PROPERTIES:
+:RULE_ID: exparte-declaration-content
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:LOCATOR: Rule 3.07, p. 14
+:END:
+#+begin_quote
+Such application must include a written supporting declaration, stating whether opposing party is represented by counsel, whether that party has been contacted and has agreed to the requested order, and why the matter cannot be heard on regular notice.
+#+end_quote
+The declaration must disclose representation, contact and agreement, and why regular notice is not feasible.
+
+** Motion continuance requests need declarations and filing fee
+:PROPERTIES:
+:RULE_ID: motion-continuance-support
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 3.10(C), p. 15
+:END:
+#+begin_quote
+Request for continuances, whether contested or uncontested, are to be requested with supporting declarations and the proper filing fee.
+#+end_quote
+Support a continuance request with declarations and the filing fee.
+
+** Law and motion continuance request under five court days requires good cause
+:PROPERTIES:
+:RULE_ID: law-motion-continuance-cutoff
+:TOPIC: hearing-scheduling
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.10(C)(1)(c), p. 15
+:END:
+#+begin_quote
+No continuances will be granted if requested less than five (5) court days prior to the date set for hearing absent a showing of good cause.
+#+end_quote
+A request filed less than five court days before hearing requires good cause.
+
+** Give two court days notice when a matter will not be heard
+:PROPERTIES:
+:RULE_ID: hearing-not-heard-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.10(B), p. 15
+:END:
+#+begin_quote
+It is the obligation of the moving party to promptly notify the court at least two (2) court days before the scheduled hearing date if a matter will not be heard on the scheduled hearing date.
+#+end_quote
+The moving party must notify the court at least two court days in advance if the hearing will not proceed.
+
+** Remote appearance request must be filed and served five court days early
+:PROPERTIES:
+:RULE_ID: remote-appearance-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 3.10(E), p. 16
+:END:
+#+begin_quote
+counsel shall, at least five (5) court days before the appearance, file and serve with CourtCall (not the court) a “Request for CourtCall Telephonic Appearance”.
+#+end_quote
+For eligible non-evidentiary civil or probate hearings, file and serve the CourtCall request five court days in advance.
+
+** Plaintiff serves status conference notice on served parties
+:PROPERTIES:
+:RULE_ID: cmc-notice-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: case-management-conference
+:LOCATOR: Rule 4.01(4)(a), p. 18
+:END:
+#+begin_quote
+Plaintiff shall serve a complete copy of the Notice upon any party who has been served with the complaint at that time.
+#+end_quote
+Serve the case management conference notice on every party already served with the complaint.
+
+** File and serve case management statement 15 days before conference
+:PROPERTIES:
+:RULE_ID: cmc-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 15
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Rule 4.01(4)(c), p. 18
+:END:
+#+begin_quote
+No later than fifteen (15) days before the case management/pretrial conference, each party shall file and serve on all other parties a case management/pretrial statement
+#+end_quote
+File and serve the case management statement at least 15 days before the conference.
+
+** Case management statement certifies meet and confer
+:PROPERTIES:
+:RULE_ID: cmc-meet-confer-cert
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: Rule 4.01(4)(c), p. 18
+:END:
+#+begin_quote
+The Case Management Statement shall state that all parties have met and conferred on all areas designated in the notice.
+#+end_quote
+State in the conference statement that the parties met and conferred on the noticed subjects.
+
+** Trial date continuance requires prompt notice and good cause
+:PROPERTIES:
+:RULE_ID: trial-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: trial
+:LOCATOR: Rule 4.02, p. 19
+:END:
+#+begin_quote
+No continuance will be granted except upon an affirmative showing of good cause therefore.
+#+end_quote
+A trial continuance requires an affirmative showing of good cause.
+
+** Notify court immediately when trial case settles
+:PROPERTIES:
+:RULE_ID: settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Rule 4.03, p. 20
+:END:
+#+begin_quote
+Whenever a case assigned a trial date settles, the attorneys or in pro per parties shall immediately notify the court.
+#+end_quote
+Notify the court immediately when a case with a trial date settles.
+
+** Confirm settlement notice in writing within five days
+:PROPERTIES:
+:RULE_ID: settlement-confirmation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: trial
+:VALUE: 5
+:UNIT: days
+:LOCATOR: Rule 4.03, p. 20
+:END:
+#+begin_quote
+Notification may be by telephone to the clerk, but, in such case, shall be followed within five (5) days by a confirming letter with copies to all parties.
+#+end_quote
+If settlement is reported by phone, send a confirming letter with copies to all parties within five days.
+
+** Civil jury demand and fees follow statutory requirements
+:PROPERTIES:
+:RULE_ID: civil-jury-demand
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Rule 4.04(A), p. 20
+:END:
+#+begin_quote
+Any party wishing to obtain a trial by jury must make a timely demand and deposit of jury fees in accordance with Code of Civil Procedure §631.
+#+end_quote
+Make a timely jury demand and deposit fees under Code of Civil Procedure section 631.
+
+** Have jury instructions ready before first witness and serve adversaries
+:PROPERTIES:
+:RULE_ID: civil-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Rule 4.06(D)(1), p. 21
+:END:
+#+begin_quote
+all jury instructions covering the law as disclosed by the pleadings shall be delivered in writing to the trial judge before the first witness is sworn
+#+end_quote
+Submit written instructions before the first witness is sworn and serve copies on adversaries.
+
+** Settlement conference parties must attend with authority and materials
+:PROPERTIES:
+:RULE_ID: settlement-preparation
+:TOPIC: settlement-conference
+:PROPOSED_TOPIC: settlement-conference-preparation
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Rule 5.08(A), p. 26
+:END:
+#+begin_quote
+Be prepared to make a bona fide settlement offer;
+#+end_quote
+Attend prepared to make a genuine offer; clients must attend unless excused in advance for good cause.
+
+** Settlement conference statement due five days before conference
+:PROPERTIES:
+:RULE_ID: settlement-statement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: Rule 5.08(B), p. 26
+:END:
+#+begin_quote
+A settlement conference statement shall be filed five (5) days before the date of the settlement conference.
+#+end_quote
+File the settlement statement five days before the conference.
+
+** Notify clerk whether case settled before settlement conference
+:PROPERTIES:
+:RULE_ID: settlement-status-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: Rule 5.08(C), p. 26
+:END:
+#+begin_quote
+It is the responsibility of the parties to notify the clerk whether the case has or has not settled, in advance of said conference.
+#+end_quote
+Tell the clerk before the conference whether the case settled.
+
+** Default prove-up applications generally submitted in writing
+:PROPERTIES:
+:RULE_ID: written-default-proveup
+:TOPIC: other
+:PROPOSED_TOPIC: default-prove-up
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 5.12(A), p. 27
+:END:
+#+begin_quote
+it is the general policy of the court that prove-up applications and evidence in support thereof be presented in written form, unless prohibited by law
+#+end_quote
+Submit default prove-up applications and supporting evidence in writing unless law prohibits.
+
+** Criminal complaints for in-custody defendants due by 9 a.m. first appearance day
+:PROPERTIES:
+:RULE_ID: custody-complaint-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:LOCATOR: Rule 6.01(B), p. 30
+:END:
+#+begin_quote
+All criminal complaints charging in-custody defendants shall be filed with the clerk at the earliest time possible but in no case later than 9:00 a.m. on the date of such defendant's first appearance in court on those charges.
+#+end_quote
+File the complaint as early as possible and by 9 a.m. on the first appearance date.
+
+** Criminal complaints for out-of-custody defendants due three court days early
+:PROPERTIES:
+:RULE_ID: out-of-custody-complaint-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: court-days
+:LOCATOR: Rule 6.01(C), p. 30
+:END:
+#+begin_quote
+All criminal complaints charging out-of-custody defendants shall be filed with the clerk no later than three (3) court days before the time of the defendant's first scheduled appearance on those charges.
+#+end_quote
+File the complaint at least three court days before the first scheduled appearance.
+
+** Bail applicant must disclose prior bail applications
+:PROPERTIES:
+:RULE_ID: bail-prior-applications
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 6.02(A)(2), p. 31
+:END:
+#+begin_quote
+Any person requesting a bail reduction or increase shall disclose all other applications that have been made prior to this request.
+#+end_quote
+Disclose all earlier requests to raise or lower bail.
+
+** Defense bail request requires prior notice to prosecution
+:PROPERTIES:
+:RULE_ID: bail-prosecution-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 6.02(A)(3)(a), p. 31
+:END:
+#+begin_quote
+No defense applications may be made without prior notification to the District Attorney to allow a representative to be present.
+#+end_quote
+Notify the District Attorney before making a defense bail or own-recognizance application.
+
+** Criminal discovery is continuing and reciprocal
+:PROPERTIES:
+:RULE_ID: criminal-discovery
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 8.01(B), p. 35
+:END:
+#+begin_quote
+The obligation to make discovery is an automatic, reciprocal, and continuing obligation.
+#+end_quote
+Criminal discovery obligations continue and apply reciprocally.
+
+** Unusual criminal trial motions must be written and filed by readiness calendar
+:PROPERTIES:
+:RULE_ID: criminal-trial-motions
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 9.02, p. 35
+:END:
+#+begin_quote
+Motions that are out of the ordinary or unusual (e.g. complex or extensive motions in limine) shall be made in writing, served upon opposing counsel, and filed at or before the trial readiness calendar.
+#+end_quote
+File and serve unusual or complex trial motions no later than the trial readiness calendar.
+
+** Criminal jury instructions due by noon on first trial day
+:PROPERTIES:
+:RULE_ID: criminal-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Rule 9.03, p. 35
+:END:
+#+begin_quote
+all jury instructions covering the law as disclosed by the pleadings shall be delivered in writing to the trial judge not later than 12:00 P.M. on the first day of trial
+#+end_quote
+Deliver and serve written instructions by noon on the first trial day unless the court orders otherwise.
+
+** Family law parties must meet and confer and exchange relevant documents
+:PROPERTIES:
+:RULE_ID: family-law-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 14.01, p. 41
+:END:
+#+begin_quote
+No matter (including request for order, or trial) in a proceeding brought under the Family Law Act will be heard until counsel, with their respective clients either physically present or immediately physically available, have met and conferred in a good faith effort to resolve all issues.
+#+end_quote
+Before a family law matter is heard, counsel and clients must meet and confer in good faith and exchange relevant documents.
+
+** No ex parte contact with court investigator about merits
+:PROPERTIES:
+:RULE_ID: investigator-no-exparte-contact
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 14.04(C), p. 42
+:END:
+#+begin_quote
+No party or attorney for a party shall initiate contact with a court-appointed investigator, orally or in writing, to discuss the merits of the case without giving the other party notice and an opportunity to be present or to receive a copy of a written communication.
+#+end_quote
+Merits communications with a court-appointed investigator require notice and an opportunity for the other party to participate or receive the writing.
+
+** Investigation report served ten days before hearing
+:PROPERTIES:
+:RULE_ID: custody-report-service
+:TOPIC: other
+:PROPOSED_TOPIC: custody-investigation-report
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 14.04(E), p. 42
+:END:
+#+begin_quote
+The report shall be in writing and shall be distributed to the court, all counsel, and to the parties if they are unrepresented ten (10) calendar days prior to hearing.
+#+end_quote
+Serve the written custody investigation report at least ten days before hearing.
+
+** Probate petition caption must state all relief sought
+:PROPERTIES:
+:RULE_ID: probate-caption
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: petition
+:LOCATOR: Rule 15.01, p. 43
+:END:
+#+begin_quote
+The caption of a petition shall be all-inclusive as to the order sought so that the matter may be properly calendared and posted, and any filing fees determined.
+#+end_quote
+Use an all-inclusive caption describing the requested order.
+
+** Criminal pretrial motion must attach non-California authorities
+:PROPERTIES:
+:RULE_ID: criminal-authority-attachments
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 7.03(D), p. 33
+:END:
+#+begin_quote
+If any authority other than California cases, statutes, constitutional provisions or State or local rules is cited in any Motion or Memorandum of Points and Authorities, a copy shall be attached to the papers in which the authorities are cited and tabbed as exhibits.
+#+end_quote
+Attach and tab copies of cited non-California authorities.
+
+** Opposition failure may waive objections
+:PROPERTIES:
+:RULE_ID: criminal-opposition-waiver
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: Rule 7.03(C), p. 33
+:END:
+#+begin_quote
+Failure to serve or file papers in opposition to a motion or other application to the court for an order, other than an ex-parte application, may, in the court's discretion, be deemed a waiver of any objections and an admission that the motion or other application is meritorious.
+#+end_quote
+The court may treat a missing opposition as waiver of objections and admission of merit.
+
+** Infraction trial by written declaration requires timely bail
+:PROPERTIES:
+:RULE_ID: written-declaration-bail
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:LOCATOR: Rule 12.02(C), p. 38
+:END:
+#+begin_quote
+Failure to timely post bail shall be deemed to be a withdrawal of the request for trial by written declaration.
+#+end_quote
+Post the required bail on time to preserve a written declaration trial request.
+
+** Trial declaration evidence due on clerk schedule
+:PROPERTIES:
+:RULE_ID: written-declaration-evidence
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:LOCATOR: Rule 12.02(E), p. 38
+:END:
+#+begin_quote
+Failure to submit said evidence in a timely manner shall result in a bail forfeiture without further proceedings.
+#+end_quote
+Submit declarations and exhibits by the clerk’s deadlines or bail may be forfeited.
+
+** Fax filings must be labeled on the first page
+:PROPERTIES:
+:RULE_ID: fax-filing-label
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 5.13, p. 29
+:END:
+#+begin_quote
+Each facsimile filing shall include the words “By fax” or “By facsimile” on the first page immediately below the title of the document.
+#+end_quote
+Label a fax filing immediately below its title on page one.
+
+** Jury instructions for criminal case served by deadline
+:PROPERTIES:
+:RULE_ID: criminal-instructions-service
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: Rule 9.03, p. 35
+:END:
+#+begin_quote
+and shall be served on all other parties by that time.
+#+end_quote
+Serve the jury instructions on all other parties by the submission deadline.
 
 * Verification
