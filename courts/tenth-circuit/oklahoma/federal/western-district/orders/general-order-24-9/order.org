@@ -17,13 +17,13 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: okwd/orders/general-order-24-2
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This order requires highly sensitive documents to be filed and served outside CM/ECF and stored in secure systems.
+This order defines highly sensitive documents (HSDs) as a narrow subset of sealed materials requiring exceptional handling. A party must obtain leave before filing an HSD, and the order prescribes the motion, service, and sealed-envelope submission. HSDs are maintained outside the court’s networked systems, with access and duration specified by the designation order.
 
 * Rules
 ** File and serve highly sensitive documents in paper or secure digital media
@@ -55,9 +55,148 @@ will be maintained by the Clerk’s Office in a secure paper filing system or se
 The clerk maintains HSDs in secure paper or offline systems.
 
 
+** HSD designation requires sensitive, unclassified information warranting exceptional handling
+:PROPERTIES:
+:RULE_ID: hsd-definition
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1(a), p. 1
+:END:
+#+begin_quote
+A Highly Sensitive Document(HSD)is a document or other material that contains sensitive, but unclassified, information that warrants exceptional handling and storage procedures to prevent significant consequences that could result if such information were obtained or disclosed in an unauthorized manner.
+#+end_quote
+Only sensitive, unclassified material presenting significant consequences if improperly disclosed qualifies for HSD treatment.
+
+** Obtain leave before filing an HSD
+:PROPERTIES:
+:RULE_ID: hsd-leave-required
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2(a), p. 2
+:END:
+#+begin_quote
+Any party seeking to file an HSD must, before such filing, seek leave of court for such filing.
+#+end_quote
+Seek leave before submitting material for HSD filing.
+
+** Support an HSD designation motion with certification and justification
+:PROPERTIES:
+:RULE_ID: hsd-designation-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2(a)(i)-(ii), p. 2
+:END:
+#+begin_quote
+A motion for HSD designation shall be accompanied by a eertification of the movanfs good-faith belief that the material meets the HSD definition.
+#+end_quote
+The motion must certify the movant’s good-faith belief that the material qualifies and explain why exceptional treatment is warranted.
+
+** Include a proposed order with an HSD designation motion
+:PROPERTIES:
+:RULE_ID: hsd-proposed-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:LOCATOR: § 2(a)(iii), p. 2
+:END:
+#+begin_quote
+A motion for HSD designation shall be accompanied by a proposed order that includes the information set forth in paragraph 3, below.
+#+end_quote
+The proposed order must identify access and duration terms required by paragraph 3.
+
+** Serve HSD designation materials by nonelectronic means
+:PROPERTIES:
+:RULE_ID: hsd-non-electronic-service
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: unless ex parte
+:LOCATOR: § 2(a)(iv), p. 2
+:END:
+#+begin_quote
+Unless ex parte, the movant shall serve the motion, proposed order, and proposed HSD by nonelectronic means (paper or secure electronic device) directly upon the party or, when the Civil or Criminal rules pennit or the court orders, upon the attorney representing the party.
+#+end_quote
+Unless proceeding ex parte, serve the motion, proposed order, and proposed HSD by paper or secure electronic device.
+
+** Submit proposed HSD material in a labeled sealed envelope
+:PROPERTIES:
+:RULE_ID: hsd-sealed-envelope
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:LOCATOR: § 2(b), p. 2
+:END:
+#+begin_quote
+Proposed HSD material shall be submitted to the clerk's office in a sealed envelope marked "HIGHLY SENSITIVE DOCUMENT."
+#+end_quote
+Submit proposed HSDs to the Clerk in a sealed envelope with the required label.
+
+** Designation orders must identify access and duration
+:PROPERTIES:
+:RULE_ID: hsd-order-access-duration
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 3(a)-(b), p. 2
+:END:
+#+begin_quote
+State the identity of the persons who are to have access to the documents without further order of court; and
+#+end_quote
+A designation order identifies permitted persons and instructions for how long HSD treatment lasts.
+
+** Include the designation order with every HSD filing
+:PROPERTIES:
+:RULE_ID: hsd-include-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4(a), p. 3
+:END:
+#+begin_quote
+A copy ofthe order granting HSD designation must be included with any document filed as an HSD.
+#+end_quote
+Attach the designation order to each HSD filing.
+
+** Keep HSD details out of electronic docket entries
+:PROPERTIES:
+:RULE_ID: hsd-docket-privacy
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § 4(c), p. 3
+:END:
+#+begin_quote
+The docket entry shall not include personal or other identifying details related to or contained within the HSD.
+#+end_quote
+Electronic docket notices may indicate filing but must not reveal identifying HSD details.
+
+** HSD status carries through appeal unless the court orders otherwise
+:PROPERTIES:
+:RULE_ID: hsd-appeal-status
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4(f), p. 3
+:END:
+#+begin_quote
+For purposes of the record on appeal, documents filed as HSDs will retain that status on appeal unless otherwise ordered by the court.
+#+end_quote
+HSD status continues on appeal unless changed by court order.
+
 * Verification
-- hsd-paper-filing: agree
-- hsd-secure-storage: agree
-- missing: § 1: definition, limits, examples, and exclusions for HSD treatment.
-- missing: § 2: leave before filing; certification, justification, proposed order, service, and sealed-envelope submission.
-- missing: §§ 3-4 and attached Guidance: access/duration terms, order copy, docket-entry restrictions, and handling/access procedures.
+# Written by a verify unit (an independent re-read of the original):
+# one line per RULE_ID, agree | disagree: <why> | missing: <passage>.
+# Empty here: this extract has not been independently cross-verified.
