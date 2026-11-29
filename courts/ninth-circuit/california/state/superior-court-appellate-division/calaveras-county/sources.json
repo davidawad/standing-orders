@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-calaveras",
+  "robots": {
+    "url": "https://www.calaveras.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.calaveras.courts.ca.gov/general-information/current-judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.calaveras.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules/calaveras-superior-court-local-rules-eff-7-1-26[^/]*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.calaveras.courts.ca.gov/general-information/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/(local-rules|general)/26-03-[^/]+\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.calaveras.courts.ca.gov/divisions/appeals",
+      "reason": "appeals overview reviewed; it directs users to appellate local rules and does not list panel members or judge-specific orders"
+    },
+    {
+      "url": "https://www.calaveras.courts.ca.gov/system/files/general/special-matter-order-26-01.pdf",
+      "reason": "delegation of court duties; administrative, not appellate practice"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current judicial assignments page lists two judges and one commissioner but does not identify the Appellate Division panel. Local appellate rules are Chapter 8 of the court-wide Local Rules PDF."
+}
