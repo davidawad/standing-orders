@@ -1,0 +1,169 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "pacommwct",
+  "robots": {
+    "url": "https://www.pacourts.us/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-anne-e-covey",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-anne-e-covey"
+        ]
+      },
+      "judge": "8201-anne-e-covey"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-renee-cohn-jubelirer",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-renee-cohn-jubelirer"
+        ]
+      },
+      "judge": "8207-renee-cohn-jubelirer"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-bonnie-brigance-leadbetter",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-bonnie-brigance-leadbetter"
+        ]
+      },
+      "judge": "8209-bonnie-brigance-leadbetter"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-mary-hannah-leavitt",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-mary-hannah-leavitt"
+        ]
+      },
+      "judge": "8210-mary-hannah-leavitt"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-patricia-a-mccullough",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-patricia-a-mccullough"
+        ]
+      },
+      "judge": "8212-patricia-a-mccullough"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-christine-fizzano-cannon",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-christine-fizzano-cannon"
+        ]
+      },
+      "judge": "new-christine-fizzano-cannon"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-lori-a-dumas",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-lori-a-dumas"
+        ]
+      },
+      "judge": "new-lori-a-dumas"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-matthew-s-wolf",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-matthew-s-wolf"
+        ]
+      },
+      "judge": "new-matthew-s-wolf"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-michael-h-wojcik",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-michael-h-wojcik"
+        ]
+      },
+      "judge": "new-michael-h-wojcik"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-stacy-wallace",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-stacy-wallace"
+        ]
+      },
+      "judge": "new-stacy-wallace"
+    },
+    {
+      "role": "judge-page",
+      "url": "https://www.pacourts.us/courts/commonwealth-court-judges/judge-stella-tsai",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/commonwealth-court-judges/judge-stella-tsai"
+        ]
+      },
+      "judge": "new-stella-tsai"
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pacourts.us/courts/commonwealth-court",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/Storage/media/pdfs/20260122/190924-scmo2026(revised1-22-2026)-sample.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.pacourts.us/Storage/media/pdfs/20260122/190924-scmo2026(revised1-22-2026)-sample.pdf",
+      "reason": "fetched; see orders/"
+    },
+    {
+      "url": "https://www.pacourts.us/Storage/media/pdfs/20251212/212841-1172cd2025-memorandumopiniononuseofgenerativeaibyattorneys.pdf",
+      "reason": "court opinion on generative AI use, not a standing order; not fetched"
+    },
+    {
+      "url": "https://www.pacourts.us/page/1762",
+      "reason": "case-specific election notices and orders, not standing orders"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Per-judge pages at /courts/commonwealth-court-judges/judge-<slug>; the judges list is rendered with no href list in the markup, so judge pages are manual urls. Judge pages contain no standing orders. Leadbetter and Leavitt are listed as Emerita on the court page. Brobson now sits on the Supreme Court. Court-wide election scheduling sample order fetched."
+}
