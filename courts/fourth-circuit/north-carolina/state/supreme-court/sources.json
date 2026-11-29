@@ -1,0 +1,72 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nc",
+  "robots": {
+    "url": "https://www.nccourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nccourts.gov/courts/supreme-court/meet-the-justices",
+      "read": {
+        "kind": "links",
+        "match": "/judicial-directory/[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-newby",
+      "url": "https://www.nccourts.gov/judicial-directory/paul-newby",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-anita-earls",
+      "url": "https://www.nccourts.gov/judicial-directory/anita-earls",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-philip-berger-jr",
+      "url": "https://www.nccourts.gov/judicial-directory/philip-berger-jr",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-tamara-barringer",
+      "url": "https://www.nccourts.gov/judicial-directory/tamara-barringer",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-richard-dietz",
+      "url": "https://www.nccourts.gov/judicial-directory/richard-dietz",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-trey-allen",
+      "url": "https://www.nccourts.gov/judicial-directory/trey-allen",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-allison-riggs",
+      "url": "https://www.nccourts.gov/judicial-directory/allison-riggs",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nccourts.gov/courts/supreme-court/court-rules",
+      "read": { "kind": "manual", "urls": [] }
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.nccourts.gov/courts/supreme-court/court-rules", "reason": "index of court rules (appellate, trial, mediation, ethics); rules of procedure, not standing or general orders; read and skipped"}
+  ],
+  "needs_browser": false,
+  "quirks": "Roster was stale: 5 former justices (Edmunds, Hudson, Jackson, Martin, Parker) marked left; 7 sitting justices added from meet-the-justices. Each justice's judicial-directory page has no order or procedure links (checked 2026-11-29). The meet-the-justices page metadata says it is several years old, so re-check the roster against the directory on refresh. robots.txt (checked 2026-11-29) disallows /judicial-directory for all user agents; the judge pages above are under that path. Curl is blocked by CloudFront (403) on the default User-Agent; the pages were read in BrowserOS. This one-time pass ran under David's documented override of 2026-11-29 for the robots rules."
+}
