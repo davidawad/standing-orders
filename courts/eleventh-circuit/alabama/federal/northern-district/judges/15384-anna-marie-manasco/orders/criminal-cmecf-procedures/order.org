@@ -17,13 +17,91 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The criminal CM/ECF manual sets filing, service, signature, privacy, exhibit, and access procedures for criminal cases. Charging documents are filed conventionally, while most later filings are electronic; the manual also requires careful protection of sensitive identifiers and exhibits. It explains how to correct filing errors and handle technical problems.
 
 * Rules
+** File charging documents conventionally
+:PROPERTIES:
+:RULE_ID: charging-documents-paper
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: II.A.2, p. 6
+:END:
+#+begin_quote
+All charging documents (complaint, information, indictment, Rule 20 order) must be filed in conventional paper format.
+#+end_quote
+File charging documents in paper form.
+
+** File subsequent criminal case documents electronically
+:PROPERTIES:
+:RULE_ID: criminal-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: II.A.2, p. 6
+:END:
+#+begin_quote
+All subsequent pleadings, motions, applications, briefs, memoranda of law, deposition transcripts, transcripts of proceedings, or other miscellaneous documents in a case shall be electronically filed in the System except as otherwise provided by these administrative procedures.
+#+end_quote
+File later case papers electronically unless an exception applies.
+
+** Include a certificate of service
+:PROPERTIES:
+:RULE_ID: criminal-certificate-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: II.B.2, p. 9
+:END:
+#+begin_quote
+A certificate of service on all parties entitled to service or notice is still required when a party files a document electronically.
+#+end_quote
+Electronic filing does not remove the certificate-of-service requirement.
+
+** Redact specified personal identifiers
+:PROPERTIES:
+:RULE_ID: redact-personal-identifiers
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: II.I, p. 13
+:END:
+#+begin_quote
+If sensitive information must be included, the following five (5)
+personal data identifiers must be redacted from electronically filed documents,
+unless otherwise ordered by the court:
+#+end_quote
+Redact the five listed personal identifiers unless the court orders otherwise.
+
+** Do not permit unauthorized use of CM/ECF password
+:PROPERTIES:
+:RULE_ID: password-control
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: I.G.1, p. 5
+:END:
+#+begin_quote
+No attorney shall knowingly permit or cause to permit his or her password to be utilized by anyone other than an authorized employee of his or her office.
+#+end_quote
+Do not allow an unauthorized person to use the attorney password.
 
 * Verification
