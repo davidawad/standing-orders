@@ -1,0 +1,157 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sanmateo",
+  "robots": {
+    "url": "https://sanmateo.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://sanmateo.courts.ca.gov/general-information/judges/directory-judges",
+      "read": {
+        "kind": "links",
+        "match": "/department-info-[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://sanmateo.courts.ca.gov/general-information/current-and-past-standing-orders",
+      "read": {
+        "kind": "links",
+        "match": "/order-26-188-standing-order-access-evidence-or-exhibits\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sarah-burdick",
+      "url": "https://sanmateo.courts.ca.gov/divisions/family-law-division/family-law-direct-calendaring/department-info-judge-sarah-p-burdick",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-timothy-elliott",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-judge-timothy-e-elliott",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nancy-fineman",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-nancy-l-fineman-civil-judge",
+      "read": {
+        "kind": "links",
+        "match": "/(?:suggestions_fineman|dept4_orders)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-don-franchi",
+      "url": "https://sanmateo.courts.ca.gov/divisions/family-law-division/family-law-direct-calendaring/department-info-judge-don-r-franchi",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-frost",
+      "url": "https://sanmateo.courts.ca.gov/divisions/family-law-division/family-law-direct-calendaring/department-info-judge-jennifer-m-frost",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nicole-healy",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-judge-nicole-s-healy",
+      "read": {
+        "kind": "links",
+        "match": "/(?:dept28_cmc_order_for_complex_cases|dept28_pretrial_order-jury_trials|dept28_pretrial_order-court_trials)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brooke-kent",
+      "url": "https://sanmateo.courts.ca.gov/divisions/family-law-division/family-law-direct-calendaring/department-info-commissioner-brooke-murphy-kent",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amarra-lee",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-judge-amarra-lee",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-mau",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-judge-michael-l-mau",
+      "read": {
+        "kind": "links",
+        "match": "/(?:dept-20-ptc-order|cmc-order-complex-cases-d-20)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-mccannon",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-judge-mark-mccannon",
+      "read": {
+        "kind": "links",
+        "match": "/(?:pretrial-order-non-complex-court-trials-department-2|pretrial-order-non-complex-jury-trials-department-2|cmc-order-complex-cases-department-2)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lisa-novak",
+      "url": "https://sanmateo.courts.ca.gov/divisions/probate/department-info-judge-lisa-novak",
+      "read": {
+        "kind": "links",
+        "match": "/(?:probation-department-rules-dept-13)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-silberman",
+      "url": "https://sanmateo.courts.ca.gov/divisions/civil-division/civil-department-judges/department-info-judge-david-silberman",
+      "read": {
+        "kind": "links",
+        "match": "/(?:dept11_cmc_order_for_complex_cases|dept11_pretrial_order-jury_trials|dept11_pretrial_order-court_trials)\\.pdf$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-vivian-wang",
+      "url": "https://sanmateo.courts.ca.gov/divisions/family-law-division/family-law-direct-calendaring/department-info-judge-vivian-wang",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://sanmateo.courts.ca.gov/general-information/local-rules",
+      "reason": "Court local rules are codified rules, not a standing or general order listing."
+    },
+    {
+      "url": "https://sanmateo.courts.ca.gov/archive-standing-orders-issued-between-1997-and-2025",
+      "reason": "Archived orders issued before 2026; historical archive, not the current standing orders index."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The current standing-orders index has one 2026 order and links to a separate archive of 1997–2025 orders. Civil and probate department pages publish linked judge-specific procedure PDFs; family pages reviewed link only forms and court-wide local rules. Individual department pages are stable URLs. The 2026 directory lists 31 judicial officers, including commissioners; initials are not shown in court documents reviewed."
+}
