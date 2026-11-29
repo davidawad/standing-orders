@@ -1,0 +1,90 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nmctapp",
+  "robots": {
+    "url": "https://coa.nmcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jacqueline-medina",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-j-miles-hanisee",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jennifer-attrep",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-megan-duffy",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-zachary-ives",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shammara-henderson",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jane-yohalem",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gerald-baca",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-katherine-wray",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kristopher-houghton",
+      "url": "https://coa.nmcourts.gov/about/judges/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://coa.nmcourts.gov/about/attorney-information/",
+      "read": {"kind": "links", "match": "(EBD-order-5-22-26|Notice-Regarding-Practice-by-Non-Admitted-Lawyers|Reminders-Regarding-Notice-of-Appeal-and-Docketing-Statement|Remote-Proceedings-Meeting-Standards|Sample-Docketing-Statement-for-Attorneys)\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://coa.nmcourts.gov/resources-programs/administrative-orders/",
+      "read": {"kind": "links", "match": "(Pilot-Project-CR-Cases-2-11-12|Administrative-Order-for-On-Record-Appeals-from-the-Metropolitan-Court-to-the-Court-of-A)\\.pdf$"}
+    }
+  ],
+  "ignored": [],
+  "needs_browser": false,
+  "quirks": "The court has one shared judges page with biographies, not per-judge pages or chambers-practice links. The Attorney Information page's Forms & Files list links to several practice documents; the administrative-orders page lists two appeal-procedure orders. PDF links are direct. The robots.txt response is empty (200), with no crawl-delay directive. Several PDFs are image-based and extract to blank text with the pinned pdftotext tool. DECIDED: leave case initials and courtroom null/empty, and chambers.url null -- no judge-specific URL, courtroom, or case-number initials are stated on the court pages or in checked court documents. DECIDED: use manual judge-page entries for the shared biography page and mechanical link regexes for the two practice-document indexes."
+}
