@@ -17,13 +17,433 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These chambers rules establish motion, evidentiary hearing, criminal discovery, plea, and civil scheduling procedures. They require conferral statements in motions, set deadlines for submissions, and specify criminal hearing attendance and waiver requirements.
 
 * Rules
+** Power off electronic devices in courtroom
+:PROPERTIES:
+:RULE_ID: devices-off
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 3.a, p. 1
+:END:
+#+begin_quote
+All electronic devices must be powered off.
+#+end_quote
+Devices may be used during trial only with good cause and approval.
+
+** Do not eat food or chew gum in courtroom
+:PROPERTIES:
+:RULE_ID: courtroom-food
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 3.c, p. 1
+:END:
+#+begin_quote
+Do not chew gum or eat food, mints, candy, etc. in the courtroom.
+#+end_quote
+Food, mints, candy, and gum are prohibited.
+
+** Only bottled water allowed in courtroom
+:PROPERTIES:
+:RULE_ID: courtroom-beverages
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 3.d, p. 1
+:END:
+#+begin_quote
+Other than bottled water, no beverages are allowed in the courtroom.
+#+end_quote
+Only bottled water is allowed.
+
+** Motion states whether opposed and describes conferral
+:PROPERTIES:
+:RULE_ID: motion-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 5(a), p. 2
+:END:
+#+begin_quote
+Any motion must state on the first page whether it is opposed or unopposed. If opposed, the motion must include a statement of conferral evidencing the manner in which conferral with opposing counsel took place.
+#+end_quote
+State opposition status and, if opposed, describe conferral on the motion’s first page.
+
+** Uncontested matter should be submitted as stipulation
+:PROPERTIES:
+:RULE_ID: unopposed-stipulation
+:TOPIC: joint-filings
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 5(b), p. 2
+:END:
+#+begin_quote
+If the matter is uncontested, the parties should instead file a stipulation.
+#+end_quote
+Use a stipulation for uncontested matters; an unopposed motion may be stricken absent good cause.
+
+** File limine motions by scheduling order deadline
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 5(c)(i), p. 2
+:END:
+#+begin_quote
+Such motions should be filed by the deadline set forth in the scheduling order and will be addressed at the pretrial conference, as necessary.
+#+end_quote
+Meet the scheduling order deadline for limine motions.
+
+** One omnibus limine motion limited to 40 pages
+:PROPERTIES:
+:RULE_ID: limine-omnibus-limit
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:VALUE: 40
+:UNIT: pages
+:LOCATOR: General Chambers Rule 5(c)(iii), p. 3
+:END:
+#+begin_quote
+Each party is limited to one (1) omnibus motion in limine which may not exceed forty (40) pages.
+#+end_quote
+File one omnibus motion, no longer than 40 pages.
+
+** Raise expert and scientific evidence issues by Daubert motion
+:PROPERTIES:
+:RULE_ID: daubert-timing
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: all
+:LOCATOR: General Chambers Rule 5(c)(iv), p. 3
+:END:
+#+begin_quote
+Any issues implicating Daubert v. Merrell Dow Pharmaceuticals, Inc., 509 U.S. 579 (1993), should be raised in a Daubert motion pursuant to the deadline set forth in the scheduling order.
+#+end_quote
+Raise anticipated scientific and expert testimony objections by the scheduling deadline.
+
+** Evidentiary hearing witness and exhibit lists due three business days before
+:PROPERTIES:
+:RULE_ID: evidentiary-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: all
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: General Chambers Rule 6, p. 3
+:END:
+#+begin_quote
+For any hearing that is expected to be evidentiary, the parties are directed to email the courtroom deputy the proposed witness and exhibit lists three (3) business days prior to the hearing.
+#+end_quote
+Email proposed lists three business days before an evidentiary hearing.
+
+** Provide four paper copies of evidentiary lists
+:PROPERTIES:
+:RULE_ID: evidentiary-list-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: all
+:VALUE: 4
+:UNIT: copies
+:LOCATOR: General Chambers Rule 6, p. 3
+:END:
+#+begin_quote
+the parties shall provide four (4) paper copies of a typewritten Witness List and Exhibit List to the courtroom deputy prior to the hearing.
+#+end_quote
+Provide four typewritten paper copies to the courtroom deputy before the hearing.
+
+** Criminal counsel attend hearings in person
+:PROPERTIES:
+:RULE_ID: criminal-hearing-attendance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 1(a), p. 3
+:END:
+#+begin_quote
+All counsel, including out of state counsel, are required to attend all criminal hearings in person.
+#+end_quote
+All counsel must attend criminal hearings in person.
+
+** Criminal discovery status report states production status and anticipated timing
+:PROPERTIES:
+:RULE_ID: criminal-jsr
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 2(b), p. 3
+:END:
+#+begin_quote
+The JSR should provide a substantive update on the status of discovery, including but not limited to, any materials yet to be produced, any materials requested but not produced, the reason any materials have not been produced, and the anticipated timing of any such forthcoming production.
+#+end_quote
+Use the joint status report to describe outstanding discovery, reasons, expected timing, and anticipated disputes.
+
+** Criminal continuance motion states each party position
+:PROPERTIES:
+:RULE_ID: continuance-positions
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 3(a), p. 4
+:END:
+#+begin_quote
+every motion must contain a statement outlining each party’s position—including any co-defendants— with respect to the requested relief.
+#+end_quote
+Include the positions of all parties and co-defendants.
+
+** Trial continuance requires speedy-trial waiver unless case complex
+:PROPERTIES:
+:RULE_ID: continuance-waiver
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 3(c), p. 4
+:END:
+#+begin_quote
+Unless the case has been declared complex, if a motion to continue requests an extension of the trial setting, a speedy trial waiver must be filed. The Court will not rule on a motion to continue a trial setting without a correct, executed waiver on file.
+#+end_quote
+File a correct, executed waiver with a motion to continue trial unless the case is complex.
+
+** Waiver identifies excludable dates and bears signatures
+:PROPERTIES:
+:RULE_ID: waiver-details
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 3(c)(ii)-(iii), p. 4
+:END:
+#+begin_quote
+The waiver must specifically reference the excludable dates.
+#+end_quote
+Identify the excluded dates and obtain the defendant’s and counsel’s signatures.
+
+** Criminal response due within seven days
+:PROPERTIES:
+:RULE_ID: criminal-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: criminal
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Criminal Rules 4(a), p. 5
+:END:
+#+begin_quote
+Pursuant to LCrR 47-2, any response shall be filed within seven (7) days of any motion’s filing.
+#+end_quote
+File any response within seven days.
+
+** Criminal reply requires leave and is limited to five pages
+:PROPERTIES:
+:RULE_ID: criminal-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: criminal
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: Criminal Rules 4(b), p. 5
+:END:
+#+begin_quote
+Replies are not permitted without leave of Court. If leave is granted, replies shall be limited to five (5) pages.
+#+end_quote
+A reply requires leave and may be no longer than five pages.
+
+** One suppression motion per defendant absent leave
+:PROPERTIES:
+:RULE_ID: suppression-motion-limit
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: defendant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: copies
+:LOCATOR: Criminal Rules 4(c), p. 5
+:END:
+#+begin_quote
+Only one (1) motion to suppress per defendant is permitted absent leave of Court.
+#+end_quote
+A defendant may file one suppression motion unless the Court grants leave.
+
+** Probation motion states Probation Office position
+:PROPERTIES:
+:RULE_ID: probation-office-position
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 4(e), p. 5
+:END:
+#+begin_quote
+motions related to probation/supervised release issues must also state the position of the United States Probation Office.
+#+end_quote
+State the U.S. Probation Office position in these motions.
+
+** Notify deputy when ready to plead guilty
+:PROPERTIES:
+:RULE_ID: plea-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Rules 5(a), p. 5
+:END:
+#+begin_quote
+When a defendant is ready to plead guilty, notify the Court’s courtroom deputy at denise_ambrosio@oknd.uscourts.gov by email.
+#+end_quote
+Email the courtroom deputy and provide suitable and unavailable hearing dates.
+
+** Plea papers due three business days before hearing
+:PROPERTIES:
+:RULE_ID: plea-documents-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Criminal Rules 5(c), p. 5
+:END:
+#+begin_quote
+Generally, plea documents must be received at least three (3) business days prior to the change of plea hearing.
+#+end_quote
+Submit the plea petition and any agreement at least three business days before the hearing.
+
+** Superseding information due three days before plea hearing
+:PROPERTIES:
+:RULE_ID: superseding-info-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Criminal Rules 5(d), p. 5
+:END:
+#+begin_quote
+Absent good cause, any superseding information must be filed at least three (3) days prior to the change of plea hearing.
+#+end_quote
+Absent good cause, file three days before the hearing.
+
+** Civil extension request is written and filed 48 hours early
+:PROPERTIES:
+:RULE_ID: civil-extension
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 48
+:UNIT: hours
+:LOCATOR: Civil Rules 1(a)-(b), p. 5
+:END:
+#+begin_quote
+Absent an emergency, any request for extension should be filed at least forty-eight (48) hours before the scheduled deadline.
+#+end_quote
+Submit a written extension request at least 48 hours before the deadline, absent emergency.
+
+** Settlement conference expected midway through discovery
+:PROPERTIES:
+:RULE_ID: settlement-conference-timing
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Civil Rules 2, p. 6
+:END:
+#+begin_quote
+It is the Court’s expectation that parties attend a settlement conference mid-way through discovery.
+#+end_quote
+Expect a settlement conference midway through discovery; a continuance for incomplete discovery requires good cause.
+
+** Provide two exhibit notebooks one week before pretrial conference
+:PROPERTIES:
+:RULE_ID: pretrial-exhibit-notebooks
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: copies
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: Civil Rules 3(d), p. 6
+:END:
+#+begin_quote
+One (1) week prior to the pretrial conference, the parties shall provide two (2) notebooks containing any exhibits with remaining objections to the Court.
+#+end_quote
+Provide two notebooks of exhibits with remaining objections one week before the conference.
+
+** Prepare for trailing civil trial docket
+:PROPERTIES:
+:RULE_ID: trailing-trial-docket
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Civil Rules 4(a), p. 6
+:END:
+#+begin_quote
+Counsel will be prepared to try this case in the event all criminal cases resolve.
+#+end_quote
+Be ready to try the case if the criminal cases on the docket resolve.
 
 * Verification
