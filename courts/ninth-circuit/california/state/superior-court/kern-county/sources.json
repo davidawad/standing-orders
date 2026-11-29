@@ -1,0 +1,51 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-kern",
+  "robots": {
+    "url": "https://www.kern.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kern.courts.ca.gov/general-information/judicial-officers",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.kern.courts.ca.gov/forms-filing/local-rules-court",
+      "read": {"kind": "links", "match": "local-rules-court-effective-7126\\.pdf$"}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kern.courts.ca.gov/forms-filing/standing-orders",
+      "read": {"kind": "links", "match": "\\.pdf$|kerncourts\\.sharepoint\\.com"}
+    }
+  ],
+  "needs_browser": true,
+  "ignored": [
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/dept_19_moves_v2-1.pdf", "reason": "Department assignment notice; the current judicial-officers page already gives assignments and it sets no separate filing or practice requirement."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/2026-03-standing-order-re-inspection-kern-county-probation-department-detention-facilities_output_output_output.pdf", "reason": "Administrative order about the court's inspection of detention facilities."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/court-standing-order-re-resumption-electronic-filings.pdf", "reason": "Relevant e-filing order; the court host returned HTTP 403 to the fetcher with both default and standing-orders User-Agents, so the document remains unsurveyed."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/forms-and-filings/court-standing-order-sto-25-0007.pdf", "reason": "Suspension order listed alongside the later resumption of electronic filings; the suspension is no longer operative."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EQQXRV8AHIRPlA2ehPwbrYMBqs1KIK4PkGNZUwiHYUcwyg?e=pldMLS", "reason": "Rescission of an older standing order; no ongoing party-facing procedure is stated in the listing."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EdyVlJ9dq_tCpnJbpVRdF-QBMoTAk_rBwGEdWV4Hf4jK2w?e=DnYpTa", "reason": "Relevant remote-appearance order; the linked SharePoint host returned HTTP 403 from the fetcher."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EYPAjZvN2MBEuTZwtoNungcBdgycyZTh8rmj1CVGenOBbQ?e=uUl9yW", "reason": "Relevant electronic-service order; the linked SharePoint host returned HTTP 403 from the fetcher."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EYqKViUO1AZBrl7ruptk1TUBZJczglmIsJr1MPJL01svEQ?e=IbnRDk", "reason": "Temporary order for a 2024 expungement clinic; the event has passed."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/ESfi65DTtHRBgrYZbm7oLTgBzqWwl9PYA2YTCIZKZW1tJg?e=S1Wwcu", "reason": "One-time venue order for proceedings at the arena; the event has passed."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/sto-23-0003-re-general-order-re-implementation-emergency-relief-authorized-pursuant-government-code.pdf", "reason": "Emergency relief implementation order from 2023; it is not a current ongoing practice procedure."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/implementation-emergency-order-february-22-2023.pdf", "reason": "Emergency order from February 2023; it is not a current ongoing practice procedure."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EW-CJS9PUGBLmdYV4VC3XA4BQOredXZ5GHWemKQwwGT50Q?e=udhEON", "reason": "Specified criminal venue order; the linked SharePoint host returned HTTP 403 from the fetcher."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EZirRLKzNM1OtNBxxbXx-NwBHceCWmEEh49ZY4L9SxhyLg?e=a6MEIn", "reason": "Temporary venue for the May 2025 expungement clinic; that event has passed."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EVAjb2_0TxRFl8RI0Savn-cBSj0_CdA2fgmIMk7Lk4D2YQ?e=M1s9QG", "reason": "Temporary venue for the May 2024 expungement clinic; that event has passed."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/standing_order_-_ab_177_1869.pdf", "reason": "Order implementing statutory changes to criminal administrative fees; no separate filing, hearing, or case-management procedure is described in its index title."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/EVVW6PHJwddNpwIdxC42J04BJzrUvJnMGIwydXmfzTdxHw?e=cBc76W", "reason": "Civil e-filing confidentiality-designation order; the linked SharePoint host returned HTTP 403 from the fetcher."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/so_ab_3088_cdc_moratorium_rev_10720_2.pdf", "reason": "Order implementing the expired COVID-era AB 3088 eviction moratorium."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/ESA-BokDu7ZJl9RM-ATF8-8B4l-aX5LFzEVueiKaHpWH6Q?e=lpvZAV", "reason": "Administrative order concerning probation facility inspections; the linked SharePoint host returned HTTP 403 from the fetcher."},
+    {"url": "https://www.kern.courts.ca.gov/system/files/general/so_public_administrator_probate_72919.pdf", "reason": "Administrative authority for the county public administrator to take control of decedents' property, not a general litigant practice procedure."},
+    {"url": "https://kerncourts.sharepoint.com/:b:/s/www.kern.courts.ca.gov/ERH7EACSgrRIsLH1knoBUxMBu_ZtS_nh0Bl7fjlUWuyXKA?e=vHsff0", "reason": "Confidential guardianship status report order; the linked SharePoint host returned HTTP 403 from the fetcher."}
+  ],
+  "quirks": "The judicial-officers page lists courtroom/assignment pairs but links no individual judge procedure pages; no judge-specific orders were found after checking it and the standing-orders index, so those two pages are recorded for every sitting judge. The standing-orders page says its list is operative from 2018 onward and includes some one-time or administrative entries. Most orders are court-hosted PDFs. SharePoint-linked orders return HTTP 403 to the fetcher and need an accessible copy/browser session. The court-hosted local rules PDF is updated each January/July; refresh the filename pattern when the page changes."
+}
