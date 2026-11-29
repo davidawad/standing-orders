@@ -17,13 +17,230 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+The procedures require prompt service and ECF filing, set discovery dispute and summary-judgment processes, and establish motion, trial, and continuance requirements.
+
 * Rules
+
+** Serve complaint expeditiously
+:PROPERTIES:
+:RULE_ID: serve-complaint
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:LOCATOR: I
+:END:
+#+begin_quote
+Plaintiff(s) shall serve the Complaint expeditiously in accordance with Federal Rules of Civil Procedure 4 and 5.
+#+end_quote
+Serve the complaint promptly.
+
+** File documents electronically
+:PROPERTIES:
+:RULE_ID: ecf-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II
+:END:
+#+begin_quote
+the Parties file electronically all documents via Electronic Case Filing.
+#+end_quote
+File all documents through ECF.
+
+** Lead counsel attends pretrial conference
+:PROPERTIES:
+:RULE_ID: lead-counsel-rule16
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: IV
+:END:
+#+begin_quote
+Lead Counsel shall attend the conference, be familiar with all aspects of the case, and have full authority to negotiate an amicable settlement.
+#+end_quote
+Attend prepared and with settlement authority.
+
+** Resolve discovery disputes before contacting court
+:PROPERTIES:
+:RULE_ID: discovery-conferral
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: V.A
+:END:
+#+begin_quote
+Counsel shall make reasonable efforts to resolve discovery disputes among themselves in an expeditious and professional manner.
+#+end_quote
+Make reasonable efforts to resolve disputes.
+
+** Certify reasonable resolution effort
+:PROPERTIES:
+:RULE_ID: discovery-certify
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: V.A
+:END:
+#+begin_quote
+Before bringing a discovery dispute to my attention, Counsel must certify that they have made a reasonable effort to resolve the dispute.
+#+end_quote
+Certify efforts to resolve.
+
+** Discovery dispute letter with request
+:PROPERTIES:
+:RULE_ID: discovery-letter
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: V.A
+:END:
+#+begin_quote
+Counsel shall email a brief letter describing the dispute to Chambers (Chambers_of_Judge_Paul_S_Diamond@paed.uscourts.gov) and attach the disputed discovery request as an exhibit.
+#+end_quote
+Email the letter with disputed request attached.
+
+** Clawback agreement before conference
+:PROPERTIES:
+:RULE_ID: clawback-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V.D
+:END:
+#+begin_quote
+Before the Preliminary Pretrial Conference, the Parties shall enter into a written clawback agreement stipulating to the treatment of privileged information accidentally disclosed in connection with the litigation pending before the Court.
+#+end_quote
+Enter a written clawback agreement before the conference.
+
+** File clawback agreement seven days before conference
+:PROPERTIES:
+:RULE_ID: clawback-seven-days
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: V.D
+:END:
+#+begin_quote
+The Parties shall file the signed clawback agreement on the docket along with their Rule 26(f) Memorandum no later than seven days before the Preliminary Pretrial Conference.
+#+end_quote
+File the agreement with the Rule 26(f) memo seven days before.
+
+** Motion paper formatting
+:PROPERTIES:
+:RULE_ID: motion-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: VI.A
+:END:
+#+begin_quote
+All motion papers must be double-spaced and prepared in 14-point, Times New Roman font, with margins of not less than one inch.
+#+end_quote
+Use double spacing, 14-point Times New Roman, and one-inch margins.
+
+** Motion memo and reply page limits
+:PROPERTIES:
+:RULE_ID: motion-pages
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief reply-memorandum
+ :VALUE: 25
+:UNIT: pages
+:LOCATOR: VI.A
+:END:
+#+begin_quote
+Supporting memoranda of law shall not exceed twenty-five (25) pages (exclusive of table of contents and table of authorities), and replies shall not exceed twelve (12) pages.
+#+end_quote
+Supporting memoranda are limited to 25 pages and replies to 12.
+
+** Reply deadline
+:PROPERTIES:
+:RULE_ID: reply-fourteen-days
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+ :VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: VI.B
+:END:
+#+begin_quote
+All reply briefs must be submitted within fourteen (14) days of the response brief unless otherwise ordered.
+#+end_quote
+Submit replies within fourteen days.
+
+** Surreply deadline
+:PROPERTIES:
+:RULE_ID: surreply-seven-days
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: VI.B
+:END:
+#+begin_quote
+All sur-reply briefs must be submitted within seven (7) days of the reply brief.
+#+end_quote
+Submit surreplies within seven days.
+
+** Continuance request deadline
+:PROPERTIES:
+:RULE_ID: continuance-five-days
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: VIII
+:END:
+#+begin_quote
+Counsel must submit any request for a continuance or extension no later than five (5) business days before the scheduled date.
+#+end_quote
+Submit requests five business days before the scheduled date.
+
+** Law clerks limited to procedural matters
+:PROPERTIES:
+:RULE_ID: no-law-clerk-merits
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: IX
+:END:
+#+begin_quote
+I permit Counsel to speak with my Law Clerks on scheduling and procedural matters only.
+#+end_quote
+Do not discuss substantive matters with law clerks.
+
 
 * Verification
