@@ -1,0 +1,38 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "pa",
+  "robots": {
+    "url": "https://www.pacourts.us/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.pacourts.us/courts/supreme-court/supreme-court-justices",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.pacourts.us/courts/supreme-court/supreme-court-justices"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.pacourts.us/courts/supreme-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.pacourts.us/Storage/media/pdfs/20221215/200130-supremeiopupdate1222.pdf",
+      "reason": "Internal Operating Procedures of the court (internal case handling), not a standing order governing practice"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Justices are listed on one page without per-justice pages or chambers rules. Names were read from the page text with plain HTTP. No per-justice standing orders found."
+}
