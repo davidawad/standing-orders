@@ -17,13 +17,361 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+The rules require timely case-management filings and service, advance registration for remote appearances, and participation in ADR and discovery conferences. They set deadlines and content requirements for motion exhibits, trial briefs, witness and exhibit lists, and motions in limine. Trial procedures also cover courtroom conduct, exhibit handling, jury instructions, and remote witnesses.
 * Rules
+** CMC statement is due 15 days before conference
+:PROPERTIES:
+:RULE_ID: cmc-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: I. Case Management, p. 1
+:END:
+#+begin_quote
+Be informed about the case at the time of the CMC and ensure a timely CMC statement has been filed 15 days before the CMC unless otherwise ordered by the Court (CRC 3.725 (a))
+#+end_quote
+Parties and counsel must be prepared for the CMC and file a timely case management statement at least 15 days before it, unless the court orders otherwise.
+
+** Plaintiff must seek default within 10 days after responsive time expires
+:PROPERTIES:
+:RULE_ID: request-default-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: days
+:CONDITION: no responsive pleading served and no extension granted
+:LOCATOR: I. Case Management, p. 1
+:END:
+#+begin_quote
+If a responsive pleading is not served within the applicable time limits and no extension of time has been granted, the plaintiff must file a request for entry of default within 10 days after the time for service has elapsed.
+#+end_quote
+If no response or extension exists, plaintiff must request entry of default within ten days after the response period expires.
+
+** Party seeking default must obtain judgment within 45 days
+:PROPERTIES:
+:RULE_ID: default-judgment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:CONDITION: after default is entered
+:LOCATOR: I. Case Management, p. 1
+:END:
+#+begin_quote
+When a default is entered, the party who requested the entry of default must obtain a default judgment against the defaulting party within 45 days after the default was entered, unless the court has granted an extension of time or made other orders.
+#+end_quote
+The party who requested default must obtain judgment within 45 days after entry unless the court extends the time or orders otherwise.
+
+** Plaintiff may preserve jury right after bench trial set by posting fees on CMC date
+:PROPERTIES:
+:RULE_ID: preserve-jury-demand-after-cmc
+:TOPIC: jury-instructions
+:MODALITY: permits
+:SUBJECT: plaintiff
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:LOCATOR: I. Case Management, p. 1
+:END:
+#+begin_quote
+If fees are not posted by the CMC and a bench trial is set, a party may preserve the right to jury trial by: (a) posting jury fees by close of business on the date of the CMC, (b) filing a declaration confirming that fees have been timely posted, and (c) submitting a proposed order changing the bench trial to a jury trial.
+#+end_quote
+When a bench trial is set because fees were not posted by the CMC, a party may preserve a jury trial by paying fees that day, filing a declaration, and submitting a proposed order.
+
+** Department 20 remote appearance requires timely Zoom registration
+:PROPERTIES:
+:RULE_ID: zoom-registration-deadline
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: by 3:00 p.m. on the court day before the hearing
+:LOCATOR: II. Remote Appearances, p. 2
+:END:
+#+begin_quote
+Registration must be accomplished through the Ventura Superior Court website by 3:00 p.m. the court day before the hearing.
+#+end_quote
+Remote participants must register through the court's website by 3:00 p.m. on the preceding court day or they will be denied remote entry.
+
+** Remote appearances are not allowed at trials or evidentiary hearings absent authorization
+:PROPERTIES:
+:RULE_ID: remote-trial-restriction
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial hearing
+:CASE_TYPES: civil
+:LOCATOR: II. Remote Appearances, p. 2
+:END:
+#+begin_quote
+No remote appearances are permitted for trials or evidentiary hearings (to include default prove-up hearings) unless authorized by the Court.
+#+end_quote
+Parties, counsel, and witnesses must appear in person at trials and evidentiary hearings unless the court authorizes remote appearance.
+
+** ADR status conference requires counsel who will try the case and self-represented parties
+:PROPERTIES:
+:RULE_ID: adr-status-conference-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: III. ADR Status Conferences, p. 3
+:END:
+#+begin_quote
+ADR Status Conferences must be attended by counsel of record who will be trying the case and all self-represented parties.
+#+end_quote
+The trial counsel of record and every self-represented party must attend an ADR status conference.
+
+** ADR status conference statement requires a meet and confer and is due five court days before
+:PROPERTIES:
+:RULE_ID: adr-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement settlement-conference
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: III. ADR Status Conferences, p. 3
+:END:
+#+begin_quote
+The parties must meet and confer in advance of the ADR Status Conference in conjunction with drafting a Joint ADR Status Conference Statement. The ADR Status Conference Statement shall be filed and served at least five (5) court days before the ADR Status Conference
+#+end_quote
+The parties must meet and confer and file and serve the joint ADR statement at least five court days before the conference.
+
+** Discovery conference request requires a prior good-faith effort to resolve dispute
+:PROPERTIES:
+:RULE_ID: discovery-idc-meet-and-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:LOCATOR: IV. Informal Discovery Conferences, p. 4
+:END:
+#+begin_quote
+Before requesting an IDC, the parties should diligently attempt an informal resolution of the discovery dispute to the fullest extent possible, including demonstrating a willingness to compromise to the extent consistent with the rights and duties of the parties.
+#+end_quote
+Before requesting an informal discovery conference, the parties should make diligent efforts to resolve the dispute and show willingness to compromise.
+
+** Only authorized counsel and self-represented parties may participate in discovery conference
+:PROPERTIES:
+:RULE_ID: idc-participation
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:LOCATOR: IV. Informal Discovery Conferences, p. 4
+:END:
+#+begin_quote
+Only counsel who are primarily responsible for advising the parties and have full authority to resolve the discovery dispute shall participate in the IDC.
+#+end_quote
+Only counsel primarily advising the parties and authorized to resolve the dispute may participate; self-represented parties must participate.
+
+** IDC response is due five days after request email
+:PROPERTIES:
+:RULE_ID: idc-response-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: days
+:LOCATOR: IV. Informal Discovery Conferences, p. 4
+:END:
+#+begin_quote
+Responding papers must be emailed to Courtroom20@ventura.courts.ca.gov not later than five (5) days after the requesting papers are emailed.
+#+end_quote
+The responding party must email its papers to the court no later than five days after the request is emailed.
+
+** IDC papers are limited to five pages
+:PROPERTIES:
+:RULE_ID: idc-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: IV. Informal Discovery Conferences, p. 4
+:END:
+#+begin_quote
+Requesting and responding papers shall not exceed five (5) pages in length, excluding exhibits, and exhibits should include only such information as is necessary to explain the discovery dispute.
+#+end_quote
+IDC request and response papers may be no longer than five pages, excluding limited relevant exhibits.
+
+** Motion exhibits must be numbered and authenticated
+:PROPERTIES:
+:RULE_ID: motion-exhibit-authentication
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: V. Law & Motion Procedures, p. 5
+:END:
+#+begin_quote
+All pages of exhibits submitted in support of or opposition to motions should be consecutively numbered at the bottom of the page and references to exhibits in briefs or declarations should include the page number.
+#+end_quote
+Motion exhibits should be consecutively page-numbered, with brief and declaration citations giving the page number. Exhibits must also be authenticated by a supporting declaration.
+
+** Parties may submit on tentative ruling by email before 8 a.m.
+:PROPERTIES:
+:RULE_ID: submit-on-tentative-email
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: V. Law & Motion Procedures, p. 5
+:END:
+#+begin_quote
+Parties may submit on the tentative decision by email to Courtroom20@ventura.courts.ca.gov before 8:00 a.m. the day the matter is called.
+#+end_quote
+Any party may email its submission on the tentative ruling before 8:00 a.m. on the hearing date and must copy all parties.
+
+** Trial documents must be emailed to the court and all parties copied
+:PROPERTIES:
+:RULE_ID: trial-document-submission
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief witness-list exhibit-list jury-instructions
+:CASE_TYPES: civil
+:LOCATOR: VI. Trial Rules and Procedures, p. 6
+:END:
+#+begin_quote
+Trial documents shall be emailed to the Courtroom 20 email in accordance with the timelines set forth below so that the Court can be ready to address any pretrial issues at the trial call or on the first day of trial.
+#+end_quote
+The clerk does not accept trial documents for filing; parties must email them to Courtroom 20 on the prescribed schedule, copying all parties.
+
+** Parties must exchange witness and exhibit lists 30 days before trial
+:PROPERTIES:
+:RULE_ID: trial-list-exchange
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: VI.4, p. 6
+:END:
+#+begin_quote
+Witness and exhibit lists should be exchanged at least thirty (30) days before trial.
+#+end_quote
+The parties should exchange their witness and exhibit lists at least 30 days before trial.
+
+** Master witness and exhibit lists are due five court days before trial
+:PROPERTIES:
+:RULE_ID: master-trial-lists-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: VI.4, p. 6
+:END:
+#+begin_quote
+The master witness and exhibit lists shall be emailed to courtroom20@ventura.courts.ca.gov five (5) court days before trial.
+#+end_quote
+The parties must email their completed master witness and exhibit lists to the court five court days before trial.
+
+** Trial briefs are limited to five pages and due five court days before trial
+:PROPERTIES:
+:RULE_ID: trial-brief-page-and-time-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:CONDITION: served and emailed five court days before trial
+:CONDITION: due five court days before trial
+:LOCATOR: VI.5, p. 7
+:END:
+#+begin_quote
+Trial briefs shall be no more than five (5) pages and shall be served on all parties and emailed to courtroom20@ventura.courts.ca.gov as a pdf attachment five (5) court days before the trial.
+#+end_quote
+Trial briefs may not exceed five pages and must be served and emailed to the court as a PDF five court days before trial.
+
+** Motions in limine require a meet and confer and are limited to five pages
+:PROPERTIES:
+:RULE_ID: limine-meet-and-confer-and-page-limit
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: VI.6, p. 7
+:END:
+#+begin_quote
+The parties shall meet and confer on the necessity of any motions in limine and are encouraged to stipulate to evidentiary issues as much as possible so as to avoid the need for motions.
+#+end_quote
+The parties must meet and confer about whether motions in limine are needed and should stipulate to evidentiary issues where possible. Each motion is limited to five pages, and more than five motions requires leave.
+
+** Motions in limine may not exceed five without leave
+:PROPERTIES:
+:RULE_ID: limine-motion-count
+:TOPIC: motions-in-limine
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: VI.6, p. 7
+:END:
+#+begin_quote
+No party shall bring more than five (5) in limine motions without leave of Court.
+#+end_quote
+A party may bring no more than five motions in limine without leave of court.
+
+** Parties must meet and confer on jury instructions and verdict forms
+:PROPERTIES:
+:RULE_ID: jury-instructions-meet-and-confer
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions verdict-form
+:CASE_TYPES: civil
+:LOCATOR: VI.12, p. 8
+:END:
+#+begin_quote
+Counsel shall meet and confer as to jury instructions and verdict forms.
+#+end_quote
+Counsel must confer about jury instructions and verdict forms and lodge an agreed set by the first day of trial.
 
 * Verification
