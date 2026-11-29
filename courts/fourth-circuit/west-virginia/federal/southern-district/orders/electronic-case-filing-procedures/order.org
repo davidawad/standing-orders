@@ -17,13 +17,380 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The procedures require electronic filing in civil and criminal cases, subject to listed exceptions. They govern filing, service, motion papers, discovery, signatures, proposed orders, and handling of sealed or non-PDF materials. Filers remain responsible for service on non-ECF participants and for retaining specified originals.
 
 * Rules
+** Documents generally filed electronically
+:PROPERTIES:
+:RULE_ID: electronic-filing-default
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2, p. 6
+:END:
+#+begin_quote
+Subject to the exceptions set forth herein, effective May 1, 2006, all documents shall be filed electronically no matter when the case, civil or criminal, was originally filed.
+#+end_quote
+All case documents are electronically filed unless an exception applies.
+
+** Incarcerated pro se filers use traditional filing
+:PROPERTIES:
+:RULE_ID: incarcerated-pro-se-filing
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: incarcerated pro se filer
+:LOCATOR: § 3.1.1.1, p. 6
+:END:
+#+begin_quote
+Incarcerated pro se filers are not permitted to file electronically. They must file in the traditional manner.
+#+end_quote
+Incarcerated pro se litigants file conventionally.
+
+** Non-prisoner pro se litigants need court permission to e-file
+:PROPERTIES:
+:RULE_ID: nonprisoner-pro-se-permission
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: non-prisoner pro se filer seeking electronic filing
+:LOCATOR: § 3.1.1.2, p. 6
+:END:
+#+begin_quote
+Non-prisoner pro se filers may be permitted to file electronically only when permission of the court has been requested, and the court has granted such request by Order.
+#+end_quote
+A non-prisoner pro se litigant may e-file only after requesting and receiving a court order granting permission.
+
+** Discovery is not filed except when used to support a motion
+:PROPERTIES:
+:RULE_ID: discovery-filing
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3.1.5, p. 7
+:END:
+#+begin_quote
+In accordance with the Local Rules of Procedure, parties shall not file discovery. However, discovery materials to be used in support of any motion, e.g., a motion to compel or for summary judgment, shall be filed electronically with the court as an attachment to the motion.
+#+end_quote
+Do not file discovery with the court except as motion support, attached electronically to the motion.
+
+** ECF filers in pro se cases serve non-ECF pro se parties conventionally
+:PROPERTIES:
+:RULE_ID: pro-se-service
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4, p. 8
+:END:
+#+begin_quote
+Electronic filers in pro se cases must file all documents electronically, but must serve a copy of the documents on the non-electronic pro se parties by traditional means.
+#+end_quote
+A filing user must serve non-electronic pro se parties through traditional service.
+
+** Social Security complaint uses court form
+:PROPERTIES:
+:RULE_ID: social-security-complaint-form
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:CONDITION: complaint seeking review of Social Security final decision
+:LOCATOR: § 5, p. 8
+:END:
+#+begin_quote
+A plaintiff shall file a complaint to initiate an action to seek review of a final decision of the Commissioner pursuant to 42 U.S.C. ' 405(g) by completing and filing the form “Complaint for Review of the Decision of the Commissioner of Social Security” posted on this court’s web site at www.wvsd.uscourts.gov.
+#+end_quote
+Use the court’s posted complaint form to initiate Social Security review.
+
+** Social Security transcript filed as PDF and paper copy furnished
+:PROPERTIES:
+:RULE_ID: social-security-transcript
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: Social Security review
+:LOCATOR: § 5, p. 9
+:END:
+#+begin_quote
+The administrative record in Social Security cases must be filed in PDF by counsel using the event, Social Security Transcript or Social Security Transcript – Supplemental. However, counsel for the defendant must provide a paper copy of the Social Security transcript to the United States Magistrate Judge to whom the case is assigned or referred and to counsel for plaintiff.
+#+end_quote
+Defense counsel files the administrative record as a PDF and provides paper copies to the assigned magistrate judge and plaintiff’s counsel.
+
+** ECF credentials may not be shared outside authorized office employees
+:PROPERTIES:
+:RULE_ID: protect-ecf-credentials
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 6.1.1, p. 9
+:END:
+#+begin_quote
+No attorney shall knowingly permit or cause to permit his or her login and password to be used by anyone other than an authorized employee of his or her office.
+#+end_quote
+Attorneys must restrict use of their login and password to authorized office employees.
+
+** Attorney responsible for documents filed using password
+:PROPERTIES:
+:RULE_ID: password-filing-responsibility
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 6.1.2, p. 9
+:END:
+#+begin_quote
+The attorney shall be responsible for all documents filed with his or her password.
+#+end_quote
+The attorney bears responsibility for filings made with their credentials.
+
+** E-mail or fax to Clerk is not filing
+:PROPERTIES:
+:RULE_ID: filing-transmission
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.1, p. 10
+:END:
+#+begin_quote
+E-mailing or faxing a document to the Clerk=s Office shall not constitute “filing” of the document.
+#+end_quote
+A document is not filed by emailing or faxing it to the Clerk.
+
+** Electronic filer retains documents with other persons’ signatures
+:PROPERTIES:
+:RULE_ID: retain-signed-documents
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: retain for two years after appeal periods expire and appeals are final
+:CONDITION: until two years after appeal periods expire and appeals are final
+:LOCATOR: § 7.2, p. 10
+:END:
+#+begin_quote
+Documents (a) that are electronically filed and (b) that require signatures, other than or in addition to that of the filers (e.g., affidavits), must be maintained in paper form by the filer until two (2) years after all time periods for appeal expire and all appeals are final.
+#+end_quote
+The filer retains covered originals through the stated appeal period and two additional years.
+
+** Service of process must comply with Rule 4
+:PROPERTIES:
+:RULE_ID: service-of-process
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9.1, p. 12
+:END:
+#+begin_quote
+Therefore, service of process must be in compliance with Fed. R. Civ. P. 4.
+#+end_quote
+Electronic service does not replace Rule 4 service of process.
+
+** Summons prepared for each defendant
+:PROPERTIES:
+:RULE_ID: summons-preparation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:LOCATOR: § 9.2.1, p. 12
+:END:
+#+begin_quote
+The party requesting the summons must prepare the summons form for each defendant.
+#+end_quote
+Prepare an individual summons form for every defendant.
+
+** ECF certificate of service lists recipients and service method
+:PROPERTIES:
+:RULE_ID: certificate-service-content
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9.4, p. 13
+:END:
+#+begin_quote
+A certificate of service shall list all parties entitled to service or notice, and the manner in which service or notice was accomplished on each party.
+#+end_quote
+The certificate identifies each party entitled to service and how they were served or notified.
+
+** Serve parties not registered for ECF
+:PROPERTIES:
+:RULE_ID: serve-non-ecf-parties
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9.5, p. 13
+:END:
+#+begin_quote
+Filers are required to serve copies of any electronically filed pleading, document, or proposed order on parties not registered for ECF in accordance with the Federal Rules of Civil and Criminal Procedure.
+#+end_quote
+Filers separately serve every party who is not registered for ECF.
+
+** Electronic service does not add three days to response period
+:PROPERTIES:
+:RULE_ID: no-three-day-ecf-service
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9.6, p. 13
+:END:
+#+begin_quote
+However, service by electronic means via the ECF system under Rule 5(b)(2)(E) does not permit the addition of three days to the prescribed period to respond.
+#+end_quote
+Do not add three days to a response deadline after ECF service.
+
+** Sealed documents require alternate service
+:PROPERTIES:
+:RULE_ID: sealed-document-service
+:TOPIC: other
+:PROPOSED_TOPIC: service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9.7, p. 13
+:END:
+#+begin_quote
+Service by the filer of any sealed documents by an alternate method is always required.
+#+end_quote
+The filer serves sealed documents using an alternate method even if ECF generates notice.
+
+** Motions and responses filed separately
+:PROPERTIES:
+:RULE_ID: separate-motion-response
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10.1, p. 15
+:END:
+#+begin_quote
+Motions and responses must be filed as separate documents.
+#+end_quote
+File motions and responses as separate docket documents.
+
+** Brief filed as standalone document
+:PROPERTIES:
+:RULE_ID: standalone-brief
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10.2, p. 15
+:END:
+#+begin_quote
+A memorandum or brief shall not be filed as an attachment to the motion.
+#+end_quote
+File the memorandum or brief as a separate document, not as a motion attachment.
+
+** Motion exhibits attached to motion
+:PROPERTIES:
+:RULE_ID: motion-exhibits-location
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10.3.2, p. 15
+:END:
+#+begin_quote
+When filing exhibits in support of a motion, the exhibits must be attached to the motion, not to the memorandum in support of the motion.
+#+end_quote
+Attach supporting exhibits to the motion itself.
+
+** Discovery is served, with certificate filed
+:PROPERTIES:
+:RULE_ID: discovery-service-certificate
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 13, p. 19
+:END:
+#+begin_quote
+Parties will serve discovery on the respective parties, and file with the court only the Certificate of Service.
+#+end_quote
+Serve discovery on the parties and file only its certificate of service, subject to the motion-support exception.
+
+** Large PDF divided into parts no larger than ten megabytes
+:PROPERTIES:
+:RULE_ID: large-pdf-size
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: PDF file larger than ten megabytes
+:LOCATOR: § 14.2, p. 20
+:END:
+#+begin_quote
+Filing users must submit PDF files that are larger than ten megabytes by separating the large document into smaller sections, each section being no larger than ten megabytes, by use of ECF=s attachment feature.
+#+end_quote
+Split PDFs over 10 MB into ECF attachments, each no larger than 10 MB, and label each part.
+
+** Proposed orders attached to motion or filed separately
+:PROPERTIES:
+:RULE_ID: proposed-order-placement
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § 17.2.1-17.2.2, p. 28
+:END:
+#+begin_quote
+A proposed order shall be submitted electronically to ECF as an attachment to the motion requesting the relief to be ordered.
+#+end_quote
+Attach a proposed order to the motion requesting relief; if no motion is required, file it separately in ECF.
+
+** Do not put PROPOSED in the order title
+:PROPERTIES:
+:RULE_ID: proposed-order-title
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: § 17.2.3, p. 28
+:END:
+#+begin_quote
+shall not use the word PROPOSED in the title of the order itself.
+#+end_quote
+Mark the ECF attachment description as proposed, but omit that word from the order’s title.
+
+** Complete citations required despite hyperlinks
+:PROPERTIES:
+:RULE_ID: hyperlink-citation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 22, p. 34
+:END:
+#+begin_quote
+Complete citations must be included in the text of the filed document.
+#+end_quote
+Hyperlinks do not replace full citations in filed documents.
 
 * Verification

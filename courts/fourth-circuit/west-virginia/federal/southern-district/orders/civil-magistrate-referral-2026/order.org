@@ -17,13 +17,130 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: wvsd/orders/civil-magistrate-referral-2024
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order assigns categories of civil matters to magistrate judges by division. Discovery disputes, including post-judgment disputes, are referred by division. Social Security and habeas cases go to magistrate judges on an equal rotational basis; the order also allocates consent cases and certain pro se matters, while leaving discretionary referral of other cases with pro se defendants to the presiding judicial officer.
 
 * Rules
+** Discovery disputes referred by division
+:PROPERTIES:
+:RULE_ID: discovery-referral-division
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Discovery, p. 1
+:END:
+#+begin_quote
+all discovery disputes in civil cases, including those which arise post-judgment (e.g., interrogatories in aid of execution, judgment debtor examinations, motions to compel answers to suggestions), shall be referred as follows:
+#+end_quote
+Civil discovery disputes, including post-judgment disputes, are referred to the magistrate judge assigned to the relevant division.
+
+** Consent cases assigned by division after written consent
+:PROPERTIES:
+:RULE_ID: consent-case-assignment
+:TOPIC: other
+:PROPOSED_TOPIC: magistrate-consent-assignment
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: all parties consent in writing under 28 U.S.C. § 636(c) and Fed. R. Civ. P. 73
+:LOCATOR: Civil Matters (Jury or Non-Jury) Assigned for All Proceedings Upon Consent, p. 1
+:END:
+#+begin_quote
+Actions in which all parties have consented to proceed before a magistrate judge upon the execution of a written Consent in accordance with 28 U.S.C. § 636(c) and Fed. R. Civ. P. 73 are assigned as follows:
+#+end_quote
+Upon all parties’ written consent, the action is assigned by division to the designated magistrate judge.
+
+** Social Security cases assigned on equal rotation
+:PROPERTIES:
+:RULE_ID: social-security-rotation
+:TOPIC: other
+:PROPOSED_TOPIC: magistrate-referral
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: judicial review of Social Security administrative determination
+:LOCATOR: Social Security Cases, p. 2
+:END:
+#+begin_quote
+All actions for judicial review of an administrative determination under the Social Security Act are referred for total pretrial management and submission of proposed findings of fact and recommendations for disposition to the magistrate judges of the Southern District of West Virginia on an equal rotational basis as the actions are filed without regard to the divisional office in which they are filed.
+#+end_quote
+Social Security judicial review actions are assigned on an equal rotation, irrespective of division.
+
+** Social Security fee applications go to initial referral judge
+:PROPERTIES:
+:RULE_ID: social-security-fees
+:TOPIC: other
+:PROPOSED_TOPIC: magistrate-referral
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: application for fees under Social Security Act or EAJA
+:LOCATOR: Social Security Cases, p. 2
+:END:
+#+begin_quote
+Applications for award of attorneys’ fees and expenses under the Social Security Act or the Equal Access to Justice Act shall be acted upon by the Magistrate Judge who received the initial case referral.
+#+end_quote
+The magistrate judge who received the original referral acts on the fee application.
+
+** Habeas cases assigned on equal rotation
+:PROPERTIES:
+:RULE_ID: habeas-rotation
+:TOPIC: other
+:PROPOSED_TOPIC: magistrate-referral
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: pro se or counseled petitions under 28 U.S.C. §§ 2241 or 2254
+:LOCATOR: Habeas Proceedings, p. 2
+:END:
+#+begin_quote
+All actions filed by persons who are proceeding pro se or with counsel pursuant to 28 U.S.C. §§ 2241 and 2254, whether incarcerated or not, are referred for total pretrial management and submission of proposed findings of fact and recommendations for disposition to the magistrate judges of the Southern District of West Virginia on an equal rotational basis as the actions are filed without regard to the divisional office in which they are filed.
+#+end_quote
+Habeas actions under §§ 2241 and 2254 are assigned on an equal rotation regardless of division.
+
+** Pro se civil actions referred by division
+:PROPERTIES:
+:RULE_ID: pro-se-civil-referral
+:TOPIC: other
+:PROPOSED_TOPIC: magistrate-referral
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: pro se plaintiff; matter not otherwise covered by the order
+:LOCATOR: All Other Civil Actions Filed by Persons Proceeding Pro Se, p. 2
+:END:
+#+begin_quote
+All other civil actions filed by persons proceeding pro se, and that are not covered above, are referred for total pretrial management and submission of proposed findings of fact and recommendations for disposition as follows:
+#+end_quote
+Other civil actions filed pro se are referred to the magistrate judge assigned to the division.
+
+** Referral of other cases with pro se defendants is discretionary
+:PROPERTIES:
+:RULE_ID: pro-se-defendant-discretion
+:TOPIC: other
+:PROPOSED_TOPIC: magistrate-referral
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: pro se defendant appears after discovery disputes were referred
+:LOCATOR: All Other Civil Actions in Which Defendants Proceed Pro Se, p. 3
+:END:
+#+begin_quote
+For all other civil cases in which a defendant or defendants make a pro se appearance following referral of discovery disputes to a magistrate judge, the presiding judicial officer will determine if the case will be referred to the magistrate judge for pretrial management and submission of proposed findings of fact and recommendations for disposition, in total or in part, as follows:
+#+end_quote
+The presiding judicial officer decides whether and to what extent to refer these cases.
 
 * Verification
