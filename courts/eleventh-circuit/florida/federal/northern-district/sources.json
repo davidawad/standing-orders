@@ -1,0 +1,196 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "flnd",
+  "robots": {
+    "url": "https://www.flnd.uscourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.flnd.uscourts.gov/judges-info",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/[^/]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9162-hope-t-cannon",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-hope-t-cannon",
+      "read": {
+        "kind": "links",
+        "match": "^/file/(1983-pro-se-cmo-samplepdf|civil-scheduling-order-htc-samplepdf|sett-conf-order-htc-samplepdf|trial-order-htc-samplepdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9162-hope-t-cannon",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-hope-t-cannon",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-hope-t-cannon"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9163-g-miles-davis",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-g-miles-davis",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "14430-martin-a-fitzpatrick",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-martin-fitzpatrick",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9164-michael-j-frank",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-michael-j-frank",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-michael-j-frank"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1468-robert-lewis-hinkle",
+      "url": "https://www.flnd.uscourts.gov/judge/us-district-judge-robert-l-hinkle",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9165-gary-r-jones",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-gary-r-jones",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6947-charles-j-kahn",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-charles-j-kahn",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2755-margaret-catharine-rodgers",
+      "url": "https://www.flnd.uscourts.gov/judge/us-district-judge-m-casey-rodgers",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9166-charles-a-stampelos",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-charles-stampelos-0",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3346-mark-eaton-walker",
+      "url": "https://www.flnd.uscourts.gov/judge/us-district-judge-mark-e-walker",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8651-allen-cothrel-winsor",
+      "url": "https://www.flnd.uscourts.gov/judge/chief-us-district-judge-allen-c-winsor",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-t-kent-wetherell-ii",
+      "url": "https://www.flnd.uscourts.gov/judge/us-district-judge-t-kent-wetherell-ii",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-zachary-c-bolitho",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-zachary-c-bolitho",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-zachary-c-bolitho"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-midori-a-lowry",
+      "url": "https://www.flnd.uscourts.gov/judge/us-magistrate-judge-midori-a-lowry",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.flnd.uscourts.gov/court-info/local-rules-and-orders/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/general-order/(assignment-pre-trial-discovery-disputes|electronic-case-filing-cmecf|standing-order-discovery)$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.flnd.uscourts.gov/general-order/standing-order-discovery",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.flnd.uscourts.gov/general-order/electronic-case-filing-cmecf",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.flnd.uscourts.gov/general-order/assignment-pre-trial-discovery-disputes",
+      "read": {
+        "kind": "links",
+        "match": "\\.pdf$"
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "The judges index links to individual Drupal judge pages. Judge pages may contain practice guidance inline; Judge Hope T. Cannon also links four sample procedure forms. General orders use a Drupal index page followed by a detail page linking each PDF. The index has many historical administrative and reassignment orders; the recipe tracks the current discovery, CM/ECF, and pretrial-discovery entries."
+}
