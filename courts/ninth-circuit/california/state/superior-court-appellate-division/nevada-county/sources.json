@@ -1,0 +1,111 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-nevada",
+  "robots": {
+    "url": "https://www.nevada.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nevada.courts.ca.gov/forms-filing/rules-court",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules/2026_nc_local-rules.*\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nevada.courts.ca.gov/other-public-documents",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-alissa-bjerkhoel",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-courtney-abril",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kelly-babineau",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-b-scott-thomsen",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-j-brodnik",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-s-robert-tice-raskin",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-yvette-durant",
+      "url": "https://www.nevada.courts.ca.gov/judicial-assignments-and-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.nevada.courts.ca.gov/other-public-documents",
+      "reason": "The current public documents are annual administrative assignments, appointments, inspections, budget policies, and a one-day emergency order; no current court-wide practice order listed."
+    },
+    {
+      "url": "https://www.nevada.courts.ca.gov/system/files/general/appointed-counsel-and-expert-policy-and-procedure-ada-version.pdf",
+      "reason": "Administrative policy governing appointed counsel and expert appointment and compensation, excluded with administrative appointments and fee policies."
+    }
+  ],
+  "quirks": "The court publishes current assignments and judicial biographies together on one page; it has no separate judge directory or individual chambers pages. Department assignments do not supply case-number initials. The rules index links the current 2026 local-rules PDF; retired versions are not collected. Other Public Documents currently lists administrative items and a one-day February 2026 emergency order rather than standing practice orders. Current 2026 Local Rules PDF includes its Appendix II standing orders (including juvenile confidentiality and body-worn cameras) as attachments; these are not separately linked files. The 2026 appendix lists those two orders."
+}
