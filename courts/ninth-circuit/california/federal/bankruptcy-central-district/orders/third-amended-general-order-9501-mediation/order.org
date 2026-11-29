@@ -17,13 +17,344 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The mediation program covers bankruptcy case, adversary proceeding, and contested matter disputes, which may be referred by written party request or by a judge, even over objection. Once referred, existing case deadlines remain in force. The order requires pre-conference service, written mediation statements, confidentiality, and attendance by counsel and parties or authorized representatives. It also sets requirements for reporting conflicts, handling settlement agreements, and completing mediation.
 
 * Rules
+** Bankruptcy disputes are eligible for mediation referral
+:PROPERTIES:
+:RULE_ID: mediation-eligible-disputes
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the judge orders otherwise
+:LOCATOR: § 2.0, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the judge handling the particular matter (the “Judge”), all controversies arising in an adversary proceeding, contested matter, or other dispute in a bankruptcy case are eligible for referral to the Mediation Program.
+#+end_quote
+All disputes in bankruptcy cases, adversary proceedings, and contested matters may be referred to the program unless the judge orders otherwise.
+
+** Request referral in writing using Official Forms 701 and 702
+:PROPERTIES:
+:RULE_ID: party-requested-referral
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: parties request mediation assignment
+:LOCATOR: § 5.1, p. 4
+:END:
+#+begin_quote
+A contested matter in a case, adversary proceeding, or other dispute (hereinafter collectively referred to as “Matter” or “Matters”) may be assigned to the Mediation Program if requested in writing by the parties in the form attached as Official Forms 701 and 702.
+#+end_quote
+Parties seeking assignment to mediation must make a written request using Official Forms 701 and 702.
+
+** A judge may refer a matter despite party objections
+:PROPERTIES:
+:RULE_ID: judge-referral-over-objection
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.2, p. 4
+:END:
+#+begin_quote
+The Judge may do so over the objections of the parties.
+#+end_quote
+The judge may assign a matter to mediation on the judge's own initiative or a party's request, even if parties object.
+
+** Mediation assignment does not change existing case deadlines
+:PROPERTIES:
+:RULE_ID: mediation-does-not-alter-deadlines
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the judge specifically orders otherwise
+:LOCATOR: § 5.5, p. 5
+:END:
+#+begin_quote
+Assignment to the Mediation Program shall not alter or affect any time limits, deadlines, scheduling matters or orders in the case, any adversary proceeding, contested matter or other proceeding, unless specifically ordered by the Judge.
+#+end_quote
+Referral to mediation leaves case deadlines and scheduling orders unchanged unless the judge specifically orders otherwise.
+
+** Promptly disclose and report a mediator conflict in writing
+:PROPERTIES:
+:RULE_ID: party-reports-mediator-conflict
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party believes assigned mediator or alternate has a conflict
+:LOCATOR: § 5.6.c, p. 5
+:END:
+#+begin_quote
+A party who believes that the assigned Mediator and/or the Alternate Mediator has a conflict of interest shall promptly bring the issue to the attention of the Mediator and/or the Alternate Mediator, as applicable, and shall disclose same to all parties in writing.
+#+end_quote
+A party who believes the mediator or alternate has a conflict must promptly raise it with that person and disclose it to all parties in writing.
+
+** Keep mediation communications and documents confidential
+:PROPERTIES:
+:RULE_ID: mediation-confidentiality
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless all mediation participants, including the mediator, agree in writing to disclosure
+:LOCATOR: § 6.1, p. 6
+:END:
+#+begin_quote
+No written or oral communication made, or any document presented, by any party, attorney, Mediator, Alternate Mediator or other participant in connection with or during any Mediation Conference, including the written Mediation Conference statements referred to in Paragraph 7.8 below, may be disclosed to anyone not involved in the Mediation, nor may any such communication be used in any pending or future proceeding in this Court or any other court.
+#+end_quote
+Mediation communications and documents may not be disclosed outside the mediation or used in a proceeding, subject to the order's written-consent exception.
+
+** Enter a written confidentiality agreement
+:PROPERTIES:
+:RULE_ID: mediation-confidentiality-agreement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6.3, p. 6
+:END:
+#+begin_quote
+The parties and the Mediator shall enter into a written confidentiality agreement in the form attached as Official Form 708.
+#+end_quote
+The parties and mediator must sign a written confidentiality agreement using Official Form 708.
+
+** Recorded oral settlement loses confidentiality only if all listed conditions are met
+:PROPERTIES:
+:RULE_ID: oral-settlement-confidentiality-exception
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6.4, pp. 6–7
+:END:
+#+begin_quote
+An oral agreement reached in the course of a Mediation Conference is not made inadmissible or protected from disclosure if all of the following conditions are satisfied:
+#+end_quote
+An oral settlement is not protected from disclosure only when the order's recording, on-record assent and binding agreement, and timely written-signature conditions are all met.
+
+** Written settlement loses confidentiality only if signed and expressly admissible or binding
+:PROPERTIES:
+:RULE_ID: written-settlement-confidentiality-exception
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6.5, pp. 6–7
+:END:
+#+begin_quote
+A written settlement agreement prepared in the course of a Mediation Conference is not made inadmissible or protected from disclosure if the agreement is signed by the settling parties and their counsel, if any, and either of the following conditions are satisfied:
+#+end_quote
+A written settlement is outside the confidentiality protection when it is signed by the settling parties and counsel, if any, and states that it is admissible or enforceable.
+
+** Counsel must promptly transmit mediator settlement suggestions to the client
+:PROPERTIES:
+:RULE_ID: transmit-settlement-suggestions
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 7.12, p. 13
+:END:
+#+begin_quote
+If the Mediator makes any oral or written suggestions as to the advisability of a change in any party’s position with respect to settlement, the attorney for that party shall promptly transmit that suggestion to the client.
+#+end_quote
+When the mediator recommends changing a party's settlement position, that party's attorney must promptly convey the suggestion to the client.
+
+** Serve the mediation order before the conference
+:PROPERTIES:
+:RULE_ID: serve-mediation-order
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: § 7.7, p. 10
+:END:
+#+begin_quote
+Prior to the Mediation Conference, the parties’ counsel shall serve a copy of the Mediation Order on the Mediator, Alternate Mediator, Mediation Program Administrator, and all parties to the dispute.
+#+end_quote
+Before the conference, counsel must serve the mediation order on the mediator, alternate, program administrator, and all parties.
+
+** Submit a written mediation statement at least seven days before the initial conference
+:PROPERTIES:
+:RULE_ID: mediation-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: unless the mediator modifies the deadline
+:LOCATOR: § 7.8, p. 10
+:END:
+#+begin_quote
+Each party shall submit a written Mediation Conference statement (“Mediation Statement”) directly to the Mediator and to the parties to the Mediation Conference no less than 7 days prior to the date of the initial Mediation Conference, unless modified by the Mediator.
+#+end_quote
+Each party must send its written statement to the mediator and other conference parties at least seven days before the initial conference, unless the mediator changes the deadline.
+
+** Limit mediation statements to ten pages and follow Court Manual section 2-5
+:PROPERTIES:
+:RULE_ID: mediation-statement-format
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: pages
+:CONDITION: excluding exhibits and attachments; unless the mediator excuses Court Manual compliance
+:LOCATOR: § 7.8.a, p. 10
+:END:
+#+begin_quote
+Mediation Statements shall not exceed 10 pages, excluding exhibits and attachments. Mediation Statements shall comply with all of the requirements of Court Manual Section 2-5, unless such compliance is excused by the Mediator.
+#+end_quote
+Statements may not exceed ten pages, excluding exhibits and attachments, and must satisfy Court Manual section 2-5 unless the mediator excuses compliance.
+
+** Do not file mediation statements and label them confidential
+:PROPERTIES:
+:RULE_ID: mediation-statement-not-filed
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.8.c, p. 10
+:END:
+#+begin_quote
+The Mediation Statements shall not be filed with the Court, and the Judge shall not have access to them. In addition, the phrase “CONFIDENTIAL -- NOT TO BE FILED WITH THE COURT” shall be typed on the first page of the Mediation Statements.
+#+end_quote
+Do not file a mediation statement or provide it to the judge; type the required confidentiality legend on its first page.
+
+** Include the required case, party, discovery, settlement, cost, schedule, and source-document information
+:PROPERTIES:
+:RULE_ID: mediation-statement-contents
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.8.d, pp. 10–11
+:END:
+#+begin_quote
+Mediation Statements must:
+#+end_quote
+Each statement must identify decision-making attendees, briefly describe the dispute, address significant legal or factual issues and useful discovery, disclose settlement history and outstanding offers, estimate remaining litigation cost and time, list scheduled case dates, and attach the underlying or materially useful documents.
+
+** Prepare a separate mediator-only statement only if desired, within the ten-page limit
+:PROPERTIES:
+:RULE_ID: optional-mediator-only-statement
+:TOPIC: settlement-conference
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: pages
+:CONDITION: excluding exhibits and attachments
+:LOCATOR: § 7.8.f, p. 11
+:END:
+#+begin_quote
+Each party may submit directly to the Mediator, for his or her eyes only, a separate confidential Mediation Statement describing any additional interests, considerations, or matters that the party would like the Mediator to understand before the Mediation Conference begins. Such Mediation Statements shall not exceed 10 pages, excluding exhibits and attachments, and shall comply with all of the requirements of Court Manual Section 2-5, unless such compliance is excused by the Mediator.
+#+end_quote
+A party may send a separate confidential statement directly to the mediator, limited to ten pages excluding exhibits and attachments and subject to Court Manual section 2-5 unless excused.
+
+** Counsel and self-represented parties must personally attend and participate in good faith
+:PROPERTIES:
+:RULE_ID: mediation-attendance-and-preparation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the mediator excuses counsel or a party for cause
+:LOCATOR: § 7.9, pp. 11–12
+:END:
+#+begin_quote
+Counsel for each party who is primarily responsible for the Matter (or the party, where proceeding in pro per) shall personally attend the Mediation Conference and any adjourned session(s) of that conference, unless excused by the Mediator for cause. Counsel for each party shall come prepared to discuss all liability issues, all damage issues, and the position of the party relative to settlement, in detail and in good faith.
+#+end_quote
+The responsible attorney, or self-represented party, must personally attend each session unless excused for cause and be prepared to discuss liability, damages, and settlement in detail and in good faith.
+
+** Individual parties and authorized representatives must personally attend and prepare in good faith
+:PROPERTIES:
+:RULE_ID: party-attendance-and-preparation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless excused by the mediator for cause
+:LOCATOR: § 7.9.b, p. 12
+:END:
+#+begin_quote
+All individual parties, and representatives with authority to negotiate and to settle the Matter on behalf of parties other than individuals, shall personally attend the Mediation Conference and any adjourned session(s) of that conference, unless excused by the Mediator for cause. Each party shall come prepared to discuss all liability issues, all damage issues, and the position of the party relative to settlement, in detail and in good faith.
+#+end_quote
+Each individual party and each entity's settlement-authorized representative must attend all sessions unless excused for cause and be prepared to discuss liability, damages, and settlement in detail and in good faith.
+
+** A party or lawyer excused from in-person attendance may be required to attend by telephone
+:PROPERTIES:
+:RULE_ID: mediation-telephone-appearance
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party or lawyer is excused from appearing in person
+:LOCATOR: § 7.9.d, p. 12
+:END:
+#+begin_quote
+Any party or lawyer who is excused by the Mediator from appearing in person at the Mediation Conference may be required by the Mediator to participate by telephone.
+#+end_quote
+An excused party or lawyer may still be required by the mediator to participate by telephone.
+
+** Willful nonattendance or other program violations may result in sanctions
+:PROPERTIES:
+:RULE_ID: mediation-violations-and-sanctions
+:TOPIC: settlement-conference
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.10, p. 12
+:END:
+#+begin_quote
+Willful failure to attend the Mediation Conference and/or other violations of the Mediation Program procedures shall be reported to the Judge by the Mediator by written notice in the form attached as Official Form 705, and may result in the imposition of sanctions by the Judge.
+#+end_quote
+The mediator reports willful nonattendance or other procedure violations to the judge, and the judge may impose sanctions.
+
+** If mediation resolves a matter, determine who will prepare the settlement writing
+:PROPERTIES:
+:RULE_ID: prepare-settlement-writing
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: the parties reached an agreement
+:LOCATOR: § 8.1.a, p. 14
+:END:
+#+begin_quote
+If the parties have reached an agreement regarding the disposition of the Matter, the parties, with the advice of the Mediator, shall determine who shall prepare the writing to dispose of the Matter.
+#+end_quote
+After reaching agreement, the parties, with the mediator's advice, must decide who will prepare the settlement writing.
+
+** Submit a fully executed settlement stipulation for approval when required
+:PROPERTIES:
+:RULE_ID: submit-settlement-stipulation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: where required
+:LOCATOR: § 8.1.a, p. 14
+:END:
+#+begin_quote
+Where required, they shall promptly submit a fully executed settlement stipulation to the Judge for approval, and shall mail a copy to the Mediation Program Administrator.
+#+end_quote
+When required, the parties must promptly submit the signed settlement stipulation for judicial approval and mail a copy to the program administrator.
 
 * Verification
