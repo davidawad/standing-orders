@@ -17,13 +17,284 @@
 :REVISED: 2026-10-27
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The General Orders describe court administration and procedures that affect appeals, including missed deadlines, emergency stay motions, mediation, and sanctions. In removal cases, filing a stay motion temporarily pauses removal while the court considers the request. Mediators may require participation in settlement discussions and may initiate sanctions for willful failure to follow a valid order.
 
 * Rules
+** Appointment of trial counsel presumptively establishes pauper status
+:PROPERTIES:
+:RULE_ID: appointed-counsel-pauper-presumption
+:TOPIC: other
+:PROPOSED_TOPIC: in-forma-pauperis
+:MODALITY: default
+:SUBJECT: appellant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:LOCATOR: 2.2, p. 5
+:END:
+#+begin_quote
+the appointment of counsel by the trial court to represent the defendant shall create a rebuttable presumption of pauper status for the purpose of dispensing with the docket fee in this Court.
+#+end_quote
+Appointment of trial counsel creates a rebuttable presumption that an appellant is unable to pay this court's docket fee.
+
+** Civil and retained-counsel appellants may be dismissed after a 14-day grace period
+:PROPERTIES:
+:RULE_ID: civil-opening-brief-default
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:VALUE: 14
+:UNIT: days
+:CONDITION: failure to file opening brief
+:LOCATOR: 2.3(a), p. 6
+:END:
+#+begin_quote
+If appellant pro se or appellant's retained or pro bono counsel fails to timely file the opening brief, the Clerk shall dismiss the appeal for failure to prosecute no sooner than 14 days after the brief's due date has passed.
+#+end_quote
+For civil appeals and the listed retained-counsel post-judgment appeals, dismissal for a late opening brief cannot occur until at least 14 days after its due date.
+
+** Appointed counsel appellants must cure an opening brief default within 14 days
+:PROPERTIES:
+:RULE_ID: appointed-counsel-default-cure
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:VALUE: 14
+:UNIT: days
+:CONDITION: default order for an untimely opening brief
+:LOCATOR: 2.3(b), p. 6
+:END:
+#+begin_quote
+If any appellant in a direct criminal appeal or an appellant represented by appointed counsel in a habeas corpus or criminal post-judgment appeal fails to timely file the opening brief, the Clerk shall issue a default order directing appellant to correct the deficiency within 14 days.
+#+end_quote
+The appellant must cure the missed opening-brief deadline within 14 days of the clerk's default order.
+
+** A motion to reinstate explains correction or impossibility
+:PROPERTIES:
+:RULE_ID: reinstatement-motion-explanation
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:CONDITION: appeal dismissed for want of prosecution
+:LOCATOR: 2.4, p. 8
+:END:
+#+begin_quote
+Any motion to reinstate an appeal dismissed for want of prosecution shall indicate how the deficiency has been corrected or explain why correction is impossible.
+#+end_quote
+The reinstatement motion explains how the default was cured or why it cannot be cured.
+
+** Pro bono project appeals are argued unless counsel agrees in writing to submission on briefs
+:PROPERTIES:
+:RULE_ID: pro-bono-oral-argument
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:CONDITION: appeal selected for Pro Bono Representation Project and pro bono counsel appointed
+:LOCATOR: 3.7, p. 22
+:END:
+#+begin_quote
+If an appeal has been selected for inclusion in the Court's Pro Bono Representation Project and pro bono counsel has been appointed, the panel shall not submit the case on the briefs, but shall hear oral argument unless pro bono counsel withdraws or consents in writing to submission on the briefs.
+#+end_quote
+The panel hears oral argument in covered pro bono appeals unless counsel withdraws or consents in writing to decide the case on the briefs.
+
+** Responses to emergency motions are due within 10 days by default
+:PROPERTIES:
+:RULE_ID: emergency-motion-response-time
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:CONDITION: response to emergency motion, unless the court sets a different period
+:LOCATOR: 6.4(a), p. 59
+:END:
+#+begin_quote
+The default deadline for filing a response to a motion is 10 days. See FRAP 27(a)(3).
+#+end_quote
+The default response period for an emergency motion is 10 days unless the court sets a shorter or longer time.
+
+** Extensions to respond to emergency motions require motions-panel approval
+:PROPERTIES:
+:RULE_ID: emergency-response-extension
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:LOCATOR: 6.4(a), p. 59
+:END:
+#+begin_quote
+Motions to extend time to file a response are not favored and must be approved by the motions panel.
+#+end_quote
+An extension request for an emergency-motion response must be approved by the motions panel.
+
+** An initial removal-stay motion temporarily stays removal
+:PROPERTIES:
+:RULE_ID: removal-stay-on-filing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: default
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: appellate
+:CONDITION: petition for review of an order of removal or deportation
+:LOCATOR: 6.4(c)(1), p. 61
+:END:
+#+begin_quote
+Upon the filing of an initial motion or request for stay of removal or deportation, the order of removal or deportation is temporarily stayed until further order of the Court.
+#+end_quote
+Filing the initial stay request temporarily stays the removal or deportation order until further court order.
+
+** A petitioner may supplement a removal-stay motion within 14 days
+:PROPERTIES:
+:RULE_ID: removal-stay-supplement
+:TOPIC: ex-parte-and-emergency
+:MODALITY: permits
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: appellate
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: initial stay motion omits merits or potential hardships
+:LOCATOR: 6.4(c)(2), p. 61
+:END:
+#+begin_quote
+petitioner may, within 14 days from the filing of the initial motion, file a supplemental motion for stay.
+#+end_quote
+If the initial motion omits the petition's merits or removal hardships, the petitioner may supplement it within 14 days.
+
+** The respondent's stay response is due 21 days after the administrative record is due
+:PROPERTIES:
+:RULE_ID: removal-stay-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: appellate
+:VALUE: 21
+:UNIT: days
+:CONDITION: response to motion for stay of removal or deportation
+:LOCATOR: 6.4(c)(3), pp. 61-62
+:END:
+#+begin_quote
+its response to the motion for stay within 21 days from the due date of the
+#+end_quote
+The respondent's stay response is due within 21 days after the certified administrative record is due.
+
+** A petitioner may reply to the stay response within seven days
+:PROPERTIES:
+:RULE_ID: removal-stay-reply
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: appellate
+:VALUE: 7
+:UNIT: days
+:CONDITION: reply to response on motion for stay of removal or deportation
+:LOCATOR: 6.4(c)(4), p. 62
+:END:
+#+begin_quote
+The petitioner may file a reply to the response within 7 days from service of the response.
+#+end_quote
+The petitioner may reply within seven days after service of the response.
+
+** No timely response to a removal-stay motion is treated as non-opposition
+:PROPERTIES:
+:RULE_ID: removal-stay-no-response
+:TOPIC: ex-parte-and-emergency
+:MODALITY: default
+:SUBJECT: respondent
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: appellate
+:LOCATOR: 6.4(c)(5), p. 62
+:END:
+#+begin_quote
+If the respondent does not file a response to the stay motion within the time limits set forth in subsection (3), the absence of a timely response will be treated as a notice of non-opposition and will be subject to the terms of this subsection.
+#+end_quote
+If the respondent misses the response deadline, the court treats the omission as a notice of non-opposition and the temporary stay continues.
+
+** A petitioner may respond to a motion to lift a temporary stay within 10 days
+:PROPERTIES:
+:RULE_ID: response-to-lift-stay
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: petitioner
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:CONDITION: response to respondent's motion to lift a temporary removal stay
+:LOCATOR: 6.4(c)(5), p. 62
+:END:
+#+begin_quote
+Any such motion to lift the stay, along with any response filed by petitioner within 10 days after service of the motion, will be presented to the next available motions panel for disposition.
+#+end_quote
+The petitioner may respond within 10 days after service of the respondent's motion to lift the stay.
+
+** Participants must comply with mediator orders to attend settlement discussions
+:PROPERTIES:
+:RULE_ID: mediation-participation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: appellate
+:LOCATOR: 7.2, p. 72
+:END:
+#+begin_quote
+including orders that require parties (or party representatives with settlement authority), counsel and any other person subject to the jurisdiction of the Court to participate in settlement discussions.
+#+end_quote
+The mediator may order parties, authorized representatives, counsel, and other persons subject to the court's jurisdiction to participate in settlement discussions.
+
+** Willful failure to follow a mediation order may result in sanctions
+:PROPERTIES:
+:RULE_ID: mediation-sanctions
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: appellate
+:CONDITION: willful failure to comply with a properly issued mediation order
+:LOCATOR: 7.5, p. 74
+:END:
+#+begin_quote
+Sanctions may be appropriate if a participant willfully fails to comply with any properly issued order, including an order to attend a telephone or in-person settlement conference.
+#+end_quote
+Willful noncompliance with a valid mediation order, including an attendance order, may lead to sanctions.
+
+** A reply to a sanctions response is due within 10 days
+:PROPERTIES:
+:RULE_ID: sanctions-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:CONDITION: reply to response to an order to show cause regarding sanctions
+:LOCATOR: 12.9(a), pp. 90-91
+:END:
+#+begin_quote
+Any reply to a response shall be filed within 10 days from service of the response.
+#+end_quote
+A reply to a response to a sanctions show-cause order must be filed within 10 days after service.
 
 * Verification
