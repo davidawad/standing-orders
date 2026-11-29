@@ -1,0 +1,294 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "caed",
+  "robots": {
+    "url": "https://www.caed.uscourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/rules/standing-orders/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/Standing\\ Order\\ 3\\-1\\-16\\.pdf|/caednew/assets/File/Standing\\ Order\\.pdf|/caednew/index\\.cfm/judges/all\\-judges/50201/tln\\-criminal\\-standing\\-order/)$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/rules/general-orders/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/rules/general-orders/general-orders-651-700/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/GO\\ 698\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9071-gary-s-austin",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5035/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/GSA\\ Procedures\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15326-helena-barch-kuchta",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/502311/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/HBK/HBK%20STANDARD%20CIVIL%20PROCEDURES%2012032024\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9073-stanley-a-boone",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/50161/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/CAEDnew/assets/File/SAB_Jury\\ Procedures\\-final\\ \\(June\\ 2013\\)\\(1\\)\\.pdf|/CAEDnew/assets/File/SAB_Trial\\ Conduct\\ and\\ Decorum\\-final\\ \\(April\\ 2022\\)\\.pdf|/caednew/assets/File/SAB\\-\\ Chambers\\ Information\\ \\(November\\ 2023\\)\\-CRD\\(1\\)\\.pdf|/caednew/assets/File/SAB/Discovery%20Dispute%20Procedures%20\\(Oct_%2031%2C%202023\\)\\.pdf|/caednew/assets/File/SAB/Electronic%20Court%20Infomation\\-final\\.pdf|/caednew/assets/File/SAB/Pre\\-Trial%20and%20Trial%20Procedures%20\\(November%202024\\)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9074-edmund-f-brennan",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5027/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9075-allison-claire",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-allison-claire-ac/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/Judge\\ Claire\\ Telephonic\\ Discovery\\ Conferences\\(3\\)\\.pdf|/caednew/assets/File/Judge%20Claire%20Standing%20Orders%20\\(updated%20Jan%202026\\)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9077-carolyn-k-delaney",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5055/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/CKD%20Standard%20Info_022526\\.pdf|/caednew/assets/File/Judge\\ Delaney\\ Telephonic\\ Discovery\\ Conferences_082022\\.pdf|/caednew/assets/File/Settlement\\ conference\\ procedures_August\\ 2022\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8572-dale-alan-drozd",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5017/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/DAD/DAD%20Standing%20Order%20Rev%20041726\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9078-erica-grosjean",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/50351/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/Standard\\ Procedures\\ for\\ Website_Revised\\ 12_2_24\\-EPG\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9080-barbara-mcauliffe",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5057/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/BAM/BAM%202026%20Standing%20Order%20\\(Final\\)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2216-john-a-mendez",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5037/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2438-troy-lynne-nunley",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/50201/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9082-sheila-k-oberto",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5049/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/SKO\\ Trial\\ Conduct\\ and\\ Decorum\\ FINAL\\.pdf|/caednew/assets/File/SKO%20Web%20Info_revised_05_2026\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9083-jeremy-d-peterson",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/50231/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/Procedures\\ for\\ Civil\\ Proceedings\\ Before\\ JDP\\ 5_12_23\\ \\(final\\)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2960-william-b-shubb",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5005/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/STANDING%20ORDER%20OF%20REASSIGNMENT%20\\-%20\\(1326%20CASES\\)%202\\.pdf|/caednew/assets/File/WBS/UPDATED%20WEBSITE%20INFORMATION%20FOR%20WBS\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9084-jennifer-l-thurston",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/5022/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/JLT/00cv0000_%20JLT%20Standing%20Order%20as%20of%208_5_26\\.docx\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-baker",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-christopher-d-baker-cdb/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/CDB\\ Standard\\ Info\\ 11062024\\.pdf|/caednew/assets/File/Standing\\ Order_11_14_2016\\ \\-\\ Yosemite_Kern_Inyo\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-daniel-calabretta",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-district-judge-daniel-j-calabretta-djc/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/DJC\\ Trial\\ Procedures\\ Consolidated_07302024\\.pdf|/caednew/assets/File/DJC's\\ Standing\\ Order\\ in\\ Civil\\ Cases\\ \\(rev_\\ 5_28_25\\)\\.pdf|/caednew/assets/File/DJC's%20Initial%20Case%20Management%20Order%20\\(10_21_25\\)\\.pdf|/caednew/assets/File/DJC's%20Standing%20Order%20in%20Criminal%20Cases%20\\(rev_%2008_12_25\\)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dena-coggins",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-district-judge-dena-coggins-dc/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/DC\\ Civil\\ Standing\\ Order\\-10102024\\.pdf|/caednew/assets/File/DC\\ Criminal\\ Standing\\ Order\\ \\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ila-deiss",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-ila-c-deiss-icd/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/ICD/ICD%20Discovery%20Disputes\\.pdf|/caednew/assets/File/ICD/ICD%20Standing%20Order%2011162026\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-erin-guy-castillo",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-erin-guycastillo-egc/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/EGC/EGC%20Trial%20Conduct%20and%20Decorum\\.pdf|/caednew/assets/File/EGC/Standard%20Procedures_EGC_Web%20Info_6_17_26\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-chi-soo-kim",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-chi-soo-kim-csk/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/CSK_Civil\\-Trial\\-Procedures_Website_FIN\\-Rev_2025\\-10\\-14\\.pdf|/caednew/assets/File/CSK_Civil_StdOrder_FIN\\-2026\\-10\\-01\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sean-riordan",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-sean-c-riordan-scr/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/MASTER_2024_08_11\\ SCR\\ Civil\\ Standing\\ Order\\ \\(DOF\\ edits\\)\\ scr\\ V2\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kirk-sherriff",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-district-judge-kirk-e-sherriff-kes/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/Standing\\ Order\\ \\(KES\\)\\ \\(rev\\ 03_08_24\\)\\.pdf)$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-frank-singer",
+      "url": "https://www.caed.uscourts.gov/caednew/index.cfm/judges/all-judges/united-states-magistrate-judge-frank-j-singer-fjs/",
+      "read": {
+        "kind": "links",
+        "match": "^(?:/caednew/assets/File/FJS/FJS%20Standard%20Information%202026\\.pdf)$"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "5035": "9071-gary-s-austin",
+    "502311": "15326-helena-barch-kuchta",
+    "50161": "9073-stanley-a-boone",
+    "5027": "9074-edmund-f-brennan",
+    "united-states-magistrate-judge-allison-claire-ac": "9075-allison-claire",
+    "5055": "9077-carolyn-k-delaney",
+    "5017": "8572-dale-alan-drozd",
+    "50351": "9078-erica-grosjean",
+    "5057": "9080-barbara-mcauliffe",
+    "5037": "2216-john-a-mendez",
+    "50201": "2438-troy-lynne-nunley",
+    "5049": "9082-sheila-k-oberto",
+    "50231": "9083-jeremy-d-peterson",
+    "5005": "2960-william-b-shubb",
+    "5022": "9084-jennifer-l-thurston",
+    "united-states-magistrate-judge-christopher-d-baker-cdb": "new-christopher-baker",
+    "united-states-district-judge-daniel-j-calabretta-djc": "new-daniel-calabretta",
+    "united-states-district-judge-dena-coggins-dc": "new-dena-coggins",
+    "united-states-magistrate-judge-ila-c-deiss-icd": "new-ila-deiss",
+    "united-states-magistrate-judge-erin-guycastillo-egc": "new-erin-guy-castillo",
+    "united-states-magistrate-judge-chi-soo-kim-csk": "new-chi-soo-kim",
+    "united-states-magistrate-judge-sean-c-riordan-scr": "new-sean-riordan",
+    "united-states-district-judge-kirk-e-sherriff-kes": "new-kirk-sherriff",
+    "united-states-magistrate-judge-frank-j-singer-fjs": "new-frank-singer"
+  },
+  "ignored": [
+    {
+      "url": "https://www.caed.uscourts.gov/caednew/assets/File/General%20Orders%20Index%2011-23-26.pdf",
+      "reason": "Read as an index to identify current general orders; it is not itself a practice order. The current public archive page links the collected order documents."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "ColdFusion pages render without JavaScript. The All Judges page lists all current district and magistrate judges; profile URLs use numeric or name-based path slugs. Profile pages mix chambers procedures with CVB schedules, forms, and warrant documents, so each links recipe matches only the collected practice materials. The Standing Orders page links court-wide items and some judge orders; general orders are listed on numbered archive pages. Robots.txt requests a 10-second crawl delay."
+}

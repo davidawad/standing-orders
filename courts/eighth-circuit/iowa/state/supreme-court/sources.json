@@ -1,0 +1,103 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "iowa",
+  "robots": {
+    "url": "https://www.iowacourts.gov/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 30
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices",
+      "read": {
+        "kind": "links",
+        "match": "^/iowa-courts/supreme-court/justices/(susan-christensen|thomas-d-waterman|edward-m-mansfield|christopher-lee-mcdonald|dana-oxley|matthew-mcdermott|david-may)/?$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susan-christensen",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/susan-christensen",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4446-thomas-d-waterman",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/thomas-d-waterman",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4408-edward-m-mansfield",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/edward-m-mansfield",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christopher-mcdonald",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/christopher-lee-mcdonald",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dana-oxley",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/dana-oxley",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-matthew-mcdermott",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/matthew-mcdermott",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-may",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/justices/david-may",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.iowacourts.gov/iowa-courts/supreme-court/orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.iowacourts.gov/collections/1002/files/2224/embedDocument/",
+          "https://www.iowacourts.gov/collections/954/files/2109/embedDocument/"
+        ]
+      }
+    }
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {
+      "url": "https://www.iowacourts.gov/media/cms/Motions_to_Continue_BECF97B29C21C.pdf",
+      "reason": "This shared navigation link is for the Iowa Court of Appeals, as the document states; not Supreme Court practice."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Supreme Court justices page lists the seven sitting justices; each individual profile is biographical and publishes no chambers orders. Courtwide supervisory orders are listed on the central Orders page and served as PDFs from /collections/<id>/files/<id>/embedDocument/. The Orders page also lists rule changes and administrative appointments; its order links are curated manually. The shared navigation includes Court of Appeals materials, which do not apply to the Supreme Court."
+}
