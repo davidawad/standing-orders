@@ -17,13 +17,124 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The policy limits video conferencing to eligible court users and restricts duration, hours, cost, and connections. Attorneys must schedule at least two weeks ahead and provide complete participant and connection information; the court can cancel or interrupt use when needed.
 
 * Rules
+
+** Video facilities limited to federal-bar attorneys
+:PROPERTIES:
+:RULE_ID: video-attorney-eligibility
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Availability
+:END:
+#+begin_quote
+Use by attorneys is limited to members of the federal bar representing clients for matters pending in this court.
+#+end_quote
+Use by attorneys is limited to federal-bar members representing clients in pending district court matters.
+
+** Court use takes priority
+:PROPERTIES:
+:RULE_ID: video-court-priority
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Availability
+:END:
+#+begin_quote
+Federal court use of these facilities takes precedence over all other use.
+#+end_quote
+Court use takes priority over all other use.
+
+** Other use limited to two hours
+:PROPERTIES:
+:RULE_ID: video-duration-limit
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Availability
+:END:
+#+begin_quote
+Such use does not include conferences that are greater than 2 hours in duration
+#+end_quote
+Do not schedule other use for conferences longer than two hours.
+
+** Schedule video conference two weeks ahead
+:PROPERTIES:
+:RULE_ID: video-scheduling-lead-time
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:LOCATOR: Scheduling
+:END:
+#+begin_quote
+Any attorney wanting to schedule use of court Video Conferencing facilities must contact the office of the clerk of court, a minimum of two (2) weeks in advance of the conference.
+#+end_quote
+Contact the clerk at least two weeks before the conference.
+
+** Submit all required conference details
+:PROPERTIES:
+:RULE_ID: video-scheduling-complete-information
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Scheduling
+:END:
+#+begin_quote
+The requesting attorney is responsible for obtaining and submitting all required information to the scheduling deputy. The deputy will not schedule a conference until all information is complete.
+#+end_quote
+Provide all required scheduling information; the deputy will not schedule an incomplete request.
+
+** Report scheduling changes promptly
+:PROPERTIES:
+:RULE_ID: video-report-changes
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Scheduling
+:END:
+#+begin_quote
+Attorneys must immediately report to the scheduling deputy any changes for a scheduled conference or cancellation.
+#+end_quote
+Promptly report changes or cancellations.
+
+** Court may reschedule or interrupt use
+:PROPERTIES:
+:RULE_ID: video-court-may-interrupt
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Court Use Takes Priority
+:END:
+#+begin_quote
+The court reserves the right to reschedule, cancel, or interrupt any use of its Video Conferencing facilities should the needs of the court, so dictate.
+#+end_quote
+The court may reschedule, cancel, or interrupt use to meet its needs.
+
 
 * Verification

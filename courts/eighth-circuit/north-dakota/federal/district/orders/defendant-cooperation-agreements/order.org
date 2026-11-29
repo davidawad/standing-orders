@@ -17,13 +17,139 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The policy governs sealed filings and handling of cooperation information in criminal cases. It separates public sentencing memoranda from sealed supplements, sets a filing deadline, and limits public access to cooperation-related records.
 
 * Rules
+
+** Sentencing memorandum must omit cooperation references
+:PROPERTIES:
+:RULE_ID: cooperation-sentencing-memo-separation
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.A
+:END:
+#+begin_quote
+The Sentencing Memorandum must not contain any reference to the existence or absence of a cooperating agreement.
+#+end_quote
+Keep any reference to cooperation out of the sentencing memorandum.
+
+** File sealed supplement with every sentencing memorandum
+:PROPERTIES:
+:RULE_ID: cooperation-sealed-supplement
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.A
+:END:
+#+begin_quote
+A second document entitled “Sentencing Memorandum Supplement (Sealed)” must be filed in CM/ECF in conjunction with every Sentencing Memorandum.
+#+end_quote
+File a sealed supplement alongside every sentencing memorandum.
+
+** Sentencing memoranda filed seven business days before hearing
+:PROPERTIES:
+:RULE_ID: cooperation-sentencing-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 7
+:UNIT: court-days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2.C
+:END:
+#+begin_quote
+The Sentencing Memorandum and the Sentencing Memorandum Supplement (Sealed) must be filed a minimum of seven (7) business days before the sentencing hearing.
+#+end_quote
+File both documents at least seven business days before the sentencing hearing.
+
+** Rule 35 cooperation motion is sealed
+:PROPERTIES:
+:RULE_ID: cooperation-rule35-sealed-filing
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Parties filing a Motion to Reduce Sentence under Fed. R. Crim. Pro. 35 based upon a cooperating agreement should be filed using the CM/ECF event “Sealed Motion Pursuant to Rule 35”.
+#+end_quote
+Use the designated sealed CM/ECF event for a Rule 35 motion based on cooperation.
+
+** Reporter consults judge before filing transcript
+:PROPERTIES:
+:RULE_ID: cooperation-transcript-consultation
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+the court reporter must consult with the presiding Judge prior to filing the transcript in CM/ECF for a determination of whether any redactions are necessary.
+#+end_quote
+The reporter must consult the presiding judge before filing a qualifying transcript.
+
+** Plea agreements follow adopted policy
+:PROPERTIES:
+:RULE_ID: cooperation-plea-agreement-policy
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+Plea Agreements and Plea Agreement Supplements shall be filed in accordance with the Court’s Policy adopted October 1, 2007.
+#+end_quote
+File plea agreements and supplements under the court’s adopted policy.
+
+** Inmate reviews docket materials under warden supervision
+:PROPERTIES:
+:RULE_ID: cooperation-inmate-document-review
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+the inmate must review in an area designated by the warden and may neither retain the documents or review the documents in the presence of another inmate.
+#+end_quote
+An inmate receiving docket materials must review them in the designated area, may not keep them, and may not review them with another inmate.
+
+** Do not leave sealed copies with inmate
+:PROPERTIES:
+:RULE_ID: cooperation-sealed-copy-prohibition
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+must not leave a copy of any sealed document with the inmate.
+#+end_quote
+Court officers, staff, and attorney-client representatives may review sealed materials with an inmate but must not leave a copy.
+
 
 * Verification
