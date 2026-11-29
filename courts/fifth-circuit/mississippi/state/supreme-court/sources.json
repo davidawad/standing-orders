@@ -1,0 +1,112 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "miss",
+  "robots": {
+    "url": "https://courts.ms.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://courts.ms.gov/appellatecourts/sc/scjustices.php",
+      "read": {
+        "kind": "links",
+        "match": "/appellatecourts/[a-z]+/bios/judge[^/]+\\.php$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4868-josiah-d-coleman",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicecoleman.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4881-leslie-d-king",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justiceking.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "4898-michael-k-randolph",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicerandolph.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-m-ishee",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justiceishee.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-t-kenneth-griffis",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicegriffis.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-p-sullivan",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicesullivan.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jenifer-b-branning",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicebranning.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-celeste-embrey-wilson",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicewilson.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-amanda-jones-tollison",
+      "url": "https://courts.ms.gov/appellatecourts/sc/bios/justicetollison.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://courts.ms.gov/research/rules/rules.php",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [],
+  "needs_browser": true,
+  "quirks": "courts.ms.gov refused plain curl for this survey; pages were read in BrowserOS on 2026-11-29. Justice bios carry no order links. Ishee and Griffis were Court of Appeals judges (see that court's roster)."
+}
