@@ -17,13 +17,132 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This template sets case management deadlines for ERISA actions, including discovery, administrative-record filing, briefing, and settlement. It prescribes informal procedures for discovery disputes, limits discovery and briefing, and sets formatting and courtesy-copy requirements. Several dates are left blank for the court to complete.
 
 * Rules
+** No expert reports
+:PROPERTIES:
+:RULE_ID: no-expert-reports
+:TOPIC: other
+:PROPOSED_TOPIC: expert-discovery
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 5, p. 2
+:END:
+#+begin_quote
+No expert reports may be filed.
+#+end_quote
+The parties may not file expert reports.
+
+** Serve written discovery at least 45 days before cutoff
+:PROPERTIES:
+:RULE_ID: written-discovery-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § 6(c), p. 2
+:END:
+#+begin_quote
+All interrogatories, requests for production of documents, and requests for admissions shall be served at least 45 days before the fact discovery deadline.
+#+end_quote
+Serve written discovery at least 45 days before fact discovery closes.
+
+** Discovery disputes require joint summary after personal consultation
+:PROPERTIES:
+:RULE_ID: discovery-dispute-joint-summary
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:CONDITION: personal consultation fails to resolve the dispute
+:LOCATOR: § 7(a), p. 3
+:END:
+#+begin_quote
+The parties shall not file written discovery motions without leave of the court. Except during a deposition, if a discovery dispute arises and cannot be resolved despite sincere efforts to resolve the matter through personal consultation (in person or by telephone), the parties shall jointly file (1) a brief written summary of the dispute, not to exceed two pages per party, explaining the position taken by each party, (2) a joint written certification that counsel or the parties have attempted to resolve the matter through personal consultation and sincere efforts as required by Local Rule 7.2(j) and have reached an impasse, and (3) copies of the contested discovery requests (e.g., copies of the interrogatories and responses).
+#+end_quote
+Do not file written discovery motions without leave. After personal consultation fails, jointly submit the required summaries, certification, and disputed requests.
+
+** Raise disputes during discovery
+:PROPERTIES:
+:RULE_ID: discovery-dispute-cutoff
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:CONDITION: absent extraordinary circumstances
+:LOCATOR: § 7(c), p. 4
+:END:
+#+begin_quote
+Absent extraordinary circumstances, the court will not entertain discovery disputes after the deadline for completion of fact discovery.
+#+end_quote
+Raise discovery disputes before fact discovery closes; delay does not justify extending discovery.
+
+** Request oral argument below motion title
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: party desires oral argument
+:LOCATOR: § 9(d), p. 4
+:END:
+#+begin_quote
+A party desiring oral argument on any motion shall place the words “Oral Argument Requested” immediately below the title of the motion pursuant to Local Rule 7.2(f).
+#+end_quote
+To request oral argument, place the quoted words immediately below the motion title. The court may decide without argument.
+
+** Use 13-point font and citations in text
+:PROPERTIES:
+:RULE_ID: memorandum-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: § 12(a)-(b), p. 5
+:END:
+#+begin_quote
+All memoranda filed with the court shall comply with Local Rule 7.1(b) requiring 13-point font in text and footnotes.
+#+end_quote
+Memoranda must use 13-point text and footnotes, and citations belong in the text.
+
+** Send paper courtesy copies by the next business day
+:PROPERTIES:
+:RULE_ID: paper-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 1
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 14, p. 6
+:END:
+#+begin_quote
+A paper courtesy copy of the administrative record, opening brief, response brief, and reply brief shall be either postmarked and mailed to the judge or hand-delivered to the judge’s mailbox in the courthouse by the next business day after the electronic filing.
+#+end_quote
+Mail or hand-deliver courtesy copies by the next business day. Do not deliver them to chambers.
+
+* Verification
 
 * Verification
