@@ -1,0 +1,103 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ark",
+  "robots": {
+    "url": "https://www.arcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices",
+      "read": {
+        "kind": "links",
+        "match": "/courts/supreme-court/justices/[a-z0-9-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3735-karen-r-baker",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/chief-justice-karen-r-baker-position-1",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-barbara-webb",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/associate-justice-barbara-webb-position-4",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cody-hiland",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/associate-justice-cody-hiland-position-2",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-courtney-rae-hudson",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/associate-justice-courtney-rae-hudson-position-2",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-nicholas-bronni",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/associate-justice-karen-r-baker-position-6",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rhonda-wood",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/justice-rhonda-wood-position-7",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shawn-womack",
+      "url": "https://www.arcourts.gov/courts/supreme-court/justices/associate-justice-shawn-a-womack-position-5",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.arcourts.gov/proposed-rule-changes",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.arcourts.gov/courts/supreme-court/assignment-orders",
+      "reason": "case assignment orders, administrative"
+    },
+    {
+      "url": "https://rules.arcourts.gov/w/ark/rules-supreme-court-and-court-of-appeals",
+      "reason": "rules app, script-driven; not read"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Justices index lists 7 sitting justices. Bronni's page is served at the URL slug associate-justice-karen-r-baker-position-6 (its title reads Nicholas Bronni, Position 6). Four CourtListener entries (Danielson, Goodson, Hart, Wilson) are not on the index and are left. No justice page publishes standing orders. Court-wide rules are on rules.arcourts.gov and were not read."
+}
