@@ -1,0 +1,107 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ny",
+  "robots": {
+    "url": "https://www.nycourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nycourts.gov/ctapps/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shirley-troutman",
+      "url": "https://www.nycourts.gov/ctapps/jtroutman.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jtroutman.htm"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-madeline-singas",
+      "url": "https://www.nycourts.gov/ctapps/jsingas.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jsingas.htm"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-rowan-wilson",
+      "url": "https://www.nycourts.gov/ctapps/jwilson.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jwilson.htm"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-garcia",
+      "url": "https://www.nycourts.gov/ctapps/jgarcia.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jgarcia.htm"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-anthony-cannataro",
+      "url": "https://www.nycourts.gov/ctapps/jcannataro.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jcannataro.htm"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-caitlin-halligan",
+      "url": "https://www.nycourts.gov/ctapps/jhalligan.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jhalligan.htm"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5250-jenny-rivera",
+      "url": "https://www.nycourts.gov/ctapps/jrivera.htm",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/ctapps/jrivera.htm"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.nycourts.gov/ctapps/500rules.htm",
+      "reason": "HTML rule page, not a file; fetch refused (403) and BrowserOS save not attempted"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "nycourts.gov sits behind a firewall that 403s curl and the fetch tool; robots.txt (read in a browser) disallows only Drupal core paths and a few site paths, with no Crawl-delay and no /ctapps rule. The Court of Appeals home page and the seven judge pages list 7 sitting judges (Chief Judge Rowan D. Wilson). Former judges Leventhal, Pigott, Read, Stein are status left, evidenced by the court home page's current roster. No judge publishes standing orders on their page; the judge pages are bios. Court-wide practice material not collected as orders: Rules of Practice (500rules.htm, HTML, ignored), Civil and Criminal Practice Outlines (PDF guides), Certified Questions Practice Handbook (PDF), Oral Argument Guide for Counsel (HTML), and rule-amendment notices to the bar (PDF, e.g. Part 520/523 and amicus deadlines; the amicus notice is case-specific). Judge bio pages list judges with no case initials; case initials not shown. Appellate Terms of the Supreme Court (nyappterm) is a separate court with its own folder."
+}
