@@ -17,13 +17,201 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These rules govern filings and practice before the Supreme Court of Georgia. They prescribe filing and service requirements, document format and length, and procedures for motions, briefs, and oral argument. The rules apply to pro se parties as specified in Rule 2(4).
 
 * Rules
+** Written filings must include required signature, contact details, bar number, and service statement
+:PROPERTIES:
+:RULE_ID: filing-signature-and-information
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 2(1), p. 1
+:END:
+#+begin_quote
+All filings, including, but not limited to, documents, motions, briefs, requests, applications, and communications relating to appeals shall be in writing and legible; shall be filed with the Clerk’s Office; shall be signed, as further specified in subsections (1) and (2), by an attorney of record, an attorney granted courtesy appearance, or pro se party; shall include the mailing address, telephone number, and e-mail address, if any, of the attorney or the pro se party signing the document; shall include the State Bar of Georgia membership number of all submitting attorneys; and shall show that copies have been served upon opposing counsel in accordance with Rule 14, Service.
+#+end_quote
+Filings must be written, legible, properly signed, include the signer's contact details and attorney bar number, and show Rule 14 service.
+
+** No case-related communications to a Justice or staff
+:PROPERTIES:
+:RULE_ID: no-justice-communications
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 2(2), p. 2
+:END:
+#+begin_quote
+There shall be no communications relating to pending cases to any Justice or member of the Justice’s staff.
+#+end_quote
+Do not communicate about pending cases with a Justice or a Justice's staff.
+
+** Serve and certify service before filing
+:PROPERTIES:
+:RULE_ID: service-before-filing
+:TOPIC: other
+:PROPOSED_TOPIC: certificate-of-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 14, p. 18
+:END:
+#+begin_quote
+Prior to filing any extension request, brief or document in a case, service on opposing attorneys or pro se parties shall be certified and a statement of the names and addresses of the attorneys or pro se parties served, along with an identification of the manner of service as explained below, shall be included in the certificate.
+#+end_quote
+Before filing, certify service and identify each recipient and the service method in the certificate.
+
+** Case management system filing alone is not service
+:PROPERTIES:
+:RULE_ID: case-system-not-service
+:TOPIC: other
+:PROPOSED_TOPIC: certificate-of-service
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 14, p. 18
+:END:
+#+begin_quote
+Filing of any document in the Court’s case management system shall not constitute sufficient service under this rule.
+#+end_quote
+Serve opposing parties separately; filing in the case management system does not satisfy service.
+
+** Use a proportionally spaced serif font for body text
+:PROPERTIES:
+:RULE_ID: serif-font
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 16(1), p. 19
+:END:
+#+begin_quote
+A proportionally-spaced, serif font must be used for body text.
+#+end_quote
+Use a proportionally spaced serif typeface for body text.
+
+** Use minimum type size and specified line spacing
+:PROPERTIES:
+:RULE_ID: font-size-and-spacing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 16(2), (4), p. 19
+:END:
+#+begin_quote
+The font used for body text and headings must be no smaller than 13-point Century Schoolbook. The font used for footnotes must be no smaller than 11-point Century Schoolbook.
+#+end_quote
+Use at least 13-point Century Schoolbook for body text and headings and at least 11-point for footnotes. Rule 16(4) separately requires line spacing between 1.2 and double, with listed exceptions.
+
+** Page margins must be at least one inch
+:PROPERTIES:
+:RULE_ID: one-inch-margins
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 16(5), p. 19
+:END:
+#+begin_quote
+Margins must be no smaller than one inch at the top, bottom, and sides.
+#+end_quote
+Use margins of at least one inch on all sides.
+
+** Number pages counted toward the page limit sequentially
+:PROPERTIES:
+:RULE_ID: sequential-page-numbering
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 21, p. 24
+:END:
+#+begin_quote
+The pages of each filing counted toward the applicable page limit shall be sequentially numbered with Arabic numerals.
+#+end_quote
+Sequentially number counted pages with Arabic numerals.
+
+** Reply brief limits
+:PROPERTIES:
+:RULE_ID: reply-brief-word-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: reply-brief
+:VALUE: 7000
+:UNIT: words
+:CASE_TYPES: appellate
+:LOCATOR: Rule 20(2), p. 23
+:END:
+#+begin_quote
+In both civil and criminal cases (except for death penalty cases), reply briefs are limited to 7,000 words.
+#+end_quote
+In civil and non-death penalty criminal cases, reply briefs may not exceed 7,000 words.
+
+** Include the required word-count certification
+:PROPERTIES:
+:RULE_ID: word-count-certification
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 20(7), p. 23
+:END:
+#+begin_quote
+Each submission must contain the following certification immediately above the signature block of the submitting attorney or pro se party: “This submission does not exceed the word-count limit imposed by Rule 20.”
+#+end_quote
+Place the specified word-count certification immediately above the signature block.
+
+** Oral argument request deadlines and format
+:PROPERTIES:
+:RULE_ID: oral-argument-request-deadlines
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: within
+:CASE_TYPES: appellate
+:LOCATOR: Rule 51(1), p. 42
+:END:
+#+begin_quote
+A request for oral argument by the appellant must be filed within 20 days after the appeal is docketed.
+#+end_quote
+An appellant must file an oral argument request within 20 days after docketing. The request must be separate, self-contained, and within the rule's word or page limit.
+
+** Notify opposing parties before requesting oral argument
+:PROPERTIES:
+:RULE_ID: oral-argument-notice
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 51(3), p. 42
+:END:
+#+begin_quote
+Prior to filing a request for oral argument, a party shall notify the opposing parties or their counsel of the intention to request oral argument and inquire whether those opposing parties also desire oral argument.
+#+end_quote
+Before filing the request, tell opposing parties and ask whether they also seek argument; certify the inquiry in the request.
 
 * Verification
