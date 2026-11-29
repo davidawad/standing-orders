@@ -17,13 +17,176 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This form sets case-management, ADR, discovery, and motion deadlines. The parties must exchange settlement proposals, submit required ADR reports, complete and supplement discovery on schedule, and observe the set motion deadlines.
 
 * Rules
+** Exchange good-faith settlement proposals
+:PROPERTIES:
+:RULE_ID: adr-settlement-proposals
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+Toward that end, plaintiff must submit a good-faith settlement proposal to defendant by [insert date]. Defendant must make a good-faith counter-proposal by [insert date].
+#+end_quote
+Plaintiff and defendant must exchange good-faith settlement proposals by the stated dates.
+
+** File mediator notice or submit confidential settlement reports
+:PROPERTIES:
+:RULE_ID: adr-notice-or-reports
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+By [insert date], either (a) the parties must file a joint notice stating the full name, mailing address, and telephone number of the mediator they selected, along with the firmly scheduled date, time, and place of mediation, or (b) each party must submit a confidential settlement report by e-mail to the undersigned U.S. Magistrate Judge at ksd_[ ]_chambers@ksd.uscourts.gov.
+#+end_quote
+By the set date, file a joint mediator notice or send the required confidential settlement reports to the magistrate judge.
+
+** Do not file confidential settlement reports or send them to district judge
+:PROPERTIES:
+:RULE_ID: adr-confidential-reports-not-filed
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+These confidential reports must not be submitted to the presiding U.S. District Judge or filed with the Clerk’s Office.
+#+end_quote
+Send confidential reports only to the magistrate judge’s chambers.
+
+** File ADR report within 14 days after ADR
+:PROPERTIES:
+:RULE_ID: adr-report-deadline
+:VALUE: 14
+:UNIT: days
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:LOCATOR: § 1
+:END:
+#+begin_quote
+Defense counsel must file an ADR report within 14 days after any scheduled ADR process, using the form on the court’s website: http://www.ksd.uscourts.gov/adr-report/.
+#+end_quote
+Defense counsel files the court’s ADR report within 14 days after the process.
+
+** Supplement disclosures 40 days before discovery deadline
+:PROPERTIES:
+:RULE_ID: supplement-disclosures-trial-witnesses
+:VALUE: 40
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2(a)
+:END:
+#+begin_quote
+In addition, such supplemental disclosures must be served [optional: insert specific dates or intervals, and] 40 days before the deadline to complete discovery so as to identify all witnesses and exhibits that probably will be or even might be used at trial
+#+end_quote
+Serve supplemental witness and exhibit disclosures 40 days before discovery closes.
+
+** Serve discovery in time to complete by deadline
+:PROPERTIES:
+:RULE_ID: discovery-complete-by-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2(b)
+:END:
+#+begin_quote
+All discovery must be commenced or served in time to be completed by [insert date].
+#+end_quote
+Serve discovery in time for completion by the stated deadline.
+
+** Identify persons and nature of fault by deadline
+:PROPERTIES:
+:RULE_ID: identify-comparative-fault
+:TOPIC: other
+:PROPOSED_TOPIC: comparative-fault-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2(c)
+:END:
+#+begin_quote
+By [insert date], any party asserting comparative fault must identify all persons or entities whose fault is to be compared and specify the nature of the fault claimed.
+#+end_quote
+A party asserting comparative fault must identify the actors and alleged fault by the stated date.
+
+** Serve expert disclosure objections within 14 days
+:PROPERTIES:
+:RULE_ID: expert-objections-deadline
+:VALUE: 14
+:UNIT: days
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2(d)
+:END:
+#+begin_quote
+The parties must serve any objections to such disclosures (other than objections pursuant to Fed. R. Evid. 702-705, Daubert v. Merrell Dow Pharmaceuticals, Inc., 509 U.S. 579 (1993), Kumho Tire Co. v. Carmichael, 526 U.S. 137 (1999), or similar case law), within 14 days after service of the disclosures.
+#+end_quote
+Technical objections are due within 14 days; admissibility challenges are excluded from this deadline.
+
+** Agree on specific ESI protocol
+:PROPERTIES:
+:RULE_ID: esi-protocol
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2(g)
+:END:
+#+begin_quote
+The parties must directly address ESI during the planning conference instead of avoiding it. Therefore, it is unacceptable for the parties to vaguely state here, for example, that “discovery of ESI will be conducted in accordance with the Federal Rules.” The parties must confer and decide on a reasonably specific protocol for retrieving and producing ESI.
+#+end_quote
+Discuss ESI directly and specify a protocol for retrieval and production.
+
+** File amendment or joinder motions by stated date
+:PROPERTIES:
+:RULE_ID: amendment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3(a)
+:END:
+#+begin_quote
+Any motion for leave to join additional parties or to otherwise amend the pleadings must be filed by [insert date].
+#+end_quote
+File motions to amend or join by the date set in the scheduling order.
+
+** File potentially dispositive motions by stated date
+:PROPERTIES:
+:RULE_ID: dispositive-motion-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3(b)
+:END:
+#+begin_quote
+All potentially dispositive motions (e.g., motions for summary judgment), must be filed by [insert date].
+#+end_quote
+File potentially dispositive motions by the specified deadline.
 
 * Verification
