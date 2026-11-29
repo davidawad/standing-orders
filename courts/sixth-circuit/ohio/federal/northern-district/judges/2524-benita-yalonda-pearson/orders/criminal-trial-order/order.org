@@ -17,13 +17,419 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This order sets criminal pretrial and trial attendance, plea, discovery, motion, and notice deadlines. It also governs trial submissions, exhibits, courtroom conduct, remote testimony, and AI use in filed documents.
+
 * Rules
+** Defendant and lead counsel attend all proceedings
+:PROPERTIES:
+:RULE_ID: criminal-proceedings-attendance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+LEAD COUNSEL AND DEFENDANT(S) MUST BE PRESENT AT ALL PROCEEDINGS UNLESS EXCUSED BY THE COURT UPON WRITTEN MOTION.
+#+end_quote
+Lead counsel and defendants must attend all proceedings unless excused by written motion.
+
+** Complete plea negotiations at least one week before trial absent good cause
+:PROPERTIES:
+:RULE_ID: criminal-plea-negotiation-deadline
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § A.1, p. 1
+:END:
+#+begin_quote
+only for articulated good cause will the Court accept a plea agreement submitted later than one week prior to the trial date.
+#+end_quote
+Plea negotiations should be completed in advance; the Court will accept an agreement submitted less than one week before trial only for articulated good cause.
+
+** File notice of intent to plead guilty two business days before final pretrial
+:PROPERTIES:
+:RULE_ID: criminal-intent-to-plead-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 2
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § A.2, p. 2
+:END:
+#+begin_quote
+Notices of Intent to Plead Guilty shall be filed at least two business days before the final pretrial hearing, unless the Court otherwise rules.
+#+end_quote
+File a notice of intent to plead guilty at least two business days before the final pretrial hearing, unless the Court orders otherwise. State whether the parties have a binding Rule 11(c)(1)(C) agreement.
+
+** Request expedited-track designation by written motion with required sentencing information
+:PROPERTIES:
+:RULE_ID: illegal-reentry-expedited-track
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: parties seek illegal-reentry expedited track
+:LOCATOR: § A.3, p. 2
+:END:
+#+begin_quote
+If the parties believe that this case should be placed on the illegal reentry expedited track, they shall file a written motion to request designation as expedited.
+#+end_quote
+Request expedited-track designation by written motion and include the anticipated guidelines range, relevant § 3553(a) factors, and why current dates will not permit a sufficient sentence.
+
+** File travel motions at least 48 hours before requested travel
+:PROPERTIES:
+:RULE_ID: travel-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § A.4, p. 2
+:END:
+#+begin_quote
+Motions to travel that are filed within 48 hours of the requested travel are subject to automatic denial.
+#+end_quote
+A motion to travel filed within 48 hours of the requested travel is subject to automatic denial.
+
+** State the AUSA’s position in a travel motion
+:PROPERTIES:
+:RULE_ID: travel-motion-consultation
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § A.4, p. 2
+:END:
+#+begin_quote
+Motions must indicate whether the Assistant U.S. Attorney objects or explain why the Assistant U.S. Attorney has not been consulted.
+#+end_quote
+A travel motion must state whether the Assistant U.S. Attorney objects or explain why the prosecutor was not consulted.
+
+** Complete discovery and report missing material by the discovery cutoff
+:PROPERTIES:
+:RULE_ID: criminal-discovery-cutoff
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 28
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § A.5(a), p. 2
+:END:
+#+begin_quote
+Discovery shall be completed no later than 28 days before the Final Pretrial Conference.
+#+end_quote
+Complete discovery no later than 28 days before final pretrial and notify the Court in writing by the cutoff of any failure to provide discovery.
+
+** Docket discovery requests as notices unless Court intervention is needed
+:PROPERTIES:
+:RULE_ID: criminal-discovery-request-docketing
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § A.5(a), p. 2
+:END:
+#+begin_quote
+Requests for discovery shall be docketed as “Notices.” Only when Court intervention is required shall a request for discovery be docketed as a “Motion.”
+#+end_quote
+Docket discovery requests as notices; docket them as motions only when Court intervention is required.
+
+** Disclose expert witnesses 21 days before final pretrial
+:PROPERTIES:
+:RULE_ID: criminal-expert-disclosure
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:VALUE: 21
+:UNIT: days
+:ANCHOR: pretrial-conference
+:RELATION: before
+:LOCATOR: § A.5(b), p. 2
+:END:
+#+begin_quote
+Disclosure of expert witnesses shall occur no later than 21 days before the Final Pretrial Conference.
+#+end_quote
+Disclose expert witnesses at least 21 days before the final pretrial conference.
+
+** File pretrial motions 14 days before final pretrial and responses seven days before
+:PROPERTIES:
+:RULE_ID: criminal-pretrial-motions-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § A.5(c), p. 3
+:END:
+#+begin_quote
+Pretrial motions shall be filed no later than 14 days before the Final Pretrial Conference. Each motion shall explicitly state the foundation for it, pursuant to Local Criminal Rule 12.1. Responses to pretrial motions shall be filed no later than seven days before the Final Pretrial Conference.
+#+end_quote
+File pretrial motions with their foundation stated 14 days before final pretrial; responses are due seven days before it.
+
+** File enhancement notice before trial or guilty plea
+:PROPERTIES:
+:RULE_ID: criminal-enhancement-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:LOCATOR: § A.5(d), p. 3
+:END:
+#+begin_quote
+Before seeking an enhanced sentence or other increased punishment due to a prior conviction, before Trial or before entry of a plea of guilty, Government’s counsel must file a notice in accordance with 21 U.S.C. § 851 or any other relevant enhancement provision.
+#+end_quote
+Before seeking an increased sentence based on a prior conviction, the Government must file the required enhancement notice before trial or before the guilty plea.
+
+** Email plea agreement to chambers with notice of intent to plead
+:PROPERTIES:
+:RULE_ID: criminal-plea-agreement-copy
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CONDITION: defendant chooses to plead guilty and a plea agreement exists
+:LOCATOR: § A.5(d), p. 3
+:END:
+#+begin_quote
+Should Defendant choose to enter a plea of guilty, a Notice of Intent must be filed at least two business days prior to the final pretrial conference and a copy of the plea agreement, if any, provided to the Court via email to Judy_Guyer@ohnd.uscourts.gov.
+#+end_quote
+When the defendant intends to plead guilty, file the notice at least two business days before final pretrial and email any plea agreement to the Court.
+
+** Submit preliminary statement and trial briefs by ten days before trial
+:PROPERTIES:
+:RULE_ID: criminal-preliminary-statement-and-briefs
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § B.2(b), (d), pp. 4–5
+:END:
+#+begin_quote
+Counsel for the parties shall confer in person and agree upon a concise written statement describing the case in an impartial, easily understood manner and submit it to the Court to be read to the jury panel prior to voir dire.
+#+end_quote
+By the ten-day trial-document deadline, submit an agreed impartial preliminary statement and supported trial briefs on reasonably anticipated legal and evidentiary issues.
+
+** Jointly submit jury materials with legal support
+:PROPERTIES:
+:RULE_ID: criminal-jury-materials
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: voir-dire jury-instructions verdict-form
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § B.2(c), pp. 4–5
+:END:
+#+begin_quote
+Ultimately, a single joint submission of jury instructions, jury interrogatories and verdict forms shall be filed, providing: (1) agreed upon instructions; (2) instructions proposed by the government, but opposed by defendant; and (3) instructions proposed by defendant, but opposed by the government.
+#+end_quote
+Submit one joint filing of agreed and disputed jury materials by the trial-document deadline, with supporting legal citations.
+
+** File witness list with the Court three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-witness-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: witness-list
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § B.3, p. 5
+:END:
+#+begin_quote
+Counsel shall provide to the Court, not exchange, witness lists no later than three (3) business days prior to the trial date.
+#+end_quote
+Give the Court, but do not exchange, witness lists by three business days before trial; describe each witness and purpose, and immediately supplement the list when another witness is identified.
+
+** Deliver marked exhibits on separate devices by Friday noon before trial
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-delivery
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § B.4, pp. 5–6
+:END:
+#+begin_quote
+Each party must submit all exhibits on a single storage device such as a CD, DVD or USB drive.
+#+end_quote
+Provide separate devices for Government, Defendant, and joint exhibits and ensure delivery to chambers by noon on Friday before trial. Mark and label exhibits with the party, exhibit number, case number, and page numbers as applicable.
+
+** Name electronic exhibits using the required convention
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-file-names
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § B.4, p. 6
+:END:
+#+begin_quote
+The exhibit number MUST be a number. Exhibits with subparts can be so designated using a letter for the exhibit part. The use of the “underscore” character is required when an optional description of the exhibit is included and cannot be used elsewhere in the exhibit name.
+#+end_quote
+Use numeric exhibit numbers, optional exhibit-part letters, and the required underscore placement when naming electronic exhibit files.
+
+** Exchange demonstratives two business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-demonstratives
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § B.4, p. 7
+:END:
+#+begin_quote
+If demonstrative evidence such as models or sketches, are to be used at trial, counsel shall exchange them no later than two (2) business days prior to the date of trial.
+#+end_quote
+Exchange demonstrative evidence no later than two business days before trial.
+
+** Obtain approval before giving exhibits to jurors
+:PROPERTIES:
+:RULE_ID: criminal-jury-exhibit-approval
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § B.4, p. 7
+:END:
+#+begin_quote
+The Court will not allow exhibits to be given to the jury during trial without prior Court approval.
+#+end_quote
+Do not provide exhibits to jurors without advance Court approval; provide enough copies for all jurors to view approved exhibits simultaneously.
+
+** Confer in person and file signed trial stipulations three days before trial
+:PROPERTIES:
+:RULE_ID: criminal-trial-stipulations
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § B.5, p. 7
+:END:
+#+begin_quote
+Not later than 4:00 p.m., three (3) days prior to the trial date, counsel for the parties shall confer in person and agree upon stipulations and reduce them to writing.
+#+end_quote
+Counsel must confer in person, prepare written stipulations, obtain signatures from counsel and defendants, and submit them by 4 p.m. three days before trial.
+
+** File and serve witness or exhibit objections by noon one business day before trial
+:PROPERTIES:
+:RULE_ID: criminal-trial-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 1
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § C.1, p. 7
+:END:
+#+begin_quote
+Any objections to a proposed witness or exhibit shall be filed and served no later than 12:00 p.m. noon one (1) business day before the trial.
+#+end_quote
+File and serve objections by noon one business day before trial, with a brief explanation and legal citations.
+
+** File motions in limine 14 days before trial and responses seven days later
+:PROPERTIES:
+:RULE_ID: criminal-limine-schedule
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § C.3, p. 8
+:END:
+#+begin_quote
+Motions in limine (other than those addressed to documentary evidence (see Section C.1. above on objections to exhibits) and expert witnesses) shall be filed fourteen (14) days prior to trial. Responses to motions in limine shall be filed seven (7) days thereafter.
+#+end_quote
+File covered motions in limine 14 days before trial and responses seven days later. No reply is allowed without prior leave.
+
+** Provide incarcerated defendant’s trial attire before voir dire
+:PROPERTIES:
+:RULE_ID: criminal-defendant-attire
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § C.8, p. 10
+:END:
+#+begin_quote
+Counsel must provide proper attire for defendants in custody.
+#+end_quote
+Counsel must provide proper attire for an incarcerated defendant to the U.S. Marshals Service in Youngstown before voir dire.
+
+** Give notice and prepare video-conference testimony
+:PROPERTIES:
+:RULE_ID: criminal-video-witness
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § C.9, pp. 10–11
+:END:
+#+begin_quote
+Docketed Notice must be given of intent to call a witness via video conference at least one week prior to the start of trial.
+#+end_quote
+Give docketed notice at least one week before trial, arrange the witness location, test the technology with court staff, provide necessary exhibits, and be prepared to verify the witness’s identity.
+
+** Disclose AI use and certify accuracy in filings
+:PROPERTIES:
+:RULE_ID: criminal-ai-disclosure-certification
+:TOPIC: other
+:PROPOSED_TOPIC: ai-use-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § D, p. 11
+:END:
+#+begin_quote
+The Court directs that any party, whether appearing pro se or through counsel, who utilizes any generative artificial intelligence (AI) tool in the preparation of any documents to be filed with the Court, must disclose in the document that AI was used and the specific AI tool that was used.
+#+end_quote
+A party using generative AI to prepare a filing must disclose that use and identify the tool; the unrepresented party or attorney must certify accuracy of the AI-drafted material and citations.
 
 * Verification
