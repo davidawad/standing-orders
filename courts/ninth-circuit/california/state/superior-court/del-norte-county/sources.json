@@ -1,0 +1,48 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-delnorte",
+  "robots": {
+    "url": "https://www.delnorte.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.delnorte.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.delnorte.courts.ca.gov/general-information/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.delnorte.courts.ca.gov/system/files/general/standing-order-26-003.pdf",
+          "https://www.delnorte.courts.ca.gov/system/files/general/standing-order-26-002_s.pdf",
+          "https://www.delnorte.courts.ca.gov/system/files/general/_scan-0644.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.delnorte.courts.ca.gov/general-information/local-rules",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.delnorte.courts.ca.gov/general-information/local-rules",
+      "reason": "The linked local rules are the court rulebook, not a standing or general order; reviewed for separately listed procedures."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Standing Orders index lists 30 numbered PDFs, including older orders; three orders linked for 2026 were fetched in this survey. The 26-002 and 26-003 PDF text extractions are empty and require later OCR review."
+}
