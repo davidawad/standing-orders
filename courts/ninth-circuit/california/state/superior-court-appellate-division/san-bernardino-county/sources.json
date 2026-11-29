@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sanbernardino",
+  "robots": {
+    "url": "https://sanbernardino.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://sanbernardino.courts.ca.gov/location/appeals-and-appellate-division",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://sanbernardino.courts.ca.gov/divisions/appeals",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://sanbernardino.courts.ca.gov/forms-filing/general-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://sanbernardino.courts.ca.gov/system/files/forms-filing/whereappealappellatecasesarefiledandheard.pdf",
+          "https://sanbernardino.courts.ca.gov/system/files/forms-filing/preparationoforalrecordlimitedcivilandinfractionappeals.pdf"
+        ]
+      }
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The official Appeals and Appellate Division landing pages do not identify assigned appellate judges or publish individual chambers orders. Judicial assignments appear to be administrative and are not published on the checked pages. The General Orders index contains two appellate-specific PDFs; other county orders are not specific to this division."
+}
