@@ -1,0 +1,11 @@
+{
+  "schema":"standing-orders.sources/1",
+  "court_id":"calsuperct-imperial",
+  "robots":{"url":"https://www.imperial.courts.ca.gov/robots.txt","checked":"2026-11-29","allows":true,"crawl_delay_s":0},
+  "pages":[
+    {"role":"judges","url":"https://www.imperial.courts.ca.gov/general-information/judges","read":{"kind":"manual","urls":[]}},
+    {"role":"court-orders-index","url":"https://www.imperial.courts.ca.gov/general-information/local-rules","read":{"kind":"links","match":"local-rules-july-2026_0\\.pdf$"}}
+  ],
+  "needs_browser":false,
+  "quirks":"The Judicial Officers page names nine judges and lists departments 1, 2, 5, 8–13; departments 3 and 7 are blank, although the homepage says ten judges. Department 6 and the Winterhaven referee are TBA. No per-judge orders were linked from the Judges page."
+}
