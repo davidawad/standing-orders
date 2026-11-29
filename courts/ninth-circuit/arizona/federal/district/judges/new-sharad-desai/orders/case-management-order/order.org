@@ -17,13 +17,51 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This case management order sets pleading, discovery, and expert deadlines. It limits discovery, provides response-time extensions by agreement, and requires all trial witnesses and exhibits to be disclosed before the discovery cutoff.
 
 * Rules
+** Serve written discovery at least 45 days before cutoff
+:PROPERTIES:
+:RULE_ID: written-discovery-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 45
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § 5(b)
+:END:
+#+begin_quote
+All interrogatories, requests for production of documents or tangible things under Rule 34, and requests for admissions shall be served at least 45 days before the fact discovery deadline.
+#+end_quote
+Serve written discovery at least 45 days before the fact discovery deadline.
+
+** Disclose trial witnesses and exhibits before discovery closes
+:PROPERTIES:
+:RULE_ID: trial-disclosure-cutoff
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: civil
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: § 6(j)
+:END:
+#+begin_quote
+All exhibits and witnesses that may be offered at trial must be disclosed before the close of discovery as established by this Order, and the parties shall file the disclosures required by Rule 26(a)(3)(A) in the Joint Proposed Pretrial Order.
+#+end_quote
+Disclose all potential trial witnesses and exhibits before discovery closes and include the Rule 26(a)(3)(A) disclosures in the joint proposed pretrial order.
+
+* Verification
 
 * Verification
