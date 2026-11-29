@@ -17,13 +17,200 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order requires electronic filing in most cases and specifies exceptions, file-size, seal, redaction, service, signature, account, and correction procedures.
 
 * Rules
+** Do not file by email or fax except listed exceptions
+:PROPERTIES:
+:RULE_ID: ecf-email-fax-prohibited
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3
+:END:
+#+begin_quote
+The Clerk’s Office does not accept filings by e-mail or facsimile transmission unless the filings are:
+#+end_quote
+Email or fax filings are accepted only when authorized by order, for specified initiating/sealed submissions, or qualifying pro hac vice motions.
+** File case documents electronically unless exception applies
+:PROPERTIES:
+:RULE_ID: ecf-electronic-filing-required
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4.1
+:END:
+#+begin_quote
+Except as expressly provided herein, by local rule, by order of the Court, or in exceptional circumstances (e.g., a Technical Failure), a Filing User shall electronically file all documents required to be filed in civil, criminal, and miscellaneous cases.
+#+end_quote
+Filing Users must electronically file documents unless a stated exception applies.
+** Split filings larger than 40 MB
+:PROPERTIES:
+:RULE_ID: ecf-file-size-limit
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4.2
+:END:
+#+begin_quote
+Documents greater than 40 MB in size should be divided into separate documents of 40 MB or less in size and filed as attachments to the primary document with an appropriate notation in the docket text
+#+end_quote
+Divide files over 40 MB into smaller attachments and label the parts in docket text.
+** Attach state court documents to removal notice
+:PROPERTIES:
+:RULE_ID: ecf-removal-state-record
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: notice-of-removal
+:LOCATOR: § 4.3
+:END:
+#+begin_quote
+In the case of removal, a copy of all documents filed in the state court action, as required by 28 U.S.C. § 1441, et seq, must be attached to the notice of removal.
+#+end_quote
+Attach the state court record required by law to the notice of removal.
+** Pro se parties file initiating papers in hard copy
+:PROPERTIES:
+:RULE_ID: ecf-prose-case-initiation-paper
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4.5
+:END:
+#+begin_quote
+Parties not represented by an attorney (“Pro Se Parties”) must file case initiating documents (i.e., complaints, petitions, notices of removal, etc.) in hard-copy by delivering the documents to the Clerk’s Office by mail or in person.
+#+end_quote
+Self-represented parties must deliver case-initiating documents to the clerk by mail or in person.
+** File motion for leave before uploading sealed document
+:PROPERTIES:
+:RULE_ID: ecf-sealed-document-motion-first
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 4.8(a)
+:END:
+#+begin_quote
+File a motion for Leave to File Document Under Seal via the Court’s NextGen CM/ECF. DO NOT attach the document to be sealed to this motion at this stage.
+#+end_quote
+First file a sealing motion without attaching the proposed sealed document.
+** Upload proposed sealed document after motion
+:PROPERTIES:
+:RULE_ID: ecf-sealed-document-upload
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4.8(b)
+:END:
+#+begin_quote
+Immediately after filing the motion, file the proposed sealed documents by selecting the “Sealed Document” event in NextGen CM/ECF.
+#+end_quote
+Immediately after the motion, upload the proposed documents using the Sealed Document event.
+** Redact specified personal identifiers from filings
+:PROPERTIES:
+:RULE_ID: ecf-redact-identifiers
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4.11
+:END:
+#+begin_quote
+parties shall refrain from including, or shall partially redact where inclusion is necessary, the following personal identifiers from all documents filed with the Court, including exhibits thereto
+#+end_quote
+Redact identifiers as specified: SSNs and financial accounts to last four digits, minor children to initials, birth dates to year, and criminal home addresses to city and state.
+** Serve initiating documents under Rule 4 rather than through ECF
+:PROPERTIES:
+:RULE_ID: ecf-complaint-service
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-service
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:LOCATOR: § 4.12(a)
+:END:
+#+begin_quote
+Case initiating documents, such as complaints and summonses in a civil case, must be served in accordance with Rule 4 of the Federal Rules of Civil Procedure and not via NextGen CM/ECF.
+#+end_quote
+Serve complaints and summonses under Rule 4, not through ECF.
+** Complete electronic filing before local midnight on deadline date
+:PROPERTIES:
+:RULE_ID: ecf-deadline-midnight
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5.3
+:END:
+#+begin_quote
+For a document to be considered timely filed on a deadline date, the filing must be completed on the deadline date before midnight (local time at the Court’s location).
+#+end_quote
+Complete filing before midnight local court time on the due date.
+** Protect filing credentials and report compromise
+:PROPERTIES:
+:RULE_ID: ecf-password-security
+:TOPIC: other
+:PROPOSED_TOPIC: filing-account-security
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6.6
+:END:
+#+begin_quote
+Filing Users agree to protect the security of their passwords and immediately notify the Clerk and the PACER Service Center if they learn that their password has been compromised.
+#+end_quote
+Protect passwords and immediately notify the clerk and PACER if a password is compromised.
+** Pro se filing requires original signature
+:PROPERTIES:
+:RULE_ID: ecf-prose-original-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7.3
+:END:
+#+begin_quote
+Pro Se Parties may not sign documents electronically. Documents must contain an original signature.
+#+end_quote
+Self-represented parties must provide an original signature; permitted ECF submissions must include a scanned image.
+** Object to disputed electronic signature within seven days
+:PROPERTIES:
+:RULE_ID: ecf-multiple-signature-objection
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-signatures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 7.8
+:END:
+#+begin_quote
+A non-filing signatory or party who disputes the authenticity of an electronically filed document containing multiple signatures must file an objection to the document within seven (7) days of the Notice of Electronic Filing.
+#+end_quote
+File any authenticity objection within seven days of the NEF.
+** Report electronic filing errors to clerk
+:PROPERTIES:
+:RULE_ID: ecf-report-filing-error
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-errors
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10
+:END:
+#+begin_quote
+Filing Users shall report Filing Errors to the Clerk’s Office.
+#+end_quote
+Report a filing error to the clerk; the filing cannot be corrected after submission.
 
 * Verification

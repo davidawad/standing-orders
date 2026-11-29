@@ -17,13 +17,135 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This case-management insert establishes in-person prefiling conferences, motion deadlines, response schedules, and page limits for class certification and decertification.
 
 * Rules
+** Meet in person before class certification motion
+:PROPERTIES:
+:RULE_ID: class-cert-prefiling-meeting
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: A
+:END:
+#+begin_quote
+lead counsel for the parties must meet in person1 to discuss the proposed
+#+end_quote
+Lead counsel must confer in person before filing the class certification motion.
+** Respond to class certification motion within 21 days
+:PROPERTIES:
+:RULE_ID: class-cert-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: A
+:END:
+#+begin_quote
+Response to the motion for class certification, if opposed, must be filed within 21 days of the filing of the motion.
+#+end_quote
+An opposed response is due within 21 days.
+** Class certification briefs limited to 25 pages
+:PROPERTIES:
+:RULE_ID: class-cert-brief-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: A
+:END:
+#+begin_quote
+Briefs or memoranda of law in support of or in opposition to the motion shall not exceed 25 pages.
+#+end_quote
+Supporting and opposing briefs may not exceed 25 pages.
+** Optional class certification reply due within seven days
+:PROPERTIES:
+:RULE_ID: class-cert-reply
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: A
+:END:
+#+begin_quote
+An optional reply may be filed within 7 days of the filing of the response and shall not exceed 5 pages.
+#+end_quote
+An optional reply is due within seven days and may not exceed five pages.
+** Respond to class decertification motion within 21 days
+:PROPERTIES:
+:RULE_ID: class-decert-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: B
+:END:
+#+begin_quote
+Response to the motion for class decertification must be filed within 21 days of the filing of the motion.
+#+end_quote
+Responses are due within 21 days.
+** Class decertification briefs limited to 25 pages
+:PROPERTIES:
+:RULE_ID: class-decert-brief-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: B
+:END:
+#+begin_quote
+Briefs or memoranda of law in support or in opposition to the motion shall not exceed 25 pages.
+#+end_quote
+Supporting and opposing briefs may not exceed 25 pages.
+
+** Optional class certification reply due within seven days and limited to five pages
+:PROPERTIES:
+:RULE_ID: class-cert-reply-limit
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: A
+:END:
+#+begin_quote
+An optional reply may be filed within 7 days of the filing of the response and shall not exceed 5 pages.
+#+end_quote
+An optional reply is due within seven days and may not exceed five pages.
+** Optional decertification reply due within seven days and limited to five pages
+:PROPERTIES:
+:RULE_ID: class-decert-reply-limit
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:LOCATOR: B
+:END:
+#+begin_quote
+An optional reply may be filed within 7 days of the filing of the response and shall not exceed 5 pages.
+#+end_quote
+An optional reply is due within seven days and may not exceed five pages.
 
 * Verification
