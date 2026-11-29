@@ -1,0 +1,187 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-placer",
+  "robots": {
+    "url": "https://placer.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://placer.courts.ca.gov/forms-filing/local-rules-court",
+      "read": {
+        "kind": "links",
+        "match": "/sites/default/files/Local%20Rules%20of%20Court_Effective%20January%201%202026_FINAL_0\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://placer.courts.ca.gov/forms-filing/local-rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-melissa-begley",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-raymonn-dejesus",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-leon-dixson",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-suzanne-gazzaniga",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-trisha-hirashima",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-glenn-holley",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-garen-horst",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-todd-irby",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-jones",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeffrey-penney",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-shani-roark",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mariam-baxley",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-christine-dehr",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-albert-erkel",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-michael-jacques",
+      "url": "https://placer.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.placer.courts.ca.gov/sites/default/files/public-notice_updated-procedures-criminal-remote-appearances_june-24-2022-final.pdf",
+      "reason": "Historical notice announcing Standing Order 22-04; the current remote-appearance procedures are incorporated into the 2026 Local Rules."
+    },
+    {
+      "url": "https://www.placer.courts.ca.gov/sites/default/files/Local%20Rules%20of%20Court_Effective%20January%201%202027_DRAFT.pdf",
+      "reason": "Draft rules open for comment, not effective; current operative rules are effective January 1, 2026."
+    },
+    {
+      "url": "https://www.placer.courts.ca.gov/sites/default/files/general-order-21-3_implementation-emergency-relief_october-27-2021-final.pdf",
+      "reason": "One-time emergency relief for filing and trial deadlines in 2021; no longer current."
+    }
+  ],
+  "quirks": "The judicial assignments page lists current judges and commissioners with department assignments, but no individual chambers pages or case-number initials. Division pages link back to the current local rules; no judge-specific practice documents are published from those pages. The 2026 local-rules PDF contains current remote-appearance rules, including the criminal procedures formerly addressed in Standing Order 22-04."
+}
