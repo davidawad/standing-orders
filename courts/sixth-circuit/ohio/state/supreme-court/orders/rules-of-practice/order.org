@@ -17,13 +17,545 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These rules govern attorney eligibility, filing and service, motion practice, appeals, briefing, and oral argument before the Supreme Court of Ohio. Electronic filing does not alter deadlines, and briefs have specified filing dates, contents, and page limits. The rules also provide limited procedures for stipulated or court-ordered extensions and for requesting or waiving oral argument.
 
 * Rules
+** Counsel must be registered or admitted pro hac vice
+:PROPERTIES:
+:RULE_ID: counsel-eligibility
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 2.01(A)(1)(a)
+:END:
+#+begin_quote
+In order to file documents other than those required to perfect an appeal, or to participate in oral argument, attorneys shall be registered for active status with the Office of Attorney Services of the Supreme Court as required by Gov.Bar R. VI or shall have complied with the pro hac vice requirements of Rule 2.02.
+#+end_quote
+Attorneys filing in a case or arguing must be actively registered or admitted pro hac vice.
+** Only qualified attorneys file for another person or entity
+:PROPERTIES:
+:RULE_ID: attorney-filing-authority
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 2.01(A)(1)(b)
+:END:
+#+begin_quote
+Only persons who are attorneys qualified pursuant to division (A)(1)(a) of this rule may file documents on behalf of another person or on behalf of an entity.
+#+end_quote
+Only qualified attorneys may file on behalf of another person or entity.
+** Register for portal use and maintain accurate account information
+:PROPERTIES:
+:RULE_ID: portal-registration
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 2.01(A)(3)(b)
+:END:
+#+begin_quote
+All persons who choose to file documents through the E-Filing Portal shall register and set up an account through the E-Filing Portal.
+#+end_quote
+Portal users must register and keep account details accurate.
+** Portal submission must be PDF
+:PROPERTIES:
+:RULE_ID: portal-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.02(A)(3)(c)
+:END:
+#+begin_quote
+A document filed through the E-Filing Portal pursuant to division (A)(3) of this rule shall be submitted as a Portable Document Format (“PDF”) file.
+#+end_quote
+Submit portal filings as PDF files.
+** Portal filing does not change filing deadlines
+:PROPERTIES:
+:RULE_ID: portal-deadlines
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.02(A)(3)(d)
+:END:
+#+begin_quote
+Filing documents through the E-Filing Portal does not alter any filing deadlines imposed by the Rules of Practice of the Supreme Court of Ohio.
+#+end_quote
+Use of the E-Filing Portal does not extend deadlines.
+** Electronic documents received after midnight are filed next business day
+:PROPERTIES:
+:RULE_ID: after-midnight-filing
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.02(A)(3)(e)(i)
+:END:
+#+begin_quote
+Documents received after 11:59:59 p.m. local observed time in Columbus, Ohio through the E-Filing Portal shall not be considered for filing until the next business day.
+#+end_quote
+A portal document received after the stated time is not considered filed until the next business day.
+** Filing time excludes start day and includes last day
+:PROPERTIES:
+:RULE_ID: time-computation
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.03(A)(1)
+:END:
+#+begin_quote
+the day of the act from which the designated period of time begins to run shall not be included, and the last day of the period shall be included.
+#+end_quote
+Exclude the triggering day and include the last day, subject to weekend and holiday extension.
+** Extensions generally unavailable except as specified
+:PROPERTIES:
+:RULE_ID: extension-prohibition
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.03(B)(1)
+:END:
+#+begin_quote
+the Supreme Court will not extend the time for filing a document as prescribed by these rules or by court order
+#+end_quote
+Extensions are prohibited except for the limited avenues in Rule 3.03(B)(2).
+** Parties may stipulate to one extension of up to 20 days for specified briefs
+:PROPERTIES:
+:RULE_ID: stipulated-extension
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.03(B)(2)(a)(ii)
+:END:
+#+begin_quote
+each party may obtain in a case only one stipulated extension of time not to exceed twenty days
+#+end_quote
+Except for Rule 11.05 briefs, each party may obtain one timely stipulated extension of up to 20 days for covered briefs or responses.
+** Court extension request requires good cause and timely filing
+:PROPERTIES:
+:RULE_ID: court-extension-request
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3.03(B)(2)(b)(i)
+:END:
+#+begin_quote
+states good cause for an extension
+#+end_quote
+A non-stipulated request is limited to one extension of up to 10 days, must state good cause, and must be timely.
+** Motion must state grounds with particularity
+:PROPERTIES:
+:RULE_ID: motion-grounds
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 4.01(A)(1)
+:END:
+#+begin_quote
+an application for an order or other relief shall be made by filing a motion. The motion shall state with particularity the grounds on which it is based.
+#+end_quote
+Request relief by motion and state its grounds with particularity.
+** Motion response due within 10 days
+:PROPERTIES:
+:RULE_ID: motion-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Rule 4.01(B)(1)
+:END:
+#+begin_quote
+Any party may file a response to a motion within ten days from the date the motion is filed
+#+end_quote
+A party may respond within 10 days unless another rule or order provides otherwise.
+** Reply to motion response prohibited
+:PROPERTIES:
+:RULE_ID: motion-reply-prohibited
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: appellate
+:LOCATOR: Rule 4.01(B)(2)
+:END:
+#+begin_quote
+A moving party is prohibited from filing a reply to a response to a motion
+#+end_quote
+A moving party may not file a reply or a motion to waive this restriction.
+** Appellant files brief within 40 days after record filed
+:PROPERTIES:
+:RULE_ID: appellant-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:VALUE: 40
+:UNIT: days
+:LOCATOR: Rule 16.02(A)(2)
+:END:
+#+begin_quote
+within forty days from the date the clerk files the record
+#+end_quote
+In a non-expedited appeal, the appellant files within 40 days after the clerk files the record.
+** Appellant brief cannot precede record filing
+:PROPERTIES:
+:RULE_ID: appellant-after-record
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 16.02(A)(2)
+:END:
+#+begin_quote
+In any case, the appellant shall not file a merit brief prior to the filing of the record by the clerk.
+#+end_quote
+Wait until the clerk files the record before filing the merit brief.
+** Appellant brief capped at 50 pages
+:PROPERTIES:
+:RULE_ID: appellant-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:VALUE: 50
+:UNIT: pages
+:LOCATOR: Rule 16.02(C)(1)
+:END:
+#+begin_quote
+the appellant’s brief shall not exceed fifty numbered pages
+#+end_quote
+The limit excludes the table of contents, authorities, service certificate, signature block, and appendix.
+** Appellee brief due within 30 days
+:PROPERTIES:
+:RULE_ID: appellee-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: answering-brief
+:CASE_TYPES: appellate
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Rule 16.03(A)(2)
+:END:
+#+begin_quote
+the appellee shall file a merit brief within thirty days after the filing of the appellant’s brief.
+#+end_quote
+In other appeals, the appellee’s brief is due within 30 days after appellant’s brief.
+** Appellee may not present additional or contrary propositions of law
+:PROPERTIES:
+:RULE_ID: appellee-issues
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: appellee
+:APPLIES_TO: answering-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 16.03(B)(1)
+:END:
+#+begin_quote
+An appellee shall not submit additional or contrary propositions of law, but shall only respond to the propositions of law contained in the appellant’s brief.
+#+end_quote
+The appellee responds to the propositions in the appellant’s brief rather than raising new or contrary propositions.
+** Appellant reply brief due within 20 days
+:PROPERTIES:
+:RULE_ID: reply-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: appellant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: appellate
+:VALUE: 20
+:UNIT: days
+:LOCATOR: Rule 16.04(A)(2)
+:END:
+#+begin_quote
+In every other appeal, the appellant may file a reply brief within twenty days after the filing of the appellee’s brief.
+#+end_quote
+In other appeals, appellant may file a reply within 20 days after appellee’s brief.
+** Appellant reply brief capped at 20 pages
+:PROPERTIES:
+:RULE_ID: reply-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: appellant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: appellate
+:VALUE: 20
+:UNIT: pages
+:LOCATOR: Rule 16.04(B)(1)
+:END:
+#+begin_quote
+the reply brief shall not exceed twenty numbered pages
+#+end_quote
+The page cap excludes the table of contents, authorities, service certificate, and appendix.
+** Request oral argument by motion within 20 days of appellee brief
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:VALUE: 20
+:UNIT: days
+:LOCATOR: Rule 17.02(B)
+:END:
+#+begin_quote
+A request for oral argument on the merits shall be by motion and filed no later than twenty days after the filing of the appellee’s or the respondent’s merit brief.
+#+end_quote
+File an oral argument request within 20 days after the appellee or respondent’s merit brief.
+** Oral argument waiver must be written and filed seven days before argument
+:PROPERTIES:
+:RULE_ID: oral-argument-waiver
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 17.03(A)
+:END:
+#+begin_quote
+A waiver of oral argument shall be in writing. It shall be filed at least seven days before the date scheduled for the oral argument
+#+end_quote
+A party may waive argument in a writing filed at least seven days before argument, subject to the other party’s later waiver period.
+
+** Serve filed documents on all parties
+:PROPERTIES:
+:RULE_ID: service-on-parties
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 3.11(B)(1)(a)
+:END:
+#+begin_quote
+that party or friend of the court shall also serve a copy of the document on all parties to the case.
+#+end_quote
+A party filing a document must serve all parties, serving counsel of record for represented parties.
+** E-filing does not provide service
+:PROPERTIES:
+:RULE_ID: portal-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 3.11(A)
+:END:
+#+begin_quote
+The E-Filing Portal does not provide service of documents
+#+end_quote
+Parties must separately comply with service requirements even when filing through the portal.
+** Filed documents include certificate of service
+:PROPERTIES:
+:RULE_ID: certificate-of-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 3.11(D)(1)
+:END:
+#+begin_quote
+all documents presented for filing with the Clerk shall contain a certificate of service.
+#+end_quote
+Unless an exception applies, include a certificate stating date, method, and people served.
+** Redact personal identifiers before filing
+:PROPERTIES:
+:RULE_ID: privacy-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 3.12(B)(1)
+:END:
+#+begin_quote
+social security numbers and other personal identifying information shall be redacted from documents before the documents are filed with the Supreme Court
+#+end_quote
+The filing party is responsible for removing personal identifiers before filing.
+** Jurisdictional appeal notice due within 45 days
+:PROPERTIES:
+:RULE_ID: jurisdictional-appeal-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: appellate
+:VALUE: 45
+:UNIT: days
+:LOCATOR: Rule 7.01(A)(1)(a)(i)
+:END:
+#+begin_quote
+the appellant shall file a notice of appeal in the Supreme Court within forty-five days from the entry of the judgment being appealed.
+#+end_quote
+File the jurisdictional appeal notice within 45 days after entry of judgment.
+** File jurisdictional memorandum with notice of appeal
+:PROPERTIES:
+:RULE_ID: jurisdictional-memorandum
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: petition-for-review
+:CASE_TYPES: all
+:LOCATOR: Rule 7.01(A)(1)(a)(ii)
+:END:
+#+begin_quote
+the appellant shall also file a memorandum in support of jurisdiction, in accordance with Rule 7.02, at the time the notice of appeal is filed.
+#+end_quote
+File the memorandum in support of jurisdiction at the same time as the notice unless an exception applies.
+** Motion response deadline is 10 days
+:PROPERTIES:
+:RULE_ID: response-period
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Rule 4.01(B)(1)
+:END:
+#+begin_quote
+Any party may file a response to a motion within ten days from the date the motion is filed
+#+end_quote
+A response is due within 10 days unless the rules or an order set another time.
+** Original-action complaint response due on court schedule
+:PROPERTIES:
+:RULE_ID: original-action-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: answer-to-adversary-complaint
+:CASE_TYPES: all
+:VALUE: 21
+:UNIT: days
+:LOCATOR: Rule 12.04(A)
+:END:
+#+begin_quote
+the respondent shall file an answer to the complaint or a motion to dismiss within twenty-one days of service of the summons and complaint.
+#+end_quote
+A respondent in an original action files a complaint response within 21 days after service.
+** Appeal briefs require table of contents and authorities
+:PROPERTIES:
+:RULE_ID: brief-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 16.02(B)(1)
+:END:
+#+begin_quote
+The appellant’s brief shall contain all of the following:
+#+end_quote
+The appellant’s brief must include the listed contents, including tables of contents and authorities, facts, argument, and appendix.
+** Brief text must use at least 12-point type
+:PROPERTIES:
+:RULE_ID: brief-type-size
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 3.09(B)(1)(b)
+:END:
+#+begin_quote
+The text of all documents shall be at least 12-point type
+#+end_quote
+Documents must use at least 12-point type and a listed typeface.
+** Documents must be double spaced
+:PROPERTIES:
+:RULE_ID: document-spacing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Rule 3.09(B)(3)
+:END:
+#+begin_quote
+The text of all documents shall be double-spaced.
+#+end_quote
+Footnotes and quotations may be single-spaced but remain 12-point type.
+** Request for oral argument due within 20 days
+:PROPERTIES:
+:RULE_ID: argument-request-deadline
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:VALUE: 20
+:UNIT: days
+:LOCATOR: Rule 17.02(B)
+:END:
+#+begin_quote
+A request for oral argument on the merits shall be by motion and filed no later than twenty days after the filing of the appellee’s or the respondent’s merit brief.
+#+end_quote
+Move for oral argument no later than 20 days after the appellee or respondent’s merit brief.
+** Oral argument waiver must be filed seven days in advance
+:PROPERTIES:
+:RULE_ID: argument-waiver-deadline
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 7
+:UNIT: days
+:LOCATOR: Rule 17.03(A)
+:END:
+#+begin_quote
+It shall be filed at least seven days before the date scheduled for the oral argument
+#+end_quote
+File a written waiver at least seven days before argument.
+** Failure to file merit brief waives oral argument
+:PROPERTIES:
+:RULE_ID: brief-failure-waiver
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 17.03(B)
+:END:
+#+begin_quote
+Any party who fails to file a merit brief pursuant to Section 16 shall be deemed to have waived oral argument.
+#+end_quote
+A party who does not file a merit brief is treated as having waived oral argument.
 
 * Verification
