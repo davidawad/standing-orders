@@ -1,0 +1,43 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ncctapp",
+  "robots": {
+    "url": "https://www.nccourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nccourts.gov/courts/court-of-appeals/biographies-of-the-judges",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nccourts.gov/courts/court-of-appeals/biographies-of-the-judges"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nccourts.gov/courts/court-of-appeals",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "http://appellate.nccourts.org/orders.php?court=2",
+      "reason": "Court of Appeals case-docket orders search (orders on motions in specific cases), not standing or general orders; skipped"
+    },
+    {
+      "url": "https://www.nccourts.gov/courts/supreme-court/court-rules",
+      "reason": "North Carolina Rules of Appellate Procedure and court rules, codified rules rather than standing orders; not fetched"
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": true,
+  "quirks": "Judge bios are at /courts/court-of-appeals/biographies-of-the-judges, each linking to /judicial-directory/<slug>, which is the chambers.url. Fifteen judges are listed; Chief Judge Dillon is first. None of the 15 bio or directory pages publishes standing orders (checked 2026-11-29). Eight roster entries (Bryant, Calabria, Elmore, Geer, McCullough, McGee, Steelman, Stephens) are not on the page and are marked left. Donna S. Stroud (8033-donna-s-stroud) is the one roster match."
+}
