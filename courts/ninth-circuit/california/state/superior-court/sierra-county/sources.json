@@ -1,0 +1,75 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sierra",
+  "robots": {
+    "url": "https://www.sierra.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sierra.courts.ca.gov/general-information/judicial-profiles",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.sierra.courts.ca.gov/general-information/court-calendars-schedule/remote-zoom-hearings",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.sierra.courts.ca.gov/general-information/court-calendars-schedule/remote-zoom-hearings"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.sierra.courts.ca.gov/general-information/public-records-media-and-research-requests",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.sierra.courts.ca.gov/general-information/public-records-media-and-research-requests"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-charles-ervin",
+      "url": "https://www.sierra.courts.ca.gov/general-information/judicial-profiles/presiding-judge-charles-h-ervin",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-john-lachance",
+      "url": "https://www.sierra.courts.ca.gov/general-information/judicial-profiles/assistant-presiding-judge",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-brodnik",
+      "url": "https://www.sierra.courts.ca.gov/general-information/judicial-profiles/commissioner",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.sierra.courts.ca.gov/system/files/local-rules/local_rules_eff_070126.pdf",
+      "reason": "Local Rules are a separate rules code, not standing orders."
+    }
+  ],
+  "quirks": "The profiles page lists two judges and one commissioner; LaChance was elevated from commissioner to judge in January 2025. The current Zoom hearing and public-records/media requirements are linked from court information pages. The July 2026 Local Rules refer to a Digital Evidence Policy on the website, but no policy page or download was found in the court site navigation or searches; follow up to locate that separate policy."
+}
