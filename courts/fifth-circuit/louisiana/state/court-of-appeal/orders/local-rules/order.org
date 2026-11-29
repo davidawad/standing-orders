@@ -17,13 +17,436 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local rules govern appellate filing, service, argument, evidence, and record procedures. They set format and timing requirements for briefs and writ practice, and specify how parties may cure deficient filings.
 
 * Rules
+** One original required for filings
+:PROPERTIES:
+:RULE_ID: single-original
+:TOPIC: other
+:PROPOSED_TOPIC: filing-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 2(A), p. 1
+:END:
+#+begin_quote
+All filings require only one original.
+#+end_quote
+File one original; electronic and fax filings count as the original.
+
+** Late civil brief only accepted after fine
+:PROPERTIES:
+:RULE_ID: late-brief-fine
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 4, p. 1
+:END:
+#+begin_quote
+shall be deemed late and shall not be accepted as filed without payment of a fine of One Hundred Dollars ($100.00).
+#+end_quote
+A civil brief filed late is not accepted unless the stated fine is paid.
+
+** Oral argument limited to 30 minutes total
+:PROPERTIES:
+:RULE_ID: oral-argument-time
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: minutes
+:LOCATOR: Rule 5, p. 2
+:END:
+#+begin_quote
+The parties shall be allowed a period of time not to exceed 30 minutes, divided equally between opposing parties, unless additional time is allowed by the court for sound reason, or the court deems additional time is needed for proper presentation of the case.
+#+end_quote
+Opposing parties share up to 30 minutes unless the court allows more.
+
+** Counsel mails notice no later than brief filing date
+:PROPERTIES:
+:RULE_ID: criminal-notice-mail
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-brief-notice
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 6-1, p. 2
+:END:
+#+begin_quote
+The date of notice and mailing to the defendant shall not be later than the date the brief is filed with this court.
+#+end_quote
+Counsel must mail the completed notice and brief by the date counsel files the brief.
+
+** Clerk rejects brief without a complete attached notice
+:PROPERTIES:
+:RULE_ID: incomplete-form-rejection
+:TOPIC: other
+:PROPOSED_TOPIC: criminal-brief-notice
+:MODALITY: prohibits
+:SUBJECT: court
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 6-1, p. 2
+:END:
+#+begin_quote
+Any brief submitted by counsel will be rejected by the clerk of court if a copy of the form is not attached to the brief at the time of its submission to this court or if the form is incomplete.
+#+end_quote
+The clerk rejects counsel’s brief if the notice is absent or incomplete.
+
+** Criminal defense briefs include certificate of service
+:PROPERTIES:
+:RULE_ID: defense-brief-service
+:TOPIC: other
+:PROPOSED_TOPIC: certificate-of-service
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:LOCATOR: Rule 6-2, p. 2
+:END:
+#+begin_quote
+All criminal defense briefs filed with this court shall contain a Certificate of Service, properly setting forth service has been made upon opposing counsel and the defendant showing how and when such service was accomplished.
+#+end_quote
+Certify service on opposing counsel and the defendant, stating how and when it occurred.
+
+** Pro se filings include certificate of service
+:PROPERTIES:
+:RULE_ID: pro-se-filing-service
+:TOPIC: other
+:PROPOSED_TOPIC: certificate-of-service
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Rule 6-2, p. 2
+:END:
+#+begin_quote
+All pro se filings with this court shall contain a Certificate of Service indicating that service has been made on current counsel of record for the defendant, if any, and counsel for the State showing how and when such service was accomplished.
+#+end_quote
+Certify service on current defense counsel, if any, and state counsel.
+
+** E-filing counsel follow system terms and court rules
+:PROPERTIES:
+:RULE_ID: efiling-compliance
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 7(A), p. 2
+:END:
+#+begin_quote
+Counsel must agree to the terms of use and comply with the instructions of the court’s eFiling system. Counsel must also comply with all court rules except as modified by the electronic filing system terms of use or instructions.
+#+end_quote
+Qualified counsel using eFiling must accept its terms, follow its instructions, and comply with court rules.
+
+** Registration consents to electronic notice and service
+:PROPERTIES:
+:RULE_ID: electronic-service-consent
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 7(B), p. 2
+:END:
+#+begin_quote
+consent to receive notice electronically and consent to electronic service.
+#+end_quote
+Registration waives paper notice and service and consents to electronic delivery.
+
+** Writ opposition includes signed, verified service affidavit
+:PROPERTIES:
+:RULE_ID: writ-opposition-affidavit
+:TOPIC: other
+:PROPOSED_TOPIC: writ-oppositions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:LOCATOR: Rule 9(A), p. 3
+:END:
+#+begin_quote
+Any opposition to an original application for writs shall be signed by the respondent or counsel of record, and shall contain an affidavit verifying the allegations of the opposition and certifying that a copy has been transmitted or mailed to the respondent judge and to opposing counsel, and to any opposing party not represented by counsel.
+#+end_quote
+Sign and verify the opposition and certify service on the judge and opposing parties.
+
+** Writ opposition pages numbered and submission bound in 250-page sections
+:PROPERTIES:
+:RULE_ID: writ-opposition-format
+:TOPIC: document-format
+:PROPOSED_TOPIC: writ-oppositions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:VALUE: 250
+:UNIT: pages
+:LOCATOR: Rule 9(B), p. 3
+:END:
+#+begin_quote
+The original and duplicates shall have the pages of the opposition and attached documents and exhibits consecutively numbered. The entire submission shall be hole punched and bound in two places along the top margin, preferably with 4-1/4 inch metal file fasteners such that no part of the text on any page is obscured, and in sections consisting of no more than 250 pages.
+#+end_quote
+Number all pages in sequence and bind the submission as specified, in sections of no more than 250 pages.
+
+** Writ opposition responds concisely to application arguments
+:PROPERTIES:
+:RULE_ID: writ-opposition-content
+:TOPIC: other
+:PROPOSED_TOPIC: writ-oppositions
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:LOCATOR: Rule 9(C), p. 3
+:END:
+#+begin_quote
+All oppositions to writ applications shall contain appropriate and concise responses and arguments to the contentions and arguments made in the writ application
+#+end_quote
+Address the writ application’s arguments with concise responses.
+
+** Docketed writs decided without oral argument unless requested
+:PROPERTIES:
+:RULE_ID: writ-oral-argument
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Local Rule 9-2, p. 4
+:END:
+#+begin_quote
+Supervisory writ applications assigned to the court’s docket shall be submitted for decision without oral argument unless a party timely files a written request for oral argument.
+#+end_quote
+A docketed writ is decided without oral argument unless a party timely requests it in writing.
+
+** Written oral-argument request due within 30 days of assignment order
+:PROPERTIES:
+:RULE_ID: writ-argument-request-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Local Rule 9-2, p. 4
+:END:
+#+begin_quote
+The request must be filed as directed in the court’s order assigning the matter to the docket, but no later than thirty days after the date of the order.
+#+end_quote
+File the request as directed and no later than 30 days after the assignment order.
+
+** Return appellate record with brief
+:PROPERTIES:
+:RULE_ID: record-return
+:TOPIC: briefing-schedule
+:PROPOSED_TOPIC: appellate-record
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:LOCATOR: Rule 10, p. 4
+:END:
+#+begin_quote
+The appellate record must be returned with the appellate brief in order for the brief to be considered timely filed. When a brief is filed electronically, the record must be returned on the day the brief is filed or before close of business the following day for the brief to be accepted and considered timely filed.
+#+end_quote
+Return the record with the brief; for electronic filing, return it by the next business day’s close.
+
+** Electronic audio and video evidence uses WMA and WMV
+:PROPERTIES:
+:RULE_ID: evidence-format
+:TOPIC: document-format
+:PROPOSED_TOPIC: electronic-evidence
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 11(A), p. 5
+:END:
+#+begin_quote
+All electronic audio and video evidence submitted to the Court shall be in the Windows Media Audio (WMA) or Windows Media Video (WMV) format to ensure that the evidence can be played on the default Windows Media Player.
+#+end_quote
+Use WMA for audio and WMV for video evidence.
+
+** Notify clerk within five days if evidence cannot be converted
+:PROPERTIES:
+:RULE_ID: evidence-codec-notice
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-evidence
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:LOCATOR: Rule 11(B), p. 5
+:END:
+#+begin_quote
+Counsel for the parties must also inform the Clerk of Court in writing of these circumstances within five (5) days of the lodging of the record.
+#+end_quote
+If the evidence cannot be converted, tell the clerk in writing within five days of lodging.
+
+** Motion to stay includes other proceeding documentation
+:PROPERTIES:
+:RULE_ID: bankruptcy-stay-motion
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-stay-notice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 13, p. 5
+:END:
+#+begin_quote
+A party who seeks a stay order and/or desires to notify this court that a bankruptcy, receivership, liquidation, or like proceeding has been filed against a party in a matter pending before this court shall file a motion to stay the matter before this court, attaching thereto documentation of the proceeding filed in the other court.
+#+end_quote
+Move for a stay and attach documentation of the other proceeding.
+
+** Movant provides status notice every 180 days
+:PROPERTIES:
+:RULE_ID: bankruptcy-status-notice
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-stay-notice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 180
+:UNIT: days
+:LOCATOR: Rule 13, p. 5
+:END:
+#+begin_quote
+an acknowledgement that the mover shall notify this court in writing every one hundred eighty (180) days thereafter as to the status of the other proceeding
+#+end_quote
+The moving party must provide a written update every 180 days.
+
+** Request to lift stay within 30 days after other proceeding resolved
+:PROPERTIES:
+:RULE_ID: lift-stay-notice
+:TOPIC: briefing-schedule
+:PROPOSED_TOPIC: bankruptcy-stay-notice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Rule 13, p. 5
+:END:
+#+begin_quote
+Within thirty (30) days of an order lifting a stay of the proceeding in the other court, or any other order resolving the proceeding in the other court, the mover shall notify this court by written motion that the reason for the stay is no longer effective and request that the stay issued by this court be lifted.
+#+end_quote
+Within 30 days after the other proceeding ends, move to lift this court’s stay.
+
+** Emergency filing due no later than 10 days after ruling notice
+:PROPERTIES:
+:RULE_ID: emergency-deadline
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Rule 14(A), p. 6
+:END:
+#+begin_quote
+A filing seeking emergency consideration of a lower court ruling shall be filed in this court as soon as possible after the lower court ruling but not more than ten days after issuance of the notice of the ruling.
+#+end_quote
+File promptly and no later than 10 days after notice of the lower court ruling.
+
+** Call court for after-hours emergency filing
+:PROPERTIES:
+:RULE_ID: after-hours-emergency-call
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Rule 14(C), p. 6
+:END:
+#+begin_quote
+If a party submits a filing seeking emergency consideration after hours that requires immediate attention, the court must be notified by calling (504) 376-1470, or the filing will not be processed until regular business hours.
+#+end_quote
+Call the court about an after-hours filing requiring immediate attention.
+
+** Motion to supplement record due within 30 days
+:PROPERTIES:
+:RULE_ID: supplement-record-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Rule 17, p. 6
+:END:
+#+begin_quote
+A motion to supplement a record on appeal shall be filed within thirty days of the lodging of the record.
+#+end_quote
+File a motion to supplement within 30 days after the record is lodged.
+
+** Deficiency correction within three days retains original file date
+:PROPERTIES:
+:RULE_ID: deficiency-cure
+:TOPIC: briefing-schedule
+:PROPOSED_TOPIC: filing-deficiencies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:LOCATOR: Rule 18(B)(1), p. 7
+:END:
+#+begin_quote
+Within three days of the issuance of the Notice of Deficiency, if the submitting party submits a substitute or supplemental filing curing the defect, this substitute or supplemental filing shall be afforded the file date of the originally-submitted filing with no additional filing fees.
+#+end_quote
+Cure a deficiency within three days to keep the initial filing date.
+
+** No substantive changes in a deficiency correction
+:PROPERTIES:
+:RULE_ID: deficiency-substantive-change
+:TOPIC: other
+:PROPOSED_TOPIC: filing-deficiencies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 18(C), p. 7
+:END:
+#+begin_quote
+Substantive changes to a deficient filing are not authorized by this rule and may be grounds for sanctions as the court deems appropriate.
+#+end_quote
+Do not make substantive changes when curing a deficiency.
+
+** All filings use the required citation formats
+:PROPERTIES:
+:RULE_ID: citation-format
+:TOPIC: document-format
+:PROPOSED_TOPIC: citation-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 19, p. 7
+:END:
+#+begin_quote
+All filings in this court shall employ the following citation formats:
+#+end_quote
+Follow the citation formats specified in Rule 19.
+
+** Signer certifies filing reviewed and supported after reasonable inquiry
+:PROPERTIES:
+:RULE_ID: filing-certification
+:TOPIC: other
+:PROPOSED_TOPIC: filing-certification
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Local Rule 20, p. 7
+:END:
+#+begin_quote
+The signature of an attorney or party shall constitute a certification that the signer has read the filing. The certification also affirms that, to the best of the signer’s knowledge, information, and belief formed after reasonable inquiry, the legal authorities cited exist, are accurately cited, and support the propositions for which they are offered, and that the factual assertions are supported by the appellate record.
+#+end_quote
+Signing certifies review and reasonable inquiry into legal and factual support.
 
 * Verification
