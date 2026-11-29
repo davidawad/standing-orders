@@ -1,0 +1,147 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "arkctapp",
+  "robots": {
+    "url": "https://www.arcourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges",
+      "read": {
+        "kind": "links",
+        "match": "/courts/court-of-appeals/judges/[A-Za-z0-9-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6263-waymond-brown",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/waymond-m-brown",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6276-brandon-harrison",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/brandon-harrison",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "6279-kenneth-hixson",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/kenneth-s-hixson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mark-klappenbach",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/Mark-Klappenbach",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-bart-virden",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/bart-virden",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-cindy-thyer",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/cindy-thyer",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-mike-murphy",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/Mike-Murphy",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ray-abramson",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/Ray-Abramson",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-robert-gladwin",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/robert-j-gladwin",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-stephanie-barrett",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/stephanie-barrett",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-casey-tucker",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/rita-w-gruber",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-wendy-wood",
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/judges/wendy-wood",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "casey-tucker": "rita-w-gruber"
+  },
+  "ignored": [
+    {
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/map",
+      "reason": "district map, no orders"
+    },
+    {
+      "url": "https://www.arcourts.gov/courts/court-of-appeals/schedule",
+      "reason": "argument schedule, no orders"
+    },
+    {
+      "url": "https://rules.arcourts.gov/w/ark/rules-supreme-court-and-court-of-appeals",
+      "reason": "rules app, script-driven; not read"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judges index lists 12 sitting judges. Casey R. Tucker's page is served at the slug rita-w-gruber (chambers_slugs), so the slug is stale. Rita Gruber is not on the court directory (/directories/court-of-appeals) and is left. Chief Judge is Mark Klappenbach. No judge page publishes standing orders. Court-wide rules are on rules.arcourts.gov and were not read."
+}
