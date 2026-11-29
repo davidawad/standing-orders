@@ -17,13 +17,142 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The protocol describes competency evaluations and hearings for juvenile cases, including expert reports, evidentiary procedures, and remediation. It permits parties to stipulate to or submit on evaluator findings, request evidentiary hearings, and present qualified experts. It sets disclosure deadlines and standards governing competency findings and remediation.
 
 * Rules
+** Disclose additional expert report and qualifications five court days before hearing
+:PROPERTIES:
+:RULE_ID: additional-expert-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: court-days
+:LOCATOR: § B(3), p. 3
+:END:
+#+begin_quote
+The expert’s report and qualifications shall be disclosed to the opposing party at least five court days before the JCST hearing.
+#+end_quote
+Counsel offering an additional expert must disclose the expert's report and qualifications to the opposing party at least five court days before the hearing.
+
+** Request a continuance for good cause after expert disclosure
+:PROPERTIES:
+:RULE_ID: continuance-after-expert-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: after expert report disclosure
+:LOCATOR: § B(3), p. 3
+:END:
+#+begin_quote
+If, after disclosure of the expert’s report, the opposing counseling requests a continuance of the JCST hearing to further prepare for the hearing, the Court shall grant a request to continue the JCST Hearing on a showing of good cause for a reasonable amount of time.
+#+end_quote
+An opposing party may seek a continuance to prepare after expert disclosure; the court grants it on a showing of good cause.
+
+** Parties may stipulate, submit on the report, or request an evidentiary hearing
+:PROPERTIES:
+:RULE_ID: initial-hearing-options
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: evaluator report received at least 48 hours before initial hearing
+:LOCATOR: § C(1), p. 4
+:END:
+#+begin_quote
+At the Initial JCST Hearing, so long as the parties have received the JCST evaluator’s report at least 48 hours before, the parties may (a) stipulate to the JCST evaluator’s report, (b) submit on the JCST evaluator’s report or (c) request a JCST Evidentiary Hearing.
+#+end_quote
+When the report was received at least 48 hours before the initial hearing, the parties may stipulate to it, submit on it, or request an evidentiary hearing.
+
+** Competency presumed unless incompetency is proved by a preponderance
+:PROPERTIES:
+:RULE_ID: competency-presumption
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § C(1), p. 4
+:END:
+#+begin_quote
+The minor shall be presumed competent, unless proved by a preponderance of the evidence that he or is incompetent.
+#+end_quote
+The minor is presumed competent unless incompetency is established by a preponderance of the evidence.
+
+** Request an evidentiary hearing fifteen calendar days after initial hearing
+:PROPERTIES:
+:RULE_ID: evidentiary-hearing-date
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 15
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:CONDITION: either party requests a JCST Evidentiary Hearing
+:LOCATOR: § C(1), p. 4
+:END:
+#+begin_quote
+If either party requests a JCST Evidentiary Hearing, the Court shall set that hearing fifteen calendar days after the Initial JCST Hearing.
+#+end_quote
+Either party may request an evidentiary hearing, which is set fifteen calendar days after the initial hearing.
+
+** Expert reports at evidentiary hearing require party stipulation
+:PROPERTIES:
+:RULE_ID: expert-report-evidence
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § C(2), p. 5
+:END:
+#+begin_quote
+The Court may receive the JCST evaluator’s report orreports from additional qualified experts, if any, only upon stipulation of the parties.
+#+end_quote
+At the evidentiary hearing, the court may receive evaluator or additional expert reports only if the parties stipulate.
+
+** Either party may present relevant admissible evidence at remediation hearing
+:PROPERTIES:
+:RULE_ID: remediation-evidence
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § E, p. 7
+:END:
+#+begin_quote
+Minor’s counsel or the district attorney may submit additional relevant and admissible evidence to help the court make a determination as to whether the minor has attained competency or whether further efforts are likely to succeed.
+#+end_quote
+Minor's counsel and the district attorney may submit relevant admissible evidence at the remediation hearing.
+
+** Minor bears burden if remediation report finds competency; prosecutor bears burden if it finds incompetency
+:PROPERTIES:
+:RULE_ID: remediation-burden
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-competency
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § E, p. 8
+:END:
+#+begin_quote
+If the Remediation Report opines that the minor is competent to stand trial, then the burden is on the minor to prove by a preponderance of the evidence that he or she remains incompetent to stand trial. If the Remediation Report opines that the minor is incompetent to stand trial, then the burden is on the district attorney to prove by a preponderance of the evidence that the minor is competent to stand trial.
+#+end_quote
+At a remediation hearing, the minor bears the burden when the report finds competency; the district attorney bears it when the report finds incompetency.
 
 * Verification
