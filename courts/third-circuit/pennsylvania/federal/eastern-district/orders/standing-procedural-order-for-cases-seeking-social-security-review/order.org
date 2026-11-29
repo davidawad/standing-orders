@@ -17,13 +17,140 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets briefing deadlines and formatting for Social Security review cases. The plaintiff has 45 days to file and serve a brief, the parties’ briefs are limited to 30 pages (10 pages for a reply), and the matter is submitted without a hearing 14 days after the response unless the court orders otherwise.
 
 * Rules
+** Plaintiff brief due within 45 days
+:PROPERTIES:
+:RULE_ID: ss-review-plaintiff-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:VALUE: 45
+:UNIT: days
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+Plaintiff shall have forty-five (45) days in which to file and serve a brief.
+#+end_quote
+The plaintiff must file and serve the opening brief within 45 days.
+
+** Extensions require court order based on good-cause motion
+:PROPERTIES:
+:RULE_ID: ss-review-extension
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+No extension of time shall be permitted without order of the Court based upon a motion stating good cause for the extension.
+#+end_quote
+A party must obtain a court order on a good-cause motion to extend a deadline.
+
+** Plaintiff brief has required title, sections, and record citations
+:PROPERTIES:
+:RULE_ID: ss-review-plaintiff-content
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Plaintiff’s brief shall be entitled “Brief and Statement of Issues in Support of Request for Review.”
+#+end_quote
+Use the required title and labeled issue sections, limit the statement of facts as stated in paragraph 3, and cite record evidence by page and, when available, line or paragraph.
+
+** Plaintiff brief limited to 30 pages
+:PROPERTIES:
+:RULE_ID: ss-review-plaintiff-pages
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+It shall be no more than thirty (30) pages in length
+#+end_quote
+The plaintiff’s brief may not exceed 30 pages.
+
+** Defendant response brief limited to 30 pages and must respond to each issue
+:PROPERTIES:
+:RULE_ID: ss-review-defendant-brief
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: answering-brief
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+It shall be no more than thirty (30) pages in length and shall contain separate, labeled sections that set forth clearly and concisely responses to each issue presented by Plaintiff.
+#+end_quote
+The response is limited to 30 pages and must have labeled sections responding to each issue.
+
+** Reply brief limited to 10 pages
+:PROPERTIES:
+:RULE_ID: ss-review-reply-pages
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: reply-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+If Plaintiff files a reply brief, it shall be no more than ten (10) pages in length.
+#+end_quote
+Any plaintiff reply brief is limited to 10 pages.
+
+** Briefs use 12-point font and double spacing
+:PROPERTIES:
+:RULE_ID: ss-review-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 12
+:UNIT: points
+:LOCATOR: ¶ 6, p. 1
+:END:
+#+begin_quote
+All briefs shall be in twelve (12) point font, the text shall be double spaced.
+#+end_quote
+All briefs must use 12-point type and double-spaced text.
+
+** Case is submitted without hearing 14 days after response
+:PROPERTIES:
+:RULE_ID: ss-review-submission
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 14
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:LOCATOR: ¶ 7, p. 1
+:END:
+#+begin_quote
+The matter shall be deemed submitted, without hearing, fourteen (14) days after the filing of Defendant’s response, unless, upon request, the Court orders otherwise.
+#+end_quote
+The court will decide the matter without a hearing 14 days after the response is filed unless it orders otherwise.
+
 
 * Verification

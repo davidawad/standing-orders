@@ -17,13 +17,176 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: paed/orders/arbitration-trials-videoconference-prior
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets procedures for arbitration trials held by videoconference, covering scheduling requests, required party submissions, settlements, exhibits, witnesses, recording, and trial de novo petitions. Parties must submit materials by the stated deadlines and use the court’s specified communication channels.
 
 * Rules
+** Scheduling communications must be letters attached to email
+:PROPERTIES:
+:RULE_ID: arb-scheduling-contact
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+All communication regarding scheduling from counsel or any unrepresented parties to the arbitration clerk should be sent in the form of a letter attached to an email to paed_arbitration@paed.uscourts.gov.
+#+end_quote
+Send scheduling communications to the clerk as a letter attached to email at the stated address.
+
+** Earlier arbitration date may be agreed within 30 days
+:PROPERTIES:
+:RULE_ID: arb-earlier-date
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+counsel for the parties may agree to an arbitration trial date earlier than that set forth in the Notice if the arbitration clerk is notified within thirty (30) days of the date of the Notice.
+#+end_quote
+Counsel may agree to an earlier date if the clerk is notified within 30 days; other requests must be filed electronically for the assigned judge.
+
+** Parties send docket and relevant pleadings by next business day
+:PROPERTIES:
+:RULE_ID: arb-documents-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+the parties must send the arbitration clerk an email with a copy of the docket sheet and all relevant pleadings, in the form in which they appear on CM/ECF, as attachments.
+#+end_quote
+Send the clerk the current docket and relevant pleadings by the next business day after entry of the arbitration order.
+
+** Parties must promptly report settlement to clerk and court
+:PROPERTIES:
+:RULE_ID: arb-settlement-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+If a case settles prior to the date of the arbitration trial, the parties must notify the arbitration clerk as soon as practicable by letter attached to an email to paed_arbitration@paed.uscourts.gov.
+#+end_quote
+Notify the arbitration clerk promptly, immediately when settlement occurs on trial day, and notify the court by the next business day.
+
+** Parties exchange non-impeachment exhibits 14 days before trial
+:PROPERTIES:
+:RULE_ID: arb-exhibit-exchange
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 12, p. 3
+:END:
+#+begin_quote
+the parties must exchange exhibits other than those intended for impeachment at least fourteen (14) days prior to the date of the arbitration trial.
+#+end_quote
+Exchange non-impeachment exhibits at least 14 days before trial.
+
+** Parties email pleadings, docket, contact list, and exhibits by 9:30 a.m. day before
+:PROPERTIES:
+:RULE_ID: arb-day-before-submission
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶¶ 13–14, p. 3
+:END:
+#+begin_quote
+No later than 9:30 a.m. the day before the arbitration trial, the parties must send the arbitration clerk an email with a current copy of the docket sheet and all relevant pleadings,
+#+end_quote
+By 9:30 a.m. the preceding day, send the clerk the docket, pleadings, contact list, and non-impeachment exhibits.
+
+** Parties must arrange independent transcription services
+:PROPERTIES:
+:RULE_ID: arb-transcription-arrangements
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 16, p. 3
+:END:
+#+begin_quote
+parties must make their own arrangements for an independent court reporting firm with regard to scheduling and payment for transcription services.
+#+end_quote
+The parties arrange and pay for an independent court reporter.
+
+** Counsel or unrepresented parties notify witnesses of approximate availability
+:PROPERTIES:
+:RULE_ID: arb-witness-notice
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶¶ 20, 22, pp. 3–4
+:END:
+#+begin_quote
+Counsel, or any unrepresented parties, are responsible for notifying their witnesses of an approximate time to be ready to join the videoconference.
+#+end_quote
+Tell witnesses when to be ready to join the videoconference.
+
+** Witnesses join only to testify and leave when directed
+:PROPERTIES:
+:RULE_ID: arb-witness-attendance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 25, p. 4
+:END:
+#+begin_quote
+Witnesses should only join the videoconference when it is their turn to testify, and must leave the videoconference when the arbitrators request they do so.
+#+end_quote
+Arrange witness participation so each witness joins for testimony and leaves when instructed.
+
+** Participants may not record arbitration trial
+:PROPERTIES:
+:RULE_ID: arb-no-recording
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: ¶ 26, p. 4
+:END:
+#+begin_quote
+No person who has not been hired by a party to perform transcription services may record the video or audio of the arbitration trial.
+#+end_quote
+Only a person hired to transcribe may record the hearing.
+
+** Petitions for trial de novo due within 30 days
+:PROPERTIES:
+:RULE_ID: arb-trial-de-novo
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 28, p. 4
+:END:
+#+begin_quote
+Petitions for trial de novo must be electronically filed on CM/ECF within thirty (30) days of the date the arbitration award is entered on the docket,
+#+end_quote
+Electronically file a petition for trial de novo within 30 days after the award is docketed.
+
 
 * Verification
