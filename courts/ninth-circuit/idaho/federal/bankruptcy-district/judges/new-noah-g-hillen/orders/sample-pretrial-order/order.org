@@ -17,13 +17,162 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order sets pretrial deadlines for discovery, motions, briefs, exhibits, and witnesses. Unless the court orders otherwise, parties must exchange and submit marked exhibits and witness lists 48 hours before trial, and cannot extend deadlines by agreement alone.
 
 * Rules
+** Complete discovery by the date set in the pretrial order
+:PROPERTIES:
+:RULE_ID: discovery-completion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:LOCATOR: Pretrial Order ¶ 2
+:END:
+#+begin_quote
+Any and all discovery shall be completed no later than ______________, 20__.
+#+end_quote
+The pretrial order sets a date by which discovery must be complete.
+
+** File and hold hearings on pretrial motions by the stated deadline
+:PROPERTIES:
+:RULE_ID: pretrial-motion-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Pretrial Order ¶ 3
+:END:
+#+begin_quote
+Any and all pretrial motions, including any motions for continuances, must be filed and a hearing held before the Court in accordance with the Bankruptcy Rules and Local Bankruptcy Rules (including but not limited to LBR 7056.1) no later than _____________________________, 20__.
+#+end_quote
+Pretrial motions must be filed and heard by the deadline inserted in the order.
+
+** Extend a deadline only by written stipulation approved before it expires
+:PROPERTIES:
+:RULE_ID: pretrial-deadline-extension
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Pretrial Order ¶ 4
+:END:
+#+begin_quote
+The deadlines set forth herein may not be extended by agreement of the parties except upon the filing of a written stipulation approved by order of the Court prior to the expiration of the original deadline.
+#+end_quote
+Party agreement alone does not extend a deadline; a written stipulation must be approved before the original deadline.
+
+** File pretrial briefs by the stated deadline
+:PROPERTIES:
+:RULE_ID: pretrial-brief-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:LOCATOR: Pretrial Order ¶ 6
+:END:
+#+begin_quote
+Pretrial briefs shall be filed no later than _______________, 20__.
+#+end_quote
+The order sets a deadline for filing pretrial briefs.
+
+** Mark plaintiff and defendant exhibits using separate consecutive number ranges
+:PROPERTIES:
+:RULE_ID: exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: Exhibits and Witness Lists § (a)(1)
+:END:
+#+begin_quote
+Unless there are more than two parties, the plaintiff shall identify exhibits by consecutive number starting with 100 (100, 101, 102, 103, etc.), and the defendant shall identify exhibits by consecutive number starting with 200 (200, 201, 202, 203, etc.).
+#+end_quote
+Unless there are more than two parties, plaintiff exhibits begin at 100 and defendant exhibits at 200.
+
+** Address exhibit numbering with the courtroom deputy when standard ranges do not fit
+:PROPERTIES:
+:RULE_ID: exhibit-numbering-exception
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CONDITION: more than two parties or anticipated exhibit count exceeds numbering protocol
+:LOCATOR: Exhibits and Witness Lists § (a)(1)(A)
+:END:
+#+begin_quote
+If there are more than two parties, or if parties anticipate a number of exhibits greater than this protocol will accommodate, the parties shall address that matter with the courtroom deputy and comply with such orders as the Court may enter as to exhibit identification and numbering.
+#+end_quote
+Parties must coordinate numbering with the courtroom deputy and follow any court order when the standard number ranges do not work.
+
+** Exchange premarked exhibits and provide the original and one copy 48 hours before trial
+:PROPERTIES:
+:RULE_ID: exchange-exhibits-before-trial
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Exhibits and Witness Lists § (a)(2)
+:END:
+#+begin_quote
+provide the original and one copy to the courtroom deputy, no later than forty-eight (48) hours prior to the scheduled commencement of trial unless otherwise ordered by the Court.
+#+end_quote
+Unless the court orders otherwise, parties must exchange premarked copies and provide the original plus one copy to the deputy 48 hours before trial.
+
+** Place premarked exhibits in tabbed binders before exchange
+:PROPERTIES:
+:RULE_ID: exhibits-tabbed-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: Exhibits and Witness Lists § (a)(3)
+:END:
+#+begin_quote
+in tabbed binders prior to exchanging exhibits with other parties and providing them to the courtroom deputy.
+#+end_quote
+Parties must place premarked exhibits in tabbed binders before providing them to opposing parties and the deputy.
+
+** Disclose witness names and addresses 48 hours before trial
+:PROPERTIES:
+:RULE_ID: witness-list-deadline
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Exhibits and Witness Lists § (b)(1)
+:END:
+#+begin_quote
+Each party shall disclose the names and addresses of all witnesses proposed to be called at trial, except for rebuttal witnesses. Such witness lists shall be provided to opposing parties and the courtroom deputy no later than forty-eight (48) hours prior to the scheduled commencement of trial unless otherwise ordered by the Court.
+#+end_quote
+Unless the court orders otherwise, parties must send witness names and addresses to opposing parties and the deputy 48 hours before trial.
+
+** Ensure the presence of each designated witness
+:PROPERTIES:
+:RULE_ID: secure-designated-witnesses
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: Exhibits and Witness Lists § (b)(2)
+:END:
+#+begin_quote
+Parties designating a witness shall have the responsibility, subject to the Bankruptcy Rules, of assuring the presence of the witness at trial.
+#+end_quote
+The party designating a witness is responsible for securing the witness’s attendance.
 
 * Verification

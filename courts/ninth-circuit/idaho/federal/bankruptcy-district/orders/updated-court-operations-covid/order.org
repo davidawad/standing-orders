@@ -17,13 +17,103 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets risk-level-specific courthouse access and proceeding procedures during the COVID-19 pandemic. Under Red conditions, bankruptcy matters generally proceed virtually and public access and occupancy are restricted; Yellow and Green conditions give the presiding judge broader discretion for in-person proceedings.
 
 * Rules
+** At Red Level, bankruptcy matters are virtual unless the judge permits an in-person proceeding
+:PROPERTIES:
+:RULE_ID: covid-red-bankruptcy-virtual
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: courthouse is at Red Level
+:LOCATOR: Court operations, Red Level ¶ 1(e)
+:END:
+#+begin_quote
+civil and bankruptcy cases and proceedings may only be conducted virtually (audio or video);
+#+end_quote
+At Red Level, bankruptcy proceedings are virtual unless the judge finds an in-person proceeding can comply with the safety limits.
+
+** Red Level limits court-occupied spaces to 15 people
+:PROPERTIES:
+:RULE_ID: covid-red-safety-limits
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: courthouse is at Red Level
+:LOCATOR: Court operations, Red Level ¶ 1(b)-(c)
+:END:
+#+begin_quote
+Occupancy is limited to 15 individuals or less in the courtrooms and other court-occupied spaces;
+#+end_quote
+Red Level limits court-occupied spaces to 15 people.
+
+** Red Level requires face coverings and social distancing
+:PROPERTIES:
+:RULE_ID: covid-red-masks-distance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: courthouse is at Red Level
+:LOCATOR: Court operations, Red Level ¶ 1(c)
+:END:
+#+begin_quote
+Face coverings/masks and social distancing are required;
+#+end_quote
+People attending court at Red Level must wear face coverings and maintain social distance.
+
+** Yellow Level bankruptcy proceedings may be in person or virtual at the presiding judge's discretion
+:PROPERTIES:
+:RULE_ID: covid-yellow-hearing-format
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CONDITION: courthouse is at Yellow Level
+:LOCATOR: Court operations, Yellow Level ¶ 2(d)
+:END:
+#+begin_quote
+Civil and bankruptcy cases and proceedings may be conducted in- person or virtually at the discretion of the presiding judge;
+#+end_quote
+At Yellow Level, the presiding judge determines whether civil and bankruptcy proceedings are in person or remote.
+
+** Green Level permits in-person bankruptcy proceedings
+:PROPERTIES:
+:RULE_ID: covid-green-in-person
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CONDITION: courthouse is at Green Level
+:LOCATOR: Court operations, Green Level ¶ 3(e)-(f)
+:END:
+#+begin_quote
+Civil and bankruptcy cases and proceedings may be conducted in- person;
+#+end_quote
+At Green Level, bankruptcy proceedings may be held in person.
+
+** Jury trials are not permitted at Red Level
+:PROPERTIES:
+:RULE_ID: covid-red-no-jury
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CONDITION: courthouse is at Red Level
+:LOCATOR: Court operations, Red Level ¶ 1(g)
+:END:
+#+begin_quote
+Jury trials are not permitted;
+#+end_quote
+Jury trials may not proceed at Red Level.
 
 * Verification

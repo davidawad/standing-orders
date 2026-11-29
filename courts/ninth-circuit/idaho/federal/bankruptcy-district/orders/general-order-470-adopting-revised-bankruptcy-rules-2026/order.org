@@ -17,13 +17,254 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This general order adopts the revised Idaho Bankruptcy Local Rules effective January 5, 2026. The adopted rules govern bankruptcy cases and adversary proceedings, including petition filing, creditor lists, ECF, discovery disputes, summary judgment, proposed orders, and contested matter witness testimony.
 
 * Rules
+** Revised Bankruptcy Local Rules took effect January 5, 2026
+:PROPERTIES:
+:RULE_ID: revised-local-rules-effective
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: General Order No. 470, operative paragraph
+:END:
+#+begin_quote
+IT IS HEREBY ORDERED that the attached Revised Bankruptcy Court Local Rules are approved and adopted, effective January 5, 2026.
+#+end_quote
+The attached revised local rules govern practice in the District of Idaho Bankruptcy Court from January 5, 2026.
+
+** File petitions electronically unless exempted or otherwise ordered
+:PROPERTIES:
+:RULE_ID: petitions-ecf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:LOCATOR: LBR 1002-1(a)
+:END:
+#+begin_quote
+All petitions shall be submitted in Electronic Case Filing, (hereinafter “ECF”) unless otherwise ordered by the court or exempted by ECF Procedures.
+#+end_quote
+Petitions must be filed through ECF unless the court orders otherwise or ECF Procedures provide an exemption.
+
+** Entity petitions require an authorized signature, proof of authorization, and counsel
+:PROPERTIES:
+:RULE_ID: entity-petition-authorization
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:CONDITION: debtor is a corporation, partnership, or other entity
+:LOCATOR: LBR 1002-1(c)
+:END:
+#+begin_quote
+Although a corporation, general partnership, limited partnership, limited liability company or other entity may file a voluntary petition, it must be executed by an authorized corporate officer, general partner, or designated manager and must include a resolution or other evidence of entity authorization for the petition.
+#+end_quote
+An entity petition must be signed by an authorized representative and include evidence of authorization; an attorney must represent the entity and sign the petition.
+
+** File a Master Mailing List with the petition
+:PROPERTIES:
+:RULE_ID: master-mailing-list
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: petition
+:LOCATOR: LBR 1007-1(a)
+:END:
+#+begin_quote
+At the time of filing a petition initiating a proceeding under the Bankruptcy Code, a Master Mailing List (MML) shall accompany the petition, which list shall include the name, address, and zip code of every scheduled creditor and other parties in interest.
+#+end_quote
+The petition must include a creditor mailing list with names, addresses, and ZIP codes, excluding debtor, joint debtor, debtor counsel, and creditor account numbers.
+
+** Correct returned creditor mail and send the § 341(a) notice
+:PROPERTIES:
+:RULE_ID: returned-creditor-mail
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: LBR 1007-1(c)
+:END:
+#+begin_quote
+It will also be the responsibility of the debtor’s attorney (or debtor if pro se), to send a § 341(a) notice to those creditors whose mail was not delivered and to provide proof to the court that notice was sent.
+#+end_quote
+Debtor’s counsel or a pro se debtor must send the creditor meeting notice to creditors with undelivered mail and file proof of service.
+
+** Only registered participants or authorized employees may file electronically
+:PROPERTIES:
+:RULE_ID: ecf-authorized-filer
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: LBR 5003-1(f)
+:END:
+#+begin_quote
+Only a Registered Participant or an authorized employee of the Registered Participant may file documents electronically.
+#+end_quote
+Electronic filing is limited to registered participants and their authorized employees who satisfy registration and training requirements.
+
+** Retain conventionally signed originals of electronically filed documents
+:PROPERTIES:
+:RULE_ID: ecf-original-retention
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: LBR 5003-1(e)
+:END:
+#+begin_quote
+The original of all conventionally signed documents that are electronically filed shall be retained by the filing party for a period of not less than the maximum allowed time to complete any appellate process, or the time the case of which the document is a part, is closed, whichever is later.
+#+end_quote
+The filing party must retain the signed original through the later of the appellate period or case closure and produce it if ordered.
+
+** Confer directly in person or by telephone before filing a discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-motion-direct-conferral
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: LBR 7037-1(a)
+:END:
+#+begin_quote
+The Court will not consider a motion made pursuant to Fed. R. Bankr. P. 7026 through 7037 or Fed. R. Bankr. P. 9016 unless, prior to the filing of the motion the parties have conferred and attempted to resolve their differences in good faith.
+#+end_quote
+Before filing a discovery motion, parties must attempt resolution in good faith through direct discussion in person or by telephone; written messages alone do not suffice.
+
+** Include a certificate describing discovery conferral or failed attempts
+:PROPERTIES:
+:RULE_ID: discovery-conferral-certificate
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: LBR 7037-1(b)-(c)
+:END:
+#+begin_quote
+Counsel for the moving party shall include in the motion a certificate of compliance with this Rule.
+#+end_quote
+The moving party must certify good-faith conferral and provide enough facts to assess compliance; if conferral could not occur, the certificate must explain the attempts and why it failed.
+
+** File summary-judgment supporting materials 28 days before the hearing
+:PROPERTIES:
+:RULE_ID: summary-judgment-opening-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 28
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 7056-1(b)(1)
+:END:
+#+begin_quote
+The motion, supporting affidavits or declarations, a statement of undisputed facts, a notice of hearing, and a supporting brief shall be filed at least twenty-eight (28) days before the time fixed for the hearing.
+#+end_quote
+The moving party must file the motion, evidence, undisputed-facts statement, hearing notice, and brief at least 28 days before the hearing.
+
+** File a separate numbered and cited statement of undisputed facts with the motion
+:PROPERTIES:
+:RULE_ID: summary-judgment-fact-statement
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: LBR 7056-1(b)(1)(A)
+:END:
+#+begin_quote
+The moving party shall provide simultaneously with its motion, in a document separate from all others, a statement of asserted undisputed facts.
+#+end_quote
+The moving party must submit a separate, non-narrative numbered statement and cite the record for each fact; noncompliance may support denial without a hearing.
+
+** File summary-judgment opposition materials 14 days before hearing
+:PROPERTIES:
+:RULE_ID: summary-judgment-opposition-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: opposition-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 7056-1(b)(2)
+:END:
+#+begin_quote
+The opposing party shall also file a responsive brief, and a statement of disputed and undisputed facts, at least fourteen (14) days prior to the hearing.
+#+end_quote
+The opposing party must file its response brief and disputed/undisputed facts statement at least 14 days before the hearing.
+
+** Moving party may file a summary-judgment reply at least seven days before hearing
+:PROPERTIES:
+:RULE_ID: summary-judgment-reply-deadline
+:TOPIC: summary-judgment
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 7056-1(b)(3)
+:END:
+#+begin_quote
+The moving party may thereafter file a reply brief not less than seven (7) days prior to the hearing.
+#+end_quote
+The moving party may file a reply no later than seven days before the hearing.
+
+** Submit proposed orders separately and identify the related motion and hearing
+:PROPERTIES:
+:RULE_ID: order-separate-identification
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: LBR 9004-1(a)-(b)
+:END:
+#+begin_quote
+All orders must be submitted on a document separate from any attendant motion or stipulation.
+#+end_quote
+An order must be a separate document and specifically identify the pleading, any hearing, and the property or interest it concerns.
+
+** Email proposed orders in Word-compatible format with required subject information
+:PROPERTIES:
+:RULE_ID: proposed-order-format-subject
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: LBR 9004-1(d)
+:END:
+#+begin_quote
+Proposed orders are to be submitted by e-mail in a format compatible with Word, unless expressly directed by the court to be submitted in a different format.
+#+end_quote
+The email subject must list the case number, judge initials, motion docket number, and a description; send the proposal to the applicable ECF Procedures address.
+
+** Give seven days' notice of intended witness testimony at a contested matter hearing
+:PROPERTIES:
+:RULE_ID: contested-matter-witness-notice
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: LBR 9014-1
+:END:
+#+begin_quote
+If a party intends to present evidence through witnesses at a hearing on a contested matter, such party shall so indicate on the initial or responsive pleadings or, alternatively, shall so indicate in a separate notice filed with the court and served on opposing parties not later than seven (7) days prior to such hearing.
+#+end_quote
+A party planning to call witnesses at a contested matter hearing must identify that intention in its pleading or a separately filed and served notice at least seven days beforehand.
 
 * Verification
