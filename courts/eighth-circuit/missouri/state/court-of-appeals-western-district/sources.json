@@ -1,0 +1,29 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "moctappwd",
+  "robots": {
+    "url": "https://www.courts.mo.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.courts.mo.gov/page.jsp?id=229",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.courts.mo.gov/page.jsp?id=243",
+      "reason": "district local rules (practice rules adopted for the district), not judges' standing orders or general orders; not fetched in the 2026-11-29 pass"
+    }
+  ],
+  "chambers_slugs": {},
+  "needs_browser": false,
+  "quirks": "Western District Meet Your Judges (id=229) lists 9 judges; the district page is id=227. Judge bios are page.jsp?id=<n> and contain no standing orders. CourtListener has no open positions for this district, so all 9 entries are new- entries. Local Rules page (id=243) is practice rules, not fetched. The operator approved a one-time BrowserOS pass on 2026-11-29 that overrode the AI-crawler rule in robots.txt, recorded here. Robots: User-agent * disallows only specific paths (none used); Google-Extended and GTPBot disallowed site-wide."
+}
