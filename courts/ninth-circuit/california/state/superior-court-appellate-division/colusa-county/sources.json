@@ -1,0 +1,44 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-colusa",
+  "robots": {
+    "url": "https://www.colusa.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.colusa.courts.ca.gov/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.colusa.courts.ca.gov/court-forms-filings",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules-15-final\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.colusa.courts.ca.gov/news/notice-public-comment-regarding-local-rules",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules/local-rules-2027_proposed-changes\\.pdf$"
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.colusa.courts.ca.gov/system/files/local-rules/local-rules-2027_proposed-changes.pdf",
+      "reason": "Proposed amendments are not effective until January 1, 2027; the public-comment notice identifies them as proposed changes."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Drupal site. The homepage lists Presiding Judge Brendan Michael Farrell and Assistant Presiding Judge Luke Steidlmayer but provides no individual chambers pages. Local Rules are linked from Court Forms & Filings as a direct PDF, revised and effective July 1, 2015. The news page links proposed 2027 amendments that are not yet effective as of 2026-11-29. No separate standing-order listing was found on the court pages checked."
+}
