@@ -1,0 +1,84 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "okla",
+  "robots": {
+    "url": "https://www.oscn.net/robots.txt",
+    "checked": "2026-11-29",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://oksc.oscn.net/members-of-the-court/",
+      "read": {
+        "kind": "links",
+        "match": "^https://oksc\\.oscn\\.net/justices/[a-z0-9-]+/$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dustin-p-rowe",
+      "url": "https://oksc.oscn.net/justices/dustin-p-rowe/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-dana-kuehn",
+      "url": "https://oksc.oscn.net/justices/dana-kuehn/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-richard-darby",
+      "url": "https://oksc.oscn.net/justices/richard-darby/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-m-john-kane-iv",
+      "url": "https://oksc.oscn.net/justices/john-kane-iv/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-travis-jett",
+      "url": "https://oksc.oscn.net/justices/justice-travis-jett/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5436-douglas-l-combs",
+      "url": "https://oksc.oscn.net/justices/douglas-l-combs/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5440-james-e-edmondson",
+      "url": "https://oksc.oscn.net/justices/james-e-edmondson/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5442-noma-gurich",
+      "url": "https://oksc.oscn.net/justices/noma-gurich/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judge-page",
+      "judge": "5464-james-winchester",
+      "url": "https://oksc.oscn.net/justices/james-r-winchester/",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.oscn.net/orders/",
+      "read": { "kind": "manual", "urls": [] }
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.oscn.net/orders/", "reason": "weekly lists of case-level orders and admission-rule orders; no standing or general order governing practice was found (read 2026-11-29; www.oscn.net/robots.txt disallows all paths for all agents, read under David's one-time override)"}
+  ],
+  "needs_browser": false,
+  "quirks": "Roster was stale: Colbert, Kauger, Reif, Taylor and Watt are not on the court's members page (checked 2026-11-29) and are marked left. Five sitting justices added (Rowe CJ, Kuehn VCJ, Darby, Kane, Jett); Combs, Edmondson, Gurich and Winchester matched. Justice bio pages on oksc.oscn.net list opinions and news only; no standing orders found. oksc.oscn.net/robots.txt allows all paths; www.oscn.net/robots.txt disallows everything for all agents and this unit read www.oscn.net/orders/ under David's one-time override of 2026-11-29. The edmondson-standing.jpg on Edmondson's page is a photo, not an order."
+}
