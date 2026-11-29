@@ -2,31 +2,13 @@
   "schema": "standing-orders.not-surveyed/1",
   "courts": [
     {
-      "court": "mc",
-      "reason": "refuses datacenter IPs",
-      "evidence": "www.mc.mil; HTTP 403",
-      "checked": "2026-11-28"
-    },
-    {
-      "court": "nh",
-      "reason": "refuses datacenter IPs",
-      "evidence": "www.courts.nh.gov; HTTP 403",
-      "checked": "2026-11-28"
-    },
-    {
       "court": "conn",
-      "reason": "refuses datacenter IPs",
+      "reason": "robots.txt disallows ClaudeBot and other AI crawlers by name; honored",
       "evidence": "www.jud.ct.gov; curl: (28) Operation timed out",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "court": "nyappterm",
-      "reason": "refuses datacenter IPs",
-      "evidence": "www.nycourts.gov; HTTP 403",
-      "checked": "2026-11-28"
-    },
-    {
-      "court": "ny",
       "reason": "refuses datacenter IPs",
       "evidence": "www.nycourts.gov; HTTP 403",
       "checked": "2026-11-28"
@@ -191,12 +173,6 @@
       "court": "okla",
       "reason": "refuses datacenter IPs",
       "evidence": "www.oscn.net; curl: (28) Operation timed out",
-      "checked": "2026-11-28"
-    },
-    {
-      "court": "utah",
-      "reason": "refuses datacenter IPs",
-      "evidence": "www.utcourts.gov; HTTP 406",
       "checked": "2026-11-28"
     }
   ]
