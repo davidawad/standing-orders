@@ -1,0 +1,32 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sanjoaquin",
+  "robots": {
+    "url": "https://sjcourts.org/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://sjcourts.org/appeals",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://sjcourts.org/local-rules",
+      "read": {
+        "kind": "links",
+        "match": "Local%20Rules%20eff\\.%207-1-26\\.pdf($|#)"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://sjcourts.org/local-rules",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The court's Appeals page provides filing information but no named Appellate Division panel. Judicial Assignments & Court Calendars and the July 1, 2026 local rules were checked; assignments in Rule 10 are by office/title and no current judges are named. The local rules index provides direct PDF links with page fragments. No individual chambers rules or appellate-specific general orders were found."
+}
