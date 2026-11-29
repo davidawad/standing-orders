@@ -19,7 +19,10 @@ Survey this court once, so that every sitting judge has their standing orders in
 have none) and later refreshes need no agent. Work from the repo root of your checkout.
 
 0. First check that this machine can reach the court's site with plain curl and its default User-Agent: \`curl -sS -o /dev/null -w "%{http_code}" https://<host>/<judges page>\`. Never send a bare browser User-Agent such as "Mozilla/5.0": court firewalls (F5) reject it with "Request Rejected" or a 404. A 404 on the site root alone is not a block. Only if the host refuses every request (curl errors 6, 7, 28, 35 or 56, or 403 on every page with every User-Agent tools/standing-orders fetch tries), stop: change nothing and end with one line \`BLOCKED: egress <host>\`.
-1. Read the court's robots.txt. Find, on the court's own website: the judges page (every active, senior and
+1. Read the court's robots.txt. If it disallows AI crawlers or agents by name (ClaudeBot, Claude-User, Claude-Web,
+   anthropic-ai, GPTBot, ChatGPT-User, CCBot, PerplexityBot, Google-Extended, or similar), or disallows the pages
+   you need for every user agent, stop: change nothing and end with one line \`BLOCKED: robots <host>\`. You are an AI
+   agent, so a ban on AI crawlers covers you. Otherwise find, on the court's own website: the judges page (every active, senior and
    magistrate or bankruptcy judge), every page that lists judges' standing orders, chambers rules, practice
    standards, procedures or case-management requirements (often a "Judges' Procedures" / "Chambers Rules" /
    per-judge page), and the court's standing or general orders page.
