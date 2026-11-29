@@ -1,0 +1,108 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "minn",
+  "robots": {
+    "url": "https://mncourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://mncourts.gov/supremecourt/supreme-court-justices",
+      "read": {
+        "kind": "links",
+        "match": "supreme-court-justices/"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-theodora-gaitas",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/theodora-karin-gaitas",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/theodora-karin-gaitas"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-anne-mckeig",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/anne-k.-mckeig",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/anne-k.-mckeig"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-paul-thissen",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/paul-c.-thissen",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/paul-c.-thissen"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gordon-moore",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/gordon-l.-moore,-iii",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/gordon-l.-moore,-iii"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-karl-procaccini",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/karl-c.-procaccini",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/karl-c.-procaccini"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sarah-hennesy",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/sarah-e.-hennesy",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/sarah-e.-hennesy"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-reynaldo-aligada",
+      "url": "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/reynaldo-a.-aligada,-jr.",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://mncourts.gov/about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/reynaldo-a.-aligada,-jr."
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://mncourts.gov/supremecourt/court-rules/recent-rules-orders",
+      "reason": "lists rule amendment orders only (promulgated rules, not standing orders); none governs practice as a standing order"
+    },
+    {
+      "url": "https://mncourts.gov/supremecourt/court-rules",
+      "reason": "court rules compilations, not standing orders"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "mncourts.gov returns 403 to curl's default User-Agent. Justice bio pages are under /about-the-courts/judicialdirectory/active-judicial-officers/supreme-court-justices/. Roster ids for departed justices were left as sitting-era CourtListener entries and marked left. Seven justices listed on the site, all newly added (CourtListener roster held none of them). No judge-specific standing orders were found on any bio page."
+}
