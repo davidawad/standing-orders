@@ -1,0 +1,46 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-santacruz",
+  "robots": {
+    "url": "https://www.santacruz.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.santacruz.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.santacruz.courts.ca.gov/general-information/media",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.santacruz.courts.ca.gov/system/files/standing-order-19-42-prohibition-recording-filming-courthouse.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.santacruz.courts.ca.gov/general-information",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "needs_browser": false,
+  "ignored": [
+    {
+      "url": "https://www.santacruz.courts.ca.gov/forms-filing/local-rules",
+      "reason": "Local Rules are a separate rules code, not an individual standing order."
+    }
+  ],
+  "quirks": "Judicial assignments are listed on one accordion page with no per-judge order links. The Media page lists Standing Order 19-42; it is the only current standing order found in the court\u2019s public order listings. Historic COVID emergency orders are time-limited and expired."
+}
