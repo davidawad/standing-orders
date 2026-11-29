@@ -17,13 +17,272 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These rules set criminal pretrial exchange and trial submission deadlines and detailed Brady and Giglio disclosure timelines. They also govern exhibit handling, jury charges, voir dire requests, and courtroom practice.
 
 * Rules
+** Amended or corrected criminal filing includes redline
+:PROPERTIES:
+:RULE_ID: criminal-redline
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 1.a, p. 1
+:END:
+#+begin_quote
+Any amended or corrected ﬁling (including but not limited to amended pleadings) shall be ﬁled with a redline showing all diﬀerences between the original and revised ﬁling.
+#+end_quote
+File a redline with an amended or corrected filing.
+
+** Provide criminal witness and exhibit lists three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-pretrial-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Each of the parties in a criminal case must, at least three business days before trial, deliver to the Clerk of Court for delivery directly to Chambers
+#+end_quote
+Deliver final witness and direct-case exhibit lists to the Clerk at least three business days before trial.
+
+** Tender two exhibit copies to bench during examination
+:PROPERTIES:
+:RULE_ID: criminal-bench-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: criminal
+:LOCATOR: § 4.a, p. 1
+:END:
+#+begin_quote
+In all criminal trials, the parties during trial shall tender to the bench two copies of any exhibit a party seeks to oﬀer into evidence at the same time the party hands the original exhibit to a witness during an examination.
+#+end_quote
+Provide two copies to the bench when handing the original to the witness.
+
+** Provide numbered exhibit copies three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 4.b, p. 1
+:END:
+#+begin_quote
+At least three business days before trial, parties are required to provide the Court with copies of exhibits marked with the exhibit number.
+#+end_quote
+Provide numbered exhibit copies at least three business days before trial.
+
+** Criminal jury charges due one week before trial
+:PROPERTIES:
+:RULE_ID: criminal-jury-charges
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+Proposed jury charges must be submitted to the Court at least one week before trial.
+#+end_quote
+Submit charges at least one week before trial; late charges require the specified unexpected-issue showing.
+
+** Preliminary instruction proposals due three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-preliminary-charge
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+The parties should submit their proposals for preliminary instructions at least three business days before trial.
+#+end_quote
+Submit preliminary instruction proposals three business days before trial.
+
+** Voir dire requests due three business days before jury selection
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:CASE_TYPES: criminal
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Proposed voir dire requests must be submitted to the Court at least three business days before the start of jury selection.
+#+end_quote
+Submit proposed voir dire requests by the deadline.
+
+** Serve limine motions two weeks before trial
+:PROPERTIES:
+:RULE_ID: criminal-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+provided the motion is served upon all parties by no later than two weeks before trial and courtesy copies contemporaneously submitted to chambers
+#+end_quote
+Serve the motion and submit a courtesy copy no later than two weeks before trial.
+
+** Limine opposition due one week before trial
+:PROPERTIES:
+:RULE_ID: criminal-limine-opposition
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: criminal
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+All oppositions to motions in limine must be ﬁled, and courtesy copies submitted to Chambers, at least one week before trial.
+#+end_quote
+File and deliver the opposition at least one week before trial.
+
+** Known Brady material due within two weeks of indictment
+:PROPERTIES:
+:RULE_ID: brady-known
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: weeks
+:LOCATOR: § 8.a, p. 2
+:END:
+#+begin_quote
+Brady Material known to the Government at the time of indictment—other than purely impeachment materials and information required to be produced pursuant to Giglio v. United States and its progeny (“Giglio Material”)—must be produced to defense counsel no later than two weeks following the date of the ﬁling of the indictment
+#+end_quote
+Produce known non-Giglio Brady material within two weeks after indictment.
+
+** Later-known Brady material due within two weeks and no later four weeks before trial or plea
+:PROPERTIES:
+:RULE_ID: brady-later
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 2
+:UNIT: weeks
+:LOCATOR: § 8.b, p. 3
+:END:
+#+begin_quote
+Brady Material (other than Giglio Material) that becomes known to the Government following ﬁling of the indictment must be disclosed, absent exceptional circumstances, within two weeks of when it becomes known and, in any event, no later than four weeks prior to any trial or guilty plea.
+#+end_quote
+Disclose later-known Brady material within two weeks and no later than four weeks before trial or plea.
+
+** Giglio material due four weeks before trial or plea
+:PROPERTIES:
+:RULE_ID: giglio-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 4
+:UNIT: weeks
+:LOCATOR: § 8.c, p. 3
+:END:
+#+begin_quote
+Absent exceptional circumstances, Giglio Material must be disclosed four weeks prior to the date of the start of trial or guilty plea.
+#+end_quote
+Disclose Giglio material four weeks before trial or guilty plea; disclose material developed later immediately.
+
+** Government continues seeking Brady and Giglio material
+:PROPERTIES:
+:RULE_ID: brady-ongoing-search
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 8.d, p. 3
+:END:
+#+begin_quote
+the Government has a continuing obligation to seek Brady Material and Giglio Material from law enforcement and regulatory agencies that are or have been involved in the prosecution of the defendant or in parallel proceedings or investigations involving the defendant.
+#+end_quote
+Continue seeking the material from involved law enforcement and regulatory agencies.
+
+** Criminal protective order uses court form
+:PROPERTIES:
+:RULE_ID: criminal-protective-order
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 9, p. 4
+:END:
+#+begin_quote
+The Court will not enter a protective order in criminal cases unless it is in the form found on Judge Russell’s information page on the Court’s website.
+#+end_quote
+Use the court’s form for a criminal protective order.
+
+** Criminal courtroom prohibits all beverages
+:PROPERTIES:
+:RULE_ID: criminal-no-beverages
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 10.b(6), p. 5
+:END:
+#+begin_quote
+No beverages, including bottled water, are allowed in the courtroom.
+#+end_quote
+No beverages may be brought into the courtroom.
 
 * Verification
