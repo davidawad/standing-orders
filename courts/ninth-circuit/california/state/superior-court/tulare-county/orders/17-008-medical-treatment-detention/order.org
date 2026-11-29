@@ -17,13 +17,89 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Children taken into temporary custody must receive a medical assessment within 24 hours. When urgent medical needs are identified, Child Welfare Services must try to obtain parental consent; if a reasonable attempt to reach a parent or guardian fails, the order authorizes CWS to consent to urgent treatment. CWS must make a reasonable effort to notify the parent or guardian after treatment.
 
 * Rules
+** Assess child within 24 hours for urgent medical needs
+:PROPERTIES:
+:RULE_ID: medical-assessment-24-hours
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-medical-treatment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 24
+:UNIT: hours
+:LOCATOR: Standing Order 17-008, p. 130
+:END:
+#+begin_quote
+All children taken into temporary custody shall be assessed within 24 hours by a qualified
+medical practitioner for the purpose of determining whether there are any urgent medical
+needs;
+#+end_quote
+A qualified medical practitioner must assess each child taken into temporary custody within 24 hours to determine urgent medical needs.
+
+** Seek parental consent for urgent treatment
+:PROPERTIES:
+:RULE_ID: seek-parental-consent
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-medical-treatment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: urgent medical needs discovered
+:LOCATOR: Standing Order 17-008, p. 130
+:END:
+#+begin_quote
+If any urgent medical needs are discovered, CWS shall immediately attempt to contact the
+parents or guardian to inform them of the needs and to seek their consent for medical
+treatment;
+#+end_quote
+When urgent medical needs are found, CWS must immediately try to contact the parent or guardian, inform them, and seek consent.
+
+** CWS may consent to urgent treatment if parent or guardian cannot be reached
+:PROPERTIES:
+:RULE_ID: cws-urgent-treatment-consent
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-medical-treatment
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: after a reasonable attempt, parent or guardian cannot be contacted; treatment cannot wait until detention hearing without undue pain and suffering or permanent medical disability
+:LOCATOR: Standing Order 17-008, pp. 130-131
+:END:
+#+begin_quote
+If, after a reasonable attempt, the parents or guardian cannot be contacted, the court
+authorizes CWS to consent to any necessary medical treatment that is of an urgent nature.
+#+end_quote
+If a reasonable attempt to reach a parent or guardian fails, CWS may consent to necessary urgent care that cannot wait until the detention hearing without causing undue pain, suffering, or permanent medical disability.
+
+** Notify parent or guardian after treatment
+:PROPERTIES:
+:RULE_ID: post-treatment-parent-notice
+:TOPIC: other
+:PROPOSED_TOPIC: juvenile-medical-treatment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: CWS consented to medical treatment
+:LOCATOR: Standing Order 17-008, p. 131
+:END:
+#+begin_quote
+In those instances where CWS consents to medical treatment, CWS shall make a
+reasonable attempt to contact the parents or guardian after the treatment to inform them of
+the treatment.
+#+end_quote
+After consenting to treatment, CWS must make a reasonable effort to contact the parent or guardian and report the treatment.
 
 * Verification
