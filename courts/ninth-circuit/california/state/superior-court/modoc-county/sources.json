@@ -1,0 +1,12 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-modoc",
+  "robots": {"url": "https://www.modoc.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.modoc.courts.ca.gov/", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.modoc.courts.ca.gov/general-information/local-rules", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [{"url": "https://www.modoc.courts.ca.gov/general-information/local-rules", "reason": "Index links the county Local Rules PDF; no separate standing or general order or judge chambers procedures were published."}],
+  "needs_browser": false,
+  "quirks": "The homepage identifies Presiding Judge Wendy J. Dier. The site is reachable with curl's default User-Agent. Local Rules are linked from a dedicated index; no separate judge procedure pages were found on the checked pages."
+}
