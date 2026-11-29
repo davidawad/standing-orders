@@ -17,13 +17,722 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This regulation governs appeals, certiorari, administrative review, and other proceedings before the Puerto Rico Court of Appeals. It sets filing and service deadlines, required contents and format for briefs and appendices, and procedures for record reproduction, motions, reconsideration, and sanctions.
 
 * Rules
 
-* Verification
+** File a civil appeal within thirty days
+:PROPERTIES:
+:RULE_ID: civil-appeal-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 13(A), p. 23
+:END:
+#+begin_quote
+Las apelaciones contra las sentencias dictadas en casos civiles por el Tribunal de Primera Instancia se presentarán dentro del término jurisdiccional de treinta días contados desde el archivo en autos de una copia de la notificación de la sentencia, a menos que alguna ley especial aplicable disponga un término distinto.
+#+end_quote
+Civil appeals generally must be filed within 30 days after judgment notice is entered, unless a special law sets another period.
+
+** Use the sixty-day period for certain appeals involving government parties
+:PROPERTIES:
+:RULE_ID: government-civil-appeal-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:CONDITION: covered Commonwealth, official, instrumentalities, or municipal parties
+:LOCATOR: Regla 13(A), p. 23
+:END:
+#+begin_quote
+En aquellos casos en que el Estado Libre Asociado de Puerto Rico, sus funcionarios y funcionarias, o una de sus instrumentalidades que no fuere una corporación pública, o en que los Municipios de Puerto Rico o sus funcionarios y funcionarias sean parte en un pleito, el recurso de apelación se formalizará, por cualquier parte en el pleito que haya sido perjudicada por la sentencia, presentando un escrito de apelación dentro del término jurisdiccional de sesenta días, contados desde el archivo en autos de una copia de la notificación de la sentencia dictada por el tribunal apelado.
+#+end_quote
+In the listed government-party cases, an aggrieved party has 60 days to appeal.
+
+** Serve the civil appeal and appendix within the appeal period
+:PROPERTIES:
+:RULE_ID: civil-appeal-service-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: Regla 13(B)(1), p. 23
+:END:
+#+begin_quote
+La parte apelante notificará el recurso apelativo y los apéndices dentro del término dispuesto para la presentación del recurso, siendo este un término de estricto cumplimiento.
+#+end_quote
+The appellant must serve the appeal and appendix within the appeal filing period; service is a strict-compliance deadline.
+
+** Certify the date of service in the appeal
+:PROPERTIES:
+:RULE_ID: appeal-service-certification
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 13(B)(1), p. 23
+:END:
+#+begin_quote
+La parte apelante deberá certificar con su firma en el recurso, por sí o por conducto de su representación legal, la fecha en que se efectuó la notificación.
+#+end_quote
+The appellant or counsel must sign a certification stating the service date.
+
+** Confirm automated recipients and separately notify parties not automatically served
+:PROPERTIES:
+:RULE_ID: confirm-electronic-appeal-service
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: appellate
+:LOCATOR: Reglas 13(B)(2), 23(B), pp. 24, 39
+:END:
+#+begin_quote
+Será responsabilidad de la parte apelante corroborar que la información que surja de esta notificación automática sea correcta.
+#+end_quote
+The appellant must verify the platform's automatic recipient information and separately serve pro se parties or other parties not automatically notified as required by law.
+
+** Treat payment of required filing fees as the appeal filing date
+:PROPERTIES:
+:RULE_ID: appeal-fee-filing-date
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 14(A), p. 27
+:END:
+#+begin_quote
+La fecha del pago de derechos arancelarios, si aplicase, constituirá la fecha de presentación de la apelación.
+#+end_quote
+When fees apply, the appeal is filed on the date of payment, not the earlier upload date.
+
+** Notify the trial court within seventy-two hours when its file is not electronic
+:PROPERTIES:
+:RULE_ID: civil-appeal-trial-court-notice
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:VALUE: 72
+:UNIT: hours
+:LOCATOR: Regla 14(A), pp. 27-28
+:END:
+#+begin_quote
+No obstante, si se tratara de un recurso apelativo en un caso que no cuente con expediente electrónico a nivel de primera instancia, la parte apelante será responsable de notificar a la Secretaría del Tribunal de Primera Instancia que haya dictado la sentencia apelada, dentro de las setenta y dos horas siguientes a la presentación del recurso, una copia de la cubierta o primera página del escrito debidamente sellada con la fecha y la hora de su presentación.
+#+end_quote
+If the trial court case file is not electronic, the appellant must send that court a stamped cover or first page within 72 hours after filing.
+
+** Include the required parties, judgment, facts, errors, argument and relief in a civil appeal
+:PROPERTIES:
+:RULE_ID: civil-appeal-content
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: Regla 16(C)(1), pp. 32-33
+:END:
+#+begin_quote
+Todo escrito de apelación contendrá numerados, en el orden aquí dispuesto, los requerimientos siguientes:
+#+end_quote
+The appeal must identify the parties and jurisdiction, describe the judgment and relevant facts, state claimed errors, discuss applicable law, and request relief.
+
+** Keep a civil appeal within the applicable page limit
+:PROPERTIES:
+:RULE_ID: civil-appeal-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:CONDITION: 25 pages for paper files; 35 for electronic files, excluding notice certification, index and appendix
+:LOCATOR: Regla 16(D), p. 33
+:END:
+#+begin_quote
+El escrito de apelación no excederá de veinticinco páginas cuando el expediente sea físico y de treinta y cinco páginas cuando el expediente sea electrónico,
+#+end_quote
+A civil appeal is limited to 25 pages for a paper file or 35 pages for an electronic file unless the court permits more.
+
+** Include the specified trial-court record in the civil appeal appendix
+:PROPERTIES:
+:RULE_ID: civil-appeal-appendix
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: Regla 16(E)(1), pp. 33-34
+:END:
+#+begin_quote
+El escrito de apelación, salvo lo dispuesto en el subinciso (2) de este inciso y en la Regla 74, incluirá un apéndice que contendrá una copia literal de:
+
+          (a) las alegaciones de las partes, a saber, la demanda principal, las demandas
+de coparte o de tercero y la reconvención, y sus respectivas contestaciones;
+
+           (b) la sentencia del Tribunal de Primera Instancia cuya revisión se solicita y la
+notificación del archivo en autos de copia de esta;
+
+            (c) toda moción debidamente timbrada por el Tribunal de Primera Instancia
+física o electrónicamente, resolución u orden necesaria para acreditar la interrupción y
+reanudación del término para presentar el escrito de apelación, y la notificación del
+archivo en autos de copia de la resolución u orden;
+
+          (d) toda resolución u orden y toda moción o escrito de cualesquiera de las
+partes que forme parte del expediente original en el Tribunal de Primera Instancia, en las
+cuales se discuta expresamente cualquier asunto planteado en el escrito de apelación, o
+que sean relevantes a este;
+
+           (e) cualquier otro documento que forme parte del expediente original en el
+Tribunal de Primera Instancia y que pueda serle útil al Tribunal de Apelaciones para
+resolver la controversia.
+#+end_quote
+The appendix must include literal copies of pleadings, the appealed judgment and notice, filings affecting the appeal period, relevant trial-court filings, and other useful record documents, subject to stated exceptions.
+
+** File an authorized late appendix within fifteen days
+:PROPERTIES:
+:RULE_ID: late-appeal-appendix
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: days
+:LOCATOR: Regla 16(E)(2), p. 34
+:END:
+#+begin_quote
+El Tribunal de Apelaciones, a petición de la parte apelante en el escrito de apelación, en moción o motu proprio, podrá permitir a la parte apelante la presentación de los documentos a que se refiere el subinciso (1) con posterioridad a la fecha de la presentación del escrito de apelación, dentro de un término de quince días contado a partir de la fecha de notificación de la resolución del tribunal que autoriza la presentación de los documentos.
+#+end_quote
+When authorized to file appendix documents later, the appellant must submit them within 15 days after notice of the authorizing order.
+
+** Request elevation of admitted evidence with the initial civil appeal
+:PROPERTIES:
+:RULE_ID: appeal-evidence-elevation
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: civil
+:LOCATOR: Regla 16(E)(3), p. 34
+:END:
+#+begin_quote
+Cuando la parte apelante interese que se considere en apelación cualquier prueba admitida que no sea de fácil reproducción, solicitará su elevación mediante una moción, la que deberá presentar con su escrito inicial.
+#+end_quote
+An appellant seeking review of admitted evidence that is not readily reproduced must request its elevation by motion with the initial appeal.
+
+** File a criminal appeal within thirty days
+:PROPERTIES:
+:RULE_ID: criminal-appeal-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: criminal
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 23(A), p. 39
+:END:
+#+begin_quote
+La apelación de cualquier sentencia final dictada en un caso criminal originado en el Tribunal de Primera Instancia se presentará dentro del término de treinta días siguientes a la fecha en que la sentencia haya sido dictada.
+#+end_quote
+A criminal appeal from a final trial-court judgment is due within 30 days after judgment, subject to the rule's interruption provisions.
+
+** Keep a criminal appeal within its page limit
+:PROPERTIES:
+:RULE_ID: criminal-appeal-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: criminal
+:CONDITION: 3 pages for paper files; 6 for electronic files, excluding cover and service certification
+:LOCATOR: Regla 26(D), p. 44
+:END:
+#+begin_quote
+El escrito de apelación no excederá de tres páginas cuando el expediente sea físico y de seis páginas cuando el expediente sea electrónico, exclusive de la cubierta y la certificación de notificación, salvo que el tribunal autorice un número mayor de páginas conforme a lo dispuesto en la Regla 70(D).
+#+end_quote
+A criminal appeal is limited to 3 pages for a paper file or 6 for an electronic file, excluding the cover and service certification unless the court permits more.
+
+** File a covered certiorari petition within thirty days
+:PROPERTIES:
+:RULE_ID: certiorari-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-filing
+:CASE_TYPES: appellate
+:VALUE: 30
+:UNIT: days
+:CONDITION: covered orders or decisions, including protection orders
+:LOCATOR: Regla 32(C), pp. 49-50
+:END:
+#+begin_quote
+dentro de los treinta días siguientes
+#+end_quote
+Covered certiorari petitions, including review of protection orders and certain arbitration judgments, are due within 30 days after notice is entered, unless a special law sets another deadline.
+
+** Oppose a certiorari petition within ten days
+:PROPERTIES:
+:RULE_ID: certiorari-opposition-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 37(A), p. 60
+:END:
+#+begin_quote
+Dentro de los diez días siguientes a la notificación de la solicitud de certiorari, las demás partes podrán presentar memorandos en oposición a la expedición del auto.
+#+end_quote
+Other parties may oppose issuance of the writ within 10 days after notice of the petition.
+
+** File an administrative review petition within thirty days
+:PROPERTIES:
+:RULE_ID: administrative-review-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-filing
+:CASE_TYPES: appellate
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 57, p. 80
+:END:
+#+begin_quote
+El escrito inicial de revisión deberá presentarse dentro del término jurisdiccional de treinta días contados a partir de la fecha del archivo en autos de la copia de la notificación de la orden o resolución final del organismo o agencia, o a partir de la fecha aplicable cuando el término para solicitar la revisión judicial haya sido interrumpido mediante la presentación oportuna de una moción de reconsideración, a menos que alguna ley especial aplicable disponga un término distinto.
+#+end_quote
+An administrative review petition is generally due within 30 days after notice of the agency's final order or resolution, subject to a timely reconsideration motion or a different special-law deadline.
+
+** Serve the administrative review petition on the agency and parties within the filing period
+:PROPERTIES:
+:RULE_ID: administrative-review-service
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-filing
+:CASE_TYPES: appellate
+:LOCATOR: Regla 58(B)(1), p. 81
+:END:
+#+begin_quote
+La parte recurrente notificará el escrito de revisión debidamente sellado con la fecha y la hora de su presentación
+#+end_quote
+The petitioner must serve a stamped review petition on record counsel or unrepresented parties and the agency or official within the filing period, a strict-compliance deadline.
+
+** Notify the court within ten days whether and how oral evidence will be reproduced
+:PROPERTIES:
+:RULE_ID: oral-record-method-notice
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 76(A), p. 105
+:END:
+#+begin_quote
+Una parte que ha presentado un recurso ante el Tribunal de Apelaciones notificará a dicho foro apelativo, no más tarde de diez días desde que se presentó el recurso, si se propone reproducir la prueba oral que desfiló ante el foro recurrido, y si propone una transcripción, una exposición narrativa estipulada o algún otro método.
+#+end_quote
+Within 10 days after filing, a party must tell the court whether it will reproduce oral evidence and identify its proposed method.
+
+** File a civil appellee brief within thirty days
+:PROPERTIES:
+:RULE_ID: civil-appellee-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 22, p. 38
+:END:
+#+begin_quote
+La parte apelada deberá presentar su alegato dentro de los treinta días siguientes a la presentación del escrito de apelación.
+#+end_quote
+The appellee must file its brief within 30 days after the appeal is filed, with a different start date when oral evidence is reproduced.
+
+** File a reconsideration motion within fifteen days
+:PROPERTIES:
+:RULE_ID: reconsideration-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:VALUE: 15
+:UNIT: days
+:LOCATOR: Regla 84(A), p. 119
+:END:
+#+begin_quote
+Cualquier moción de reconsideración sobre cualquier asunto civil o criminal deberá presentarse dentro del plazo improrrogable de quince días contados a partir del archivo en autos de copia de la notificación de la resolución o sentencia del Tribunal de Apelaciones.
+#+end_quote
+A civil or criminal reconsideration motion must be filed within 15 days after notice of the Court of Appeals decision is entered; the period cannot be extended.
+
+** Limit reconsideration to specific claimed errors of law
+:PROPERTIES:
+:RULE_ID: reconsideration-content
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 84(B), p. 120
+:END:
+#+begin_quote
+La moción de reconsideración discutirá sólo los asuntos específicos respecto de los cuales la parte promovente considere que el tribunal erró en la determinación de o en la aplicación del Derecho.
+#+end_quote
+A reconsideration motion may discuss only the specific matters in which the movant claims legal error.
+
+** Oppose reconsideration within ten days
+:PROPERTIES:
+:RULE_ID: reconsideration-opposition
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 84(B), p. 120
+:END:
+#+begin_quote
+Dentro de los diez días desde la presentación de la moción de reconsideración o en el término que determine el tribunal, la parte promovida podrá presentar su oposición, luego de lo cual la moción de reconsideración quedará sometida para adjudicación.
+#+end_quote
+The opposing party may respond within 10 days or another period set by the court.
+
+** Do not file a second reconsideration motion after the first is denied
+:PROPERTIES:
+:RULE_ID: single-reconsideration-motion
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 84(D), p. 120
+:END:
+#+begin_quote
+No se permitirá la presentación de más de una moción de reconsideración por la misma parte si fue denegada la primera.
+#+end_quote
+A party may not file a second reconsideration motion after its first is denied.
+
+** Notify other parties of motions on the date filed
+:PROPERTIES:
+:RULE_ID: appellate-motion-service
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 68(A), p. 95
+:END:
+#+begin_quote
+Todas las mociones se notificarán a las demás partes en la misma fecha de su presentación y dicha notificación se hará constar en el escrito que se presente al Tribunal de Apelaciones.
+#+end_quote
+Every motion must be served on the other parties on the filing date, and the filing must state how notice was made.
+
+** Respond to a motion within ten days
+:PROPERTIES:
+:RULE_ID: appellate-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 68(B), p. 95
+:END:
+#+begin_quote
+Cualquier parte que desee expresarse a favor o en contra de una moción que solicite algún remedio deberá hacerlo dentro de los diez días siguientes a la notificación antes dicha.
+#+end_quote
+A party wishing to support or oppose a motion seeking relief must do so within 10 days after notice.
+
+** State legal grounds in a motion and keep it within ten pages
+:PROPERTIES:
+:RULE_ID: appellate-motion-content-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: Regla 68(C)-(D), p. 95
+:END:
+#+begin_quote
+Toda moción aducirá los fundamentos legales en que descansa e incluirá la argumentación, las citas de autoridades y la súplica. No se permitirá un memorando de autoridades por separado.
+
+    (D) Ninguna moción excederá de diez páginas.
+#+end_quote
+A motion must state its legal grounds, argument, authorities, and requested relief; separate authority memoranda are not allowed. Motions may not exceed 10 pages.
+
+** Sign filings and provide counsel contact information
+:PROPERTIES:
+:RULE_ID: appellate-signature
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Regla 69(A), pp. 95-96
+:END:
+#+begin_quote
+Toda alegación, moción y escrito presentados por una parte que esté representada por abogado o abogada serán firmados por lo menos por un abogado o una abogada de autos en su propio nombre, expresando su dirección postal, el teléfono, la dirección del correo electrónico y el número del Tribunal Supremo.
+#+end_quote
+Counsel must sign each filing in their own name and provide mailing address, phone, email, and Supreme Court registration number. Self-represented parties must sign and provide their contact information, identifying their pro se status.
+
+** Use the required paper, spacing, font and margins
+:PROPERTIES:
+:RULE_ID: appellate-document-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Regla 70(A), p. 97
+:END:
+#+begin_quote
+En ambos casos, el escrito estará a doble espacio, en tipo pica o mayor (excepto las citas directas y las notas al calce), con un margen izquierdo no menor de una y media pulgada y un margen derecho no menor de media pulgada.
+#+end_quote
+Filings must be double-spaced, use pica-size or larger type, and have at least a 1.5-inch left margin and a half-inch right margin; paper size depends on the record format.
+
+** Seek leave and show good cause to exceed a page limit
+:PROPERTIES:
+:RULE_ID: appellate-excess-pages-leave
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 70(D), p. 98
+:END:
+#+begin_quote
+Cuando estas reglas dispongan un número máximo de páginas para un escrito, no se aceptará escrito alguno en exceso de dicho máximo a menos que venga acompañado de una moción por separado en la que se solicite al tribunal permiso para excederse del máximo prescrito y se demuestre justa causa.
+#+end_quote
+A filing that exceeds a page maximum must include a separate motion seeking leave and showing good cause.
+
+** Cite electronic-record entries by entry number and page
+:PROPERTIES:
+:RULE_ID: electronic-record-citations
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Regla 70(G), p. 98
+:END:
+#+begin_quote
+Todo escrito dirigido al Tribunal de Apelaciones en el que se haga referencia a entradas del expediente electrónico deberá citarse con el número de entrada correspondiente (ejemplo: Ent. #123) y la(s) página(s) del documento al que se hace referencia.
+#+end_quote
+A filing that refers to an electronic record must cite the entry number and relevant page or pages.
+
+** File electronically by 11:59 p.m. on the due date
+:PROPERTIES:
+:RULE_ID: electronic-filing-deadline-hour
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Regla 72(A), p. 100
+:END:
+#+begin_quote
+Cuando por mandato de la reglamentación aplicable, un escrito deba presentarse ante el Tribunal de Apelaciones dentro de determinado periodo de tiempo o en un día determinado y la presentación se realice electrónicamente, el plazo vencerá a las once y cincuenta y nueve de la noche del día correspondiente.
+#+end_quote
+Electronic filings are due by 11:59 p.m. on the due date.
+
+** Request an extension at least three business days before the deadline
+:PROPERTIES:
+:RULE_ID: appellate-extension-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:VALUE: 3
+:UNIT: court-days
+:LOCATOR: Regla 72(B), p. 101
+:END:
+#+begin_quote
+Cualquier solicitud de prórroga deberá recibirse en la Secretaría del Tribunal de Apelaciones por lo menos tres días laborables antes de expirar el plazo cuya prórroga se solicita.
+#+end_quote
+An extension request must reach the clerk at least three business days before the deadline expires.
+
+** Do not seek extensions of jurisdictional deadlines
+:PROPERTIES:
+:RULE_ID: no-jurisdictional-deadline-extension
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:LOCATOR: Regla 72(C), p. 101
+:END:
+#+begin_quote
+En el caso de términos jurisdiccionales, no se concederá prórroga.
+#+end_quote
+Jurisdictional deadlines cannot be extended.
+
+** Keep appellee briefs within the applicable page limit
+:PROPERTIES:
+:RULE_ID: appellee-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: all
+:CONDITION: 25 pages for a paper file; 35 pages for an electronic file, excluding index, appendix and notice certification
+:LOCATOR: Regla 73(E), p. 102
+:END:
+#+begin_quote
+El alegato no excederá de veinticinco páginas cuando el expediente sea físico y de treinta y cinco páginas cuando el expediente sea electrónico, exclusive del índice, del apéndice y de la certificación de notificación.
+#+end_quote
+An appellee brief is limited to 25 pages for a paper file or 35 for an electronic file, excluding the index, appendix and notice certification.
+
+** Organize appendix documents chronologically and index their record locations
+:PROPERTIES:
+:RULE_ID: appendix-order-and-index
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Regla 74(A), pp. 103-104
+:END:
+#+begin_quote
+Todos los documentos del apéndice se organizarán en orden cronológico.
+#+end_quote
+Appendix documents must be chronological. The index must identify docket entry and page locations in electronic cases or consecutively numbered pages in paper cases.
+
+** Limit appendices to record documents
+:PROPERTIES:
+:RULE_ID: appendix-record-limits
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Regla 74(B), p. 104
+:END:
+#+begin_quote
+Los apéndices solo contendrán copias o una referencia a las entradas del expediente electrónico, según aplique, de los documentos que formen parte de los autos del Tribunal de Primera Instancia o del expediente administrativo.
+#+end_quote
+Appendices may contain only copies or electronic references to trial-court or administrative record documents.
+
+** Notify the court within ten days whether oral evidence will be reproduced
+:PROPERTIES:
+:RULE_ID: oral-evidence-reproduction-notice
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Regla 76(A), p. 105
+:END:
+#+begin_quote
+Una parte que ha presentado un recurso ante el Tribunal de Apelaciones notificará a dicho foro apelativo, no más tarde de diez días desde que se presentó el recurso, si se propone reproducir la prueba oral que desfiló ante el foro recurrido, y si propone una transcripción, una exposición narrativa estipulada o algún otro método.
+#+end_quote
+Within 10 days of filing, a party must tell the court whether it will reproduce oral evidence and identify the proposed method.
+
+** Include a sworn statement with a criminal withdrawal motion
+:PROPERTIES:
+:RULE_ID: criminal-withdrawal-affidavit
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-filing
+:CASE_TYPES: criminal
+:LOCATOR: Regla 83(A), p. 117
+:END:
+#+begin_quote
+En casos criminales, la moción de desistimiento deberá estar acompañada de una declaración jurada de la persona acusada, indicando su intención de desistir.
+#+end_quote
+A criminal withdrawal motion must include the accused's sworn statement of intent to withdraw.
+
+** Include the required interest statement and stay within five pages in an unconsented amicus motion
+:PROPERTIES:
+:RULE_ID: amicus-motion-content-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: amicus
+:APPLIES_TO: motion-filing
+:CASE_TYPES: all
+:VALUE: 5
+:UNIT: pages
+:CONDITION: when all parties have not consented
+:LOCATOR: Regla 81(C), p. 116
+:END:
+#+begin_quote
+La moción expondrá en forma concisa la naturaleza del interés de la persona solicitante y relacionará los hechos o asuntos de derecho y su pertinencia para la solución del caso. En ningún caso dicha moción podrá exceder de cinco páginas.
+#+end_quote
+Without all parties' consent, an amicus motion must briefly explain the applicant's interest and relevance and may not exceed five pages.
+
+** Notify the court of a party's death within thirty days
+:PROPERTIES:
+:RULE_ID: party-death-notice
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Regla 82(A), p. 116
+:END:
+#+begin_quote
+Si estando pendiente un recurso ante el Tribunal de Apelaciones alguna de las partes fallece, los herederos, las herederas o la representación legal de la persona fallecida notificará al tribunal de dicho fallecimiento dentro de un término de treinta días contados desde la fecha en que se conozca tal hecho.
+#+end_quote
+Heirs or counsel must notify the court of a party's death within 30 days after learning of it; a substitution request is due within six months of the notice.
+
