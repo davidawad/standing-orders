@@ -18,7 +18,7 @@
 :STATUS: current
 :SUPERSEDES:
 :EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
-:VERIFIED_BY:
+:VERIFIED_BY: codex/gpt-6.2 2026-11-29
 :REVIEWED_BY:
 :END:
 
@@ -181,3 +181,20 @@ Unless prior permission has been granted, sentencing memoranda are limited to 25
 Limit sentencing memoranda to 25 pages absent permission.
 
 * Verification
+- prompt-ecf-registration: agree
+- initial-conference-email: agree
+- extension-request-timing: disagree -- the quote states both 48-hour and 72-hour deadlines, but the rule's properties encode only 48 hours.
+- notify-court-of-defense-conflicts: agree
+- bail-modification-request: agree
+- plea-materials-deadline: agree
+- government-exhibit-copies: disagree -- the quote requires each party to submit an exhibit list, but SUBJECT is set to government only.
+- expert-disclosures: disagree -- the source sets two different deadlines (Government 60 days; defendant 30 days), but VALUE records only 60 days.
+- defendant-sentencing-submission: agree
+- sentencing-memorandum-page-limit: agree
+- missing: 2.A, p. 1: the AUSA must send the indictment and case details to Chambers for the initial conference.
+- missing: 4.B, pp. 3-4: a bail appeal requires advance delivery of the transcript, submissions and Pretrial Services report.
+- missing: 5.B, p. 4: counsel must review plea materials with the defendant and prepare a narrative allocution.
+- missing: 7.B, p. 5: the Government's sentencing submission is due one week before sentencing; parties who file no substantive submission must serve a letter.
+:PROPERTIES:
+:VERIFIED_BY: codex/gpt-6.2 2026-11-29
+:END:
