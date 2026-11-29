@@ -1,0 +1,53 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-eldorado",
+  "robots": {
+    "url": "https://www.eldorado.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.eldorado.courts.ca.gov/general-information/judicial-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.eldorado.courts.ca.gov/general-information/standing-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.eldorado.courts.ca.gov/system/files/general/202608-standing-order-re-unlawful-detainer-jury-trial-requests.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/general/20260720-standing-order-re-calendar-resassignments-departments-5-and-8.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/general/20260309-standing-order-re-writs-mandate.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/general/20240805-standing-order-re-destruction-subpoenaed-records.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/general/20240108-amended-standing-order-re-discontinuance-civil-assessments.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/general/amended-standing-order-re-appropriate-attire-060923-signed.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/standing-order-appearances-d-9-and-d-10-7-12-21.pdf",
+          "https://www.eldorado.courts.ca.gov/system/files/general/20240226-standing-order-re-disclosure-commissioner-friel.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.eldorado.courts.ca.gov/general-information/local-rules-information-services",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.eldorado.courts.ca.gov/general-information/local-rules-information-services",
+      "reason": "Reviewed local rules and administrative policy listings; local rules are not standing orders."
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judicial Assignments is a department table. The Standing Orders index includes current orders and historical assignment orders. The 2026-2024 practice orders and continued orders named in the recipe were fetched; administrative appointment, branch closure, emergency relief, and local-rule amendment orders were skipped. Some PDFs return pdftotext parser warnings and may need OCR."
+}
