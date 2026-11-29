@@ -18,7 +18,7 @@
 :STATUS: current
 :SUPERSEDES:
 :EXTRACTED_BY: codex/gpt-6.2 2026-11-28
-:VERIFIED_BY:
+:VERIFIED_BY: codex/gpt-6.2 2026-11-29
 :REVIEWED_BY:
 :END:
 
@@ -285,3 +285,25 @@ A dispositive motion must be filed no later than 28 days after the deadline for 
 Dispositive motions are due 28 days after that deadline.
 
 * Verification
+- patent-planning-meeting: agree
+- patent-proposed-schedule: disagree -- The deadline is 7 days after the Attorney Planning Meeting, but ANCHOR is incorrectly set to case-management-conference.
+- patent-initial-contentions: disagree -- The rule sets a 35-day deadline, but UNIT is missing; its timing anchor is defendant's Initial Disclosures.
+- patent-infringement-claim-cap: disagree -- The limit is 10 claims per patent, but UNIT is incorrectly set to pages.
+- patent-defenses-contentions: agree
+- patent-invalidity-reference-cap: disagree -- The limit is 12 prior-art references per patent, but UNIT is incorrectly set to pages.
+- patent-final-contention-documents: agree
+- patent-amendment-motion: agree
+- patent-claim-terms: disagree -- The exchange deadline is 14 days after service of the Final Non-Infringement Contentions, but ANCHOR is incorrectly set to motion-filing.
+- patent-claim-construction-meet-confer: agree
+- patent-cross-briefs: disagree -- The deadline is 35 days after exchange of terms and phrases, but UNIT is missing and no timing anchor is set.
+- patent-no-claim-construction-reply: agree
+- patent-joint-appendix: agree
+- patent-expert-disclosures: agree
+- patent-expert-depositions: agree
+- patent-dispositive-motion-deadline: disagree -- The deadline is 28 days after the expert-witness deposition deadline, but no timing anchor is set.
+- missing: LPR 2.3(b)(2)-(3), p. 8 -- The rule allowing supplemental infringement claims after discovery of a previously unknown accused instrumentality, and its cap-related withdrawal requirement, are not extracted.
+- missing: LPR 2.4(b)-(e), pp. 9-12 -- Required non-infringement, ineligibility, invalidity, and unenforceability contention contents are not extracted.
+- missing: LPR 2.5-2.7, pp. 12-14 -- Initial production, declaratory-judgment timing, and final contention deadlines and requirements are not extracted.
+- missing: LPR 3.1-3.4, pp. 14-16 -- Final contention limits and disclosure/amendment procedures beyond the listed amendment deadline are not extracted.
+- missing: LPR 4.1-4.5, pp. 16-18 -- Claim-construction disclosure, briefing particulars, joint claim-construction statement, and tutorial requirements are not fully extracted.
+- missing: LPR 5.1(a)-(c), p. 19 -- Expert disclosure deadlines for parties not bearing the burden of proof and rebuttal experts are not extracted.
