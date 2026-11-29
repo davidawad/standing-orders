@@ -17,13 +17,81 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets deadlines for pleadings, discovery, dispositive motions, settlement, status reports, trial, and notice of settlement.
 
 * Rules
+** Limit depositions to seven hours
+:PROPERTIES:
+:RULE_ID: deposition-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 7
+:UNIT: hours
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Each deposition is limited to a maximum of 7 hours.
+#+end_quote
+Each deposition may last no more than seven hours.
+
+** Supplement discovery by 14 days before cutoff
+:PROPERTIES:
+:RULE_ID: supplement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 14
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: before
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+all such supplementation shall be provided no later than fourteen (14) days before the close of discovery.
+#+end_quote
+Complete supplementation at least 14 days before discovery closes.
+
+** Settlement conference and follow-up email
+:PROPERTIES:
+:RULE_ID: settlement-report
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+ :VALUE: 5
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: after
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Within five (5) days of this settlement conference, counsel shall separately and confidentially send an email to chambers
+#+end_quote
+Send the confidential settlement outcome email within five days.
+
+** Notify court of settlement within two business days
+:PROPERTIES:
+:RULE_ID: settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+ :VALUE: 2
+:UNIT: days
+:LOCATOR: p. 3
+:END:
+#+begin_quote
+The parties must notify the court within two (2) business days of reaching any settlement.
+#+end_quote
+Notify the court within two business days.
 
 * Verification
