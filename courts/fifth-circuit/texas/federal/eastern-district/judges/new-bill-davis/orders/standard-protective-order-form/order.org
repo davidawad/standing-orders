@@ -17,13 +17,137 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The protective-order form governs designation, access, use, filing, challenge, and final disposition of confidential discovery information. It limits disclosure to specified recipients, requires written confidentiality agreements for certain recipients, and requires sealing motions for filings that should not be publicly available.
 
 * Rules
+** Good-faith confidentiality designation
+:PROPERTIES:
+:RULE_ID: confidential-good-faith
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Documents and things produced during the course of this litigation within the scope of paragraph 2 above may be designated in good faith by the party or nonparty producing the document or thing
+#+end_quote
+Designations must be made in good faith and placed on each page or conspicuously on electronic material.
+
+** Deposition designations within 14 days
+:PROPERTIES:
+:RULE_ID: deposition-designation
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+any party will have 14 calendar days after receipt of the final deposition transcript to designate, in writing to the other parties and to the court reporter, whether the transcript, or parts of the transcript, are to be designated as Confidential Information.
+#+end_quote
+Mark deposition transcript confidentiality within 14 calendar days after receipt.
+
+** Return or destroy inadvertently undesignated material in 3 days
+:PROPERTIES:
+:RULE_ID: inadvertent-designation-fix
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Within three days of receiving a written request to do so from the Producing Party, the Receiving Party must return to the Producing Party or destroy, and certify in writing such destruction, any documents or tangible items that the Producing Party represents were inadvertently or mistakenly produced without the Confidential Information designation.
+#+end_quote
+Return or destroy mistakenly undesignated materials and certify destruction within three days of request.
+
+** Challenge confidentiality designation
+:PROPERTIES:
+:RULE_ID: challenge-designation
+:TOPIC: protective-orders
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Challenge to Designations
+:END:
+#+begin_quote
+A Receiving Party may challenge a Producing Party’s designation at any time.
+#+end_quote
+A receiving party may challenge a designation at any time.
+
+** Use confidential information only in case
+:PROPERTIES:
+:RULE_ID: case-only-use
+:TOPIC: protective-orders
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+Information designated as Confidential Information may be used only for purposes of preparation, trial, and appeal of this action. Confidential Information may not be used under any circumstances for any other purpose.
+#+end_quote
+Use designated information only to prepare, try, and appeal this action.
+
+** Obtain confidentiality agreement before disclosure
+:PROPERTIES:
+:RULE_ID: confidential-agreement
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+Before disclosing Confidential Information to an individual Receiving Party or the Receiving Party’s proposed expert, consultant, or employees designated pursuant to Paragraph 9(b), that person must provide to the Producing Party a signed confidentiality agreement in the form attached as Exhibit A.
+#+end_quote
+Obtain the signed Exhibit A agreement before disclosing protected material to these recipients.
+
+** Motion to seal protected filings
+:PROPERTIES:
+:RULE_ID: motion-to-seal
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Filing Documents with the Court
+:END:
+#+begin_quote
+If any party wants to submit to the court information or a document that it or any other party believes should not be made publicly available on the court’s docket—for instance, information designated as Confidential Information—the party must also file a motion to seal pursuant to Local Rule CV-5(a)(7).
+#+end_quote
+File a motion to seal when submitting information that should not be public.
+
+** Return or destroy material within 60 days
+:PROPERTIES:
+:RULE_ID: post-case-disposition
+:TOPIC: protective-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Conclusion of Litigation
+:END:
+#+begin_quote
+Within 60 calendar days after final judgment in this action, including the exhaustion of all appeals, or within 60 calendar days after dismissal pursuant to a settlement agreement, each party or other person subject to the terms of this protective order is under an obligation to destroy or return to the Producing Party all materials and documents containing Confidential Information and to certify to the Producing Party that this destruction or return has been completed.
+#+end_quote
+Return or destroy confidential materials and certify completion within 60 days after final judgment or settlement dismissal.
 
 * Verification
