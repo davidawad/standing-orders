@@ -1,0 +1,14 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-colusa",
+  "robots": {"url": "https://www.colusa.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.colusa.courts.ca.gov/", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.colusa.courts.ca.gov/court-forms-filings", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://www.colusa.courts.ca.gov/system/files/local-rules-15-final.pdf", "reason": "Local rules are not a standing or general order; reviewed from the court's forms and local rules page. The site does not list a separate general orders page."}
+  ],
+  "needs_browser": false,
+  "quirks": "The homepage's Officers of the Court section is the court's judge list. The official site does not have separate judge profile pages or a general orders index; the Forms and Local Rules page links the local rules PDF."
+}
