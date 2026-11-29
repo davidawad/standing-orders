@@ -17,13 +17,1092 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The local rules cover courtroom conduct, appearances, civil case management, settlement conferences, trials, filings, and electronic filing across Sonoma Superior Court case types. Civil trial counsel and parties have specific meet-and-confer, pretrial filing, exhibit exchange, jury-instruction, and settlement-statement duties. Represented parties and counsel generally must e-file, with listed exceptions; self-represented parties are exempt.
 
 * Rules
+** Send small claims evidence to all parties and the court ten days before a remote hearing
+:PROPERTIES:
+:RULE_ID: remote-small-claims-evidence-exchange
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: court has authorized a remote appearance in advance
+:LOCATOR: Rule 2.1(D), pp. 16-17
+:END:
+#+begin_quote
+If an order has been issued in advance of a small claims trial or hearing, to permit a remote appearance the party appearing remotely shall send a copy of any evidence they want the Court to consider to all other parties at least 10 days in advance of the hearing date.
+#+end_quote
+For an authorized remote small claims appearance, exchange the evidence with all parties at least ten days before the hearing and submit it to the court with local form SC-10.
+
+** Limit emailed small claims exhibits to ten pages
+:PROPERTIES:
+:RULE_ID: small-claims-email-exhibit-page-limit
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 10
+:UNIT: pages
+:CONDITION: exhibits emailed to the court for an authorized remote small claims appearance
+:LOCATOR: Rule 2.1(D), pp. 16-17
+:END:
+#+begin_quote
+Exhibits that are delivered via e-mail may not exceed 10
+#+end_quote
+Email submissions of small claims exhibits may contain no more than ten pages, including attachments.
+
+** Turn off and store electronic devices out of plain view
+:PROPERTIES:
+:RULE_ID: courtroom-devices-off
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 1.7(D), p. 8
+:END:
+#+begin_quote
+All persons in a courtroom must turn off all cell phones and electronic devices and store them out of plain view.
+#+end_quote
+Everyone in a courtroom must turn off electronic devices and keep them out of sight.
+
+** Do not disturb courtroom proceedings
+:PROPERTIES:
+:RULE_ID: courtroom-no-disturbance
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 1.7(C), p. 8
+:END:
+#+begin_quote
+No one may disturb the courtroom while the Court is in session.
+#+end_quote
+Do not disturb proceedings while court is in session.
+
+** Do not eat, drink, chew gum, or use tobacco in courtrooms
+:PROPERTIES:
+:RULE_ID: courtroom-food-tobacco
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Rule 1.7(E), p. 8
+:END:
+#+begin_quote
+Eating, drinking, chewing gum and using tobacco products are prohibited in all courtrooms.
+#+end_quote
+Eating, drinking, chewing gum, and using tobacco products are prohibited in courtrooms.
+
+** Smoking prohibited in court facilities and within 20 feet of specified openings
+:PROPERTIES:
+:RULE_ID: no-smoking-court-facilities
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 1.8, p. 8
+:END:
+#+begin_quote
+Smoking is prohibited in all public buildings, including all court areas, lobby areas, bathrooms, courtrooms, jury deliberation rooms, and jury assembly areas and within 20 feet of main entrances, exits and operable windows of public buildings per § 7597, Chapter 32, Division 7 of Title 1 of the Government Code.
+#+end_quote
+Do not smoke in court facilities or within 20 feet of public-building entrances, exits, or operable windows.
+
+** Give notice to other parties before a non-evidentiary remote appearance
+:PROPERTIES:
+:RULE_ID: remote-appearance-notice
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: non-evidentiary proceeding
+:LOCATOR: Rule 1.9(B)(3), p. 9
+:END:
+#+begin_quote
+Any party intending to appear remotely for non-evidentiary proceedings must provide notice to all parties or persons entitled to receive notice before the commencement of the hearing.
+#+end_quote
+Before a non-evidentiary hearing, a remote appearing party must notify everyone entitled to notice; informal notice is allowed.
+
+** Do not record or reproduce remote hearings
+:PROPERTIES:
+:RULE_ID: no-recording-remote-hearing
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: remote appearance
+:LOCATOR: Rule 1.9(B)(5), pp. 9-10
+:END:
+#+begin_quote
+No one appearing remotely may record, photograph or reproduce any hearing, or any part of a hearing, including any screenshots.
+#+end_quote
+Remote participants may not record, photograph, reproduce, or screenshot any portion of a hearing.
+
+** Attend evidentiary hearings and trials in person absent express authorization
+:PROPERTIES:
+:RULE_ID: evidentiary-hearing-in-person
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial hearing
+:CONDITION: unless the Court has granted prior express authorization for remote appearance
+:LOCATOR: Rule 1.9(D)(1), p. 10
+:END:
+#+begin_quote
+For evidentiary hearings and jury or bench trials, including small claims trials, parties and witnesses must appear in person unless the Court has granted prior express authorization for a remote appearance.
+#+end_quote
+Parties and witnesses must attend evidentiary hearings and trials in person unless the court expressly authorizes a remote appearance.
+
+** Unlawful detainer matters are presumed to require in-person appearance
+:PROPERTIES:
+:RULE_ID: unlawful-detainer-in-person
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: Rule 1.9(F), p. 11
+:END:
+#+begin_quote
+All unlawful detainer matters, including law and motion matters, shall be presumed to require an in-person appearance.
+#+end_quote
+Unlawful detainer proceedings, including law and motion matters, are presumed to be in person.
+
+** Deliver settlement conference statements five court days before conference
+:PROPERTIES:
+:RULE_ID: settlement-statements-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.6, p. 24
+:END:
+#+begin_quote
+No later than five (5) court days before the date set for the settlement conference, each party shall deliver their Settlement Conference Statement directly to the pro tem panelist(s)
+#+end_quote
+Each party must deliver its settlement statement to the panelist and serve opposing counsel no later than five court days before the conference.
+
+** Deliver courtesy copies for civil law and motion filings
+:PROPERTIES:
+:RULE_ID: law-motion-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 5.1(C), p. 40
+:END:
+#+begin_quote
+Parties shall deliver courtesy copies of all documents filed in connection with a law and motion proceeding directly into the drop box for the department hearing the matter.
+#+end_quote
+Deliver courtesy copies of law and motion filings to the hearing department's drop box; the copies need not be file endorsed.
+
+** Notify the judge's assistant immediately when a motion is resolved or moot
+:PROPERTIES:
+:RULE_ID: notify-resolved-motion
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: motion is resolved, dismissed, settled, or moot and should be dropped from calendar
+:LOCATOR: Rule 5.1(D), p. 40
+:END:
+#+begin_quote
+If any matter scheduled on the law and motion calendar is resolved, dismissed, settled or becomes moot for any reason, the moving party shall immediately notify the judicial assistant for the Assigned Judge if the motion is to be dropped from the law and motion calendar.
+#+end_quote
+If a pending motion becomes moot or resolves and should be dropped, the moving party must immediately notify the assigned judge's assistant.
+
+** File law and motion continuance or drop requests three court days before hearing
+:PROPERTIES:
+:RULE_ID: law-motion-continuance-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 5.3, p. 42
+:END:
+#+begin_quote
+Requests for continuances by stipulation (along with the required fees) or notification of dropping of law and motion matters must be filed by the moving party with the Civil Clerk’s Office by 4:00 p.m. at least three (3) court days prior to the scheduled hearing date.
+#+end_quote
+File a stipulated continuance or drop notice by 4:00 p.m. at least three court days before the hearing, and deliver a courtesy copy to the department that day.
+
+** Moving and opposing sides must meet and confer on motions
+:PROPERTIES:
+:RULE_ID: motion-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: civil
+:CONDITION: ten days for summary judgment or summary adjudication motions
+:LOCATOR: Rule 5.4(A)-(B), pp. 42-43
+:END:
+#+begin_quote
+Prior to the hearing date on all motions, the moving party must make a reasonable and good faith attempt to informally resolve the motion with the opposing party(s) or attorney(s) in person or by telephone, and in accordance with applicable law.
+#+end_quote
+The moving party must confer in good faith with the other side at least five calendar days before the hearing, or ten calendar days for summary judgment motions; the opposing side must also make a good faith effort.
+
+** File a meet-and-confer declaration two court days before an unresolved motion hearing
+:PROPERTIES:
+:RULE_ID: motion-meet-and-confer-declaration
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: civil
+:CONDITION: motion remains unresolved; orders of examination are exempt
+:LOCATOR: Rule 5.4(B), p. 43
+:END:
+#+begin_quote
+In the event the motion is not so resolved, then the moving party must file not less than two (2) court days before the hearing date a declaration pursuant to Code of Civil Procedure § 2016.040 setting forth facts applicable to the meet and confer conference.
+#+end_quote
+If the motion remains unresolved, file a declaration describing the conference at least two court days before the hearing.
+
+** Limit oral argument in civil law and motion matters to twenty minutes
+:PROPERTIES:
+:RULE_ID: law-motion-oral-argument-limit
+:TOPIC: oral-argument
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: minutes
+:CASE_TYPES: civil
+:LOCATOR: Rule 5.5(B), p. 43
+:END:
+#+begin_quote
+Oral argument of all counsel and parties in any law and motion matter shall not exceed 20 minutes in length.
+#+end_quote
+Counsel and parties may not exceed twenty minutes of oral argument in a law and motion matter.
+
+** Give notice of civil ex parte applications by 10:00 a.m. the prior court day
+:PROPERTIES:
+:RULE_ID: civil-ex-parte-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: notice to opposing party or counsel
+:CASE_TYPES: civil
+:LOCATOR: Rule 5.6(B), p. 43
+:END:
+#+begin_quote
+Each application must include a written declaration showing that notice of the ex parte application has been given to the opposing party or counsel no later than 10:00 AM the court day before the ex parte
+#+end_quote
+Give notice to the opposing party or counsel by 10:00 a.m. on the preceding court day and document that notice in a declaration.
+
+** Show compelling emergency need in civil ex parte application
+:PROPERTIES:
+:RULE_ID: civil-ex-parte-urgency
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: Rule 5.6(D), p. 44
+:END:
+#+begin_quote
+Each application must also include a declaration showing that there is a compelling need for emergency handling of the ex parte application and for the requested relief and why it should not be processed routinely by the Civil Clerk’s Office.
+#+end_quote
+Include a declaration explaining the compelling emergency and why routine clerk processing is inadequate.
+
+** Meet and confer before presenting an opposed civil ex parte application
+:PROPERTIES:
+:RULE_ID: opposed-ex-parte-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:CONDITION: application is opposed
+:LOCATOR: Rule 5.6(E), p. 44
+:END:
+#+begin_quote
+If the application is opposed, the attorneys must meet and confer prior to presentation of the ex parte.
+#+end_quote
+Counsel must meet and confer before presenting an opposed ex parte application.
+
+** Put hearing date and judge on proposed order's face page
+:PROPERTIES:
+:RULE_ID: proposed-order-hearing-details
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: Rule 5.8, p. 44
+:END:
+#+begin_quote
+Each proposed order must specify on the face page, immediately below the case number, the date the matter was heard and the name of the judge who presided at the hearing.
+#+end_quote
+Place the hearing date and presiding judge's name immediately below the case number on the proposed order's first page.
+
+** File verified written objections before a contested probate hearing
+:PROPERTIES:
+:RULE_ID: probate-written-objections
+:TOPIC: other
+:PROPOSED_TOPIC: probate-objections
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:CONDITION: contested probate proceeding, except Lanterman-Petris-Short Act matters
+:LOCATOR: Rule 6.2(F)(1), p. 51
+:END:
+#+begin_quote
+Before the Court will conduct a hearing in any contested proceeding, the party(ies) opposing or objecting to a petition, accounting or other matter scheduled for hearing shall file verified, written objections specifying the grounds for such objection or opposition.
+#+end_quote
+Before a contested probate hearing, file verified written objections that specify the grounds, unless the proceeding is under the Lanterman-Petris-Short Act.
+
+** Meet and confer on contested probate petitions and file issues or settlement notice
+:PROPERTIES:
+:RULE_ID: probate-contest-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: petition
+:CASE_TYPES: all
+:LOCATOR: Rule 6.2(F)(2)-(3), p. 51
+:END:
+#+begin_quote
+In the event of any contest or objection to any petition on the probate calendar, the parties or their respective attorneys shall make a reasonable and good faith attempt to informally resolve the controversy at a face-to-face conference, if possible, otherwise by telephone conference, before any hearing of the contested petition.
+#+end_quote
+The parties must try in good faith to resolve contested probate petitions before hearing; if unresolved, each party must file and serve a Statement of Issues or notify the probate clerk of settlement at least seven court days before the hearing.
+
+** Notify the probate court and other parties of intent to contest a tentative ruling by 4:00 p.m. the prior court day
+:PROPERTIES:
+:RULE_ID: probate-tentative-ruling-notice
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: all
+:CONDITION: interested party seeks to be heard on or opposes tentative probate ruling
+:LOCATOR: Rule 6.2(E)(2)(b), pp. 50-51
+:END:
+#+begin_quote
+Notifications to the court and all attorneys and unrepresented parties must be completed no later than 4:00 p.m. on the court day immediately preceding the day of the hearing.
+#+end_quote
+An interested party wishing to be heard on a tentative probate ruling must notify the court and all parties by 4:00 p.m. on the preceding court day.
+
+** Remote criminal participants must turn on camera before their case is called and remain muted unless speaking
+:PROPERTIES:
+:RULE_ID: criminal-remote-camera-mute
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: Rule 8.15(F)(2)-(3), p. 84
+:END:
+#+begin_quote
+turn on the camera prior to calling that individual’s case;
+
+                   3.     remain muted unless speaking;
+#+end_quote
+Remote defendants, victims, and attorneys must turn on their cameras before their cases are called and remain muted unless speaking.
+
+** Use an accurate name and appear remotely from a quiet location
+:PROPERTIES:
+:RULE_ID: criminal-remote-identification-location
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: Rule 8.15(F)(4)-(5), p. 84
+:END:
+#+begin_quote
+use an identifiable and accurate name;
+
+                   5.     appear in a quiet location that is free from distraction and noise;
+#+end_quote
+Remote participants must use an identifiable, accurate name and appear from a quiet place without distractions or noise.
+
+** Determine the next date after losing remote criminal hearing connectivity
+:PROPERTIES:
+:RULE_ID: criminal-remote-connectivity
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: Rule 8.15(I), p. 84
+:END:
+#+begin_quote
+Any defendant, victim or attorney that appears remotely and loses connectivity shall be responsible for determining the next court date.
+#+end_quote
+A remote participant who loses connectivity is responsible for finding out the next court date.
+
+** Limit family law opening and opposition memoranda to ten pages and replies to seven
+:PROPERTIES:
+:RULE_ID: family-law-memorandum-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.19(C), pp. 109-110
+:END:
+#+begin_quote
+No opening or responding memorandum may exceed 10 pages. No reply or closing memorandum may exceed 7 pages.
+#+end_quote
+Family law opening and responding memoranda are limited to ten pages; replies and closing memoranda are limited to seven pages.
+
+** Give all parties 24 hours' written notice of an application to exceed family law page limits
+:PROPERTIES:
+:RULE_ID: family-law-overlength-notice
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-for-leave
+:VALUE: 24
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.19(C), p. 110
+:END:
+#+begin_quote
+other parties at least 24 hours before the memorandum is due.
+#+end_quote
+An application for a longer memorandum may be made ex parte, but written notice must reach all other parties at least 24 hours before the memorandum is due.
+
+** File a separate judicial notice request and provide copies to court and parties
+:PROPERTIES:
+:RULE_ID: family-law-judicial-notice
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.19(C), p. 110
+:END:
+#+begin_quote
+Any request for judicial notice must be made in a separate document listing the specific items for which notice is requested.
+#+end_quote
+Request judicial notice in a separate document identifying each item and provide the court and each party copies of the requested material.
+
+** Lodge and serve a proposed family law order with moving papers, but do not attach it
+:PROPERTIES:
+:RULE_ID: family-law-proposed-order-submission
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.19(C), p. 110
+:END:
+#+begin_quote
+If a proposed order or judgment is submitted, it must be lodged and served with the moving papers but must not be attached to them.
+#+end_quote
+Lodge and serve a proposed order or judgment with the moving papers without attaching it to them.
+
+** Exchange relevant documents during the family law meet and confer
+:PROPERTIES:
+:RULE_ID: family-law-meet-confer-documents
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.19(D), p. 110
+:END:
+#+begin_quote
+All relevant documents must be exchanged by the parties while conferring, absent good cause to the contrary.
+#+end_quote
+Exchange all relevant documents during the meet and confer unless good cause prevents it.
+
+** Submit family law settlement statements ten calendar days before conference
+:PROPERTIES:
+:RULE_ID: family-settlement-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 10
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.20(E), p. 114
+:END:
+#+begin_quote
+The Statement shall be filed ten (10) calendar days prior to the Settlement Conference.
+#+end_quote
+Each party must serve and submit the settlement conference statement ten calendar days before the conference.
+
+** Attend the family law settlement conference unless excused or approved to appear another way
+:PROPERTIES:
+:RULE_ID: family-settlement-conference-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.20(G), p. 114
+:END:
+#+begin_quote
+Each party and principal trial attorney for each party shall attend the Settlement Conference.
+#+end_quote
+Each party and its principal trial attorney must attend; any alternative to personal appearance requires prior judicial approval.
+
+** Exchange preliminary disclosures before a family law case is set for trial
+:PROPERTIES:
+:RULE_ID: family-trial-disclosure-prerequisite
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.23(A)(5), p. 116
+:END:
+#+begin_quote
+No matter will be set for trial until and unless the parties have exchanged
+#+end_quote
+The parties must exchange preliminary declarations of disclosure and, when required, file form FL-141 before a matter can be set for trial.
+
+** File family law case management statements and statements of issues ten days before the conference or trial
+:PROPERTIES:
+:RULE_ID: family-case-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference trial
+:VALUE: 10
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.23(B)-(C), p. 116
+:END:
+#+begin_quote
+If the court sets a Case Management Conference in lieu of a Settlement Conference or trial date, the parties or attorneys shall file a Case Management Conference Statement, form FL-092, ten (10) calendar days prior to the conference.
+#+end_quote
+File the case management statement ten calendar days before a family law case management conference; where no settlement conference was held, file the statement of issues ten calendar days before trial.
+
+** Submit a family trial continuance request, declaration, and proposed order ten days before hearing
+:PROPERTIES:
+:RULE_ID: family-trial-continuance-package
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 10
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.23(E)(1), p. 117
+:END:
+#+begin_quote
+The stipulated request shall be submitted to the assigned judicial officer by noon ten (10) calendar days prior to the hearing date.
+#+end_quote
+Submit a stipulated request to continue by noon ten calendar days before the hearing, together with a declaration explaining the need and a proposed order; the stipulation alone does not establish good cause.
+
+** Attach required income documents and exchange two years of tax returns in family financial matters
+:PROPERTIES:
+:RULE_ID: family-financial-disclosures
+:TOPIC: other
+:PROPOSED_TOPIC: family-financial-disclosures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: request for order regarding financial matters
+:LOCATOR: Rule 9.13(G), pp. 96-97
+:END:
+#+begin_quote
+The parties shall also exchange the last two (2) years income tax returns, including all attachments.
+#+end_quote
+Exchange the last two years of tax returns with attachments; income and expense declarations must include the supporting income materials specified by the rule.
+
+** File and serve custody papers seven court days before mediation appointment
+:PROPERTIES:
+:RULE_ID: custody-mediation-moving-papers
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.14(D)(1), p. 99
+:END:
+#+begin_quote
+Moving documents must be filed and served on all other parties, or counsel if represented, no less than seven (7) court days before the FCS appointment.
+#+end_quote
+File and serve moving papers at least seven court days before a Family Court Services appointment; mail service requires seven court days plus five calendar days.
+
+** File and serve custody response papers two court days before mediation appointment
+:PROPERTIES:
+:RULE_ID: custody-mediation-response-papers
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.14(D)(1), p. 99
+:END:
+#+begin_quote
+Responding documents must be filed and served no less than two (2) court days before the FCS appointment.
+#+end_quote
+File and serve responding papers at least two court days before the Family Court Services appointment; mail service requires two court days plus five calendar days.
+
+** Complete online orientation and intake before custody mediation
+:PROPERTIES:
+:RULE_ID: custody-mediation-orientation
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.14(C), p. 99
+:END:
+#+begin_quote
+All parties shall be directed to view the online orientation program and complete an online intake form, prior to attending the mediation or recommending counseling appointment as directed on the Further Orders for Parties with Custody and Visitation Matters document.
+#+end_quote
+Parties must complete the online orientation and intake before attending custody mediation or recommending counseling.
+
+** Notify the family law judicial assistant and all parties before appearing on a tentative ruling
+:PROPERTIES:
+:RULE_ID: family-tentative-ruling-notice
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CASE_TYPES: civil
+:CONDITION: party wants to be heard on family law tentative ruling
+:LOCATOR: Rule 9.19(E)(1), p. 111
+:END:
+#+begin_quote
+The tentative ruling shall become the ruling of the court, unless any party desiring to be heard so advises the judicial assistant for the designated family law judicial officer no later than 4:00 p.m. on the court day preceding the Law and Motion calendar
+#+end_quote
+By 4:00 p.m. on the prior court day, a party seeking argument must notify the judicial assistant and all other parties of the intent to appear.
+
+** Make a good faith effort to resolve family law issues before the hearing
+:PROPERTIES:
+:RULE_ID: family-law-motion-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: Rule 9.19(D), pp. 110-111
+:END:
+#+begin_quote
+The meet and confer shall occur in a timely fashion so that the parties will be prepared to file a declaration regarding compliance with California Code of Civil Procedure § 2016.040 no later than five (5) court days prior to the date set for the hearing.
+#+end_quote
+Meet and confer in good faith, exchange relevant documents, and be ready to file a compliance declaration no later than five court days before the hearing.
+
+** Request a family settlement conference using local form FL-074
+:PROPERTIES:
+:RULE_ID: request-family-settlement-conference
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 9.20(C), p. 113
+:END:
+#+begin_quote
+To request a Settlement Conference, parties (or their attorney, if represented) shall submit Local Form FL-074, Request/Response to Request for Settlement Conference or Settlement Conference and Trial.
+#+end_quote
+Request a family law settlement conference using local form FL-074.
+
+** Identify the settlement conference date, time, and location on the statement
+:PROPERTIES:
+:RULE_ID: settlement-statement-conference-details
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.6, p. 24
+:END:
+#+begin_quote
+The date, time, and location of the settlement conference must be typed on the first page of the statement.
+#+end_quote
+Type the conference date, time, and location on the first page of the settlement statement.
+
+** Include a jury demand in the Case Management Statement
+:PROPERTIES:
+:RULE_ID: jury-demand-case-management-statement
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.7, p. 25
+:END:
+#+begin_quote
+A jury must be demanded in the Case Management Statement.
+#+end_quote
+Demand a jury in the Case Management Statement.
+
+** Give two court days' written notice to avoid forfeiture of jury fees
+:PROPERTIES:
+:RULE_ID: jury-fee-notice
+:TOPIC: other
+:PROPOSED_TOPIC: jury-fees
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: when waiving a jury or continuing trial
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.8(C)-(D), p. 25
+:END:
+#+begin_quote
+the jury is waived without two (2) court days’ notice to the court, or the trial date is continued without two (2) court days’ notice to the court
+#+end_quote
+Jury fees are forfeited if the court does not receive written notice at least two court days before a jury waiver or continuance.
+
+** Attend trial call unless excused by the assigned judge
+:PROPERTIES:
+:RULE_ID: counsel-attend-trial-call
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.9(A), p. 26
+:END:
+#+begin_quote
+In-person attendance by counsel at the call of the Trial is mandatory unless excused by the Assigned Judge.
+#+end_quote
+Counsel must attend the trial call in person unless excused by the assigned judge.
+
+** Calendar trial continuance motions at least seven calendar days before trial
+:PROPERTIES:
+:RULE_ID: trial-continuance-motion-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: unless good cause is shown to shorten time
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.9(B), p. 26
+:END:
+#+begin_quote
+Any motion for continuance must be calendared for hearing before the Assigned Judge on the Trial calendar at least seven (7) calendar days in advance of the trial date, unless good cause is shown for a shortening of such time.
+#+end_quote
+Calendar a trial continuance motion at least seven calendar days before trial unless good cause supports shortening the time.
+
+** Meet and confer at least seven court days before trial
+:PROPERTIES:
+:RULE_ID: pretrial-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:VALUE: 7
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(C), p. 26
+:END:
+#+begin_quote
+At least seven (7) court days before trial, all attorneys of record and unrepresented parties must meet and confer in a good faith effort to reach
+#+end_quote
+Counsel and unrepresented parties must meet and confer in good faith at least seven court days before trial about the specified pretrial submissions.
+
+** File and serve pretrial documents by 3:30 p.m. six court days before trial
+:PROPERTIES:
+:RULE_ID: pretrial-documents-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 6
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(D), p. 27
+:END:
+#+begin_quote
+By 3:30 p.m. on the sixth (6th) court day before trial or as otherwise ordered by the court, the parties must file the documents listed below with the Civil Clerk’s Office, serve the documents on all parties, and deliver endorsed copies to the chambers of the Assigned Judge the same day.
+#+end_quote
+File and serve the required pretrial documents and deliver endorsed copies to the judge by 3:30 p.m. six court days before trial, unless otherwise ordered.
+
+** File motions in limine by the pretrial document deadline
+:PROPERTIES:
+:RULE_ID: motions-in-limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 6
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(D)(6), p. 27
+:END:
+#+begin_quote
+All motions in limine.
+#+end_quote
+Motions in limine are among the documents due under Rule 4.10(D), by 3:30 p.m. six court days before trial.
+
+** File written opposition to motions in limine three court days before trial
+:PROPERTIES:
+:RULE_ID: limine-opposition-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(D)(6), p. 27
+:END:
+#+begin_quote
+Any written opposition to a motion in limine must be filed with the Civil Clerk’s Office, and an endorsed filed copy delivered to the Assigned Judge, by 3:30 p.m. three (3) court day before trial.
+#+end_quote
+File a written opposition and deliver an endorsed copy to the judge by 3:30 p.m. three court days before trial.
+
+** Show trial exhibits and demonstratives to other parties before motions in limine
+:PROPERTIES:
+:RULE_ID: exchange-trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(E), p. 28
+:END:
+#+begin_quote
+On the day that motions in limine are heard, prior to that hearing, each party must show all other parties all electronic presentations, demonstrative exhibits, charts, diagrams, photographs, enlargements, and all other tangible things that the party intends to use in the party’s opening statement and/or during trial.
+#+end_quote
+Before the motions in limine hearing, each party must show the other parties all exhibits and tangible materials it plans to use in opening statement or at trial.
+
+** File trial briefs six court days before trial if submitting one
+:PROPERTIES:
+:RULE_ID: trial-brief-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 6
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:CONDITION: if a trial brief is submitted
+:LOCATOR: Rule 4.10(F), p. 28
+:END:
+#+begin_quote
+Any trial brief must be filed with the Civil Clerk’s Office, and an endorsed filed copy delivered to the Assigned Judge, by 3:30 p.m. six (6) court days before trial.
+#+end_quote
+If submitting a trial brief, file it and deliver an endorsed copy to the judge by 3:30 p.m. six court days before trial.
+
+** Submit proposed jury instructions and verdict forms six court days before trial
+:PROPERTIES:
+:RULE_ID: jury-instructions-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions verdict-form
+:VALUE: 6
+:UNIT: court-days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(G)(1), p. 28
+:END:
+#+begin_quote
+In every jury trial, before the first witness is sworn, six (6) court days prior to the first day of trial, each party must deliver to the judge, and serve upon all other parties, all proposed jury instructions on all applicable law disclosed by the pleadings, and all proposed verdict forms.
+#+end_quote
+Deliver proposed jury instructions and verdict forms to the judge and serve all other parties six court days before the first trial day.
+
+** Format jury instructions as separate, unattributed pages in a packet
+:PROPERTIES:
+:RULE_ID: jury-instruction-format
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: civil
+:LOCATOR: Rule 4.10(G)(3), p. 28
+:END:
+#+begin_quote
+Each proposed jury instructions must be printed in black ink on a separate piece of paper. Proposed instructions must not identify the requesting party or any party or counsel in the case.
+#+end_quote
+Print each proposed instruction in black ink on a separate sheet without identifying a party or counsel as the requester.
+
+** E-file documents in covered case types if represented
+:PROPERTIES:
+:RULE_ID: mandatory-efile-represented
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: represented parties and persons in civil, probate, family, criminal, and juvenile matters, subject to Rule 17.23 exceptions
+:LOCATOR: Rule 17.22(A), pp. 176-177
+:END:
+#+begin_quote
+Subject to the exceptions in Local Rule 17.23, all represented parties, other represented persons, and all attorneys, including but not limited to consulting attorneys, mediator/attorneys, and document-preparer attorneys, are required to electronically file documents pursuant to Code of Civil Procedure, § 1010.6 and California Rules of Court, Rule 2.250 et seq for the following case types/categories:
+#+end_quote
+Represented parties, represented persons, and attorneys must e-file in the covered case types, except for documents excluded by Rule 17.23.
+
+** Self-represented parties are exempt from mandatory e-filing
+:PROPERTIES:
+:RULE_ID: self-represented-efile-exemption
+:TOPIC: pro-se
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 17.22(B), p. 177
+:END:
+#+begin_quote
+Self-represented parties, or other self-represented persons, are exempt from mandatory electronic filing requirements pursuant to California Rules of Court, Rule 2.253 subdivision (b)(2).
+#+end_quote
+Self-represented parties and persons are exempt from mandatory electronic filing.
+
+** Do not e-file documents excluded by Rule 17.23
+:PROPERTIES:
+:RULE_ID: excluded-documents-not-efile
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Rule 17.23, pp. 177-178
+:END:
+#+begin_quote
+Notwithstanding any other provision of law or these rules, the following items may not be electronically filed:
+#+end_quote
+Rule 17.23 lists categories of civil, criminal, probate, and family documents that must not be submitted electronically.
+
+** E-filed documents received on a court day are deemed filed that day
+:PROPERTIES:
+:RULE_ID: efile-date
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 17.25, p. 178
+:END:
+#+begin_quote
+Any document that is received electronically by the Court between 12:00 a.m. and 11:59 p.m. on a court day shall be deemed filed on that same court day.
+#+end_quote
+An electronically received document is deemed filed the same court day if received any time that day; a submission on a non-court day is deemed filed the next court day.
+
+** Submit editable Word version with required proposed orders
+:PROPERTIES:
+:RULE_ID: proposed-order-editable-copy
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CONDITION: when a proposed order is required or counsel is instructed to prepare an order in civil, family, or probate cases
+:LOCATOR: Rule 17.26(A)(2), p. 178; Rule 17.26(B), pp. 178-179
+:END:
+#+begin_quote
+At the same time as the EFS-020 and the PDF proposed order are lodged with the court electronically, a version of the proposed order in a fully editable word processing format (preferably in MS Word format, and not PDF or PDF converted to a word format) shall be submitted to the Court by electronic mail using an address identified on the Court’s website.
+#+end_quote
+Submit a fully editable word-processing version by email when lodging the PDF proposed order and EFS-020.
+
+** Do not submit proposed orders with ordinary moving papers before hearing
+:PROPERTIES:
+:RULE_ID: no-early-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: regularly noticed civil or family motion, unless an exception applies or court orders otherwise
+:LOCATOR: Rule 17.26(A)(1), p. 178
+:END:
+#+begin_quote
+Proposed orders (except in the case of ex parte or discovery motions, which shall include proposed orders with their filing) may not be submitted with moving papers before a hearing on a regularly-noticed motion unless ordered by the Court or if otherwise required by applicable statute or Rule of Court
+#+end_quote
+Ordinary proposed orders must not accompany moving papers before a regularly noticed hearing; ex parte and discovery motions include proposed orders with filing.
+
+** Original filing documents must be unstapled and not two-hole punched
+:PROPERTIES:
+:RULE_ID: original-paper-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 17.21(A), p. 176
+:END:
+#+begin_quote
+Original documents presented to the clerk for filing shall be submitted without staples and shall not be two-hole punched.
+#+end_quote
+Submit original paper filings without staples and without two-hole punching.
+
+** Separate exhibits with titled 8½ by 11 sheets and do not use tabs
+:PROPERTIES:
+:RULE_ID: exhibit-attachment-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Rule 17.21(B), p. 176
+:END:
+#+begin_quote
+Exhibit attachments to pleadings shall be separated by a standard 8 ½ x 11 sheet of paper with a title identifying the sequence of the exhibit. No tabs shall be included in any original document submitted for filing.
+#+end_quote
+Separate each pleading exhibit with a standard sized sheet labeled by sequence, and omit tabs from originals.
 
 * Verification
