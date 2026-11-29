@@ -17,13 +17,102 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This model order authorizes document subpoenas and an examination under oath. It sets production and examination deadlines, requires a meet-and-confer on search terms and a privilege log when applicable, and establishes a letter-brief procedure for disputes.
 
 * Rules
+** Produce responsive documents within twenty days
+:PROPERTIES:
+:RULE_ID: document-production-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 20
+:UNIT: days
+:LOCATOR: text
+:END:
+#+begin_quote
+the Discovery Party shall produce documents (including electronically stored information) in its possession, custody or control responsive to the Requests not later than twenty (20) days after the service of such subpoena, the Application, and a copy of this Order.
+#+end_quote
+Produce responsive documents within 20 days after service of the subpoena, application, and order.
+** Appear for examination within thirty days
+:PROPERTIES:
+:RULE_ID: examination-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:LOCATOR: text
+:END:
+#+begin_quote
+The Discovery Party shall appear for the foregoing examination at the offices of ___________ not later than thirty (30) days after the date of service of such subpoena, the Application, and a copy of this Order.
+#+end_quote
+Appear for the examination within 30 days after service.
+** Provide privilege log with withheld documents
+:PROPERTIES:
+:RULE_ID: privilege-log
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: text
+:END:
+#+begin_quote
+if production of a document required to be produced hereby is withheld based on an asserted privilege, the Discovery Party shall provide a proper privilege log to the Movant’s counsel at the time of document production hereunder.
+#+end_quote
+Provide a privilege log when producing documents if responsive documents are withheld as privileged.
+** Meet and confer about search terms before electronic search
+:PROPERTIES:
+:RULE_ID: search-terms-confer
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: text
+:END:
+#+begin_quote
+The Discovery Party shall, prior to conducting an electronic search utilizing search terms, meet and confer with the Movant’s counsel to attempt to agree on appropriate search terms.
+#+end_quote
+Before running a search using terms, the discovery party must try to agree on appropriate terms.
+** Raise subpoena disputes by letter brief of no more than five pages
+:PROPERTIES:
+:RULE_ID: subpoena-disputes-letter-brief
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: text
+:END:
+#+begin_quote
+All disputes concerning the subpoenas, including objections thereto, that are not resolved by agreement of the parties may be raised only by letter brief to the Court not exceeding five pages, single spaced.
+#+end_quote
+Unresolved subpoena disputes must be raised by a single-spaced letter brief of at most five pages.
+** File response within three business days
+:PROPERTIES:
+:RULE_ID: responsive-letter-brief
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 3
+:UNIT: days
+:LOCATOR: text
+:END:
+#+begin_quote
+The other party shall file a responsive letter brief within three business days, which shall not exceed five pages, single spaced.
+#+end_quote
+The responding party has three business days and a five-page single-spaced limit.
 
 * Verification
