@@ -1,0 +1,50 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-alameda",
+  "robots": {
+    "url": "https://www.alameda.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.alameda.courts.ca.gov/general-information/judicial-directory-and-assignments",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.alameda.courts.ca.gov/system/files/general/2026-judicial-directory-and-assignments_eff-202608103-pj-final.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.alameda.courts.ca.gov/general-information/local-rules-forms",
+      "read": {
+        "kind": "links",
+        "match": "/system/files/local-rules/08-title-8-[^/]+\\.pdf$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.alameda.courts.ca.gov/general-information/local-rules/general-directives",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.alameda.courts.ca.gov/system/files/general/2026-judicial-directory-and-assignments_eff-202608103-pj-final.pdf",
+      "reason": "identifies appellate division assignments and four current panel judges; no per-judge procedures linked"
+    },
+    {
+      "url": "https://www.alameda.courts.ca.gov/general-information/local-rules/general-directives",
+      "reason": "reviewed for appellate-division practice orders; none applicable found"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The Judicial Directory and Assignments PDF identifies the Appellate Division panel and alternate in Department 1. Appellate division-specific procedures are in Title 8 of the local rules; no individual chambers pages were linked."
+}
