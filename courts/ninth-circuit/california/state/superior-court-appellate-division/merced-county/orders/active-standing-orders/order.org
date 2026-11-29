@@ -17,13 +17,216 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These collected standing orders set procedures for requests by law enforcement to dispose of seized property, electronic service addresses, and high-speed traffic citations. They also govern traffic case processing, including extensions, pleas, and trial-by-declaration procedures. Several older orders address topics such as juvenile competency and media coverage; this extraction records the readable, operative requirements in the combined file.
 
 * Rules
+** Seized-property applications require supporting evidence and a proposed order
+:PROPERTIES:
+:RULE_ID: seized-property-application-packet
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief declaration proposed-order
+:CASE_TYPES: criminal
+:LOCATOR: Standing Order 2023-01, Procedural Requirements, p. 59
+:END:
+#+begin_quote
+Each request must consist of an application, supporting evidence (usually in the form of a sworn declaration), and a proposed order.
+#+end_quote
+A law-enforcement request for blanket disposition of property must include an application, evidence, and a proposed order.
+
+** Proposed seized-property orders must stand alone and list property
+:PROPERTIES:
+:RULE_ID: seized-property-standalone-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: proposed-order
+:CASE_TYPES: criminal
+:LOCATOR: Standing Order 2023-01, Procedural Requirements, p. 59
+:END:
+#+begin_quote
+The proposed order must be a standalone document and may not be combined with or be a continuation of any other document.
+#+end_quote
+The proposed order must be its own document. The order must also have a proper caption, a signature line for the Criminal Presiding Judge, and an attached list of the property to be disposed of.
+
+** Seized-property requests must identify authority for each item
+:PROPERTIES:
+:RULE_ID: seized-property-authority-by-item
+:TOPIC: other
+:PROPOSED_TOPIC: evidence-support
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Standing Order 2023-01, Legal Requirements, p. 60
+:END:
+#+begin_quote
+The application must provide the code section or other legal authority that supports the proposed disposition of each piece of property. It is not sufficient to provide a laundry list of statutes.
+#+end_quote
+The application must connect each item's proposed disposition to its supporting legal authority rather than listing statutes without matching them to items.
+
+** Declarations seeking seized-property disposition must state specific facts
+:PROPERTIES:
+:RULE_ID: seized-property-declaration-specificity
+:TOPIC: other
+:PROPOSED_TOPIC: evidence-support
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: declaration
+:CASE_TYPES: criminal
+:LOCATOR: Standing Order 2023-01, Legal Requirements, p. 60
+:END:
+#+begin_quote
+Each declaration must state the reason for the request to destroy, return, or otherwise dispose of property in its possession.
+#+end_quote
+The supporting declaration must explain why the requested disposition is sought and contain enough detail to identify the governing authority for each item.
+
+** Attach the search warrant for property seized under warrant
+:PROPERTIES:
+:RULE_ID: seized-property-warrant
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Standing Order 2023-01, Legal Requirements, p. 60
+:END:
+#+begin_quote
+If items were seized pursuant to a search warrant, the warrant number and a copy of the warrant must be included.
+#+end_quote
+Identify the warrant and include a copy when the application concerns property seized pursuant to a warrant.
+
+** Specify the disposition and recipient for each item
+:PROPERTIES:
+:RULE_ID: seized-property-disposition-specificity
+:TOPIC: other
+:PROPOSED_TOPIC: evidence-disposition
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Standing Order 2023-01, Legal Requirements, p. 60
+:END:
+#+begin_quote
+The exact proposed disposition of each item of evidence listed in a request must be provided.
+#+end_quote
+State precisely what will happen to each item; if property is to be returned, identify the recipient.
+
+** Represented parties must provide one e-service address at first e-filing
+:PROPERTIES:
+:RULE_ID: e-service-address-first-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Standing Order 2025-01, p. 63
+:END:
+#+begin_quote
+Consistent with California Rules of Court, Rule 2.251 (c), each represented party must furnish that party's electronic service address ("E-Service address) on the first occasion that the party electronically files any paper.
+#+end_quote
+Each represented party must provide an e-service address with its first electronically filed paper. Only one e-service address may be used for that party in a case.
+
+** Parties must promptly file and serve a changed e-service address
+:PROPERTIES:
+:RULE_ID: e-service-address-change
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Standing Order 2025-01, p. 63
+:END:
+#+begin_quote
+A party whose E-Service address changes while the action or proceeding is pending must promptly electronically file a notice of change of E-Service address or Judicial Council Form EFS 010, Notice to Change Electronic Service Address, with the Court, and must serve this notice on all other parties or their attorney(s) ofrecord.
+#+end_quote
+When an e-service address changes during a case, file the specified notice promptly and serve it on all other parties or their attorneys.
+
+** High-speed citation parties must be advised of the payment and appearance options
+:PROPERTIES:
+:RULE_ID: excessive-speed-advice
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-citation-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: alleged speed of 101 mph or above under Vehicle Code section 22348(b)
+:LOCATOR: Standing Order 2026-03, p. 69
+:END:
+#+begin_quote
+The amount must be paid in full within thirty (30) days or the party may request a payment plan;
+#+end_quote
+For alleged speeds of 101 mph or above, the clerk advises the party that bail is payable in full within 30 days or the party may request a payment plan. The same order says traffic school is unavailable and DMV will assess two points.
+
+** High-speed citations remain mandatory appearances
+:PROPERTIES:
+:RULE_ID: excessive-speed-mandatory-appearance
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: alleged speed of 101 mph or above under Vehicle Code section 22348(b)
+:LOCATOR: Standing Order 2026-03, p. 69
+:END:
+#+begin_quote
+The case will remain a mandatory appearance.
+#+end_quote
+The clerk may advise the party of payment options, but the case remains set for a required court appearance.
+
+** Traffic defendants may request one change between trial types
+:PROPERTIES:
+:RULE_ID: traffic-change-proceeding-once
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Standing Order 2022-06, § 9, p. 38
+:END:
+#+begin_quote
+A defendant may request a switch of proceedings from Court Trial to Trial by Declaration or Trial by Declaration to Court Trial one (1) time.
+#+end_quote
+A traffic defendant may change once between a court trial and trial by declaration. Further changes require a written request and judicial approval.
+
+** Clerks may grant one general 30-day traffic extension
+:PROPERTIES:
+:RULE_ID: traffic-general-extension
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Standing Order 2022-06, § 5(a), p. 38
+:END:
+#+begin_quote
+A Clerk shall have the authority to grant one 30-day extension without judicial approval.
+#+end_quote
+A clerk may grant one extension of 30 days without judicial approval; a longer extension needs judicial approval.
+
+** Traffic motions must be calendared at least one week after receipt
+:PROPERTIES:
+:RULE_ID: traffic-motion-calendar
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Standing Order 2022-06, § 12, p. 39
+:END:
+#+begin_quote
+Motions shall be placed on an arraignment calendar at least one week from the date received (cannot be accepted as a walk-in).
+#+end_quote
+Traffic motions are calendared on an arraignment calendar at least one week after receipt and cannot be handled as walk-ins.
 
 * Verification

@@ -17,13 +17,161 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The appellate division rules set when appeals are calendared, how appellate briefs and motions are handled, and the format and timing of oral argument. They also govern writ petitions and the record on appeal, including use of official electronic recordings and transcript requests. These rules apply to appellate division matters in the categories specified by each provision.
 
 * Rules
+** Appeals are calendared when briefing closes at least 45 days before a session
+:PROPERTIES:
+:RULE_ID: appellate-calendar-briefing-cutoff
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 45
+:UNIT: days
+:RELATION: before
+:ANCHOR: hearing
+:LOCATOR: Rule 500(B), p. 95
+:END:
+#+begin_quote
+Unless otherwise ordered, all appeals in which the last reply brief was filed (or the time for filing the brief expired forty-five (45) or more days before the date of a regular Appellate Division session) will be placed on the calendar for that session by the Appellate Division Clerk.
+#+end_quote
+Unless the court orders otherwise, the clerk calendars appeals for a regular session when reply briefing has closed at least 45 days before that session.
+
+** Appellate counsel must lodge three legible copies of each brief
+:PROPERTIES:
+:RULE_ID: appellate-brief-copies
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:CASE_TYPES: appellate
+:VALUE: 3
+:UNIT: copies
+:LOCATOR: Rule 500(C), p. 95
+:END:
+#+begin_quote
+Counsel shall also deposit with the Clerk three (3) legible copies for the assistance of the appellate panel.
+#+end_quote
+Counsel must deposit three readable copies of each appellate brief with the clerk for the panel.
+
+** Hearings on appellate motions occur only if the court determines they are needed
+:PROPERTIES:
+:RULE_ID: appellate-motion-hearing
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 500(D), p. 95
+:END:
+#+begin_quote
+Although a party may request a hearing on a motion, a hearing will be held only if the Court determines that one is needed.
+#+end_quote
+A party may request a hearing on a motion, but the court decides whether to hold one.
+
+** Appellate oral argument is limited to ten minutes per party unless changed
+:PROPERTIES:
+:RULE_ID: appellate-oral-argument-time
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: minutes
+:LOCATOR: Rule 500(E), p. 95
+:END:
+#+begin_quote
+Unless otherwise ordered, counsel for each party shall be allowed ten (10) minutes for oral argument, with the understanding that the Court may apportion or expand the time allowed for oral argument, if they choose to do so.
+#+end_quote
+Each party ordinarily receives ten minutes, subject to the court's authority to reallocate or expand argument time.
+
+** Writ petitioners must serve the petition and file proof of service
+:PROPERTIES:
+:RULE_ID: writ-petition-service
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 500(G), p. 96
+:END:
+#+begin_quote
+When filing a petition for writ of mandate or prohibition with the appellate division of the superior court, the petitioner must serve a copy of the petition on all real parties and respondent(s). The petition must be filed with the proof of service.
+#+end_quote
+A writ petitioner must serve all real parties and respondents and file the petition with proof of that service.
+
+** Peremptory writ requests require ten days' notice; opposition is due within five calendar days
+:PROPERTIES:
+:RULE_ID: writ-peremptory-notice-and-opposition
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:LOCATOR: Rule 500(G), p. 96
+:END:
+#+begin_quote
+Petitioner must give the opposing party at least 10 days’ notice of the petition for a peremptory writ. The opposing party must file an opposition within 5 calendar days of receipt of the notice (See Cal. Rules of Court, rules 8.487(a)(4) and 8.933(a)(4)).
+#+end_quote
+The petitioner must give at least ten days' notice, and the opposing party must file its opposition within five calendar days after receiving notice.
+
+** The trial court file serves as the written record unless the trial court orders otherwise
+:PROPERTIES:
+:RULE_ID: appellate-original-file-record
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-record
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 500(F), p. 96
+:END:
+#+begin_quote
+This Court elects to use the original trial Court file as the record of the written documents from the trial Court proceedings on all appellate matters in civil, misdemeanor and infraction cases pursuant to rules 8.833(a), 8.863(a) and 8.914(a) of the California Rules of Court.
+#+end_quote
+The appellate division uses the original trial court file as the written-document record in civil, misdemeanor, and infraction appeals unless the trial court orders otherwise after notice to the parties.
+
+** Traffic infraction appeals may use the official recording without a transcript
+:PROPERTIES:
+:RULE_ID: traffic-appeal-electronic-recording
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-record
+:MODALITY: permits
+:SUBJECT: appellant
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 500.1(C), p. 97
+:END:
+#+begin_quote
+Pursuant to California Rules of Court, rule 8.917, the original of an official electronic recording of the trial court proceedings, or a copy made by the court, may be transmitted to the Appellate Division as the record of oral proceedings in traffic infraction cases without being transcribed.
+#+end_quote
+The official recording, or a court-made copy, may be transmitted as the oral-proceedings record in a traffic infraction appeal without transcription.
+
+** The court does not provide transcripts of official electronic recordings
+:PROPERTIES:
+:RULE_ID: electronic-recording-transcripts
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-record
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Rule 500.1(D), p. 97
+:END:
+#+begin_quote
+Due to limited court resources, transcripts of official electronic recordings will not be provided.
+#+end_quote
+The court will not prepare transcripts of official electronic recordings. An indigent appellant requesting a free transcript instead receives the recording as a true and complete record; a non-indigent party choosing a transcript bears its cost and preparation burden.
 
 * Verification
