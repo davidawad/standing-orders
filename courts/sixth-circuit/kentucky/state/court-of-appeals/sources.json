@@ -1,0 +1,162 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "kyctapp",
+  "robots": {
+    "url": "https://www.kycourts.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/default.aspx",
+      "read": {
+        "kind": "links",
+        "match": "/Courts/Court-of-Appeals/Pages/[0-9a-z]+-Appellate-District-Division-[0-9]\\.aspx$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-larry-e-thompson",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/7th-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-j-christopher-mcneill",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/1st-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lisa-p-jones",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/1st-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeff-s-taylor",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/2nd-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-kelly-mark-easton",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/2nd-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jacqueline-m-caldwell",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/3rd-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-gregory-a-lay",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/3rd-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-audra-jean-eckerle",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/4th-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-annette-c-karem",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/4th-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-lucy-a-vanmeter",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/5th-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-susanne-m-cetrulo",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/6th-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-sara-walter-combs",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/7th-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7319-glenn-acree",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/5th-Appellate-District-Division-2.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "7333-allison-jones",
+      "url": "https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/6th-Appellate-District-Division-1.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kycourts.gov/Courts/Pages/Rules-of-Practice.aspx",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.kycourts.gov/Courts/Pages/Rules-of-Practice.aspx",
+      "reason": "county list of local circuit rules; no judge or court-of-appeals orders"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "www.kycourts.gov serves the judge profile pages to BrowserOS; plain curl not tried by this survey. Judge profiles carry no order links. Lucy A. VanMeter (5th Div 1) is listed as new; the CourtListener record Laurance Vanmeter is marked left. Confirm these are different people. The Supreme Court's administrative orders page is the court-wide order index for both courts (see the ky roster sources)."
+}
