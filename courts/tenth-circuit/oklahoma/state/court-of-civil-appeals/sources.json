@@ -1,0 +1,27 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "oklacivapp",
+  "robots": {
+    "url": "https://www.oscn.net/robots.txt",
+    "checked": "2026-11-29",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.oscn.net/static/JudicialDirectory.pdf",
+      "read": { "kind": "manual", "urls": [] }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.oscn.net/static/coca-biographies.pdf?d=2024102511",
+      "read": { "kind": "manual", "urls": [] }
+    }
+  ],
+  "ignored": [
+    {"url": "https://www.oscn.net/applications/oscn/judges.asp?cd=Oklahoma+Court+of+Civil+Appeals&court=OK+CIV+APP", "reason": "OSCN judges lookup returned no judge rows when read 2026-11-29; the 2026 judicial directory PDF was used instead"}
+  ],
+  "needs_browser": false,
+  "quirks": "Judges are listed in the 2026 OSCN Judicial Directory PDF (Court of Civil Appeals section) and in the Court of Civil Appeals biographies PDF (dated 2024-10-25 in its URL); neither publishes standing orders or chambers rules (both read 2026-11-29). There is no per-judge chambers page. Roster was stale: 7 entries (Buettner, Goodman, Hetherington, Joplin, Rapp, Thornburgh, Young) are not in the 2026 directory and are marked left; 7 sitting judges added (Blackwell, Downing, Hixon, Huber, Prince, Swinton, Wiseman); 5 matched (Barnes, Bell, Fischer, Goree, E. Bay Mitchell). The www.oscn.net/robots.txt disallows all paths for all agents; the PDFs were read under David's one-time override of 2026-11-29."
+}
