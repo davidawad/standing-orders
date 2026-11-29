@@ -17,13 +17,265 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order sets accelerated deadlines and page limits for Social Security merits briefing, requires counsel to notify the government and certify notice, and defines required brief content and record citations. It limits extensions to extraordinary circumstances and requires advance motions that address opposing-party consent.
 
 * Rules
+** Immediately email required case and claimant information to government
+:PROPERTIES:
+:RULE_ID: ss-government-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: complaint
+:LOCATOR: Plaintiff’s Mandatory Notice to the Government, p. 1
+:END:
+#+begin_quote
+Plaintiff’s counsel shall; (a) immediately email the case name, case number, and social security number of the claimant or the worker on whose wage record for benefits was filed to the United States Attorney’s Office at usaohn.ssacompl@usdoj.gov and the office of regional counsel at ogc.ndoh@ssa.gov;
+#+end_quote
+Plaintiff’s counsel must immediately email the case and claimant identifiers to both listed government offices.
+
+** File certificate confirming government notice
+:PROPERTIES:
+:RULE_ID: ss-notice-certificate
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: complaint
+:LOCATOR: Plaintiff’s Mandatory Notice to the Government, p. 1
+:END:
+#+begin_quote
+file a certificate with this Court confirming that such notice has been sent, either by separate filing or as an allegation in the complaint.
+#+end_quote
+File a certificate of notice separately or allege notice in the complaint.
+
+** Discuss abandonment, remand, and magistrate consent
+:PROPERTIES:
+:RULE_ID: ss-discuss-abandonment-consent
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Initial Considerations, p. 2
+:END:
+#+begin_quote
+The parties are strongly encouraged to discuss the potential abandonment of claims or defenses, remand actions,
+#+end_quote
+The court strongly encourages discussion of abandonment, remand, and magistrate consent.
+
+** Commissioner files certified record within 60 days after service
+:PROPERTIES:
+:RULE_ID: commissioner-record-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 60
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:LOCATOR: Response to Complaint, p. 2
+:END:
+#+begin_quote
+The Commissioner must, within 60 days of being served with the complaint, file a copy of the certified administrative record which shall suffice as an answer to the complaint, unless a motion to dismiss is filed.
+#+end_quote
+The Commissioner must file the certified record within 60 days after service unless moving to dismiss.
+
+** Plaintiff files merits brief within 45 days after record
+:PROPERTIES:
+:RULE_ID: plaintiff-merits-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:VALUE: 45
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Plaintiff’s Brief on the Merits, p. 2
+:END:
+#+begin_quote
+Within 45 days of the filing of the certified administrative record, Plaintiff must file a primary submission entitled: Plaintiff’s Brief on the Merits.
+#+end_quote
+Plaintiff must file the merits brief within 45 days after the certified record.
+
+** Limit plaintiff merits brief to 25 pages
+:PROPERTIES:
+:RULE_ID: plaintiff-merits-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: Plaintiff’s Brief on the Merits, p. 2
+:END:
+#+begin_quote
+The brief must not exceed 25 pages in length, exclusive of addenda.
+#+end_quote
+The plaintiff merits brief is capped at 25 pages, excluding addenda.
+
+** Commissioner responds within 45 days
+:PROPERTIES:
+:RULE_ID: commissioner-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 45
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Commissioner’s Brief on the Merits, p. 3
+:END:
+#+begin_quote
+Within 45 days of the filing of Plaintiff’s brief on the merits, the Commissioner shall file a responsive brief entitled: Commissioner’s Opposition Brief.
+#+end_quote
+The Commissioner must file the opposition brief within 45 days after the plaintiff merits brief.
+
+** Limit Commissioner merits brief to 25 pages
+:PROPERTIES:
+:RULE_ID: commissioner-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: Commissioner’s Brief on the Merits, p. 3
+:END:
+#+begin_quote
+The brief must not exceed 25 pages in length, exclusive of addenda.
+#+end_quote
+The Commissioner’s merits brief is capped at 25 pages, excluding addenda.
+
+** Plaintiff may reply within 14 days only on raised issues
+:PROPERTIES:
+:RULE_ID: plaintiff-reply-scope-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: plaintiff
+:APPLIES_TO: reply-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Plaintiff’s Reply Brief, p. 3
+:END:
+#+begin_quote
+Within 14 days after the Commissioner submits an opposition brief, Plaintiff may file a reply brief. Plaintiff’s reply brief may only address issues raised in the Commissioner’s brief, may not raise new issues, and may not reiterate previous arguments.
+#+end_quote
+Plaintiff may file a reply within 14 days, limited to issues raised in the opposition and without new or repeated arguments.
+
+** Limit plaintiff reply brief to 10 pages
+:PROPERTIES:
+:RULE_ID: plaintiff-reply-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: plaintiff
+:APPLIES_TO: reply-brief
+:VALUE: 10
+:UNIT: pages
+:LOCATOR: Plaintiff’s Reply Brief, p. 3
+:END:
+#+begin_quote
+No reply brief may exceed 10 pages.
+#+end_quote
+A reply brief may not exceed ten pages.
+
+** Limit extensions to extraordinary circumstances and move five days ahead
+:PROPERTIES:
+:RULE_ID: ss-extension-requirements
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: Extensions, p. 3
+:END:
+#+begin_quote
+This Court will not grant extensions other than on motions demonstrating extraordinary circumstances. Further, any request for an extension of time must be filed at least five days prior to the filing deadline and must indicate whether consent to the extension was sought and/or obtained from the opposing party.
+#+end_quote
+An extension motion must show extraordinary circumstances, be filed at least five days before the deadline, and state whether opposing-party consent was sought or obtained.
+
+** Include enumerated legal issues in merits and reply briefs
+:PROPERTIES:
+:RULE_ID: brief-legal-issues-section
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 10(a), p. 3
+:END:
+#+begin_quote
+An enumerated Statement of Legal Issues involved in the case.
+#+end_quote
+Each party’s brief must include an enumerated statement of legal issues.
+
+** Cite transcript page for each fact in neutral statement
+:PROPERTIES:
+:RULE_ID: brief-fact-statement-record-citations
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 10(b), pp. 3-4
+:END:
+#+begin_quote
+Each fact must be supported by a specific reference to the transcript page number on which that fact is found.
+#+end_quote
+Support each fact with its transcript page citation and state facts neutrally without argument.
+
+** Include argument and specific requested relief
+:PROPERTIES:
+:RULE_ID: brief-argument-and-relief
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 10(c)-(d), p. 4
+:END:
+#+begin_quote
+An Argument containing the party’s analysis and advocacy concerning the issues to be decided. Commissioner’s brief must specifically respond to the issues raised by Plaintiff.
+
+       d.      A Conclusion setting forth the specific relief sought by the party.
+#+end_quote
+Include analysis and advocacy, have the Commissioner respond to plaintiff’s issues, and conclude with the specific relief sought.
+
+** Cite transcript evidence for challenged findings
+:PROPERTIES:
+:RULE_ID: plaintiff-address-challenged-findings
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:LOCATOR: 11, p. 4
+:END:
+#+begin_quote
+Plaintiff’s Argument section must address each of the Commissioner’s findings that Plaintiff claims does not have the support of substantial evidence by citing specific references to the evidence in the transcript supporting Plaintiff’s arguments.
+#+end_quote
+For each challenged finding, plaintiff must cite supporting transcript evidence.
+
+** Cite transcript evidence supporting Commissioner position
+:PROPERTIES:
+:RULE_ID: commissioner-cite-sustaining-evidence
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: 12, p. 5
+:END:
+#+begin_quote
+The Commissioner’s brief must contain specific transcript references to the evidence that the Commissioner claims sustain the position that substantial evidence supports the decision at issue.
+#+end_quote
+The Commissioner must cite the transcript evidence supporting the decision.
 
 * Verification
