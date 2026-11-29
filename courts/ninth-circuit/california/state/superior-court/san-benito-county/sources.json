@@ -1,0 +1,18 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sanbenito",
+  "robots": {"url": "https://www.sanbenito.courts.ca.gov/robots.txt", "checked": "2026-11-29", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.sanbenito.courts.ca.gov/general-information/court-calendars-and-judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-j-omar-rodriguez", "url": "https://www.sanbenito.courts.ca.gov/general-information/court-calendars-and-judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "judge-page", "judge": "new-patrick-k-palacios", "url": "https://www.sanbenito.courts.ca.gov/general-information/court-calendars-and-judicial-assignments", "read": {"kind": "manual", "urls": []}},
+    {"role": "orders-index", "url": "https://www.sanbenito.courts.ca.gov/general-information/local-rules", "read": {"kind": "manual", "urls": []}},
+    {"role": "court-orders-index", "url": "https://www.sanbenito.courts.ca.gov/general-information/local-rules", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://www.sanbenito.courts.ca.gov/system/files/general/court-calendar-effective-july-1-2026-external-copy-wcag.pdf", "reason": "judicial assignment calendar, not a standing order"},
+    {"url": "https://www.sanbenito.courts.ca.gov/general-information/temporary-judge-program", "reason": "temporary judge program information, not a practice order"}
+  ],
+  "needs_browser": false,
+  "quirks": "The court calendar effective 7/1/2026 names J. Omar Rodriguez (Department 1) and Patrick K. Palacios (Department 3); Department 2 is Commissioner Page B. Galloway. Tentative ruling PDFs on the homepage were not standing orders. Court pages reviewed disclose no individual chambers procedures or court-wide general/standing orders. No case initials appeared in court documents."
+}
