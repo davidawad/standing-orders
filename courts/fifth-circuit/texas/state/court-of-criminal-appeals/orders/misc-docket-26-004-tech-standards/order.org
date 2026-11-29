@@ -18,7 +18,7 @@
 :STATUS: current
 :SUPERSEDES:
 :EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
-:VERIFIED_BY:
+:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-29
 :REVIEWED_BY:
 :END:
 
@@ -164,3 +164,23 @@ Once accepted, an eFiled document remains available to the filer for download fo
 The filing remains available for download for 30 days after acceptance.
 
 * Verification
+- technology-standards-scope: agree
+- efile-text-searchable-pdf: agree
+- scan-resolution: disagree -- the value unit is DPI (dots per inch), not points; the source also says searchable OCR is preferred
+- efile-security-restrictions: agree
+- single-pdf: disagree -- the rule omits bans on package/nested PDFs and embedded fonts, and the court’s option to require combining multiple PDFs with bookmarks
+- filename-limits: agree
+- native-media-format: agree
+- unsupported-media-original: agree
+- document-access-roles: disagree -- the quoted fee sentence is not the access rule; Role 6 access is limited by the Registered User Matrix and excludes documents marked confidential or sealed
+- efile-download-window: agree
+- missing: §1.1: standards change 30 days after adoption by both the Supreme Court and Court of Criminal Appeals.
+- missing: §3.1(B): when possible, generate documents from originating software using a PDF distiller.
+- missing: §3.1(C): searchable OCR is preferred for scanned documents.
+- missing: §3.2(A),(D): only VLC and Windows Media Player are listed as supported; when enhancing native media, retain the original and submit the enhanced copy in a supported format.
+- missing: §4 and §§4.1-4.8: statewide case categories/types and new/subsequent filing types must be accepted; courts may eliminate but not add codes. The sections specify civil, family, probate, MDL, juvenile, criminal, appellate, and additional-service configurations.
+- missing: §4.2.3: each Title IV-D case type must have one petitioner and two respondents.
+- missing: §4.8.6: clerks may omit listed extra services but may not add unlisted services; designated Title IV-D services must be available to the agency.
+- missing: §5.1: role definitions and permissions for appellate judges, trial judges, attorneys on a case, court staff, justice partners, parties, and other registered users.
+- missing: §§5.2-5.3: security levels (public, confidential, sealed) and required case-index, related-case, party, and document metadata fields.
+- missing: §5.4 and §§5.4.1-5.4.6: Registered User Matrix governing index visibility, protected styles, document access, and delay by case type across civil, family, probate, MDL, juvenile, and criminal cases.
