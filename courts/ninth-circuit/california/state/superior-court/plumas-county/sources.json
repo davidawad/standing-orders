@@ -1,0 +1,35 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-plumas",
+  "robots": {
+    "url": "https://plumas.courts.ca.gov/robots.txt",
+    "checked": "2026-11-29",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://plumas.courts.ca.gov/",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-william-abramson",
+      "url": "https://plumas.courts.ca.gov/online-services/tentative-rulings",
+      "read": {"kind": "manual", "urls": []}
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://plumas.courts.ca.gov/general-information/administrative-and-standing-orders",
+      "read": {"kind": "links", "match": "standing-order-regulating-media-activity-quincy-courthouse\\.pdf$"}
+    },
+    {
+      "role": "orders-index",
+      "url": "https://plumas.courts.ca.gov/general-information/court-calendars",
+      "read": {"kind": "manual", "urls": []}
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The homepage identifies Hon. William S. Abramson as presiding judge. The court calendar separates schedules effective January 1, 2026 and January 1, 2027; the latter lists Judge Madeline Warren for Department 2 and is future-dated as of this survey. The court-wide standing orders page lists a single media-activity order; the other listed documents are administrative orders. The linked PDF is scanned and pdftotext produced no text. No case initials were found in court documents."
+}
