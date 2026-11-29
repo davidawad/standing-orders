@@ -17,13 +17,440 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Registered users generally must file Supreme Court papers electronically, observe the EFS document and size requirements, and maintain case service contacts. The guidelines also set procedures for appellate filings involving consolidated, sealed, confidential, emergency, and mediation matters. Rejected filings must be corrected within ten days, and certain redaction and resubmission rules apply.
 
 * Rules
+** Registered users file through EFS
+:PROPERTIES:
+:RULE_ID: registered-user-efs
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: except sealed cases and motions to proceed in forma pauperis
+:LOCATOR: § 2.3, p. 8
+:END:
+#+begin_quote
+With limited exception for sealed cases and motions to proceed in forma pauperis, Registered Users shall file all papers with the Supreme Court using the EFS.
+#+end_quote
+Registered users must file Supreme Court papers through the EFS unless an identified exception applies.
+
+** Maintain a working email address
+:PROPERTIES:
+:RULE_ID: registered-email
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 2.2.3.1, p. 7
+:END:
+#+begin_quote
+It is the responsibility of every Registered User to have a valid, working email address.
+#+end_quote
+Each registered user must maintain a working email address for notices and service.
+
+** Register as a service contact in each case
+:PROPERTIES:
+:RULE_ID: case-service-contact
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 2.4.1, p. 8
+:END:
+#+begin_quote
+In addition to filing an entry of appearance in each case, Registered Users must also add themselves to the case “Service Contacts” list on each case in the EFS.
+#+end_quote
+Registered users must add themselves to each case's service contact list to receive electronic service.
+
+** Do not enter opposing users' contact information
+:PROPERTIES:
+:RULE_ID: no-opposing-contact-entry
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-service
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 2.4.1, p. 8
+:END:
+#+begin_quote
+Registered Users should not enter contact information for opposing Registered Users on the case in the EFS.
+#+end_quote
+A registered user should not enter an opposing user's contact details in the case EFS record.
+
+** Use searchable, complete PDF or PDF-A filings
+:PROPERTIES:
+:RULE_ID: searchable-complete-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 5.3, p. 10
+:END:
+#+begin_quote
+All documents must be filed in a searchable portable document format (PDF or PDF-A) and completed in full.
+#+end_quote
+Filings must be complete and searchable in PDF or PDF-A format.
+
+** Do not submit fillable PDFs
+:PROPERTIES:
+:RULE_ID: no-fillable-pdfs
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 5.3, p. 10
+:END:
+#+begin_quote
+Fillable PDFs will not be accepted as the EFS does not support them.
+#+end_quote
+The EFS does not accept fillable PDF documents.
+
+** Keep documents correctly oriented
+:PROPERTIES:
+:RULE_ID: correct-document-orientation
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 5.3, p. 10
+:END:
+#+begin_quote
+The documents must be in the correct orientation.
+#+end_quote
+Documents must be oriented correctly for filing.
+
+** Name documents specifically and within 100 characters
+:PROPERTIES:
+:RULE_ID: document-name-length
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 5.4, p. 10
+:END:
+#+begin_quote
+Document names cannot exceed 100 characters.
+#+end_quote
+Use a specific document name no longer than 100 characters.
+
+** Observe EFS filing size limits
+:PROPERTIES:
+:RULE_ID: efs-size-limits
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: a single filing; 50 megabytes per envelope
+:LOCATOR: § 5.2, p. 10
+:END:
+#+begin_quote
+A single filing should not be greater than thirty-five (35) megabytes per filing and fifty (50) megabytes per envelope.
+#+end_quote
+A single filing is limited to 35 megabytes and an envelope to 50 megabytes.
+
+** Enter appearances in each case
+:PROPERTIES:
+:RULE_ID: entry-of-appearance
+:TOPIC: other
+:PROPOSED_TOPIC: appearances
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: existing case: before or with filing; new case: after docketing and before subsequent filings
+:LOCATOR: § 7.4, p. 24
+:END:
+#+begin_quote
+If not already entered on a case, attorneys shall file an Entry of Appearance before or when filing into an existing case.
+#+end_quote
+Counsel must file an entry of appearance before or with their first filing into an existing case.
+
+** File appearances after the initiating document is accepted in new cases
+:PROPERTIES:
+:RULE_ID: new-case-entry-of-appearance
+:TOPIC: other
+:PROPOSED_TOPIC: appearances
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.4, p. 24
+:END:
+#+begin_quote
+When starting a new case, attorneys shall file an Entry of Appearance after the Case Initiating Document has been accepted by the clerk’s office and the case docketed assigning it a Supreme Court case number and before submitting subsequent filings into the case.
+#+end_quote
+In a new case, counsel files an appearance after acceptance and docketing of the initiating document but before any later filings.
+
+** Mark emergency filings in the filing and comments field
+:PROPERTIES:
+:RULE_ID: identify-emergency-filing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: seeking emergency treatment
+:LOCATOR: § 7.5, p. 24
+:END:
+#+begin_quote
+Filers seeking emergency treatment of a filing shall make that clear in the body of the filing and indicate in the “Comments to Court” field that the filing is an emergency matter.
+#+end_quote
+A filer seeking emergency treatment must identify the emergency both in the filing and in the EFS comments.
+
+** File papers in sealed cases in hard copy
+:PROPERTIES:
+:RULE_ID: sealed-case-hardcopy
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.6, p. 24
+:END:
+#+begin_quote
+The EFS is not available for filing papers into a sealed case. Papers in sealed cases must be filed manually in hardcopy with the clerk’s office.
+#+end_quote
+Papers in sealed cases must be filed manually in hard copy with the clerk.
+
+** Identify documents filed under seal
+:PROPERTIES:
+:RULE_ID: identify-sealed-documents
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.7, p. 24
+:END:
+#+begin_quote
+When filing documents under seal or with a motion for permission to file documents under seal, the documents shall be clearly identified as being filed under seal or conditionally under seal pending order of the Supreme Court.
+#+end_quote
+Mark documents as sealed or conditionally sealed when filing them or seeking permission to file under seal.
+
+** Submit sealed documents separately and mark confidential
+:PROPERTIES:
+:RULE_ID: sealed-document-security
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.7, p. 24
+:END:
+#+begin_quote
+Sealed documents or documents filed conditionally under seal shall be filed as a separate PDF and designated as “Confidential” in the “Security” field.
+#+end_quote
+File sealed documents as separate PDFs and designate them confidential in the security field.
+
+** Mark confidential case filings as confidential
+:PROPERTIES:
+:RULE_ID: confidential-case-security
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: filing in a confidential case type
+:LOCATOR: § 7.8, p. 24
+:END:
+#+begin_quote
+When filing documents in confidential cases, the documents shall be designated as “Confidential” in the “Security” field.
+#+end_quote
+For confidential case types, select Confidential in the security field.
+
+** File separate papers in each consolidated case
+:PROPERTIES:
+:RULE_ID: consolidated-cases-separate-filings
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.3, p. 24
+:END:
+#+begin_quote
+Consolidated cases are not consolidated for purposes of filing in the EFS and therefore all documents must be filed separately in each case.
+#+end_quote
+Even when lower court cases were consolidated, appellate EFS filings must be made separately in each case.
+
+** Include all consolidated Supreme Court case numbers
+:PROPERTIES:
+:RULE_ID: consolidated-case-numbers
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.3, p. 24
+:END:
+#+begin_quote
+Fillings in consolidated cases shall include the Supreme Court case numbers for each consolidated case.
+#+end_quote
+Each filing in consolidated matters should identify every related Supreme Court case number.
+
+** Correct rejected filings within ten days
+:PROPERTIES:
+:RULE_ID: rejected-filing-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 10
+:UNIT: days
+:LOCATOR: § 7.11.4, p. 27
+:END:
+#+begin_quote
+A rejected filing shall be corrected and resubmitted within ten (10) days from service of notice of the rejection.
+#+end_quote
+Correct and resubmit a rejected filing within ten days after service of the rejection notice.
+
+** Explain a late resubmission caused by rejection
+:PROPERTIES:
+:RULE_ID: late-resubmission-explanation
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: resubmitted after the filing due date because of court rejection
+:LOCATOR: § 7.11.5, p. 27
+:END:
+#+begin_quote
+When the resubmitted document is filed after the filing due date because of a court rejection, the Registered User shall resubmit the filing adding “Envelope [number] Resubmission” in the “Comments to Court” field and attach a copy of the previously rejected submission details.
+#+end_quote
+If a court rejection causes resubmission after the due date, identify the envelope resubmission in comments and attach the rejected submission details.
+
+** Redact non-public information before filing
+:PROPERTIES:
+:RULE_ID: redact-private-information
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 7.11.2.1, p. 26
+:END:
+#+begin_quote
+It is the responsibility of Registered Users to ensure that non-public information or personal identifying information is appropriately redacted prior to filing
+#+end_quote
+Registered users must redact non-public and personally identifying information before filing.
+
+** File redacted version first and confidential version as attachment
+:PROPERTIES:
+:RULE_ID: redacted-document-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:CONDITION: filing a redacted document
+:LOCATOR: § 7.11.2.2, p. 26
+:END:
+#+begin_quote
+When filing a redacted document, Registered Users shall file the redacted version of the document as the lead document with the non-redacted version as an attachment marked “Confidential.”
+#+end_quote
+File the redacted copy as the lead document and attach the unredacted copy marked confidential.
+
+** Complete appellate mediation statement within twenty days
+:PROPERTIES:
+:RULE_ID: mediation-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:VALUE: 20
+:UNIT: days
+:LOCATOR: § 8.3, p. 28
+:END:
+#+begin_quote
+All parties to eligible cases will be required to complete a Mediation Statement within twenty (20) days from the date of the Notice of Eligibility.
+#+end_quote
+Each party in an eligible appellate mediation case must complete the statement within twenty days of the eligibility notice.
+
+** E-file Part I and serve one copy on opposing counsel
+:PROPERTIES:
+:RULE_ID: mediation-part-i-service
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 8.4, p. 28
+:END:
+#+begin_quote
+All parties must efile Part I to the Appellate Mediation Program and eserve one (1) copy to all opposing counsel.
+#+end_quote
+E-file Part I with the mediation program and e-serve one copy on opposing counsel.
+
+** Do not send Part II to opposing parties
+:PROPERTIES:
+:RULE_ID: mediation-part-ii-confidential
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 8.5, p. 29
+:END:
+#+begin_quote
+Part II is for the use of the mediator only. Do NOT send a copy of Part II to opposing parties.
+#+end_quote
+Part II is confidential for the mediator and must not be sent to opposing parties.
+
+** File mediation consent orders with service
+:PROPERTIES:
+:RULE_ID: mediation-consent-order-service
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 8.8, p. 30
+:END:
+#+begin_quote
+This document should be filed with the Appellate Mediation Program and served on the opposing party.
+#+end_quote
+File a mediation consent order with the program and serve opposing parties.
+
+** File formal mediation sanctions with service
+:PROPERTIES:
+:RULE_ID: mediation-sanctions-service
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: § 8.9, p. 30
+:END:
+#+begin_quote
+Formal sanctions should be filed with the Appellate Mediation Program and served on the opposing party.
+#+end_quote
+File formal sanctions with the program and serve the opposing party.
 
 * Verification
