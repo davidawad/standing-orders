@@ -1,0 +1,42 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "uscgcoca",
+  "robots": {
+    "url": "https://www.uscg.mil/robots.txt",
+    "checked": "2026-11-28",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.uscg.mil/Resources/Legal/Court-of-Criminal-Appeals/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.uscg.mil/Resources/Legal/Court-of-Criminal-Appeals/"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.uscg.mil/Resources/Legal/Court-of-Criminal-Appeals/CGCCA-Orders/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.uscg.mil/Resources/Legal/Court-of-Criminal-Appeals/CGCCA-Orders/",
+      "reason": "case-specific orders in the appellate docket (orders to represent, reconsideration, recusal); no standing orders"
+    },
+    {
+      "url": "https://www.uscg.mil/Portals/0/Headquarters/Legal/cca/CGCCA%20Rules%20of%20Appellate%20Procedure%20with%20JRAP%20(Nov%202026).pdf",
+      "reason": "court-wide Rules of Appellate Procedure; not fetched (site returned 403 to curl; browser save not completed)"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Judges are listed on the court home page with no per-judge pages or chambers rules; no judge publishes standing orders. Court Orders page lists only case-specific orders. Court-wide CGCCA Rules of Appellate Procedure with JRAP (Nov 2026) exists but uscg.mil returns 403 to curl; not saved. Judges' entries are new- ids from the home page (no CourtListener match). Nov 2026 rules PDF not saved."
+}
