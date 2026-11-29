@@ -17,13 +17,64 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This ERISA scheduling form sets a final submission date and allows a party to request a trial. It controls discovery beyond the administrative record, filing of the record and status reports, and briefing procedures.
 
 * Rules
+** Seek leave and describe requested discovery beyond the record
+:PROPERTIES:
+:RULE_ID: erisa-discovery-motion
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.B, p. 1
+:END:
+#+begin_quote
+If either party wishes to conduct discovery beyond the administrative record, that party shall file a motion requesting same on or before _____, citing appropriate authority as to why discovery should be allowed in this particular case and setting forth with specificity the discovery sought
+#+end_quote
+Request discovery beyond the record by motion, with authority and a specific description of the discovery.
+
+** File response to discovery motion within seven days
+:PROPERTIES:
+:RULE_ID: erisa-discovery-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: I.B, p. 1
+:END:
+#+begin_quote
+any response should be filed by seven days thereafter.
+#+end_quote
+Respond to a motion for discovery within seven days.
+
+** Submit courtesy record within three business days when over 15 pages
+:PROPERTIES:
+:RULE_ID: erisa-record-courtesy-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: if the record exceeds 15 pages
+:LOCATOR: I.C, pp. 1-2
+:END:
+#+begin_quote
+If the Record exceeds 15 pages, the parties shall also jointly submit an exact courtesy copy of the Record reflecting CM/ECF case number,
+#+end_quote
+If the record is over 15 pages, jointly submit the exact courtesy copy within three business days of electronic filing.
 
 * Verification
