@@ -17,13 +17,318 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This order sets attendance, preparation, disclosure, discovery, filing, and electronic-notice requirements for the case management conference. It also establishes settlement, fee-budget, and electronic-filing procedures.
+
 * Rules
+** Lead counsel and settlement-authority representatives attend CMC
+:PROPERTIES:
+:RULE_ID: cmc-attendance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: CMC notice
+:END:
+#+begin_quote
+Lead counsel, parties with full settlement authority, and a representative with full settlement authority of any Insurance Carrier must be present and have calendars available for scheduling.
+#+end_quote
+Lead counsel, parties with full settlement authority, and an insurer representative with full authority must attend with calendars.
+
+** Failure to appear may result in sanctions
+:PROPERTIES:
+:RULE_ID: cmc-absence-sanctions
+:TOPIC: case-management
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: CMC notice
+:END:
+#+begin_quote
+Absent leave of court, failure of the attorneys and parties or party representatives to appear may result in the imposition of sanctions.
+#+end_quote
+Absence without leave may result in sanctions.
+
+** Seek leave or continuance at least 14 days before CMC
+:PROPERTIES:
+:RULE_ID: cmc-excuse-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: CMC notice
+:END:
+#+begin_quote
+If the presence of a party or lead counsel will constitute an undue hardship or a continuance is needed, a written motion to excuse the presence of such person or to continue must be filed no later than fourteen (14) days prior to the CMC.
+#+end_quote
+File a written motion no later than 14 days before the CMC to excuse a person or continue for undue hardship.
+
+** Include three dates in continuance motion
+:PROPERTIES:
+:RULE_ID: cmc-proposed-dates
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: CMC notice
+:END:
+#+begin_quote
+Counsel are instructed to confer and agree on three proposed dates and include them in the motion for continuance.
+#+end_quote
+Counsel must confer and include three agreed dates in a continuance motion.
+
+** File magistrate consent 14 days before CMC
+:PROPERTIES:
+:RULE_ID: magistrate-consent-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Consent to jurisdiction
+:END:
+#+begin_quote
+Any consent to the jurisdiction of the Magistrate Judge must be filed with the Court no later than fourteen (14) days prior to the CMC.
+#+end_quote
+File any consent to magistrate jurisdiction no later than 14 days before the CMC.
+
+** Make initial disclosures 14 days before CMC
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Application of Rule 26(a)
+:END:
+#+begin_quote
+These disclosures must be made no later than 14 days before the CMC.
+#+end_quote
+Make the required initial disclosures no later than 14 days before the CMC.
+
+** Raise initial-disclosure objection in planning report
+:PROPERTIES:
+:RULE_ID: initial-disclosure-objection
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: Application of Rule 26(a)
+:END:
+#+begin_quote
+If a party wishes to object to the requirement of initial disclosures, it must do so as part of the planning meeting report.
+#+end_quote
+State any objection to initial disclosures in the planning meeting report.
+
+** No formal discovery before CMC except limited relief discovery
+:PROPERTIES:
+:RULE_ID: formal-discovery-stay
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Formal discovery stayed until CMC
+:END:
+#+begin_quote
+no preliminary formal discovery may be conducted prior to the CMC except such discovery as is necessary and appropriate to support or defend against any challenge to jurisdiction or claim for emergency, temporary, or preliminary relief.
+#+end_quote
+Formal discovery is stayed until the CMC, except discovery needed for jurisdictional challenges or emergency or preliminary relief.
+
+** File jointly signed planning report three business days before CMC
+:PROPERTIES:
+:RULE_ID: planning-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Preparation for CMC
+:END:
+#+begin_quote
+A jointly signed report of this planning meeting shall be filed no later than 3 business days before the CMC.
+#+end_quote
+File the jointly signed planning report at least three business days before the CMC.
+
+** Plaintiff makes written damages demand 14 days before CMC
+:PROPERTIES:
+:RULE_ID: plaintiff-demand
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: case-management-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: Preparation for CMC
+:END:
+#+begin_quote
+At least fourteen (14) days prior to meeting with the Court, Plaintiff(s) shall have made a demand with a written description and monetary breakdown of the damages claimed,
+#+end_quote
+Plaintiff must provide a written demand with a damages description and monetary breakdown at least 14 days before the CMC.
+
+** Defendant responds with offer within seven days
+:PROPERTIES:
+:RULE_ID: defendant-offer
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: case-management-conference
+:VALUE: 7
+:UNIT: days
+:LOCATOR: Preparation for CMC
+:END:
+#+begin_quote
+and no later than seven (7) days thereafter, Defendant(s) shall have responded with an offer.
+#+end_quote
+Defendant must respond with an offer no later than seven days after the plaintiff’s demand.
+
+** Do not file discovery materials except for motion or trial use
+:PROPERTIES:
+:RULE_ID: discovery-materials-not-filed
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Filing of discovery materials
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, initial disclosures, discovery depositions, interrogatories, requests for documents, requests for admissions, and answers and responses thereto shall not be filed with the Clerk’s Office, except that discovery materials may be filed as evidence in support of a motion or for use at trial.
+#+end_quote
+Do not file discovery materials unless they support a motion or are for trial use, absent a court order.
+
+** File motion-support discovery with supporting memorandum
+:PROPERTIES:
+:RULE_ID: discovery-support-timing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Filing of discovery materials
+:END:
+#+begin_quote
+In any event, discovery material submitted in support of any party’s position shall be filed at the same time as that party’s memorandum setting forth its position.
+#+end_quote
+File discovery materials supporting a position with the memorandum.
+
+** Seal discovery materials only under LR 5.2
+:PROPERTIES:
+:RULE_ID: discovery-sealing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Filing of discovery materials
+:END:
+#+begin_quote
+Materials may only be filed under seal pursuant to LR 5.2.
+#+end_quote
+File discovery materials under seal only as LR 5.2 permits.
+
+** Chambers will not accept courtesy copies unless requested
+:PROPERTIES:
+:RULE_ID: no-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Courtesy copies
+:END:
+#+begin_quote
+Chambers will not accept courtesy copies of pleadings or memoranda unless expressly requested by the Court.
+#+end_quote
+Do not send courtesy copies unless the Court requests them.
+
+** Fax urgent manually filed documents within two business days of event
+:PROPERTIES:
+:RULE_ID: manual-filing-fax
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Courtesy copies
+:END:
+#+begin_quote
+Any pleadings or memoranda not electronically filed and due within two (2) business days of a conference/hearing/trial shall be faxed to the Court as well as opposing counsel on the same day it is manually filed.
+#+end_quote
+Fax manually filed pleadings or memoranda due within two business days of a conference, hearing, or trial to the Court and opposing counsel on the filing day.
+
+** Bring fee and expense estimate to CMC when fee claim is available
+:PROPERTIES:
+:RULE_ID: fees-budget
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:LOCATOR: Preliminary Estimate/Budget
+:END:
+#+begin_quote
+If this case contains such a claim, each party must bring to the CMC a preliminary estimate and/or budget of the amount of fees and expenses anticipated to be the subject of any such claim.
+#+end_quote
+Each party with a claim allowing fee recovery must bring a preliminary fee and expense estimate to the CMC.
+
+** Notify Court immediately if settled before CMC
+:PROPERTIES:
+:RULE_ID: settlement-before-cmc-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: case-management-conference
+:LOCATOR: Resolution prior to CMC
+:END:
+#+begin_quote
+In the event that this case is resolved prior to the CMC, counsel shall submit a jointly signed stipulation of settlement or dismissal, and notify the Court immediately by telephone or fax that the same is forthcoming.
+#+end_quote
+If the case resolves before the CMC, submit a joint settlement or dismissal stipulation and immediately notify the Court by phone or fax.
+
+** Attorneys file and receive notice electronically absent good cause
+:PROPERTIES:
+:RULE_ID: attorney-ecf
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Electronic filing
+:END:
+#+begin_quote
+the Court requires attorneys to receive notice of filings and to file documents electronically, absent a showing of good cause, unless otherwise excused by the rules, procedures or Orders of the Court.
+#+end_quote
+Attorneys must file and receive notice electronically absent good cause or an exception.
+
+** Turn on email notice and check mail regularly
+:PROPERTIES:
+:RULE_ID: email-notifications
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Electronic filing
+:END:
+#+begin_quote
+It is the responsibility of counsel to turn on their e-mail notification and check their mailboxes on a regular basis.
+#+end_quote
+Counsel must enable email notifications and regularly check mailboxes.
 
 * Verification

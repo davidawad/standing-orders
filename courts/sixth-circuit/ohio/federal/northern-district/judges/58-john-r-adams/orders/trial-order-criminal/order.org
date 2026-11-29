@@ -17,13 +17,402 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
 
+This order sets criminal trial preparation and courtroom requirements, including motions, witness and exhibit lists, jury instructions, subpoenas, technology, Jencks material, plea agreements, and counsel conduct.
+
 * Rules
+** Lead counsel and defendant attend pretrial conference
+:PROPERTIES:
+:RULE_ID: criminal-pretrial-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:LOCATOR: Opening
+:END:
+#+begin_quote
+Lead counsel of record must be present and prepared with full authority to discuss all aspects of the case, including any pending motions and trial schedule. The Defendant(s) must be present.
+#+end_quote
+Lead counsel must attend prepared with full authority, and defendants must be present.
+
+** Plea agreements not accepted after pretrial
+:PROPERTIES:
+:RULE_ID: criminal-no-pleas-after-pretrial
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Opening
+:END:
+#+begin_quote
+THE COURT WILL NOT ACCEPT PLEA AGREEMENTS AFTER THE DATE OF THE PRETRIAL.
+#+end_quote
+Plea agreements will not be accepted after the pretrial date.
+
+** Provide proper attire for defendants in custody before voir dire
+:PROPERTIES:
+:RULE_ID: criminal-custody-attire
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 1 Trial Days
+:END:
+#+begin_quote
+COUNSEL MUST PROVIDE PROPER ATTIRE FOR DEFENDANTS IN CUSTODY. ATTIRE IS TO BE PROVIDED TO THE U.S. MARSHAL’S SERVICE IN AKRON PRIOR TO THE START OF VOIR DIRE.
+#+end_quote
+Counsel must provide appropriate clothing to the Akron U.S. Marshals before voir dire for defendants in custody.
+
+** Counsel remain in courtroom 8:30 a.m. to 5:00 p.m.
+:PROPERTIES:
+:RULE_ID: criminal-courtroom-hours
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:LOCATOR: § 1 Trial Days
+:END:
+#+begin_quote
+Accordingly, counsel shall be present in the courtroom from 8:30 a.m. until 5:00 p.m. in order to address matters outside the presence of the jury.
+#+end_quote
+Counsel must be present from 8:30 a.m. to 5:00 p.m. to handle matters outside the jury’s presence.
+
+** All parties present while jury seated
+:PROPERTIES:
+:RULE_ID: criminal-parties-jury-present
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 1 Trial Days
+:END:
+#+begin_quote
+All parties are to be present in the courtroom at all times when the jury is seated.
+#+end_quote
+All parties must remain in court while the jury is seated.
+
+** File signed fact stipulations three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-fact-stipulations
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 2 Stipulations
+:END:
+#+begin_quote
+Said stipulations shall be signed by both counsel as well as the defendant and filed with the Court no later than three (3) business days prior to the trial date.
+#+end_quote
+File fact stipulations signed by counsel and defendant at least three business days before trial.
+
+** File joint preliminary statement three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-joint-statement
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 2 Preliminary Statements
+:END:
+#+begin_quote
+This statement will be used to set the context of the trial for the jury and must be filed no later than three (3) business days prior to the trial date.
+#+end_quote
+File the impartial joint preliminary statement, no more than two pages, at least three business days before trial.
+
+** File non-limine motions within 30 days after arraignment
+:PROPERTIES:
+:RULE_ID: criminal-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: § 3 Motions
+:END:
+#+begin_quote
+Motions other than Motions in Limine shall be filed no later than thirty (30) days following the date of arraignment.
+#+end_quote
+File motions other than motions in limine within 30 days after arraignment.
+
+** Obtain leave before filing a late motion
+:PROPERTIES:
+:RULE_ID: criminal-late-motion-leave
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-for-leave
+:LOCATOR: § 3 Motions
+:END:
+#+begin_quote
+Any party seeking to file a motion beyond this deadline shall first seek and obtain leave of Court.
+#+end_quote
+Obtain leave before filing a motion after the deadline.
+
+** Avoid pro forma motions and state substantial factual basis
+:PROPERTIES:
+:RULE_ID: criminal-pro-forma-motion
+:TOPIC: criminal-motions
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 3 Motions
+:END:
+#+begin_quote
+It is expected that every motion filed will be based on real factual need and be supported by a substantial foundation and such foundation will be explicitly stated in the motion pursuant to Local Criminal Rule 12.1.
+#+end_quote
+Each motion must rest on real factual need and expressly state its substantial foundation.
+
+** File responses to pretrial motions within seven days
+:PROPERTIES:
+:RULE_ID: criminal-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: § 3 Motions
+:END:
+#+begin_quote
+Responses to pretrial motions shall be filed within seven (7) days after service of the motion.
+#+end_quote
+File a response within seven days after service.
+
+** File trial briefs, exhibit lists, and limine motions seven business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-trial-filings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief exhibit-list motion-in-limine
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 3 Trial filings
+:END:
+#+begin_quote
+Trial briefs, exhibit lists and any Motions in Limine, shall be filed no later than seven (7) business days prior to the trial date with objections due three (3) days thereafter.
+#+end_quote
+File trial briefs, exhibit lists, and motions in limine at least seven business days before trial; objections follow within three days.
+
+** Provide witness lists to chambers three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-witness-lists
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 3 Trial filings
+:END:
+#+begin_quote
+Witness lists shall be provided to chambers, preferably via email to the Court’s courtroom deputy or law clerk (do not file or exchange) no later than three (3) business days prior to the trial date.
+#+end_quote
+Email witness lists to chambers without filing or exchanging them at least three business days before trial.
+
+** Supplement exhibit and witness lists immediately
+:PROPERTIES:
+:RULE_ID: criminal-supplement-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:LOCATOR: § 3 Trial filings
+:END:
+#+begin_quote
+Each attorney shall have a continuing obligation to supplement the party’s exhibit and witness lists immediately upon learning of any additional witness.
+#+end_quote
+Immediately supplement exhibit and witness lists when additional witnesses are learned.
+
+** Unidentified exhibits excluded absent good cause
+:PROPERTIES:
+:RULE_ID: criminal-unlisted-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § 3 Trial filings
+:END:
+#+begin_quote
+Exhibits not identified and exchanged prior to trial shall not be introduced at trial, absent a showing of good cause.
+#+end_quote
+Unidentified and unexchanged exhibits may not be introduced absent good cause.
+
+** Mark plaintiff and defense exhibits with designated number ranges
+:PROPERTIES:
+:RULE_ID: criminal-exhibit-numbering
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: § 6 Marking of Exhibits
+:END:
+#+begin_quote
+Plaintiff shall mark exhibits with numbers beginning with 1, and the defendant shall mark exhibits with numbers beginning with 1001.
+#+end_quote
+Plaintiff exhibits start at 1 and defense exhibits at 1001.
+
+** Offering party ensures technology for electronic exhibits
+:PROPERTIES:
+:RULE_ID: criminal-electronic-exhibits
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:LOCATOR: § 7 Technology for Exhibits
+:END:
+#+begin_quote
+Any party that seeks to offer into evidence any type of electronic exhibits - including, but not limited to, audio CDs, DVDs, videos, or any other manner of electronic media – shall bear entirely the burden of ensuring that the proper technology and equipment is available to allow a jury to view the media within the confines of the jury room and without any outside assistance.
+#+end_quote
+The offering party must provide technology allowing jurors to view electronic exhibits in the jury room without outside help.
+
+** File proposed voir dire questions seven business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 8 Voir Dire
+:END:
+#+begin_quote
+Proposed questions for the Court’s voir dire must be filed no later than seven (7) business days prior to the trial date.
+#+end_quote
+File proposed voir dire questions at least seven business days before trial.
+
+** Email courtesy copy of proposed voir dire
+:PROPERTIES:
+:RULE_ID: criminal-voir-dire-copy
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire
+:LOCATOR: § 8 Voir Dire
+:END:
+#+begin_quote
+Counsel is also instructed to provide a courtesy copy of the proposed voir dire electronically to the Court’s courtroom deputy or law clerk.
+#+end_quote
+Email a courtesy copy of proposed voir dire to the courtroom deputy or law clerk.
+
+** Provide charge-specific instructions
+:PROPERTIES:
+:RULE_ID: criminal-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:LOCATOR: § 9 Jury Instructions
+:END:
+#+begin_quote
+Counsel are required to provide jury instructions to the Court only on the law applicable to the particular charges for which the defendant is on trial.
+#+end_quote
+Provide instructions only on law applicable to the charges being tried; the Court supplies general boilerplate instructions.
+
+** Exchange instructions 10 calendar days before trial
+:PROPERTIES:
+:RULE_ID: criminal-jury-exchange
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 9 Jury Instructions
+:END:
+#+begin_quote
+Counsel shall exchange proposed jury instructions no later than ten (10) calendar days prior to the trial date.
+#+end_quote
+Exchange proposed instructions at least ten calendar days before trial.
+
+** File and deliver joint instruction submission three business days before trial
+:PROPERTIES:
+:RULE_ID: criminal-jury-joint
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 3
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 9 Jury Instructions
+:END:
+#+begin_quote
+A single joint submission of jury instructions shall be filed and hand-delivered or faxed to chambers no later than three (3) business days prior to the trial date,
+#+end_quote
+File and deliver or fax one joint set of agreed and disputed instructions to chambers three business days before trial.
+
+** Provide Jencks material by close of prior day absent safety concern
+:PROPERTIES:
+:RULE_ID: criminal-jencks
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 10 Jencks
+:END:
+#+begin_quote
+Unless there is a well-founded concern for the safety of the witness, the parties are strongly encouraged to provide Jencks and reciprocal Jencks material no later than the close of proceedings the day before the witness is expected to testify
+#+end_quote
+Parties are strongly encouraged to provide Jencks material by the preceding day unless there is a well-founded safety concern.
+
+** Provide plea agreement electronically one business day before hearing
+:PROPERTIES:
+:RULE_ID: criminal-plea-agreement
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § 11 Special Instructions
+:END:
+#+begin_quote
+the plea agreement shall be provided electronically to the Court’s courtroom deputy or law clerk no later than one business day prior to the scheduled hearing.
+#+end_quote
+Send the plea agreement electronically to the deputy or law clerk at least one business day before the hearing.
+
+** Counsel must communicate civilly
+:PROPERTIES:
+:RULE_ID: criminal-civility
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 12 Conduct of Counsel
+:END:
+#+begin_quote
+counsel are directed to be courteous and civil in all oral and written communications with each other and the Court.
+#+end_quote
+Counsel must be courteous and civil in oral and written communications.
 
 * Verification
