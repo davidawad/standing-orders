@@ -17,13 +17,165 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Court users must follow local rules and these procedures for hearings, remote appearances, withdrawals, continuances, and calendar deadlines. The guidelines describe separate ECF events for § 362 defaults and set the trustee’s role before Chapter 13 confirmation hearings. Remote appearances require advance requests and court approval; continuances are effective only after an order.
 
 * Rules
+** Request remote participation no later than two business days before the hearing
+:PROPERTIES:
+:RULE_ID: remote-appearance-request
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: request as soon as possible and no later than two business days before hearing
+:LOCATOR: Telephonic/Videoconference Participation, p. 1
+:END:
+#+begin_quote
+CM/ECF users must request to participate by telephone or videoconference by filing the “Request to Appear Remotely” event in CM/ECF (except as permitted by SC LBR 5005-4(c)).
+#+end_quote
+CM/ECF users must use the designated event to request telephone or video participation, subject to the cited exception.
+
+** Expect to appear in person unless the court approves remote appearance
+:PROPERTIES:
+:RULE_ID: in-person-unless-approved
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Telephonic/Videoconference Participation, p. 1
+:END:
+#+begin_quote
+Counsel and parties should anticipate attending the hearing in person unless the Court approves the request for remote appearance.
+#+end_quote
+In-person attendance is the default unless the court approves remote participation.
+
+** Obtain consent to withdraw after a response or objection
+:PROPERTIES:
+:RULE_ID: withdrawal-consent
+:TOPIC: other
+:PROPOSED_TOPIC: withdrawal-of-filings
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: a response or objection has been filed
+:LOCATOR: Withdrawal, p. 1
+:END:
+#+begin_quote
+If a response or objection is filed, withdrawal shall be made only with the consent of all responding parties, and the “Withdrawal from the Court Calendar” event in CM/ECF shall be used.
+#+end_quote
+After a response or objection, the proponent needs all responding parties’ consent and must use the calendar withdrawal event.
+
+** File consensual contested-matter withdrawal by 10 a.m. the prior business day
+:PROPERTIES:
+:RULE_ID: contested-withdrawal-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: withdrawal-of-filings
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: consensual withdrawal of a contested matter; by 10:00 a.m. on business day before hearing
+:LOCATOR: Withdrawal, p. 1
+:END:
+#+begin_quote
+The consensual withdrawal of a contested matter may be made by the proponent no later than 10:00 a.m. on the business day prior to the hearing.
+#+end_quote
+A consensual withdrawal of a contested matter is due by 10 a.m. on the prior business day.
+
+** Include the required information in a continuance request
+:PROPERTIES:
+:RULE_ID: continuance-request-contents
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:CONDITION: consensual continuance request
+:LOCATOR: Continuance, p. 1
+:END:
+#+begin_quote
+The request must be made as soon as possible and no later than 10:00 a.m. on the business day prior to the hearing, propose a date and time for the continued hearing from the dates available on the published calendar, and state the specific reason for the request.
+#+end_quote
+A consensual continuance request must be prompt, state a reason, and propose an available calendar date and time by the stated deadline.
+
+** A continuance takes effect only by court order
+:PROPERTIES:
+:RULE_ID: continuance-order
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:LOCATOR: Continuance, p. 1
+:END:
+#+begin_quote
+Continuances are not effective until granted by Court order.
+#+end_quote
+A request alone does not continue a hearing; the court must grant it.
+
+** Submit settlements and consent or default orders by 10 a.m. on the prior business day
+:PROPERTIES:
+:RULE_ID: calendar-settlement-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: settlements and requests for entry of orders by default or consent
+:LOCATOR: Other Calendar Management Deadlines, p. 2
+:END:
+#+begin_quote
+Settlements and requests for entry of orders by default or consent should be received by the Court as soon as possible but no later than 10:00 a.m. on the business day prior to the scheduled hearing.
+#+end_quote
+Submit settlements and default or consent order requests by 10 a.m. on the business day before the hearing.
+
+** File a no-response certification by 10 a.m. before the hearing for calendar removal
+:PROPERTIES:
+:RULE_ID: stay-default-calendar-removal
+:TOPIC: other
+:PROPOSED_TOPIC: automatic-stay
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CONDITION: no timely response to a § 362 motion and seeking calendar removal
+:LOCATOR: Default of Motion for Relief from Stay, p. 2
+:END:
+#+begin_quote
+For removal from the calendar, the Certification must be filed no later than 10:00 a.m. on the business day prior to the hearing.
+#+end_quote
+A movant using the no-response certification to remove a § 362 matter from calendar must file it by the stated cutoff.
+
+** State payment defaults specifically in a § 362 settlement default filing
+:PROPERTIES:
+:RULE_ID: stay-settlement-default-detail
+:TOPIC: other
+:PROPOSED_TOPIC: automatic-stay
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: default under a § 362 settlement order
+:LOCATOR: Default of § 362 Settlement Order, p. 2
+:END:
+#+begin_quote
+In the event of default under the terms of a settlement order, a party may file the CM/ECF event “Default of 362 Settlement Order” and state the details of the default, including with specificity the payments that have not been received since entry of the settlement order.
+#+end_quote
+The filing must detail the default, including each settlement payment not received.
+
+** A trustee must file confirmation recommendations or requests on the docket
+:PROPERTIES:
+:RULE_ID: chapter-13-trustee-recommendations
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: Additional Information Regarding Chapter 13 Confirmation Hearings, p. 2
+:END:
+#+begin_quote
+The trustee shall file any recommendation or request on the CM/ECF docket beginning at the time the applicable objection period for any matter has passed and continuing to the date of the hearing, including making recommendations on the hearing record.
+#+end_quote
+For Chapter 13 confirmation matters, the trustee must docket recommendations and requests after the objection period through the hearing date.
 
 * Verification
