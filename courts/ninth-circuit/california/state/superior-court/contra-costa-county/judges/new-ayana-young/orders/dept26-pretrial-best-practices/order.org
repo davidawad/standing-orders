@@ -17,13 +17,204 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Department 26 requires in-person appearances for specified long-cause, domestic-violence, trial, settlement and contempt proceedings, while allowing remote appearances for short-cause matters. Filings must state requested relief in the Request for Order, respect strict page limits and disclose AI use. The order sets trial deadlines for witness and exhibit lists, settlement procedures, discovery, trial briefs, motions in limine and trial preparation; it also limits email to court-approved requests and requires courtesy copies to be delivered to the D26 box.
 
 * Rules
+** Remote appearance for short-cause matters
+:PROPERTIES:
+:RULE_ID: short-cause-remote-appearance
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: short-cause matters
+:LOCATOR: Remote and in-person appearances, p. 1
+:END:
+#+begin_quote
+Parties may appear in person or remotely for short cause matters. Parties do not need to submit written requests to appear remotely.
+#+end_quote
+Parties may attend short-cause matters remotely without first submitting a written request.
+
+** In-person appearances required for specified proceedings
+:PROPERTIES:
+:RULE_ID: specified-in-person-appearances
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial settlement-conference
+:CONDITION: long-cause matters, domestic violence hearings, trials, settlement conferences, and contempt hearings
+:LOCATOR: Remote and in-person appearances, p. 1
+:END:
+#+begin_quote
+In person appearance is required for Long Cause, Domestic Violence hearings, Trials, Settlement Conferences and Contempt hearings.
+#+end_quote
+Parties must appear in person for these proceedings.
+
+** Relief requests must be contained in the Request for Order
+:PROPERTIES:
+:RULE_ID: relief-in-request-for-order
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Filings, p. 1
+:END:
+#+begin_quote
+All requests must be contained in your Request for Order (FL –300); do not include requests in the declarations.
+#+end_quote
+Put all requested relief in the Request for Order rather than declarations.
+
+** Declaration and exhibit page limits
+:PROPERTIES:
+:RULE_ID: declaration-exhibit-page-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: declaration
+:VALUE: 10
+:UNIT: pages
+:CONDITION: declarations and exhibits are each limited to 10 pages, with a 20-page total
+:LOCATOR: Filings, p. 1
+:END:
+#+begin_quote
+Local rule page limits (10 pages for declarations and 10 pages for exhibits for a total of 20 pages) are STRICTLY enforced in any case where an order permitting additional pages is granted upon request.
+#+end_quote
+Declarations and exhibits each have a 10-page limit, for a 20-page combined limit, subject to the stated leave process.
+
+** Disclose use of AI to prepare filings
+:PROPERTIES:
+:RULE_ID: disclose-ai-use
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: if AI is used to prepare a filing
+:LOCATOR: Filings, p. 1
+:END:
+#+begin_quote
+If AI is used to prepare any filings, disclosure is required.
+#+end_quote
+Disclose AI use when it was used to prepare a filing.
+
+** Email only joint requests to vacate a resolved matter
+:PROPERTIES:
+:RULE_ID: email-vacatur-request
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CONDITION: the matter is resolved before the court appearance and the request is joint
+:LOCATOR: Emails, p. 1
+:END:
+#+begin_quote
+If your matter is resolved prior to your court appearance, you may email the department with a joint written request to vacate your court appearance.
+#+end_quote
+The parties may email a joint written request to vacate when their matter resolves before the appearance.
+
+** Do not email other materials without court permission
+:PROPERTIES:
+:RULE_ID: no-unapproved-email-filings
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the court explicitly grants permission
+:LOCATOR: Emails, p. 1
+:END:
+#+begin_quote
+No other requests, briefs, documents, reports may be emailed unless the court explicitly grants permission, in which case, the words, “by court permission” should be included in the subject line.
+#+end_quote
+Do not email other requests or filing materials unless the court expressly permits it; include the required subject line phrase when permission is granted.
+
+** No courtesy copies; deliver them to the D26 box
+:PROPERTIES:
+:RULE_ID: courtesy-copies-d26-box
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Emails, p. 1
+:END:
+#+begin_quote
+Do not send courtesy copies; instead, drop them in the D26 box inside the courthouse.
+#+end_quote
+Deliver courtesy copies to the Department 26 box inside the courthouse.
+
+** Serve and file trial witness and exhibit lists seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-lists-seven-days
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: witness-list exhibit-list
+:VALUE: 7
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: domestic violence trials
+:LOCATOR: Domestic Violence Trials and Stipulations, Trial Submittal Deadlines, p. 2
+:END:
+#+begin_quote
+7 days before the date set for trial you must serve and file witness and exhibit lists:
+#+end_quote
+In domestic violence trials, serve and file witness and exhibit lists seven days before trial.
+
+** Complete formal discovery 30 days before trial
+:PROPERTIES:
+:RULE_ID: discovery-completion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: non-domestic-violence long-cause trials
+:LOCATOR: Non-DV Long Cause / Trials, Trial Submittal Timeline, p. 3
+:END:
+#+begin_quote
+All mandatory disclosures and formal discovery must be completed 30 days before trial, except that any expert witness may be deposed at late as 10 days before trial.
+#+end_quote
+Complete mandatory disclosures and formal discovery 30 days before trial, except expert depositions may occur as late as 10 days before trial.
+
+** File trial briefs no longer than 20 pages seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-brief-limit-and-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 20
+:UNIT: pages
+:CONDITION: non-domestic-violence long-cause trials; file and serve seven days before trial
+:LOCATOR: Non-DV Long Cause / Trials, Trial Submittal Timeline, p. 4
+:END:
+#+begin_quote
+Trial briefs must not exceed twenty (20) pages without leave of court.
+#+end_quote
+Trial briefs are limited to 20 pages absent leave and are due seven days before trial.
+
+** Serve documents within seven days of trial by hand or agreed email
+:PROPERTIES:
+:RULE_ID: late-trial-service-method
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: service seven days or fewer before trial
+:LOCATOR: Trial Protocol, Manner of Service, p. 5
+:END:
+#+begin_quote
+Any document served on another party 7 days or fewer before trial must be served by hand delivery, or, only if the receiving party has agreed, by electronic mail.
+#+end_quote
+Serve documents within seven days of trial by hand, or by email only if the recipient agrees.
 
 * Verification

@@ -17,13 +17,214 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Department 2 requires in-person appearances for long-cause, domestic-violence, trial, settlement and contempt proceedings. It requires requested relief to be included in the Request for Order and disclosure of AI use in filings. For non-DV long-cause matters, the order sets settlement conference, discovery, witness and exhibit, trial brief, and motion-in-limine deadlines; courtesy copies go to the D2 box, and late service near trial must be by hand or email.
 
 * Rules
+** In-person appearances required for specified proceedings
+:PROPERTIES:
+:RULE_ID: specified-in-person-appearances
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing trial settlement-conference
+:CONDITION: long-cause, domestic violence, trial, settlement, or contempt proceedings
+:LOCATOR: Remote and in-person appearances, p. 1
+:END:
+#+begin_quote
+In person appearance is required for Long Cause, all Domestic Violence hearings including trial setting, Trials, Settlement Conferences and Contempt hearings.
+#+end_quote
+Parties must appear in person for these proceedings.
+
+** Relief requests must be contained in the Request for Order
+:PROPERTIES:
+:RULE_ID: relief-in-request-for-order
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Filings, p. 1
+:END:
+#+begin_quote
+All requests must be contained in your Request for Order (FL-300); do not include requests in the declarations.
+#+end_quote
+Put all requested relief in the Request for Order rather than declarations.
+
+** Disclose use of AI to prepare filings
+:PROPERTIES:
+:RULE_ID: disclose-ai-use
+:TOPIC: other
+:PROPOSED_TOPIC: artificial-intelligence-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: if AI is used to prepare a filing
+:LOCATOR: AI usage, p. 1
+:END:
+#+begin_quote
+If AI is used to prepare any filings, disclosure is required.
+#+end_quote
+Disclose AI use when it was used to prepare a filing.
+
+** Courtesy copies go to the Department 2 box
+:PROPERTIES:
+:RULE_ID: courtesy-copies-d2-box
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: Emails, p. 1
+:END:
+#+begin_quote
+Do not email courtesy copies; instead, drop them in the D2 box inside the courthouse.
+#+end_quote
+Deliver courtesy copies to the Department 2 box inside the courthouse.
+
+** Complete a mandatory settlement conference before trial setting
+:PROPERTIES:
+:RULE_ID: msc-before-trial-setting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: non-DV long-cause matters
+:LOCATOR: Non-DV Long Cause / Trials, p. 3
+:END:
+#+begin_quote
+A Mandatory Settlement Conference (MSC) must be completed before the court sets your case for trial.
+#+end_quote
+Complete a mandatory settlement conference before the court sets the case for trial.
+
+** Exchange settlement demands 30 days before the settlement conference
+:PROPERTIES:
+:RULE_ID: msc-demand-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 30
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: non-DV long-cause matters
+:LOCATOR: Non-DV Long Cause / Trials, p. 3
+:END:
+#+begin_quote
+At least 30 days before the MSC, the parties are ordered to submit to each other their final settlement demands.
+#+end_quote
+Submit final settlement demands to each other at least 30 days before the MSC.
+
+** Respond to settlement demands 15 days before the settlement conference
+:PROPERTIES:
+:RULE_ID: msc-response-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 15
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: non-DV long-cause matters
+:LOCATOR: Non-DV Long Cause / Trials, p. 3
+:END:
+#+begin_quote
+At least 15 days before the MSC, the parties are ordered to respond to the other party’s settlement demand.
+#+end_quote
+Respond to the other party’s demand at least 15 days before the MSC.
+
+** File a settlement conference statement ten days before the conference
+:PROPERTIES:
+:RULE_ID: msc-statement-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 10
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:CONDITION: non-DV long-cause matters
+:LOCATOR: Non-DV Long Cause / Trials, p. 3
+:END:
+#+begin_quote
+Both parties are ordered to file a settlement conference statement 10 days prior the MSC.
+#+end_quote
+File the settlement conference statement ten days before the MSC.
+
+** Complete mandatory disclosures and formal discovery 30 days before trial
+:PROPERTIES:
+:RULE_ID: discovery-completion-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: non-DV long-cause matters
+:LOCATOR: Non-DV Long Cause / Trials, p. 3
+:END:
+#+begin_quote
+All mandatory disclosures and formal discovery must be completed 30 days before trial, except that any expert witness may be deposed at late as 10 days before trial.
+#+end_quote
+Complete mandatory disclosures and formal discovery 30 days before trial, except expert depositions may occur as late as 10 days before trial.
+
+** Hear discovery motions 15 days before trial
+:PROPERTIES:
+:RULE_ID: discovery-motion-hearing-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: non-DV long-cause matters
+:LOCATOR: Non-DV Long Cause / Trials, p. 3
+:END:
+#+begin_quote
+All discovery motions must be heard 15 days before the trial date.
+#+end_quote
+Discovery motions must be heard 15 days before trial.
+
+** File trial briefs no longer than 20 pages seven days before trial
+:PROPERTIES:
+:RULE_ID: trial-brief-limit-and-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+:VALUE: 20
+:UNIT: pages
+:CONDITION: non-DV long-cause matters; file and serve seven days before trial
+:LOCATOR: Non-DV Long Cause / Trials, p. 4
+:END:
+#+begin_quote
+Trial briefs must not exceed twenty (20) pages without leave of court.
+#+end_quote
+Trial briefs are limited to 20 pages absent leave and are due seven days before trial.
+
+** Serve documents within seven days of trial by hand or email
+:PROPERTIES:
+:RULE_ID: late-trial-service-method
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: service seven days or fewer before trial
+:LOCATOR: Trial Protocol, Manner of Service, p. 5
+:END:
+#+begin_quote
+Any document served 7 days or fewer before trial must be served by hand delivery, or by electronic mail.
+#+end_quote
+Serve documents within seven days of trial by hand delivery or email.
 
 * Verification
