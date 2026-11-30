@@ -2,27 +2,9 @@
   "schema": "standing-orders.not-surveyed/1",
   "courts": [
     {
-      "court": "conn",
-      "reason": "robots.txt disallows ClaudeBot and other AI crawlers by name; honored",
-      "evidence": "www.jud.ct.gov; curl: (28) Operation timed out",
-      "checked": "2026-11-29"
-    },
-    {
       "court": "nyappterm",
       "reason": "three judges' Part Rules PDFs would not download (403 to curl, BrowserOS timed out); one judge not in the court directory",
       "evidence": "www.nycourts.gov; HTTP 403",
-      "checked": "2026-11-29"
-    },
-    {
-      "court": "nc",
-      "reason": "robots.txt disallows /judicial-directory (the justices' pages) for all user agents; honored",
-      "evidence": "www.nccourts.gov; HTTP 403",
-      "checked": "2026-11-29"
-    },
-    {
-      "court": "ohioctapp",
-      "reason": "district sites fifthdistrictohcoa.gov and appeals.cuyahogacounty.gov disallow ClaudeBot by name; honored",
-      "evidence": "www.supremecourt.ohio.gov; curl: (28) Operation timed out",
       "checked": "2026-11-29"
     },
     {
@@ -41,18 +23,6 @@
       "court": "nev",
       "reason": "nvcourts.gov: court-wide orders are only in the ACIS portal (about 2,584 items, JavaScript list); not yet surveyed",
       "evidence": "www.nvcourts.gov; HTTP 403",
-      "checked": "2026-11-29"
-    },
-    {
-      "court": "oklacivapp",
-      "reason": "oscn.net robots.txt disallows all paths for every user agent; honored",
-      "evidence": "www.oscn.net; curl: (28) Operation timed out",
-      "checked": "2026-11-29"
-    },
-    {
-      "court": "okla",
-      "reason": "oscn.net robots.txt disallows all paths for every user agent; honored",
-      "evidence": "www.oscn.net; curl: (28) Operation timed out",
       "checked": "2026-11-29"
     }
   ]
