@@ -1,0 +1,27 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-losangeles",
+  "robots": {"url": "https://www.lacourt.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "court-orders-index", "url": "https://www.lacourt.ca.gov/pages/cp/general-orders",
+     "read": {"kind": "links", "match": "lascpubstorage\\.blob\\.core\\.windows\\.net/.+\\.pdf"}}
+  ],
+  "ignored": [
+    {"url": "https://www.lacourt.ca.gov/pages/lp/civil/tp/civil-case-types-and-specialty-courtrooms/cp/unlimited-civil", "reason": "civil index page; its general orders are the ones on the general-orders page"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBSVCExecutiveSupport-369-2025-GEN-006-00_MarijuanaPossession_010225.pdf", "reason": "courthouse security order, not a practice order"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBSVCExecutiveSupport-368-2025-GEN-005-00_CourtSecurityVideos_010225.pdf", "reason": "courthouse security order, not a practice order"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBSVCExecutiveSupport-367-2025-GEN-004-00_ExpressiveActivity_010225.pdf", "reason": "courthouse security order, not a practice order"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBSVCExecutiveSupport-366-2025-GEN-003-00UseofCameras010225.pdf", "reason": "courthouse security order, not a practice order"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBSVCExecutiveSupport-365-2025-GEN-002-00_CourtSecurity_010225.pdf", "reason": "courthouse security order, not a practice order"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBOPSCivil-403-2026-GEN-004-00_GeneralOrderReRecissionofCivilMandatoryEfilingOrder032026.pdf", "reason": "rescission of mandatory e-filing orders (civil, appellate, family, adoption, CARE, probate, complex, ODR), administrative"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBOPSFamily-58-2025-GEN-011-00AppointmentOfTemporaryJudgesInFamilyLaw.pdf", "reason": "appointment of temporary judges, administrative; also the temporary-judge training, facsimile-signature, minors-counsel panel and mental-health appointed counsel/experts orders"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBWEBRESOURCE-332-2017-GEN-017JCCPDelegationOrder060817.pdf", "reason": "JCCP delegation order, administrative"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cts-webgrouppublic/LIBOPSFamily/Online%20Services/Efiling/2022-GEN-009-00FamilyLawEfilingGeneralOrder041322.pdf", "reason": "family e-filing mandate, rescinded 2026-03-20"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBOPSProbate-6-GeneralOrderReMandatoryElectronicFilingForProbateRecords.pdf", "reason": "probate e-filing mandate, rescinded 2026-03-20"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBOPSCivil-45-GenOrderReComplexEfiling.pdf", "reason": "complex civil e-filing mandate, rescinded 2026-03-20"},
+    {"url": "https://lascpubstorage.blob.core.windows.net/cpw/LIBOPSProbate-33-StandingOrderReWaiverOfTransferFee.pdf", "reason": "fee waiver, administrative"},
+    {"url": "https://www.lacourt.ca.gov/", "reason": "statewide rules and Local Rules of Court belong to another project"}
+  ],
+  "needs_browser": true,
+  "quirks": "Only court-wide general orders were surveyed (2026-11-30). The court has roughly 500 judicial officers; per-department courtroom information sheets are not surveyed, so roster.json is empty and no judge is confirmed or marked none_published. lacourt.ca.gov is an Angular site: menu and card links do not appear in the page's link list, so pages are reached by clicking; /robots.txt returns an HTTP error (no robots file). The PDFs live on lascpubstorage.blob.core.windows.net and download with plain curl."
+}
