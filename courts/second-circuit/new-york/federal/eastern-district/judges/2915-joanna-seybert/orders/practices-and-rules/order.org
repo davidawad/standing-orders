@@ -17,13 +17,198 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Seybert’s rules cover chambers communications, ECF motion practice, adjournments, courtesy copies, and civil trial preparation. They require pre-motion conferences for Rule 12 and Rule 56 motions and set detailed deadlines for pretrial and post-trial filings.
 
 * Rules
+** No ex parte chambers communications
+:PROPERTIES:
+:RULE_ID: no-ex-parte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+Except as otherwise permitted by law or in accordance with these Individual Rules, ex parte communications with Chambers are not permitted.
+#+end_quote
+Do not communicate ex parte with chambers except where permitted by law or the rules.
+** Letters limited to four pages
+:PROPERTIES:
+:RULE_ID: letter-limit
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 4
+:UNIT: pages
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Letters shall include the case name and number, and shall not exceed four (4) pages.
+#+end_quote
+Identify the case and limit letters to four pages.
+** Requests for court relief filed as motions
+:PROPERTIES:
+:RULE_ID: motion-label
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Any document seeking relief of any kind from the Court must be filed as a “Motion” (and not as a “Letter”).
+#+end_quote
+File requests for court relief as motions.
+** Adjournment requests due two business days in advance
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 2
+:UNIT: days
+:LOCATOR: I.F.1
+:END:
+#+begin_quote
+All requests for adjournments of Court appearances and scheduled hearings or extensions of deadlines shall be made as soon as a party is aware of the need and, in any event, at least two (2) business days prior to the appearance, scheduled hearing, or deadline, absent an emergency.
+#+end_quote
+Submit requests promptly and at least two business days before the event or deadline absent emergency.
+** Adjournment request contents
+:PROPERTIES:
+:RULE_ID: adjournment-contents
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.F.2
+:END:
+#+begin_quote
+All adjournment and extension requests must state:
+#+end_quote
+Include the original date or deadline, prior requests and outcomes, reason, opposing counsel’s consent or reason for withholding it, and any affected schedule changes.
+** Notify court immediately of settlement
+:PROPERTIES:
+:RULE_ID: settlement-notice
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.G
+:END:
+#+begin_quote
+Any time a settlement is reached, including prior to jury selection or during trial, the parties are required to immediately notify the Court by filing a notice letter to ECF.
+#+end_quote
+Immediately file an ECF notice letter when a settlement is reached.
+** Pre-motion conference for Rule 12 and 56 motions
+:PROPERTIES:
+:RULE_ID: premotion-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: III.B
+:END:
+#+begin_quote
+Pre-Motion Conference Requests in Civil Cases are required for dismissal motions pursuant Rule 12 of the Federal Rules of Civil Procedure and summary judgment motions pursuant to Rule 56 of the Federal Rules of Civil Procedure.
+#+end_quote
+Request a pre-motion conference before Rule 12 dismissal and Rule 56 summary judgment motions.
+** Motion memorandum page limits
+:PROPERTIES:
+:RULE_ID: brief-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: III.E.1
+:END:
+#+begin_quote
+memoranda of law in support of and in opposition to motions are limited to twenty-five (25) pages, and reply memoranda are limited to ten (10) pages.
+#+end_quote
+Support and opposition briefs have a 25-page limit and replies a 10-page limit.
+** Motion papers filed after full briefing
+:PROPERTIES:
+:RULE_ID: motion-bundling
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: III.E.3
+:END:
+#+begin_quote
+No motion papers are to be filed until the motion has been fully briefed, unless doing so could result in a loss of a legal right.
+#+end_quote
+Do not file motion papers until briefing is complete unless delay could cause loss of a legal right.
+** Courtesy copy for ECF documents over 10 pages
+:PROPERTIES:
+:RULE_ID: courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 10
+:UNIT: pages
+:LOCATOR: IV.A
+:END:
+#+begin_quote
+For all documents filed on ECF that are more than ten (10) pages, one courtesy copy of such document shall be sent to Chambers.
+#+end_quote
+Send chambers one copy of each ECF document longer than ten pages.
+** Joint pretrial order due within 60 days
+:PROPERTIES:
+:RULE_ID: jpto-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+ :VALUE: 60
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: VI.A
+:END:
+#+begin_quote
+within sixty (60) days from the date for the completion of discovery in a civil case
+#+end_quote
+Submit the joint pretrial order within 60 days after discovery completion, or after resolution of a filed dispositive motion.
+** Trial exhibits served three days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: VI.C.2
+:END:
+#+begin_quote
+The parties shall serve on opposing counsel, but not file on ECF, all documentary exhibits.
+#+end_quote
+Three days before trial, serve exhibits on opposing counsel without filing them on ECF, and provide the court with two tabbed copies.
+** Bench trial findings due within 21 days
+:PROPERTIES:
+:RULE_ID: bench-findings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+ :VALUE: 21
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: VI.C.3
+:END:
+#+begin_quote
+Within twenty-one (21) days after the conclusion of trial, the parties shall file proposed findings of fact and conclusions of law, with citations to the trial record, together with supporting legal authority.
+#+end_quote
+After a bench trial, file proposed findings and conclusions within 21 days, with record citations and legal authority.
 
 * Verification
