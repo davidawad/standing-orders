@@ -17,13 +17,215 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This standing order sets the procedure for requesting settlement conferences, exchanging demands and offers, and submitting confidential statements. Parties must attend personally, with representatives who have settlement authority, and conferences occur remotely by Zoom unless ordered otherwise. It also sets deadlines for adjournment motions and requires parties to arrange any needed interpretation.
 
 * Rules
+** Joint settlement request with four dates
+:PROPERTIES:
+:RULE_ID: conference-request
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 4
+:UNIT: copies
+:LOCATOR: I.A.1, p. 1
+:END:
+#+begin_quote
+The letter must include four (4) dates when all counsel AND party representatives are available within the next eight (8) weeks for a three-hour block of time.
+#+end_quote
+File a joint ECF request with four dates in the coming eight weeks when counsel and party representatives are available for three hours.
+
+** Plaintiff demand fourteen days before conference
+:PROPERTIES:
+:RULE_ID: plaintiff-demand
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: I.B.1, p. 1
+:END:
+#+begin_quote
+At least fourteen (14) days prior to the settlement conference, plaintiff (if pro se) or plaintiff’s counsel shall submit a written itemization of damages and settlement demand to defendant (if pro se) or defendant’s counsel with a brief explanation of why such a settlement is appropriate.
+#+end_quote
+Submit the written damages itemization and demand at least 14 days before the conference.
+
+** Defendant offer seven days before conference
+:PROPERTIES:
+:RULE_ID: defendant-offer
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: I.B.2, p. 1
+:END:
+#+begin_quote
+No later than seven (7) days prior to the settlement conference, defendant (if pro se) or defendant’s counsel shall submit a written offer to plaintiff (if pro se) or plaintiff’s counsel with a brief explanation of why such a settlement is appropriate.
+#+end_quote
+Submit a written offer and explanation at least seven days before the conference.
+
+** Ex parte statement five business days before conference
+:PROPERTIES:
+:RULE_ID: ex-parte-statement
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: I.C.1, p. 1
+:END:
+#+begin_quote
+At least five (5) business days before the settlement conference, each party shall submit to chambers by email (Henry_Chambers@nyed.uscourts.gov) an ex parte settlement statement not to exceed four (4) pages.
+#+end_quote
+Email Chambers an ex parte statement of no more than four pages at least five business days before the conference.
+
+** Settlement statement stays confidential and off docket
+:PROPERTIES:
+:RULE_ID: confidential-statement
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.C.2, p. 1
+:END:
+#+begin_quote
+The ex parte statement will be treated as confidential, will not be shared with the other parties in the case, and will not be docketed.
+#+end_quote
+Do not docket the statement; it remains confidential and is not shared with other parties.
+
+** Ex parte statement contents
+:PROPERTIES:
+:RULE_ID: statement-contents
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.C.3, p. 2
+:END:
+#+begin_quote
+The ex parte statement shall address the following: (1) the status of settlement discussions; (2) the most recent demand and offer made; (3) a realistic assessment of the strengths and weakness of the case (including legal analysis, where applicable); and (4) any information that may assist the Court in helping the parties resolve the matter
+#+end_quote
+Address settlement status, latest demand and offer, case strengths and weaknesses, and information helpful to resolution.
+
+** Attach latest demand or offer
+:PROPERTIES:
+:RULE_ID: attach-demand
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.C.4, p. 2
+:END:
+#+begin_quote
+The ex parte settlement position statement must attach the party’s most recently communicated demand or offer.
+#+end_quote
+Attach the party’s latest communicated demand or offer.
+
+** Personal attendance required
+:PROPERTIES:
+:RULE_ID: party-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A.1, p. 2
+:END:
+#+begin_quote
+Parties are required to personally attend the conference even if represented by counsel.
+#+end_quote
+Each party must personally attend, even if represented.
+
+** Corporate attendee has full settlement authority
+:PROPERTIES:
+:RULE_ID: corporate-authority
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A.2, p. 2
+:END:
+#+begin_quote
+In the case of a corporate party, the individual attending the conference should be a corporate employee with full authority to settle the matter.
+#+end_quote
+A corporate party should send an employee with full settlement authority.
+
+** Insured party brings authorized insurer representative
+:PROPERTIES:
+:RULE_ID: insurer-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A.4, p. 2
+:END:
+#+begin_quote
+An insured party shall appear with a representative of the insurer(s) authorized to negotiate, and who has full authority to settle the matter.
+#+end_quote
+An insured party must attend with an insurer representative authorized to negotiate and settle.
+
+** Adjournment request three business days before conference
+:PROPERTIES:
+:RULE_ID: adjourn-request
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: court-days
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: II.B.1, p. 3
+:END:
+#+begin_quote
+Parties must file a letter motion on ECF no later than three (3) business days prior to the settlement conference seeking to adjourn the conference.
+#+end_quote
+File the ECF letter motion at least three business days before the conference.
+
+** Settlement conference held by Zoom
+:PROPERTIES:
+:RULE_ID: zoom-settlement
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D.1, p. 3
+:END:
+#+begin_quote
+Settlement conferences will take place virtually via Zoom unless the Court orders otherwise.
+#+end_quote
+Settlement conferences are virtual unless the Court orders otherwise.
+
+** Join Zoom five minutes early
+:PROPERTIES:
+:RULE_ID: zoom-arrival
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: minutes
+:LOCATOR: II.D.3, p. 3
+:END:
+#+begin_quote
+All parties should plan to access the Zoom link at least five (5) minutes prior to the scheduled conference time.
+#+end_quote
+Join the Zoom conference at least five minutes early.
 
 * Verification
