@@ -17,13 +17,331 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Morrison’s rules cover filings, chamber communications, civil motion practice, and trial preparation. They set ECF and sealed-filing procedures, require pre-motion conferences for specified motions, and define briefing limits and pretrial deadlines. They also prescribe materials for summary judgment and joint pretrial orders.
 
 * Rules
+** Electronic filing required
+:PROPERTIES:
+:RULE_ID: ecf
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: 1.1.1, p. 1
+:END:
+#+begin_quote
+Counsel must file all documents electronically.
+#+end_quote
+Counsel must file case documents through ECF.
+
+** Serve pro se parties hard copies
+:PROPERTIES:
+:RULE_ID: pro-se-service
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: 1.1.2, p. 1
+:END:
+#+begin_quote
+a party represented by counsel in a case involving a pro se litigant must still file all documents electronically on ECF and must also mail a hard copy of all documents to the pro se litigant.
+#+end_quote
+Counsel must file electronically and mail hard copies to pro se parties.
+
+** Sealed submission and motion filed via ECF
+:PROPERTIES:
+:RULE_ID: sealed-ecf
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 1.2, p. 1
+:END:
+#+begin_quote
+Any party seeking to file a submission under seal shall file the proposed sealed document(s) and sealing motion on ECF
+#+end_quote
+File the sealing motion and proposed sealed documents using the court procedures.
+
+** No courtesy copies unless directed
+:PROPERTIES:
+:RULE_ID: no-courtesy
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 1.3, p. 1
+:END:
+#+begin_quote
+Please do not submit courtesy copies (hard copies) of filings to the Court unless otherwise directed.
+#+end_quote
+Do not send hard copies unless the Court directs otherwise.
+
+** Proposed orders in PDF and word-processing format
+:PROPERTIES:
+:RULE_ID: proposed-orders-format
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order
+:LOCATOR: 1.4, p. 2
+:END:
+#+begin_quote
+shall be filed on ECF and e-mailed, in
+#+end_quote
+File and email proposed writings in PDF and Word-compatible formats.
+
+** Written submissions text-searchable
+:PROPERTIES:
+:RULE_ID: text-searchable
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 1.5, p. 2
+:END:
+#+begin_quote
+All written submissions and supporting materials, except those filed by pro se litigants, must be text-searchable to the extent practicable.
+#+end_quote
+Make submissions searchable when practicable, except for pro se filings.
+
+** Letter filings identify addressee and subject
+:PROPERTIES:
+:RULE_ID: letter-header
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 1.6, p. 2
+:END:
+#+begin_quote
+Any filing styled as a “Letter” shall identify in its ECF header (i) the addressee and (ii) the subject matter.
+#+end_quote
+State the addressee and subject in the ECF header.
+
+** Adjournment request contents
+:PROPERTIES:
+:RULE_ID: adjourn-contents
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 1.7.1, pp. 2-3
+:END:
+#+begin_quote
+must be in writing and state:
+#+end_quote
+State the reason, original date, prior requests and their outcomes, opposing position, and proposed dates.
+
+** Adjournment requests two working days before date
+:PROPERTIES:
+:RULE_ID: adjourn-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 2
+:UNIT: court-days
+:LOCATOR: 1.7.3, p. 3
+:END:
+#+begin_quote
+Absent an emergency, requests for adjournments of court appearances and extensions of filing deadlines shall be made at least two working days prior to the scheduled appearance or filing deadline.
+#+end_quote
+Absent emergency, request an adjournment at least two working days ahead.
+
+** 24-hour adjournment request followed by call
+:PROPERTIES:
+:RULE_ID: last-minute-adjourn
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 1.7.4, p. 3
+:END:
+#+begin_quote
+Any party seeking an adjournment of a court appearance within 24 hours of the appearance shall file its adjournment request on ECF and then call chambers to advise the Court of the request.
+#+end_quote
+For a request within 24 hours, file on ECF and then call Chambers.
+
+** Diversity jurisdiction letter due in 14 days
+:PROPERTIES:
+:RULE_ID: diversity-letter
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: 1.9, pp. 3-4
+:END:
+#+begin_quote
+the party asserting the existence of such jurisdiction shall, within fourteen (14) days of the filing of the action or its removal from state court to federal court, file on ECF a letter no longer than two (2) pages
+#+end_quote
+File a letter explaining each party’s citizenship within 14 days after filing or removal; limit it to two pages.
+
+** Chambers communications in writing and on ECF
+:PROPERTIES:
+:RULE_ID: chambers-ecf
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 2.1, p. 4
+:END:
+#+begin_quote
+All communications with chambers shall be in writing and filed on ECF, with copies simultaneously delivered to all parties who do not receive automatic notification through ECF.
+#+end_quote
+Use written ECF communications and simultaneously deliver copies to parties without ECF notification.
+
+** No ex parte substantive calls or emails
+:PROPERTIES:
+:RULE_ID: no-exparte
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 2.2, p. 4
+:END:
+#+begin_quote
+Ex parte telephone calls or emails to chambers about the substance of cases are not permitted.
+#+end_quote
+Do not contact Chambers ex parte about case substance.
+
+** Pre-motion conference for Rule 12/56, venue, and leave amendments
+:PROPERTIES:
+:RULE_ID: premotion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: 5.1.1, pp. 6-7
+:END:
+#+begin_quote
+Any motion pursuant to Federal Rule of Civil Procedure 12 or 56;
+#+end_quote
+Request a pre-motion conference before the listed motions unless the case is in an exception category.
+
+** Pre-motion letter page limits
+:PROPERTIES:
+:RULE_ID: premotion-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 4
+:UNIT: pages
+:LOCATOR: 5.1.2, p. 7
+:END:
+#+begin_quote
+The pre-motion conference letter shall not exceed four pages, except for pre-motion conference letters related to Rule 56 motions for summary judgment, which may not exceed six pages.
+#+end_quote
+Limit ordinary letters to four pages and Rule 56 letters to six pages.
+
+** Pre-motion response due five business days
+:PROPERTIES:
+:RULE_ID: premotion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 5
+:UNIT: court-days
+:LOCATOR: 5.1.3, p. 8
+:END:
+#+begin_quote
+All parties served with the moving party’s pre-motion-conference letter are required to serve and file a letter response within five (5) business days of service of the moving party’s letter
+#+end_quote
+Serve and file ordinary pre-motion responses within five business days; Rule 56 responses have a longer deadline.
+
+** Briefs page limits
+:PROPERTIES:
+:RULE_ID: brief-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: 5.3.1, p. 12
+:END:
+#+begin_quote
+memoranda of law in support of and in opposition to motions are limited to 30 double-spaced pages
+#+end_quote
+Opening and opposition memoranda are limited to 30 double-spaced pages; replies are limited to 15 pages.
+
+** Sur-reply requires court authorization
+:PROPERTIES:
+:RULE_ID: surreply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: 5.3.4, p. 12
+:END:
+#+begin_quote
+Sur-replies require prior authorization by the Court.
+#+end_quote
+Obtain permission before filing a sur-reply.
+
+** Joint pretrial order within 30 days after discovery
+:PROPERTIES:
+:RULE_ID: jpto
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: 6.1, p. 15
+:END:
+#+begin_quote
+the parties shall submit a Joint Proposed Pretrial Order within 30 days of the completion of discovery.
+#+end_quote
+Submit the joint proposed pretrial order within 30 days after discovery ends.
+
+** Motions in limine 31 days before jury selection
+:PROPERTIES:
+:RULE_ID: limine
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-in-limine
+:VALUE: 31
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: 6.2, p. 22
+:END:
+#+begin_quote
+Motions in limine and any responsive briefing are typically due at least 30 days before the commencement of trial.
+#+end_quote
+File motions in limine at least 31 days before jury selection.
+
+** Jury instructions and voir dire 14 days before jury selection
+:PROPERTIES:
+:RULE_ID: jury-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: 6.2, p. 22
+:END:
+#+begin_quote
+no later than 14 days before
+#+end_quote
+File and email jury materials at least 14 days before jury selection.
 
 * Verification
