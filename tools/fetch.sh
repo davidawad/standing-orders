@@ -52,8 +52,34 @@ if [ "$cmd" = fetch ]; then
 fi
 orig=$(ls "$dir"/original.* 2>/dev/null | head -1)
 [ -n "$orig" ] || die "SO-E101 $dir: no original.*"
+ocr_used=0
 case "$orig" in
-  *.pdf) pdftotext -layout -enc UTF-8 "$orig" "$dir/text.txt"; tool="pdftotext $(pdftotext -v 2>&1 | awk 'NR==1{print $3}')"; pages=$(pdfinfo "$orig" | awk '/^Pages:/{print $2}') ;;
+  *.pdf)
+    pdftotext -layout -enc UTF-8 "$orig" "$dir/text.txt"
+    tool="pdftotext $(pdftotext -v 2>&1 | awk 'NR==1{print $3}')"
+    pages=$(pdfinfo "$orig" | awk '/^Pages:/{print $2}')
+    # Poppler emits a form-feed even when a PDF has no text layer. Treat whitespace
+    # as empty, then render each page for Tesseract only in that case.
+    if ! grep -q '[^[:space:]]' "$dir/text.txt"; then
+      if command -v tesseract >/dev/null 2>&1 && command -v pdftoppm >/dev/null 2>&1 && [ -n "$pages" ]; then
+        ocr_tmp=$(mktemp -d "$dir/.ocr.XXXXXX")
+        ocr_text="$ocr_tmp/text.txt"
+        : > "$ocr_text"
+        page=1
+        while [ "$page" -le "$pages" ]; do
+          pdftoppm -f "$page" -l "$page" -singlefile -r 300 -png "$orig" "$ocr_tmp/page" >/dev/null 2>&1
+          tesseract "$ocr_tmp/page.png" stdout -l eng 2>/dev/null >> "$ocr_text"
+          page=$((page + 1))
+        done
+        if grep -q '[^[:space:]]' "$ocr_text"; then
+          mv "$ocr_text" "$dir/text.txt"
+          tool="tesseract $(tesseract --version 2>&1 | awk 'NR==1{print $2}') via pdftoppm"
+          ocr_used=1
+        fi
+        rm -rf "$ocr_tmp"
+      fi
+    fi
+    ;;
   *.html|*.htm) pandoc -f html -t plain --wrap=none "$orig" -o "$dir/text.txt"; tool="pandoc $(pandoc --version | awk 'NR==1{print $2}')"; pages= ;;
   *.docx) pandoc -f docx -t plain --wrap=none "$orig" -o "$dir/text.txt"; tool="pandoc $(pandoc --version | awk 'NR==1{print $2}')"; pages= ;;
   *.txt) cp "$orig" "$dir/text.txt"; tool=copy; pages= ;;
@@ -86,4 +112,8 @@ printf '%s\n' "${set_kv[@]}" | awk -v title="${opt[title]:-}" '
   !body && /^:PROPERTIES:$/ { inhead = 1; print; next }
   inhead && match($0, /^:[A-Z0-9_]+:/) { k = substr($0, 2, RLENGTH - 2); if (k in want) { seen[k] = 1; v = want[k]; print (v == "" ? ":" k ":" : ":" k ": " v); next } }
   { print }' - "$org" > "$org.tmp" && mv "$org.tmp" "$org"
+if [ "$ocr_used" = 1 ]; then
+  # Clear only the extraction placeholder that explicitly says OCR is needed.
+  sed -i '/^:NO_RULES: text unreadable, needs OCR$/d' "$org"
+fi
 echo "$alias/$under"
