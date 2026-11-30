@@ -17,13 +17,399 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Hernandez requires timely good-faith conferral and uses a hearing-based process for discovery disputes. The order sets deadlines and content requirements for hearing emails, notices, exhibits, cancellation requests, and agreed orders. It also governs discovery objections, privilege, deposition notices, and completion of discovery before cutoff.
 
 * Rules
+** Confer in good faith in person, by video, or by phone before seeking intervention
+:PROPERTIES:
+:RULE_ID: conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.A
+:END:
+#+begin_quote
+If a discovery dispute arises, the parties must confer either in person, by videoconference, or by telephone, and engage in a good faith effort to resolve the dispute before seeking Court intervention. Email correspondence alone is insufficient.
+#+end_quote
+Confer directly in good faith; email alone is insufficient.
+
+** Certify compliance with conferral requirements
+:PROPERTIES:
+:RULE_ID: conferral-certificate
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.A
+:END:
+#+begin_quote
+Counsel must certify that they engaged in such good faith efforts in attempting to resolve the dispute in compliance with Local Rule 7.1(a)(3).
+#+end_quote
+Include the Local Rule 7.1(a)(3) certification.
+
+** Promptly raise disputes and complete them before cutoff
+:PROPERTIES:
+:RULE_ID: dispute-deadline
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 28
+:UNIT: days
+:LOCATOR: I.B
+:END:
+#+begin_quote
+The Court strictly enforces this rule and interprets the twenty-eight-day window as the time during which the parties must make good-faith resolution efforts, subject to the seven-day extension permitted under Local Rule 26.1(g)(2)(C).
+#+end_quote
+Make good-faith resolution efforts within 28 days, subject to the Local Rule extension, and complete discovery before cutoff.
+
+** Do not rely on unapproved agreed extensions
+:PROPERTIES:
+:RULE_ID: no-unapproved-extension
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Unapproved extensions agreed to by the parties shall not be recognized.
+#+end_quote
+Agreed extensions are ineffective unless approved.
+
+** Do not file Rule 37 discovery motions absent leave
+:PROPERTIES:
+:RULE_ID: no-discovery-motion
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: II.A
+:END:
+#+begin_quote
+The parties shall not raise discovery disputes by motion under Federal Rule of Civil Procedure 37 absent leave of the Court.
+#+end_quote
+Rule 37 motions require leave.
+
+** Email chambers at least three available hearing dates within ten days
+:PROPERTIES:
+:RULE_ID: hearing-request-dates
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:VALUE: 10
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The moving party must send an email to Judge Hernandez’s Chambers (Chambers_Hernandez@flsd.uscourts.gov) within the timeframe provided by Local Rule 26.1(g)(2), copying opposing counsel and providing at least three (3) dates within the next ten (10) days when all counsel are available for a hearing on the discovery issue.
+#+end_quote
+Email opposing counsel copied with three available dates within the next ten days.
+
+** Provide counsel availability by morning, afternoon, or all day
+:PROPERTIES:
+:RULE_ID: hearing-availability
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.B
+:END:
+#+begin_quote
+For each date provided, the moving party must indicate the availability of counsel as morning, afternoon, or all day.
+#+end_quote
+Specify availability for each offered date.
+
+** Use the prescribed email subject and omit argument or background
+:PROPERTIES:
+:RULE_ID: hearing-email-format
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The email subject line should read “Request for Discovery Hearing on [Case Number and Case Name].” The email should not contain any argument or background concerning the discovery dispute.
+#+end_quote
+Use the specified subject line and include no argument or background.
+
+** State requested hearing time if more than thirty minutes per side is needed
+:PROPERTIES:
+:RULE_ID: hearing-time-request
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.B
+:END:
+#+begin_quote
+If the matter requires additional time, the moving party must state in the email to Chambers the amount of time requested.
+#+end_quote
+Request additional hearing time in the scheduling email when needed.
+
+** File Notice of Hearing within one business day and limit it to five pages per side
+:PROPERTIES:
+:RULE_ID: notice-deadline-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: II.C
+:END:
+#+begin_quote
+Within one business day of the Court confirming the date and time for the hearing, the parties shall file a Notice of Hearing, no longer than five (5) pages per side, that outlines the discovery matters to be heard
+#+end_quote
+File a notice within one business day, limited to five pages per side.
+
+** Do not include argument in the Notice of Hearing
+:PROPERTIES:
+:RULE_ID: notice-no-argument
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C
+:END:
+#+begin_quote
+The Notice shall not include any argument; the purpose of the Notice is merely to frame the specific discovery issues to be heard by the Court during the hearing and succinctly explain the dispute.
+#+end_quote
+Frame the dispute without argument.
+
+** Attach proposed order, source materials, and authorities to the Notice
+:PROPERTIES:
+:RULE_ID: notice-attachments
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C
+:END:
+#+begin_quote
+The parties must attach the following exhibits to the Notice: (A) A short, proposed order setting forth the specific relief requested; (B) A copy of all source materials relevant to the discovery dispute
+#+end_quote
+Attach the required proposed order and source materials; also include the authority list and copies.
+
+** Include a certificate of conferral with Notice of Hearing
+:PROPERTIES:
+:RULE_ID: notice-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C
+:END:
+#+begin_quote
+The Notice of Hearing shall include a certificate of conferral that fully complies with Local Rule 7.1(a)(3).
+#+end_quote
+Include the required conferral certificate.
+
+** Do not submit additional material after the Notice; seek leave to amend
+:PROPERTIES:
+:RULE_ID: no-late-materials
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C
+:END:
+#+begin_quote
+No additional materials may be submitted after the Notice of Hearing has been filed. If the parties need to amend the Notice of Hearing for any reason, they must email Chambers requesting leave of the Court to do so.
+#+end_quote
+Further materials and amendments require leave.
+
+** Do not file counsel emails as evidence of conferral
+:PROPERTIES:
+:RULE_ID: no-conferral-emails
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.C
+:END:
+#+begin_quote
+The parties are not to file copies of email communications between counsel. The Court does not recognize email communication as evidence of conferral, nor are counsel’s communications evidence for the Court’s consideration.
+#+end_quote
+Do not file counsel emails as evidence; relevant communications may be addressed orally.
+
+** Notify chambers and file cancellation notice when all issues resolve
+:PROPERTIES:
+:RULE_ID: cancel-hearing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.D
+:END:
+#+begin_quote
+If the parties resolve all of the discovery disputes cited in the Notice of Hearing, the parties shall notify Judge Hernandez’s Chambers (Chambers_Hernandez@flsd.uscourts.gov) as soon as practicable and must file a Notice of Cancellation.
+#+end_quote
+Promptly notify chambers and file a cancellation notice.
+
+** Email agreed orders in Word format without a motion for entry
+:PROPERTIES:
+:RULE_ID: agreed-orders
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: II.E
+:END:
+#+begin_quote
+If the parties have agreed to the entry of an order, the parties shall not file a motion for entry of the order. Instead, counsel shall email Chambers a copy of the proposed order in Word format, with a statement that the parties have agreed to entry of the proposed order.
+#+end_quote
+Email the agreed proposed order in Word format and state the parties agree; do not file a motion for entry.
+
+** Schedule a hearing to object to a court-entered order that differs from proposed order
+:PROPERTIES:
+:RULE_ID: order-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: II.E
+:END:
+#+begin_quote
+If the Court enters an order that differs from the proposed order and the parties have an objection to the order as entered, they must follow the procedures for scheduling a discovery hearing so that objections may be heard by the Court without the need for the filing of a motion.
+#+end_quote
+Use the hearing process to raise objections, without filing a motion.
+
+** Do not seek stipulated orders extending response due dates or memorializing unlitigated agreements
+:PROPERTIES:
+:RULE_ID: no-stipulated-orders
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.E
+:END:
+#+begin_quote
+The Court does not enter stipulated orders extending the due date for discovery responses, nor does the Court enter orders memorializing discovery agreements between the parties that were not otherwise litigated before the Court.
+#+end_quote
+The Court will not enter these categories of stipulated orders.
+
+** Explain specific grounds for vague, overbroad, or burdensome objections
+:PROPERTIES:
+:RULE_ID: specific-objections
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.A
+:END:
+#+begin_quote
+A party objecting on these bases must explain the specific and particular ways in which a request is vague, overly broad, or unduly burdensome.
+#+end_quote
+Provide request-specific explanations for these objections.
+
+** Seek clarification before objecting to vagueness
+:PROPERTIES:
+:RULE_ID: clarify-vague
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.A
+:END:
+#+begin_quote
+If a party believes that the request is vague, the party shall attempt to obtain clarification prior to objecting on this ground.
+#+end_quote
+Try to clarify the request first.
+
+** State clearly what was produced or withheld instead of formulaic objection and answer
+:PROPERTIES:
+:RULE_ID: withheld-materials
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.B
+:END:
+#+begin_quote
+counsel shall include in the answer a clear statement that all responsive documents or information identified have in fact been provided or otherwise describe the category of documents or information that has been withheld based on the objection.
+#+end_quote
+Identify what has been provided or what is withheld.
+
+** Specify privilege and provide a proper privilege log
+:PROPERTIES:
+:RULE_ID: privilege-log
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.C
+:END:
+#+begin_quote
+Local Rule 26.1(e)(2)(B) requires that objections based on privilege identify the nature of the privilege being asserted, the general subject matter of the communication at issue, the sender and receiver of the communication, and their relationship to each other, among other requirements.
+#+end_quote
+Identify the privilege and communication details; provide a proper privilege log.
+
+** Do not delay nonprivileged production while preparing privilege log
+:PROPERTIES:
+:RULE_ID: no-delay-production
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.C
+:END:
+#+begin_quote
+The production of nonprivileged materials should not be delayed while a party is preparing a privilege log.
+#+end_quote
+Continue nonprivileged production.
+
+** Produce discovery within the undisputed scope
+:PROPERTIES:
+:RULE_ID: undisputed-scope
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:LOCATOR: III.D
+:END:
+#+begin_quote
+the responding party shall provide responsive discovery falling within the five-year period of activity in Florida.
+#+end_quote
+Produce discovery within the uncontested scope.
+
+** Serve Rule 30(b)(6) scope objections before deposition; Court adjudicates after
+:PROPERTIES:
+:RULE_ID: 30b6-scope-objections
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.E
+:END:
+#+begin_quote
+Objections to the scope of a deposition notice shall be timely served (not filed) in advance of the deposition. See King v. Pratt & Whitney, 161 F.R.D. 475 (S.D. Fla. 1995); New World Network Ltd. v. M/V Norwegian Sea, No. 05-22916-CIV, 2007 WL 1068124, at *2-3 (S.D. Fla. 2007). Accordingly, any objections to the scope of a Federal Rule of Civil Procedure 30(b)(6) deposition notice shall only be adjudicated after the taking of the deposition.
+#+end_quote
+Serve objections in advance; the Court will adjudicate after the deposition.
+
+** Do not wait until discovery period ends to begin depositions
+:PROPERTIES:
+:RULE_ID: deposition-timing
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: IV
+:END:
+#+begin_quote
+Relatedly, the parties shall not wait until the end of the discovery period to begin taking any depositions. The failure to complete depositions before the discovery cutoff date does not constitute good cause to extend the discovery period.
+#+end_quote
+Start depositions early enough to complete them before cutoff.
 
 * Verification
