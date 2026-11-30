@@ -17,13 +17,308 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order establishes a hearing-based process for discovery disputes, with conferral, scheduling, motion, response, and reply deadlines. It also governs objections and privilege logs.
 
 * Rules
+** Confer by speaking in good faith before seeking court intervention
+:PROPERTIES:
+:RULE_ID: conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.A
+:END:
+#+begin_quote
+counsel must actually speak to one another (in person or via telephone or videoconference) in a genuine effort to resolve the dispute before seeking Court intervention. Email correspondence or leaving a voicemail message does not alone constitute adequate conferral.
+#+end_quote
+Confer directly and in good faith; email or voicemail alone is insufficient.
+
+** Continue conferring after hearing is scheduled and notify chambers of resolved issues
+:PROPERTIES:
+:RULE_ID: continue-conferral
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.A
+:END:
+#+begin_quote
+Even after a hearing has been scheduled, the Court expects the parties to continue to pursue a resolution of disputed matters. If those efforts are successful, counsel should contact Chambers as soon as practicable to timely cancel the hearing.
+#+end_quote
+Continue settlement efforts and promptly advise chambers when issues are resolved.
+
+** Schedule a hearing by phone and confirm availability with opposing counsel
+:PROPERTIES:
+:RULE_ID: hearing-scheduling
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.B
+:END:
+#+begin_quote
+That party shall confer with opposing counsel to confirm availability and then contact Chambers again to finalize the hearing date and time.
+#+end_quote
+Call chambers, check opposing counsel availability, then call back to finalize the setting.
+
+** After three business days without response, finalize based on own availability
+:PROPERTIES:
+:RULE_ID: no-response-scheduling
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: discovery-letter
+:VALUE: 3
+:UNIT: days
+:CONDITION: business days
+:LOCATOR: Footnote 1
+:END:
+#+begin_quote
+should opposing counsel fail to respond to those attempts within three business days, the party may contact Chambers to finalize a hearing date and time that comports with the party’s own availability.
+#+end_quote
+After multiple attempts and three business days without a response, the movant may finalize based on its availability.
+
+** Seek continuance for good cause and provide three alternative dates
+:PROPERTIES:
+:RULE_ID: continuance-good-cause
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Footnote 1
+:END:
+#+begin_quote
+the Court will continue the hearing only upon a motion showing good cause for both opposing counsel’s failure to respond and the requested continuance. The motion must include at least three alternative dates on which all counsel are available for a rescheduled hearing.
+#+end_quote
+A continuance motion must show good cause and give three dates available to all counsel.
+
+** File a discovery motion of no more than three pages on the day the hearing is finalized
+:PROPERTIES:
+:RULE_ID: motion-deadline-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: I.C
+:END:
+#+begin_quote
+On the same day that a party finalizes a hearing date, that party shall file through the Court’s electronic filing system (CM/ECF) a concise discovery motion of no more than three pages.
+#+end_quote
+File the motion the same day as hearing finalization, with a three-page limit.
+
+** Serve non-party with discovery motion relating to it
+:PROPERTIES:
+:RULE_ID: nonparty-service
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+A discovery motion that relates to a non-party must be served on the non-party.
+#+end_quote
+Serve any non-party to whom the motion relates.
+
+** File only one discovery motion per hearing absent authorization
+:PROPERTIES:
+:RULE_ID: one-motion-per-hearing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Only one discovery motion may be filed per hearing absent prior authorization from the Court.
+#+end_quote
+A second motion for the same hearing needs prior Court authorization.
+
+** Include specific dispute, authority, conferral certification, and source materials
+:PROPERTIES:
+:RULE_ID: motion-content
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+The discovery motion shall (1) state with specificity the substance of the discovery matter(s) to be heard; (2) include citation to the best supporting legal authority; (3) certify that the parties have complied with the pre-hearing conferral requirement set forth above; and (4) attach a copy of all source materials relevant to the discovery dispute
+#+end_quote
+Include each listed item in the motion.
+
+** Respond within two business days and limit response to three pages
+:PROPERTIES:
+:RULE_ID: response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 2
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: business days
+:LOCATOR: I.C
+:END:
+#+begin_quote
+The responding party shall file a response of no more than three pages within two business days of receiving the discovery motion.
+#+end_quote
+Respond within two business days; the response is limited to three pages.
+
+** File replies within one business day and limit to two pages
+:PROPERTIES:
+:RULE_ID: reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:VALUE: 1
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:CONDITION: business days
+:LOCATOR: I.C
+:END:
+#+begin_quote
+The initiating party may file a reply of no more than two pages within one business day of receiving the response.
+#+end_quote
+A reply is allowed within one business day and may not exceed two pages.
+
+** Make arguments in briefing and do not incorporate counsel communications by reference
+:PROPERTIES:
+:RULE_ID: no-incorporation
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+The parties must make their arguments in the briefing itself and may not incorporate by reference or otherwise direct the Court to review communications between counsel (such as conferral letters or emails) to understand their arguments.
+#+end_quote
+Present arguments in the briefs instead of directing the Court to counsel communications.
+
+** Comply with procedures before filing disputed discovery motions
+:PROPERTIES:
+:RULE_ID: noncompliance
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.D
+:END:
+#+begin_quote
+No party may file a disputed discovery motion, including a motion to compel, motion for confidentiality or protective order, or motion for discovery-related sanctions, unless the party has complied with the above procedures.
+#+end_quote
+Follow these procedures before filing a disputed discovery motion; joint motions are exempt.
+
+** Explain relevance or proportionality objections specifically
+:PROPERTIES:
+:RULE_ID: relevance-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A
+:END:
+#+begin_quote
+An objection based on relevance or proportionality must include a specific explanation describing why the requested discovery lacks relevance and/or why the requested discovery is disproportionate in light of the factors set out in Rule 26(b)(1).
+#+end_quote
+Explain the specific basis for relevance or proportionality objections.
+
+** Do not make boilerplate or general objections
+:PROPERTIES:
+:RULE_ID: no-general-objections
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The parties shall not make nonspecific, boilerplate objections.
+#+end_quote
+Boilerplate and generalized objections are prohibited.
+
+** Explain vague, overbroad, or burdensome objections and support burden
+:PROPERTIES:
+:RULE_ID: specific-objections
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C
+:END:
+#+begin_quote
+A party objecting on these grounds shall specifically explain the particular way in which the request is vague, overly broad, or unduly burdensome. In addition, claims of undue burden shall be supported by a statement (generally an affidavit) with specific information demonstrating how the request is unduly burdensome.
+#+end_quote
+Give specific support for scope objections; support burden with detailed information.
+
+** Seek clarification before objecting to vagueness
+:PROPERTIES:
+:RULE_ID: clarify-vague
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C
+:END:
+#+begin_quote
+If a party believes that a request or a term is vague, that party shall attempt to obtain clarification from opposing counsel prior to objecting on the ground of vagueness.
+#+end_quote
+Try to clarify the request before objecting that it is vague.
+
+** Confer to narrow disputes and provide undisputed discovery
+:PROPERTIES:
+:RULE_ID: narrow-produce
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C
+:END:
+#+begin_quote
+If a party believes that a discovery request seeks information that is irrelevant, overly broad, unduly burdensome, or disproportionate, that party shall confer in good faith with opposing counsel to narrow the scope of the request before asserting an objection and shall provide discovery as to those matters for which scope or burden is not contested.
+#+end_quote
+Confer to narrow the dispute and produce discovery within the uncontested scope.
+
+** Do not use formulaic objections followed by answers
+:PROPERTIES:
+:RULE_ID: no-formulaic
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D
+:END:
+#+begin_quote
+The parties shall not recite a formulaic objection followed by an answer to the request.
+#+end_quote
+A formulaic objection followed by an answer is prohibited.
+
+** Provide privilege logs when required
+:PROPERTIES:
+:RULE_ID: privilege-log
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.E
+:END:
+#+begin_quote
+If a party fails to prepare a privilege log when required, the Court may deem an objection based on privilege waived.
+#+end_quote
+Prepare a privilege log as required by Local Rule 26.1(e)(2).
 
 * Verification
