@@ -17,13 +17,289 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Lindsay's practices cover chambers communications, motion briefing, Social Security appeals, and pretrial submissions. They set limits on letter motions and memoranda, require good-faith efforts to resolve discovery disputes, and prescribe procedures for summary judgment and pretrial filings.
 
 * Rules
+** Chambers communications by letter
+:PROPERTIES:
+:RULE_ID: chamber-letters
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+Except as provided below, communications with chambers shall be
+                         by letter, with copies simultaneously delivered to all counsel and with service on
+                         all parties indicated on the letter. Copies of correspondence between counsel
+                         shall not be sent to the Court. Letters are not to exceed three (3) pages in length.
+#+end_quote
+Send chambers communications by letter, copy all counsel simultaneously, indicate service on all parties, and keep the letter within three pages.
+
+** Faxes to chambers require prior authorization
+:PROPERTIES:
+:RULE_ID: fax-authorization
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless prior authorization is obtained
+:LOCATOR: § 1.C, p. 1
+:END:
+#+begin_quote
+Faxes to chambers are not permitted unless prior authorization is
+                          obtained.
+#+end_quote
+Do not fax chambers without prior authorization.
+
+** Adjournment requests due at least 48 hours beforehand
+:PROPERTIES:
+:RULE_ID: extension-request-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 48
+:UNIT: hours
+:CONDITION: absent an emergency
+:LOCATOR: § 1.D, p. 1
+:END:
+#+begin_quote
+All requests for
+                         adjournments or extensions of time shall be made at least 48 hours prior to the
+                         scheduled appearance or deadline, absent an emergency.
+#+end_quote
+Submit requests for adjournments or extensions at least 48 hours before the appearance or deadline unless there is an emergency.
+
+** Letter motions for discovery or other nondispositive motions limited to three pages
+:PROPERTIES:
+:RULE_ID: discovery-letter-motion-limit
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: pages
+:LOCATOR: § 2.A, pp. 1-2
+:END:
+#+begin_quote
+Discovery motions and other non-dispositive motions may be made
+                                 pursuant to Local Rule 7.1 or by a letter motion, not exceeding three (3)
+                                 pages in length, which succinctly describes the discovery problem and the
+                                 relief sought.
+#+end_quote
+Discovery and other nondispositive motions may use a letter motion of no more than three pages describing the problem and requested relief.
+
+** Discovery disputes require good-faith in-person or telephone contact
+:PROPERTIES:
+:RULE_ID: discovery-good-faith-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 2.A, p. 2
+:END:
+#+begin_quote
+The parties are advised that they must attempt to resolve disputes by conferring in good faith with their adversary.
+#+end_quote
+Parties must try to resolve disputes through good-faith contact by telephone or in person.
+
+** Replies on nondispositive motions require court permission
+:PROPERTIES:
+:RULE_ID: nondispositive-reply-permission
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CONDITION: absent permission from the Court
+:LOCATOR: § 2.A, p. 2
+:END:
+#+begin_quote
+Replies are not permitted absent permission from the Court.
+#+end_quote
+Do not file a reply absent court permission.
+
+** Memoranda limited to 20 pages, replies to 10 pages
+:PROPERTIES:
+:RULE_ID: memorandum-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 20
+:UNIT: pages
+:CONDITION: supporting and opposing memoranda; reply memoranda limited to 10 pages
+:LOCATOR: § 2.C.2, p. 2
+:END:
+#+begin_quote
+Unless prior permission has been granted,
+          memoranda of law in support of and in opposition to motions are
+          limited to 20 pages, and reply memoranda are limited to 10 pages.
+#+end_quote
+Absent prior permission, supporting and opposing memoranda may not exceed 20 pages and replies may not exceed 10 pages.
+
+** Memoranda of 10 pages or more require a table of contents
+:PROPERTIES:
+:RULE_ID: memorandum-table-of-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: memoranda of 10 pages or more
+:LOCATOR: § 2.C.2, p. 2
+:END:
+#+begin_quote
+Memoranda of 10 pages or more shall contain a table of contents.
+#+end_quote
+Include a table of contents in memoranda of at least ten pages.
+
+** AI-assisted filed documents require disclosure and accuracy certification
+:PROPERTIES:
+:RULE_ID: ai-disclosure-certification
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: attorney or pro se party used AI to prepare a filed document
+:LOCATOR: § 2.C.3, p. 2
+:END:
+#+begin_quote
+any attorney for a party, or any pro se party, who has used AI in the preparation of any documents filed
+         with the Court must disclose that AI has been used and must further
+         certify in the document that the person has checked the accuracy of any
+         portion of the document drafted by generative AI, including all citations
+         and legal authority.
+#+end_quote
+Disclose AI use and certify that AI-drafted material, including citations and legal authority, has been checked.
+
+** Motion papers are filed only after briefing is complete
+:PROPERTIES:
+:RULE_ID: motion-bundle-rule
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: until motion is fully briefed
+:LOCATOR: § 2.C.7, p. 2
+:END:
+#+begin_quote
+Motion papers are not to be filed until the motion is fully briefed
+             “Bundle Rule”.
+#+end_quote
+Do not file motion papers until briefing is complete.
+
+** Summary judgment movants serve a Rule 56.1 statement first
+:PROPERTIES:
+:RULE_ID: summary-judgment-rule-56-statement
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: case before Judge Lindsay for all purposes
+:LOCATOR: § 2.D.1, p. 3
+:END:
+#+begin_quote
+Any party wishing to make a motion for summary judgment must first
+          serve upon all parties a statement pursuant to Local Civil Rule 56.1
+          ("Rule 56.1") setting forth those items about which there is no material
+          issue of fact.
+#+end_quote
+Before moving for summary judgment, serve all parties a Rule 56.1 statement identifying undisputed material facts.
+
+** Rule 56.1 counter-statement due within seven business days
+:PROPERTIES:
+:RULE_ID: summary-judgment-counterstatement-deadline
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 7
+:UNIT: court-days
+:LOCATOR: § 2.D.1, p. 3
+:END:
+#+begin_quote
+All parties
+          receiving such a Rule 56.1 statement and wishing to oppose the motion
+          must serve on the movant, within seven (7) business days of receiving the
+          movant's Rule 56.1 statement, an original and two copies of a
+          counter-statement pursuant to Rule 56.1 setting forth those items about
+          which there exists a genuine issue of material fact.
+#+end_quote
+An opposing party must serve its Rule 56.1 counter-statement within seven business days after receipt.
+
+** Pro hac vice motion and proposed order due seven business days before return date
+:PROPERTIES:
+:RULE_ID: pro-hac-vice-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:VALUE: 7
+:UNIT: court-days
+:LOCATOR: § 2.E, pp. 3-4
+:END:
+#+begin_quote
+A motion for admission pro hac vice, together with a proposed Order
+          admitting the attorney pro hac vice, shall be served and filed at least seven
+     (7) business days prior to the return date designated in the notice of
+     motion.
+#+end_quote
+Serve and file the pro hac vice motion and proposed order at least seven business days before the return date.
+
+** Social Security motion papers filed after full service of briefing
+:PROPERTIES:
+:RULE_ID: social-security-bundle-rule
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.F.1.b, p. 4
+:END:
+#+begin_quote
+No motion papers shall be filed until the motion has been fully briefed. That is, the parties shall serve each other with moving papers, opposition papers and reply, if any.
+#+end_quote
+In Social Security cases, serve the complete briefing before filing the motion papers.
+
+** Joint pretrial order due by scheduling order date
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § 3.A, p. 5
+:END:
+#+begin_quote
+On or before the date set forth in the Scheduling Order,
+       the parties shall submit to the Court for its approval a joint pretrial order,
+#+end_quote
+Submit the joint pretrial order by the date in the Scheduling Order.
+
+** Civil pretrial filings due 15 days before trial
+:PROPERTIES:
+:RULE_ID: civil-pretrial-filings-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions voir-dire verdict-form motion-in-limine trial-brief
+:VALUE: 15
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 3.B, p. 6
+:END:
+#+begin_quote
+ each party shall file 15 days before the date of commencement of trial:
+#+end_quote
+File the listed civil pretrial materials 15 days before trial.
 
 * Verification
