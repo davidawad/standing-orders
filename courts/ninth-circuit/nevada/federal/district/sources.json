@@ -1,0 +1,25 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nvd",
+  "robots": {"url": "https://www.nvd.uscourts.gov/robots.txt", "checked": "2026-11-30", "allows": false, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://www.nvd.uscourts.gov/court-information/judges/", "read": {"kind": "manual", "urls": ["https://www.nvd.uscourts.gov/court-information/judges/"]}},
+    {"role": "judge-page", "judge": "1242-andrew-patrick-gordon", "url": "https://www.nvd.uscourts.gov/court-information/judges/judge-andrew-p-gordon/", "read": {"kind": "links", "match": "/wp-content/uploads/.*(Chambers-Practices|Order-Regarding-Trial).*\\.pdf$"}},
+    {"role": "judge-page", "judge": "922-miranda-mai-du", "url": "https://www.nvd.uscourts.gov/court-information/judges/judge-miranda-m-du/", "read": {"kind": "links", "match": "/wp-content/uploads/.*Civil-Standing-Order.*\\.pdf$"}},
+    {"role": "judge-page", "judge": "2375-gloria-maria-navarro", "url": "https://www.nvd.uscourts.gov/court-information/judges/gmn-bio/", "read": {"kind": "links", "match": "/wp-content/uploads/.*(Chambers-Practices|Order-Regarding-Trial).*\\.pdf$"}},
+    {"role": "judge-page", "judge": "338-richard-franklin-boulware-ii", "url": "https://www.nvd.uscourts.gov/court-information/judges/judge-richard-f-boulware/", "read": {"kind": "links", "match": "/wp-content/uploads/.*(Chambers-Practices|ORT).*\\.pdf$"}},
+    {"role": "judge-page", "judge": "new-anne-traum", "url": "https://www.nvd.uscourts.gov/court-information/judges/judge-anne-r-traum/", "read": {"kind": "links", "match": "/wp-content/uploads/.*Chambers-Practices.*\\.pdf$"}},
+    {"role": "judge-page", "judge": "new-cristina-silva", "url": "https://www.nvd.uscourts.gov/court-information/judges/judge-cristina-d-silva/", "read": {"kind": "links", "match": "/wp-content/uploads/.*Individual-Practice-Rules.*\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.nvd.uscourts.gov/court-information/rules-and-orders/general-orders/", "read": {"kind": "links", "match": "/wp-content/uploads/.*(2012-01|2019-07|2021-05|2023-09|2023-11|2023-12|2024-01|2024-03|2025-01|2025-05|2026-03|2026-04).*\\.pdf$"}}
+  ],
+  "ignored": [
+    {"url": "https://www.nvd.uscourts.gov/wp-content/uploads/2020/04/Local-Rules-of-Practice-Amended-2020.pdf", "reason": "Local Rules of Practice belong to another project"},
+    {"url": "https://www.nvd.uscourts.gov/court-information/rules-and-orders/special-orders/", "reason": "Special Orders (about 100, mostly 2017-era administrative orders on assignment, magistrate duties, CJA and court operations) not read for practice content"},
+    {"url": "https://www.nvd.uscourts.gov/court-information/rules-and-orders/general-orders/", "reason": "the other general orders (about 70 from 2005-2026) are appointments, COVID and shutdown orders, courthouse security and devices, jury, library, panel and fee-rate orders, or superseded; only twelve current practice-governing ones were stored"},
+    {"url": "https://www.nvd.uscourts.gov/wp-content/uploads/2018/01/Standard-Jury-Instructions-for-Civil-Trials-APG.pdf", "reason": "standard jury instructions (Judges Gordon, Navarro, Dorsey, Du), reference text rather than rules"},
+    {"url": "https://www.nvd.uscourts.gov/wp-content/uploads/2024/08/Standard-Jury-Instructions-for-Civil-Trials.Judge_.Dorsey.docx", "reason": "Judge Dorsey's page posts only standard jury instructions (also the criminal set); no chambers rules, so she is recorded with none_published"},
+    {"url": "https://www.nvd.uscourts.gov/wp-content/uploads/2026/07/Standard-Jury-Instructions-for-Criminal-Trials-GMN.doc", "reason": "standard jury instructions of Judge Navarro (docx and legacy doc)"}
+  ],
+  "needs_browser": true,
+  "quirks": "robots.txt at https://www.nvd.uscourts.gov/robots.txt reads 'user-agent: * / disallow: /' (a block on every crawler). The coordinator relayed David's explicit one-time override for this collection of public court documents, so the survey was done on 2026-11-30 through BrowserOS neo only, one page at a time (judges page, each judge page, the general-orders page) with same-origin blob downloads from an open court tab; no crawler or curl request was sent. A later automated refresh must not crawl this site without the same override. Judge cards on /court-information/judges/ link to /court-information/judges/<slug>/ pages with an 'Attachments' list (chambers practices, order regarding trial); the six magistrate judges and the newly listed Judges Denney and Couvillier have no pages (the cards do not link anywhere). Several PDFs are scanned images, so text.txt is empty for them. Judges Carry, Cobb, Ferenbach (two entries), Hunt and Jones are not on the judges page and are marked left."
+}
