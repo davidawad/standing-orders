@@ -1,0 +1,99 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nyappterm",
+  "robots": {
+    "url": "https://www.nycourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.nycourts.gov/appellate-courts/lower-appellate-courts",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/appellate-courts/lower-appellate-courts"
+        ]
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.nycourts.gov/courts/ad2/appellateterm_justices.shtml",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/courts/ad2/appellateterm_justices.shtml"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nycourts.gov/courts/ad2/AppellateTerm.shtml",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/courts/ad2/AppellateTerm.shtml"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.nycourts.gov/courts/ad2/Digital_Submission_AT2.shtml",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/courts/ad2/Digital_Submission_AT2.shtml"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.nycourts.gov/courts/new-york-county-supreme-court-civil-term/appellate-term",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.nycourts.gov/courts/new-york-county-supreme-court-civil-term/appellate-term"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.nycourts.gov/courts/ad2/appellateterm_forms.shtml",
+      "reason": "blank forms and instructions, not standing orders"
+    },
+    {
+      "url": "https://www.nycourts.gov/courts/ad2/AppellateTerm_Public_Notices.shtml",
+      "reason": "lists no Appellate Term notices; links to Appellate Division pages"
+    },
+    {
+      "url": "https://www.nycourts.gov/courts/ad2/AppellateTerm_Rules_Highlights.shtml",
+      "reason": "explanatory summary of the 2020 rules; the rules themselves are stored"
+    },
+    {
+      "url": "https://www.nycourts.gov/courts/ad2/pdf/Term/Appellate%20Term%20Rules.pdf",
+      "reason": "superseded rules prior to January 1, 2020"
+    },
+    {
+      "url": "https://www.nycourts.gov/courts/ad2/AppellateTerm_CAMP_Schedule.shtml",
+      "reason": "calendars"
+    },
+    {
+      "url": "https://web.archive.org/web/20260312110715/http://nycourts.gov/courts/ad2/pdf/Term/AppellateTermCAMP.pdf",
+      "reason": "CAMP program description, linked through a web.archive.org copy; not saved"
+    },
+    {
+      "url": "https://www.nycourts.gov/courts/new-york-county-supreme-court-civil-term/appellate-term",
+      "reason": "First Department Appellate Term page is prose; its rules (22 NYCRR Part 640) are not posted as a file on nycourts.gov"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": [
+    "curl returns 403 on nycourts.gov /courts/ad2/ PDFs and pages from this machine; fetch fails. Files were saved with BrowserOS neo (same-origin blob download from a nycourts.gov tab).",
+    "The Appellate Terms publish no judge-specific rules. A previous pass reported three justices Part Rules PDFs that would not download; those are trial-part rules of the justices Supreme Court trial assignments, out of scope for this court.",
+    "Court pages link the 2020 Rules of Procedure and the CAMP document through web.archive.org copies; the direct nycourts.gov URL for the Rules serves the same PDF.",
+    "Second Department Appellate Term rules are 22 NYCRR Parts 730 and 731; First Department rules are Part 640, with no file on the court site."
+  ]
+}
