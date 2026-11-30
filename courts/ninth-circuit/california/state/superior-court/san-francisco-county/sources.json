@@ -1,0 +1,42 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sanfrancisco",
+  "robots": {"url": "https://sf.courts.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://sf.courts.ca.gov/divisions/civil-division/complex-civil-litigation",
+     "read": {"kind": "manual", "urls": ["https://sf.courts.ca.gov/divisions/civil-division/complex-civil-litigation"]}},
+    {"role": "judge-page", "judge": "new-ethan-schulman", "url": "https://sf.courts.ca.gov/divisions/civil-division/complex-civil-litigation",
+     "read": {"kind": "links", "match": "/system/files/general/dept-304-court-procedures\\.pdf$"}},
+    {"role": "judge-page", "judge": "new-jeffrey-ross", "url": "https://sf.courts.ca.gov/divisions/civil-division/complex-civil-litigation",
+     "read": {"kind": "links", "match": "/system/files/general/dept-613-court-procedures[^/]*\\.pdf$"}},
+    {"role": "judge-page", "judge": "new-jeffrey-ross", "url": "https://sf.courts.ca.gov/divisions/civil-division/ceqa-department",
+     "read": {"kind": "links", "match": "/system/files/general/department-613-ceqa-procedures_\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://sf.courts.ca.gov/divisions/civil-division/asbestos-department",
+     "read": {"kind": "links", "match": "/system/files/trial-management-order_0\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://sf.courts.ca.gov/divisions/civil-division/law-motion-and-discovery",
+     "read": {"kind": "links", "match": "law_and_motion_public_notice.*\\.pdf$|notice-non-availability-court-reporters.*\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://sf.courts.ca.gov/divisions/civil-division/complex-civil-litigation",
+     "read": {"kind": "links", "match": "/system/files/general/challenging-confidentiality-designations\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://sf.courts.ca.gov/divisions/civil-division",
+     "read": {"kind": "manual", "urls": [
+       "https://sf.courts.ca.gov/general-information/presiding-judge-master-calendar",
+       "https://sf.courts.ca.gov/divisions/civil-division/civil-case-management",
+       "https://sf.courts.ca.gov/divisions/civil-division/law-motion-and-discovery",
+       "https://sf.courts.ca.gov/divisions/civil-division/real-property-court",
+       "https://sf.courts.ca.gov/divisions/civil-division/asbestos-department",
+       "https://sf.courts.ca.gov/divisions/civil-division/ceqa-department",
+       "https://sf.courts.ca.gov/divisions/civil-division/complex-civil-litigation"]}}
+  ],
+  "ignored": [
+    {"url": "https://sf.courts.ca.gov/system/files/asbestos-cases-court-informal-discovery-conference-order_0.tif", "reason": "TIFF image; the pipeline stores only PDF, DOCX or HTML (Asbestos Cases Informal Discovery Conference Order)"},
+    {"url": "https://sf.courts.ca.gov/system/files/general/sftc-judges-roster-alpha-public-052025.pdf", "reason": "Directory of Judges dated 05/2025 (a roster, not an order, and out of date: Dept 613 is now Judge Ross)"},
+    {"url": "https://sf.courts.ca.gov/system/files/general/d610-zoom-notice.pdf", "reason": "Zoom notice for Dept 610, covered by the Dept 610 page"},
+    {"url": "https://sf.courts.ca.gov/system/files/local-rules/sfsc-authorization-exhibits-updated-11-13-24.pdf", "reason": "exhibit authorization form"},
+    {"url": "https://sf.courts.ca.gov/general-information/san-francisco-local-rules-court", "reason": "Local Rules of Court belong to another project"},
+    {"url": "https://sf.courts.ca.gov/system/files/law-and-motion-webpage-zoom-instructions_sp.pdf", "reason": "Zoom instructions in six languages (also _chs, _cht, _ru, _tl, _vi), not orders"},
+    {"url": "https://sf.courts.ca.gov/system/files/general/real-property-court-webpage-zoom-instructions_sp-rev.pdf", "reason": "Zoom instructions in six languages, not orders"},
+    {"url": "https://sf.courts.ca.gov/divisions/civil-division/restraining-orders-civil-harassment", "reason": "restraining order self-help pages and the criminal, family and probate divisions were not read"}
+  ],
+  "needs_browser": false,
+  "quirks": "Only the civil division was surveyed (2026-11-30). Two judges are confirmed from the complex civil litigation page (Dept 304 Ethan P. Schulman, Dept 613 Jeffrey S. Ross); the other ~50 judges are not on the roster and no judge is marked none_published. The 'Directory of Judges' link on /divisions/civil-division (/node/144) is a 404; the directory PDF is linked from the master calendar page and is dated 05/2025. Department pages (Dept 206, 301/302, 501, 502 asbestos, 606 CEQA, 610) are recorded as court-level HTML practice standards because the pages state the procedures but not a signed judge. Drupal site; plain curl works."
+}
