@@ -1,0 +1,66 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fladistctapp4",
+  "robots": {
+    "url": "https://4dca.flcourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://4dca.flcourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://4dca.flcourts.gov/Practice-and-Procedures/Administrative-Orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://4dca.flcourts.gov/content/download/313/file/admin%20Order%202-12-08.pdf",
+          "https://4dca.flcourts.gov/content/download/318/file/Admin%20order%20re%20extend%20of%20time%20for%20briefs.pdf",
+          "https://4dca.flcourts.gov/content/download/320/file/AO2013-01.pdf",
+          "https://4dca.flcourts.gov/content/download/321/file/AO2013-02%20.pdf",
+          "https://4dca.flcourts.gov/content/download/322/file/AO2013-03-2.pdf",
+          "https://4dca.flcourts.gov/content/download/323/file/AO2013-04.pdf",
+          "https://4dca.flcourts.gov/content/download/314/file/A04D13-05.pdf",
+          "https://4dca.flcourts.gov/content/download/214785/file/AO2014-1%20Amended%202018.pdf",
+          "https://4dca.flcourts.gov/content/download/315/file/Administrative%20Order%202016-1.pdf",
+          "https://4dca.flcourts.gov/content/download/316/file/Administrative%20Order%202016-2.pdf",
+          "https://4dca.flcourts.gov/content/download/317/file/Administrative%20Order%202017-1.pdf",
+          "https://4dca.flcourts.gov/content/download/153841/file/AO2018-1.pdf",
+          "https://4dca.flcourts.gov/content/download/1052539/file/2023-1.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://4dca.flcourts.gov/Practice-and-Procedures/Official-Notices",
+      "reason": "page holds only a Notification of Disclosure heading, no document"
+    },
+    {
+      "url": "https://4dca.flcourts.gov/Practice-and-Procedures/other-court-orders",
+      "reason": "page carries no documents"
+    },
+    {
+      "url": "https://4dca.flcourts.gov/Practice-and-Procedures/Forms",
+      "reason": "forms, not standing orders"
+    },
+    {
+      "url": "https://www.floridabar.org/rules/ctproc/",
+      "reason": "Florida Rules of Court Procedure, statewide, another project"
+    },
+    {
+      "url": "https://4dca.flcourts.gov/judges/former-judges",
+      "reason": "former judges"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "On 2026-11-30 4dca.flcourts.gov/robots.txt was `User-agent: * / Disallow: /` with only search-engine bots allowed; collected anyway under David's one-time explicit override, read through BrowserOS at human pace. PDFs redirect (307) to flcourts-media.flcourts.gov and the fetch tool follows. Judge pages carry bios only; no judge publishes standing orders. Chief Judge Gerber and Judges Gross, May and Conner were listed on 2026-11-30 though the court news announces retirements for Gross, Conner and May."
+}
