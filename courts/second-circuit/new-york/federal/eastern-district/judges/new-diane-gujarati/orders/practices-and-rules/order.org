@@ -17,13 +17,92 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Gujarati's practices cover ECF filing, communications, civil and criminal motions, and trial preparation. They set deadlines for adjournment requests and pretrial filings, limit memoranda, and specify when pre-motion conferences and record citations are required.
 
 * Rules
+** ECF filing mandatory except for pro se litigants
+:PROPERTIES:
+:RULE_ID: ecf-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except pro se litigants
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+Mandatory, except for pro se litigants.
+#+end_quote
+Use electronic filing unless proceeding pro se.
+
+** All submissions must be text-searchable
+:PROPERTIES:
+:RULE_ID: searchable-submissions
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.D, p. 2
+:END:
+#+begin_quote
+Mandatory for all submissions.
+#+end_quote
+Ensure submissions are text-searchable.
+
+** Adjournment and extension requests require at least two business days' notice
+:PROPERTIES:
+:RULE_ID: adjournment-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: court-days
+:LOCATOR: I.F, p. 2
+:END:
+#+begin_quote
+Provide at least two (2) business days’ notice.
+#+end_quote
+Provide at least two business days' notice for adjournment or extension requests.
+
+** Memoranda limited to 25 pages; replies limited to 10 pages
+:PROPERTIES:
+:RULE_ID: memorandum-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:CONDITION: reply briefs limited to 10 pages
+:LOCATOR: III.C, p. 5
+:END:
+#+begin_quote
+Memoranda of law in support of and in opposition to motions are limited to
+                       twenty-five (25) double-spaced pages
+#+end_quote
+Opening and opposition briefs may not exceed 25 pages; reply briefs may not exceed 10 pages.
+
+** Motion papers should not be filed until fully briefed
+:PROPERTIES:
+:RULE_ID: motion-bundle-practice
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: unless filing later might cause a party to miss an applicable deadline
+:LOCATOR: III.B, p. 4
+:END:
+#+begin_quote
+As a courtesy to the Court, the Court requests that the parties refrain
+                       from filing motion papers until the motion has been fully briefed,
+#+end_quote
+The court requests that parties wait until briefing is complete before filing motion papers unless that would cause a missed deadline.
 
 * Verification
