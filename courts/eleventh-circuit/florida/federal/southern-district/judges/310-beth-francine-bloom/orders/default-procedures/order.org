@@ -17,13 +17,95 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets deadlines and documentation requirements for clerk default, default final judgment, and joint liability issues. It also requires direct service of default motions and timely motions after liability is resolved.
 
 * Rules
+** Move for clerk default within seven days after answer deadline
+:PROPERTIES:
+:RULE_ID: clerk-default-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:LOCATOR: Default Procedures, p. 1
+:END:
+#+begin_quote
+Plaintiff shall submit a Motion for Entry of Clerk’s Default with respect to Defendant(s), no later than seven (7) days of the deadline for Defendant(s) to file an Answer or otherwise appear.
+#+end_quote
+Move for clerk default within seven days after the answer or appearance deadline.
+
+** File appropriate default motion within seven days of clerk default
+:PROPERTIES:
+:RULE_ID: default-motion-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Default Procedures, p. 1
+:END:
+#+begin_quote
+Once the Clerk enters default, Plaintiff must file one of the following two responses within seven (7) days of the entry of a Clerk’s Default:
+#+end_quote
+File the applicable default judgment or liability motion within seven days after clerk default.
+
+** Include damages evidence and proposed orders with final judgment motion
+:PROPERTIES:
+:RULE_ID: default-final-judgment-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: Default Procedures, p. 2
+:END:
+#+begin_quote
+The Motion for Default Final Judgment must include affidavits of any sum certain due by Defendant(s), and any other supporting documentation necessary to determine Plaintiff’s measure of damages.
+#+end_quote
+Support damages and include the required proposed order and final judgment.
+
+** Serve default motion directly and state notice addresses
+:PROPERTIES:
+:RULE_ID: default-motion-service
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:LOCATOR: Default Procedures, p. 2
+:END:
+#+begin_quote
+Plaintiff shall send a copy of the Motion to counsel for Defendant(s) or to Defendant(s) if Defendant(s) do not have counsel.
+#+end_quote
+Serve the motion directly and identify the address used in the certificate; do not rely only on CM/ECF.
+
+** Seek default judgment within seven days after liability is resolved
+:PROPERTIES:
+:RULE_ID: post-liability-judgment-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Default Procedures, p. 1
+:END:
+#+begin_quote
+Once liability is resolved as to all Defendants, Plaintiff may move for the entry of default final judgment against Defendants, as described in (1) above, no later than seven (7) days thereafter.
+#+end_quote
+Move for final judgment within seven days once liability is resolved for all defendants.
 
 * Verification
