@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-ventura",
+  "robots": {"url": "https://ventura.courts.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+     "read": {"kind": "manual", "urls": ["https://ventura.courts.ca.gov/judicial-assignments-ventura"]}},
+    {"role": "judge-page", "judge": "new-maureen-houska", "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+     "read": {"kind": "links", "match": "/system/files/c20_rules_and_procedures_.*\\.pdf$"}},
+    {"role": "judge-page", "judge": "new-ronda-mckaig", "url": "https://ventura.courts.ca.gov/judicial-assignments-ventura",
+     "read": {"kind": "links", "match": "/system/files/courtroom_42_local_rules\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://ventura.courts.ca.gov/general-information/administrative-orders",
+     "read": {"kind": "manual", "urls": [
+       "https://ventura.courts.ca.gov/system/files/general/amended-2503-mandatory-efiling.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_25-04_electronic_service_in_civil_probate_family_law_cases.pdf",
+       "https://ventura.courts.ca.gov/system/files/2402-july-1-2024-re-use-remote-technology-mandatory-settlement-conference-judge.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_20-29a_amended-order_re_zoom-appearances-mandatory-settlement-conferences-civil-cases.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_21-18_amended_administrative_order_re_family_law_appearances.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_20-09_amended_adminordercustodyvisitation.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_22-13_-re-court-reporters_and_local-rule_20220422.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_23-04_court_reporters_in_family_law_contempt_proceedings.pdf",
+       "https://ventura.courts.ca.gov/system/files/general/2606-electronic-filing-civil-harassment-restraining-orders.pdf",
+       "https://ventura.courts.ca.gov/system/files/general/2605-mandatory-calendaring-request-form-scheduling-criminal-hearing.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_20-44_limitinginpersonappearances-and-requiringnotice-zoomappearance-courtroom-j1.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_17-09_calendar_time_appellate_division.pdf",
+       "https://ventura.courts.ca.gov/system/files/ao_25-02_re-standing_order_permitting_medical_examinations_immunuzation_et.pdf"]}}
+  ],
+  "ignored": [
+    {"url": "https://ventura.courts.ca.gov/general-information/administrative-orders", "reason": "the other administrative orders on this page are appointments, delegations, security and entry screening, cameras in the courthouse, fee balances, revocations, COVID termination, juvenile fee waivers and probation records, wiretaps, warrants, public access and temporary-judge waivers, not practice orders"},
+    {"url": "https://ventura.courts.ca.gov/system/files/general/directory-judicial-departments.pdf", "reason": "directory of judicial departments (roster, not an order)"},
+    {"url": "https://ventura.courts.ca.gov/general-information/local-rules-court", "reason": "Local Rules of Court belong to another project"},
+    {"url": "https://ventura.courts.ca.gov/system/files/adr_packet-infosheet.pdf", "reason": "ADR information sheet; also civil_efiling_tips.pdf"}
+  ],
+  "needs_browser": false,
+  "quirks": "Only the Hall of Justice judicial assignments page (effective 2026-11-05) was read for judges; the two civil judges who post their own courtroom rules (Dept 20 Hon. Maureen M. Houska, Dept 42 Hon. Ronda J. McKaig) are confirmed and the other ~28 judges and commissioners are not on the roster (no none_published set), nor were the Juvenile and East County courthouse assignment pages read. Drupal site, redirects www.ventura.courts.ca.gov to ventura.courts.ca.gov, plain curl works."
+}
