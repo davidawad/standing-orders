@@ -17,13 +17,205 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order requires attorneys to e-file and register for electronic service, while allowing self-represented parties to opt into e-service. It sets filing, service, sealing, and credential rules for electronic filers.
 
 * Rules
+** Attorneys must e-file
+:PROPERTIES:
+:RULE_ID: attorney-efile
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Pursuant to AOSC18-74, attorneys are required to file documents with the
+#+end_quote
+Attorneys must file documents through the Florida Courts E-Filing Portal.
+
+** Attorney registration for electronic service
+:PROPERTIES:
+:RULE_ID: attorney-register-edca
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+Attorneys are required to register with this Court’s eDCA portal to receive electronic service of the Court’s orders and decisions via CaseMail.
+#+end_quote
+Register with eDCA for electronic service, unless the Court has granted a hardship waiver.
+
+** Failure to register waives service
+:PROPERTIES:
+:RULE_ID: registration-waiver
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Thereafter, failure to timely register will constitute a waiver of service of court orders.
+#+end_quote
+After reasonable notice, an unregistered attorney waives service of court orders.
+
+** Only signing or listed attorney may file a document
+:PROPERTIES:
+:RULE_ID: authorized-filer
+:TOPIC: other
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 4, p. 1
+:PROPOSED_TOPIC: filing-procedure
+:END:
+#+begin_quote
+Documents may only be filed by an attorney who signed the document or who is listed in the signature block.
+#+end_quote
+An attorney may file only a document the attorney signed or is named in its signature block.
+
+** Self-represented e-service is optional
+:PROPERTIES:
+:RULE_ID: pro-se-edca
+:TOPIC: other
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 5, p. 1
+:END:
+#+begin_quote
+Self-represented parties are allowed to register for electronic filing and service by the Court, but they are not required to do so.
+#+end_quote
+Self-represented parties may register for eDCA electronic filing and service but need not.
+
+** No duplicate paper and electronic filing by pro se party
+:PROPERTIES:
+:RULE_ID: pro-se-no-duplicate
+:TOPIC: other
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 6, p. 1
+:END:
+#+begin_quote
+Self-represented parties shall not file the same document in both an electronic and paper format.
+#+end_quote
+A self-represented party must choose one filing format for each document.
+
+** All pro se parties sign a shared filing
+:PROPERTIES:
+:RULE_ID: multi-pro-se-signatures
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 7, p. 1
+:END:
+#+begin_quote
+When a document is filed on behalf of multiple self-represented parties, the document can be filed by any one of these parties but each self-represented party must sign the document.
+#+end_quote
+One self-represented party may file for multiple parties, but every such party must sign.
+
+** Sealed filings require prior order and clerk instructions
+:PROPERTIES:
+:RULE_ID: sealed-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8, p. 2
+:END:
+#+begin_quote
+Documents shall be filed under seal only with prior court order and after receiving instructions for filing from the clerk’s office.
+#+end_quote
+Obtain a court order and clerk filing instructions before submitting a sealed document.
+
+** Separate confidential-information notice or motion documents
+:PROPERTIES:
+:RULE_ID: confidential-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9, p. 2
+:END:
+#+begin_quote
+Documents that are subject to a Notice of Confidential Information Within Court Filing or a Motion to Determine Confidential Information Within Court Filing shall be submitted with the notice or motion but as individual documents.
+#+end_quote
+Submit each document covered by a confidentiality notice or motion as a separate document.
+
+** Secure eDCA credentials and email delivery
+:PROPERTIES:
+:RULE_ID: credentials-and-email
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 10, p. 2
+:END:
+#+begin_quote
+All registered users are responsible for the security and use of their user names and passwords. Any electronic filings received via the filer’s user name shall be presumed to have been submitted by the filer. All registered users are responsible for keeping their email addresses updated and for monitoring or disabling any spam filters or other programs that would prevent receipt of emails from the Court.
+#+end_quote
+Protect credentials, keep the registered email current, and ensure court email is not blocked.
+
+** Electronic filing carries signature good-faith obligations
+:PROPERTIES:
+:RULE_ID: efile-good-faith
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 11, p. 2
+:END:
+#+begin_quote
+The filer agrees that submitting the document for electronic filing creates the same good faith obligations as an original signature creates on a paper document.
+#+end_quote
+Electronic submission carries the same good-faith obligations as signing a paper document.
+
+** Filer separately serves all parties
+:PROPERTIES:
+:RULE_ID: separate-service
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: service
+:LOCATOR: § 12, p. 2
+:END:
+#+begin_quote
+The filer is responsible for separately serving all other parties in the case as specified in the Florida Rules of Judicial Administration.
+#+end_quote
+The filer must separately serve all other parties under the applicable rules.
+
+** Do not e-file letters or correspondence
+:PROPERTIES:
+:RULE_ID: no-letters
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 13, p. 2
+:END:
+#+begin_quote
+Letters and correspondence addressed to the Court or the clerk of the court shall not be filed electronically with the Court and shall not be included with electronic filings.
+#+end_quote
+Do not include letters or correspondence to the Court or clerk in electronic filings.
+
 
 * Verification
