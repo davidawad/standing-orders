@@ -17,13 +17,287 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These individual rules govern communications, filing, motion practice, pretrial submissions, and courtroom readiness. Civil cases have a joint pretrial order and pretrial filing deadline; oral argument occurs only when required by the court.
+
 
 * Rules
+** Court communications by ECF letter
+:PROPERTIES:
+:RULE_ID: chambers-letters
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+communications with the Court shall be by letter filed on the ECF system.
+#+end_quote
+Communicate with the court by letters filed through ECF.
+** Do not copy court on counsel correspondence
+:PROPERTIES:
+:RULE_ID: counsel-correspondence
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+Copies of correspondence between counsel shall not be sent to the Court.
+#+end_quote
+Do not send the court copies of correspondence between counsel.
+** Calls only for otherwise unavailable information
+:PROPERTIES:
+:RULE_ID: chambers-calls
+:TOPIC: communications-with-chambers
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+telephone calls shall be made to chambers only when necessary to obtain information not otherwise available.
+#+end_quote
+Call chambers only to obtain necessary information unavailable elsewhere.
+** Fax copies to all counsel simultaneously
+:PROPERTIES:
+:RULE_ID: fax-service
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Faxes to chambers are permitted only if copies are also simultaneously faxed or sent to all counsel.
+#+end_quote
+A fax to chambers must be sent simultaneously to all counsel.
+** Scheduling calls go to case manager
+:PROPERTIES:
+:RULE_ID: scheduling-contact
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.D
+:END:
+#+begin_quote
+For scheduling and calendar matters, call the Case Manager listed above during the hours specified.
+#+end_quote
+Contact the case manager during listed hours for scheduling and calendar matters.
+** Adjournment and extension requests state required information
+:PROPERTIES:
+:RULE_ID: adjournment-letter-contents
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.E
+:END:
+#+begin_quote
+All requests for adjournments or extensions of time must be made by letter to the Court, stating (1) the original date, (2) the number of previous requests for adjournment or extension, (3) whether these previous requests were granted or denied, and (4) whether the adversary consents, and, if not, the reasons given by the adversary for refusing to consent.
+#+end_quote
+Submit requests by letter and include the original date, prior request history and outcomes, and the adversary’s consent or reason for refusing.
+** Appearance adjournment requests due 48 hours in advance
+:PROPERTIES:
+:RULE_ID: appearance-adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: I.E
+:END:
+#+begin_quote
+If the request is for an adjournment of a court appearance, absent an emergency, it shall be made at least 48 hours prior to the scheduled appearance.
+#+end_quote
+Absent an emergency, request an appearance adjournment at least 48 hours before it.
+** Documents filed electronically
+:PROPERTIES:
+:RULE_ID: electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A
+:END:
+#+begin_quote
+All documents MUST be filed electronically.
+#+end_quote
+File all documents electronically, subject to the exhibit exception below.
+** Hard-copy filing exception for voluminous or non-text exhibits
+:PROPERTIES:
+:RULE_ID: exhibit-filing-exception
+:TOPIC: exhibits-and-witnesses
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Parties filing voluminous or non-text exhibits shall file only hard copies with the Clerk of Court where electronic filing is impracticable.
+#+end_quote
+When electronic filing is impracticable, file voluminous or non-text exhibits only in hard copy with the clerk.
+** Mark and support sealing submissions
+:PROPERTIES:
+:RULE_ID: sealing-submission
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: II.C
+:END:
+#+begin_quote
+Documents sought to be sealed must be clearly marked “TO BE SEALED” and submitted to chambers for an order, together with an explanation, including citation to authority, of why sealing is necessary.
+#+end_quote
+Mark documents to be sealed and submit them with a proposed order and a legally supported explanation.
+** Submit motion courtesy copies when fully briefed
+:PROPERTIES:
+:RULE_ID: motion-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+ :ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: III
+:END:
+#+begin_quote
+Courtesy copies of all motion papers shall be submitted to chambers by the moving party on the date the motion is fully briefed.
+#+end_quote
+The moving party submits courtesy copies of all motion papers to chambers on the full-briefing date.
+** Discovery and nondispositive motions to magistrate judge
+:PROPERTIES:
+:RULE_ID: magistrate-motions
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.A
+:END:
+#+begin_quote
+All discovery and non-dispositive motions shall be made to the assigned Magistrate Judge.
+#+end_quote
+Direct discovery and nondispositive motions to the assigned magistrate judge.
+** Sur-replies prohibited
+:PROPERTIES:
+:RULE_ID: no-sur-replies
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: IV.B
+:END:
+#+begin_quote
+Sur-reply papers shall not be filed.
+#+end_quote
+Do not file sur-reply papers.
+** Parties arrange and submit briefing schedule
+:PROPERTIES:
+:RULE_ID: briefing-schedule-submission
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:LOCATOR: IV.B
+:END:
+#+begin_quote
+The parties shall arrange their own briefing schedule and submit it to the Court to be endorsed.
+#+end_quote
+Arrange a briefing schedule and submit it to the court for endorsement.
+** File motion papers at service
+:PROPERTIES:
+:RULE_ID: motion-ecf-timing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: IV.B
+:END:
+#+begin_quote
+Each party shall file its motion papers on the ECF system at the time of service.
+#+end_quote
+File each party’s motion papers through ECF when served.
+** Default judgment only after clerk notation
+:PROPERTIES:
+:RULE_ID: default-judgment-prerequisite
+:PROPOSED_TOPIC: default-judgment
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.C
+:END:
+#+begin_quote
+No default judgment will be considered until the Clerk of Court has entered a notation of default.
+#+end_quote
+The court will consider a default judgment only after the clerk enters a notation of default.
+** Oral argument only when court requires it
+:PROPERTIES:
+:RULE_ID: oral-argument-discretion
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.D
+:END:
+#+begin_quote
+Oral argument will be heard only if required by the Court.
+#+end_quote
+Oral argument occurs only when the court requires it.
+** Joint pretrial order required in civil cases
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: V.A
+:END:
+#+begin_quote
+Parties shall submit a joint pretrial order, which shall include the following:
+#+end_quote
+The parties must submit a joint pretrial order with the listed case, counsel, jurisdiction, claims and defenses, trial, stipulation, witness, deposition, and exhibit information.
+** Civil pretrial filings due 14 days before trial
+:PROPERTIES:
+:RULE_ID: civil-pretrial-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CASE_TYPES: civil
+:LOCATOR: V.B
+:END:
+#+begin_quote
+The following filings prior to trial in civil cases shall be made, unless otherwise ordered by the Court, no later than fourteen (14) days prior to the commencement of trial:
+#+end_quote
+Unless otherwise ordered, file the joint pretrial order, jury instructions and voir dire requests in jury cases, and in limine motions at least fourteen days before trial.
+** Be ready to start at scheduled appearances
+:PROPERTIES:
+:RULE_ID: appearance-readiness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: VI
+:END:
+#+begin_quote
+The Court expects the parties to be prepared to start promptly at each scheduled appearance.
+#+end_quote
+Be ready to begin promptly at every scheduled appearance.
 
 * Verification
