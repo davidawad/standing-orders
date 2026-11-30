@@ -1,0 +1,55 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "kan",
+  "robots": {
+    "url": "https://www.kscourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.kscourts.gov/About-the-Courts/Supreme-Court/Supreme-Court-Justices",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.kscourts.gov/About-the-Courts/Appellate-Clerk/Filing-in-Appellate-Cases",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.kscourts.gov/KSCourts/media/KsCourts/appellate-clerk/Appellate-Procedure-Outline.pdf",
+          "https://www.kscourts.gov/KSCourts/media/KsCourts/Orders/2025-RL-026.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.kscourts.gov/Rules-Orders/Rules",
+      "reason": "statewide Supreme Court rules (incl. Rules 5.01, 7.043, 24), another project"
+    },
+    {
+      "url": "https://www.kscourts.gov/Rules-Orders/Orders",
+      "reason": "administrative orders index (assignments, committees, closings, certifications), administrative"
+    },
+    {
+      "url": "https://www.kscourts.gov/KSCourts/media/KsCourts/Rules/Appellate-SRL-Temporary-Rule.pdf",
+      "reason": "temporary rule, attached to and stored with Administrative Order 2025-RL-026; statewide rule"
+    },
+    {
+      "url": "https://www.kscourts.gov/KSCourts/media/KsCourts/Public/Self-Represented-Litigant-Certification-Form.pdf",
+      "reason": "form, attached to Administrative Order 2025-RL-026"
+    },
+    {
+      "url": "https://www.kscourts.gov/About-the-Courts/District-Courts/District-Court-Rules",
+      "reason": "district court local rules, another project"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "On 2026-11-30 www.kscourts.gov/robots.txt disallowed ClaudeBot, Claude-Web, anthropic-ai, GPTBot, CCBot, Google-Extended and other AI crawlers by name (Content-Signal ai-train=no; User-agent * allowed); collected anyway under David's one-time explicit override, read through BrowserOS at human pace. Justice and judge bio pages (About-the-Courts/.../Read Bio) carry no chambers rules; no judge publishes standing orders. The court-wide practice documents are linked from the Appellate Clerk's Filing-in-Appellate-Cases page and apply to both appellate courts, so they are stored under each court. The site is Kentico; the orders index pages through __doPostBack."
+}
