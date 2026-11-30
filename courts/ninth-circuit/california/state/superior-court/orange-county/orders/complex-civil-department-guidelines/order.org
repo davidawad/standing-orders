@@ -17,13 +17,278 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Complex case guidelines require e-filing absent an excuse, service of the guidelines with specified pleadings, and timely case management statements and meet-and-confer filings. They prescribe procedures for ex parte applications, continuances, and settlement conferences, and detail coordination and format requirements for electronic trial evidence.
 
 * Rules
+** Serve the guidelines with the summons and complaint
+:PROPERTIES:
+:RULE_ID: serve-guidelines-with-summons
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-guidelines
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Plaintiff must serve a copy of these Guidelines with the Summons and Complaint.
+#+end_quote
+The plaintiff must serve the complex case guidelines with the initiating papers.
+
+** E-file complex case papers unless the court excuses a party
+:PROPERTIES:
+:RULE_ID: complex-efile
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: unless the party is specifically excused by the court
+:LOCATOR: § I.2, p. 2
+:END:
+#+begin_quote
+All papers filed in complex civil cases must be electronically filed unless a party has been specifically excused by the Court from the requirement, pursuant to the Local Rules – Superior Court of California, County of Orange (“local rules”), rule 308.
+#+end_quote
+E-filing is required for all complex case papers unless the court specifically excuses a party.
+
+** Cross-complainants serve the guidelines and notice of scheduled hearings and depositions with the cross-complaint
+:PROPERTIES:
+:RULE_ID: cross-complaint-service-and-notice
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-guidelines
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § I.3, p. 2
+:END:
+#+begin_quote
+Cross-complainants must serve a copy of these guidelines and give notice of any scheduled hearings and depositions at the time the cross-complaint is served.
+#+end_quote
+When serving a cross-complaint, cross-complainants must also serve the guidelines and notice any scheduled hearings and depositions.
+
+** Give other parties notice of the initial case management conference
+:PROPERTIES:
+:RULE_ID: initial-cmc-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 90
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: § II, p. 2
+:END:
+#+begin_quote
+The Initial Case Management Conference is generally scheduled approximately 90 days after the action is filed. Plaintiff is required to give notice of this conference date to all other parties.
+#+end_quote
+The initial conference is generally set about 90 days after filing, and plaintiff must notify all other parties of its date.
+
+** Do not use Judicial Council form CM-110 for designated complex cases
+:PROPERTIES:
+:RULE_ID: complex-no-cm110
+:TOPIC: case-management
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: action designated or provisionally designated as complex
+:LOCATOR: § III, p. 2
+:END:
+#+begin_quote
+Instead, the parties shall file with the court either a Case Management Conference Statement or a Status Conference Statement as described below.
+#+end_quote
+Designated and provisionally designated complex cases use a conference statement instead of CM-110.
+
+** File an updated conference statement at least five court days before each case management or status conference
+:PROPERTIES:
+:RULE_ID: complex-conference-statement-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: court-days
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: § III, p. 2
+:END:
+#+begin_quote
+Counsel must file an updated Conference Statement for each Case Management or Status Conference. The Conference Statement is due no later than 5 court days prior to the hearing.
+#+end_quote
+Counsel must file an updated statement for each conference by the five court day deadline.
+
+** Confer in good faith before motions, petitions, or applications except the stated exceptions
+:PROPERTIES:
+:RULE_ID: complex-motion-meet-and-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: except applications to appear pro hac vice and motions to withdraw as counsel of record
+:LOCATOR: § V.1, p. 3
+:END:
+#+begin_quote
+prior to the hearing of any motion, petition or application, except applications to appear pro hac vice and motions to withdraw as counsel of record, all counsel and parties appearing in propria persona shall confer in a good faith attempt to eliminate the necessity of the hearing or resolve as many disputes as possible.
+#+end_quote
+Before a covered motion, petition, or application hearing, counsel and self represented parties must confer in good faith, subject to the listed exceptions.
+
+** Moving counsel files a meet-and-confer statement at least three calendar days before the hearing
+:PROPERTIES:
+:RULE_ID: complex-meet-and-confer-statement
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 3
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § V.1, p. 3
+:END:
+#+begin_quote
+Counsel for the moving party shall arrange the conference to meet and confer and, at least 3 calendar days before the hearing, file with the court a statement entitled “Meet and Confer,” summarizing the issues remaining in dispute and the respective positions taken.
+#+end_quote
+Moving counsel must file a statement identifying the remaining disputes and positions at least three calendar days before the hearing.
+
+** Moving counsel notify the courtroom clerk promptly when a matter will be taken off calendar
+:PROPERTIES:
+:RULE_ID: off-calendar-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: § V.3, p. 3
+:END:
+#+begin_quote
+counsel for moving parties must notify the courtroom clerk as soon as possible if any matter will be taken off calendar.
+#+end_quote
+Moving counsel must promptly notify the clerk if a matter will be removed from calendar.
+
+** Obtain court approval for a stipulation continuing a matter
+:PROPERTIES:
+:RULE_ID: continuance-court-approval
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: § V.3, p. 3
+:END:
+#+begin_quote
+Stipulations between the parties to continue a matter must be approved by the court.
+#+end_quote
+The parties' stipulation does not continue a matter until the court approves it.
+
+** Submit all papers needed to decide an ex parte application, including any proposed pleading, motion, or order
+:PROPERTIES:
+:RULE_ID: ex-parte-complete-papers
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: § VI.1, p. 3
+:END:
+#+begin_quote
+All papers necessary to the determination of the application, including any proposed pleading, motion or order, must be submitted with the ex parte application.
+#+end_quote
+Include all materials necessary for the court's decision with the application.
+
+** Include notice declaration, proposed order, and the basis for immediate ex parte relief
+:PROPERTIES:
+:RULE_ID: ex-parte-notice-and-basis
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:LOCATOR: § VI.2, p. 3
+:END:
+#+begin_quote
+The application shall include a declaration of Notice of Ex Parte Hearing and a proposed order; and shall state in the notice the irreparable harm, immediate danger or other basis for ex parte relief that will result if the requested relief is not granted until a regularly noticed motion may be heard.
+#+end_quote
+The application must include the notice declaration and proposed order and state the harm or other basis for immediate relief.
+
+** Advise the assigned judge or clerk of an objection to the trial judge conducting the settlement conference before it is set
+:PROPERTIES:
+:RULE_ID: msc-judge-objection
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:CONDITION: party objects to the trial judge's participation
+:LOCATOR: § VII, p. 4
+:END:
+#+begin_quote
+If a party objects to the trial judge’s participation in the MSC, the party must advise the judge or the courtroom clerk of its objection prior to the setting of the MSC.
+#+end_quote
+A party objecting to the assigned trial judge conducting the MSC must raise the objection before the conference is set.
+
+** Use PDF files on CD-R for evidence presented exclusively electronically
+:PROPERTIES:
+:RULE_ID: electronic-trial-evidence-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: evidence presented exclusively in electronic form
+:LOCATOR: § IX.2, p. 6
+:END:
+#+begin_quote
+Counsel presenting evidence that is exclusively electronic in form must present the evidence in PDF file format and stored on CD-R.
+#+end_quote
+Exclusively electronic evidence must be in PDF format and stored on CD-R.
+
+** Obtain court approval to use an alternate non-proprietary format for electronic evidence
+:PROPERTIES:
+:RULE_ID: alternate-evidence-format-approval
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: using an alternate non-proprietary format for electronic evidence
+:LOCATOR: § IX.2, p. 6
+:END:
+#+begin_quote
+Counsel may also prepare electronic evidence using alternate non-proprietary formats subject to the approval of the court.
+#+end_quote
+An alternate non-proprietary electronic evidence format requires court approval.
+
+** Submit two evidence CDs when evidence is received electronically
+:PROPERTIES:
+:RULE_ID: two-evidence-cds
+:TOPIC: other
+:PROPOSED_TOPIC: evidence-submission
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 2
+:UNIT: copies
+:CONDITION: evidence received into evidence in electronic form
+:LOCATOR: § IX.2, p. 6
+:END:
+#+begin_quote
+Counsel must lodge two (2) evidence CDs of all exhibits received into evidence.
+#+end_quote
+Counsel must lodge two CDs containing the exhibits admitted into evidence.
 
 * Verification
