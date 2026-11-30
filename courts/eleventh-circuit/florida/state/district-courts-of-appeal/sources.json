@@ -1,0 +1,139 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fladistctapp",
+  "robots": {
+    "url": "https://1dca.flcourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://1dca.flcourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://2dca.flcourts.gov/Judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://3dca.flcourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://4dca.flcourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://5dca.flcourts.gov/Judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://6dca.flcourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://1dca.flcourts.gov/clerk/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://1dca.flcourts.gov/content/download/209337/file/02-1.pdf",
+          "https://1dca.flcourts.gov/content/download/429513/file/19-2%20In%20re%20Agreed%20Extensions%20of%20Time%20for%20Briefs.pdf",
+          "https://1dca.flcourts.gov/content/download/746732/file/AO%2021-1.pdf",
+          "https://1dca.flcourts.gov/content/download/869955/file/AO%2023-1.pdf",
+          "https://1dca.flcourts.gov/content/download/871847/file/23-2%20Criminal%20Appeals%20in%20the%20First%20District.pdf",
+          "https://1dca.flcourts.gov/content/download/2484610/file/26-1%20Merit%20Panel%20Disclosure.pdf",
+          "https://1dca.flcourts.gov/content/download/209373/file/96.3.PDF",
+          "https://1dca.flcourts.gov/content/download/2396641/file/Notice%20Attorneys%20and%20Parties%20April%202024.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://2dca.flcourts.gov/content/download/214548/file/2013-1%20Adminstrative%20Order.Revised.pdf",
+          "https://2dca.flcourts.gov/content/download/214555/file/2013-7%20Administrative%20Order.pdf",
+          "https://2dca.flcourts.gov/content/download/214562/file/Electronic%20Filing%20of%20Appellate%20Records%20(AO%202015-1).pdf",
+          "https://2dca.flcourts.gov/content/download/214558/file/2017-3%20Electronic%20Filings%20by%20Clerks.Amended.pdf",
+          "https://2dca.flcourts.gov/content/download/214559/file/2017-04%20Email%20Service%20of%20Court%20Documents%20and%20eDCA%20Registration.Amended.pdf",
+          "https://2dca.flcourts.gov/content/download/545893/file/2019-2FilingAppellateRecords.Amended.pdf",
+          "https://2dca.flcourts.gov/content/download/214635/file/Internal%20Operating%20Procedures.12.1.2025.pdf",
+          "https://2dca.flcourts.gov/content/download/723980/file/Notice%20to%20Attorneys%20and%20Parties.Dec2024.pdf",
+          "https://2dca.flcourts.gov/content/download/214545/file/Practice%20Preferences.revisedJune11.2026.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://1dca.flcourts.gov/content/download/2493220/file/26-2%20%202027%20Holidays%20Observed%20by%20the%20Florida%20District%20Court%20of%20Appeal%20First%20District.pdf",
+      "reason": "1DCA AO 26-2 holiday schedule, administrative (AO 25-1, 24-1 likewise)"
+    },
+    {
+      "url": "https://1dca.flcourts.gov/content/download/1086806/file/AO%2000-1.pdf",
+      "reason": "1DCA AO 00-1 fees for duplicating oral argument CD-ROMs, administrative"
+    },
+    {
+      "url": "https://1dca.flcourts.gov/content/download/1086819/file/AO%2099-2.pdf",
+      "reason": "1DCA AO 99-2 video teleconferencing, dated administrative order"
+    },
+    {
+      "url": "https://1dca.flcourts.gov/content/download/209369/file/98-3.pdf",
+      "reason": "1DCA AO 98-3 abolishment of court divisions, administrative"
+    },
+    {
+      "url": "https://1dca.flcourts.gov/clerk/administrative-orders/archive",
+      "reason": "archive of older 1DCA administrative orders, not enumerated"
+    },
+    {
+      "url": "https://2dca.flcourts.gov/content/download/2461424/file/2025-1%20Re%20Public%20Security%20Screening%20and%20Weapons%20Policy.pdf",
+      "reason": "2DCA AO 2025-1 security screening and weapons, administrative (AO 2025-2 courthouse use, 2026-1 activities in courthouse likewise)"
+    },
+    {
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/Confidential-Information-in-Court-Filings/orders-regarding-confidential-court-filings",
+      "reason": "orders in individual cases about confidential filings, not standing orders"
+    },
+    {
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/practice-preferences/Notices-Motions-and-Records",
+      "reason": "section of the Practice Preferences, which are stored as a single PDF"
+    },
+    {
+      "url": "https://2dca.flcourts.gov/Practice-and-Procedures/practice-preferences/briefs-and-briefwriting",
+      "reason": "section of the Practice Preferences, stored as a single PDF"
+    },
+    {
+      "url": "https://1dca.flcourts.gov/clerk/filings-information",
+      "reason": "clerk's address and hours, administrative"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "This umbrella unit holds the First and Second DCA (the Third, Fourth, Fifth and Sixth have their own units, fladistctapp3..6) and reconciles the CourtListener roster against all six DCA judges pages. On 2026-11-30 robots.txt on every DCA host (1dca..6dca.flcourts.gov) was `User-agent: * / Disallow: /` with only search-engine bots allowed; collected anyway under David's one-time explicit override, read through BrowserOS at human pace. Roster entries not listed on any current DCA judges page are marked left; evidence is the former-judges page of the DCA where one lists the judge, otherwise the 1DCA judges page (the judge is on no DCA page; CourtListener lists many county and circuit judges, and one federal judge, under this court). The 5DCA Senior Judges (Orfinger, Thompson, Sawaya) are recorded as senior. Judge pages carry bios only; no judge publishes standing orders. PDFs redirect (307) to flcourts-media.flcourts.gov and the fetch tool follows. 1DCA AO 96-3 and 2DCA AO 2013-7 are image-only scans (empty text.txt, need OCR)."
+}
