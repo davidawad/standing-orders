@@ -17,13 +17,152 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Scanlon's practices establish procedures for motions, adjournments, pretrial filings, and settlement conferences. They require good-faith dispute resolution before motion practice and set page limits and filing deadlines. The parties must prepare joint pretrial materials and exchange marked exhibits before trial.
 
 * Rules
+** Adjournment requests due two business days ahead, or seven for settlement conferences
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: court-days
+:CONDITION: settlement conference requests due 7 business days in advance
+:LOCATOR: II.b, p. 2
+:END:
+#+begin_quote
+All requests for adjournment of
+              conferences or extensions of time must be filed as motions on ECF no later
+              than 2 business days in advance of the conference date or deadline (and for
+              settlement conferences, no later than 7 business days in advance)
+#+end_quote
+File adjournment or extension motions on ECF at least two business days ahead, or seven business days ahead for settlement conferences.
+
+** Discovery and nondispositive motions use letter motions limited to four pages
+:PROPERTIES:
+:RULE_ID: discovery-letter-limit
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 4
+:UNIT: pages
+:LOCATOR: III.b, p. 3
+:END:
+#+begin_quote
+A letter motion must be filed electronically as a motion, not as a letter, and may not
+              exceed four pages in length, exclusive of attachments.
+#+end_quote
+File these letter motions electronically as motions and limit them to four pages excluding attachments.
+
+** Opposition to letter motion due within three business days and limited to four pages
+:PROPERTIES:
+:RULE_ID: discovery-letter-opposition
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 3
+:UNIT: court-days
+:LOCATOR: III.b, p. 3
+:END:
+#+begin_quote
+A response not exceeding four pages in length, exclusive of attachments, must be served and filed within three
+              business days of receipt of the letter motion.
+#+end_quote
+Serve and file an opposition within three business days, limited to four pages excluding attachments.
+
+** Good-faith effort to resolve disputes required before motion
+:PROPERTIES:
+:RULE_ID: dispute-resolution-before-motion
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: III.b, p. 3
+:END:
+#+begin_quote
+Parties must make a good faith effort, pursuant to the Federal and Local Civil Rules
+to resolve disputes before making a motion.
+#+end_quote
+Make a good-faith effort to resolve disputes before filing a motion.
+
+** Motion memoranda limited to 25 pages; replies to 10
+:PROPERTIES:
+:RULE_ID: dispositive-brief-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:CONDITION: reply memoranda limited to 10 pages
+:LOCATOR: III.c.3, p. 4
+:END:
+#+begin_quote
+Memoranda of law in support of and in opposition to
+                     motions on notice are limited to 25 pages, and reply memoranda are limited to
+                     10 pages, unless permission for additional pages is granted by the Court.
+#+end_quote
+Absent permission, opening and opposition memoranda are capped at 25 pages and reply memoranda at 10 pages.
+
+** Dispositive motions filed only after full briefing
+:PROPERTIES:
+:RULE_ID: full-briefing-before-filing
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: until motion fully briefed, subject to stated rights exception
+:LOCATOR: III.c.4, p. 4
+:END:
+#+begin_quote
+Motion papers may only be filed with the Court when
+the motion has been fully briefed.
+#+end_quote
+File motion papers after the motion is fully briefed, subject to the stated exception for preserving appellate or other rights.
+
+** Joint pretrial order due on scheduling order date
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: IV.a, p. 4
+:END:
+#+begin_quote
+On the date specified in the scheduling order, the parties shall
+              submit a joint pretrial order which includes the following:
+#+end_quote
+Submit the joint pretrial order by the scheduling order date.
+
+** Jury submissions due 15 days before trial; limine motions due seven days before
+:PROPERTIES:
+:RULE_ID: pretrial-filings-deadlines
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: voir-dire verdict-form jury-instructions motion-in-limine
+:VALUE: 15
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: motions in limine due at least 7 days before trial
+:LOCATOR: IV.b, p. 6
+:END:
+#+begin_quote
+At least 15 days prior to the commencement date of trial: proposed voir dire
+                    questions; proposed verdict form; and requests to charge.
+#+end_quote
+File proposed voir dire questions, verdict form, and jury instructions at least 15 days before trial; fully briefed motions in limine are due at least seven days before trial.
 
 * Verification
