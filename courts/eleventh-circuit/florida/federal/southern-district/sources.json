@@ -1,0 +1,20 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "flsd",
+  "robots": {"url": "https://www.flsd.uscourts.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 10},
+  "pages": [
+    {"role": "judges", "url": "https://www.flsd.uscourts.gov/district-judges", "read": {"kind": "links", "match": "^/content/.*judge"}},
+    {"role": "judges", "url": "https://www.flsd.uscourts.gov/magistrate-judges", "read": {"kind": "links", "match": "^/content/.*judge"}},
+    {"role": "court-orders-index", "url": "https://www.flsd.uscourts.gov/local-rules-and-procedures", "read": {"kind": "manual", "urls": ["https://www.flsd.uscourts.gov/sites/flsd/files/Civil%20Filing%20Requirements.pdf"]}}
+  ],
+  "ignored": [
+    {"url": "https://www.flsd.uscourts.gov/local-rules-and-procedures", "reason": "Local Rules (2025 final and redline), Administrative Order 2025-88 (Local Rules amendments) and the Internal Operating Procedures; local rules belong to another project"},
+    {"url": "https://www.flsd.uscourts.gov/federal-court-judges%E2%80%99-practice-guide", "reason": "practice guide page with no order documents"},
+    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/2015%20Year-End%20Report%20on%20the%20Federal%20Judiciary.pdf", "reason": "Chief Justice's 2015 year-end report, linked from several magistrate judges' pages; also articles, 502(d) forms, discovery diagrams and consent forms linked there are reference material, not orders"},
+    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/DiscoveryProcedureGraham-McAliley.doc", "reason": "legacy .doc files (Judge Graham's Magistrate Judge McAliley and Louis discovery procedures, election-of-jurisdiction forms and the mediation order form, ConfidentialityOrderNDCA.doc, ConsentToProceedBeforeAUSMagJudge.doc); the pipeline stores only PDF, DOCX or HTML"},
+    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/JuryTrialPeriodSpreadsheet_2023-2027.pdf", "reason": "jury trial period spreadsheets (Judge Becerra), also jury questionnaires and seating charts (Judge Bloom), scheduling calendars rather than orders"},
+    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/Discovery%20Procedures%20Order%20for%20Magistrate%20Judge%20Goodman.pdf", "reason": "documents of former magistrate judges (Goodman, Valle, McAliley) linked from district judges' pages"}
+  ],
+  "needs_browser": false,
+  "quirks": "Each judge's page /content/<slug> has a 'Judge Tabs' section holding the chambers procedures either as text on the page (stored as one chambers-rules HTML page per judge, whole page as served) or as links to PDFs (stored as separate orders). A judge whose page has only the chambers address and tab labels is recorded with none_published (11 judges; their requirements, if any, are not on the court site). Several magistrate judges' pages also carry court-wide Administrative Order 2018-79 and the Guidelines for Professional Conduct, stored once as court orders. Crawl-delay 10 s. Judges Brannon, Gold, Gonzalez, Goodman, Hurley, Matthewman, McAliley, O'Sullivan, Otazo-Reyes, Scola, Seltzer and Valle are not on the court's judges pages and are marked left."
+}
