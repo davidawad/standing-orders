@@ -1,20 +1,575 @@
 {
   "schema": "standing-orders.sources/1",
   "court_id": "flsd",
-  "robots": {"url": "https://www.flsd.uscourts.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 10},
+  "robots": {
+    "url": "https://www.flsd.uscourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
   "pages": [
-    {"role": "judges", "url": "https://www.flsd.uscourts.gov/district-judges", "read": {"kind": "links", "match": "^/content/.*judge"}},
-    {"role": "judges", "url": "https://www.flsd.uscourts.gov/magistrate-judges", "read": {"kind": "links", "match": "^/content/.*judge"}},
-    {"role": "court-orders-index", "url": "https://www.flsd.uscourts.gov/local-rules-and-procedures", "read": {"kind": "manual", "urls": ["https://www.flsd.uscourts.gov/sites/flsd/files/Civil%20Filing%20Requirements.pdf"]}}
+    {
+      "role": "judges",
+      "url": "https://www.flsd.uscourts.gov/district-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/.*judge"
+      }
+    },
+    {
+      "role": "judges",
+      "url": "https://www.flsd.uscourts.gov/magistrate-judges",
+      "read": {
+        "kind": "links",
+        "match": "^/content/.*judge"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.flsd.uscourts.gov/local-rules-and-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Civil%20Filing%20Requirements.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.flsd.uscourts.gov/local-rules-and-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/1-2-24%20Internal%20Operating%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.flsd.uscourts.gov/policies-procedures",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/25-06-26%20CMECF%20Administrative%20Procedures%20-%20effective%2012-1-2025%20-%20FINAL.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/26-04-03%20ADDENDUM%20to%20Administrative%20Procedures%20-%20Removing%20and%20Adding%20Judges%20Email%20-%20Valle%20and%20Hernandez.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/26-08-01%20ADDENDUM%20to%20Administrative%20Procedures-Removing%20and%20Adding%20Judges%20Email-Matthewman%20and%20Galler.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/26-08-11%20ADDENDUM%20to%20Administrative%20Procedures%20-%20Adding%20District%20Judge%20Jeffrey%20T.%20Kuntz.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8660-roy-kalman-altman",
+      "url": "https://www.flsd.uscourts.gov/content/judge-roy-k-altman",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "91-cecilia-m-altonaga",
+      "url": "https://www.flsd.uscourts.gov/content/chief-judge-cecilia-m-altonaga",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9168-jacqueline-becerra",
+      "url": "https://www.flsd.uscourts.gov/content/judge-jacqueline-becerra",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JB_RevisedTemplateSchedulingOrder.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge%20Becerra%20Sentencing%20Procedures.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeBecerraStandingOrderMotionsforDefaultJudgment.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "310-beth-francine-bloom",
+      "url": "https://www.flsd.uscourts.gov/content/judge-beth-bloom",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge%20Bloom_s%20Standing%20Order%20on%20Default%20Procedures.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge%20Bloom_s%20Standing%20Order%20on%20Joint%20Scheduling%20Reports.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Bloom-Civil-Jury-Questionnairerev.-7.20.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Bloom-Criminal-Jury-Questionnaire-rev-7.20.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Bloom-Criminal-Pre-Trial-Procedure.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Bloom-Criminal-Trial-Order.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Bloom-Jury-Seating-Chart-30-jurors-Miami-revised.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Bloom-Jury-Seating-Chart-44-jurors.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "670-james-i-cohn",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-james-i-cohn",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "881-william-p-dimitrouleas",
+      "url": "https://www.flsd.uscourts.gov/content/judge-william-p-dimitrouleas",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1168-darrin-phillip-gayles",
+      "url": "https://www.flsd.uscourts.gov/content/judge-darrin-p-gayles",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/GAYLES%20Sample%20Proposed%20Scheduling%20Order%20and%20Magistrate%20Election%20Forms%20-%20Civil%20Cases%20%282024-2025%29.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1258-donald-l-graham",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-donald-l-graham",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/MandatoryTrialPracticeProcedures2014.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1542-paul-c-huck",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-paul-c-huck",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9171-patrick-m-hunt",
+      "url": "https://www.flsd.uscourts.gov/content/chief-magistrate-judge-patrick-m-hunt",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeHunt-Sample-Order-on-Trial-Instructions.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeHunt-SampleDiscoveryOrder.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeHunt-SamplePretrialSchedulingOrder.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "1909-joan-a-lenard",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-joan-lenard",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9172-lauren-f-louis",
+      "url": "https://www.flsd.uscourts.gov/content/judge-lauren-f-louis",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/MJLDiscovery.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2044-kenneth-a-marra",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-kenneth-marra",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2065-jose-e-martinez",
+      "url": "https://www.flsd.uscourts.gov/content/judge-jose-e-martinez",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Sentencing%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9174-shaniek-mills-maynard",
+      "url": "https://www.flsd.uscourts.gov/content/judge-shaniek-mills-maynard",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Order%20Requiring%20Joint%20Filing%20Regarding%20Remittal%20Waiver.docx",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Order%20Setting%20Discovery%20Procedures.docx",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Order%20Setting%20Discovery%20Status%20Conference.docx",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Standing%20Order%20Setting%20Settlement%20Conference%20with%20Checklist.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2240-donald-m-middlebrooks",
+      "url": "https://www.flsd.uscourts.gov/content/judge-donald-m-middlebrooks",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2297-kevin-michael-moore",
+      "url": "https://www.flsd.uscourts.gov/content/judge-k-michael-moore",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2306-federico-a-moreno",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-federico-Moreno",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9178-lisette-marie-reid",
+      "url": "https://www.flsd.uscourts.gov/content/judge-lisette-m-reid",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Discovery%20Procedures%20Sample%20Order%202026.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9179-bruce-e-reinhart",
+      "url": "https://www.flsd.uscourts.gov/content/judge-bruce-e-reinhart",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Amended-SDO-Template-1.2.24.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/ORDER%20setting%20Discovery%20Status%20Conferencem2.27.19.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/SampleOrderforPermittingElectronicEquipmentIntoTheCourtroom.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2778-robin-lee-rosenberg",
+      "url": "https://www.flsd.uscourts.gov/content/judge-robin-l-rosenberg",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeRosenberg-ADAOrderofReq.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeRosenberg-FLSAOrderofReq.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeRosenberg-Sample-Order-Permitting-Equipment.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/RLR-BER-Trial-Order-WPB-Calendar-Call-Jury-Trial.docx",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Trial%20Order-RLR.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8632-rodolfo-armando-ruiz-ii",
+      "url": "https://www.flsd.uscourts.gov/content/judge-rodolfo-ruiz-ii",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeRodolfoRuiz-ChangeofPleaColloquy.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JudgeRodolfoRuiz-Policies-and-Procedures-6.14.2024edit-RAR.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Sample%20Jury%20Trial%20Instructions.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Sample%20Jury%20Trial%20Scheduling%20Order.pdf",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Sample%20Mediation%20Scheduling%20Order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "2902-patricia-a-seitz",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-patricia-seitz",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "15357-anuraang-h-singhal",
+      "url": "https://www.flsd.uscourts.gov/content/judge-raag-singhal",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8635-rodney-smith",
+      "url": "https://www.flsd.uscourts.gov/content/judge-rodney-smith",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9181-lurana-snow",
+      "url": "https://www.flsd.uscourts.gov/content/judge-lurana-s-snow",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9182-jared-strauss",
+      "url": "https://www.flsd.uscourts.gov/content/judge-jared-m-strauss",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JS%20Discovery%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "9183-edwin-g-torres",
+      "url": "https://www.flsd.uscourts.gov/content/judge-edwin-g-torres",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/DISCOVERY%20PROCEDURE%20-%20Global%20Mar2022%20TORRES%27%20discovery%20calendar%20order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3489-kathleen-mary-williams",
+      "url": "https://www.flsd.uscourts.gov/content/judge-kathleen-m-williams",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Judge-Williams-Court-Practices-Procedures-for-Civil-Cases.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "3600-william-j-zloch",
+      "url": "https://www.flsd.uscourts.gov/content/senior-judge-william-j-zloch",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-aileen-cannon",
+      "url": "https://www.flsd.uscourts.gov/content/judge-aileen-m-cannon",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Exhibit_List_Template-1.docx",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Trial_Plan_Template-1.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-david-leibowitz",
+      "url": "https://www.flsd.uscourts.gov/content/judge-david-s-leibowitz",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-melissa-damian",
+      "url": "https://www.flsd.uscourts.gov/content/judge-melissa-damian",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ed-artau",
+      "url": "https://www.flsd.uscourts.gov/content/judge-ed-artau",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-jeffrey-kuntz",
+      "url": "https://www.flsd.uscourts.gov/content/judge-jeffrey-t-kuntz",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ryon-mccabe",
+      "url": "https://www.flsd.uscourts.gov/content/judge-ryon-m-mccabe",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/McCabeSampleDiscoveryProceduresOrder.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-panayotta-augustin-birch",
+      "url": "https://www.flsd.uscourts.gov/content/judge-panayotta-augustin-birch",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Standing%20Discovery%20Order%20Birch.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-eduardo-sanchez",
+      "url": "https://www.flsd.uscourts.gov/content/judge-eduardo-i-sanchez",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Discovery%20Procedures%20for%20Judge%20Sanchez.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-marty-elfenbein",
+      "url": "https://www.flsd.uscourts.gov/content/judge-marty-fulgueira-elfenbein",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/StandardDiscoveryOrder.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-enjolique-lett",
+      "url": "https://www.flsd.uscourts.gov/content/judge-enjoliqu%C3%A9-lett",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/EDAL%20Standard%20Discovery%20Order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ellen-dangelo",
+      "url": "https://www.flsd.uscourts.gov/content/judge-ellen-frances-dangelo",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/EFD%20Civil%20Standing%20Discovery%20Order.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-detra-shaw-wilder",
+      "url": "https://www.flsd.uscourts.gov/content/judge-detra-shaw-wilder",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/DSW%20Discovery%20Procedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-yeney-hernandez",
+      "url": "https://www.flsd.uscourts.gov/content/judge-yeney-hernandez",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/JYHDiscoveryProcedures.pdf"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-brandy-galler",
+      "url": "https://www.flsd.uscourts.gov/content/judge-brandy-brentari-galler",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Discovery%20Procedures%20Order.docx",
+          "https://www.flsd.uscourts.gov/sites/flsd/files/Sample%20Settlement%20Conference%20Order.docx"
+        ]
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-ann-vitunac",
+      "url": "https://www.flsd.uscourts.gov/content/judge-ann-e-vitunac",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
   ],
   "ignored": [
-    {"url": "https://www.flsd.uscourts.gov/local-rules-and-procedures", "reason": "Local Rules (2025 final and redline), Administrative Order 2025-88 (Local Rules amendments) and the Internal Operating Procedures; local rules belong to another project"},
-    {"url": "https://www.flsd.uscourts.gov/federal-court-judges%E2%80%99-practice-guide", "reason": "practice guide page with no order documents"},
-    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/2015%20Year-End%20Report%20on%20the%20Federal%20Judiciary.pdf", "reason": "Chief Justice's 2015 year-end report, linked from several magistrate judges' pages; also articles, 502(d) forms, discovery diagrams and consent forms linked there are reference material, not orders"},
-    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/DiscoveryProcedureGraham-McAliley.doc", "reason": "legacy .doc files (Judge Graham's Magistrate Judge McAliley and Louis discovery procedures, election-of-jurisdiction forms and the mediation order form, ConfidentialityOrderNDCA.doc, ConsentToProceedBeforeAUSMagJudge.doc); the pipeline stores only PDF, DOCX or HTML"},
-    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/JuryTrialPeriodSpreadsheet_2023-2027.pdf", "reason": "jury trial period spreadsheets (Judge Becerra), also jury questionnaires and seating charts (Judge Bloom), scheduling calendars rather than orders"},
-    {"url": "https://www.flsd.uscourts.gov/sites/flsd/files/Discovery%20Procedures%20Order%20for%20Magistrate%20Judge%20Goodman.pdf", "reason": "documents of former magistrate judges (Goodman, Valle, McAliley) linked from district judges' pages"}
+    {
+      "url": "https://www.flsd.uscourts.gov/local-rules-and-procedures",
+      "reason": "Local Rules (2025 final and redline), Administrative Order 2025-88 (Local Rules amendments) and the Internal Operating Procedures; local rules belong to another project"
+    },
+    {
+      "url": "https://www.flsd.uscourts.gov/federal-court-judges%E2%80%99-practice-guide",
+      "reason": "practice guide page with no order documents"
+    },
+    {
+      "url": "https://www.flsd.uscourts.gov/sites/flsd/files/2015%20Year-End%20Report%20on%20the%20Federal%20Judiciary.pdf",
+      "reason": "Chief Justice's 2015 year-end report, linked from several magistrate judges' pages; also articles, 502(d) forms, discovery diagrams and consent forms linked there are reference material, not orders"
+    },
+    {
+      "url": "https://www.flsd.uscourts.gov/sites/flsd/files/DiscoveryProcedureGraham-McAliley.doc",
+      "reason": "legacy .doc files (Judge Graham's Magistrate Judge McAliley and Louis discovery procedures, election-of-jurisdiction forms and the mediation order form, ConfidentialityOrderNDCA.doc, ConsentToProceedBeforeAUSMagJudge.doc); the pipeline stores only PDF, DOCX or HTML"
+    },
+    {
+      "url": "https://www.flsd.uscourts.gov/sites/flsd/files/JuryTrialPeriodSpreadsheet_2023-2027.pdf",
+      "reason": "jury trial period spreadsheets (Judge Becerra), also jury questionnaires and seating charts (Judge Bloom), scheduling calendars rather than orders"
+    },
+    {
+      "url": "https://www.flsd.uscourts.gov/sites/flsd/files/Discovery%20Procedures%20Order%20for%20Magistrate%20Judge%20Goodman.pdf",
+      "reason": "documents of former magistrate judges (Goodman, Valle, McAliley) linked from district judges' pages"
+    },
+    {
+      "url": "https://www.flsd.uscourts.gov/administrative-orders",
+      "reason": "Administrative orders index contains administrative and committee orders; excluded per survey instructions."
+    }
   ],
   "needs_browser": false,
-  "quirks": "Each judge's page /content/<slug> has a 'Judge Tabs' section holding the chambers procedures either as text on the page (stored as one chambers-rules HTML page per judge, whole page as served) or as links to PDFs (stored as separate orders). A judge whose page has only the chambers address and tab labels is recorded with none_published (11 judges; their requirements, if any, are not on the court site). Several magistrate judges' pages also carry court-wide Administrative Order 2018-79 and the Guidelines for Professional Conduct, stored once as court orders. Crawl-delay 10 s. Judges Brannon, Gold, Gonzalez, Goodman, Hurley, Matthewman, McAliley, O'Sullivan, Otazo-Reyes, Scola, Seltzer and Valle are not on the court's judges pages and are marked left."
+  "quirks": "Each judge's page /content/<slug> has a 'Judge Tabs' section holding the chambers procedures either as text on the page (stored as one chambers-rules HTML page per judge, whole page as served) or as links to PDFs (stored as separate orders). A judge whose page has only the chambers address and tab labels is recorded with none_published (11 judges; their requirements, if any, are not on the court site). Several magistrate judges' pages also carry court-wide Administrative Order 2018-79 and the Guidelines for Professional Conduct, stored once as court orders. Crawl-delay 10 s. Judges Brannon, Gold, Gonzalez, Goodman, Hurley, Matthewman, McAliley, O'Sullivan, Otazo-Reyes, Scola, Seltzer and Valle are not on the court's judges pages and are marked left. Drupal court site. District and magistrate indices link directly to judge profiles under /content/. Profile pages link directly to PDF, DOC and DOCX practice orders and forms; document URLs are recorded as manual fetch recipes. robots.txt sets Crawl-delay: 10. Administrative-orders index was checked and excluded because it is administrative rather than a standing or general practice order index.",
+  "chambers_slugs": {}
 }
