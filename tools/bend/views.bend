@@ -166,7 +166,7 @@ def court.add(+c: List<&2, String>, o: Out, ow: String, +reason: String, rest: A
           ++ U32.show(d) ++ " | " ++ U32.show(cc) ++ " | " ++ U32.show(b) ++ " | " ++ U32.show(a) ++ " | " ++ U32.show(g) ++ " | " ++ note ++ " |\n" ++ rst,
         U.pick(String, U32.is_eq(todo, 0), "", "<details><summary>" ++ U.at(c, 1n) ++ " (<code>" ++ U.at(c, 0n) ++ "</code>): "
           ++ U32.show(todo) ++ "</summary>\n\n| Judge | Position | State | Source |\n|---|---|---|---|\n" ++ rs ++ "\n</details>\n") ++ rr,
-        U.pick(String, Bool.or(String.eq(U.at(c, 3n), "0"), U32.is_gt(a, 0)),
+        U.pick(String, Bool.and(U32.is_gt(n, 0), Bool.or(String.eq(U.at(c, 3n), "0"), U32.is_gt(a, 0))),
           "survey:" ++ U.at(c, 0n) ++ "\tsurvey\t" ++ U.at(c, 0n) ++ "\t" ++ U.at(c, 2n) ++ "\t" ++ U32.show(n) ++ "\n", "") ++ ow ++ rw,
         (rj + n : U32), (r0 + a : U32), (r1 + b : U32), (r2 + cc : U32), (r3 + d : U32), (r4 + e : U32), (r5 + g : U32),
         U.pick(String, String.is_empty(note), rns, "| [" ++ U.at(c, 1n) ++ "](" ++ U.at(c, 2n) ++ ") | `" ++ U.at(c, 0n) ++ "` | " ++ note ++ " |\n" ++ rns)}

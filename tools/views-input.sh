@@ -15,6 +15,7 @@ jq -r '.courts | to_entries | to_entries[] | [.key, .value.key, .value.value.nam
     | awk -F'\t' -v OFS='\t' 'NR == FNR { idx[$2] = $1; next } { print idx[$1], 1, "J", $0 }' "$courts" -
   find courts -name order.org -exec awk -f tools/orders.awk {} + \
     | awk -F'\t' -v OFS='\t' 'NR == FNR { path[$1] = $4; next }
-        { best = ""; for (i in path) if (index($1, path[i] "/") == 1 && length(path[i]) > length(best)) { best = path[i]; bi = i }
+        # Assign each order to its deepest matching court path, so a parent court never owns a child court folder.
+        { best = ""; bi = ""; for (i in path) if (substr($1, 1, length(path[i]) + 1) == path[i] "/" && length(path[i]) > length(best)) { best = path[i]; bi = i }
           if (best != "") print bi, 2, "O", $0 }' "$courts" -
 } | sort -t$'\t' -k1,1n -k2,2n -s | cut -f3-

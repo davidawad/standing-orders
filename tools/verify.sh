@@ -21,6 +21,14 @@ case "$kind" in
 esac
 path=$(jq -r --arg a "$id" '.courts[$a].path // empty' data/courts.json)
 [ -n "$path" ] || { echo "SO-E001 unknown court $id" >&2; exit 2; }
+mapfile -t child_paths < <(jq -r --arg p "$path" '.courts[]?.path | select(startswith($p + "/"))' data/courts.json)
+owned_path() {
+  local file=$1 child
+  for child in "${child_paths[@]}"; do
+    [[ "$file" == "$child/"* ]] && return 1
+  done
+  return 0
+}
 
 # 1. write-set
 base=$(git merge-base HEAD "${SO_BASE:-origin/master}")
@@ -28,6 +36,8 @@ base=$(git merge-base HEAD "${SO_BASE:-origin/master}")
   rel=${file#"$path"/}
   ok=0
   if [ "$rel" != "$file" ]; then
+    # A nested court owns its subtree; a parent unit must ignore its files.
+    owned_path "$file" || continue
     case "$rel" in
       roster.json|sources.json) ok=1 ;;
       orders/*/*/*|judges/*/orders/*/*/*) ok=0 ;;
@@ -44,7 +54,11 @@ roster="$path/roster.json"
 if ! jq -e . "$roster" >/dev/null 2>&1; then
   f "SO-E201 $roster: missing or not JSON -- fix: restore it from master and edit by hand"
 else
-  orders_issuers=$(find "$path" -path '*/orders/*' -name order.org -exec awk 'FNR == 1 { h = 1 } /^\* / { h = 0 } h && /^:ISSUED_BY:/ { sub(/^:ISSUED_BY:[ \t]*/, ""); print }' {} + 2>/dev/null | tr ' ' '\n' | sort -u | jq -R -s 'split("\n") | map(select(length > 0))')
+  order_orgs=()
+  while IFS= read -r -d '' org; do
+    owned_path "$org" && order_orgs+=("$org")
+  done < <(find "$path" -path '*/orders/*' -name order.org -print0 2>/dev/null)
+  orders_issuers=$(awk 'FNR == 1 { h = 1 } /^\* / { h = 0 } h && /^:ISSUED_BY:/ { sub(/^:ISSUED_BY:[ \t]*/, ""); print }' "${order_orgs[@]}" 2>/dev/null | tr ' ' '\n' | sort -u | jq -R -s 'split("\n") | map(select(length > 0))')
   jq -r --arg a "$id" --arg file "$roster" --argjson issuers "$orders_issuers" '
     def isdate: type == "string" and test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$");
     def url: type == "string" and test("^https?://");
@@ -94,7 +108,7 @@ fi
 
 # 4. every order folder
 ids_json=$(jq -c '[.judges[].id]' "$roster" 2>/dev/null || echo '[]')
-while IFS= read -r -d '' org; do
+for org in "${order_orgs[@]}"; do
   d=$(dirname "$org"); under=${d#"$path"/}
   hdr=$(awk '/^\* /{exit} /^:[A-Z0-9_]+:/{k=$0; sub(/^:/, "", k); v=k; sub(/:.*/, "", k); sub(/^[A-Z0-9_]+:[ \t]*/, "", v); printf "%s\t%s\n", k, v}' "$org")
   get() { awk -F'\t' -v k="$1" '$1 == k { print $2; exit }' <<<"$hdr"; }
@@ -122,6 +136,6 @@ while IFS= read -r -d '' org; do
       cmp -s <(pdftotext -layout -enc UTF-8 "$orig" -) "$d/text.txt" || f "SO-E123 $d: text.txt is not what the pinned extractor makes of the original -- fix: tools/standing-orders extract-text $d"
     fi
   fi
-done < <(find "$path" -path '*/orders/*' -name order.org -print0 2>/dev/null)
+done
 
 if [ $n -eq 0 ]; then echo "VERIFY OK $unit"; else echo "VERIFY FAILED $unit: $n finding(s)" >&2; exit 1; fi
