@@ -17,13 +17,298 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The order governs discovery dispute conferral and motion practice, including page limits, response deadlines, deposition disputes, and filing of discovery materials. It also sets standards for objections, requires production of undisputed discovery, and addresses privilege logs, expenses, and sanctions.
 
 * Rules
+** Confer orally or by video in good faith before discovery motions
+:PROPERTIES:
+:RULE_ID: discovery-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.A
+:END:
+#+begin_quote
+The parties must confer in a good-faith effort to resolve discovery disputes in compliance with Local Rule 7.1(a)(3). This process requires that they speak to one another, either in person, by telephone, or by videoconference. E-mail correspondence alone does not constitute sufficient conferral.
+#+end_quote
+The parties must make a good-faith attempt to resolve discovery disputes by speaking in person, by telephone, or by video; email alone is insufficient.
+
+** Keep discovery dispute interactions courteous and professional
+:PROPERTIES:
+:RULE_ID: discovery-confer-courtesy
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: I.A
+:END:
+#+begin_quote
+All interactions should remain courteous and professional.
+#+end_quote
+All discovery dispute communications must remain courteous and professional.
+
+** Agree to interim discovery extensions only if case deadlines remain unaffected
+:PROPERTIES:
+:RULE_ID: interim-extension
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: extension does not affect the discovery cutoff or another Scheduling Order deadline
+:LOCATOR: I.A
+:END:
+#+begin_quote
+The parties may agree to extensions of interim discovery deadlines, such as responding to discovery requests, without Court involvement as long as such extensions do not impact the overall discovery cutoff deadline or other deadlines in the Scheduling Order.
+#+end_quote
+The parties may extend interim discovery deadlines without court involvement if no discovery cutoff or other Scheduling Order deadline is affected.
+
+** Limit discovery motions to five pages and attach relevant materials
+:PROPERTIES:
+:RULE_ID: discovery-motion-limit-exhibits
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: I.B
+:END:
+#+begin_quote
+If, despite their best efforts, the parties are unable to resolve their discovery dispute, a party may file a discovery motion no longer than five (5) pages. The purpose of the motion is to succinctly explain the dispute and provide the best supporting legal authority. The moving party shall attach as exhibits any materials relevant to the discovery dispute (e.g., discovery demands and discovery responses).
+#+end_quote
+After unsuccessful efforts to resolve a dispute, a party may file a motion of no more than five pages and must attach relevant discovery materials.
+
+** Respond to discovery motions within five business days, with a five-page limit
+:PROPERTIES:
+:RULE_ID: discovery-response-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: business days
+:LOCATOR: I.B
+:END:
+#+begin_quote
+The opposing party must file a response to the motion, no longer than five (5) pages, within five (5) business days of service of the discovery motion.
+#+end_quote
+The opposing party must file a response of no more than five pages within five business days after service.
+
+** Do not file a reply unless the Court orders one
+:PROPERTIES:
+:RULE_ID: discovery-no-reply
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CONDITION: unless ordered by the Court
+:LOCATOR: I.B
+:END:
+#+begin_quote
+No reply shall be permitted unless ordered by the Court.
+#+end_quote
+A reply is not allowed absent a court order.
+
+** Do not seek an immediate ruling by phone during a deposition
+:PROPERTIES:
+:RULE_ID: deposition-no-phone-ruling
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: deposition is ongoing
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Note that the Court will not entertain telephone requests or other attempts to obtain immediate rulings on deposition conduct or objections while a deposition is ongoing.
+#+end_quote
+The Court will not rule immediately by phone on deposition conduct or objections while a deposition is in progress.
+
+** Continue the deposition and raise disputes later by appropriate motion
+:PROPERTIES:
+:RULE_ID: deposition-continue
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CONDITION: a dispute arises during a deposition
+:LOCATOR: I.B
+:END:
+#+begin_quote
+If a dispute arises during a deposition, the parties shall proceed with the deposition as they deem appropriate and may raise the issue with the Court through an appropriate post-deposition motion.
+#+end_quote
+The parties should proceed with the deposition as appropriate and may raise the dispute by a post-deposition motion.
+
+** Do not file discovery materials before use or court order
+:PROPERTIES:
+:RULE_ID: discovery-materials-filing
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: until materials are used in a proceeding or the Court orders filing
+:LOCATOR: I.B
+:END:
+#+begin_quote
+The Court also prohibits filings of discovery-related materials until they are used in the proceeding or the Court orders their filing.
+#+end_quote
+Discovery materials may not be filed until used in a proceeding or the Court orders filing.
+
+** Notify chambers immediately when a scheduled discovery dispute is resolved
+:PROPERTIES:
+:RULE_ID: resolved-dispute-notice
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: discovery-letter
+:CONDITION: parties resolve some or all issues after a hearing is scheduled
+:LOCATOR: I.C
+:END:
+#+begin_quote
+If those efforts are successful and the parties resolve some or all the disputed issues, counsel should immediately contact chambers at Galler@flsd.uscourts.gov to advise which issues, if any, remain in dispute.
+#+end_quote
+If the parties resolve any disputed issues after a hearing is scheduled, counsel should immediately tell chambers which issues remain.
+
+** Do not use boilerplate or general discovery objections
+:PROPERTIES:
+:RULE_ID: no-general-objections
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A
+:END:
+#+begin_quote
+The parties shall not make non-specific, boilerplate objections. See, e.g., S.D. Fla. L.R. 26.1(e)(2)(A) (“Where an objection is made to any interrogatory or subpart thereof or to any production request under Federal Rule of Civil Procedure 34, the objection shall state with specificity all grounds.”). The parties also shall not make general objections that are not tied to a particular discovery request.
+#+end_quote
+Objections must be specific to the request; boilerplate and untethered general objections are prohibited.
+
+** Explain specifically why a request is vague, overbroad, or unduly burdensome
+:PROPERTIES:
+:RULE_ID: specific-scope-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: objection that request is vague, overly broad, or unduly burdensome
+:LOCATOR: II.B
+:END:
+#+begin_quote
+An objection on any of these grounds must explain with specificity how the request is vague, overly broad, or unduly burdensome.
+#+end_quote
+Explain specifically how a request is vague, overbroad, or unduly burdensome when asserting such an objection.
+
+** Attempt to clarify or narrow before objecting that a request is vague or overbroad
+:PROPERTIES:
+:RULE_ID: clarify-scope
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: before objecting that a request is vague or overly broad
+:LOCATOR: II.B
+:END:
+#+begin_quote
+The duty to confer requires the parties to attempt to clarify or narrow the request before asserting an objection that a request is vague or overly broad.
+#+end_quote
+Before making a vagueness or overbreadth objection, attempt to clarify or narrow the request.
+
+** Support undue burden claims with specific information
+:PROPERTIES:
+:RULE_ID: undue-burden-support
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: asserting undue burden
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Claims of undue burden should be supported by a statement (generally an affidavit) with specific information demonstrating how the request is overly burdensome.
+#+end_quote
+Support an undue burden objection with specific information, generally in an affidavit.
+
+** Explain why a request is irrelevant or disproportionate
+:PROPERTIES:
+:RULE_ID: relevance-proportionality-objection
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: objecting based on irrelevance, excess, or cumulativeness
+:LOCATOR: II.B
+:END:
+#+begin_quote
+If the objecting party asserts that the request seeks materials that are not relevant, the objection should say so and explain why. Alternatively, if the objector asserts that the request seeks materials that are relevant, but excessive or cumulative, the objection should state that the request is disproportionate and explain why.
+#+end_quote
+Explain why requested materials are irrelevant, or why relevant materials are excessive or cumulative and disproportionate.
+
+** Provide discovery within the uncontested scope
+:PROPERTIES:
+:RULE_ID: produce-undisputed-discovery
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:CONDITION: scope or burden is contested only in part
+:LOCATOR: II.B
+:END:
+#+begin_quote
+That party shall also provide discovery as to those matters for which the scope or burden is not contested.
+#+end_quote
+Continue producing discovery for matters outside the scope of the objection.
+
+** Do not pair a formulaic objection with an answer
+:PROPERTIES:
+:RULE_ID: no-formulaic-answer
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C
+:END:
+#+begin_quote
+The parties shall not recite a formulaic objection followed by an answer to the discovery request.
+#+end_quote
+Do not state a formulaic objection and then answer the request.
+
+** Specify privilege objections and provide the required privilege log
+:PROPERTIES:
+:RULE_ID: privilege-log
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: asserting privilege or work-product protection
+:LOCATOR: II.D
+:END:
+#+begin_quote
+Local Rule 26.1(e)(2)(B) requires that objections based upon privilege identify the specific nature of the privilege being asserted, as well as, inter alia, the nature and subject matter of the communication at issue, the sender and receiver of the communication, and their relationship to each other.
+#+end_quote
+Identify the specific privilege and the communication details required by Local Rule 26.1(e)(2)(B), and attach a proper privilege log.
+
+** Do not delay non-privileged production while preparing a privilege log
+:PROPERTIES:
+:RULE_ID: no-delay-nonprivileged-production
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D
+:END:
+#+begin_quote
+The production of non-privileged materials should not be delayed while a party is preparing a privilege log.
+#+end_quote
+Produce non-privileged materials without waiting for preparation of a privilege log.
 
 * Verification
