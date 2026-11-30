@@ -17,13 +17,347 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+These practices govern matters before Judge Block unless a case-specific order says otherwise. They cover communications, civil pre-motion conferences and motion briefing, filing motion papers, oral argument, joint pretrial orders, and pretrial submissions.
 
 * Rules
+** Communications by letter with simultaneous copies
+:PROPERTIES:
+:RULE_ID: chambers-letters
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.A
+:END:
+#+begin_quote
+Except as provided below, communications with chambers shall be by letter, with copies simultaneously delivered to all counsel.
+#+end_quote
+Except for the stated exceptions, counsel must communicate with chambers by letter and copy all counsel at the same time.
+
+** Do not send counsel correspondence to the court
+:PROPERTIES:
+:RULE_ID: no-counsel-correspondence-copies
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 1.A
+:END:
+#+begin_quote
+Copies of correspondence between counsel shall not be sent to the Court.
+#+end_quote
+Counsel may not send the court copies of correspondence exchanged between themselves.
+
+** Fax only with prior authorization
+:PROPERTIES:
+:RULE_ID: fax-authorization
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: unless prior authorization is obtained
+:LOCATOR: § 1.C
+:END:
+#+begin_quote
+Faxes to chambers are permitted only if prior authorization is obtained.
+#+end_quote
+Counsel may fax chambers only after obtaining prior authorization.
+
+** Written requests for adjournments and extensions
+:PROPERTIES:
+:RULE_ID: adjournment-written-information
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 1.D
+:END:
+#+begin_quote
+All requests for adjournments or extensions of time must be in writing and state (1) the original date, (2) the number of previous requests for adjournment or extension, (3) whether these previous requests were granted or denied, and (4) whether the adversary consents, and, if not, the reasons given by the adversary for refusing to consent.
+#+end_quote
+A written request must give the original date, prior request count and outcomes, and the adversary’s consent or reasons for refusing.
+
+** Revised dates when other dates are affected
+:PROPERTIES:
+:RULE_ID: adjournment-revised-dates
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CONDITION: requested extension affects other scheduled dates
+:LOCATOR: § 1.D
+:END:
+#+begin_quote
+If the requested adjournment or extension affects any other scheduled dates, a proposed revised dates must be provided.
+#+end_quote
+When an adjournment or extension affects other scheduled dates, the request must provide proposed revised dates.
+
+** Appearance adjournment requests at least 48 hours ahead
+:PROPERTIES:
+:RULE_ID: appearance-adjournment-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: absent an emergency
+:LOCATOR: § 1.D
+:END:
+#+begin_quote
+If the request is for an adjournment of a court appearance, absent an emergency, it shall be made at least 48 hours prior to the scheduled appearance.
+#+end_quote
+Absent an emergency, request an appearance adjournment at least 48 hours before the appearance.
+
+** Pre-motion conference before non-discovery motions in covered civil cases
+:PROPERTIES:
+:RULE_ID: civil-pre-motion-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: represented parties; excludes habeas or prisoner petitions and Social Security and Bankruptcy appeals; discovery motions follow Local Civil Rules 37.3 and 6.4
+:LOCATOR: § 2.A
+:END:
+#+begin_quote
+For motions other than discovery motions, in all cases where the parties are represented by counsel, except habeas corpus/prisoner petitions and Social Security and Bankruptcy appeals, a pre-motion conference with the court must be requested before making any motions.
+#+end_quote
+In covered civil cases, request a pre-motion conference before a non-discovery motion. The stated habeas, prisoner, Social Security, and Bankruptcy appeal exceptions apply.
+
+** Pre-motion conference request letter limited to three pages
+:PROPERTIES:
+:RULE_ID: pre-motion-letter-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 3
+:UNIT: pages
+:CONDITION: request for a pre-motion conference
+:LOCATOR: § 2.A
+:END:
+#+begin_quote
+To request a pre-motion conference, the moving party shall submit a letter not to exceed three (3) pages in length setting forth the basis for the anticipated motion.
+#+end_quote
+The moving party’s conference request letter must state the anticipated motion’s basis and stay within three pages.
+
+** Response letter may be filed within seven days
+:PROPERTIES:
+:RULE_ID: pre-motion-response
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 7
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CONDITION: response to a pre-motion conference request
+:LOCATOR: § 2.A
+:END:
+#+begin_quote
+All parties so served may, but are not required to, serve and file a letter response, not to exceed three (3) pages within seven (7) days from service of the notification letter.
+#+end_quote
+Served parties may, but need not, serve and file a response of no more than three pages within seven days after service of the notification letter.
+
+** No courtesy copies of motion papers required
+:PROPERTIES:
+:RULE_ID: no-motion-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: informs
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.B
+:END:
+#+begin_quote
+Courtesy copies of all motion papers are not required.
+#+end_quote
+Counsel need not provide courtesy copies of motion papers.
+
+** Motion memorandum page limits and table of contents
+:PROPERTIES:
+:RULE_ID: memorandum-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:CONDITION: absent prior permission; supporting and opposition memoranda
+:LOCATOR: § 2.C
+:END:
+#+begin_quote
+Unless prior permission has been granted, memoranda of law in support of and in opposition to motions are limited to 25 pages, and reply memoranda are limited to 10 pages.
+#+end_quote
+Without prior permission, supporting and opposition memoranda are limited to 25 pages and reply memoranda to 10 pages.
+
+** Table of contents for memoranda of ten pages or more
+:PROPERTIES:
+:RULE_ID: memorandum-table-of-contents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CONDITION: memorandum is 10 pages or more
+:LOCATOR: § 2.C
+:END:
+#+begin_quote
+Memoranda of 10 pages or more shall contain a table of contents.
+#+end_quote
+Include a table of contents in any memorandum at least ten pages long.
+
+** File motion papers after briefing is complete
+:PROPERTIES:
+:RULE_ID: file-after-briefing
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.D
+:END:
+#+begin_quote
+No motions papers shall be filed until the motion has been fully briefed.
+#+end_quote
+Do not file motion papers until the motion is fully briefed.
+
+** Serve motion papers with cover letter; electronically file only its copy
+:PROPERTIES:
+:RULE_ID: motion-service-cover-letter
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.D
+:END:
+#+begin_quote
+The notice of motion and all supporting papers are to be served on the other parties along with a cover letter setting forth whom the movant represent and the papers being served. A copy of the cover letter only is to be electronically filed.
+#+end_quote
+Serve the notice and supporting papers with a cover letter identifying whom the movant represents and the papers served; electronically file only the cover letter.
+
+** Parties set briefing schedule and file revised dates
+:PROPERTIES:
+:RULE_ID: agreed-briefing-schedule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.D
+:END:
+#+begin_quote
+The parties are to agree on a briefing schedule. Any changes in the briefing schedule shall be worked out by counsel, and counsel shall then file a letter with the Court indicating the revised dates. No court approval as to the new dates is needed.
+#+end_quote
+The parties agree on the briefing schedule and counsel report revised dates to the court by letter; no approval is needed.
+
+** Moving party files all motion papers through ECF
+:PROPERTIES:
+:RULE_ID: movant-ecf-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2.D
+:END:
+#+begin_quote
+The moving party shall be responsible for filing all motion papers via ECF.
+#+end_quote
+The moving party is responsible for ECF filing all motion papers.
+
+** Request oral argument by letter with fully briefed motion
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: request made when filing fully briefed motion
+:LOCATOR: § 2.E
+:END:
+#+begin_quote
+The parties may request oral argument by letter at the time they file their fully briefed motion.
+#+end_quote
+The parties may request oral argument by letter when filing the fully briefed motion; the court decides whether to hear it.
+
+** Joint pretrial order contents
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order-contents
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:CONDITION: court determines a joint pretrial order is needed
+:LOCATOR: § 3.A
+:END:
+#+begin_quote
+If the Court determines a joint pre-trial order is needed, then the joint pretrial order shall include the following:
+#+end_quote
+If the court requires a joint pretrial order, it must contain the specified caption, counsel details, jurisdictional statements, claims and defenses, trial format and length, consent, stipulations, witnesses, deposition designations, facts and exhibits.
+
+** Exchange and file final exhibit lists at least one week before trial
+:PROPERTIES:
+:RULE_ID: exhibit-list-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: trial-exhibits
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 3.A(x)(2)
+:END:
+#+begin_quote
+The parties shall then fill out and exchange their lists and file their final lists at least 1 week trial.
+#+end_quote
+Parties exchange exhibit lists and file final lists at least one week before trial.
+
+** Pre-mark and exchange exhibits at least ten days before trial
+:PROPERTIES:
+:RULE_ID: premarked-exhibits
+:TOPIC: other
+:PROPOSED_TOPIC: trial-exhibits
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 3.A(x)(3)
+:END:
+#+begin_quote
+All exhibits must be pre-marked for the trial and exchanged with the other parties at least ten days before trial.
+#+end_quote
+Pre-mark trial exhibits and exchange them with the other parties at least ten days before trial.
+
+** Pretrial submissions due 15 days before trial or 30 days after final pretrial order
+:PROPERTIES:
+:RULE_ID: pretrial-submission-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: pretrial-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:VALUE: 15
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: fixed trial date; otherwise submissions due 30 days after final pretrial order
+:LOCATOR: § 3.B
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, each party shall file 15 days before the date of commencement of trial if such a date has been fixed, or 30 days after the filing of the final pretrial order if no trial date has been fixed;
+#+end_quote
+Unless otherwise ordered, the listed pretrial materials are due 15 days before a fixed trial date or 30 days after the final pretrial order if no date is fixed.
 
 * Verification
