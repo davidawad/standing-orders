@@ -1,0 +1,54 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "wyo",
+  "robots": {
+    "url": "https://www.wyocourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.wyocourts.gov/supreme-court/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.wyocourts.gov/supreme-court/",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.wyocourts.gov/app/uploads/2025/03/Supreme-Court-Internal-Operating-Procedure_09.25.2024.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.wyocourts.gov/app/uploads/2025/03/Rules-of-the-Supreme-Court_07.2020.pdf",
+      "reason": "Rules of the Supreme Court of Wyoming (rules 1-6, incl. weapons on premises), statewide court rules, another project"
+    },
+    {
+      "url": "https://www.wyocourts.gov/app/uploads/2025/03/Use-of-CamerasCommunication-Devices-Rule-5.-of-Rules-of-Sup.-Court.pdf",
+      "reason": "Rule 5 link serves the same Rules of the Supreme Court document, statewide court rules, another project"
+    },
+    {
+      "url": "https://www.wyocourts.gov/app/uploads/2026/01/2025-Justice-Compensation-Reports.pdf",
+      "reason": "compensation report, administrative"
+    },
+    {
+      "url": "https://www.wyocourts.gov/app/uploads/2025/04/2024-2013-Justice-Compensation-Reports.pdf",
+      "reason": "compensation reports, administrative"
+    },
+    {
+      "url": "https://www.wyocourts.gov/court-rules/",
+      "reason": "statewide rules of procedure, another project"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "The justices appear only as team-member modals on the Supreme Court page (no per-justice page); none publishes chambers rules. The Court's only practice document is the Internal Operating Procedures PDF linked under the court page. The ?v= cache-buster on upload links is unnecessary."
+}
