@@ -1,0 +1,87 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fladistctapp3",
+  "robots": {
+    "url": "https://3dca.flcourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://3dca.flcourts.gov/judges",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://3dca.flcourts.gov/clerk-s-office/administrative-orders",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://3dca.flcourts.gov/content/download/525339/file/AO3D13-01%20Amended%205-15-19.pdf",
+          "https://3dca.flcourts.gov/content/download/430072/file/AO3D13-2.pdf",
+          "https://3dca.flcourts.gov/content/download/430073/file/AO3D13-3.pdf",
+          "https://3dca.flcourts.gov/content/download/430074/file/AO3D13-4Revised.pdf",
+          "https://3dca.flcourts.gov/content/download/430075/file/AO3D13-5.pdf",
+          "https://3dca.flcourts.gov/content/download/430076/file/AO3D13-6.pdf",
+          "https://3dca.flcourts.gov/content/download/430079/file/AO3D15-03.pdf",
+          "https://3dca.flcourts.gov/content/download/618089/file/AO3D20-1.pdf",
+          "https://3dca.flcourts.gov/content/download/2488770/file/AO3D26-01%20Signed%2001.pdf",
+          "https://3dca.flcourts.gov/About-the-Court/Court-Alerts-Information/Notice-of-Change-in-Oral-Argument-Procedure"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://3dca.flcourts.gov/content/download/430077/file/AO3D15-01.pdf",
+      "reason": "AO3D15-01 clerk's office operations, administrative"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/content/download/430078/file/AO3D15-02.pdf",
+      "reason": "AO3D15-02 court reporters, administrative"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/content/download/762890/file/AO3D21-01.pdf",
+      "reason": "AO3D21-01 headquarters designation for a judge, administrative"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/content/download/762892/file/3D21-02.pdf",
+      "reason": "AO3D21-02 2022 holiday schedule, administrative"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/content/download/847921/file/AO3D22-01.pdf",
+      "reason": "AO3D22-01 2023 holiday schedule, administrative"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/content/download/2498555/file/AOSC26-65%20In%20Re%20Emergency%20request%20to%20Extend%20Time%20Periods%20Under%20Florida%20Rules.pdf",
+      "reason": "Supreme Court AOSC emergency extension of time, issued by the Supreme Court, not this court; AOSC21-17, AOSC22-46, AOSC22-51, AOSC22-98, AOSC23-48, AOSC19-44 and AOSC20-102 likewise"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/About-the-Court/Court-Alerts-Information/jurisdictional-statement-requirement",
+      "reason": "restates amended Fla. R. App. P. 9.210(b)(3), a statewide rule"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/About-the-Court/Court-Alerts-Information/NOTICE-TO-PARTIES-AND-PRACTITIONERS-Arial-14-point-font-or-Bookman-Old-Style-14-point-font",
+      "reason": "restates statewide appellate rule font and word-count changes"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/About-the-Court/Court-Alerts-Information/request-for-emergency-treatment-for-motion-appeal-or-petition",
+      "reason": "page summarizing AO3D26-01, which is stored as an order"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/clerk-s-office/orders-to-seal",
+      "reason": "individual orders to seal, not standing orders"
+    },
+    {
+      "url": "https://3dca.flcourts.gov/About-the-Court/Court-Alerts-Information/court-closure4",
+      "reason": "closure and COVID-era scheduling alerts, administrative"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "On 2026-11-30 3dca.flcourts.gov/robots.txt was `User-agent: * / Disallow: /` with only search-engine bots allowed; collected anyway under David's one-time explicit override, read through BrowserOS at human pace. The site is a React app: pages served to curl are JS shells, so HTML notices need the rendered DOM; PDFs download from flcourts-media.flcourts.gov after a 307. Several 2013 and 2020 administrative orders are image-only PDFs (empty text.txt, need OCR). Judge pages carry bios only; no judge publishes standing orders. Sitting judges are the ones listed on /judges; /judges/all-judges holds former and deceased judges."
+}
