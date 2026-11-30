@@ -17,13 +17,223 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Azrack’s rules cover electronic filings, courtesy copies, chambers communications, motion practice, social security appeals, pretrial filings, and sentencing submissions. They set a pre-motion process and briefing deadlines, with exceptions for specified motions.
 
 * Rules
+** Electronic filing required
+:PROPERTIES:
+:RULE_ID: ecf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+All documents must be filed electronically.
+#+end_quote
+File documents electronically.
+** Searchable submissions
+:PROPERTIES:
+:RULE_ID: searchable-filings
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+All written submissions and supporting materials must be text-searchable, to the extent practicable.
+#+end_quote
+Make written submissions and supporting materials text-searchable when practicable.
+** Contact chambers before impracticable exhibit filing
+:PROPERTIES:
+:RULE_ID: exhibit-filing-contact
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.E
+:END:
+#+begin_quote
+Parties filing voluminous or non-text exhibits that are impracticable to file electronically should contact Chambers prior to filing.
+#+end_quote
+Contact chambers before filing voluminous or non-text exhibits that cannot practicably be filed electronically.
+** Courtesy copies only for filings over 20 pages
+:PROPERTIES:
+:RULE_ID: courtesy-copies-threshold
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 20
+:UNIT: pages
+:LOCATOR: II.A
+:END:
+#+begin_quote
+Hard copies of documents filed by ECF should not be provided to Chambers unless the submission exceeds 20 pages, including exhibits.
+#+end_quote
+Do not provide courtesy copies for filings of 20 pages or fewer. For longer submissions, mark and organize the copies as specified in the rule.
+** Proposed writings also submitted in Word
+:PROPERTIES:
+:RULE_ID: word-proposed-filings
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order jury-instructions
+:LOCATOR: II.D
+:END:
+#+begin_quote
+Proposed orders, jury instructions, and other such writings a party wishes the Court to adopt should be submitted to chambers in Microsoft Word format as well as filed on ECF in PDF format.
+#+end_quote
+Send proposed writings in Word format and file them as PDF through ECF.
+** Adjournment requests due 48 hours beforehand
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: III.B
+:END:
+#+begin_quote
+All requests for adjournments of court appearances or extensions of time must be made in the form of a letter filed by ECF at least 48 hours before the deadline or court appearance.
+#+end_quote
+File an ECF letter at least 48 hours before the deadline or appearance.
+** Urgent ECF filing requires telephone notice
+:PROPERTIES:
+:RULE_ID: urgent-notice
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: III.C
+:END:
+#+begin_quote
+If a submission requires immediate attention, please notify Chambers by telephone after filing on ECF.
+#+end_quote
+After filing an urgent submission, notify chambers by telephone.
+** Dispositive motions to district judge
+:PROPERTIES:
+:RULE_ID: dispositive-motion-judge
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.A
+:END:
+#+begin_quote
+All dispositive motions, including motions to dismiss, motions for summary judgment, motions to change venue, motions to remand, and motions for class certification are to be made to Judge Azrack.
+#+end_quote
+Make dispositive motions to Judge Azrack.
+** Pre-motion conference and letters
+:PROPERTIES:
+:RULE_ID: pre-motion-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+ :VALUE: 7
+:UNIT: days
+:LOCATOR: IV.B
+:END:
+#+begin_quote
+Except as noted below, a pre-motion conference is required before making any motion addressed to Judge Azrack.
+#+end_quote
+Request a pre-motion conference by ECF letter of no more than three pages; responses of no more than three pages are due within seven days.
+** Memorandum page limits
+:PROPERTIES:
+:RULE_ID: memorandum-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: IV.C
+:END:
+#+begin_quote
+memoranda of law in support of, and in opposition to, motions are limited to 25 pages, and reply memoranda are limited to 15 pages.
+#+end_quote
+Opening and opposition memoranda are limited to 25 pages and replies to 15 absent prior permission.
+** Summary judgment opposition statements respond allegation by allegation
+:PROPERTIES:
+:RULE_ID: summary-judgment-opposition
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: opposition-brief
+:LOCATOR: IV.E
+:END:
+#+begin_quote
+Local Rule 56.1 statements by a party opposing summary judgment shall quote verbatim the moving party’s Local Rule 56.1 statement, and shall respond to each allegation in the moving party’s statement immediately beneath each allegation.
+#+end_quote
+In a represented case, quote and respond to each moving statement allegation directly beneath it.
+** Magistrate objections due within 14 days
+:PROPERTIES:
+:RULE_ID: magistrate-objection-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 14
+:UNIT: days
+:LOCATOR: IV.F
+:END:
+#+begin_quote
+all Magistrate Judge appeals and objections to Reports and Recommendations must be served upon all parties and filed with the Court within 14 days of service of the challenged order or report.
+#+end_quote
+Serve and file appeals and objections within 14 days after service.
+** Bundle motion papers after full briefing
+:PROPERTIES:
+:RULE_ID: motion-bundling
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.G.2
+:END:
+#+begin_quote
+no motion papers shall be filed on ECF until the motion is fully briefed.
+#+end_quote
+Except for the stated categories, serve motion papers during briefing and file the complete set after briefing closes.
+** Default judgment motion includes proposed order
+:PROPERTIES:
+:RULE_ID: default-judgment-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.I
+:END:
+#+begin_quote
+A party moving for default judgment or moving to confirm an unopposed petition to confirm an arbitration award shall submit a proposed order for the Court’s signature.
+#+end_quote
+Include a proposed order with evidentiary citations and supporting evidence.
+** Sentencing memorandum deadlines
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+ :VALUE: 3
+:UNIT: weeks
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: VII
+:END:
+#+begin_quote
+Defendant’s sentencing memorandum, if any, is due three weeks prior to sentencing. The Government’s response, if any, is due two weeks prior to sentencing.
+#+end_quote
+The defendant’s memorandum is due three weeks before sentencing; the government’s response is due two weeks before sentencing.
 
 * Verification
