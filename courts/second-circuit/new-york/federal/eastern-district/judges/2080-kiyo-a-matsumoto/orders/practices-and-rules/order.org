@@ -17,13 +17,185 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Matsumoto’s practices govern ECF filing, chambers communications, civil motion practice, summary judgment submissions, and pretrial exhibits. They require pre-motion conferences for most civil motions and set deadlines for pretrial orders and trial materials.
 
 * Rules
+** Documents filed electronically
+:PROPERTIES:
+:RULE_ID: ecf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A
+:END:
+#+begin_quote
+All documents must be filed electronically, except that pro se parties are exempt from electronic case filing.
+#+end_quote
+File documents through ECF; pro se parties are exempt.
+** No emailing filings to chambers
+:PROPERTIES:
+:RULE_ID: no-email-filings
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A.1
+:END:
+#+begin_quote
+Except in sealed cases, parties may not file documents by emailing them to the Courtroom Deputy or other Chambers or Court staff.
+#+end_quote
+Do not file documents by email to chambers except in sealed cases.
+** Request for court intervention labeled motion
+:PROPERTIES:
+:RULE_ID: motion-label
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Any letters to Judge Matsumoto requesting court intervention, including those requesting an adjournment or extension of deadlines, must be electronically filed under “Motions” and not as a “Letter” under “Other Documents.”
+#+end_quote
+File requests for court intervention under the ECF Motions category.
+** Sealed filing explains need if advance leave absent
+:PROPERTIES:
+:RULE_ID: sealed-filings
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.D
+:END:
+#+begin_quote
+If, for good cause, prior approval to file under seal has not been granted, each such submission shall be accompanied by an explanation of why sealing is necessary.
+#+end_quote
+Explain the need for sealing when prior approval was not obtained.
+** Adjournments and extensions by magistrate judge
+:PROPERTIES:
+:RULE_ID: magistrate-motions
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: III.A
+:END:
+#+begin_quote
+transferring venue, and confidentiality/protective orders shall be addressed to the assigned Magistrate Judge.
+#+end_quote
+Address referred non-dispositive motions to the assigned magistrate judge.
+** Pre-motion conference before civil motions
+:PROPERTIES:
+:RULE_ID: premotion-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: III.B
+:END:
+#+begin_quote
+motion conference with the Court is required before the filing of any
+#+end_quote
+Request a pre-motion conference before filing civil motions unless an exception applies.
+** Pre-motion letter responses within three business days
+:PROPERTIES:
+:RULE_ID: premotion-response
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 3
+:UNIT: days
+:LOCATOR: III.B.1
+:END:
+#+begin_quote
+All parties so served shall submit a response not to exceed three (3) pages within three business days.
+#+end_quote
+Serve and file a response of no more than three pages within three business days.
+** Summary judgment request includes Rule 56.1 statement
+:PROPERTIES:
+:RULE_ID: summary-judgment-statement
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: III.B.4.a
+:END:
+#+begin_quote
+pre-motion conference requests regarding an intended motion for summary judgment must be accompanied by a statement pursuant to Local Civil Rule 56.1
+#+end_quote
+Include a Local Rule 56.1 statement with the summary judgment pre-motion request.
+** Motion memorandum page limits
+:PROPERTIES:
+:RULE_ID: motion-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: III.D.2
+:END:
+#+begin_quote
+memoranda of law in support of and in opposition to motions on notice are limited to 30 pages (excluding tables of contents and authorities and exhibits), and reply memoranda are limited to 10 pages.
+#+end_quote
+Support and opposition briefs are limited to 30 pages; replies to ten pages.
+** Joint pretrial order due 60 days after discovery
+:PROPERTIES:
+:RULE_ID: jpto-deadline
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+ :VALUE: 60
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: IV.A
+:END:
+#+begin_quote
+within 60 days from the date for the completion of discovery in a civil case, the parties shall submit to the Court for its approval a Joint Pretrial Order
+#+end_quote
+Submit a joint pretrial order within 60 days after the discovery completion date.
+** Pre-mark and exchange trial exhibits ten days before trial
+:PROPERTIES:
+:RULE_ID: trial-exhibits
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+ :VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: IV.D.a(1)
+:END:
+#+begin_quote
+All exhibits must be pre-marked for the trial, exchanged with the other parties, and provided to chambers at least 10 days before trial.
+#+end_quote
+Pre-mark, exchange, and provide trial exhibits to chambers at least ten days before trial.
+** Bench-trial findings due within ten days
+:PROPERTIES:
+:RULE_ID: posttrial-findings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+ :VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: VII
+:END:
+#+begin_quote
+In non-jury trials, parties shall file proposed findings of fact and conclusions of law no later than 10 days after the conclusion of trial or at such other time set by the Court.
+#+end_quote
+File proposed findings and conclusions within ten days after a bench trial unless the court sets another time.
 
 * Verification
