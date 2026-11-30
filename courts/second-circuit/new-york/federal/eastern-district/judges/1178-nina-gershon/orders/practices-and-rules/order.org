@@ -17,13 +17,110 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Gershon’s practices govern ECF, chambers communications, motions, and pretrial procedure. They require electronic filing and courtesy copies for motion papers, restrict calls to chambers, and set deadlines and page limits for adjournments, motions, and pretrial orders.
 
 * Rules
+** All civil and criminal filings must be electronic
+:PROPERTIES:
+:RULE_ID: ecf-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 1.A
+:END:
+#+begin_quote
+All documents in civil and criminal actions shall be filed electronically.
+#+end_quote
+File civil and criminal action documents electronically.
+
+** Hard copies of motion papers must be provided to chambers
+:PROPERTIES:
+:RULE_ID: motion-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: 1.C
+:END:
+#+begin_quote
+Hard copies of all motion papers, including exhibits, filed electronically must be provided to chambers.
+#+end_quote
+Provide chambers hard copies of electronically filed motion papers.
+
+** Telephone calls to chambers only for emergencies
+:PROPERTIES:
+:RULE_ID: emergency-calls
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: 2.B
+:END:
+#+begin_quote
+telephone calls to chambers are permitted only in emergency situations requiring immediate attention.
+#+end_quote
+Call chambers only for emergencies requiring immediate attention.
+
+** Adjournment requests due at least 48 hours before appearance
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 48
+:UNIT: hours
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: 2.E
+:END:
+#+begin_quote
+If the request is for an adjournment of a court appearance, absent an emergency it shall be made at least 48 hours prior to the scheduled appearance.
+#+end_quote
+Absent an emergency, request an appearance adjournment at least 48 hours ahead.
+
+** Motion memoranda limited to 25 pages and replies to 10 pages
+:PROPERTIES:
+:RULE_ID: memoranda-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:VALUE: 25
+:UNIT: pages
+:ANCHOR: motion-filing
+:RELATION: before
+:LOCATOR: 3.B
+:END:
+#+begin_quote
+memoranda of law in support of or in opposition to motions are limited to 25 pages, double-spaced, and reply memoranda are limited to 10 pages, double-spaced.
+#+end_quote
+Support and opposition memoranda are limited to 25 pages; replies to 10 pages.
+
+** Joint pretrial order due 60 days after discovery closes
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:VALUE: 60
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: 4.A
+:END:
+#+begin_quote
+joint pretrial orders are due 60 days from the date of completion of discovery, unless otherwise ordered by the Court
+#+end_quote
+File the joint pretrial order 60 days after discovery closes unless the court sets otherwise.
+
 
 * Verification
