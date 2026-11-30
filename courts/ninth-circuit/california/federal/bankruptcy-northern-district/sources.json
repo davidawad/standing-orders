@@ -1,0 +1,186 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "canb",
+  "robots": {
+    "url": "https://www.canb.uscourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": true,
+    "crawl_delay_s": 10
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.canb.uscourts.gov/judges-court",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/[a-z-]+$"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8716-hannah-l-blumenstiel",
+      "url": "https://www.canb.uscourts.gov/judge/blumenstiel/procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8719-stephen-l-johnson",
+      "url": "https://www.canb.uscourts.gov/judge/johnson/procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8720-william-j-lafferty",
+      "url": "https://www.canb.uscourts.gov/judge/lafferty/procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8721-dennis-montali",
+      "url": "https://www.canb.uscourts.gov/judge/montali/procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "8722-charles-novack",
+      "url": "https://www.canb.uscourts.gov/judge/novack/procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "judge-page",
+      "judge": "new-masako-porter",
+      "url": "https://www.canb.uscourts.gov/judge/masako-porter/procedures",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.canb.uscourts.gov/procedures/san-francisco",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.canb.uscourts.gov/procedures/oakland",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.canb.uscourts.gov/procedures/san-jose",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/.+"
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.canb.uscourts.gov/procedures/santa-rosa",
+      "read": {
+        "kind": "links",
+        "match": "^/judge/[a-z-]+/procedures$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.canb.uscourts.gov/procedures/district",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/district/.+"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.canb.uscourts.gov/procedures/guidelines",
+      "read": {
+        "kind": "links",
+        "match": "^/procedure/[^/]+$"
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.canb.uscourts.gov/case-info/general-orders",
+      "read": {
+        "kind": "links",
+        "match": "^/order/.+"
+      }
+    }
+  ],
+  "chambers_slugs": {
+    "blumenstiel": "8716-hannah-l-blumenstiel",
+    "johnson": "8719-stephen-l-johnson",
+    "lafferty": "8720-william-j-lafferty",
+    "montali": "8721-dennis-montali",
+    "novack": "8722-charles-novack",
+    "porter": "new-masako-porter"
+  },
+  "ignored": [
+    {
+      "url": "https://www.canb.uscourts.gov/procedures/local-rules",
+      "reason": "Bankruptcy Local Rules (effective May 4, 2026) and BLR 9039-1 belong to another project"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/case-info/general-orders",
+      "reason": "General Orders 15, 22, 30, 36, 37, 38-45 (committees, COVID, vaccination, interim rules, employment dispute policy, plan of operation) and the superseded amendments of Orders 39, 40 and 47 are administrative or superseded"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/procedure/district/johnson-blumenstiel-lafferty-montali/bench-bar-liaison-committee-judicial",
+      "reason": "Bench-Bar Liaison Committee judicial procedures survey, a questionnaire, not an order"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/procedure/san-jose/san-jose-chapter-13-pending-list",
+      "reason": "a pending-case list, not an order"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/procedure/bankruptcy-petition-preparer-guidelines",
+      "reason": "guidelines for petition preparers (also the notice to debtors about preparers), a lay notice"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/procedure/district/copy-request-procedure",
+      "reason": "clerk's office copy and records-center procedures (also the Federal Records Center file order procedure)"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/sites/default/files/judge/procedures/Trial%20Scheduling%20Order-Motions-To-Value-Liens%20-%20GG-%2001-06-2016.wpd",
+      "reason": "WordPerfect / legacy .doc / .wpd copies of orders that are also stored as PDF or DOCX; not stored"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/sites/default/files/forms/Order%20after%20Status%20Conference%2011-7-24.pdf",
+      "reason": "download failed from this machine: the link on Judge Johnson's Practices and Procedures page returns 404 on the court's site (2026-11-30)"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/sites/default/files/forms/supplappcomp.pdf",
+      "reason": "download failed from this machine: the link on the Chapter 13 Attorney Fee Application Procedures and Forms page returns 404 (2026-11-30)"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/sites/default/files/forms/3rdsuppfee-updated-13117.pdf",
+      "reason": "download failed from this machine: link returns 404 (2026-11-30)"
+    },
+    {
+      "url": "https://www.canb.uscourts.gov/sites/default/files/forms/order-supplcompflatfees-final-1_0.pdf",
+      "reason": "download failed from this machine: link returns 404 (2026-11-30)"
+    }
+  ],
+  "needs_browser": false,
+  "quirks": "Crawl-delay 10 s. Drupal site. Each procedure page /procedure/<division or judge>/... is usually a title plus a File Attachment (PDF) in /sites/default/files/judge/procedures/ or /forms/; those PDFs are stored. The few procedure pages that carry the order as text (open calendar procedures, practices) are stored as a trimmed original.html holding only the page content region (the full page makes pandoc hang for minutes). Judge pages /judges/<name> are calendar feeds; the judges' procedures are listed at /judge/<name>/procedures. The roster has seven judges listed on /judges-court: Blumenstiel, Johnson (Chief Judge), Lafferty, Montali, Novack and Porter (Hammond is shown as retired and Efremsky is not listed, both marked left). Procedures of Judge Carlson (retired) appear in a joint San Francisco document title but Carlson is not listed. Four attachments under /sites/default/files/forms/ return 404 (see ignored)."
+}
