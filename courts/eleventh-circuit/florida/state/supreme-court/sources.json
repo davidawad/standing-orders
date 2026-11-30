@@ -1,0 +1,63 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "fla",
+  "robots": {
+    "url": "https://supremecourt.flcourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": false,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://supremecourt.flcourts.gov/the-court/about-the-court/justices",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://supremecourt.flcourts.gov/the-court/clerk/court-rules-other-documents",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://supremecourt.flcourts.gov/content/download/241274/file/02-18-2021-Florida-Supreme-Court-Internal-Operating-Procedures-Manual.pdf",
+          "https://supremecourt.flcourts.gov/content/download/240909/file/AOSC13-7.pdf"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://supremecourt.flcourts.gov/case-information/Case-Info/admin-orders",
+      "reason": "administrative orders index (AOSC): emergency extensions of time, committees and appointments; search not enumerated, only AOSC13-7 (e-filing at the Supreme Court) taken"
+    },
+    {
+      "url": "https://www.floridabar.org/rules/ctproc/",
+      "reason": "Florida Rules of Court Procedure (statewide), another project"
+    },
+    {
+      "url": "https://supremecourt.flcourts.gov/content/download/216759/file/FRC&CAM_01.2025.pdf",
+      "reason": "Rules for Certified and Court-Appointed Mediators, statewide rules"
+    },
+    {
+      "url": "https://supremecourt.flcourts.gov/content/download/242817/file/juris.pdf",
+      "reason": "Operation and Jurisdiction of the Florida Supreme Court, informational, not practice rules"
+    },
+    {
+      "url": "https://supremecourt.flcourts.gov/content/download/412702/file/Bar-Referee-Manual.pdf",
+      "reason": "Bar discipline referee manual, administrative"
+    },
+    {
+      "url": "https://supremecourt.flcourts.gov/content/download/635473/file/UPLReferee-Manual-2020.pdf",
+      "reason": "UPL referee manual, administrative"
+    },
+    {
+      "url": "https://supremecourt.flcourts.gov/resources/practice-procedures/jury-instructions",
+      "reason": "standard jury instructions, not standing orders"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "On 2026-11-30 supremecourt.flcourts.gov/robots.txt (and www.flcourts.gov, 1dca..6dca.flcourts.gov) was `User-agent: * / Disallow: /` with only search-engine bots (Googlebot, Bingbot, ...) allowed; collected anyway under David's one-time explicit override, read through BrowserOS at human pace. The old floridasupremecourt.org host is retired. Justice pages (/the-court/about-the-court/justices/<slug>) carry bios only; no justice publishes standing orders. The administrative orders index has a JS search that did not respond to automated input."
+}
