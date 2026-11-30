@@ -17,13 +17,65 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order sets filing and pleading procedures for pro se inmate non-habeas civil cases. A complaint must be accompanied by the filing fee or a complete in forma pauperis application, and complaints are subject to a 30-page limit. A motion to exceed that limit is limited to three pages.
 
 * Rules
+** Fee or complete in forma pauperis application must accompany complaint
+:PROPERTIES:
+:RULE_ID: fee-or-ifp
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:LOCATOR: § 1(b), p. 1
+:END:
+#+begin_quote
+Either the full filing fee or a complete application to proceed in forma pauperis must accompany each complaint; otherwise, the complaint will not be filed or addressed by the Court.
+#+end_quote
+The complaint must be filed with the fee or a complete in forma pauperis application.
+
+** Complaint limited to 30 pages
+:PROPERTIES:
+:RULE_ID: complaint-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:VALUE: 30
+:UNIT: pages
+:ANCHOR: filing-of-complaint
+:RELATION: before
+:LOCATOR: § 2(a), p. 2
+:END:
+#+begin_quote
+The initial complaint or any amended complaint may not be more than 30 pages long.
+#+end_quote
+Initial and amended complaints may not exceed 30 pages.
+
+** Motion to exceed complaint page limit capped at three pages
+:PROPERTIES:
+:RULE_ID: motion-for-extra-pages
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-for-leave
+:CONDITION: motion seeking leave to file a complaint longer than 30 pages
+:VALUE: 3
+:UNIT: pages
+:ANCHOR: filing-of-complaint
+:RELATION: before
+:LOCATOR: § 2(c), p. 2
+:END:
+#+begin_quote
+A motion to exceed 30 pages must not be longer than 3 pages long.
+#+end_quote
+A request to exceed the limit must itself be no longer than three pages.
+
 
 * Verification
