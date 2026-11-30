@@ -1,0 +1,17 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "ala",
+  "robots": {"url": "https://judicial.alabama.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "judges", "url": "https://judicial.alabama.gov/Appellate/SupremeCourt", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://judicial.alabama.gov/rules/index", "reason": "statewide rule amendments (Rules of Appellate Procedure etc.), another project"},
+    {"url": "https://judicial.alabama.gov/mediation/index", "reason": "Alabama Appellate Mediation Rules and program pages, statewide rules"},
+    {"url": "https://judicial.alabama.gov/docs/SC_Media_Plan_04032023.pdf", "reason": "media coverage plan, administrative, not party practice"},
+    {"url": "https://judicial.alabama.gov/docs/rules/OrderonScheduleofFees.pdf", "reason": "fee schedule, administrative"},
+    {"url": "https://judicial.alabama.gov/appellate/appellatefaqs", "reason": "FAQ page, no standing orders"}
+  ],
+  "needs_browser": true,
+  "quirks": "judicial.alabama.gov has no robots.txt (404) and returns 404 to plain requests for some pages; read through BrowserOS. The justices' bio pages (CourtMemberBio/ViewBio?id=N) carry no chambers rules. The Supreme Court, Court of Civil Appeals and Court of Criminal Appeals share this site; no justice publishes standing orders."
+}
