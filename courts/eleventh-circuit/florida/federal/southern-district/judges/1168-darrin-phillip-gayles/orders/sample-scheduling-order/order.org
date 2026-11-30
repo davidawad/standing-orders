@@ -17,13 +17,107 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This sample proposed scheduling order supplies a civil trial calendar and a schedule template for discovery, motions, mediation, and pretrial submissions. It also includes forms for parties to elect magistrate judge jurisdiction.
 
 * Rules
+** Complete fact and expert discovery five months before trial
+:PROPERTIES:
+:RULE_ID: discovery-cutoff-template
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: use date at least five months before trial
+:LOCATOR: Schedule, items 6-7
+:END:
+#+begin_quote
+Fact discovery shall be completed by
+#+end_quote
+The template sets fact and expert discovery cutoffs at least five months before trial.
+
+** File dispositive motions four months before trial
+:PROPERTIES:
+:RULE_ID: dispositive-motions-template
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: use date at least four months before trial
+:LOCATOR: Schedule, item 8
+:END:
+#+begin_quote
+Dispositive motions, including those regarding summary judgment and Daubert, shall be filed by
+#+end_quote
+The proposed schedule places dispositive motions at least four months before trial.
+
+** Complete mediation three months before trial
+:PROPERTIES:
+:RULE_ID: mediation-template
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CONDITION: use date at least three months before trial
+:LOCATOR: Schedule, item 9
+:END:
+#+begin_quote
+Mediation shall be completed by
+#+end_quote
+The template sets mediation at least three months before trial, subject to its stated exceptions.
+
+** File pretrial motions two months before trial
+:PROPERTIES:
+:RULE_ID: pretrial-motions-template
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: use date at least two months before trial
+:LOCATOR: Schedule, item 10
+:END:
+#+begin_quote
+All pretrial motions and memoranda of law, including motions in limine, shall be filed by
+#+end_quote
+The proposed schedule places all pretrial motions and memoranda at least two months before trial.
+
+** File joint pretrial submissions one month before trial
+:PROPERTIES:
+:RULE_ID: pretrial-filings-template
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:CONDITION: use date at least one month before trial
+:LOCATOR: Schedule, item 11
+:END:
+#+begin_quote
+Joint pretrial stipulation, proposed joint jury instructions, proposed joint verdict form, and/or proposed findings of fact and conclusions of [MM/DD/YYYY] law shall be filed by [at least one month before Trial date]
+#+end_quote
+The template sets the listed joint pretrial materials at least one month before trial.
+
+** Complete mediation within 90 days for listed case types
+:PROPERTIES:
+:RULE_ID: mediation-deadline-template
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 90
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: within
+:CONDITION: FLSA, ADA Title III, FDCPA, or defaulted student loan collection
+:LOCATOR: Schedule, footnote 5
+:END:
+#+begin_quote
+For all actions brought pursuant to the Fair Labor Standards Act, Title III of the Americans with Disabilities Act, the Fair Debt Collection Practices Act, or to recover amounts due on a defaulted student loan, mediation shall occur within ninety days of the Court’s entry of the Scheduling Order.
+#+end_quote
+In the listed statutory actions, mediation is due within 90 days after entry of the scheduling order.
 
 * Verification
