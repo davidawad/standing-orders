@@ -1,0 +1,14 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-riverside",
+  "robots": {"url": "https://www.riverside.courts.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "orders-index", "url": "https://www.riverside.courts.ca.gov/divisions/appeals", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://www.riverside.courts.ca.gov/system/files/title8.pdf", "reason": "Local Rules of Court, Title 8 Appeals; local rules belong to another project"},
+    {"url": "https://www.riverside.courts.ca.gov/divisions/appeals", "reason": "self-help style page (what is an appeal, where to file, Judicial Council forms and the Rules of Court); no appellate division standing order, chambers rule or general order is posted"}
+  ],
+  "needs_browser": true,
+  "quirks": "Surveyed 2026-11-30 with the nine collapsed sections of /divisions/appeals opened (Small Claims, Infraction, Misdemeanor, Limited Civil, Writs, Unlimited Civil, Felony, Juvenile Appeals and Writs, Where to File): they link only to Judicial Council forms, the Rules of Court and the fee schedule. The court's website names no appellate division judges (appellate panels are drawn from the superior court bench), so roster.json is empty and nothing is marked none_published. Riverside's site answers curl with 403 on some pages; pages were read in BrowserOS neo."
+}
