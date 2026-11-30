@@ -1,0 +1,15 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calappdeptsuper-sacramento",
+  "robots": {"url": "https://www.saccourt.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "orders-index", "url": "https://www.saccourt.ca.gov/divisions/appeals", "read": {"kind": "manual", "urls": []}}
+  ],
+  "ignored": [
+    {"url": "https://www.saccourt.ca.gov/home/showpublisheddocument/1016/639306941165370000", "reason": "Appellate Division calendar (hearing schedule), not an order"},
+    {"url": "https://www.saccourt.ca.gov/general-information/local-rules-standing-orders", "reason": "Local Rules Chapter 11 (appeals) and the court-wide standing orders; local rules belong to another project, and the standing orders are recorded under calsuperct-sacramento"},
+    {"url": "https://www.saccourt.ca.gov/divisions/appeals", "reason": "procedural overview (notice of appeal, fees, transcripts); no appellate division standing order or chambers rule is posted"}
+  ],
+  "needs_browser": true,
+  "quirks": "Surveyed 2026-11-30. saccourt.ca.gov returns 403 to curl, so pages were read in BrowserOS neo. The court's website names no appellate division judges (appellate panels are drawn from the superior court bench), so roster.json is empty and nothing is marked none_published."
+}
