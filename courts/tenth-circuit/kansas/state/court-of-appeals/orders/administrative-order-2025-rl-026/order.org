@@ -17,13 +17,256 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This temporary rule requires self-represented litigants in Kansas appellate courts to protect personally identifiable information and certify specified facts with every filing. It sets procedures for seeking a seal, requires supporting details for seal requests, and limits the grounds on which a clerk may return filings. It also requires clerks to process filings promptly and permits courts to remove noncompliant documents from public view.
 
 * Rules
+** Attach an existing seal order when filing under seal
+:PROPERTIES:
+:RULE_ID: attach-existing-seal-order
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant files a document under a previously entered seal order
+:LOCATOR: § (c)(1), p. 2
+:END:
+#+begin_quote
+If a self-represented litigant files a document under a seal order previously entered by a court, the self-represented litigant must certify that the order exists and attach a copy of the order.
+#+end_quote
+A self-represented litigant filing under an existing seal order must certify that the order exists and attach it.
+
+** Move to seal a not-yet-filed document and describe it generally
+:PROPERTIES:
+:RULE_ID: motion-seal-new-document
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: self-represented litigant believes a document should be sealed and no existing seal order covers it
+:LOCATOR: § (c)(2), p. 2
+:END:
+#+begin_quote
+If a self-represented litigant believes at the time of filing that an appellate court should seal a document not covered by an existing seal order,
+#+end_quote
+The litigant must move to seal a document that is not already covered by a seal order and provide a general description.
+
+** Certify that a new seal motion protects personally identifiable information
+:PROPERTIES:
+:RULE_ID: seal-motion-pii-certification
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: motion to seal a document not covered by an existing order
+:LOCATOR: § (c)(2), p. 2
+:END:
+#+begin_quote
+The self-represented litigant must certify that the motion complies with subsection (d) of this rule, which protects personally identifiable information.
+#+end_quote
+A self-represented litigant's motion to seal a new document must certify compliance with the rule's PII protections.
+
+** Identify a document already in the case file in a seal motion
+:PROPERTIES:
+:RULE_ID: identify-filed-document-to-seal
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: self-represented litigant seeks to seal a document already in the case file
+:LOCATOR: § (c)(3), p. 2
+:END:
+#+begin_quote
+A self-represented litigant may file a motion to seal a document already in the case file. The self-represented litigant must identify in the motion the document to seal.
+#+end_quote
+A motion to seal a filed document must identify that document.
+
+** Describe a filed document in enough detail for staff to locate it
+:PROPERTIES:
+:RULE_ID: describe-filed-document-for-sealing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: self-represented litigant asks to seal a document already in the case file
+:LOCATOR: § (c)(3), p. 2
+:END:
+#+begin_quote
+But a court employee is not required to search for a document that the self-represented litigant does not describe in detail in the motion to seal.
+#+end_quote
+The movant should describe the filed document in detail; court staff need not search for an inadequately described document.
+
+** Seal only by specific order, statute, or Supreme Court rule
+:PROPERTIES:
+:RULE_ID: sealing-requires-authority
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § (c)(4), p. 3
+:END:
+#+begin_quote
+A case or document may be sealed only by a court order that is case or document specific or as required by a statute or Supreme Court rule.
+#+end_quote
+A case or document may be sealed only under a case- or document-specific court order, statute, or Supreme Court rule.
+
+** Protect personally identifiable information in filings
+:PROPERTIES:
+:RULE_ID: redact-pii
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant
+:MODIFIES: Supreme Court Rules 7.043 and 24
+:LOCATOR: § (d), p. 3
+:END:
+#+begin_quote
+A self-represented litigant must comply with the requirements of Supreme Court Rules 7.043 and 24 regarding the protection of personally identifiable information and is subject to sanctions for failure to comply under Rule 24(f).
+#+end_quote
+Self-represented litigants must comply with the cited rules protecting PII and may be sanctioned for noncompliance.
+
+** Include the required certification with each filed document
+:PROPERTIES:
+:RULE_ID: certification-each-document
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant
+:LOCATOR: § (e), p. 3
+:END:
+#+begin_quote
+A self-represented litigant must include a certification of the following information with each document the self-represented litigant files:
+#+end_quote
+A self-represented litigant must attach the required certification to every filing.
+
+** Certify signature and contact information
+:PROPERTIES:
+:RULE_ID: certify-signature-contact
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant
+:LOCATOR: § (e)(1), p. 3
+:END:
+#+begin_quote
+the self-represented litigant has signed the document
+#+end_quote
+The certification must state that the litigant signed the document and supplied the listed contact details, including email and fax if available.
+
+** Certify review and sealing or PII compliance
+:PROPERTIES:
+:RULE_ID: certify-review-and-pii
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant
+:LOCATOR: § (e)(2), p. 3
+:END:
+#+begin_quote
+the self-represented litigant has reviewed the document and is submitting it under seal or certifying that it complies with subsection (d).
+#+end_quote
+The certification must state the filer reviewed the document and is either submitting it under seal or certifying PII compliance.
+
+** Ensure correct filing and designation of documents
+:PROPERTIES:
+:RULE_ID: filer-responsible-for-correct-designation
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented litigant
+:LOCATOR: § (g), p. 3
+:END:
+#+begin_quote
+The responsibility for correctly filing a document with an appellate court rests with the self-represented litigant.
+#+end_quote
+The self-represented litigant is responsible for correctly filing and designating the case, document, and information.
+
+** Clerk return limited to listed defects
+:PROPERTIES:
+:RULE_ID: clerk-limited-return-grounds
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-clerk-processing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: document filed by a self-represented litigant
+:LOCATOR: § (h)(1), pp. 3-4
+:END:
+#+begin_quote
+Upon receipt of a document filed by a self-represented litigant, a clerk is authorized to return the document only for the following reasons:
+#+end_quote
+The clerk may return a self-represented filing only for one of the rule's listed defects.
+
+** Process filing within four business hours
+:PROPERTIES:
+:RULE_ID: clerk-processing-time
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-clerk-processing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:VALUE: 4
+:UNIT: hours
+:LOCATOR: § (h)(2), p. 4
+:END:
+#+begin_quote
+A clerk must process a document for filing as quickly as possible but not more than four business hours after the clerk receives the document for filing.
+#+end_quote
+The clerk must process a filing promptly and within four business hours after receipt.
+
+** State the reason when returning a document
+:PROPERTIES:
+:RULE_ID: clerk-return-reason
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-clerk-processing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § (h)(3), p. 4
+:END:
+#+begin_quote
+If a clerk determines that a document must be returned for any reason listed in subsection (h)(1), the clerk must designate the reason for its return.
+#+end_quote
+When returning a filing for an authorized reason, the clerk must identify the reason.
+
+** Approve a filing not returned under listed grounds
+:PROPERTIES:
+:RULE_ID: clerk-approve-if-not-returned
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-clerk-processing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § (h)(4), p. 4
+:END:
+#+begin_quote
+If a clerk does not return a document under subsection (h)(1), the clerk will approve the document for filing.
+#+end_quote
+A document not returned under the listed grounds is approved for filing.
+
+** Court may remove a noncompliant filing from public view
+:PROPERTIES:
+:RULE_ID: remove-noncompliant-filing
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: document filed by a self-represented litigant does not comply with the rule
+:LOCATOR: § (i), p. 4
+:END:
+#+begin_quote
+If a document filed by a self-represented litigant does not comply with this rule, an appellate court may order that a court employee remove the document from public view until the court rules on the document’s noncompliance.
+#+end_quote
+The court may temporarily remove a noncompliant self-represented filing from public view while it considers the noncompliance.
 
 * Verification
