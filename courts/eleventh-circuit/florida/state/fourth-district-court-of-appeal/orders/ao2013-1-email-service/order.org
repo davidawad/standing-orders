@@ -17,13 +17,264 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order establishes eDCA filing and service rules for attorneys and self-represented parties. It requires registration for electronic service, specifies signatures and service certificates, and explains filing dates, corrections, confidentiality, and hardship exceptions.
 
 * Rules
+** Attorney registration required for electronic service
+:PROPERTIES:
+:RULE_ID: register-service
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+To receive documents electronically from the Court, an attorney must be registered with the Court and have received a confirmation email that the registration has been accepted.
+#+end_quote
+Register and receive confirmation to get court documents electronically.
+
+** Registered users update email and secure credentials
+:PROPERTIES:
+:RULE_ID: email-credentials
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Registered users are responsible for keeping their email addresses with the Court up-to-date. It is the responsibility of the filer to safeguard his or her username and password to prevent unauthorized filings.
+#+end_quote
+Keep the email address current and safeguard portal credentials.
+
+** Portal filing serves as notice of appearance
+:PROPERTIES:
+:RULE_ID: filing-as-appearance
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+Submission of a document to the portal by a registered attorney will constitute a notice of appearance in the case by that attorney if an appearance in the case has not previously been made.
+#+end_quote
+A registered attorney’s filing is a notice of appearance if no prior appearance was made.
+
+** Do not file the same document both electronically and on paper
+:PROPERTIES:
+:RULE_ID: no-duplicate-format
+:TOPIC: other
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 2(a), p. 1
+:END:
+#+begin_quote
+After March 15, 2013, filings of all documents may be made either electronically or on paper, but no document should be filed using both methods.
+#+end_quote
+Choose either paper or electronic filing for a document.
+
+** Attorney electronic filing is mandatory with stated exceptions
+:PROPERTIES:
+:RULE_ID: mandatory-efile
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 2(b), p. 1
+:END:
+#+begin_quote
+Beginning May 1, 2013, electronic filing of all documents is mandatory and these documents will no longer be accepted on paper except from self-represented parties and attorneys who have requested and received a hardship waiver.
+#+end_quote
+Attorneys must e-file unless self-represented or granted a hardship waiver.
+
+** Filed document identifies counsel and contact details
+:PROPERTIES:
+:RULE_ID: filing-contact-details
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+all documents filed with the Court must contain the name of the attorney of record, along with the current Florida Bar number, address, telephone number, including area code, primary email address and secondary email address, if any.
+#+end_quote
+Include the attorney’s name, bar number, mailing and phone details, and email addresses.
+
+** Electronic signature uses /sl and confirms review and intent
+:PROPERTIES:
+:RULE_ID: esignature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+Documents filed electronically with the Court shall not contain an original signature. The filer should sign the document using "/sl" followed by the filer's name, which signifies that the filer has read the document and confirms the filer's intent that the filing be accepted by the Court.
+#+end_quote
+Use the specified /sl signature format instead of an original signature.
+
+** Electronic filing carries original-signature good-faith obligations
+:PROPERTIES:
+:RULE_ID: esignature-obligations
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+The filer agrees that submitting the document for electronic filing creates the same good faith obligations as the original signature creates on a paper document.
+#+end_quote
+Electronic filing carries the same good-faith obligations as an original signature.
+
+** Filing includes certificate of service
+:PROPERTIES:
+:RULE_ID: certificate-service
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: service
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+Documents are required to contain a certificate of service. pursuant to Florida Rule of Appellate Procedure 9.420, in the form prescribed by Florida Rule of Judicial Administration 2.516(f), as amended.
+#+end_quote
+Include a certificate of service in the form required by the cited rules.
+
+** Electronic service certificate states means and date
+:PROPERTIES:
+:RULE_ID: service-details
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: service
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+if a document is served on the opposing side by email or some other electronic means, the certificate of service must state the electronic means used as well as the date of service.
+#+end_quote
+For electronic service, state the method and service date.
+
+** Electronic filing date is receipt date up to 11:59 p.m.
+:PROPERTIES:
+:RULE_ID: filing-date
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+The date of filing an electronic document shall be the date it is electronically received by the Court up to 11 :59 p.m. Eastern Time on that date.
+#+end_quote
+The filing date is electronic receipt before midnight Eastern.
+
+** File after hours, weekends, or court holidays next business day
+:PROPERTIES:
+:RULE_ID: next-business-day
+:TOPIC: other
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Any filing on or after midnight will be deemed to have been filed the next business day. Filings on a weekend, holiday, or any day the Court is closed will be deemed to have been filed on the next business day.
+#+end_quote
+Late-night and closed-day submissions count the next business day.
+
+** Leave stamp margin and submit upright documents
+:PROPERTIES:
+:RULE_ID: filing-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 6, p. 2
+:END:
+#+begin_quote
+Filers should leave a sufficient top right margin on the first page to accommodate the Court's time/date stamp. Filers must submit documents so that they are properly oriented to be read without needing to be rotated (such as on their side or upside down).
+#+end_quote
+Reserve the top-right stamp area and make documents readable without rotation.
+
+** Correct a brief by amended brief and motion
+:PROPERTIES:
+:RULE_ID: amended-brief
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:PROPOSED_TOPIC: brief-corrections
+:LOCATOR: § 7, p. 2
+:END:
+#+begin_quote
+If the filer discovers after submitting a brief that there is a mistake, he or she must submit an amended brief, as well as a motion requesting that the Court accept the amended brief.
+#+end_quote
+File an amended brief and a motion seeking the court’s acceptance.
+
+** Redact confidential material before filing
+:PROPERTIES:
+:RULE_ID: redact-confidential
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8, p. 3
+:END:
+#+begin_quote
+Any document filed by an attorney or pro se party must have all confidential material redacted. Only the redacted document should be filed. See Fla. R. Jud. Admin. 2.420 and 2.425.
+#+end_quote
+File only a version with all confidential information redacted.
+
+** No letters or correspondence in electronic filings
+:PROPERTIES:
+:RULE_ID: no-correspondence
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 9, p. 3
+:END:
+#+begin_quote
+Letters and correspondence addressed to the Court or the clerk of the court, other than the transmittal form required to be submitted with notices of appeal, are not permitted to be filed electronically and may not be included with electronic filings.
+#+end_quote
+Do not include correspondence to the Court or clerk in an electronic filing, except the required notice transmittal form.
+
+** Hardship exception requires separate motion with paper original
+:PROPERTIES:
+:RULE_ID: hardship-exception
+:TOPIC: other
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:PROPOSED_TOPIC: electronic-filing
+:LOCATOR: § 10, p. 3
+:END:
+#+begin_quote
+If, for any reason, a party is unable to comply with this order, counsel must file a motion as a separate document with the paper original brief or document setting forth the reasons for which counsel cannot comply and requesting a hardship exception.
+#+end_quote
+File a separate motion with the paper original explaining the inability and requesting a hardship exception.
+
 
 * Verification
