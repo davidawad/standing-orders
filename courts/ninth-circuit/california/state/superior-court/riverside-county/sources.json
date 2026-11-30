@@ -1,0 +1,25 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-riverside",
+  "robots": {"url": "https://www.riverside.courts.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "court-orders-index", "url": "https://www.riverside.courts.ca.gov/divisions/civil",
+     "read": {"kind": "links", "match": "/system/files/.*(Rules|rules|Procedures|procedures|trialrules|trialsettingorder|remote-trials|3401).*\\.pdf"}},
+    {"role": "court-orders-index", "url": "https://www.riverside.courts.ca.gov/divisions/family-law",
+     "read": {"kind": "links", "match": "/system/files/ri-fl035\\.pdf"}},
+    {"role": "court-orders-index", "url": "https://www.riverside.courts.ca.gov/divisions/probate",
+     "read": {"kind": "manual", "urls": ["https://www.riverside.courts.ca.gov/system/files/rule3401_trialrules_0.pdf", "https://www.riverside.courts.ca.gov/system/files/department-t1-trial-rules.pdf"]}}
+  ],
+  "ignored": [
+    {"url": "https://www.riverside.courts.ca.gov/general-information/local-rules", "reason": "Local Rules of Court and the where-to-file administrative orders; local rules belong to another project"},
+    {"url": "https://www.riverside.courts.ca.gov/system/files/general/title3.pdf", "reason": "Local Rules (civil); also title1, title4, title5, title7, title8, title10"},
+    {"url": "https://www.riverside.courts.ca.gov/system/files/filecivil.pdf", "reason": "where-to-file administrative order, not a practice order"},
+    {"url": "https://www.riverside.courts.ca.gov/system/files/electronicfiling.pdf", "reason": "e-filing administrative order, not read"},
+    {"url": "https://www.riverside.courts.ca.gov/system/files/local-rule-3401-horizontal-tabs-avery-5351_0.pdf", "reason": "binder tab template"},
+    {"url": "https://www.riverside.courts.ca.gov/system/files/local-rule-3401-index-divider-template-avery-11436_0.pdf", "reason": "binder tab template"},
+    {"url": "https://www.riverside.courts.ca.gov/system/files/ri-pr008.pdf", "reason": "local form"},
+    {"url": "https://www.riverside.courts.ca.gov/online-services/tentative-rulings", "reason": "tentative rulings procedure page, not an order document"}
+  ],
+  "needs_browser": true,
+  "quirks": "The site is Drupal; the department-rules lists on /divisions/civil and /divisions/probate sit inside collapsed sections (the probate list needs the 'Probate Trial Department Orders and Procedures' button clicked). The court site has no judicial-officers page naming judges by department (the only judges link, /general-information/judicial-officers, redirects home), so department rules are recorded as court-level orders (issued-by court) and roster.json is left empty: no judge is confirmed or marked none_published (2026-11-30). Departments 2 and 3 (civil) and PS3 (probate) share one PDF. Department 6 rules were 'to be posted soon'. Other department rules exist (for example F501 standing orders, 2024-04/501 Standing Orders Revised 02.05.2024.pdf) but are not linked from the pages read here."
+}
