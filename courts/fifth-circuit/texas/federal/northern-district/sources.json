@@ -1,0 +1,31 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "txnd",
+  "robots": {"url": "https://www.txnd.uscourts.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 10},
+  "pages": [
+    {"role": "judges", "url": "https://www.txnd.uscourts.gov/judge-specific-requirements", "read": {"kind": "links", "match": "^/judge/.+"}},
+    {"role": "judge-page", "judge": "1220-david-c-godbey", "url": "https://www.txnd.uscourts.gov/judge/senior-district-judge-david-godbey", "read": {"kind": "links", "match": "/sites/default/files/documents/ProtectiveOrder\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.txnd.uscourts.gov/rules-and-orders", "read": {"kind": "links", "match": "/sites/default/files/documents/SO2-46\\.pdf$"}},
+    {"role": "court-orders-index", "url": "https://www.txnd.uscourts.gov/miscellaneous-orders", "read": {"kind": "manual", "urls": [
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/MiscOrder3Criminal.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/MiscOrder4CourtRep.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/07-74.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/07-75.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/MO61-1.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/Misc62-3.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/63-1.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/MO64-2.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/16-025.pdf",
+      "https://www.txnd.uscourts.gov/sites/default/files/orders/misc/16-26.pdf"]}}
+  ],
+  "ignored": [
+    {"url": "https://www.txnd.uscourts.gov/miscellaneous-orders", "reason": "the other ~70 miscellaneous orders on this page are historical (1977-2020) or concern prisoner, probation, financial, admission, jury, bankruptcy-referral and CJA administration; only the ten most recent practice-governing ones were stored"},
+    {"url": "https://www.txnd.uscourts.gov/civil-rules", "reason": "Local Civil Rules, Local Criminal Rules and Bankruptcy Rules (also the CIVRULES.pdf, CRIMRULES.pdf, bank_rules.pdf and LR-Appendices.pdf files) belong to another project"},
+    {"url": "https://www.txnd.uscourts.gov/sites/default/files/documents/Dondi.PDF", "reason": "Dondi Properties v. Commerce Savings (1988 opinion) referenced by several judges; not an order of this court's judges"},
+    {"url": "https://www.txnd.uscourts.gov/sites/default/files/documents/MO62AppendixA.doc", "reason": "legacy .doc forms for Miscellaneous Order 62 (patent cases appendices A-C and exhibits); the pipeline stores only PDF, DOCX or HTML"},
+    {"url": "https://www.txnd.uscourts.gov/sites/default/files/documents/KacsmarykPreTrialOrder.doc", "reason": "legacy .doc sample forms (Kacsmaryk pre-trial order, exhibit and witness lists, AI certificate; Hendrix scheduling orders; Scholer SO; Pittman proposed order; Starr meet-and-confer template)"},
+    {"url": "https://www.txnd.uscourts.gov/judge/chief-district-judge-reed-oconnor", "reason": "Judge Specific Requirements tabs are stored per judge; the surrounding biography is not an order"}
+  ],
+  "needs_browser": false,
+  "quirks": "Each judge's page /judge/<slug> carries the judge's own 'Judge Specific Requirements' tab as HTML (stored as the judge's chambers-rules, whole page as served, so the text includes the biography and contact blocks). The page also shows a 'Case Letter Designation' (a single letter, for example Z for Judge Kacsmaryk), which cannot be stored as case_initials (2-4 capitals). Judge Ada Brown's page has no requirements tab, so she is recorded with none_published. Judges Bryant, Frost, Maloney and Ramirez are not on the judge-specific-requirements page and are marked left. Crawl-delay 10 s."
+}
