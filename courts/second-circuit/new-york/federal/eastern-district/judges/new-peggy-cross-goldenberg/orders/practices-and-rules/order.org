@@ -17,13 +17,225 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Cross-Goldenberg’s rules address ECF communications, adjournments, conferences, discovery disputes, motion practice, and pretrial procedures. They require a joint discovery plan, early settlement exchanges, and good-faith efforts to resolve discovery disputes. Dispositive motions generally go to the District Judge unless the parties consent to magistrate jurisdiction.
 
 * Rules
+** Use ECF for court communications
+:PROPERTIES:
+:RULE_ID: ecf-communications
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.A, p. 1
+:END:
+#+begin_quote
+communications with Chambers should be by ECF, using the appropriate event type and a brief description of the document.
+#+end_quote
+Use the Motion event for a letter asking the Court to take action.
+
+** Serve ECF documents on pro se parties
+:PROPERTIES:
+:RULE_ID: pro-se-service
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.B, p. 1
+:END:
+#+begin_quote
+Counsel representing parties in cases involving pro se litigants must send copies of documents filed by ECF to the pro se party and must file proof of service on ECF.
+#+end_quote
+Serve pro se parties and file proof of service.
+
+** Adjournment request is ECF motion
+:PROPERTIES:
+:RULE_ID: adjourn-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: I.C, p. 2
+:END:
+#+begin_quote
+All requests for the adjournment of a court date or any other change to a court conference (such as a request to appear by telephone) or for the extension of a court-ordered deadline must be by letter motion filed on ECF as a “Motion,” not as a “Letter” or “Status Report.”
+#+end_quote
+File these requests as letter motions under Motion.
+
+** Adjournment request two business days before conference
+:PROPERTIES:
+:RULE_ID: adjourn-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:VALUE: 2
+:UNIT: court-days
+:LOCATOR: I.C, p. 2
+:END:
+#+begin_quote
+Absent an emergency, the motion must be made at least two business days prior to the conference.
+#+end_quote
+File at least two business days in advance absent an emergency.
+
+** No courtesy copies unless requested
+:PROPERTIES:
+:RULE_ID: no-courtesy
+:TOPIC: courtesy-copies
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.D, p. 2
+:END:
+#+begin_quote
+No courtesy copies of electronic filings should be sent to Chambers absent a specific request from the Court.
+#+end_quote
+Send courtesy copies only when requested.
+
+** Notice of appearance before court appearance
+:PROPERTIES:
+:RULE_ID: notice-appearance
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: II.A, p. 3
+:END:
+#+begin_quote
+Attorneys appearing before the Court must first enter a notice of appearance on ECF prior to their first appearance.
+#+end_quote
+Enter a notice of appearance before appearing.
+
+** Joint discovery plan one week before conference
+:PROPERTIES:
+:RULE_ID: discovery-plan
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: case-management-conference
+:RELATION: before
+:LOCATOR: II.C.3, p. 3
+:END:
+#+begin_quote
+The parties must file their joint proposed discovery plan on ECF at least one week before the Initial Conference.
+#+end_quote
+File the joint plan at least one week before the initial conference.
+
+** Discovery deadlines changed only for good cause
+:PROPERTIES:
+:RULE_ID: deadline-good-cause
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.C.4, p. 3
+:END:
+#+begin_quote
+its deadlines may be amended only upon a showing of good cause.
+#+end_quote
+A court-approved discovery schedule may be changed only for good cause.
+
+** Settlement participants with authority attend
+:PROPERTIES:
+:RULE_ID: settlement-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.D.1, p. 4
+:END:
+#+begin_quote
+Each party, or someone with settlement authority for each party (other than counsel), must be present at the conference unless prior permission has been granted to participate by telephone.
+#+end_quote
+Each party or a non-counsel representative with authority must attend unless remote attendance is approved.
+
+** Exchange good-faith offers two weeks before settlement
+:PROPERTIES:
+:RULE_ID: settlement-exchange
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: II.D.2, p. 4
+:END:
+#+begin_quote
+The parties must exchange a good-faith demand and a good-faith offer at least two weeks before the Settlement Conference
+#+end_quote
+Exchange written settlement proposals before ex parte statements.
+
+** Settlement statements due one week before conference
+:PROPERTIES:
+:RULE_ID: settlement-statements
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 1
+:UNIT: weeks
+:ANCHOR: settlement-conference
+:RELATION: before
+:LOCATOR: II.D.3, p. 4
+:END:
+#+begin_quote
+Confidential ex parte settlement statements must be emailed to Chambers at least one week before the conference
+#+end_quote
+Include last offers, case strengths and weaknesses, client priorities, and barriers to settlement.
+
+** Confer before discovery motion
+:PROPERTIES:
+:RULE_ID: discovery-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: III.A.1, p. 4
+:END:
+#+begin_quote
+Parties must make a good-faith effort to resolve disputes before making any discovery motion.
+#+end_quote
+Make a good-faith effort to resolve a dispute before moving.
+
+** Joint discovery letter limited to two pages per party
+:PROPERTIES:
+:RULE_ID: discovery-letter-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:VALUE: 2
+:UNIT: pages
+:LOCATOR: III.A.2, p. 4
+:END:
+#+begin_quote
+Each party’s portion of the joint submission shall be limited to two pages.
+#+end_quote
+Use a joint ECF letter motion and limit each side to two pages.
+
+** Pretrial order due by court deadline
+:PROPERTIES:
+:RULE_ID: pretrial-order
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: V, p. 6
+:END:
+#+begin_quote
+The parties must file a joint proposed pretrial order in the format prescribed by the presiding District Judge on or before the deadline set by the Court
+#+end_quote
+Use the District Judge’s format and file by the deadline.
 
 * Verification
