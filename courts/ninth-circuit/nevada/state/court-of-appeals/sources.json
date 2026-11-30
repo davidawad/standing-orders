@@ -1,0 +1,59 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "nevapp",
+  "robots": {
+    "url": "https://nvcourts.gov/robots.txt",
+    "checked": "2026-11-30",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://nvcourts.gov/supreme/court_information/court_of_appeals",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://nvcourts.gov/supreme/court_information/court_of_appeals"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://nvcourts.gov/supreme",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://nvcourts.gov/supreme"
+        ]
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://acis.nvcourts.gov/portal/home",
+      "reason": "ACIS appellate case portal, about 2,584 ADKT rule-petition dockets; docket filings, not standing orders; not crawled"
+    },
+    {
+      "url": "https://nvcourts.gov/supreme/rules/amendments/supreme_court_rules",
+      "reason": "rule amendments, each an ADKT docket in ACIS; not standing orders"
+    },
+    {
+      "url": "https://nvcourts.gov/supreme/rules/rule_amendments_for_all_nevada_courts",
+      "reason": "rule amendments, each an ADKT docket in ACIS; not standing orders"
+    },
+    {
+      "url": "https://nvcourts.gov/supreme/appellate_practice_forms",
+      "reason": "blank forms"
+    },
+    {
+      "url": "https://nvcourts.gov/supreme/how_do_i/file_a_document",
+      "reason": "general filing instructions page, not an order"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": [
+    "curl gets 403 on every nvcourts.gov URL from this machine; pages and PDFs were read and saved with BrowserOS neo. A PDF download works as a same-origin blob fetch from an open nvcourts.gov tab (with default credentials); the same fetch with credentials omitted gets 403.",
+    "Justice and judge bio pages publish no chambers rules or standing orders. The only court-wide procedure document linked from the court pages is the Internal Operating Procedures PDF (the Supreme Court and the Court of Appeals each have their own)."
+  ]
+}
