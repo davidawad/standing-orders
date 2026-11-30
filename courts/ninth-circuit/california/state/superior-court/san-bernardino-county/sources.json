@@ -1,0 +1,26 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "calsuperct-sanbernardino",
+  "robots": {"url": "https://sanbernardino.courts.ca.gov/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "pages": [
+    {"role": "orders-index", "url": "https://sanbernardino.courts.ca.gov/divisions/civil/courtroom-documents",
+     "read": {"kind": "links", "match": "^/system/files/civil/[a-z][0-9]+[a-z0-9-]*\\.(pdf|docx)$"}},
+    {"role": "court-orders-index", "url": "https://sanbernardino.courts.ca.gov/divisions/civil",
+     "read": {"kind": "links", "match": "calendaringguidelines.*\\.pdf$|guidelinesforthecomplexlitigationprogram\\.pdf$|checklistsforapprovalofclassactionsettlements\\.pdf$|exemplarcmo\\.docx$"}}
+  ],
+  "chambers_slugs": {},
+  "ignored": [
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/civil/s24jurytrialschedule.doc", "reason": "legacy .doc format; the pipeline stores only PDF, DOCX or HTML (Dept S24, Hon. Carlos Cabrera, Jury Trial Schedule)"},
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/civil/s30discoveryconferenceorder.doc", "reason": "legacy .doc format (Dept S30, Hon. Charlie L. Hill Jr., Discovery Conference Order)"},
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/civil/s33idcorder.doc", "reason": "legacy .doc format (Dept S33, Hon. Stephanie Tanada, IDC Order)"},
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/civil/r12trialsettingorders.doc", "reason": "legacy .doc format (Dept R12, Hon. Kory Mathewson, Trial Setting Orders)"},
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/civil/r17discoveryconferenceorder.doc", "reason": "legacy .doc format (Dept R17, Hon. Gilbert G. Ochoa, Discovery Conference Order)"},
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/ifhmbmediationrequestform.docx", "reason": "Dept S34 mediation information forms (also ifhmbmediationinformationformpersonalappearance.docx), forms not orders"},
+    {"url": "https://sanbernardino.courts.ca.gov/divisions/civil/san-bernardino-superior-court-rules-practice", "reason": "Local Rules of Practice belong to another project"},
+    {"url": "https://sanbernardino.courts.ca.gov/forms-filing/local-rules-court", "reason": "Local Rules of Court belong to another project"},
+    {"url": "https://sanbernardino.courts.ca.gov/divisions/civil/rules-civil-procedure", "reason": "statewide rules of procedure belong to another project"},
+    {"url": "https://sanbernardino.courts.ca.gov/system/files/alternativedisputeresolution.pdf", "reason": "ADR program information; also consumerrightsclinic.pdf, tenantlandlordassistanceprogram.pdf, feesched.pdf"}
+  ],
+  "needs_browser": false,
+  "quirks": "Only the civil Courtroom Documents page (/divisions/civil/courtroom-documents) was surveyed for judges: 21 civil judicial officers in departments S17-S37, R12-R17 and V11-V12 who post documents there (2026-11-30). The court's other judges (criminal, family, juvenile, probate, appellate and any civil judge without posted documents) are not on the roster, and family, criminal, probate and juvenile courtroom pages were not read. Departments are not tied to initials; case_initials are empty. Mediation Dept S34 has forms only. /general-information/judicial-officers is a 404."
+}
