@@ -17,13 +17,180 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+This order permits agreed notices of extension for appellate briefs within aggregate limits and excludes specified expedited and special proceedings. A previously granted motion extension bars an agreed notice for that brief; notices must be signed by filing counsel, and extra time requires a motion. In specified postconviction appeals, an initial brief or extension request is due within 30 days.
 
 * Rules
+** Agreed extensions apply to specified criminal and civil appeals
+:PROPERTIES:
+:RULE_ID: extension-scope
+:TOPIC: briefing-schedule
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1, p. 1
+:END:
+:END:
+#+begin_quote
+This order shall apply to criminal appeals, including delinquency appeals, and civil appeals, including dissolutions of marriage, probate, and guardianship cases. It does not apply to appeals from adoptions, dependency, termination of parental rights, judicial waiver of parental notification and consent or consent only to termination of pregnancy, any expedited or emergency appeal, or any original proceeding filed in the Court.
+#+end_quote
+The order covers criminal (including delinquency) and civil appeals, with the listed exceptions.
+** No agreed notice after a granted motion extension
+:PROPERTIES:
+:RULE_ID: no-agreed-after-motion
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 2, p. 1
+:END:
+:END:
+#+begin_quote
+Once a motion for extension of time has been granted for a specific brief, a Notice of Agreed Extension of Time directed to that same brief will not be accepted.
+#+end_quote
+After a court grants an extension motion for a brief, parties cannot use an agreed notice for that same brief.
+** Agreed initial brief extensions capped at 60 days
+:PROPERTIES:
+:RULE_ID: initial-brief-agreed-limit
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief
+:VALUE: 60
+:UNIT: days
+:LOCATOR: ¶ 3, p. 1
+:END:
+:END:
+#+begin_quote
+An agreed notice of extension of time will be accepted for an aggregate total of 60 days for the service of the initial brief;
+#+end_quote
+Agreed extensions for the initial brief may total no more than 60 days.
+** Agreed answer brief extensions capped at 60 days
+:PROPERTIES:
+:RULE_ID: answer-brief-agreed-limit
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: answering-brief
+:VALUE: 60
+:UNIT: days
+:LOCATOR: ¶ 3, p. 1
+:END:
+:END:
+#+begin_quote
+an agreed notice of extension of time will be accepted for an aggregate total of 60 days for the service of the answer brief;
+#+end_quote
+Agreed extensions for the answer brief may total no more than 60 days.
+** Agreed reply brief extensions capped at 30 days
+:PROPERTIES:
+:RULE_ID: reply-brief-agreed-limit
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: reply-brief
+:VALUE: 30
+:UNIT: days
+:LOCATOR: ¶ 3, p. 1
+:END:
+:END:
+#+begin_quote
+and an agreed notice of extension of time will be accepted for an aggregate total of 30 days for the service of the reply brief.
+#+end_quote
+Agreed extensions for the reply brief may total no more than 30 days.
+** Agreed cross-appeal brief extensions have aggregate caps
+:PROPERTIES:
+:RULE_ID: cross-appeal-limits
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: ¶ 3, pp. 1–2
+:END:
+:END:
+#+begin_quote
+Where a cross appeal has been filed,
+#+end_quote
+For cross-appeals, the aggregate caps are 60 days each for initial and answer/cross-initial briefs, and 30 days each for reply/cross-answer and cross-reply briefs.
+** Filing attorney signs agreed notice
+:PROPERTIES:
+:RULE_ID: notice-signature
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 4, p. 2
+:END:
+:END:
+#+begin_quote
+A Notice of Agreed Extension of Time must be signed by an attorney for the party filing the notice but need not be signed by an attorney for the other parties.
+#+end_quote
+The filing party’s attorney must sign; opposing counsel signatures are not required.
+** Extensions beyond agreed limits require motion
+:PROPERTIES:
+:RULE_ID: extra-time-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 4, p. 2
+:END:
+:END:
+#+begin_quote
+Any extensions of time beyond the limits identified herein, whether agreed upon or not, must be sought by motion to the Court.
+#+end_quote
+Seek any further extension by motion, whether or not the parties agree.
+** Optional initial brief due within 30 days in specified postconviction appeals
+:PROPERTIES:
+:RULE_ID: postconviction-initial-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: Florida Rule of Appellate Procedure 9.141(b)(2) appeal
+:LOCATOR: ¶ 5, p. 2
+:END:
+:END:
+#+begin_quote
+if the appellant desires to file an initial brief, the initial brief must be filed within 30 days of the filing of the notice of appeal.
+#+end_quote
+In the described no-evidentiary-hearing postconviction appeals, an appellant choosing to file an initial brief must do so within 30 days.
+** Failure to file brief or extension request waives initial brief
+:PROPERTIES:
+:RULE_ID: postconviction-waiver
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CONDITION: Florida Rule of Appellate Procedure 9.141(b)(2) appeal
+:LOCATOR: ¶ 5, p. 2
+:END:
+:END:
+#+begin_quote
+The failure to timely file an initial brief, or the failure to file either a Notice of Agreed Extension of Time or a motion for extension of time within that 30-day period, constitutes waiver of the right to file an initial brief.
+#+end_quote
+If the appellant does not timely file the brief or an extension request within 30 days, the right to file the initial brief is waived.
+** Agreed notice may replace extension motion when conditions met
+:PROPERTIES:
+:RULE_ID: agreed-notice-in-lieu-motion
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 6, p. 3
+:END:
+:END:
+#+begin_quote
+Where no motion for extension of time for the same document has previously been granted, a party who has obtained the agreement of opposing counsel to a specific extension of time for the filing of an initial, answer, or reply brief, or, in the case of a cross appeal, for the filing of an initial, answer/cross-initial, reply/cross-answer, or cross-reply brief, may file a Notice of Agreed Extension of Time that complies with this Administrative Order in lieu of a motion seeking an extension of time pursuant to Florida Rule of Appellate Procedure 9.300(a).
+#+end_quote
+With opposing counsel’s agreement, a compliant notice may substitute for a motion if no motion extension was previously granted for that document.
 
 * Verification
