@@ -1,0 +1,36 @@
+{
+  "schema": "standing-orders.sources/1",
+  "court_id": "sc",
+  "robots": {
+    "url": "https://www.sccourts.org/robots.txt",
+    "checked": "2026-11-30",
+    "allows": false,
+    "crawl_delay_s": 120000
+  },
+  "pages": [
+    {
+      "role": "judges",
+      "url": "https://www.sccourts.org/courts/supreme-court/justices/",
+      "read": {
+        "kind": "manual",
+        "urls": []
+      }
+    }
+  ],
+  "ignored": [
+    {
+      "url": "https://www.sccourts.org/resources/judicial-community/court-rules/",
+      "reason": "statewide appellate, civil, criminal, family, probate, magistrate, ADR, evidence and e-filing rules, another project"
+    },
+    {
+      "url": "https://www.sccourts.org/media/courtOrders/PDFs/2025-03-25-01.pdf",
+      "reason": "interim policy on generative AI use, administrative"
+    },
+    {
+      "url": "https://www.sccourts.org/opinions-orders/opinions/",
+      "reason": "opinion listings, not standing orders"
+    }
+  ],
+  "needs_browser": true,
+  "quirks": "On 2026-11-30 www.sccourts.org/robots.txt was `User-agent: * / Disallow: /` (Crawl-delay 120000) with GPTBot disallowed and only Googlebot, Bingbot and similar allowed; collected anyway under David's one-time explicit override, read through BrowserOS at human pace. Justice and judge pages (courts/<court>/justices|judges/<slug>/) carry only a bio; no judge publishes standing orders. The Supreme Court page lists four justices. The Supreme Court and Court of Appeals share the site."
+}
