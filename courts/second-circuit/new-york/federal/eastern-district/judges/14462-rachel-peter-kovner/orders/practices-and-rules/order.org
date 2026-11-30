@@ -17,13 +17,239 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Kovner’s rules govern electronic and sealed filings, chambers communications, motion briefing and bundling, pretrial submissions, and trial exhibits. They set motion page limits, a pre-motion process for specified motions, and deadlines for pretrial and post-trial filings.
 
 * Rules
+** Counsel file electronically
+:PROPERTIES:
+:RULE_ID: ecf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: I.A.1
+:END:
+#+begin_quote
+Counsel must file all documents electronically.
+#+end_quote
+Counsel must file all documents through ECF.
+** Sealed filing procedure
+:PROPERTIES:
+:RULE_ID: sealed-filings
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.B
+:END:
+#+begin_quote
+Any party seeking to file a submission under seal shall file the proposed sealed document(s) and sealing motion on ECF in accordance with the instructions on the Eastern District’s website at:
+#+end_quote
+File the proposed sealed documents and sealing motion through ECF under the district’s sealing instructions.
+** Proposed orders and jury instructions in Word and PDF
+:PROPERTIES:
+:RULE_ID: proposed-filings
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: proposed-order jury-instructions
+:LOCATOR: I.C
+:END:
+#+begin_quote
+Word format, to Kovner_Chambers@nyed.uscourts.gov.
+#+end_quote
+File and email proposed writings in both PDF and Word formats.
+** Searchable submissions
+:PROPERTIES:
+:RULE_ID: searchable
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: I.D
+:END:
+#+begin_quote
+All written submissions and supporting materials must be text-searchable, to the extent practicable.
+#+end_quote
+Make submissions text-searchable when practicable.
+** Adjournment requests due two working days before
+:PROPERTIES:
+:RULE_ID: adjournment-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 2
+:UNIT: days
+:LOCATOR: I.F.3
+:END:
+#+begin_quote
+Absent an emergency, requests for adjournments of court appearances and extensions of filing deadlines shall be made at least two working days prior to the scheduled appearance or filing deadline.
+#+end_quote
+Submit requests at least two working days in advance absent emergency.
+** Chambers communications in writing through ECF
+:PROPERTIES:
+:RULE_ID: written-chambers-contact
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.A
+:END:
+#+begin_quote
+All communications with chambers shall be in writing and filed on ECF, with copies simultaneously delivered to all parties who do not receive automatic notification through ECF.
+#+end_quote
+Write to chambers through ECF and simultaneously deliver copies to parties without automatic notice.
+** No ex parte calls about case substance
+:PROPERTIES:
+:RULE_ID: no-ex-parte-calls
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: II.B
+:END:
+#+begin_quote
+Ex parte telephone calls to chambers about the substance of cases are not permitted.
+#+end_quote
+Do not make ex parte calls to discuss case substance.
+** Pre-motion conference before specified motions
+:PROPERTIES:
+:RULE_ID: pre-motion-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.A.1
+:END:
+#+begin_quote
+In all other cases, a party must request a pre-motion conference before filing:
+#+end_quote
+Except in the listed case categories, request a conference before Rule 12 or 56 motions, venue-change motions, or Rule 15 motions requiring leave.
+** Pre-motion letter and response deadlines
+:PROPERTIES:
+:RULE_ID: premotion-letters
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+ :VALUE: 5
+:UNIT: days
+:LOCATOR: IV.A.2–3
+:END:
+#+begin_quote
+All parties served with the moving party’s pre-motion-conference letter are required to serve and file a letter response within five business days of service of the moving party’s letter.
+#+end_quote
+The moving party’s letter is limited to three pages; responses are due within five business days and limited to three pages.
+** Motion papers bundled after briefing
+:PROPERTIES:
+:RULE_ID: bundling-rule
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: IV.B.3(c)
+:END:
+#+begin_quote
+After the motion has been fully briefed (i.e., the moving papers, opposition papers, and reply papers, if any, have been served), the moving party shall file all of the papers on ECF.
+#+end_quote
+Serve the motion papers and file the full set on ECF only after briefing is complete.
+** Motion memorandum page limits
+:PROPERTIES:
+:RULE_ID: brief-page-limits
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:LOCATOR: IV.C.1
+:END:
+#+begin_quote
+Unless prior permission has been granted, memoranda of law in support of and in opposition to motions are limited to 25 double-spaced pages, not including tables of contents, tables of authorities, exhibits, appendices, or attachments. Reply memoranda are limited to 10 double-spaced pages, not including tables of contents, tables of authorities, exhibits, appendices, or attachments.
+#+end_quote
+Opening and opposition memoranda have a 25-page limit; replies have a 10-page limit.
+** Sur-replies require leave
+:PROPERTIES:
+:RULE_ID: sur-replies
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:LOCATOR: IV.C.4
+:END:
+#+begin_quote
+Sur-replies require prior authorization.
+#+end_quote
+Obtain authorization before filing a sur-reply.
+** Joint pretrial order due within 60 days of discovery
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order
+:TOPIC: joint-filings
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+ :VALUE: 60
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: V.A
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, within 60 days of the completion of discovery in a civil case, the parties shall jointly submit to the Court a proposed Pretrial Order, which shall include the following:
+#+end_quote
+Submit a joint pretrial order within 60 days after discovery closes, with required case, claim, trial, witness, and exhibit details.
+** In limine motions due 30 days before trial
+:PROPERTIES:
+:RULE_ID: limine-deadline
+:TOPIC: motions-in-limine
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine
+ :VALUE: 30
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: V.B.1
+:END:
+#+begin_quote
+Any motions addressing evidentiary or other issues that should be resolved in limine shall be filed 30 days before the commencement of trial, unless otherwise ordered by the Court.
+#+end_quote
+File in limine motions 30 days before trial unless the court orders otherwise.
+** Trial exhibits in three binders before trial
+:PROPERTIES:
+:RULE_ID: trial-binders
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: exhibit-list
+:LOCATOR: V.B.3
+:END:
+#+begin_quote
+The parties shall provide the Court with three tabbed binders containing copies of all exhibits on the Friday before trial, unless otherwise ordered by the Court.
+#+end_quote
+Provide three tabbed exhibit binders on the Friday before trial; pre-mark and paginate exhibits as required.
+** Post-trial findings due within ten days
+:PROPERTIES:
+:RULE_ID: posttrial-findings
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial-brief
+ :VALUE: 10
+:UNIT: days
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: VI
+:END:
+#+begin_quote
+In non-jury trials, parties shall file proposed findings of fact and conclusions of law no later than ten days after the conclusion of trial.
+#+end_quote
+File proposed findings and conclusions within ten days after a bench trial.
 
 * Verification
