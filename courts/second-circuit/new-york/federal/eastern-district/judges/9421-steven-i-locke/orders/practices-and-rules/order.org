@@ -17,13 +17,219 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Judge Locke's practices specify electronic filing, communications with chambers, conference appearances, motion procedures, and pretrial submissions. They require written electronic requests for extensions, in-person attendance for conferences, and bundled motion filings after briefing is complete. Separate procedures govern summary judgment and Social Security appeals on consent.
 
 * Rules
+** Civil filings must be made electronically
+:PROPERTIES:
+:RULE_ID: civil-ecf-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except listed exception; pro se litigants exempt
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+All documents in civil actions MUST be filed electronically, with the limited exception
+       stated in paragraph 1(F), infra. Litigants proceeding pro se are exempt from ECF
+       requirements.
+#+end_quote
+Civil case documents must be electronically filed, subject to the stated exception; pro se litigants are exempt.
+
+** Documents may not be filed under seal without permission
+:PROPERTIES:
+:RULE_ID: sealing-permission
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 1.D, p. 1
+:END:
+#+begin_quote
+Documents may not be filed under seal without prior
+       permission of the Court.
+#+end_quote
+Obtain prior court permission before filing under seal.
+
+** Oversized letter motions and motions on notice require courtesy hard copies
+:PROPERTIES:
+:RULE_ID: chambers-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: letter motion attachments exceed 15 pages, or referred/on-notice motion
+:LOCATOR: § 1.E, p. 1
+:END:
+#+begin_quote
+Hard copies of the following electronically filed papers must be sent to Chambers:
+
+       i.       Letter Motions with exhibits or attachments exceeding 15 pages in total.
+
+       ii.      Referred motions or motions on notice made to Judge Locke.
+#+end_quote
+Send hard copies of the listed papers to chambers; the subsequent text requires courtesy marking for motions on notice.
+
+** Extensions must be requested in writing electronically at least two business days ahead
+:PROPERTIES:
+:RULE_ID: extension-request-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: court-days
+:CONDITION: absent an emergency
+:LOCATOR: § 2.B, p. 2
+:END:
+#+begin_quote
+All requests for adjournments or extensions of time must be made in writing and filed electronically as motions at least
+two business days prior to the scheduled appearance, absent an emergency.
+#+end_quote
+File written adjournment and extension requests electronically as motions at least two business days before the scheduled appearance unless there is an emergency.
+
+** Conferences are in person; phone appearances require exceptional circumstances
+:PROPERTIES:
+:RULE_ID: in-person-conferences
+:TOPIC: remote-appearance
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: absent exceptional circumstances
+:LOCATOR: § 3.A, p. 2
+:END:
+#+begin_quote
+All conferences before Judge Locke are conducted in person in Room 820 of the Central
+Islip Courthouse. For represented parties, responsible counsel must be present. Absent exceptional circumstances, appearances by phone are not permitted.
+#+end_quote
+Attend conferences in person with responsible counsel; phone appearances are not allowed absent exceptional circumstances.
+
+** Settlement conference requests must be joint and identify three available dates
+:PROPERTIES:
+:RULE_ID: settlement-request-dates
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:VALUE: 3
+:UNIT: days
+:LOCATOR: § 3.C, p. 2
+:END:
+#+begin_quote
+The parties should write a joint letter to the
+Court requesting a settlement conference. The letter should contain three dates when all
+attorneys AND parties are available.
+#+end_quote
+Request settlement conferences by joint letter listing three dates when all attorneys and parties can attend.
+
+** Parties must confer in good faith before discovery or nondispositive letter motion
+:PROPERTIES:
+:RULE_ID: discovery-confer-before-motion
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:LOCATOR: § 4.A.i, p. 3
+:END:
+#+begin_quote
+Parties must make a
+good faith effort to resolve disputes in person or by telephone, before
+making a motion.
+#+end_quote
+Before moving on discovery or other nondispositive matters, attempt in good faith to resolve the dispute in person or by telephone.
+
+** Discovery letter motion and opposition limited to three pages; opposition due in four days
+:PROPERTIES:
+:RULE_ID: discovery-letter-briefing
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter opposition-brief
+:VALUE: 3
+:UNIT: pages
+:CONDITION: opposition due within four days
+:LOCATOR: § 4.A.i, p. 3
+:END:
+#+begin_quote
+Letter motions may not
+              exceed three pages in length, exclusive of attachments. A response in
+              opposition not exceeding three pages in length, exclusive of attachments,
+              must be served and filed within four days.
+#+end_quote
+Letter motions and oppositions are limited to three pages excluding attachments; the opposition is due within four days.
+
+** Motion papers are filed together after full briefing
+:PROPERTIES:
+:RULE_ID: bundle-rule
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CONDITION: until fully briefed and all papers exchanged
+:LOCATOR: § 4.C.ii, p. 3
+:END:
+#+begin_quote
+no motion papers shall be filed with the Court until the motion
+              is fully briefed by both sides and exchanges of all papers have been made.
+#+end_quote
+Do not file motion papers until both sides have completed briefing and exchanged all papers.
+
+** Summary judgment movant must notify the court and propose a briefing schedule
+:PROPERTIES:
+:RULE_ID: summary-judgment-notice
+:TOPIC: summary-judgment
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: case on consent; all parties represented
+:LOCATOR: § 4.D.i, p. 4
+:END:
+#+begin_quote
+Any party planning to make a motion for summary judgment must notify the Court
+of its intention by electronically filing a letter that (a) briefly states the basis for the
+motion and (b) sets forth a proposed briefing schedule agreed to by the parties.
+#+end_quote
+In represented consent cases, electronically file a letter stating the basis and a proposed briefing schedule agreed by the parties.
+
+** Joint pretrial order due on scheduling order date
+:PROPERTIES:
+:RULE_ID: joint-pretrial-order-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: joint-statement
+:LOCATOR: § 5.A, p. 6
+:END:
+#+begin_quote
+On the date specified in the scheduling order, the parties shall submit
+a joint pretrial order that includes the following:
+#+end_quote
+Submit the joint pretrial order on the date specified in the scheduling order.
+
+** Civil pretrial filings due at least two weeks before trial
+:PROPERTIES:
+:RULE_ID: pretrial-filings-deadline
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-in-limine jury-instructions voir-dire trial-brief exhibit-list
+:VALUE: 2
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: § 5.B, p. 7
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, each party shall
+electronically file, at least two weeks before the date of commencement of trial:
+#+end_quote
+File the enumerated pretrial materials at least two weeks before trial.
 
 * Verification
