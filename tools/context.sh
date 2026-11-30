@@ -49,7 +49,9 @@ have none) and later refreshes need no agent. Work from the repo root of your ch
    from the title (\`civil-procedures\`, \`criminal-chambers-rules\`, \`general-order-720\`). Set --effective only
    when the document itself states the date. A page that is itself the standing orders (HTML, no file): fetch
    the page URL; it is stored as original.html.
-4. A sitting judge with no published orders after you checked their pages: set \`chambers.none_published\` to
+4. If the judge's page links an order but the order cannot be saved after trying the court's fetch method, record
+   \`chambers.unreachable\` as {\"url\": the linked URL, \"reason\": why it could not be saved, \"checked\": \"$today\"}. This remains a missing order; never use it when the order was not linked.
+   A sitting judge with no published orders after you checked their pages: set \`chambers.none_published\` to
    {"checked": "$today", "pages": [every URL you checked]}. This is the only way a judge is recorded as having no
    standing orders. Never set it on a guess, and never for a judge you could not check.
 5. Write \`$path/sources.json\` (docs/SCHEMA.md, sources.json): robots {url, checked, allows, crawl_delay_s};

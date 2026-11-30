@@ -41,6 +41,21 @@
               "type": ["object", "null"],
               "required": ["checked", "pages"],
               "properties": {"checked": {"$ref": "#/$defs/date"}, "pages": {"type": "array", "items": {"type": "string", "format": "uri"}, "minItems": 1}}
+            },
+            "unreachable": {
+              "oneOf": [
+                {"type": "null"},
+                {
+                  "type": "object",
+                  "required": ["url", "reason", "checked"],
+                  "properties": {
+                    "url": {"type": "string", "format": "uri"},
+                    "reason": {"type": "string", "minLength": 1},
+                    "checked": {"$ref": "#/$defs/date"}
+                  },
+                  "additionalProperties": false
+                }
+              ]
             }
           }
         },

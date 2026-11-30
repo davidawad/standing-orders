@@ -70,7 +70,8 @@ is under `service`, `status`, `chambers` or `provenance`.
         "url": null,
         "case_initials": ["DMS"],
         "courtroom": null,
-        "none_published": null
+        "none_published": null,
+        "unreachable": null
       },
       "provenance": {
         "seeded_from": "courtlistener:bulk-data/people-db-positions-2026-09-30.csv.bz2",
@@ -94,6 +95,9 @@ is under `service`, `status`, `chambers` or `provenance`.
   for this judge. They're what `standing-orders where <case number>` resolves on.
 - `chambers.none_published`: null, or `{"checked": date, "pages": [urls]}`
   when the judge publishes no orders.
+- `chambers.unreachable`: null, or `{"url": url, "reason": text, "checked": date}`
+  when the court links the judge's order but it cannot be saved. This is a missing
+  order, never confirmation that the judge publishes none.
 - Gate `standing-orders lint roster`: schema valid; ids unique and equal to the folder
   names; every FLP code in CourtListener's choice set; `case_initials`
   unique within the court.
