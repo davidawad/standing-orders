@@ -17,14 +17,139 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: calsuperct-mendocino/orders/standing-order-2026-01 calsuperct-mendocino/orders/standing-order-2026-02
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The order requires audio recordings when no official court reporter is available, subject to specified exceptions, and establishes a request process for litigants. It also sets conditions for designating a recording as the official verbatim record; the extracted text is blank and requires OCR before its rules can be captured.
+The order directs the court to audio-record proceedings when no court reporter or reporter pro tempore is available, except in CARE Court, Assisted Outpatient Treatment, and Behavioral Health Court. It establishes how litigants may request recordings, including when Form MMC-980 and a sworn statement are required, and sets a verification process, delivery time, and fee. It also limits who may request designation of a recording as the official verbatim record and requires non-parties to move before the judicial officer.
 
 * Rules
+
+** Court records proceedings when no reporter is available, with listed exceptions
+:PROPERTIES:
+:RULE_ID: record-no-reporter-proceedings
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: no court reporter or reporter pro tempore is available; excludes CARE Court, Assisted Outpatient Treatment and Behavioral Health Court
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+IT IS HEREBY ORDERED that the Court will make an audio recording of all proceedings in which a court reporter or court reporter pro tempore is not available except proceedings in CARE Court, Assisted Outpatient Treatment and Behavioral Health Court;
+#+end_quote
+The court must audio-record proceedings when neither a reporter nor reporter pro tempore is available, except in the three listed programs.
+
+** Requests for recordings in family, probate, and unlimited civil cases require Form MMC-980 and sworn statement
+:PROPERTIES:
+:RULE_ID: recording-request-form-and-statement
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: request for recording in family law, probate, or unlimited civil proceeding
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+IT IS FURTHER ORDERED that the Court shall establish a procedure that litigants may use to request copies of audio recordings in family law, probate and unlimited civil proceedings, including a sworn statement that the litigant could not reasonably afford to retain a court reporter to make the verbatim record. This procedure shall include completion of Form MMC-980.
+#+end_quote
+For family law, probate, and unlimited civil proceedings, the request procedure includes a sworn statement of inability reasonably to afford a reporter and completion of Form MMC-980.
+
+** Form MMC-980 is not required for misdemeanor, infraction, and limited civil requests
+:PROPERTIES:
+:RULE_ID: recording-form-exception
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: request for recording in misdemeanor, infraction, or limited civil case
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Litigants requesting audio recordings in misdemeanor, infraction and limited civil cases do not need to complete Form MMC-980.
+#+end_quote
+Litigants requesting recordings in these case types do not have to complete Form MMC-980.
+
+** Court verifies whether a reporter made a verbatim record and denies requests if one exists
+:PROPERTIES:
+:RULE_ID: verify-reporter-record
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+IT IS FURTHER ORDERED that the Court shall verify that no official court reporter made a verbatim record of the proceeding. If a court reporter made a verbatim record, the request for an audio recording will be denied.
+#+end_quote
+The court must verify that an official reporter did not make a verbatim record and must deny the recording request if one was made.
+
+** Make a requested recording available within fifteen business days
+:PROPERTIES:
+:RULE_ID: recording-delivery-and-fee
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: no court reporter made a verbatim record
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+available to the requestor within 15 business days.
+#+end_quote
+When no reporter made a verbatim record, the court provides the recording within fifteen business days.
+
+** Recording costs $25
+:PROPERTIES:
+:RULE_ID: recording-fee
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The fee for an audio recording is $25.
+#+end_quote
+The requester pays $25 for an audio recording.
+
+** Certified transcript requests incur additional fees
+:PROPERTIES:
+:RULE_ID: certified-transcript-fees
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: litigant or attorney requests a certified transcript of the recording
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Additional fees will apply if the litigant or attorney requests a certified transcript of the recording.
+#+end_quote
+Additional fees apply to a request for a certified transcript.
+
+** Only proceeding parties and associated attorneys may request official-record designation; non-parties must move
+:PROPERTIES:
+:RULE_ID: official-record-designation-request
+:TOPIC: other
+:PROPOSED_TOPIC: court-recording
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+IT IS FURTHER ORDERED that a recording requested through this process shall be designated as the official verbatim record of the proceeding and that only parties and attorneys associated with the specific proceeding may request that a recording be designated as the official verbatim record. Non-parties and others seeking a recording, including members of the media, must submit a motion to the judicial officer who presided over the proceeding.
+#+end_quote
+A recording requested under the order is designated the official verbatim record. Only parties and attorneys associated with the proceeding may request that designation; others must file a motion with the presiding judicial officer.
 
 * Verification
