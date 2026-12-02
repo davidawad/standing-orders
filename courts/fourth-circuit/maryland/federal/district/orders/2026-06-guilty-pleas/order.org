@@ -17,14 +17,89 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The available extracted text contains only filing headers and does not expose the order text; OCR is needed before its requirements can be extracted.
+Plea agreements and guilty-plea memoranda must include sealed supplements addressing cooperation or safety-valve eligibility, while public portions must not disclose those matters. Sentencing memoranda also require sealed supplements, and cooperation information must appear only in the sealed supplement. Sealed supplements and portions of plea and sentencing hearings are protected from public access.
 
 * Rules
+** File sealed supplement with every plea agreement or guilty plea memorandum
+:PROPERTIES:
+:RULE_ID: plea-agreement-sealed-supplement
+:TOPIC: other
+:PROPOSED_TOPIC: plea-agreements
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § a, p. 5
+:END:
+#+begin_quote
+Every plea agreement or guilty plea memorandum shall be accompanied by a contemporaneously filed sealed supplement.
+#+end_quote
+File a sealed supplement with every plea agreement or guilty plea memorandum.
+
+** Keep cooperation and safety-valve information out of public plea document
+:PROPERTIES:
+:RULE_ID: no-public-cooperation-plea-information
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § a, p. 5
+:END:
+#+begin_quote
+Publicly accessible portions of plea agreements and guilty plea memoranda shall not refer to cooperation or “safety valve” eligibility.
+#+end_quote
+Publicly available plea papers must not mention cooperation or safety-valve eligibility.
+
+** File sealed supplement with each sentencing memorandum
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-sealed-supplement
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § b, p. 5
+:END:
+#+begin_quote
+Every sentencing memorandum shall be accompanied by a contemporaneously filed sealed supplement.
+#+end_quote
+Each sentencing memorandum must have a contemporaneously filed sealed supplement.
+
+** Do not disclose cooperation information in public sentencing memorandum
+:PROPERTIES:
+:RULE_ID: no-public-cooperation-sentencing-info
+:TOPIC: sentencing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § b, p. 5
+:END:
+#+begin_quote
+Due to the ongoing threat of harm to cooperators, cooperation and “safety valve” information shall be included only in the sealed supplement to any sentencing memorandum and shall not appear, even under redaction, in any public version of the sentencing memorandum.
+#+end_quote
+Cooperation and safety-valve information may appear only in the sealed supplement, not the public sentencing memorandum.
+
+** Do not distribute sealed supplement without leave
+:PROPERTIES:
+:RULE_ID: no-distribution-sealed-supplement
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § e, p. 6
+:END:
+#+begin_quote
+Counsel shall not provide a copy of any sealed supplement covered by this Standing Order to anyone without leave of court.
+#+end_quote
+Counsel may not share a covered sealed supplement without court permission.
 
 * Verification

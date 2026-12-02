@@ -17,14 +17,28 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The available extracted text contains only filing headers and does not expose the order text; OCR is needed before its requirements can be extracted.
+For filings by self-represented parties that do not conform to specified federal or local rules, the clerk issues a deficiency notice explaining the problem and setting a correction period. Failure to correct may result in the document being stricken or the case dismissed without further notice.
 
 * Rules
+** Correct deficiency within period set by notice
+:PROPERTIES:
+:RULE_ID: correct-filing-deficiency
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented party receives deficiency notice
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+The deficiency notice shall state the reason why the filing is deficient and direct the filing party to correct the deficiency within a specified period of time.
+#+end_quote
+A self-represented filer must correct the identified deficiency within the period in the notice.
 
 * Verification

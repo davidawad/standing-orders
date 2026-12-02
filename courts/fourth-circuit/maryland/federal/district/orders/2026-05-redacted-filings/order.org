@@ -17,14 +17,47 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The available extracted text contains only filing headers and does not expose the order text; OCR is needed before its requirements can be extracted.
+In cases subject to Federal Rule of Civil Procedure 5.2(c), parties may file redacted versions within 14 days of filing the original. Counsel must use the “Redacted Document” event in CM/ECF for those filings; access to copies depends on whether a redacted version is filed.
 
 * Rules
+** Submit redacted version within 14 days
+:PROPERTIES:
+:RULE_ID: redacted-version-window
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CONDITION: actions covered by Fed. R. Civ. P. 5.2(c)
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+parties may submit redacted versions of any filings within fourteen days of the date the original document was filed in order to protect sensitive personal information.
+#+end_quote
+Parties may file redacted versions of covered filings within 14 days of the original filing.
+
+** Use Redacted Document CM/ECF event
+:PROPERTIES:
+:RULE_ID: redacted-document-event
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: electronically filing redacted version in Rule 5.2(c) case
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+counsel shall use the “Redacted Document” event within CM/ECF when electronically filing redacted versions of documents in these cases.
+#+end_quote
+Counsel must select the designated event when electronically filing a redacted version.
 
 * Verification

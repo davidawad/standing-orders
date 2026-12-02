@@ -17,14 +17,29 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The available extracted text contains only filing headers and does not expose the order text; OCR is needed before its requirements can be extracted.
+The clerk provisionally seals correspondence from a represented criminal defendant that references the attorney-client relationship, whether or not a motion to seal accompanies it. The presiding judge reviews the correspondence and decides whether it remains sealed.
 
 * Rules
+** Criminal defendant correspondence about counsel is provisionally sealed
+:PROPERTIES:
+:RULE_ID: attorney-client-correspondence-sealed
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: correspondence from represented defendant referencing attorney-client relationship
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+the Clerk shall provisionally seal all correspondence received from a criminal defendant who is represented by counsel if such correspondence references the attorney-client relationship, regardless of whether the correspondence is accompanied by a motion to seal;
+#+end_quote
+Qualifying correspondence is provisionally sealed automatically, without a separate motion.
 
 * Verification
