@@ -17,14 +17,197 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty and the document cannot be read from text.txt.
+The local rules set the sequence, limits, and deadlines for briefs in civil cross-appeals and allow the court to alter those requirements. They also require a separate compliant motion for temporary relief in an original proceeding and ask appellants and relators to identify trial judges in specified filings.
 
 * Rules
+** Civil cross-appeal briefs must follow specified sequence
+:PROPERTIES:
+:RULE_ID: cross-appeal-brief-sequence
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: timely cross-appeal
+:LOCATOR: Rule 1(a), p. 1
+:END:
+#+begin_quote
+In a civil appeal in which a cross-appeal has been timely filed, the
+briefs to be filed by the parties are:
+
+(1) _ the appellant’s brief;
+
+(2) acombined appellee’s and cross-appellant’s brief;
+
+(3) acombined appellant’s reply and cross-appellee’s brief;
+and
+
+(4) | the cross-appellant’s reply brief.
+#+end_quote
+In a civil cross-appeal, the briefs must be filed in the listed order, including combined appellee/cross-appellant and appellant reply/cross-appellee briefs.
+
+** Cross-appeal briefs subject to aggregate word and page limits
+:PROPERTIES:
+:RULE_ID: cross-appeal-aggregate-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 37500
+:UNIT: words
+:LOCATOR: Rule 1(b), p. 1
+:END:
+#+begin_quote
+The aggregate number of pages for all briefs filed by any party may
+not exceed 37,500 words if computer-generated or 125 pages if not.
+#+end_quote
+All briefs filed by one party together may not exceed 37,500 words when computer-generated or 125 pages otherwise.
+
+** Combined cross-appeal briefs have separate length limits
+:PROPERTIES:
+:RULE_ID: combined-cross-appeal-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 1(b), pp. 1-2
+:END:
+#+begin_quote
+The combined appellee/cross-appellant’s brief may be 30,000
+#+end_quote
+The combined appellee/cross-appellant brief is limited to 30,000 words or 100 pages, split equally between portions; the combined reply/cross-appellee brief is limited to 22,500 words or 75 pages with separate component limits.
+
+** Appellant's brief due within thirty days after record filed
+:PROPERTIES:
+:RULE_ID: appellant-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Rule 1(c)(1), p. 2
+:END:
+#+begin_quote
+The appellant’s brief is due no later than thirty days after
+the date the record is filed with the court.
+#+end_quote
+The appellant's brief is due no later than 30 days after the record is filed.
+
+** Appellee/cross-appellant's brief due within thirty days after appellant's brief
+:PROPERTIES:
+:RULE_ID: appellee-cross-appellant-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Rule 1(c)(2), p. 2
+:END:
+#+begin_quote
+The appellee/cross-appellant’s brief is due no later than
+thirty days after the date the appellant’s brief is filed.
+#+end_quote
+The appellee/cross-appellant's brief is due within 30 days after the appellant's brief.
+
+** Appellant reply/cross-appellee's brief due within thirty days
+:PROPERTIES:
+:RULE_ID: appellant-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:LOCATOR: Rule 1(c)(3), p. 2
+:END:
+#+begin_quote
+thirty days after the date
+#+end_quote
+The appellant's reply/cross-appellee brief is due within 30 days after the appellee/cross-appellant brief.
+
+** Cross-appellant's reply brief due within twenty days
+:PROPERTIES:
+:RULE_ID: cross-appellant-reply-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 20
+:UNIT: days
+:LOCATOR: Rule 1(c)(4), p. 2
+:END:
+#+begin_quote
+The cross-appellant’s reply brief is due twenty days after
+the date the cross-appellee’s brief is filed.
+#+end_quote
+The cross-appellant's reply brief is due within 20 days after the cross-appellee's brief.
+
+** Court may alter cross-appeal requirements
+:PROPERTIES:
+:RULE_ID: court-may-change-cross-appeal-rules
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Rule 1(e), p. 2
+:END:
+#+begin_quote
+The court may change the requirements of this rule on its own motion or motion of any party to the appeal.
+#+end_quote
+The court may change the rule's requirements on its own motion or on a party's motion.
+
+** Temporary relief in original proceeding requires separate compliant motion
+:PROPERTIES:
+:RULE_ID: temporary-relief-motion
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: appellate
+:CONDITION: temporary relief requested in original proceeding
+:MODIFIES: Tex. R. App. P. 52.10
+:LOCATOR: Rule 2, p. 3
+:END:
+#+begin_quote
+If temporary relief is requested in an original proceeding, a separate motion
+must be filed. The motion must comply with the requirements of Rule 52.10 of the
+Texas Rules of Appellate Procedure.
+#+end_quote
+A request for temporary relief in an original proceeding must be made in a separate motion complying with Rule 52.10.
+
+** Appellant's brief and relator's petition should identify trial judges
+:PROPERTIES:
+:RULE_ID: identify-trial-judges
+:TOPIC: other
+:PROPOSED_TOPIC: appellate-filing-content
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: appellate
+:LOCATOR: Rule 3, p. 3
+:END:
+#+begin_quote
+In addition to the requirement of Rules 38.1(a) and 52. 3 of the Texas Rules
+of Appellate Procedure that the brief give a complete list of all parties and the
+names and addresses of counsel, the appellant’s brief and the relator’s petition
+_ should include the identity of all trial judges, including visiting judges, presiding in
+the case below.
+#+end_quote
+An appellant's brief or relator's petition should identify every trial judge, including visiting judges.
 
 * Verification

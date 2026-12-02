@@ -17,14 +17,63 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty and the document cannot be read from text.txt.
+The order directs the Clerk to collect filing fees when documents are presented, absent a specific exemption. It also directs the Clerk to write off fees when a cause is dismissed or relief is denied or dismissed for failure to pay.
 
 * Rules
+** Clerk must collect filing fees at presentation absent exemption
+:PROPERTIES:
+:RULE_ID: collect-fees-at-filing
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: absent a specific exemption
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Absent a specific exemption, the Clerk of the Court must collect filing fees at the time a document is presented for filing.
+#+end_quote
+The Clerk collects filing fees when a document is presented unless a specific exemption applies.
+
+** Clerk must write off unpaid fees when cause dismissed for nonpayment
+:PROPERTIES:
+:RULE_ID: write-off-dismissed-cause-fees
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: cause dismissed for failure to pay fees
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+If any cause is dismissed for the failure to pay any fees in this Court, we suspend the
+above referenced rule and order the Clerk to write off all unpaid filing fees that are owed in
+the case.
+#+end_quote
+When a cause is dismissed for nonpayment, the Clerk writes off all unpaid filing fees owed in the case.
+
+** Clerk must write off fees for relief denied or dismissed for nonpayment
+:PROPERTIES:
+:RULE_ID: write-off-denied-relief-fees
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: relief denied or request dismissed for failure to pay fee
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Further, if any relief is denied or any request dismissed for the failure to pay any fee in this Court, we suspend the above referenced rule and order the Clerk to write off the unpaid fees for the relief that is denied, or relief requested that is dismissed, for the failure to pay the required fee.
+#+end_quote
+The Clerk writes off unpaid fees attributable to relief denied or a request dismissed for nonpayment.
 
 * Verification
