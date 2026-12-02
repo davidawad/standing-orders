@@ -17,14 +17,316 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains no readable text, so the practice requirements cannot be recovered without OCR.
+The judge requires motions for court communications, proposed orders, and early conferral on routine or discovery issues. The order sets page limits and conference requirements for civil cases, along with trial attendance and availability expectations. In criminal cases, counsel must confer before seeking pretrial-motion extensions, include Speedy Trial Act language in proposed orders, and request a hearing on PSI objections if one is needed.
 
 * Rules
+** Communications with the court must be by motion with a proposed order; counsel should not send letters
+:PROPERTIES:
+:RULE_ID: court-communication-method
+:TOPIC: communications-with-chambers
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § I.A
+:END:
+#+begin_quote
+Except as set forth at Section IT.B below, communication with the Court shall be in the form of motions, accompanied by proposed orders specifying the relief requested.
+#+end_quote
+Use a motion and proposed order for court communications, and do not send correspondence unless the court requests or approves it.
+
+** Emergency or time-sensitive submissions require immediate emailed courtesy copies after filing
+:PROPERTIES:
+:RULE_ID: urgent-courtesy-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: emergency or time-sensitive submission
+:LOCATOR: § I.C
+:END:
+#+begin_quote
+Counsel shall provide chambers with electronic courtesy copies of emergency or time sensitive submissions by email to the Career Law Clerk at Rebecca_McBride@pawd.uscourts.gov and the Deputy Clerk at Elizabeth_Abbott@pawd.uscourts.gov immediately after filing on the CM/ECF System.
+#+end_quote
+Email chambers a copy immediately after filing an emergency or time-sensitive submission.
+
+** A civil motion must state requested relief, grounds, and whether other parties' positions were solicited
+:PROPERTIES:
+:RULE_ID: civil-motion-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.A
+:END:
+#+begin_quote
+A motion should consist of a document setting forth, in a short and plain statement, the specific relief sought, the factual and legal grounds for the relief sought, and shall affirmatively state whether the motion has been discussed with all other parties, and their position as to the relief sought.
+#+end_quote
+State the requested relief, factual and legal grounds, and whether the motion was discussed with all parties and their positions.
+
+** A proposed order stating specific relief must be filed as a separate attachment
+:PROPERTIES:
+:RULE_ID: civil-motion-proposed-order
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:CASE_TYPES: civil
+:LOCATOR: § II.A
+:END:
+#+begin_quote
+A proposed order setting forth the specific relief requested shall be filed as a separate attachment.
+#+end_quote
+File a separate proposed order that specifies the relief sought; a general order is insufficient.
+
+** Counsel for routine motions must seek opposing counsel's consent and state whether it was obtained
+:PROPERTIES:
+:RULE_ID: routine-motion-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: routine motion, including amendment, extension, or continuance
+:LOCATOR: § II.A
+:END:
+#+begin_quote
+For routine motions (including motions for leave to amend the pleadings, extensions of time, or continuances), counsel for movant must confer with opposing counsel to obtain consent, and state in the motion whether consent was obtained.
+#+end_quote
+Confer to seek consent and report whether it was obtained.
+
+** Briefs may not be filed for extension or continuance motions
+:PROPERTIES:
+:RULE_ID: no-extension-continuance-brief
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: motion for extension of time or continuance
+:LOCATOR: § II.B
+:END:
+#+begin_quote
+No briefs should be filed for motions for extension of time and motions for continuance.
+#+end_quote
+Do not file a brief with an extension or continuance motion.
+
+** Discovery-dispute briefs may not be filed unless the court directs after a telephonic status conference
+:PROPERTIES:
+:RULE_ID: no-discovery-dispute-brief
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: unless court directs after telephonic status conference
+:LOCATOR: § II.B
+:END:
+#+begin_quote
+No briefs should be filed regarding discovery disputes unless directed otherwise by the Court after a telephonic status conference.
+#+end_quote
+Do not file discovery-dispute briefs unless the court directs otherwise after the conference.
+
+** Supporting and opposing briefs on dispositive motions are limited to twenty pages
+:PROPERTIES:
+:RULE_ID: dispositive-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 20
+:UNIT: pages
+:CONDITION: excluding tables
+:LOCATOR: § II.B
+:END:
+#+begin_quote
+Briefs in support of and opposing dispositive motions should not exceed twenty (20) pages, excluding tables.
+#+end_quote
+Dispositive-motion briefs are limited to twenty pages, not counting tables.
+
+** Supporting and opposing briefs on other motions are limited to ten pages absent leave
+:PROPERTIES:
+:RULE_ID: other-motion-brief-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief
+:CASE_TYPES: civil
+:VALUE: 10
+:UNIT: pages
+:CONDITION: absent leave of court; excluding any tables as applicable
+:LOCATOR: § II.B
+:END:
+#+begin_quote
+Briefs in support of and opposing all other motions should not exceed ten (10) pages, absent leave of Court.
+#+end_quote
+Other motion briefs are limited to ten pages unless the court grants leave.
+
+** Replies on dispositive motions are limited to fifteen pages
+:PROPERTIES:
+:RULE_ID: dispositive-reply-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: pages
+:LOCATOR: § II.B
+:END:
+#+begin_quote
+Reply briefs as to dispositive motions should not exceed fifteen (15) pages
+#+end_quote
+Replies on dispositive motions may not exceed fifteen pages.
+
+** Replies on other motions are limited to five pages
+:PROPERTIES:
+:RULE_ID: other-motion-reply-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: pages
+:LOCATOR: § II.B
+:END:
+#+begin_quote
+and as to all other motions they should not exceed five (5) pages.
+#+end_quote
+Replies on all other motions may not exceed five pages.
+
+** Parties seeking oral argument must confer and submit a joint motion explaining its value
+:PROPERTIES:
+:RULE_ID: oral-argument-request
+:TOPIC: oral-argument
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: § II.C
+:END:
+#+begin_quote
+After doing so, the parties may request oral argument from the Court through a joint motion explaining why oral argument would be of assistance to the Court and the parties.
+#+end_quote
+After conferring, submit a joint motion explaining how argument would help the court and parties.
+
+** Parties must confer in good faith before raising a discovery dispute
+:PROPERTIES:
+:RULE_ID: discovery-dispute-conferral
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-letter
+:CASE_TYPES: civil
+:LOCATOR: § III.A
+:END:
+#+begin_quote
+If a discovery dispute cannot be resolved after the parties have conferred in good faith, the parties should jointly contact chambers via email to the Deputy Clerk at Elizabeth_Abbott@pawd.uscourts.gov to schedule a telephonic status conference to discuss the dispute.
+#+end_quote
+Confer in good faith, then jointly ask chambers to schedule a telephonic status conference if unresolved.
+
+** No discovery motion may be filed before the status conference absent a certified emergency
+:PROPERTIES:
+:RULE_ID: discovery-motion-before-conference
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:CONDITION: before conference; except emergency certified by counsel
+:LOCATOR: § III.A
+:END:
+#+begin_quote
+No discovery related motions are to be filed until after the conference except in cases of emergency as certified by counsel pursuant to their professional obligations of candor toward the Court.
+#+end_quote
+Wait until after the conference to file a discovery motion unless counsel certifies an emergency.
+
+** Before the initial case-management conference, parties must meet and confer and file the Rule 26(f) report and completed ADR stipulation
+:PROPERTIES:
+:RULE_ID: icmc-filings
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: before initial case-management conference
+:LOCATOR: § III.B
+:END:
+#+begin_quote
+Prior to the conference, the parties are expected to meet and confer and file the report pursuant to Fed. R. Civ. P. 26(f). The parties must also file a full completed Stipulation Selecting ADR Process prior to the ICMC.
+#+end_quote
+File the Rule 26(f) report and completed ADR-process stipulation before the ICMC.
+
+** A post-discovery status conference will occur within thirty days after discovery closes
+:PROPERTIES:
+:RULE_ID: post-discovery-conference-deadline
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:ANCHOR: discovery-cutoff
+:RELATION: after
+:LOCATOR: § III.C
+:END:
+#+begin_quote
+A Post-Discovery Status Conference will be held no more than thirty (30) days after the close of discovery.
+#+end_quote
+The court holds the post-discovery conference within thirty days after discovery closes.
+
+** All participating trial counsel must attend the final pretrial/settlement conference
+:PROPERTIES:
+:RULE_ID: final-conference-counsel-attendance
+:TOPIC: pretrial-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: pretrial-conference
+:CASE_TYPES: civil
+:LOCATOR: § III.D
+:END:
+#+begin_quote
+All participating trial counsel must attend.
+#+end_quote
+Trial counsel who will participate must attend the final conference.
+
+** Criminal pretrial-extension motions require conferral, a consent statement, and Speedy Trial Act language in the proposed order
+:PROPERTIES:
+:RULE_ID: criminal-extension-motion
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief proposed-order
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases
+:END:
+#+begin_quote
+Prior to requesting an extension of time to file pretrial motions, counsel for the moving party must confer with opposing counsel to obtain consent, and state in the motion whether consent was obtained.
+#+end_quote
+Before seeking more time for pretrial motions, confer and say whether consent was obtained; include appropriate Speedy Trial Act exclusion language in the proposed order.
+
+** Counsel must request a hearing on objections to the presentence report if one is desired
+:PROPERTIES:
+:RULE_ID: psi-objections-hearing-request
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: Criminal Cases
+:END:
+#+begin_quote
+The Court does not hold a hearing regarding Objections to the Presentence Investigation Report prior to the sentencing hearing unless specifically requested by counsel.
+#+end_quote
+The court will not hold a PSI-objection hearing unless counsel specifically asks for one.
 
 * Verification
