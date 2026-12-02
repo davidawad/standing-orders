@@ -17,15 +17,77 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text contains only page-break characters and does not expose the order’s text. The order requires OCR before its practice requirements can be identified.
+The DUI sentencing guidelines are advisory and provide a consistent framework for offense levels, alcohol-related history, and recommended penalties. They identify aggravating and mitigating factors and summarize statutory mandatory minimum jail terms for high-BAC offenses.
 
 * Rules
+** Calculate DUI offense level from listed offense conduct
+:PROPERTIES:
+:RULE_ID: dui-offense-level
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § I.1, pp. 2-3
+:END:
+#+begin_quote
+Base Offense Level: 2
+#+end_quote
+The advisory calculation starts at offense level 2, then adjusts for BAC of .17 or higher, flight or resisting arrest, property damage, or physical injury; a BAC of .08 or lower reduces one level.
 
+** Reduce level for responsibility and voluntary treatment
+:PROPERTIES:
+:RULE_ID: dui-responsibility-treatment
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § I.2, p. 3
+:END:
+#+begin_quote
+Subtract 1 level, if the defendant accepts responsibility for his/her
+offense conduct, including the true admission of alcohol consumption
+and impaired ability to drive
+#+end_quote
+The advisory calculation reduces one level for accepting responsibility, including admitting consumption and impaired driving; it allows another level reduction when the defendant voluntarily seeks treatment before sentencing.
+
+** Count prior alcohol-related convictions within 10 years
+:PROPERTIES:
+:RULE_ID: dui-prior-convictions
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: § II, p. 3
+:END:
+#+begin_quote
+Assess 2 points for each prior alcohol related driving conviction that occurred
+within 10 years of the date of the instant offense
+#+end_quote
+The guideline assigns two history points to each prior alcohol-related driving conviction within 10 years of the current offense and one point for prior treatment intervention.
+
+** Consider mandatory minimum jail terms for high-BAC offenses
+:PROPERTIES:
+:RULE_ID: dui-high-bac-minimums
+:TOPIC: sentencing
+:MODALITY: informs
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:CONDITION: BAC .17 or greater
+:LOCATOR: § V, p. 5
+:END:
+#+begin_quote
+The statute requires certain mandatory minimum jail sentences for offenders who are tested as possessing a BAC of .17 or higher.
+#+end_quote
+The guidelines note statutory minimum jail terms for high-BAC offenses, ranging from three days for a first offense to 120 days for a fourth or later offense within six years.
 
 * Verification

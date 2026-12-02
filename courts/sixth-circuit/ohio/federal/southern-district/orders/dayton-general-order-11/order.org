@@ -17,15 +17,122 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text contains only page-break characters and does not expose the order’s text. The order requires OCR before its practice requirements can be identified.
+The order establishes briefing deadlines for Social Security appeals. The Commissioner answers within 60 days after service is completed; the plaintiff then files a statement of specific errors, followed by the Commissioner’s opposition and an optional reply. The order also addresses extensions and briefing after remand.
 
 * Rules
+** Commissioner answer and administrative record due within 60 days
+:PROPERTIES:
+:RULE_ID: ss-answer-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The Commissioner shall file and serve an answer and a certified copy of the administrative record not later than sixty days after completion of service of process.
+#+end_quote
+The Commissioner must file and serve an answer and certified administrative record within 60 days after service is completed.
 
+** Plaintiff statement of specific errors due within 60 days after answer
+:PROPERTIES:
+:RULE_ID: ss-specific-errors
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Not later than sixty days of service of the answer, the plaintiff shall file and serve a statement of specific errors upon which the plaintiff seeks reversal or remand.
+#+end_quote
+Within 60 days after service of the answer, the plaintiff files and serves a detailed statement of specific errors with record references and supporting law.
 
+** Commissioner opposition due within 45 days
+:PROPERTIES:
+:RULE_ID: ss-opposition
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: opposition-brief
+:VALUE: 45
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+Not later than forty-five days after service of the statement of specific errors,
+#+end_quote
+The Commissioner must file and serve an opposition memorandum within 45 days after service of the statement of errors.
+
+** Plaintiff reply due within 21 days and may not add errors
+:PROPERTIES:
+:RULE_ID: ss-reply
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: reply-memorandum
+:VALUE: 21
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+Plaintiff may file and serve a reply memorandum not later than twenty-one days after service of the Commissioner's memorandum in opposition.
+#+end_quote
+The plaintiff may reply within 21 days after service of the opposition; the reply may not introduce new allegations of error.
+
+** Extensions based on conclusory grounds are discouraged
+:PROPERTIES:
+:RULE_ID: ss-extension-requests
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+The practice of seeking lengthy (e.g., thirty days) extensions of time on conclusory grounds (e.g., "heavy caseload") is strongly discouraged.
+#+end_quote
+The Court discourages lengthy extension requests on conclusory grounds and will deny requests that do not comply with the local rule.
+
+** Notify Court within 14 days if plaintiff accepts remand decision
+:PROPERTIES:
+:RULE_ID: ss-remand-acceptance-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: ¶ 10, p. 3
+:END:
+#+begin_quote
+plaintiff's counsel shall, within fourteen days of receipt of the Commissioner's new decision, notify the chambers of the Magistrate Judge to whom the case is assigned that the plaintiff accepts the new decision and the plaintiff does not seek further judicial review.
+#+end_quote
+If the plaintiff accepts the Commissioner’s decision after remand and will not seek further review, counsel must notify the assigned magistrate judge within 14 days.
+
+* Verification
 * Verification
