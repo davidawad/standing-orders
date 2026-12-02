@@ -17,15 +17,53 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The text extraction is empty and does not expose the order’s filing procedures.
-OCR or a readable source copy is needed before its requirements can be extracted.
+The rule assigns civil actions to a division based on where a defendant resides, where substantial events or property are located, or, if neither basis applies, where a plaintiff resides. It does not create a right to a particular venue, and the Court may transfer an action to another division in its discretion.
 
 * Rules
+** Plaintiff must file civil action in division meeting listed venue criteria
+:PROPERTIES:
+:RULE_ID: divisional-filing-venue
+:TOPIC: other
+:PROPOSED_TOPIC: divisional-venue
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: LR 3.1.2(b), p. 2
+:END:
+#+begin_quote
+Unless federal law provides otherwise, a plaintiff shall file a
+civil action or proceeding (1) in a division in which a defendant resides; or
+(2) a division in which a substantial part of the events or omissions giving rise to
+the claim occurred, or a substantial part of property that is the subject of the action
+is situated; or (3) if neither (1) nor (2) applies, a division in which a plaintiff
+resides.
+#+end_quote
+Unless federal law provides otherwise, the plaintiff must file in a division tied to a defendant's residence, substantial events or property, or, if neither applies, the plaintiff's residence.
+
+** Court may transfer civil action to another division
+:PROPERTIES:
+:RULE_ID: transfer-between-divisions
+:TOPIC: other
+:PROPOSED_TOPIC: divisional-venue
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: LR 3.1.2(c), p. 2
+:END:
+#+begin_quote
+The Court may, however, in its sole discretion, transfer any civil action or
+proceeding from the division in which it is pending to any other division for any
+reason, including the convenience of the Court, parties, or witnesses, or in the
+interest of justice.
+#+end_quote
+The Court may transfer an action to any division for any reason, including convenience or the interest of justice.
 
 * Verification
