@@ -17,15 +17,50 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The scanned source has no usable text extraction in text.txt. OCR is needed before its requirements can be reliably extracted.
+The order permits the Clerk to inspect only the custodian affidavit in unopened subpoenaed-record envelopes and then reseal them. Original records are returned; copies are destroyed, subject to listed case exclusions.
 
 * Rules
+
+** Clerk retrieves affidavit only and reseals envelope
+:PROPERTIES:
+:RULE_ID: clerk-affidavit-review
+:TOPIC: other
+:PROPOSED_TOPIC: subpoenaed-records
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Order
+:END:
+#+begin_quote
+The Clerk shall retrieve the Affidavit only and will not review
+the records themselves. After retrieving the Affidavit, the Clerk shall reseal the envelope.
+#+end_quote
+The Clerk reviews only the custodian affidavit and reseals the envelope.
+
+** Return original records and destroy copies
+:PROPERTIES:
+:RULE_ID: originals-returned-copies-destroyed
+:TOPIC: other
+:PROPOSED_TOPIC: subpoenaed-records
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: unless case is pending appeal, involves murder, is death-eligible, or has a life sentence
+:LOCATOR: Order
+:END:
+#+begin_quote
+Pursuant to Evidence Code 1560(d), records determined to be original documents shall be
+returned to the person or entity from whom received, and records determined to be copies shall
+be destroyed.
+#+end_quote
+The Clerk returns originals to their source and destroys copies in cases covered by the order.
 
 * Verification

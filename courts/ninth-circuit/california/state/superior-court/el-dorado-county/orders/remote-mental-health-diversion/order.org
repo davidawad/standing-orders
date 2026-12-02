@@ -17,15 +17,71 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The scanned source has no usable text extraction in text.txt. OCR is needed before its requirements can be reliably extracted.
+The order directs how non-court records and transferred or old civil case records may be identified, transferred, dismissed, retained, and destroyed.
 
 * Rules
+
+** Return transfer request within 30 days to prevent destruction
+:PROPERTIES:
+:RULE_ID: record-transfer-request
+:TOPIC: other
+:PROPOSED_TOPIC: record-retention
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: non-court record/item identified as belonging to owner
+:LOCATOR: Non-Court Records
+:END:
+#+begin_quote
+If no Request for Transfer form is returned within 30
+days of mailing, the Court will destroy the records or items pursuant to Government Code
+section 68153.
+#+end_quote
+An owner returns a transfer request within 30 days of notice to prevent destruction of identified non-court records or items.
+
+** Transferred civil cases may be destroyed after one year
+:PROPERTIES:
+:RULE_ID: transferred-case-retention
+:TOPIC: other
+:PROPOSED_TOPIC: record-retention
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: case transferred to another county and not disposed of
+:LOCATOR: Civil Cases with Jurisdictional Transfer
+:END:
+#+begin_quote
+Any civil case filed with the El Dorado Superior Court that has not been disposed of by this Court due to transfer to
+another county may be destroyed after a period of one year from the date of transfer pursuant to Government Code
+section 68153.
+#+end_quote
+The court may destroy a transferred civil case one year after transfer if it has not been disposed of.
+
+** Pre-2011 civil cases may be dismissed without notice and retained one year
+:PROPERTIES:
+:RULE_ID: old-case-dismissal
+:TOPIC: other
+:PROPOSED_TOPIC: record-retention
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: case filed before 2011 with no disposition
+:LOCATOR: Civil Cases Filed Prior to 2011
+:END:
+#+begin_quote
+Any civil case filed with the El Dorado Superior Court prior to 2011 that has not been disposed of may be dismissed
+pursuant to Code of Civil Procedure sections 583.410 and 583.420. Due to the age of the records, the Court finds the
+parties cannot with reasonable diligence be given notice of the dismissal.
+#+end_quote
+The court may dismiss undisposed civil cases filed before 2011 without notice and retain the dismissed record for one year.
 
 * Verification
