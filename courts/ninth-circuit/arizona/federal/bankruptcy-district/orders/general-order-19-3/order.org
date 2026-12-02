@@ -17,12 +17,51 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+When a debtor owes an unpaid filing fee from a prior case and files a new case without paying its full filing fee, an order requires payment of the new fee within 14 days. The case is dismissed without further notice if payment is late.
 
 * Rules
+** Pay new case filing fee within 14 days when prior fee remains unpaid
+:PROPERTIES:
+:RULE_ID: filing-fee-prior-case-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: filing-fees
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:CONDITION: debtor owes filing fee from prior case and filed new case without paying full filing fee
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+if a debtor
+files a case without paying the full filing fee and the debtor owes a filing fee from a prior case, then
+an order will be entered requiring the debtor to pay the new case filing fee in full within fourteen (14)
+days of the entry of that order
+#+end_quote
+Pay the full new-case filing fee within 14 days after entry of the order.
+** Untimely payment results in dismissal without further notice
+:PROPERTIES:
+:RULE_ID: late-filing-fee-dismissal
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: required payment not made timely
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+if said payment is not timely made, the debtor’s case will be dismissed without further notice.
+#+end_quote
+The case is dismissed without further notice if payment is late.
+
+
 * Verification
