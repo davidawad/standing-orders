@@ -17,15 +17,115 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text is unreadable, so the order’s practice requirements could not be extracted.
-
+The order requires attorneys to open miscellaneous civil actions electronically, generally using PDF-A documents and online fee payment. It identifies cases that must be opened on paper, provides five-day cure and reopening procedures for deficiencies, and requires court permission for any party unable to use ECF.
 
 * Rules
+** Commence miscellaneous civil actions electronically
+:PROPERTIES:
+:RULE_ID: misc-case-ecf-opening
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+attorneys seeking to commence a miscellaneous civil action must do so electronically through the ECF system.
+#+end_quote
+Attorneys must commence miscellaneous civil actions through ECF, except for cases listed as paper filings.
 
+** File opening documents in PDF-A and pay filing fee online
+:PROPERTIES:
+:RULE_ID: misc-case-opening-documents
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+All documents required to open the action shall be filed electronically in PDF-A format.
+#+end_quote
+File all opening documents electronically in PDF-A; pay any required fee online by credit card during case opening.
+
+** File specified miscellaneous matters on paper
+:PROPERTIES:
+:RULE_ID: misc-case-paper-exceptions
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: action includes specified emergency/sealed papers or is commenced pro se
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+The following cases may not be commenced on-line through the ECF system and must be filed
+
+in the traditional manner, on paper:
+#+end_quote
+Actions including an order to show cause, TRO, stipulation and order, or sealed documents, and actions commenced pro se must be opened on paper.
+
+** Cure specified ECF deficiencies within 5 calendar days
+:PROPERTIES:
+:RULE_ID: misc-case-deficiency-cure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 5
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: within
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+unless the deficiency is corrected within five (5) calendar days of electronic transmission by the Clerk of a Notice of Deficient Filing:
+#+end_quote
+Correct a missing, wrong, or illegible initiating document or unpaid fee within five calendar days of the Clerk’s deficiency notice to avoid administrative closure.
+
+** Seek reopening electronically within 60 days; later by motion
+:PROPERTIES:
+:RULE_ID: misc-case-reopen
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: within
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Where a new miscellaneous civil action is administratively closed for a reason listed above and the party cures the deficiency within 60 days of the case closing, the party should seek to reopen the case by electronically filing a Notice of Application to Reopen Case through the ECF system.
+#+end_quote
+After curing the deficiency, seek electronic reopening within 60 days of closure; after 60 days, proceed by motion.
+
+** Obtain permission for paper case opening when unable to use ECF
+:PROPERTIES:
+:RULE_ID: misc-case-paper-permission
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Any party unable to comply with the requirement for electronically commencing a miscellaneous civil action through the ECF system must seek permission of the Court to file in the traditional manner, on paper.
+#+end_quote
+A party unable to open the action electronically must seek the Court’s permission to file on paper.
+
+* Verification
 * Verification

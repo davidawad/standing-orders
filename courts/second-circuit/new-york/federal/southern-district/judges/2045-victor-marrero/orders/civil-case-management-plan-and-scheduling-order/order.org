@@ -17,17 +17,144 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
-:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
+:VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted document text is blank and unreadable, so no practice rule could be extracted.
+This plan sets the parties’ pretrial schedule, including initial disclosures, discovery, settlement, and case-management milestones. It allows certain interim deadline extensions by consent only when the court-ordered discovery completion date remains achievable. It requires post-discovery settlement discussion and directs how trial submissions and summary-judgment timing work.
 
 * Rules
+** Initial disclosures within 14 days after Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: initial-disclosures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: case-management-conference
+:VALUE: 14
+:UNIT: days
+:ANCHOR: case-management-conference
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+Initial disclosure pursuant to Fed. R. Civ. P. 26(a)(1) to be completed within fourteen (14) days of the date of the parties’ conference pursuant to Rule 26(f)
+#+end_quote
+Complete Rule 26(a)(1) initial disclosures within 14 days of the parties’ Rule 26(f) conference.
 
+** Complete fact discovery within the court-set period
+:PROPERTIES:
+:RULE_ID: fact-discovery-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+All fact discovery is to be completed either:
+#+end_quote
+Complete fact discovery by the date entered in the order. The form provides a 120-day default and allows a longer period with court approval for unique complexity or exceptional circumstances.
 
+** Extend interim discovery deadlines only by consent and within the completion date
+:PROPERTIES:
+:RULE_ID: interim-deadline-extensions
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: parties are certain the court-ordered discovery completion date can still be met
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+The following interim deadlines may be extended by the parties on consent without application to the Court, provided the parties are certain that they can still meet the discovery completion date ordered by the Court.
+#+end_quote
+The parties may extend the listed interim deadlines by consent without applying to the Court only if they can still meet the court-ordered discovery completion date.
+
+** Follow deposition sequencing requirements
+:PROPERTIES:
+:RULE_ID: deposition-sequencing
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5(c)(i)-(iii), p. 1
+:END:
+#+begin_quote
+Unless the parties agree or the Court so orders, depositions are not to be held until all parties have responded to initial requests for document production.
+#+end_quote
+Unless the parties agree or the Court orders otherwise, depositions follow responses to initial document requests; party depositions proceed during the same period, and nonparty depositions follow when possible.
+
+** Complete expert discovery by the set deadline
+:PROPERTIES:
+:RULE_ID: expert-discovery-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: discovery-cutoff
+:CASE_TYPES: civil
+:LOCATOR: ¶ 6, p. 1
+:END:
+#+begin_quote
+All expert discovery (ordinarily conducted following the completion of fact discovery) including parties’ expert reports and depositions, witness lists and identification of documents pursuant to Fed. R. Civ. P. 26(a)(2), (3) and 35(b), is to be completed by:
+#+end_quote
+Complete expert discovery, including reports and depositions, by the date set in the schedule.
+
+** Meet for settlement after discovery
+:PROPERTIES:
+:RULE_ID: post-discovery-settlement-meeting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:VALUE: 1
+:UNIT: hours
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+Following all discovery, all counsel must meet for at least one hour to discuss settlement, such conference to be held by not later than
+#+end_quote
+After discovery, counsel must meet for at least one hour to discuss settlement by the deadline set in the order.
+
+** File jury trial proposals with Joint Pretrial Order
+:PROPERTIES:
+:RULE_ID: jury-trial-proposals
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: civil
+:CONDITION: jury trial
+:LOCATOR: ¶ 11, p. 2
+:END:
+#+begin_quote
+If this action is to be tried before a jury, proposed voir dire and jury instructions shall be filed with the Joint Pretrial Order.
+#+end_quote
+For a jury trial, file proposed voir dire and jury instructions with the Joint Pretrial Order.
+
+** Do not serve summary judgment motion after Joint Pretrial Order deadline
+:PROPERTIES:
+:RULE_ID: summary-judgment-cutoff
+:TOPIC: summary-judgment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 11, p. 2
+:END:
+#+begin_quote
+No motion for summary judgment shall be served after the deadline fixed for the Joint Pretrial Order.
+#+end_quote
+Do not serve a summary judgment motion after the Joint Pretrial Order deadline.
+
+* Verification
 * Verification
 - missing: ¶¶1–3, p. 1: record jury-trial status, set the date for joinder, and set the period during which amendments may be filed without leave.
 - missing: ¶4–6, p. 1: complete initial disclosures within 14 days after the Rule 26(f) conference; set the fact-discovery deadlines and comply with party-consent extension conditions, including the deposition sequencing rules.

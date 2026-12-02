@@ -17,15 +17,81 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text is unreadable, so the order’s practice requirements could not be extracted.
-
+The order sets the answer and dispositive-motion schedule in Social Security cases. It distinguishes counseled and pro se plaintiffs and sets page limits for supporting and opposing memoranda.
 
 * Rules
+** Defendant response to complaint
+:PROPERTIES:
+:RULE_ID: social-security-answer-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:VALUE: 90
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: within
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+in all Social Security cases hereafter filed under 42 U.S.C. § 405(g) and 42 U.S.C. § 1383(c) (3), the defendant shall within 90 days after service file the certified transcript of administrative proceedings, which shall constitute the defendant’s answer, or otherwise move against the complaint;
+#+end_quote
+Within 90 days after service, the defendant must file the certified administrative transcript as its answer or otherwise move against the complaint.
 
+** Counseled plaintiff motion and briefing schedule
+:PROPERTIES:
+:RULE_ID: counseled-ss-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+in cases where the plaintiff is represented by counsel, the plaintiff shall file a motion for judgment on the pleadings within 60 days of the date on which the defendant files the certified transcript of the administrative proceedings
+#+end_quote
+A counseled plaintiff moves within 60 days after the transcript is filed; the defendant responds within 60 days after the plaintiff’s submission, and the plaintiff may reply within 21 days after service of the response.
+
+** Pro se plaintiff briefing schedule
+:PROPERTIES:
+:RULE_ID: pro-se-ss-briefing
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:CONDITION: plaintiff appears pro se or with pro bono counsel
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+in cases where the plaintiff is appearing pro se,* the defendant shall file its motion for judgment on the pleadings within 60 days of the date on which the certified transcript of administrative proceedings have been filed.
+#+end_quote
+For a pro se plaintiff (including pro bono representation), the defendant moves within 60 days after filing the transcript; the plaintiff responds within 60 days, and the defendant may reply within 21 days.
+
+** Dispositive motion page limits
+:PROPERTIES:
+:RULE_ID: social-security-page-limits
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 25
+:UNIT: pages
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+memoranda in support of or in opposition to any dispositive motion filed under this Standing Order shall not exceed 25 pages in length and reply memoranda shall not exceed 10 pages in length.
+#+end_quote
+Supporting and opposing memoranda are limited to 25 pages and replies to 10 pages. A party seeking more pages must apply at least seven days before the filing deadline.
+
+* Verification
 * Verification
