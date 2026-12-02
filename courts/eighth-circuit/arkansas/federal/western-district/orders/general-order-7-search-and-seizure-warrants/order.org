@@ -17,14 +17,91 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains no readable operative text; OCR is needed before the requirements can be extracted. This order has no extractable practice rules in the available text.
+Search-warrant applications and related documents are filed in sealed criminal miscellaneous cases and remain sealed through warrant execution. After execution, the government must move within seven days to keep material sealed, and sealing orders expire after 60 days or a related charging instrument unless extended; the order also provides a way to challenge sealing.
 
 * Rules
+** Warrant documents filed in sealed miscellaneous case
+:PROPERTIES:
+:RULE_ID: warrant-sealed-filing
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: General Order
+:END:
+#+begin_quote
+When a District Judge or Magistrate Judge issues a warrant, the warrant and all related
+documents will be filed by the District Court Clerk in a sealed criminal miscellaneous case.
+#+end_quote
+The clerk files warrant materials in a sealed miscellaneous case.
+
+** Officer return due within 10 days after execution period ends
+:PROPERTIES:
+:RULE_ID: warrant-return-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: General Order
+:END:
+#+begin_quote
+The officer executing the warrant will have ten (10) days from expiration of the time
+specified in the warrant for its execution
+#+end_quote
+Return the executed warrant and inventory, or the unexecuted warrant, within ten days.
+
+** Government motion to retain seal due within seven days
+:PROPERTIES:
+:RULE_ID: warrant-seal-motion-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: General Order
+:END:
+#+begin_quote
+the United States must submit a motion to seal to the District
+#+end_quote
+File a motion to keep executed-warrant material sealed within seven days.
+
+** Sealing order expires after 60 days or related charge
+:PROPERTIES:
+:RULE_ID: warrant-seal-expiration
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: General Order
+:END:
+#+begin_quote
+Any order granting a motion to seal will automatically expire within sixty (60) days
+#+end_quote
+The earlier event ends the seal unless extended on supported motion.
+
+** Challenge sealing by motion with specific grounds
+:PROPERTIES:
+:RULE_ID: warrant-seal-challenge
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: General Order
+:END:
+#+begin_quote
+Any person or other entity seeking to challenge an order to seal must submit a motion to
+the District Court Clerk for filing, stating specific grounds
+#+end_quote
+A challenger must state specific grounds for releasing the sealed documents.
 
 * Verification

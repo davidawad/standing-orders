@@ -17,14 +17,65 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains no readable operative text; OCR is needed before the requirements can be extracted. This order has no extractable practice rules in the available text.
+EAJA attorney-fee awards are capped at $125 per hour, adjusted for cost of living using the CPI-South index. The December index from the prior year sets the maximum for the following year, and compensation is based on the year services were performed.
 
 * Rules
+** EAJA awards capped at statutory hourly rate with CPI adjustment
+:PROPERTIES:
+:RULE_ID: eaja-fee-cap
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-compensation
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+attorney fees awarded under the
+Equal Access to Justice Act (“EAJA”), 28 U.S.C. § 2412, shall be
+limited to the maximum statutory fee of $125 per hour
+#+end_quote
+EAJA fees are limited to $125 per hour as adjusted for cost of living.
+
+** Prior December index sets next year maximum
+:PROPERTIES:
+:RULE_ID: eaja-annual-rate
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-compensation
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+The CPI-South index for December of the preceding year shall
+constitute the maximum hourly rate of EAJA fees
+#+end_quote
+Use the prior December index as the following year’s cap.
+
+** Compensation based on year work performed
+:PROPERTIES:
+:RULE_ID: eaja-work-year
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-compensation
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+Attorneys shall be reasonably compensated for work performed
+in the calendar year in which services were rendered
+#+end_quote
+Compensation is determined for the calendar year services were performed.
 
 * Verification

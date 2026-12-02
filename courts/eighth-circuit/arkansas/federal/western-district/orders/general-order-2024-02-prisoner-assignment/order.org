@@ -17,14 +17,78 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains no readable operative text; OCR is needed before the requirements can be extracted. This order has no extractable practice rules in the available text.
+Specified prisoner civil-rights cases are directly assigned to a magistrate judge. The parties receive consent/reassignment forms and must return them within 21 days after notice, although consent is voluntary; the case goes to a district judge absent consent by all parties.
 
 * Rules
+** Covered prisoner cases directly assigned
+:PROPERTIES:
+:RULE_ID: prisoner-case-assignment
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+The Clerk of Court will assign all cases filed by current or former prisoners pursuant to 42
+U.S.C. § 1983 with nature of suit codes 540, 550, 555, or 560 to the United States
+Magistrate Judge
+#+end_quote
+Covered prisoner § 1983 cases are assigned directly to the magistrate judge.
+
+** Plaintiff returns form within 21 days
+:PROPERTIES:
+:RULE_ID: plaintiff-consent-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+The plaintiff will have twenty-one (21) days
+#+end_quote
+Return the form within 21 days of notice.
+
+** Consent voluntary but form submission mandatory
+:PROPERTIES:
+:RULE_ID: consent-response-mandatory
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+While consent to the assignment of a case to a Magistrate Judge is entirely
+voluntary, submission of the Consent/Reassignment Form, memorializing the
+consent or requesting reassignment to a District Judge is mandatory.
+#+end_quote
+Consent may be declined, but the form must be filed.
+
+** Reassign unless all parties consent
+:PROPERTIES:
+:RULE_ID: prisoner-reassignment
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: General Order
+:END:
+#+begin_quote
+will be reassigned to a District Judge
+if all parties have not consented
+#+end_quote
+Absent unanimous consent, the case is reassigned to a district judge.
 
 * Verification
