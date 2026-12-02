@@ -17,15 +17,189 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The text extraction is empty and does not expose the Chapter 11 reporting
-requirements. OCR or a readable source copy is needed.
+The order governs monthly operating reports for non-small-business, non-Subchapter V Chapter 11 cases through plan confirmation, dismissal, or conversion, and quarterly reports after confirmation. Reports must use the U.S. Trustee's unaltered forms, be filed electronically, and meet the specified deadlines and service lists. Jointly administered debtors file separate reports.
 
 * Rules
+** Debtor in possession or trustee must file monthly reports until specified case endpoint
+:PROPERTIES:
+:RULE_ID: chapter11-monthly-reports
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: Chapter 11 case other than small-business or Subchapter V; until effective confirmed plan or dismissal/conversion
+:LOCATOR: § (a), p. 1
+:END:
+#+begin_quote
+Debtors
+in possession and trustees in cases in which the debtor is not a small business debtor (as
+defined in 11 U.S.C. § 101(51D) or subchapter V debtor (as defined in 11 U.S.C. § 1182)
+must file reports in compliance with this order and any requirements established by the
+United States trustee until the effective date of a confirmed plan, or an order is entered
+dismissing or converting a case to another chapter.
+#+end_quote
+In covered cases, the debtor in possession or trustee must file reports under this order and U.S. Trustee requirements until plan effectiveness, dismissal, or conversion.
+
+** Monthly reports must use unaltered U.S. Trustee form and be filed through CM/ECF
+:PROPERTIES:
+:RULE_ID: monthly-report-form-and-filing
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-reporting
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § (a)(1), p. 1
+:END:
+#+begin_quote
+Monthly operating reports must be filed using the mandatory data-enabled form adopted by the United States trustee, without alteration.
+#+end_quote
+Monthly operating reports must use the U.S. Trustee's unaltered mandatory data-enabled form and be filed through CM/ECF.
+
+** Jointly administered debtors must file separate nonconsolidated monthly reports
+:PROPERTIES:
+:RULE_ID: separate-monthly-reports
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-reporting
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: jointly administered cases
+:LOCATOR: § (a)(2), p. 1
+:END:
+#+begin_quote
+Each debtor in jointly administered cases must file
+separate monthly reports on a non-consolidated and non-consolidating basis
+consistent with any requirements set forth by the United States trustee.
+#+end_quote
+Each debtor in a jointly administered case files a separate, nonconsolidated monthly report consistent with U.S. Trustee requirements.
+
+** Monthly operating report due by 21st of following month
+:PROPERTIES:
+:RULE_ID: monthly-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 21
+:UNIT: days
+:LOCATOR: § (a)(3), p. 1
+:END:
+#+begin_quote
+The report for each month must be filed by no later than the 21st day of the following month.
+#+end_quote
+File each monthly report by the 21st day of the next month.
+
+** Monthly operating report must be served on listed parties when filed
+:PROPERTIES:
+:RULE_ID: monthly-report-service
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-reporting
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § (a)(4), pp. 1-2
+:END:
+#+begin_quote
+At the same time they are filed, monthly operating reports must be served
+#+end_quote
+Serve the monthly report at filing on the U.S. Trustee, official committee, relevant taxing unit, requesting parties in interest, and anyone else ordered served.
+
+** Reorganized debtor or plan administrator must file quarterly reports
+:PROPERTIES:
+:RULE_ID: postconfirmation-reports
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: Chapter 11 case other than small-business or Subchapter V; until final decree, dismissal, or conversion
+:LOCATOR: § (b), p. 2
+:END:
+#+begin_quote
+In all chapter 11 cases other than small business cases or cases proceeding under
+subchapter V, the reorganized debtor or any other party authorized to administer the confirmed plan must file quarterly post-confirmation reports using the appropriate mandatory form until a final decree is entered or the case is dismissed or converted to another chapter.
+#+end_quote
+After confirmation in covered cases, the reorganized debtor or authorized plan administrator files quarterly reports until final decree, dismissal, or conversion.
+
+** Post-confirmation report must use unaltered form and be filed through CM/ECF
+:PROPERTIES:
+:RULE_ID: postconfirmation-report-form
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-reporting
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § (b)(1), p. 2
+:END:
+#+begin_quote
+Post-confirmation reports must be filed using the mandatory data-enabled form adopted by the United States trustee, without alteration.
+#+end_quote
+Use the U.S. Trustee's unaltered mandatory data-enabled form and file through CM/ECF.
+
+** Jointly administered estates must file separate post-confirmation reports
+:PROPERTIES:
+:RULE_ID: separate-postconfirmation-reports
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-reporting
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: jointly administered cases
+:LOCATOR: § (b)(2), p. 2
+:END:
+#+begin_quote
+Each reorganized debtor and any other party
+authorized to administer the confirmed plan in jointly administered cases must file
+separate post-confirmation reports on a non-consolidated and non-consolidating
+basis consistent with any requirements set forth by the United States trustee.
+#+end_quote
+Each debtor or plan administrator in jointly administered cases files a separate nonconsolidated post-confirmation report.
+
+** Quarterly report due by 21st of month after quarter ends
+:PROPERTIES:
+:RULE_ID: postconfirmation-report-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 21
+:UNIT: days
+:LOCATOR: § (b)(3), p. 2
+:END:
+#+begin_quote
+The report for each quarter must be filed by no later than the 21st
+day of the month following the end of the calendar quarter covered by the report.
+#+end_quote
+File each quarterly report by the 21st day of the month after the reported quarter ends.
+
+** Post-confirmation report must be served on listed parties when filed
+:PROPERTIES:
+:RULE_ID: postconfirmation-report-service
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-reporting
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § (b)(4), p. 2
+:END:
+#+begin_quote
+At the same time they are filed, post-confirmation reports must be served
+#+end_quote
+Serve the report when filed on the U.S. Trustee, relevant taxing unit, requesting parties in interest, and anyone else ordered served.
 
 * Verification

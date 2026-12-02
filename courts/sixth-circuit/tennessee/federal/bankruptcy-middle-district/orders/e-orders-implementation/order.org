@@ -17,15 +17,179 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The text extraction contains no readable order text. OCR or a readable copy is
-needed before the e-orders requirements can be extracted.
+The order requires attorneys to submit proposed orders through CM/ECF's E-Orders module unless the Court orders otherwise. It specifies who prepares orders and their approval, formatting, file type, and attachment requirements. CM/ECF users must learn the procedure; the order remains in effect until local rules are revised.
 
 * Rules
+** Proposed orders must be uploaded through CM/ECF E-Orders
+:PROPERTIES:
+:RULE_ID: eorders-upload
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:CONDITION: unless otherwise ordered by Court
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Unless otherwise ordered by the Court, a proposed order must be filed in electronic
+format using the orders module found in CM/ECF (“Bankruptcy/Adversary” — “Order
+Upload” — “Single Order Upload” or “Bankruptcy” — “Proposed Orders” — “Single
+Order Upload”).
+#+end_quote
+Unless the Court directs otherwise, file proposed orders electronically through the specified E-Orders module.
+
+** Prevailing party's attorney prepares and uploads order absent contrary direction
+:PROPERTIES:
+:RULE_ID: prevailing-party-order-preparation
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:CONDITION: unless Court requires otherwise
+:LOCATOR: ¶ 2(a), p. 1
+:END:
+#+begin_quote
+Unless the Court requires otherwise, all orders shall be prepared and uploaded
+for entry by the attorney for the prevailing party.
+#+end_quote
+The prevailing party's attorney prepares and uploads the order unless the Court requires otherwise.
+
+** Uploaded order must state approved for entry
+:PROPERTIES:
+:RULE_ID: order-approved-for-entry
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(b), p. 1
+:END:
+#+begin_quote
+All orders uploaded for entry must provide “Approved for Entry” in the secticn
+showing the signature(s) of the attorney(s) preparing and approving the order.
+#+end_quote
+The order must show “Approved for Entry” in the signature section for the preparing and approving attorneys.
+
+** Proposed order must use specified margins
+:PROPERTIES:
+:RULE_ID: proposed-order-margins
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(c), p. 1
+:END:
+#+begin_quote
+The top portion of the first page of the document must have a four-inch margin.
+#+end_quote
+The first page must have a four-inch top margin; the remainder must have one-inch margins.
+
+** Multi-page proposed order must have page numbers outside bottom margin
+:PROPERTIES:
+:RULE_ID: proposed-order-pagination
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(d), p. 1
+:END:
+#+begin_quote
+All multi-page proposed orders are required to be numbered at the bottom, but
+the number at the bottom shall not be within the one-inch bottom margin so
+
+that the page numbering does not interfere with the electronic filing stamp
+added by the Clerk.
+#+end_quote
+Number each page at the bottom, outside the one-inch bottom margin so the Clerk's filing stamp remains unobstructed.
+
+** Proposed order must be PDF-A compliant and legible
+:PROPERTIES:
+:RULE_ID: proposed-order-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(e), p. 1
+:END:
+#+begin_quote
+All proposed orders must be in .pdf format, PDF-A compliant and adhere to tke
+Administrative Procedures for Electronic Case Filing. PDFs must be visible,
+legible, and right-side up when uploaded to E-Orders.
+#+end_quote
+Orders must be PDF-A compliant, follow electronic filing procedures, and be visible, legible, and upright.
+
+** Scanned proposed orders are not accepted
+:PROPERTIES:
+:RULE_ID: no-scanned-proposed-orders
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(f), p. 1
+:END:
+#+begin_quote
+Scanned proposed orders will not be accepted by the Court for entry because they do not allow for modification by the Court if necessary.
+#+end_quote
+The Court will not accept scanned proposed orders for entry.
+
+** Scanned attachment allowed only when integral and not convertible to PDF-A
+:PROPERTIES:
+:RULE_ID: scanned-attachment-exception
+:TOPIC: proposed-orders
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:CONDITION: limited circumstances; attachment is integral and cannot be provided in PDF-A format
+:LOCATOR: ¶ 2(g), p. 1
+:END:
+#+begin_quote
+Such attachments may be scanned documents when they are copies of documents that are not capable of being provided in a PDF-A compliant format.
+#+end_quote
+A scanned attachment is permitted only when it is integral and its source cannot be provided in PDF-A format.
+
+** Scanned attachment must satisfy visibility and resolution requirements
+:PROPERTIES:
+:RULE_ID: scanned-attachment-quality
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(g), p. 1
+:END:
+#+begin_quote
+In that event, scanned documents must be visible, easily readable, legible, right-side up, and adhere to the scanning requirements found in ECF Procedure 8.5 (300 x 300 “dpi” or higher).
+#+end_quote
+Permitted scanned attachments must be upright and readable and meet ECF Procedure 8.5's minimum 300 dpi resolution.
+
+** CM/ECF users must learn E-Orders procedures
+:PROPERTIES:
+:RULE_ID: learn-eorders-procedures
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+CM/ECF filers and users shall be responsible for becoming knowledgeable and well-
+informed regarding the process for uploading proposed orders to the E-Orders program
+module, including review of materials available on the Court website.
+#+end_quote
+CM/ECF filers and users must learn the upload process, including by reviewing materials on the Court website.
 
 * Verification

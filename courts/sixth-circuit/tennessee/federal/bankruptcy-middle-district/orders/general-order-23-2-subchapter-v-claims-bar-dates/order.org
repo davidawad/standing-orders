@@ -17,15 +17,74 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is redacted and does not expose the Subchapter V claims
-bar date procedure. OCR or a readable source copy is needed.
+The order sets proof-of-claim deadlines in Subchapter V Chapter 11 cases for unsecured creditors and equity holders whose claims or interests are not scheduled or are scheduled as disputed, contingent, or unliquidated. The deadline is 70 days after the order for relief, or 180 days for governmental units. In an involuntary case where the debtor timely elects Subchapter V after the order for relief, the debtor or trustee in possession must move to set a bar date.
 
 * Rules
+** Unsecured creditors and equity holders must file claims within 70 days
+:PROPERTIES:
+:RULE_ID: subchapter-v-claim-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-claims-deadline
+:MODALITY: requires
+:SUBJECT: creditor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 70
+:UNIT: days
+:CONDITION: claim/interest not scheduled or listed disputed, contingent, or unliquidated; unless Court orders otherwise
+:MODIFIES: Fed. R. Bankr. P. 3003(c)(3)
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+an unsecured creditor or an equity security holder whose claim or interest is not scheduled or scheduled as disputed,
+contingent, for unliquidated, has a proof of claim timely filed if it is filed not later than 70 days
+after the date of the order for relief in each subchapter V case
+#+end_quote
+Covered creditors and equity holders must file proofs of claim within 70 days after the order for relief unless the Court orders otherwise.
+
+** Governmental units must file claims within 180 days after order for relief
+:PROPERTIES:
+:RULE_ID: governmental-claim-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-claims-deadline
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 180
+:UNIT: days
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+except that a proof of claim filed by
+a governmental unit is timely filed if it is filed not later than 180 days after the date of the
+order for relief.
+#+end_quote
+A governmental unit's proof of claim is timely if filed within 180 days after the order for relief.
+
+** Debtor or trustee in involuntary case must move to set bar date after timely Subchapter V election
+:PROPERTIES:
+:RULE_ID: involuntary-case-bar-date-motion
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-claims-deadline
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: involuntary case; debtor files timely statement electing Subchapter V after order for relief
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+In an involuntary case if, after the order for relief, the debtor files a timely statement
+indicating it elects to have subchapter V apply as provided for in FRBP 1020(a), the debtor or trustee-in-possession (if applicable) shall file a motion to set a proof of claim bar date in a
+subchapter V case.
+#+end_quote
+In the specified involuntary case, the debtor or trustee in possession must move to set a proof-of-claim deadline.
 
 * Verification
