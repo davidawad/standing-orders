@@ -22,9 +22,105 @@
 :REVIEWED_BY:
 :END:
 
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
+
 * Summary
-Implementation of Judicial Conference Privacy Policy Regarding Public Access to Electronic Case Files is a case-specific order template or disposition. It does not establish a general procedural requirement for parties or counsel.
+Parties and counsel must redact specified personal identifiers from documents filed with the Court unless an exception applies. An unredacted document may be filed under seal, and the Court may require a public redacted copy. Counsel and parties are responsible for redaction.
 
 * Rules
+** Redact all but the last four digits of Social Security numbers
+:PROPERTIES:
+:RULE_ID: redact-social-security-number
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless otherwise ordered or required by statute, rule, or Official Bankruptcy Form
+:LOCATOR: Guideline ¶ a, p. 1
+:END:
+#+begin_quote
+Social Security numbers. [f an individual's social security number must be included in a pleading, only the last four digits of that number should be used.
+#+end_quote
+If a Social Security number must appear in a filing, include only its last four digits.
+
+** Use initials for minor children
+:PROPERTIES:
+:RULE_ID: redact-minor-child-name
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless otherwise ordered or required by statute, rule, or Official Bankruptcy Form
+:LOCATOR: Guideline ¶ b, p. 1
+:END:
+#+begin_quote
+Names of minor children. If the involvement of a minor child must be mentioned, only the initials of that child should be used.
+#+end_quote
+Use only a minor child’s initials when the child must be mentioned.
+
+** Use only the year of an individual’s birth date
+:PROPERTIES:
+:RULE_ID: redact-date-of-birth
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless otherwise ordered or required by statute, rule, or Official Bankruptcy Form
+:LOCATOR: Guideline ¶ c, p. 1
+:END:
+#+begin_quote
+Dates of birth. If an individual’s date of birth must be included in a pleading, only the year should be used.
+#+end_quote
+Include only the birth year when a date of birth must appear.
+
+** Use only the last four digits of financial account numbers
+:PROPERTIES:
+:RULE_ID: redact-financial-account-number
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless otherwise ordered or required by statute, rule, or Official Bankruptcy Form
+:LOCATOR: Guideline ¶ d, p. 1
+:END:
+#+begin_quote
+Financial account numbers. If financial account numbers are relevant, only the last four digits of these numbers should be used.
+#+end_quote
+Include only the final four digits of relevant financial account numbers.
+
+** An unredacted filing may be made under seal
+:PROPERTIES:
+:RULE_ID: sealed-unredacted-filing
+:TOPIC: sealing
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Guideline, p. 2
+:END:
+#+begin_quote
+containing the personal data identifiers listed above may file an unredacted document under seal.
+#+end_quote
+A party may file an unredacted version under seal; the Court may still require a redacted public copy.
+
+** Counsel and parties are responsible for redacting personal identifiers
+:PROPERTIES:
+:RULE_ID: redaction-responsibility
+:TOPIC: other
+:PROPOSED_TOPIC: privacy-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: Guideline, p. 2
+:END:
+#+begin_quote
+The responsibility for redacting these personal identifiers rests solely with counsel and the parties.
+#+end_quote
+Counsel and parties must ensure identifiers are properly redacted; the Clerk does not review each document.
+
 
 * Verification
