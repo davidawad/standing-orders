@@ -17,16 +17,94 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-
+The plan establishes random case assignment and direct magistrate assignments. Parties receiving a direct assignment must execute and return a consent or objection form; consent is voluntary, but returning the form is mandatory. The plan does not grant litigants a right to challenge assignments.
 
 * Rules
+** Each party must execute and return assignment form
+:PROPERTIES:
+:RULE_ID: magistrate-assignment-form
+:TOPIC: other
+:PROPOSED_TOPIC: random-case-assignment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: direct magistrate assignment
+:LOCATOR: Civil Cases (d)(1)-(2), pp. 2-3
+:END:
+#+begin_quote
+Each party must execute the form, indicating their consent or objection, and return it to the clerk’s office.
+#+end_quote
+Each party must return the form whether consenting or objecting.
+** Consent is voluntary and objection has no adverse consequence
+:PROPERTIES:
+:RULE_ID: magistrate-consent-voluntary
+:TOPIC: other
+:PROPOSED_TOPIC: random-case-assignment
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: direct magistrate assignment
+:LOCATOR: Civil Cases (d)(2), p. 3
+:END:
+#+begin_quote
+Consent to assignment to the magistrate judge is strictly voluntary and no adverse consequences of any kind will occur in response to an objection to an assignment.
+#+end_quote
+A party may object without adverse consequences.
+** Identify related civil case on Civil Cover Sheet
+:PROPERTIES:
+:RULE_ID: related-case-cover-sheet
+:TOPIC: case-management
+:PROPOSED_TOPIC: random-case-assignment
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: all
+:CONDITION: related action pending
+:LOCATOR: Civil Cases (h), p. 3
+:END:
+#+begin_quote
+If at the time of filing an action, the Civil Cover Sheet (JS44), indicates that a related action is pending before the court, the clerk shall assign the action to the corresponding judge as noted on the cover sheet.
+#+end_quote
+Identify the related action on the Civil Cover Sheet when filing.
+** United States Attorney notifies Clerk of related criminal case
+:PROPERTIES:
+:RULE_ID: related-criminal-case-notice
+:TOPIC: case-management
+:PROPOSED_TOPIC: random-case-assignment
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: related case
+:LOCATOR: Criminal Cases (d), p. 4
+:END:
+#+begin_quote
+The United States Attorney shall notify the clerk of a related case when filing a new information or indictment.
+#+end_quote
+The U.S. Attorney must notify the Clerk of a related case when filing new charges.
+** Assignment plan grants no right to challenge assignment
+:PROPERTIES:
+:RULE_ID: no-assignment-challenge-right
+:TOPIC: other
+:PROPOSED_TOPIC: random-case-assignment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Review of Assignments, p. 5
+:END:
+#+begin_quote
+does not create or confer any right or privilege to any litigant to demand or challenge the assignment of a case.
+#+end_quote
+A litigant has no right under this plan to demand or challenge a case assignment.
 
 
 * Verification
