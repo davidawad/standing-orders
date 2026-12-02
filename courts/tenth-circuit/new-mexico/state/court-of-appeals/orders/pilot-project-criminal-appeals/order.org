@@ -17,15 +17,110 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains only page breaks and is unreadable. OCR is needed before the order can be extracted.
+This order establishes a pilot process for specified criminal appeals from three New Mexico judicial districts. It sets notice-of-appeal deadlines, representation filings for some self-represented defendants, and record preparation and briefing deadlines. It also establishes expedited briefing tracks.
 
 * Rules
+** File criminal notice of appeal within 30 days, or State appeal within 10 days
+:PROPERTIES:
+:RULE_ID: criminal-notice-of-appeal-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+within thirty (30) days of the order or judgment being entered
+#+end_quote
+Most covered criminal appeals require a notice within 30 days; the State has 10 days for the specified evidence or property rulings.
 
+** Self-represented defendant must timely file notice of appeal
+:PROPERTIES:
+:RULE_ID: pro-se-defendant-notice
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: notice-of-appeal
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 3(A)
+:END:
+#+begin_quote
+is responsible for timely filing the NOA pursuant to Paragraph 2 above
+#+end_quote
+A self-represented defendant is responsible for timely filing the notice even if they plan to have counsel on appeal.
+
+** File representation motion with notice when eligible pro se defendant appeals
+:PROPERTIES:
+:RULE_ID: pro-se-motion-of-representation
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:CONDITION: self-represented defendant is eligible for LOPD representation
+:LOCATOR: ¶ 3(B)
+:END:
+#+begin_quote
+Motion for Free Process and Appointment of Counsel
+#+end_quote
+An eligible self-represented defendant must file the representation motion in District Court with the notice of appeal.
+
+** Designate transcripts or file nondesignation within 15 days
+:PROPERTIES:
+:RULE_ID: criminal-transcript-designation
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: opening-brief
+:CASE_TYPES: criminal
+:VALUE: 15
+:UNIT: days
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+within fifteen (15) days of the filing of the record proper in the district court case
+#+end_quote
+When stenographic proceedings exist, parties must designate needed transcripts and depositions or file a transcript nondesignation within 15 days after the record is filed.
+
+** File answer brief within 45 days of track assignment notice
+:PROPERTIES:
+:RULE_ID: criminal-answer-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellee
+:APPLIES_TO: answering-brief
+:CASE_TYPES: criminal
+:VALUE: 45
+:UNIT: days
+:LOCATOR: ¶ 9(B)
+:END:
+#+begin_quote
+The appellee shall have forty-five (45) days from the entry of the Notice of Track Assignment to file an AB with the COA.
+#+end_quote
+An appellee must file its answer brief within 45 days after entry of the track assignment notice.
+
+** File reply brief within 20 days after answer service
+:PROPERTIES:
+:RULE_ID: criminal-reply-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: appellant
+:APPLIES_TO: reply-brief
+:CASE_TYPES: criminal
+:VALUE: 20
+:UNIT: days
+:LOCATOR: ¶ 9(C)
+:END:
+#+begin_quote
+After the AB has been filed, if the appellant wishes to file a reply brief (RB), it shall be filed in the COA within twenty (20) days after service of the AB, and in accordance with Rules 12-210(C), 12-308, and 12-318.
+#+end_quote
+An appellant choosing to reply must file the reply brief within 20 days after service of the answer brief.
 
 * Verification
