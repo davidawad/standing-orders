@@ -17,15 +17,32 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
-:VERIFIED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
+:VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text contains only page breaks; the assignment order is unreadable in the extracted copy and needs OCR.
+The order randomly assigns certain civil cases to a full-time magistrate judge for all motions, hearings, and trial, excluding specified categories. In directly assigned cases, each party must timely file either consent to the magistrate judge’s authority or an election for reassignment to a district judge.
 
 * Rules
+** Each party must consent or elect reassignment within fourteen days
+:PROPERTIES:
+:RULE_ID: civil-magistrate-election
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+ :VALUE: 14
+ :UNIT: days
+ :ANCHOR: filing-of-answer
+ :RELATION: after
+:LOCATOR: operative paragraph on party election
+:END:
+#+begin_quote
+each party shall execute and mail to the Clerk's Oflice within fourteen (14) days from the filing of an answer or other responsive filing (i.e. a motion to dismiss) either a written consent to the exercise of authority by the full-time Magistrate Judge under 28 U.S.C. § 636(e), or a written election to have the action reassigned to a district judge.
+#+end_quote
+Within 14 days after an answer or other response, each party must mail written consent or an election for reassignment.
 
 
 * Verification
