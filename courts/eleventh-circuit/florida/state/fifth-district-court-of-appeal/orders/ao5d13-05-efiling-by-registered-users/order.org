@@ -17,15 +17,142 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The source is a scan and its extracted text does not contain the order provisions, so its requirements cannot be quote-checked from the supplied text.
+The order requires registered users to file electronically through eDCA, with exceptions for certain unregistered self-represented parties and hardship waivers. It specifies attorney information, signatures, service certificates, filing times, correction of mistakes, and excludes correspondence from electronic filings. It also provides for email service by the court and waives multiple brief copies.
 
 * Rules
+** Electronic filing through eDCA
+:PROPERTIES:
+:RULE_ID: edca-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: registered users
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Effective May 1, 2013, all documents must be filed electronically through the court's eDCA secure portal. To file documents electronically, users must be registered with the court and have received an email confirmation that the registration has been accepted.
+#+end_quote
+Registered users must submit documents through eDCA after registration is accepted; stated exceptions apply to unregistered self-represented parties and approved hardship waivers.
+
+** Keep eDCA email current
+:PROPERTIES:
+:RULE_ID: edca-email-current
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: registered users
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+Registered users are responsible for keeping their email addresses current with the court.
+#+end_quote
+Registered users must maintain a current email address with the court.
+
+** Filed documents identify attorney and contact details
+:PROPERTIES:
+:RULE_ID: attorney-contact-information
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+every document filed with the court must contain the name of the attorney of record, along with the current Florida Bar number, address, telephone number, including area code, primary email address and secondary email address, if any.
+#+end_quote
+Each filing must include the attorney of record's name, bar number, address, phone, and email addresses.
+
+** Electronic signature carries paper-signature obligations
+:PROPERTIES:
+:RULE_ID: electronic-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+The form of the signature shall be in accordance with Florida Rule of Judicial Procedure 2.515(c), as amended. The filer agrees that submitting the document for electronic filing creates the same good faith obligations as the original signature creates on a paper document.
+#+end_quote
+Use the signature form required by Rule 2.515(c); electronic submission carries the same good-faith obligations as an original paper signature.
+
+** Electronic filing includes certificate of service
+:PROPERTIES:
+:RULE_ID: certificate-of-service
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+If a document is served on the opposing party by email or some other electronic means, the certificate of service must state the electronic means used, as well as the date of service.
+#+end_quote
+Include the required certificate of service and identify the electronic method and service date when service is electronic.
+
+** Multiple brief copies waived
+:PROPERTIES:
+:RULE_ID: multiple-brief-copies-waived
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: opening-brief answering-brief reply-brief
+:LOCATOR: ¶ 6, p. 1
+:END:
+#+begin_quote
+The requirement of Florida Rule of Appellate Procedure 9.210(g) to file multiple copies of briefs is waived.
+#+end_quote
+The order waives the multiple-copy brief filing requirement.
+
+** Electronic filing date is received date up to 11:59 p.m.
+:PROPERTIES:
+:RULE_ID: electronic-filing-date
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 7, p. 1
+:END:
+#+begin_quote
+The date of filing an electronic document shall be the date it is electronically received by the Court up to 11:59 p.m. Eastern Time on that date. Any document received on or after midnight will be deemed to have been filed the next business day.
+#+end_quote
+Receipt by 11:59 p.m. Eastern Time determines the filing date; receipts at or after midnight count the next business day.
+
+** Correct a submitted mistake by amended filing and motion
+:PROPERTIES:
+:RULE_ID: correct-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+If the filer discovers after submitting a document that there is a mistake, he or she must file an amended filing, as well as a motion requesting that the court accept the amended filing.
+#+end_quote
+After discovering a mistake, submit an amended filing and ask the court to accept it by motion.
+
+** Correspondence may not be electronically filed
+:PROPERTIES:
+:RULE_ID: correspondence-not-filed
+:TOPIC: communications-with-chambers
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+Letters and correspondence addressed to the court or the clerk of the court, other than the transmittal form required to be submitted with notices of appeal may not be filed electronically with the court and may not be included with electronic filings.
+#+end_quote
+Do not include letters or correspondence in electronic filings, except the required notice-of-appeal transmittal form.
 
 
 * Verification
