@@ -17,15 +17,83 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This document’s extracted text is unreadable and requires OCR.
+This order governs revocation proceedings. It directs sealed filing and access for petitions and supplemental reports, sets a 35-day minimum for hearings after specified events, provides for prompt counsel appointment when needed, and requires the government to identify violations it will not pursue at least 14 days before the hearing.
 
 * Rules
+** File revocation petitions and supplemental reports under seal
+:PROPERTIES:
+:RULE_ID: revocation-sealed-filings
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Petitions for warrants or summonses for offenders under supervision (Probation Form 12C) and all Supplemental Reports shall be filed electronically under seal by the Probation Office.
+#+end_quote
+The Probation Office must electronically file the petitions and supplemental reports under seal.
 
+** Set revocation hearings no earlier than 35 days after triggering event
+:PROPERTIES:
+:RULE_ID: revocation-hearing-minimum
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:VALUE: 35
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: within
+:CONDITION: no earlier than after detention hearing for warrant, summons issuance for summons, or writ issuance for state custody
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Unless ordered otherwise, the Court shall set revocation hearings as follows. In cases where the defendant was arrested by issuance of a warrant, the revocation hearing shall be set 110 earlier than 35 days following the detention hearing. In cases involving issuance of a summons, the revocation hearing shall be set no earlier than 35 days following the issuance of the summons. In cases where the defendant is in State custody and will appear by writ, the revocation hearing shall be set no earlier than 35 days following the issuance of the writ.
+#+end_quote
+Unless otherwise ordered, the hearing must be at least 35 days after the applicable detention hearing, summons, or writ issuance. The OCR-rendered “110 earlier” is left verbatim in the quote; the following clauses state the 35-day rule.
+
+** Appoint counsel promptly when needed for summons or writ appearance
+:PROPERTIES:
+:RULE_ID: revocation-prompt-counsel
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:CONDITION: reason exists to believe counsel will be required for a defendant appearing by summons or writ
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+If reason exists to believe a defendant who will appear for a revocation hearing pursuant to a summons or writ will require appointment of counsel, such appointment shall occur promptly, pending receipt of an affidavit of indigency, so that counsel may meet with the defendant in advance of the scheduled revocation hearing.
+#+end_quote
+The court should appoint counsel promptly, without waiting for the indigency affidavit, so counsel can meet the defendant before the hearing.
+
+** Give notice of violations not pursued at least 14 days before hearing
+:PROPERTIES:
+:RULE_ID: government-nonpursued-violations-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+The Office of the United States Attorney shall file a notice of what violation(s) it does not intend to pursue at least 14 days in advance of the revocation hearing.
+#+end_quote
+The United States Attorney must file notice of violations it will not pursue at least 14 days before the revocation hearing.
 
 * Verification
