@@ -22,9 +22,72 @@
 :REVIEWED_BY:
 :END:
 
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
+
 * Summary
-The stored text extraction is empty or garbled and does not support reliable rule identification or verbatim quotes. OCR is needed before this order can be extracted.
+For cases filed on or after January 1, 2009, debtors do not file payment advices with the Court; they provide them to the trustee by the earlier of seven days before the creditors’ meeting or 45 days after filing and file a compliance certificate. The order also sets deadlines for U.S. Trustee and creditor requests and permits an unavailability certification instead.
 
 * Rules
+** Provide payment advices to trustee, not the Court, and file compliance certificate
+:PROPERTIES:
+:RULE_ID: payment-advices-to-trustee
+:TOPIC: other
+:PROPOSED_TOPIC: payment-advices
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CONDITION: cases filed on or after January 1, 2009
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+(1) shall not be filed with the Court, and (2) shall instead be provided to the case trustee at least seven (7) days prior to the first date set for the meeting of creditors pursuant to 11 U.S.C. §341(a), but not later than forty-five (45) days after the date of the filing of the petition. At the time the payment advices or other evidence of payment are provided to the aforesaid trustee, the debtor shall file a certificate with the Clerk of this Court evidencing compliance with this Standing Order.
+#+end_quote
+Do not file the advices with the Court; send them to the trustee by the deadline and file a compliance certificate.
+
+** Provide payment advices to U.S. Trustee within 14 days of written request
+:PROPERTIES:
+:RULE_ID: ust-payment-advices-request
+:TOPIC: other
+:PROPOSED_TOPIC: payment-advices
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Copies of the aforesaid payment advices or other evidence of payment shall be provided by the debtor to the U.S. Trustee during the pendency of a case within fourteen (14) days of a written request being filed by the U.S. Trustee with the Clerk of the Court.
+#+end_quote
+Respond to the U.S. Trustee’s written request within 14 days and file a compliance certificate.
+
+** Provide payment advices to a timely requesting creditor
+:PROPERTIES:
+:RULE_ID: creditor-payment-advices-request
+:TOPIC: other
+:PROPOSED_TOPIC: payment-advices
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Copies of the aforesaid payment advices or other evidence of payment shall also be provided by the debtor to any creditor who timely requests said copies.
+#+end_quote
+Provide copies to creditors whose requests are received at least seven days before the creditors’ meeting.
+
+** Certify unavailability of payment advices when unavailable
+:PROPERTIES:
+:RULE_ID: payment-advices-unavailable-certification
+:TOPIC: other
+:PROPOSED_TOPIC: payment-advices
+:MODALITY: permits
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+A debtor with unavailable payment advices may in the alternative provide to the case trustee, the U.S. Trustee, or a party in interest a certification setting forth the reasons that the required information is unavailable, stating the debtor’s estimate of income, and providing other evidence, if any, of payments received within the sixty (60) day time period.
+#+end_quote
+When payment advices are unavailable, provide the specified certification and any other evidence of payments.
+
 
 * Verification
