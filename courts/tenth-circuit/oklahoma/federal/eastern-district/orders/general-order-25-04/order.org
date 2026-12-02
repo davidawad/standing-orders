@@ -17,12 +17,126 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The order text was not extractable from the stored copy; its text file contains only docket metadata.
+Search-warrant related cases remain sealed until execution of the warrant, shown by a timely return, or merger of a criminal complaint into a criminal case. The U.S. Attorney's Office must seek any additional sealing period by motion stating reasons and an end date; requests cannot be open-ended, and the end date may be no more than six months from initial filing. Any extension motion must be filed before the current period expires and explain the need. The U.S. Attorney's Office must monitor sealing dates and ensure personal identifiers are redacted.
+
+* Rules
+** Warrant cases are unsealed after execution with timely return or complaint merger
+:PROPERTIES:
+:RULE_ID: warrant-case-unsealing
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: beginning May 15, 2025; execution evidenced by timely filed return or merger of a criminal complaint into a criminal case
+:LOCATOR: General Order, p. 1
+:END:
+#+begin_quote
+upon either the execution of the warrant as evidenced by a timely filed return or the merger of a criminal complaint into a criminal case, the warrant case will be unsealed by the Clerk’s Office.
+#+end_quote
+The clerk unseals the warrant case when either specified event occurs.
+
+** The U.S. Attorney's Office must move for any additional sealing period and state reasons and an end date
+:PROPERTIES:
+:RULE_ID: additional-sealing-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:CONDITION: the U.S. Attorney's Office requires the warrant case to remain sealed longer
+:LOCATOR: General Order, p. 1
+:END:
+#+begin_quote
+the Office of the U.S. Attorney must file a motion outlining the reasons for said sealing and propose an end date for the sealing.
+#+end_quote
+To continue sealing, the U.S. Attorney's Office must move, explain why, and propose when sealing will end.
+
+** Open-ended sealing requests will not be considered
+:PROPERTIES:
+:RULE_ID: no-open-ended-sealing
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: General Order, p. 1
+:END:
+#+begin_quote
+Open-ended requests for sealing will not be considered by the Court.
+#+end_quote
+The court will not consider a sealing request that lacks an end date.
+
+** A sealing motion's end date may be no more than six months after initial filing
+:PROPERTIES:
+:RULE_ID: sealing-period-limit
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 6
+:UNIT: months
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:LOCATOR: General Order, p. 1
+:END:
+#+begin_quote
+Motions requesting sealing must specify an end date and said end date shall be no more than 6 months from the date of the initial filing of the application.
+#+end_quote
+State an end date no more than six months after the application was initially filed.
+
+** Extension motions must be filed before the sealing period expires and state reasons
+:PROPERTIES:
+:RULE_ID: sealing-extension-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:CONDITION: extension sought before expiration of the initial sealing period
+:LOCATOR: General Order, p. 1
+:END:
+#+begin_quote
+a motion to extend must be filed before the expiration of the initial sealing period and must outline the reasons for the continued sealing.
+#+end_quote
+Move to extend before the initial period expires and explain why continued sealing is needed.
+
+** The U.S. Attorney's Office must monitor sealing dates and ensure personal identifiers are redacted
+:PROPERTIES:
+:RULE_ID: government-sealing-monitoring
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: General Order, p. 2
+:END:
+#+begin_quote
+It shall be the duty of the Office of the U.S. Attorney to monitor the sealing date set forth in any order entered by the Court.
+#+end_quote
+The U.S. Attorney's Office must track the sealing date in the court's order.
+
+** The U.S. Attorney's Office must ensure personal data identifiers are redacted
+:PROPERTIES:
+:RULE_ID: government-identifier-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:MODIFIES: LCvR 5.3
+:LOCATOR: General Order, p. 2
+:END:
+#+begin_quote
+Further, it shall be the duty of the Office of the U.S. Attorney, consistent with this Court’s Local Rules, to ensure the redaction of any personal data identifiers.
+#+end_quote
+The U.S. Attorney's Office is responsible for ensuring personal data identifiers are redacted.
 
 * Verification
