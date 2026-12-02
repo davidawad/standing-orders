@@ -17,14 +17,63 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is blank and contains no readable text to extract. The document needs OCR before its requirements can be classified.
+The order directs the Clerk to withhold summonses in specified cases until the court completes screening. It covers unrepresented plaintiffs seeking in forma pauperis status, prisoner claims against government defendants, and other unrepresented plaintiffs who have paid the filing fee.
 
 * Rules
+** Screen unrepresented plaintiff IFP complaints before summons
+:PROPERTIES:
+:RULE_ID: screen-pro-se-ifp
+:TOPIC: other
+:PROPOSED_TOPIC: complaint-screening
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:CONDITION: unrepresented plaintiff seeks in forma pauperis status
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+A plaintiff without counsel seeks leave to proceed without prepayment of the entire filing fee (also known as in forma pauperis status). In such cases, the court must screen the complaint under 28 U.S.C. § 1915 before considering issuing summonses.
+#+end_quote
+The Clerk must wait for the court’s required screening before issuing a summons.
+** Screen prisoner complaints against government defendants
+:PROPERTIES:
+:RULE_ID: screen-prisoner-government-complaint
+:TOPIC: other
+:PROPOSED_TOPIC: complaint-screening
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:CONDITION: prisoner sues government defendant
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+A prisoner seeks redress from a government defendant, whether or not the prisoner has paid the filing fee. In such cases, the court must screen the complaint under 28 U.S.C. § 1915A.
+#+end_quote
+The Clerk must wait for the court’s required screening before issuing a summons.
+** Screen other unrepresented complaints before summons
+:PROPERTIES:
+:RULE_ID: screen-pro-se-paid-complaint
+:TOPIC: other
+:PROPOSED_TOPIC: complaint-screening
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:CONDITION: unrepresented plaintiff paid filing fee and is not covered by §§ 1915 or 1915A
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+A plaintiff without counsel who does not fall within the provisions of 28 U.S.C. 8§ 1915 or 1915A has paid the filing fee. In such cases, the court will examine the complaint for subject matter jurisdiction pursuant to its inherent authority “to screen complaints filed by all litigants, prisoners and non-prisoners alike, regardless of their fee status.”
+#+end_quote
+The Clerk must wait for the court’s required screening before issuing a summons.
+
 
 * Verification
