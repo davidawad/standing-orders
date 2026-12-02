@@ -17,15 +17,233 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The source PDF has no extractable text; its requirements need OCR before rules can be recorded.
+The order establishes mandatory electronic filing and service for documents in the Court of Appeals, subject to exceptions for case-initiating papers, self-represented parties, and materials not reasonably suited to electronic filing. It sets attorney registration, document format, signature, submission-time, paper-copy, and service rules. It also governs exemptions, technical failures, system use, and special filings.
 
 
 * Rules
+** Documents generally must be filed electronically
+:PROPERTIES:
+:RULE_ID: mandatory-efiling
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: except as otherwise provided by court rule or order
+:LOCATOR: EFS 1
+:END:
+#+begin_quote
+all documents filed in this court must be filed electronically under procedures established by the court.
+#+end_quote
+File court documents electronically unless a rule or order provides otherwise. Case-initiating documents are an exception and must be filed on paper.
+
+** Attorneys appearing in a case must register for EFS
+:PROPERTIES:
+:RULE_ID: attorney-efiling-registration
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: EFS 2
+:END:
+#+begin_quote
+all attorneys making an appearance in a case in this court must register for the court’s EFS system under procedures established by the court.
+#+end_quote
+Appearing attorneys must register for the court's electronic filing system, subject to the stated exception in EFS 3.
+
+** Unregistered self-represented parties need not e-file
+:PROPERTIES:
+:RULE_ID: pro-se-efiling-exemption
+:TOPIC: pro-se
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: self-represented and not registered for EFS
+:LOCATOR: EFS 3
+:END:
+#+begin_quote
+A party who is representing himself or herself in a case, and who has not otherwise registered for the court’s EFS system, is not required to file documents electronically in that case.
+#+end_quote
+An unregistered self-represented party may file on paper; a self-represented party who registers must e-file.
+
+** Unsuitable exhibits may be filed in paper or another form
+:PROPERTIES:
+:RULE_ID: impracticable-electronic-materials
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: material cannot reasonably be filed electronically or would be illegible
+:LOCATOR: EFS 4
+:END:
+#+begin_quote
+Exhibits, attachments, or appendix materials that are of a size, shape, or format that does not reasonably permit electronic filing, or that are illegible when put into an electronic format, may be filed in paper or other appropriate form.
+#+end_quote
+File qualifying exhibits, attachments, and appendix materials on paper or in another appropriate form.
+
+** Electronic filings must use a court-approved format
+:PROPERTIES:
+:RULE_ID: approved-efiling-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: EFS 5
+:END:
+#+begin_quote
+Documents filed electronically must be in a format approved by the court.
+#+end_quote
+Use a format approved by the court for electronic filings.
+
+** E-filed documents must be signed by the filer
+:PROPERTIES:
+:RULE_ID: efile-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: EFS 6
+:END:
+#+begin_quote
+The person under whose name and password a document is electronically filed must sign the document.
+#+end_quote
+The filer must sign the document; the order permits typed or scanned handwritten signatures and specified authorization for other signatories.
+
+** Timely EFS submission is the filing time
+:PROPERTIES:
+:RULE_ID: efiling-time
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: timely submitted and accepted for filing
+:LOCATOR: EFS 7
+:END:
+#+begin_quote
+An electronically filed document that was timely submitted and is accepted for filing will be deemed to have been filed at the time the document was submitted to the EFS system.
+#+end_quote
+An accepted, timely submission is filed when submitted to EFS. Submissions before midnight Eastern Time are timely that day unless the court sets another time; a filing on a court-closed day is filed the next open day.
+
+** Submit paper copies of electronic filings
+:PROPERTIES:
+:RULE_ID: efiling-paper-copies
+:TOPIC: courtesy-copies
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 2
+:UNIT: copies
+:CONDITION: except expedited and emergency filings
+:LOCATOR: EFS 8
+:END:
+#+begin_quote
+Except for expedited and emergency filings, only two paper copies of documents filed electronically must be submitted.
+#+end_quote
+Submit two paper copies, by hand delivery or mail, within two business days. Expedited and emergency filings have separate same-day copy and service requirements.
+
+** EFS registration constitutes consent to electronic service
+:PROPERTIES:
+:RULE_ID: efs-service-consent
+:TOPIC: document-format
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: party registered for EFS
+:LOCATOR: EFS 9
+:END:
+#+begin_quote
+Registration for the court’s EFS system constitutes consent to electronic service and notice of case-related documents and orders.
+#+end_quote
+Registration constitutes consent to electronic service and notice. For parties without consent, service or notice must follow the specified appellate rules.
+
+** Court may exempt a party for good cause
+:PROPERTIES:
+:RULE_ID: efs-good-cause-exemption
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: showing of good cause
+:LOCATOR: EFS 10
+:END:
+#+begin_quote
+Upon showing of good cause, the court may exempt a party from otherwise applicable EFS requirements.
+#+end_quote
+The court may grant an exemption from EFS requirements on a showing of good cause.
+
+** Party may seek relief for technical filing error
+:PROPERTIES:
+:RULE_ID: efs-technical-error-relief
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: EFS 11
+:END:
+#+begin_quote
+A party whose document is not filed as a result of technical error may seek appropriate relief from the court.
+#+end_quote
+A party whose filing fails because of technical error may ask the court for appropriate relief.
+
+** Use EFS only for case-related purposes
+:PROPERTIES:
+:RULE_ID: proper-efs-use
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: EFS 12
+:END:
+#+begin_quote
+The court’s EFS system may be used only for case-related purposes.
+#+end_quote
+EFS users must use the system only for case-related purposes and follow the order and system terms.
+
+** Ex parte documents must be filed on paper
+:PROPERTIES:
+:RULE_ID: ex-parte-paper-filing
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: EFS 13
+:END:
+#+begin_quote
+Any document being filed ex parte shall be so designated, shall be filed by paper copy in the Public Office of the court, and shall not be filed electronically.
+#+end_quote
+Designate ex parte filings and file them on paper with the court's Public Office, not through EFS.
+
+** Sealed filings must be designated in EFS and on the cover
+:PROPERTIES:
+:RULE_ID: sealed-filing-designation
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: EFS 13
+:END:
+#+begin_quote
+Other documents that are filed under seal may be filed electronically, but must be designated as being filed under seal, both when submitting the document to the EFS system and on the cover of the document itself.
+#+end_quote
+Mark sealed documents as under seal in both the EFS submission and on the document cover.
+
+** Expedited and emergency filings must be designated
+:PROPERTIES:
+:RULE_ID: expedited-emergency-designation
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: EFS 13
+:END:
+#+begin_quote
+An expedited or emergency filing must be so designated, both when submitting the document to the EFS system and on the cover of the document itself.
+#+end_quote
+Identify expedited and emergency filings in EFS and on the cover of the document.
 
 * Verification
