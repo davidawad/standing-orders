@@ -17,14 +17,239 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains no readable document content; OCR is required before the order can be assessed.
+The order establishes expedited service, initial disclosures, inspection, and settlement procedures for ADA access cases. It stays discovery and most motion practice unless the assigned judge orders otherwise, while requiring early information exchange and a joint site inspection or early settlement offers. The order also sets deadlines for formal settlement offers and a settlement conference if the case does not resolve.
 
 * Rules
+** Plaintiff must promptly complete service on all defendants
+:PROPERTIES:
+:RULE_ID: ada-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+plaintiff shall promptly complete service on all defendants.
+#+end_quote
+Promptly serve every defendant.
+
+** Discovery, most motion practice, and other proceedings are stayed unless the judge orders otherwise
+:PROPERTIES:
+:RULE_ID: ada-proceedings-stay
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: except Rule 12(b), Rule 56, and pro hac vice motions; unless assigned judge orders otherwise
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+All discovery, motion practice
+#+end_quote
+Proceedings remain stayed except for the listed motions unless the assigned judge orders otherwise.
+
+** Requests to lift or enforce the stay or obtain relief from the order require a motion with proposed order
+:PROPERTIES:
+:RULE_ID: ada-stay-relief-motion
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Requests to lift the stay to conduct specific discovery, to file any other motion, to be relieved of any of the requirements of this General Standing Order, or to enforce any of the requirements of this General Standing Order may be made via a joint motion accompanied by a proposed order, or via a motion complying with Local Civil Rule 7 accompanied by a proposed order.
+#+end_quote
+Seek relief by joint motion or a Local Rule 7 motion, with a proposed order.
+
+** Initial disclosures are due seven days before the joint inspection or formal settlement demand
+:PROPERTIES:
+:RULE_ID: ada-initial-disclosure-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 7
+:UNIT: days
+:CONDITION: before joint inspection, or before plaintiff's settlement demand if proceeding without inspection
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Initial disclosures required by Fed. R. Civ. P. 26(a)(1) shall be completed no later than seven (7) days prior to the joint site inspection required by this General Standing Order.
+#+end_quote
+Complete Rule 26(a)(1) disclosures at least seven days before inspection or, where the parties skip inspection, before the demand.
+
+** Initial disclosures must include relevant access evidence and other specified information
+:PROPERTIES:
+:RULE_ID: ada-initial-disclosure-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+All information in any party’s possession or control that may be used to support its claims or defenses regarding the accessibility of the premises, transportation service, examination, course, program, service, activity, website, mobile software application, or other technology.
+#+end_quote
+Disclose evidence supporting accessibility claims or defenses, plus the order's other specified information about damages, access attempts, construction, or feasibility where relevant.
+
+** Parties must promptly provide documents identified in initial disclosures upon request
+:PROPERTIES:
+:RULE_ID: ada-disclosure-document-production
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: requesting party asks for documents identified in initial disclosures
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+upon request, a party promptly shall provide to the requesting party any documents identified in the initial disclosures.
+#+end_quote
+The stay does not excuse prompt production of documents identified in initial disclosures when requested.
+
+** Plaintiff need not demand money until nonmonetary terms are resolved; then demand must itemize damages, fees, and costs
+:PROPERTIES:
+:RULE_ID: ada-settlement-demand
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: parties agree in principle on injunctive relief and other nonmonetary terms
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Once they come to such an agreement in principle, with only damages, attorneys’ fees, and costs remaining unresolved, plaintiff promptly shall make a demand for settlement of the case in its entirety.
+#+end_quote
+After nonmonetary terms are agreed, promptly demand a complete settlement and state damages, attorney fees, and costs separately.
+
+** Plaintiff must provide a fee-and-cost accounting when defendant requests it after a monetary demand
+:PROPERTIES:
+:RULE_ID: ada-fee-accounting
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: defendant requests after plaintiff makes a monetary demand
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Whenever plaintiff makes a monetary demand, defendant may request and plaintiff then promptly shall provide an itemization of costs, an overall summary of the major categories of work performed, the total number of hours each timekeeper spent on each category of work, and each timekeeper’s billing rate.
+#+end_quote
+Upon request, promptly provide the cost itemization, work categories, hours per timekeeper and category, and billing rates, or detailed time records.
+
+** Before inspection and settlement offers, counsel must confer about a joint expert and disclose who will attend
+:PROPERTIES:
+:RULE_ID: ada-expert-conference
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+counsel shall confer regarding the possibility of retaining a joint expert and shall disclose whether they intend to have a separate expert or consultant in attendance at the joint site inspection.
+#+end_quote
+Counsel must discuss joint expert assistance and disclose any separate expert or consultant who will attend; written expert reports must be exchanged.
+
+** Counsel and parties must conduct a joint site inspection within sixty days after complaint service unless the order's exceptions apply
+:PROPERTIES:
+:RULE_ID: ada-site-inspection-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:CONDITION: after service of complaint; unless only non-physical claims or nonmonetary terms already resolved, in which case offers begin within 60 days
+:LOCATOR: ¶ 7(a)
+:END:
+#+begin_quote
+No later than sixty (60) days after service of the complaint
+#+end_quote
+Complete the joint inspection within sixty days unless the parties qualify to proceed directly to settlement offers.
+
+** At inspection, plaintiff must identify alleged access violations and requested corrections; defendant must state its response and factual basis for objections
+:PROPERTIES:
+:RULE_ID: ada-inspection-content
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 7(b)
+:END:
+#+begin_quote
+Plaintiff shall specify all claimed access violations and, to the extent possible at the site, the corrective actions or policy changes requested of defendant.
+#+end_quote
+Identify each alleged violation and requested correction; defendant must state whether it will act or propose an alternative and explain any claim that a remedy is not achievable or required.
+
+** Each party must send a representative with case knowledge and authority to settle injunctive claims
+:PROPERTIES:
+:RULE_ID: ada-inspection-representative
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 7(c)
+:END:
+#+begin_quote
+with knowledge about the facts of the case and the authority to settle the injunctive relief claims.
+#+end_quote
+Send a representative who knows the facts and can settle injunctive claims; website or app cases also require defendant-side technical knowledge.
+
+** Plaintiff must send its formal demand within fourteen days after inspection; defendant must respond within fourteen days; parties must certify compliance within seven days
+:PROPERTIES:
+:RULE_ID: ada-formal-offers-deadlines
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:CONDITION: plaintiff demand within 14 days of inspection; defendant response within 14 days of demand; joint compliance motion within 7 days after response
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+Within fourteen (14) days of the joint Site inspection, plaintiff shall send defendant a settlement demand complying with Paragraph 5 of this General Standing Order.
+#+end_quote
+Meet the ordered demand and response deadlines, then file a motion certifying compliance within seven days after the response deadline.
+
+** Parties must notify the court if the case remains unsettled after sixty days so it can assign a settlement conference
+:PROPERTIES:
+:RULE_ID: ada-settlement-conference-referral
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:CONDITION: without settlement after inspection, or after demand if inspection is skipped
+:LOCATOR: ¶ 9
+:END:
+#+begin_quote
+the parties shall notify the Court.
+#+end_quote
+Notify the court after sixty days without settlement; the court will assign a magistrate judge for a settlement conference.
 
 * Verification
