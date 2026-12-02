@@ -17,15 +17,85 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The source PDF is a scanned document with no readable text extraction; OCR is needed before its requirements can be reliably extracted.
+The order limits generative AI use by court personnel, bars its use for judicial decisions and unapproved disclosure of protected information, and requires disclosure of material AI assistance in court documents intended for filing, circulation, or the record. It also requires attorneys and self-represented litigants to follow mandated AI reporting requirements.
 
 * Rules
+
+** Disclose material AI assistance in court documents
+:PROPERTIES:
+:RULE_ID: ai-assistance-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: generative-ai-use
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: AI materially assists in drafting substantive text, summarizing legal authority or facts, proposing analysis or conclusions, or producing incorporated language
+:LOCATOR: X.1-2
+:END:
+#+begin_quote
+When generative artificial intelligence has been used to assist in the drafting of any court
+document, memorandum, report, or proposed order that is intended for filing, circulation to
+parties, or inclusion in the court record, the individual responsible for the document shall
+make an affirmative disclosure of such use.
+#+end_quote
+The responsible individual affirmatively discloses AI assistance in the specified court documents when the assistance is material.
+
+** AI use exempt from disclosure when de minimis or mechanical
+:PROPERTIES:
+:RULE_ID: ai-disclosure-exemption
+:TOPIC: other
+:PROPOSED_TOPIC: generative-ai-use
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:CONDITION: de minimis or purely mechanical use without generated substantive content
+:LOCATOR: X.2
+:END:
+#+begin_quote
+Disclosure is not required for de minimis or purely mechanical uses, such as formatting,
+spelling correction, or grammar checks, provided no substantive content was generated.
+#+end_quote
+Formatting, spelling correction, and grammar checking need no disclosure if no substantive content was generated.
+
+** Disclose AI use as assistive and confirm accuracy review
+:PROPERTIES:
+:RULE_ID: ai-disclosure-content
+:TOPIC: other
+:PROPOSED_TOPIC: generative-ai-use
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: X.3
+:END:
+#+begin_quote
+The disclosure shall state that generative AI was used as an assistive tool only and that the
+final content was reviewed for accuracy.
+#+end_quote
+The disclosure says AI was assistive only and that the final content was checked for accuracy.
+
+** Attorneys and self-represented litigants follow mandated AI reporting
+:PROPERTIES:
+:RULE_ID: user-ai-reporting
+:TOPIC: other
+:PROPOSED_TOPIC: generative-ai-use
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: XI.1
+:END:
+#+begin_quote
+The Court shall require adherence to all mandated reporting requirements per SB574.
+#+end_quote
+Court users and practitioners must adhere to AI reporting requirements mandated by SB 574.
 
 * Verification
