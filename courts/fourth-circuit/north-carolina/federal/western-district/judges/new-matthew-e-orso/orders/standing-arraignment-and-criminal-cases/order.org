@@ -17,15 +17,196 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The extracted text contains only docket metadata and no readable text of the standing arraignment and criminal order. Its practice requirements need OCR before they can be extracted.
+Judge Orso’s criminal-case order sets deadlines for plea changes, plea agreements, motions, trial materials, presentence-report objections, and sentencing submissions. It specifies how counsel must submit proposed jury instructions and defines deadlines from arraignment, counsel appearance, trial term, PSR receipt, or sentencing.
 
 * Rules
+** Notify Clerk and United States Attorney in writing of plea change
+:PROPERTIES:
+:RULE_ID: plea-change-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+If Defendant wishes to change this plea, he/she must advise the Clerk of Court and the U.S. Attorney in writing.
+#+end_quote
+A defendant changing a plea must notify the Clerk and United States Attorney in writing.
+
+** File plea agreement at least 28 days before trial term
+:PROPERTIES:
+:RULE_ID: plea-agreement-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Plea Agreements must be filed with the Clerk of Court no later than twenty-eight (28) days before the term at which the case is scheduled to be tried.
+#+end_quote
+File plea agreements no later than 28 days before the scheduled trial term.
+
+** File Rule 12(b)(3) motions within 60 days of latest triggering date
+:PROPERTIES:
+:RULE_ID: rule12-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 60
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: within
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+must be in writing and must be filed within sixty (60) days from the date of this Arraignment Order, or the date on which counsel is appointed or makes a general appearance, whichever occurs last.
+#+end_quote
+Written Rule 12(b)(3) motions and supporting memoranda are due within 60 days after the arraignment order or counsel’s appointment or appearance, whichever is later.
+
+** File other pretrial motions 28 days before trial term
+:PROPERTIES:
+:RULE_ID: other-pretrial-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Other pretrial motions, including motions in limine, shall be filed no later than twenty-eight (28) days prior to the term at which the case is scheduled to be tried, with Responses due seven (7) days later.
+#+end_quote
+Other pretrial motions are due 28 days before the trial term, and responses are due seven days later.
+
+** File motions to continue trial 28 days before trial term
+:PROPERTIES:
+:RULE_ID: trial-continuance-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 28
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+Motions to continue trial shall be filed no later than twenty-eight (28) days prior to the term at which the case is scheduled to be tried.
+#+end_quote
+A trial continuance motion is due at least 28 days before the scheduled trial term.
+
+** File government-funded subpoena motions 14 days before trial term
+:PROPERTIES:
+:RULE_ID: subpoena-motion-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:CONDITION: subpoena sought at government expense under Fed. R. Crim. P. 17(b)
+:LOCATOR: ¶ 7
+:END:
+#+begin_quote
+Motions for issuance of subpoenas at government expense under Fed. R. Crim. P. 17(b) must be filed no later than fourteen (14) days before the term at which the case is scheduled to be tried.
+#+end_quote
+File a Rule 17(b) subpoena motion at least 14 days before the trial term.
+
+** File proposed jury materials in Word and email chambers 14 days before trial term
+:PROPERTIES:
+:RULE_ID: jury-material-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions voir-dire verdict-form
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+Proposed jury instructions, voir dire, and verdict sheets shall be filed and emailed to chambers at Orso_Chamber@ncwd.uscourts.gov in Word documents, no later than fourteen (14) days prior to the term at which the case is scheduled to be tried.
+#+end_quote
+File and email the jury instructions, voir dire, and verdict sheets as Word documents at least 14 days before the trial term.
+
+** Submit proposed jury instructions jointly in one Word document
+:PROPERTIES:
+:RULE_ID: joint-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 8(a)
+:END:
+#+begin_quote
+Counsel must prepare and jointly submit a single Word document of proposed jury instructions that are narrowly tailored to the anticipated issues arising at trial, subject to supplementation at the close of evidence.
+#+end_quote
+Counsel must jointly prepare one Word document with narrowly tailored proposed instructions; supplementation may follow at the close of evidence.
+
+** Serve PSR objections within 14 days after receipt
+:PROPERTIES:
+:RULE_ID: psr-objection-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:VALUE: 14
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: within
+:LOCATOR: ¶ 10
+:END:
+#+begin_quote
+Objections to the PSR must be served not later than fourteen (14) days after receipt of the PSR.
+#+end_quote
+Serve PSR objections within 14 days after receiving the report.
+
+** File variance motions and sentencing memoranda 10 days before sentencing
+:PROPERTIES:
+:RULE_ID: variance-sentencing-memorandum-deadline
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:VALUE: 10
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:LOCATOR: ¶ 11
+:END:
+#+begin_quote
+Any motion for a variance from the advisory Sentencing Guidelines range, as well as any sentencing memorandum counsel may wish to submit for the Court’s consideration, must be filed not later than ten (10) days before the sentencing date, with any memorandum in opposition due not later than five (5) days before the sentencing date.
+#+end_quote
+Variance motions and sentencing memoranda are due at least 10 days before sentencing; opposition memoranda are due at least five days before.
 
 * Verification
