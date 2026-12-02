@@ -17,15 +17,336 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The order sets traffic case payment and traffic school procedures, including payment continuances, eligibility for traffic school, and administrative fees. It also addresses correction of incomplete citations, changes to payment plans, and refund or transfer of overpayments. The extracted text is blank, so rule quotes require OCR.
+The order sets traffic fine payment extensions, installment and fee changes, insurance-based bail reductions, and traffic school deadlines and fees. It also provides procedures for correcting incomplete citations and refunding or transferring overpayments.
 
 * Rules
+
+** Initial fine payment continuance
+:PROPERTIES:
+:RULE_ID: initial-payment-extension
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Payment of Traffic Fines
+:END:
+#+begin_quote
+Court staff is authorized to grant: one ninety (90) day
+#+end_quote
+Staff may give one 90-day extension for initial payment.
+
+** Monthly plan continuance
+:PROPERTIES:
+:RULE_ID: monthly-payment-extension
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Payment of Traffic Fines
+:END:
+#+begin_quote
+once monthly payments have been established;
+#+end_quote
+Staff may grant one 90-day continuance after a monthly plan is established.
+
+** Change monthly payment due date
+:PROPERTIES:
+:RULE_ID: monthly-due-date-change
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Payment of Traffic Fines
+:END:
+#+begin_quote
+specific day of the month that the
+#+end_quote
+Staff may approve one request to change the monthly due date.
+
+** Longer payment extension request
+:PROPERTIES:
+:RULE_ID: long-payment-extension
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Payment of Traffic Fines
+:END:
+#+begin_quote
+Any requests for a continuance of more
+than ninety (90) days shall be made to a judicial officer either
+in writing or through a personal court appearance.
+#+end_quote
+A request exceeding 90 days goes to a judicial officer in writing or at a personal appearance.
+
+** Reduce bail on later proof of insurance
+:PROPERTIES:
+:RULE_ID: insurance-bail-reduction
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Violations of Vehicle Code § 16028
+:END:
+#+begin_quote
+The court staff is authorized to reduce the bail amount by
+half for a defendant charged with a violation of Vehicle Code §
+16028, subdivision (a) who obtains written evidence of financial
+responsibility (i.e., proof of insurance) after the date of the
+charged violation.
+#+end_quote
+Later written proof of financial responsibility permits staff to reduce bail by half.
+
+** Traffic school completion extension
+:PROPERTIES:
+:RULE_ID: traffic-school-extension
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Completion of Traffic School
+:END:
+#+begin_quote
+Court staff is authorized to grant one ninety
+(90) day continuance to complete traffic school.
+#+end_quote
+Staff may grant one 90-day traffic school completion extension.
+
+** Longer traffic school extension request
+:PROPERTIES:
+:RULE_ID: long-traffic-school-extension
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Completion of Traffic School
+:END:
+#+begin_quote
+Any requests for a continuance of more than
+ninety (90) days shall be made to a judicial officer either in writing or through a personal court
+appearance.
+#+end_quote
+A request exceeding 90 days goes to a judicial officer.
+
+** Accept timely traffic school completion proof
+:PROPERTIES:
+:RULE_ID: traffic-school-proof
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Acceptance of Traffic School Proof of Completion
+:END:
+#+begin_quote
+Court staff is authorized to accept proof of completion of
+traffic school provided traffic school is completed by the due
+date.
+#+end_quote
+Staff may accept completion proof if the course is completed by its due date.
+
+** Late traffic school request window
+:PROPERTIES:
+:RULE_ID: late-traffic-school-request
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Requests for Traffic School After Payment
+:END:
+#+begin_quote
+Provided the defendant is otherwise eligible to attend
+traffic school, Court staff is authorized to accept requests to
+attend traffic school if made within one hundred and eighty (180)
+days of payment of the fine, bail forfeiture or a guilty verdict.
+#+end_quote
+An otherwise eligible defendant may request traffic school within 180 days of payment, bail forfeiture, or guilty verdict.
+
+** Fee for late traffic school request
+:PROPERTIES:
+:RULE_ID: traffic-school-administrative-fee
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Requests for Traffic School After Payment
+:END:
+#+begin_quote
+To be valid, the sixty-seven dollar ($67.00) administrative fee
+must accompany the request.
+#+end_quote
+The request must include the $67 administrative fee.
+
+** Return citation with face error before entry
+:PROPERTIES:
+:RULE_ID: citation-face-error
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Incomplete Traffic Infraction Filings
+:END:
+#+begin_quote
+the citation will not be entered. The incorrect citation
+shall be returned to the issuing agency for correction.
+#+end_quote
+A citation with a face error found before entry is returned for correction.
+
+** Strike citation not corrected within six months
+:PROPERTIES:
+:RULE_ID: citation-correction-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Incomplete Traffic Infraction Filings
+:END:
+#+begin_quote
+In the event that a corrected citation is not received from the issuing agency within six (6) months of return
+to the agency, the incomplete filing will be stricken from the
+Court’s case management system.
+#+end_quote
+The court strikes an incomplete filing if correction is not received within six months.
+
+** Same-day payment failure may convert plan
+:PROPERTIES:
+:RULE_ID: same-day-payment-default
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Requests for Monthly Payments
+:END:
+#+begin_quote
+Court staff is authorized on that same day to either:
+#+end_quote
+After same-day payment fails, staff may add the fee and allow 90 days or convert to monthly payments.
+
+** Remove payment fee for same-day payoff
+:PROPERTIES:
+:RULE_ID: same-day-fee-waiver
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Requests for Monthly Payments
+:END:
+#+begin_quote
+For defendants who elect in Court to either pay their fine in
+full by a future date or by monthly payments, Court staff is
+authorized to delete the thirty dollar ($30.00) administrative fee
+or the thirty-five dollar ($35.00) installment fee if the
+defendant pays in full on the date of their court appearance.
+#+end_quote
+Staff may remove the applicable fee if the defendant pays in full on the appearance date.
+
+** Convert future payment before due date
+:PROPERTIES:
+:RULE_ID: convert-future-payment-plan
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Requests for Monthly Payments
+:END:
+#+begin_quote
+For defendants who elect in Court to pay their fine in full
+by a future date, Court staff is authorized to convert those
+defendants to either a monthly payment plan or a traffic school
+payment plan if the defendant’s request is made prior to the date
+by which the fine was ordered to be paid in full.
+#+end_quote
+Before the due date, a defendant may request a monthly or traffic school plan.
+
+** Change installment fee on early full payment
+:PROPERTIES:
+:RULE_ID: fee-change-first-installment
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Requests for Monthly Payments
+:END:
+#+begin_quote
+For defendants who elect in Court to pay by monthly payments,
+Court staff is authorized to vacate the thirty-five dollar
+($35.00) installment fee and add a thirty dollar ($30.00)
+administrative fee if the defendant pays in full by their first
+monthly payment due date.
+#+end_quote
+If the defendant pays by the first monthly due date, staff may replace the installment fee with the administrative fee.
+
+** Refund overpayment
+:PROPERTIES:
+:RULE_ID: overpayment-refund
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Transferring Overpayments
+:END:
+#+begin_quote
+In the event a defendant remits more money than is due on a
+case, the overpayment shall be refunded to the defendant, unless
+the defendant has an outstanding balance in a different case with
+the Court that has a disposition,
+#+end_quote
+The court refunds an overpayment unless a disposed case has an outstanding balance.
+
+** Transfer overpayment to disposed case with balance
+:PROPERTIES:
+:RULE_ID: overpayment-transfer
+:TOPIC: other
+:PROPOSED_TOPIC: traffic-case-processing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Transferring Overpayments
+:END:
+#+begin_quote
+in which case Court staff is authorized to transfer the overpayment to the
+case with an outstanding balance.
+#+end_quote
+Staff may transfer the overpayment to the other disposed case with a balance.
 
 * Verification
