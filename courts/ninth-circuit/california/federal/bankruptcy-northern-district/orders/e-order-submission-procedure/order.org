@@ -17,13 +17,84 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+The E-Orders procedure sets format and upload requirements for proposed orders in ECF. Orders must be complete, searchable PDFs with accurate service lists, and counsel must link them to the related docket event and use the correct order type.
 
 * Rules
+
+** Submit searchable complete pdf
+:PROPERTIES:
+:RULE_ID: submit-searchable-complete-pdf
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: A. Order Format
+:END:
+#+begin_quote
+The order must be submitted in PDF format. The order should be created in a word processing application and directly converted to PDF format using Adobe Acrobat or similar software. DO NOT UPLOAD A SCANNED ORDER.
+#+end_quote
+Submit a directly converted PDF, not a scanned order, and include complete caption information.
+
+** Include accurate service list
+:PROPERTIES:
+:RULE_ID: include-accurate-service-list
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: A. Order Format
+:END:
+#+begin_quote
+On a separate page. Include a service list for all parties who are not receiving electronic notices and are required to be served with the order under applicable federal bankruptcy and local rules.
+#+end_quote
+Include a separate service list for required recipients who do not receive electronic notice and verify their current addresses.
+
+** File stipulation and order separately
+:PROPERTIES:
+:RULE_ID: file-stipulation-and-order-separately
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: A. Order Format
+:END:
+#+begin_quote
+Do not submit a stipulation and order. Both documents should be filed separately under ECF and E-orders, respectively.
+#+end_quote
+File the stipulation on ECF and submit the proposed order separately through E-Orders.
+
+** Enter related document number
+:PROPERTIES:
+:RULE_ID: enter-related-document-number
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: B. Uploading and Submitting a Proposed Order, step 5
+:END:
+#+begin_quote
+Orders cannot be submitted using the Upload Single Order event without the related document number.
+#+end_quote
+Enter the docket number of the related pleading when uploading the proposed order.
+
+** Use directed order type
+:PROPERTIES:
+:RULE_ID: use-directed-order-type
+:TOPIC: proposed-orders
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:LOCATOR: B. Uploading and Submitting a Proposed Order, step 6
+:END:
+#+begin_quote
+Do not use Hearing Scheduled unless specifically instructed to do so by the judge.
+#+end_quote
+Select the order type directed by the procedure and do not select Hearing Scheduled absent the judge’s instruction.
 
 * Verification
