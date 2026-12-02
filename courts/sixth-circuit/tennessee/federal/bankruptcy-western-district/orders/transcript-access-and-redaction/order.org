@@ -17,18 +17,135 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is unreadable and contains only page breaks.
+The order restricts remote access to transcripts for 90 days and provides access for parties who purchase transcripts. Parties have seven days to give notice of intent to request redaction and 21 days to file a statement identifying specified personal data identifiers. The order assigns redaction responsibility to attorneys and pro se parties and sets redaction formats and transcript filing deadlines.
 
 * Rules
+** Only reporter or transcriber may electronically file transcript
+:PROPERTIES:
+:RULE_ID: transcript-filing
+:TOPIC: other
+:PROPOSED_TOPIC: transcript-access
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Transcripts of court proceedings may only be electronically filed by the court
+reporter or transcriber and docketed by the clerk’s office.
+#+end_quote
+The court reporter or transcriber files transcripts electronically; the Clerk dockets them.
+
+** Remote PACER access restricted for 90 days except as specified
+:PROPERTIES:
+:RULE_ID: transcript-access-restriction
+:TOPIC: other
+:PROPOSED_TOPIC: transcript-access
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 90
+:UNIT: days
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+For a period of 90 days
+from the filing of the transcript, electronic access via PACER will not be permitted
+except as provided under paragraph 2 below.
+#+end_quote
+Remote PACER access is restricted for 90 days, subject to the order's exceptions.
+
+** Parties must file notice of intent to request redaction within seven calendar days
+:PROPERTIES:
+:RULE_ID: transcript-redaction-notice-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 7
+:UNIT: days
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The parties shall have seven calendar days
+from the date of filing of the transcript to file local form “Notice of Intent to Request Redaction of Transcript” (Exhibit 2).
+#+end_quote
+File the notice of intent within seven calendar days of transcript filing.
+
+** Timely-noticing party must file identifier statement within 21 days and serve reporter
+:PROPERTIES:
+:RULE_ID: transcript-redaction-statement-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 21
+:UNIT: days
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Parties who timely file the local form “Notice of Intent to Request Redaction of Transcript” shail, within 21 calendar days of the filing of the transcript, unless otherwise ordered by the court, file a “Statement of Personal Data Identifier Redaction Request” (“Statement”)
+#+end_quote
+A party who timely notices must file the statement within 21 days and serve a copy on the reporter or transcriber.
+
+** Redaction statement must identify personal data by page and line without exposing it
+:PROPERTIES:
+:RULE_ID: transcript-redaction-statement-content
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+which shall indicate, by page and line number,
+the location of the personal data identifiers for which redaction is being requested.
+#+end_quote
+Identify the location by page and line, and word the public statement to avoid unredacted identifiers.
+
+** Parties must handle redactions in their own statements and witnesses they called
+:PROPERTIES:
+:RULE_ID: party-redaction-responsibility
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Each party is responsible for reviewing and indicating redactions in the testimony of the witnesses that were called by the
+party and for that party's own statements.
+#+end_quote
+Each party reviews its own statements and testimony of its witnesses for redaction.
+
+** Reporter must file redacted transcript within 31 days after transcript filing
+:PROPERTIES:
+:RULE_ID: redacted-transcript-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 31
+:UNIT: days
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+The court reporter or transcriber shall then electronically file, within 31 calendar days
+from the filing of the transcript, a redacted transcript with an amended certification
+#+end_quote
+The reporter or transcriber files the redacted version within 31 calendar days after initial filing.
 
 * Verification
-
-
-
- Verification
