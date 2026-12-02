@@ -17,14 +17,113 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text contains no readable document content.
+This order sets a 90-day restriction period for court transcripts and procedures for requesting redaction of personal identifiers. Parties must file a notice of intent within seven days and a specific redaction request within 21 days; transcribers must complete requested redactions within 31 days. Filers and hearing attendees are responsible for redaction, not the clerk.
 
 * Rules
+** Limit personal identifiers in filings to the permitted redacted form
+:PROPERTIES:
+:RULE_ID: personal-data-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Fed. R. Bankr. P. 9037(a), p. 1
+:END:
+#+begin_quote
+Unless the court orders otherwise, in an electronic or paper filing made with the court that
+contains an individual’s social security number and taxpayer identification number, or
+birth date, the name of an individual, other than the debtor, known to be and identified as
+a minor, or a financial account number, a party or nonparty making the filing may include
+only:
+
+(1) the last four digits of the social security number and taxpayer identification number;
+(2) the year of the individual’s birth
+
+(3) the minor’s initials; and
+
+(4) the last four digits of the financial account number.
+#+end_quote
+Redact the covered identifiers to the limited information listed in Rule 9037(a).
+** File notice of intent to request transcript redaction within seven days
+:PROPERTIES:
+:RULE_ID: transcript-redaction-intent-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: calendar days after transcript filed in CM/ECF
+:CASE_TYPES: bankruptcy
+:LOCATOR: Overview E(1), p. 2
+:END:
+#+begin_quote
+Within seven (7) calendar
+days of the filing in CM/ECF of the official transcript, each party wishing to redact a transcript must inform the court,
+by filing a Notice of Intent to Request Transcript Redaction with the clerk,
+#+end_quote
+A party seeking transcript redaction must file its notice of intent within seven calendar days after filing.
+** File and serve detailed transcript redaction request within 21 days
+:PROPERTIES:
+:RULE_ID: transcript-redaction-request-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 21
+:UNIT: days
+:CONDITION: calendar days after transcript filed, unless court orders longer period
+:CASE_TYPES: bankruptcy
+:LOCATOR: Overview E(2), p. 2
+:END:
+#+begin_quote
+If redaction is requested, a party has 21 calendar days from the filing of the
+transcript, or longer if a court so orders, to file a Request for Redaction indicating where the personal identifiers to be redacted appear in the transcript.
+#+end_quote
+Identify the personal identifiers and their page and line locations in the request, and serve the request on the transcriber.
+** Transcriber completes redactions within 31 days
+:PROPERTIES:
+:RULE_ID: transcriber-redaction-completion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 31
+:UNIT: days
+:CONDITION: calendar days after transcript filed, unless court orders longer period
+:CASE_TYPES: bankruptcy
+:LOCATOR: Overview E(3), p. 3
+:END:
+#+begin_quote
+The transcriber must, within 31 calendar days of the filing of the
+transcript, or longer if the court so orders, perform the requested
+redactions, and file a Redacted Transcript with the clerk.
+#+end_quote
+The transcriber performs the requested redactions and files a redacted transcript within 31 days.
+** Keep unredacted transcript restricted after redacted transcript is filed
+:PROPERTIES:
+:RULE_ID: unredacted-transcript-remains-restricted
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Overview E(4)(b), p. 3
+:END:
+#+begin_quote
+If a redacted version of the transcript is filed, the redacted version
+will be made available via remote electronic access and at the
+public terminal for viewing and printing, The unredacted version
+will remain permanently restricted.
+#+end_quote
+Once a redacted transcript is filed, the redacted version is available for public access while the original stays restricted.
+
 
 * Verification

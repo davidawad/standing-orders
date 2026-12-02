@@ -17,14 +17,76 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text contains no readable document content.
+When a trustee objection to confirmation or motion to dismiss requires a hearing, the debtor must file an amended plan or request a continuance by noon at least two business days before the hearing. Missing the deadline reduces counsel’s compensation by $250 per incident. The order also sets conditions and objections for attorney fees after preconfirmation dismissal.
 
 * Rules
+** File amended plan or continuance request by deadline
+:PROPERTIES:
+:RULE_ID: amended-plan-or-continuance-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: hearing
+:VALUE: 2
+:UNIT: court-days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: hearing required on trustee objection to confirmation or motion to dismiss; deadline is noon CDT
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+an amended Chapter
+13 plan filed in response to such pleading must be filed by 12:00 p.m., Noon, CDT, no less
+than two (2) business days prior to the scheduled confirmation hearing.
+#+end_quote
+File the amended plan by the deadline or file a continuance request by the same deadline.
+** Late plan or continuance request reduces compensation by $250
+:PROPERTIES:
+:RULE_ID: late-plan-or-continuance-fee-reduction
+:TOPIC: other
+:PROPOSED_TOPIC: attorney-compensation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: counsel misses the deadline when necessary to resolve the trustee objection or motion
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 2(i), p. 1
+:END:
+#+begin_quote
+If counsel for a debtor fails to comply with the deadline established herein for filing an
+amended Chapter 13 Plan or request for continuance when necessary to resolve the
+Chapter 13 Trustee’s Objection to Confirmation or Motion to Dismiss, then pursuant
+to 11 U.S.C. § 329(b) and Local Rule 2016-1(1), the amount of compensation awarded
+to counsel shall be and is hereby reduced by $250.00, per incident, per case,
+#+end_quote
+Counsel’s compensation is reduced by $250 for each missed deadline in each case.
+** Object within seven days to allowed administrative fee after dismissal
+:PROPERTIES:
+:RULE_ID: objection-to-postdismissal-fee
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: order of dismissal
+:CASE_TYPES: bankruptcy
+:LOCATOR: ¶ 3, p. 2
+:END:
+#+begin_quote
+shall have seven (7) days from the
+date of the order of dismissal to object to the allowance of such administrative-expense.
+#+end_quote
+An interested party may object to the allowed administrative expense within seven days after dismissal.
+
 
 * Verification

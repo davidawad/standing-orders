@@ -17,14 +17,66 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text contains no readable document content.
+When a debtor adds a creditor missing from the original matrix, the debtor must send that creditor the bankruptcy notice within three calendar days and promptly file proof of service. Failure may lead to dismissal or other sanctions.
 
 * Rules
+** Send case notice to added creditors within three calendar days
+:PROPERTIES:
+:RULE_ID: added-creditor-notice
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:VALUE: 3
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: creditor is added after the original matrix was filed
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+If the debtor adds any creditors to the Schedules which were not included on the original Creditor Matrix filed with the petition, the debtor is hereby required and directed to mail the Notice of Bankruptcy Case, Meeting of Creditors, & Deadlines to such added creditors within three (3) calendar days after the creditor is added to the case
+#+end_quote
+Mail the required bankruptcy notice to each added creditor within three calendar days after adding the creditor.
+** Immediately file certificate of service for added creditors
+:PROPERTIES:
+:RULE_ID: added-creditor-certificate
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+and shall immediately file a Certificate of Service reflecting service upon each added creditor.
+#+end_quote
+File a certificate showing service on every added creditor immediately after mailing the notice.
+** Failure to timely serve or certify may result in sanctions
+:PROPERTIES:
+:RULE_ID: added-creditor-sanctions
+:TOPIC: other
+:PROPOSED_TOPIC: case-dismissal
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: required notice is not timely mailed or certificate of service is not filed
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Failure to timely mail the required Notice or to file the Certificate of Service shall constitute cause for dismissal of the case or other appropriate sanctions.
+#+end_quote
+Failure to comply is cause for dismissal or other appropriate sanctions.
+
 
 * Verification

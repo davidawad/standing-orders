@@ -17,14 +17,156 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text contains no readable document content.
+The order specifies notice and service requirements for pleadings filed with negative notice and identifies the pleadings eligible for that procedure. A response prompts a hearing within 30 days; without a timely response, the court may grant relief without a hearing. Motions to suspend plan payments have additional limits and submission deadlines.
 
 * Rules
+** Serve pleading and notice on required recipients
+:PROPERTIES:
+:RULE_ID: negative-notice-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-of-process
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B(i), p. 1
+:END:
+#+begin_quote
+The Movant must serve the pleading and Notice upon the following:
+
+the Debtor;
+
+the Claimant;
+
+the Trustee; and
+
+any other entity required to be served pursuant to the Federal Rules of Bankruptcy
+Procedure and as the Court may direct.
+#+end_quote
+Serve the pleading and notice on the debtor, claimant, trustee, and any additional required recipient.
+** Notice must state response deadline and consequence of no response
+:PROPERTIES:
+:RULE_ID: negative-notice-response-information
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B(ii), p. 1
+:END:
+#+begin_quote
+The Notice must advise the parties of the date by which a response is due (the “Response
+Deadline”) and that failure to timely file a response may result in the Court entering an order
+approving the relief requested without further notice or hearing.
+#+end_quote
+State the response deadline and warn that failure to respond may result in approval without further notice or hearing.
+** Response by deadline leads to hearing within 30 days
+:PROPERTIES:
+:RULE_ID: negative-notice-response-hearing
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: hearing
+:VALUE: 30
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:CONDITION: response filed by response deadline
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B(iv), p. 1
+:END:
+#+begin_quote
+If a response is filed by the Response Deadline, the Court will schedule the matter for
+hearing within thirty (30) days following the response date.
+#+end_quote
+The court schedules a hearing within 30 days after a timely response.
+** Unopposed negative-notice pleading may be granted without hearing
+:PROPERTIES:
+:RULE_ID: negative-notice-unopposed-relief
+:TOPIC: hearing-scheduling
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CONDITION: no timely response; court may still schedule a hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B(v), p. 1
+:END:
+#+begin_quote
+If a response is not timely filed by the Response Deadline, the Court will consider the
+pleading unopposed and may enter an order approving the requested relief without further
+notice or hearing.
+#+end_quote
+If no timely response is filed, the court may grant the requested relief without further notice or hearing.
+** Negative-notice stay motions include statutory-deadline waiver
+:PROPERTIES:
+:RULE_ID: stay-motion-negative-notice-waiver
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion seeks relief from automatic stay and uses negative notice
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B(iii), p. 1
+:END:
+#+begin_quote
+For Motions to Lift the Automatic Stay, the Notice must include a waiver, stating
+substantially as follows:
+
+NEGATIVE NOTICE WAIVER: The movant hereby waives any and all
+applicable 11 U.S.C. § 362(e) deadlines and agrees that the automatic stay shall
+continue in effect pending the conclusion of any hearing on, and final
+determination of, this Motion.
+#+end_quote
+Include the specified waiver of applicable stay deadlines in a negative-notice motion to lift the stay.
+** Negative notice suspension motion is limited to three months and requires conditions
+:PROPERTIES:
+:RULE_ID: negative-notice-payment-suspension-conditions
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief
+:CONDITION: motion to suspend Chapter 13 plan payments using negative notice
+:CASE_TYPES: bankruptcy
+:LOCATOR: § C(viii), p. 3
+:END:
+#+begin_quote
+The Motion may not request more than a three-month suspension of Plan payments
+with negative notice;
+
+The Motion must specifically plead cause or reason for the suspension with supporting
+facts sufficient to allow the Trustee and creditors to evaluate the merits of the Motion;
+
+The Motion must propose a three-month payment monitoring period upon resumption
+of Plan payments;
+#+end_quote
+Limit the requested suspension to three months, plead supporting cause, and propose a three-month monitoring period after payments resume.
+** Submit suspension order within seven calendar days after notice period
+:PROPERTIES:
+:RULE_ID: negative-notice-suspension-order-deadline
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:CONDITION: negative-notice period expires on a plan-payment suspension motion
+:CASE_TYPES: bankruptcy
+:LOCATOR: § C(viii), p. 3
+:END:
+#+begin_quote
+The Order Approving the Motion must be submitted to the Court within seven (7)
+calendar days of expiration of the negative notice period by Counsel for the Debtor(s)
+or the Motion will be denied.
+#+end_quote
+Debtor’s counsel must submit the approval order within seven calendar days after the negative-notice period ends.
+
 
 * Verification

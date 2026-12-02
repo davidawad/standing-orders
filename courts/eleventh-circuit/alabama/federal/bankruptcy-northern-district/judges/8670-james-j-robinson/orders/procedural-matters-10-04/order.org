@@ -17,14 +17,72 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text contains no readable document content.
+In composition Chapter 13 cases proposing less than full payment to unsecured creditors, debtors must provide financial and asset documentation within 14 days and redact sensitive identifiers. Certain payment suspension, reduction, and plan modification motions receive 21 days for objection. The order also addresses preconfirmation adequate-protection payments.
 
 * Rules
+** Provide supporting documents for less-than-100% composition plan within 14 days
+:PROPERTIES:
+:RULE_ID: composition-plan-financial-documents
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:VALUE: 14
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: Chapter 13 plan pays less than 100% to unsecured creditors, or qualifying plan modification is filed
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B, p. 1
+:END:
+#+begin_quote
+the debtor
+must provide to the chapter 13 trustee and file with the clerk the following additional
+documentation:
+#+end_quote
+Provide the specified income and asset records to the trustee and file them with the clerk within 14 days.
+** Redact personal identifiers and file documents using proper docket event
+:PROPERTIES:
+:RULE_ID: composition-plan-document-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § B, p. 1
+:END:
+#+begin_quote
+Before filing these documents, the debtor shall redact all but the last four digits of the
+Social Security number and any account numbers, the names of all minor children, and the
+month and day of any birth date. Further, these documents shall be filed using the appropriate
+docket event so this information is protected for privacy purposes
+#+end_quote
+Redact the listed personal information and select the docket event intended to protect the information.
+** Objection period for covered payment or plan motions is 21 days
+:PROPERTIES:
+:RULE_ID: chapter-13-motion-objection-period
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:VALUE: 21
+:UNIT: days
+:CONDITION: suspension, reduction, or plan modification motion; excludes schedule amendment without plan modification motion
+:CASE_TYPES: bankruptcy
+:LOCATOR: § C, p. 2
+:END:
+#+begin_quote
+the clerk shall send a notice to the parties to whom notice is properly given advising the party
+that a motion has been filed and that the party has twenty-one days from the date of the notice to
+object to the filed motion and to request a hearing.
+#+end_quote
+The clerk gives parties 21 days from notice to object and request a hearing.
+
 
 * Verification
