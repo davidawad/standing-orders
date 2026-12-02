@@ -18,14 +18,246 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text is empty, so the requirements cannot be read from this copy.
+This standing order sets the schedule and briefing requirements for individual Social Security appeals under 42 U.S.C. § 405(g). It sets deadlines and page limits for the Commissioner’s answer and motions, the parties’ briefs, and oral argument. Briefs must cite the record and legal authorities, and certain hard-to-find authorities must be attached.
 
 * Rules
+** Commissioner answers within 60 days after commencement notice
+:PROPERTIES:
+:RULE_ID: commissioner-answer-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: *
+:VALUE: 60
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The Commissioner of Social Security shall file an answer within 60 days after the
+Notice of Social Security Action Commenced is transmitted by the Clerk of Court.
+#+end_quote
+The Commissioner’s answer is due within 60 days after the Clerk transmits the notice.
+** Commissioner may limit answer and choose which allegations to address
+:PROPERTIES:
+:RULE_ID: commissioner-answer-content
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: respondent
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+The answer
+may be limited to a certified copy of the administrative record, and to any affirmative defenses
+under Civil Rule 8(c). The Commissioner may, but is not required to, answer any allegations
+that the Commissioner may wish to address in the pleadings.
+#+end_quote
+The answer may include the certified administrative record and Rule 8(c) defenses; other allegations need not be answered.
+** File Rule 12 motion within 60 days after commencement notice
+:PROPERTIES:
+:RULE_ID: rule-12-motion-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 60
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+The Commissioner must file any motion under Federal Rule of Civil Procedure 12
+within 60 days after the Notice of Social Security Action Commenced is transmitted by the Clerk
+of Court.
+#+end_quote
+File any Rule 12 motion within the same 60-day period.
+** Plaintiff files opening brief within 30 days after later triggering event
+:PROPERTIES:
+:RULE_ID: plaintiff-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:ANCHOR: filing-of-answer
+:RELATION: after
+:CONDITION: after answer or after order disposing of last pending Rule 12 motion, whichever is later
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+The plaintiff must file and serve on the Commissioner a Brief for the requested
+relief within 30 days after the answer is filed or 30 days after entry of an order disposing of the
+last remaining Federal Rule of Civil Procedure 12 motion, whichever is later.
+#+end_quote
+File and serve the opening brief within 30 days of the later of the answer or disposition of the last Rule 12 motion.
+** Plaintiff brief identifies errors and is limited to 20 pages
+:PROPERTIES:
+:RULE_ID: plaintiff-brief-content-and-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: motion-brief
+:VALUE: 20
+:UNIT: pages
+:CASE_TYPES: civil
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+The Brief must list the specific errors upon which plaintiff seeks reversal of the Commissioner’s decision (see
+sample Brief, Attachment A). Plaintiff’s Brief shall not exceed twenty (20) pages in length,
+exclusive of any caption, cover page, table of contents, table of authorities, signature block, and
+appendices.
+#+end_quote
+Identify the specific claimed errors and keep the brief within 20 pages, excluding the listed materials.
+** Commissioner files response brief within 30 days after service
+:PROPERTIES:
+:RULE_ID: commissioner-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+The Commissioner must file and serve on the plaintiff a Brief within 30 days after
+service of the plaintiff’s Brief.
+#+end_quote
+File and serve the Commissioner’s brief within 30 days after service of the plaintiff’s brief.
+** Commissioner brief addresses errors and is limited to 15 pages
+:PROPERTIES:
+:RULE_ID: commissioner-brief-content-and-limit
+:TOPIC: page-limit
+:MODALITY: requires
+:SUBJECT: respondent
+:APPLIES_TO: motion-brief
+:VALUE: 15
+:UNIT: pages
+:CASE_TYPES: civil
+:LOCATOR: ¶ 5, p. 1
+:END:
+#+begin_quote
+The Commissioner’s Brief must specifically address the errors
+identified by plaintiff, and shall not exceed fifteen (15) pages in length, exclusive of any caption,
+cover page, table of contents, table of authorities, signature block, and appendices.
+#+end_quote
+Address the plaintiff’s identified errors and keep the response brief within 15 pages, excluding the listed materials.
+** Plaintiff reply brief due within 14 days and limited to eight pages
+:PROPERTIES:
+:RULE_ID: plaintiff-reply-deadline-and-limit
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: reply-brief
+:VALUE: 14
+:UNIT: days
+:CASE_TYPES: civil
+:LOCATOR: ¶ 6, p. 1
+:END:
+#+begin_quote
+The plaintiff may file and serve on the Commissioner a Reply Brief within 14
+days after service of the Commissioner’s Brief. The plaintiff’s Reply Brief shall not exceed
+eight (8) pages in length, exclusive of any caption, cover page, table of contents, table of
+authorities, signature block, and appendices.
+#+end_quote
+A reply is due within 14 days after service of the response brief and is limited to eight pages, excluding the listed materials.
+** Support factual assertions with record citations and cite legal authorities
+:PROPERTIES:
+:RULE_ID: brief-citation-requirements
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief reply-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+The Briefs must support assertions of fact by citations to particular parts of the
+record. The Briefs must also cite all statutes, regulations, and cases relied upon in the
+conclusions of law that are presented.
+#+end_quote
+Cite specific record portions for facts and cite the legal authorities supporting conclusions of law.
+** Attach certain authorities not readily available online
+:PROPERTIES:
+:RULE_ID: brief-appendix-materials
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief reply-brief
+:CASE_TYPES: civil
+:LOCATOR: ¶ 7, p. 2
+:END:
+#+begin_quote
+If a party references a particular regulation, Social Security Ruling, recently-enacted statutory amendment, or unpublished opinion that is not readily available on Internet legal websites, a copy shall be attached to the Brief as an Appendix.
+#+end_quote
+Attach a copy of the specified hard-to-find authorities to the brief.
+** Schedule oral argument on 20 days notice unless waived or unnecessary
+:PROPERTIES:
+:RULE_ID: oral-argument-scheduling
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: hearing
+:VALUE: 20
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: after plaintiff reply is filed or reply time expires, unless parties waive argument or court finds it unnecessary
+:CASE_TYPES: civil
+:LOCATOR: ¶ 8, p. 2
+:END:
+#+begin_quote
+After the plaintiff’s Reply Brief is filed or the time for such filing expires, the
+action will be scheduled for oral argument upon 20 days’ notice unless either (i) the parties
+waive oral argument, or (ii) the Court in its discretion determines that oral argument is not
+necessary.
+#+end_quote
+Oral argument is scheduled on 20 days’ notice unless waived or deemed unnecessary by the court.
+** Each party receives 15 minutes for oral argument absent additional time
+:PROPERTIES:
+:RULE_ID: oral-argument-time
+:TOPIC: oral-argument
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:VALUE: 15
+:UNIT: minutes
+:CASE_TYPES: civil
+:LOCATOR: ¶ 9, p. 2
+:END:
+#+begin_quote
+At oral argument, each party will be afforded fifteen (15) minutes to present
+arguments to the Court. Additional time may be permitted in the Court’s discretion for good
+cause shown.
+#+end_quote
+Each side receives 15 minutes unless the court grants additional time for good cause.
+** Enter scheduling order after complaint and fee or IFP grant
+:PROPERTIES:
+:RULE_ID: social-security-scheduling-order
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 10, p. 2
+:END:
+#+begin_quote
+A scheduling order shall be entered by the Clerk of Court in each Social Security
+action upon receipt of the complaint and filing fee, or the granting of an IFP motion.
+#+end_quote
+The clerk enters a scheduling order after receiving the complaint and fee or after IFP status is granted.
+
 
 * Verification
