@@ -17,14 +17,78 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted copy contains no readable text for this local-rule amendment.
+The order establishes procedures for supplementing the state-court record after removal and refiling pending state-court motions. It requires expanded citizenship disclosures in diversity actions, applicable pro hac vice renewal fees, and protects ADR communications from disclosure and use as evidence.
 
 * Rules
+** File relevant state-court record within 30 days after removal
+:PROPERTIES:
+:RULE_ID: removal-record-supplement
+:TOPIC: other
+:PROPOSED_TOPIC: removal-procedure
+:MODALITY: requires
+:SUBJECT: petitioner
+:APPLIES_TO: notice-of-removal
+:VALUE: 30
+:UNIT: days
+:CONDITION: after filing notice of removal, for record not previously filed
+:LOCATOR: LR 81.1(a), p. 1
+:END:
+#+begin_quote
+When removing an action from state court, within 30 days following the filing of a Notice of Removal, the removing party must electronically file any portion of the state court record it considers relevant to the removed action that the removing party did not file at the time of removal pursuant to 28 U.S.C, § 1446(a).
+#+end_quote
+The removing party electronically files relevant state-court record not included at removal within 30 days.
+
+** Refile pending state-court motion within 14 days after removal
+:PROPERTIES:
+:RULE_ID: refile-pending-motion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:VALUE: 14
+:UNIT: days
+:CONDITION: after removal, if movant wants the district court to rule on the pending motion
+:LOCATOR: LR 81.1(b), p. 1
+:END:
+#+begin_quote
+If any motion remains pending in state court at the time of removal, and if the movant wishes the District Court to rule on the motion, the party that initially filed the motion must refile the motion in the District Court case within 14 days after removal.
+#+end_quote
+The party that filed a pending state-court motion must refile it within 14 days if it wants a district-court ruling.
+
+** List entity owners' citizenship in diversity disclosure
+:PROPERTIES:
+:RULE_ID: entity-owner-citizenship-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: diversity-disclosure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: diversity action involving LLC, LLP, LP, or partnership
+:LOCATOR: LR 7.1.1(a), p. 2
+:END:
+#+begin_quote
+In diversity actions, any party, intervenor, or proposed intervenor that is a limited liability company (LLC), a limited liability partnership (LLP), a limited partnership (LP), or a partnership must, in the disclosure statement required by Fed. R. Civ. P. 7.1, list those states from which the owners/members/partners of the LLC, LLP, LP, or partnership are citizens.
+#+end_quote
+Covered entities must disclose the citizenship states of their owners or partners.
+
+** Keep ADR communications confidential
+:PROPERTIES:
+:RULE_ID: adr-confidentiality
+:TOPIC: settlement-conference
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:LOCATOR: LR 16.2(b), p. 2
+:END:
+#+begin_quote
+All communications in ADR proceedings are confidential, they are not subject to discovery, and such communications may not be disclosed to anyone other than the parties and ADR participants.
+#+end_quote
+ADR communications are confidential, not discoverable, and disclosed only to parties and ADR participants.
 
 * Verification
