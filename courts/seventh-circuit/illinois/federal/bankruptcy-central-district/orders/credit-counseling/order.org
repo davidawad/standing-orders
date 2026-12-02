@@ -17,14 +17,61 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
+Individual debtors must file the applicable credit-counseling certificate, statement, certification, or motion with a voluntary petition. When a debtor files a statement that counseling occurred but lacks the certificate, the certificate is due within 14 days. Failure to file the required item by the applicable deadline results in automatic dismissal without notice or hearing.
 The stored text extraction is blank, so this order’s credit-counseling filing requirements cannot be quoted and checked by the extraction gate. OCR is needed before the requirements can be extracted.
 
 * Rules
+** Individual debtor submits credit-counseling document with petition
+:PROPERTIES:
+:RULE_ID: credit-counseling-petition-document
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+each individual debtor is required to provide a statement of compliance with credit counseling with the petition in a voluntary case
+#+end_quote
+Each individual debtor must provide the applicable counseling compliance statement with a voluntary petition.
+
+** Certificate due within 14 days if debtor lacks it at filing
+:PROPERTIES:
+:RULE_ID: credit-counseling-certificate-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+in which case the certificate must be filed within 14 days of the order for relief
+#+end_quote
+When the debtor states that counseling was received but does not yet have the certificate, the debtor must file it within 14 days.
+
+** Missing required counseling document results in dismissal
+:PROPERTIES:
+:RULE_ID: credit-counseling-dismissal
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+the failure of any debtor to file the certificate or motion specified in (A), (C), or (D) above with the petition, as applicable, or to file the certificate in relation to a statement made under (B) above within 14 days of filing the petition, will result in automatic dismissal of the petition as to each such debtor without notice or hearing.
+#+end_quote
+Failure to file the required document on time automatically dismisses the petition as to that debtor.
 
 * Verification
