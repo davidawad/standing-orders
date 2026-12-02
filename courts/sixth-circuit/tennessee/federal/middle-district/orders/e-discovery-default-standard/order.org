@@ -17,14 +17,369 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+The order sets default standards for preservation, disclosure, collection, search, production, privilege, and costs when parties have not adopted a written alternative. Parties must exchange ESI information and confer about relevant sources and methods; the producing party generally chooses reasonable preservation, collection, and search methods. The Court may resolve disputes, apportion costs, permit opt-outs in appropriate cases, or issue different terms.
 
 * Rules
+** Default standards apply unless all parties or counsel sign an alternate written agreement
+:PROPERTIES:
+:RULE_ID: e-discovery-default
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+The following default standards shall apply until such time, if ever, the
+parties reach an alternate written agreement signed by all parties or their counsel governing
+the conduct of electronic discovery (or “eDiscovery”).
+#+end_quote
+These standards govern eDiscovery unless all parties or counsel sign a written alternative.
+
+** Parties must submit alternate agreement promptly when Court requests
+:PROPERTIES:
+:RULE_ID: submit-alternate-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: Court requests alternate agreement
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+The parties shall be prepared to submit any such
+agreement to the Court promptly upon the Court’s request.
+#+end_quote
+The parties must be ready to provide the agreement promptly if requested.
+
+** Parties may opt out of eDiscovery procedures with Court permission in appropriate minimal-discovery case
+:PROPERTIES:
+:RULE_ID: opt-out-ediscovery
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: appropriate case with minimal electronic discovery; Court permission
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+In an appropriate case with minimal electronic discovery, the parties may, with the Court’s permission, elect to opt-out of electronic discovery procedures altogether.
+#+end_quote
+With Court permission, parties in an appropriate case with little eDiscovery may opt out of these procedures.
+
+** Parties must exchange and discuss specified ESI source information by Rule 26(f) conference
+:PROPERTIES:
+:RULE_ID: initial-esi-disclosures
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 2, p. 1
+:END:
+#+begin_quote
+At or before the Rule 26(f) conference (held before the initial case
+management conference), the parties shall exchange and discuss the following information:
+#+end_quote
+By the Rule 26(f) conference, parties must exchange and discuss ESI custodians and sources, inaccessible data, and known eDiscovery problems.
+
+** Parties must agree on later exchange date or be ready to discuss delay with Court
+:PROPERTIES:
+:RULE_ID: delayed-esi-disclosures
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: additional time needed for meaningful discussion before initial case management conference
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+If the parties need additional time to have a meaningful discussion of the items in sections
+2.a—2.¢ by the time of the initial case management conference, the parties shall either agree on a
+date by which this information will be mutually exchanged or be prepared to discuss the issues with
+the Court at the initial case management conference.
+#+end_quote
+If more time is needed, the parties must set an exchange date or be ready to discuss the issues at the initial conference.
+
+** Parties should confer on ESI and use checklist when ESI discovery is likely
+:PROPERTIES:
+:RULE_ID: ongoing-esi-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: ESI discovery likely to be at issue
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+In cases where the discovery of ESI is likely to be at issue, the Court expects
+the parties to engage in on-going meet and confer discussions on ESI and use the attached Checklist
+(Attachment A) to guide those discussions.
+#+end_quote
+When ESI is likely to matter, parties should continue to meet and confer using the attached checklist.
+
+** Parties must take reasonable and proportional steps to preserve controlled ESI
+:PROPERTIES:
+:RULE_ID: preserve-esi
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 4, p. 2
+:END:
+#+begin_quote
+A party has an obligation to take reasonable and proportional steps to preserve discoverable
+ESI in the party’s possession, custody or control.
+#+end_quote
+Each party must reasonably and proportionally preserve discoverable ESI it controls.
+
+** Parties must discuss requests to preserve ESI categories not automatically preserved
+:PROPERTIES:
+:RULE_ID: discuss-special-preservation
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: a party intends to request preservation or production of listed categories
+:LOCATOR: § 4(a), p. 2
+:END:
+#+begin_quote
+The following categories of ESI do not automatically have to be preserved, and if
+any party intends to request the preservation or production of these categories, then
+that intention should be discussed at the meet and confer or as soon thereafter as
+practicable:
+#+end_quote
+Certain active, frequently updated, legacy, or unusually costly ESI is not automatically preserved; a request for it should be discussed promptly.
+
+** Parties should confer on preservation scope to reduce burden and protect needed ESI
+:PROPERTIES:
+:RULE_ID: preservation-scope-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 4(b), p. 2
+:END:
+#+begin_quote
+The Court expects the parties to confer regarding particular date ranges, custodians,
+types of ESI, and sources of ESI both to minimize the costs and burdens of
+preservation and to ensure that needed ESI is preserved.
+#+end_quote
+Parties should agree on date ranges, custodians, ESI types, and sources to limit cost while preserving needed information.
+
+** Any party may seek expedited ruling on preservation dispute
+:PROPERTIES:
+:RULE_ID: expedited-preservation-ruling
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: dispute over scope of preservation obligation
+:LOCATOR: § 4(c), p. 2
+:END:
+#+begin_quote
+If a dispute arises regarding the scope of a party’s obligation to preserve ESI, any
+party may seek an expedited ruling from the Court on the issue.
+#+end_quote
+Any party may request expedited Court resolution of a preservation-scope dispute.
+
+** Court may shift expenses for overbroad or disproportionate preservation demand
+:PROPERTIES:
+:RULE_ID: preservation-expense-shifting
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: appropriate case; party made overbroad or disproportionate preservation demand
+:LOCATOR: § 4(c), p. 2
+:END:
+#+begin_quote
+If appropriate, the Court may require a party who has made an overbroad or disproportionate
+preservation demand to bear some or all of the producing party’s expenses in
+preserving the disputed ESI.
+#+end_quote
+The Court may require the demanding party to pay some or all preservation expenses for an overbroad demand.
+
+** Parties need not collect ESI before conferring on production form
+:PROPERTIES:
+:RULE_ID: defer-esi-collection
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 5, p. 3
+:END:
+#+begin_quote
+Parties need not collect ESI before they have conferred regarding the form of
+production at the Rule 26(f) conference.
+#+end_quote
+Parties may wait to collect ESI until they have conferred about production form.
+
+** Producing party selects reasonable search methods likely to locate relevant ESI
+:PROPERTIES:
+:RULE_ID: producing-party-search
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+ESI searches shall be done using methods and protocols
+selected by the producing party, if reasonable and likely to locate relevant ESI.
+#+end_quote
+The producing party selects the search methods, which must be reasonable and likely to find relevant ESI.
+
+** Parties should discuss search methods and submit disputes promptly
+:PROPERTIES:
+:RULE_ID: search-method-conference
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 6, p. 3
+:END:
+#+begin_quote
+The Court expects the parties to discuss potential methodologies for identifying ESI for production.
+#+end_quote
+Parties should discuss search methods and be prepared to submit a dispute to the Court promptly.
+
+** When parties do not agree, ESI production must be usable and proportionate
+:PROPERTIES:
+:RULE_ID: usable-proportional-production
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: parties cannot agree on form during Rule 26(f) conference
+:LOCATOR: § 7, p. 3
+:END:
+#+begin_quote
+ESI shall be produced in a form or forms that is
+reasonably usable and proportionate, considering such factors as the cost of the form(s) of
+production, the volume of ESI at issue, and whether there is a need for searchability and metadata.
+#+end_quote
+If no form is agreed, produce ESI in a reasonably usable, proportionate format considering cost, volume, searchability, and metadata.
+
+** Parties generally need not produce metadata not preserved in drag-and-drop collection
+:PROPERTIES:
+:RULE_ID: metadata-production-default
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 7, p. 3
+:END:
+#+begin_quote
+In most cases, the parties need not produce metadata that is not preserved in a “drag and drop”
+collection.
+#+end_quote
+Generally, metadata not preserved in a drag-and-drop collection need not be produced.
+
+** ESI production does not waive privilege or work-product protection
+:PROPERTIES:
+:RULE_ID: no-waiver-esi-production
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 8(a), p. 3
+:END:
+#+begin_quote
+The production of ESI shall not constitute a waiver of the attorney-client privilege or
+work product protection, even though there is a failure to take reasonable steps to
+prevent production of information covered by the attorney-client privilege or work
+product protection, or a failure to take reasonable steps to rectify the error.
+#+end_quote
+Producing ESI does not waive attorney-client privilege or work product protection, including when reasonable prevention or correction steps were not taken.
+
+** Privilege logs need not include documents generated after complaint
+:PROPERTIES:
+:RULE_ID: postcomplaint-log-exemption
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 8(b), p. 3
+:END:
+#+begin_quote
+Parties are not required to include on privilege logs any document generated after the
+filing of the complaint.
+#+end_quote
+Parties need not log documents generated after the complaint was filed.
+
+** Parties should discuss alternative privilege-log methods
+:PROPERTIES:
+:RULE_ID: alternative-privilege-logs
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 8(b), p. 3
+:END:
+#+begin_quote
+Ifa log is produced, the Court expects the parties to discuss
+foregoing using traditional document-by-document logs in favor of alternate logging
+methods, such as identifying information by category or including only information
+from particular metadata fields (e.g., author, recipient, date).
+#+end_quote
+If a log is produced, the parties should discuss category-based or metadata-field alternatives to document-by-document logging.
+
+** Producing party normally bears ESI discovery costs
+:PROPERTIES:
+:RULE_ID: producing-party-costs
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: § 9, p. 4
+:END:
+#+begin_quote
+The costs, including attorney fees and vendor fees, of eDiscovery normally
+shall be borne by the producing party.
+#+end_quote
+The producing party normally pays eDiscovery costs, including attorney and vendor fees.
+
+** Court may apportion eDiscovery costs for good cause on motion
+:PROPERTIES:
+:RULE_ID: apportion-ediscovery-costs
+:TOPIC: discovery-disputes
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: good cause shown; motion of a party
+:LOCATOR: § 9, p. 4
+:END:
+#+begin_quote
+However, the Court may apportion the costs of
+eDiscovery upon a showing of good cause.
+#+end_quote
+On a party's motion and good cause, the Court may apportion eDiscovery costs.
 
 * Verification

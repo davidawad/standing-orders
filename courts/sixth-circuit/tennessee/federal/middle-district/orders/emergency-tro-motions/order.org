@@ -17,14 +17,81 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
+When a new case is filed with an emergency TRO motion requesting an immediate hearing, the motion goes to the assigned judge if available, or otherwise to a judge on the emergency rotation. A senior judge may serve if no active district judge is available. The TRO judge may keep the case or return it to the assigned judge.
 
 * Rules
+** Emergency TRO motion in new case goes to assigned judge if available
+:PROPERTIES:
+:RULE_ID: emergency-tro-assignment
+:TOPIC: ex-parte-and-emergency
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:CONDITION: TRO motion filed with new case and seeks immediate emergency hearing
+:LOCATOR: Assignment of Emergency Motions for TROs, p. 1
+:END:
+#+begin_quote
+the Motion shall be presented to the judge assigned to the case if he o1 she is available
+#+end_quote
+An emergency TRO motion filed with a new case goes to the assigned judge when available.
+
+** If assigned judge unavailable, emergency motion goes to first available judge on rotation
+:PROPERTIES:
+:RULE_ID: emergency-tro-rotation
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:CONDITION: presiding judge unavailable
+:LOCATOR: Assignment of Emergency Motions for TROs, p. 1
+:END:
+#+begin_quote
+If the Presiding Judge is not available, the Emergency Motion for TRO shall be presented to
+the first available judge under a separate TRO emergency case rotation system as follows:
+#+end_quote
+When the assigned judge is unavailable, the motion goes to the first available judge under the emergency rotation.
+
+** Senior judge may hear emergency TRO if no active judge available
+:PROPERTIES:
+:RULE_ID: senior-judge-emergency-tro
+:TOPIC: ex-parte-and-emergency
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: ex-parte-application
+:CASE_TYPES: civil
+:CONDITION: no active District Judge available
+:LOCATOR: Assignment of Emergency Motions for TROs, p. 1
+:END:
+#+begin_quote
+Ifno active District Judge is available to hear the Emergency Motion for
+TRO, a Senior District Judge may hear the motion.
+#+end_quote
+A senior district judge may hear the motion if no active district judge is available.
+
+** TRO judge may keep case or return it to presiding judge
+:PROPERTIES:
+:RULE_ID: tro-judge-case-retention
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: TRO judge differs from presiding judge
+:LOCATOR: Assignment of Emergency Motions for TROs, ¶ 2, p. 1
+:END:
+#+begin_quote
+If the TRO Judge is not the same judge as the Presiding Judge, the TRO Judge may, in
+his o1 he: discretion, keep the case or return it to the Presiding Judge for all further
+matters.
+#+end_quote
+A different TRO judge may retain the case or return it to the originally assigned judge.
 
 * Verification
