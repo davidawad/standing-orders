@@ -17,14 +17,194 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extraction contains no readable order text; OCR is needed before its electronic discovery provisions can be extracted.
+Unless parties separately agree to protect their evidence, the order sets default preservation, exchange, search, production, retention, privilege, and cost rules for electronic discovery. It requires early disclosure and coordination, requires a party liaison and a negotiated retention plan, and limits inaccessible-material searches and native-format production.
 
 * Rules
+** Parties must preserve potentially discoverable ESI and not create artificial originals
+:PROPERTIES:
+:RULE_ID: preserve-electronic-evidence
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: unless the parties separately agree on evidence protections
+:LOCATOR: Introduction
+:END:
+#+begin_quote
+All parties and persons notified or reasonably expected to be subject to potential discovery shall fully preserve and not otherwise alter documents or electronically stored information
+#+end_quote
+Preserve potentially discoverable records without alteration and do not fabricate records purporting to be originals.
+
+** Parties must exchange specified ESI information within ten days after the initial pretrial conference
+:PROPERTIES:
+:RULE_ID: early-esi-disclosure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:CONDITION: after initial pretrial conference, if not already disclosed
+:LOCATOR: § 1
+:END:
+#+begin_quote
+The parties shall exchange the following information within ten days of the initial pretrial conference, if not already disclosed:
+#+end_quote
+Exchange custodian and system lists, retention and liaison contacts, accessibility information, and anticipated ESI issues within ten days.
+
+** Each party must designate one qualified e-discovery liaison
+:PROPERTIES:
+:RULE_ID: ediscovery-liaison
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 2
+:END:
+#+begin_quote
+each party shall designate a single individual through whom all e-discovery requests and responses are made ("the e-discovery liaison").
+#+end_quote
+Designate one liaison familiar with the party's systems and e-discovery, able to participate in disputes and coordinate the party's efforts.
+
+** Parties must agree on electronic search methods, terms, and any later searches
+:PROPERTIES:
+:RULE_ID: ediscovery-search-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: parties intend to use electronic searches
+:LOCATOR: § 3
+:END:
+#+begin_quote
+The parties shall reach agreement as to the method of searching, and the words, terms, and phrases to be searched with the assistance of the respective e-discovery liaisons
+#+end_quote
+With liaison assistance, agree on search methods and terms and on timing and conditions for additional searches.
+
+** Requests for limited-access ESI must be narrowly focused and factually supported
+:PROPERTIES:
+:RULE_ID: limited-access-esi-requests
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4(c)
+:END:
+#+begin_quote
+requests for information expected to be found in limited accessibility documents must be narrowly focused with a factual basis supporting the request
+#+end_quote
+Requests for hard-to-access electronic material must be focused and supported by facts.
+
+** On-site inspections of electronic media are not permitted absent exceptional circumstances and demonstrated need
+:PROPERTIES:
+:RULE_ID: no-onsite-media-inspection
+:TOPIC: discovery-disputes
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 4(d)
+:END:
+#+begin_quote
+on-site inspections of electronic media under Fed.R.Civ.P.34(b) shall not be permitted, absent exceptional circumstances where good cause and specific need have been demonstrated.
+#+end_quote
+On-site inspections are barred unless exceptional circumstances, good cause, and specific need are shown.
+
+** Produce electronic documents as image files and preserve content, metadata, and revision history
+:PROPERTIES:
+:RULE_ID: ediscovery-production-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 5
+:END:
+#+begin_quote
+Electronic documents shall be produced to the requesting party as image files (e.g., PDF or TIFF).
+#+end_quote
+Produce image files and preserve the original formatting, metadata, and applicable revision history.
+
+** A party must show particularized need for native-format production after image production
+:PROPERTIES:
+:RULE_ID: native-format-particularized-need
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: after initial production in image file format is complete
+:LOCATOR: § 5
+:END:
+#+begin_quote
+a party must demonstrate particularized need for production of electronic documents in their native format.
+#+end_quote
+Native-format production requires a showing of particularized need after image production is complete.
+
+** Parties must negotiate a retention agreement within the first thirty days of discovery
+:PROPERTIES:
+:RULE_ID: ediscovery-retention-agreement
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:CONDITION: within first 30 days of discovery
+:LOCATOR: § 6
+:END:
+#+begin_quote
+Within the first thirty days of discovery, the parties shall negotiate an agreement that outlines the steps each party shall take to segregate and preserve the integrity of all relevant electronic documents.
+#+end_quote
+Agree on steps to segregate and preserve relevant electronic records within the first thirty days of discovery.
+
+** Retention coordinators must implement preservation procedures within seven days and counsel must file compliance statements
+:PROPERTIES:
+:RULE_ID: ediscovery-retention-implementation
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: after identifying relevant document custodians
+:LOCATOR: § 6
+:END:
+#+begin_quote
+Within seven days of identifying the relevant document custodians, the retention coordinators shall implement the above procedures and each party's counsel shall file a statement of compliance.
+#+end_quote
+Implement the retention measures within seven days after custodian identification, and have counsel file a compliance statement.
+
+** Receiving parties must immediately return or destroy inadvertently produced privileged material
+:PROPERTIES:
+:RULE_ID: privileged-esi-return
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document appears on its face privileged or work product, or notice of inadvertent production is given
+:LOCATOR: § 7
+:END:
+#+begin_quote
+Electronic documents which contain privileged information or attorney work product shall be immediately returned if the documents appear on their face to have been inadvertently produced or if there is notice of the inadvertent production. All copies shall be returned or destroyed by the receiving party.
+#+end_quote
+Immediately return the protected document and return or destroy every copy when the rule's conditions apply.
+
+** Each party bears its discovery costs unless good cause supports apportionment
+:PROPERTIES:
+:RULE_ID: ediscovery-costs
+:TOPIC: discovery-disputes
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 8
+:END:
+#+begin_quote
+The costs of discovery shall be borne by each party. We will apportion the costs of electronic discovery upon a showing of good cause.
+#+end_quote
+Each party pays its own discovery costs unless good cause warrants apportioning e-discovery costs.
 
 * Verification
