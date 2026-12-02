@@ -17,14 +17,63 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The 48-page Speedy Trial Plan has no usable extracted text, so its requirements cannot be reliably summarized.
+The plan sets criminal case time limits for charging, arraignment, and trial. It provides that an indictment or information is generally due within 30 days of arrest or summons, arraignment within 10 days, and trial within 60 days after arraignment for a not-guilty plea, subject to statutory exclusions and exceptions.
 
 * Rules
+** File indictment or information within 30 days
+:PROPERTIES:
+:RULE_ID: indictment-filing-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: speedy-trial-deadline
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: criminal offense within plan
+:LOCATOR: II.C, p. 3
+:END:
+#+begin_quote
+Any information or indictment charging an individual with the commission of an offense shall be filed within thirty - days from the date on which such individual was arrested or served with a summons in connection with such charges.
+#+end_quote
+The government must file charges within 30 days after arrest or summons, subject to the stated felony extension.
+** Hold arraignment within 10 days
+:PROPERTIES:
+:RULE_ID: arraignment-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: speedy-trial-deadline
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: whichever relevant date occurs last
+:LOCATOR: II.D, p. 3
+:END:
+#+begin_quote
+The arraignment of a defendant charged in an information or indictment with the commission of an offense shall be held within ten days from the filing date
+#+end_quote
+Arraignment is due within ten days after the specified filing or appearance event.
+** Begin trial within 60 days after arraignment
+:PROPERTIES:
+:RULE_ID: trial-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: speedy-trial-deadline
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:CONDITION: not-guilty plea
+:LOCATOR: II.E.1, p. 4
+:END:
+#+begin_quote
+Where a plea of not guilty is entered, the trial of the defendant ‘shall commence within sixty days from arraignment on the information or indictment
+#+end_quote
+When the defendant pleads not guilty, trial must begin within 60 days after arraignment, subject to excluded periods.
+
 
 * Verification

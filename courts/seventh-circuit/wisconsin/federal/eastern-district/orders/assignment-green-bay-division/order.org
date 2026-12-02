@@ -17,14 +17,78 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The scanned assignment order has no usable extracted text, so its operative terms cannot be reliably summarized.
+Civil cases with their greatest nexus to listed counties and criminal cases involving offenses in those counties are assigned to Green Bay. Filers must identify the nexus on the civil cover sheet; the U.S. Attorney identifies the county of alleged offenses on the defendant information sheet. Parties may object to division designations or seek transfer.
 
 * Rules
+** Identify civil case nexus on cover sheet
+:PROPERTIES:
+:RULE_ID: civil-nexus-designation
+:TOPIC: other
+:PROPOSED_TOPIC: division-assignment
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: complaint
+:CASE_TYPES: criminal
+:CONDITION: filing or removal
+:LOCATOR: § 1.A, p. 1
+:END:
+#+begin_quote
+require any party filing or removing a civil action to identify whether the case has the greatest nexus with one of the counties encompassed by the Green Bay Division.
+#+end_quote
+A party filing or removing a civil case must identify whether it has the greatest nexus with Green Bay counties.
+** U.S. Attorney identifies offense county
+:PROPERTIES:
+:RULE_ID: criminal-offense-county
+:TOPIC: other
+:PROPOSED_TOPIC: division-assignment
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: criminal case
+:LOCATOR: § 1.B, p. 2
+:END:
+#+begin_quote
+require the United States Attorney’s office to identify whether any of the offenses were committed in one of the counties encompassed by the Green Bay Division.
+#+end_quote
+The U.S. Attorney’s office must identify whether an alleged offense occurred in Green Bay counties.
+** Civil party may object to division designation or move to transfer
+:PROPERTIES:
+:RULE_ID: civil-transfer-motion
+:TOPIC: case-management
+:PROPOSED_TOPIC: division-assignment
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+a party may (a) object to the designation by another party of a civil case as having or not having the greatest nexus with any particular division, or (b) move the court for transfer of the case to a different division based upon the convenience of the parties and witnesses, or the interests of justice.
+#+end_quote
+A civil party may object to the division designation or move to transfer for convenience or justice.
+** Defendant may object to alleged offense county designation
+:PROPERTIES:
+:RULE_ID: criminal-county-objection
+:TOPIC: case-management
+:PROPOSED_TOPIC: division-assignment
+:MODALITY: permits
+:SUBJECT: defendant
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: criminal case
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+any defendant may object to the designation by the United States Attorney’s office of an offense having been committed in any particular county for purposes of assignment, on the grounds that the offense was not committed in the county designated by the United Stats Attorney’s office.
+#+end_quote
+A defendant may object on the ground that the alleged offense did not occur in the designated county.
+
 
 * Verification
