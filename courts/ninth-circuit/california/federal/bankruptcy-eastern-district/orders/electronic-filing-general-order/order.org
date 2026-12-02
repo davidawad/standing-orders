@@ -17,13 +17,623 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains only form-feed characters and is unreadable; a readable copy or OCR is needed before extracting requirements.
+This order authorizes electronic filing for eligible documents and defines registration, security, filing-time, signature, service, and recordkeeping requirements. It also specifies the treatment of exhibits and sealed documents, technical failures, PDF format, public access, and page limits.
 
 * Rules
+** Eligible documents may be filed, signed, and verified electronically
+:PROPERTIES:
+:RULE_ID: electronic-filing-authorized
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+all eligible documents in cases and proceedings where the official record of the Courtis the electronic record maintained by the Clerk of Court, may
+be filed, signed, and verified by electronic means using the court's electronic filing system.
+#+end_quote
+Eligible documents in cases with an electronic official record may be filed, signed, and verified through the court system.
+
+** Electronic record is the official record for specified eligible cases
+:PROPERTIES:
+:RULE_ID: electronic-record-official
+:TOPIC: other
+:PROPOSED_TOPIC: official-record
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Except as otherwise ordered, the electronic record maintained by the Clerk is the
+official record of the Court for all eligible documents filed in chapter 7 cases and related
+proceedings on or after January 2, 2003, and for all eligible documents filed in chapter 13
+cases and related proceedings on or after July 1, 2003.
+#+end_quote
+The Clerk’s electronic record is official for the specified eligible Chapter 7 and 13 filings.
+
+** Eligible users must register and keep their contact email current
+:PROPERTIES:
+:RULE_ID: user-registration
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-access
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+To obtain a log-in username and password, each user must complete the
+registration form and user agreement prescribed by the Clerk.
+#+end_quote
+Users must complete the Clerk’s registration form and agreement to obtain credentials.
+
+** Registered users must promptly report registration changes
+:PROPERTIES:
+:RULE_ID: user-contact-updates
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+All registered users shall maintain a current and active e-mail address and
+shall promptly advise the Clerk of Court of any changes to the information provided during
+registration.
+#+end_quote
+Keep the registered email active and promptly notify the Clerk of changes.
+
+** Do not use another registered user’s credentials without permission
+:PROPERTIES:
+:RULE_ID: no-credential-sharing
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-access
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+No person may use a log-in username and password without the permission
+of the registered user to whom they were issued.
+#+end_quote
+Only the credential holder or an authorized user may use the credentials.
+
+** Credential holders must protect login security and confidentiality
+:PROPERTIES:
+:RULE_ID: credential-security
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Registered users agree to protect the security and confidentiality of their usernames and passwords and to prevent their disclosure
+to any person other than the registered user’s authorized agent.
+#+end_quote
+Protect login credentials and do not disclose them except to an authorized agent.
+
+** Report a compromised password immediately
+:PROPERTIES:
+:RULE_ID: compromised-password-report
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+If a registered user believes the security of his or her password has been compromised, the registered user shall notify the Clerk’s Office Automation Help Desk
+immediately to cancel that password.
+#+end_quote
+Immediately tell the Automation Help Desk to cancel a password believed compromised.
+
+** Registered users are expected to file eligible documents electronically
+:PROPERTIES:
+:RULE_ID: registered-electronic-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+All registered users of the electronic filing system are expected to file all
+#+end_quote
+Registered users are expected to use electronic filing for eligible documents.
+
+** Users may withdraw by written notice; court may suspend for cause
+:PROPERTIES:
+:RULE_ID: withdraw-or-suspend
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing-access
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Once registered, a user may withdraw from participation in the electronic filing
+system by providing the Clerk’s Office with written notice of the withdrawal. Furthermore, the
+court can suspend a registered user from the electronic filing system for cause
+#+end_quote
+A user may withdraw by written notice; the court may suspend a user for cause.
+
+** File exhibits electronically unless court orders conventional filing
+:PROPERTIES:
+:RULE_ID: electronic-exhibits
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Registered users shall submit in electronic form all documents referenced as
+exhibits unless the Court orders conventional filing.
+#+end_quote
+Submit exhibits electronically unless the Court directs conventional filing.
+
+** Exhibit excerpts must be directly germane and clearly identified
+:PROPERTIES:
+:RULE_ID: exhibit-excerpts
+:TOPIC: other
+:PROPOSED_TOPIC: exhibit-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+A registered user may submit as an exhibit only those excerpts of the
+referenced document that are directly germane to the matter under consideration by the
+Court. Excerpted material shall be clearly and prominently identified as such.
+#+end_quote
+Limit exhibit excerpts to directly germane material and clearly identify excerpts.
+
+** Filer must promptly provide full document text and requested paper copies
+:PROPERTIES:
+:RULE_ID: full-exhibit-document
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+shall promptly file the full text of the document(s) electronically and provide paper
+copies to responding parties if requested to do so by the Court or a responding party.
+#+end_quote
+Promptly file the full document electronically and provide paper copies on request.
+
+** Mark amended bankruptcy information by underlining or the specified A notation
+:PROPERTIES:
+:RULE_ID: amendment-marking
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+The amended or new information on electronically filed amendments to the
+bankruptcy petition, statements, schedules, and lists shall be identified by underlining or, in
+the case of statements of financial affairs or schedules, by typing an “A” to the right of the
+amended information.
+#+end_quote
+Identify changed information by underlining, or mark it with an A for the listed schedules.
+
+** Do not use another method to distinguish amended information
+:PROPERTIES:
+:RULE_ID: amendment-marking-exclusive
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+No other method of differentiating or otherwise drawing attention to the
+amended information is permitted.
+#+end_quote
+Do not use a different highlighting method.
+
+** Filing date is the confirmation timestamp, with weekend and holiday adjustment
+:PROPERTIES:
+:RULE_ID: filing-timestamp
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+a. Documents will be deemed filed as of the date and time stated on the
+#+end_quote
+The confirmation establishes filing time; weekend or holiday submissions are deemed filed the next business day.
+
+** Complete electronic filing before midnight Sacramento time on a business day
+:PROPERTIES:
+:RULE_ID: electronic-filing-midnight
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Filing must be completed before midnight local (Sacramento, California) time
+on a business day in order to be considered filed that day.
+#+end_quote
+Complete submission before local midnight on a business day for same-day filing.
+
+** Electronic filing does not extend filing deadlines
+:PROPERTIES:
+:RULE_ID: electronic-filing-no-extension
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Filing a document electronically does not alter the filing deadline for that
+document.
+#+end_quote
+The ordinary deadline remains in effect.
+
+** Electronic submissions with court confirmation constitute filing
+:PROPERTIES:
+:RULE_ID: electronic-submission-filing-effect
+:TOPIC: other
+:PROPOSED_TOPIC: filing-effect
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Electronic submission of a documentto the electronic filing system consistent
+with this General Order, together with confirmation of submission from the court, constitutes
+filing of the document for all purposes of the Federal Rules of Bankruptcy Procedure and the
+Local Bankruptcy Rules of this Court.
+#+end_quote
+A compliant submission and its confirmation count as filing under the applicable rules.
+
+** Filer is bound by the electronic document as stored
+:PROPERTIES:
+:RULE_ID: filer-bound-document
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+When a document has been filed electronically, the official record is the
+electronic recording of the documentas stored by the court, and the filing party is bound by
+the document as filed.
+#+end_quote
+The stored electronic document is the official record, and the filer is bound by it.
+
+** Electronic filings must include filer contact and bar identification information
+:PROPERTIES:
+:RULE_ID: signature-block
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Electronically filed documents must include a signature block that sets forth
+the electronic filer’s name, complete mailing address, telephone number, e-mail address,
+and state bar identification number, if any.
+#+end_quote
+Include the filer’s name, full contact information, and bar number if any.
+
+** Login credentials serve as electronic filer signature
+:PROPERTIES:
+:RULE_ID: electronic-signature
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+The log-in username and password required
+to access the electronic filing system shall serve as the electronic filer’s signature on all
+electronic documents filed with the court.
+#+end_quote
+The credentials used to file serve as the filer’s signature.
+
+** Use /s/ before filer name unless document shows original signature
+:PROPERTIES:
+:RULE_ID: s-filer-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Unless the electronically filed document has
+been scanned and shows the user’s original signature, the signature of the electronic filer
+under whose username and password the document was submitted shall be preceded by
+an “/s/” and typed in the space where the signature would otherwise appear.
+#+end_quote
+Use /s/ and the filer’s typed name unless the filing shows the original signature.
+
+** Indicate other signatories by scanned signature or /s/ Name
+:PROPERTIES:
+:RULE_ID: other-signatures
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Signatures of persons other than the electronic
+filer may be indicated by either:
+#+end_quote
+Use one of the authorized signature methods listed in the order.
+
+** Filer using /s/ for another person represents that the original exists and is held
+:PROPERTIES:
+:RULE_ID: other-signature-representation
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+The use of “/s/ Name”on documents constitutes the electronic filer’s
+representation that an originally signed copy of the document exists and is in the filer’s
+possession at the time of filing.
+#+end_quote
+Using /s/ Name represents that the filer possesses the original signed document.
+
+** Retain other persons’ signed originals for three years after case closing
+:PROPERTIES:
+:RULE_ID: retain-signed-originals
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+the electronic filer shall retain the
+originally signed document in paper form for no less than three (3) years following the
+closing of the case.
+#+end_quote
+Retain the paper original for at least three years after the case closes.
+
+** Produce retained signed originals when the Court requests
+:PROPERTIES:
+:RULE_ID: produce-signed-originals
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+On request of the Court, the electronic filer shall produce the originally
+signed document(s) for review.
+#+end_quote
+Produce retained originals for review when requested.
+
+** Filer must serve electronic documents on all entitled entities and file proof
+:PROPERTIES:
+:RULE_ID: service-electronic-documents
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+The filer of an electronic document is responsible for serving that document on all
+entities entitled to receive it. Proof of service, in the form ofa certificate of service, shall be
+filed for all electronically filed documents.
+#+end_quote
+Serve every entity entitled to receive the document and file a certificate of service.
+
+** File sealed documents conventionally unless Court authorizes electronic filing
+:PROPERTIES:
+:RULE_ID: sealed-conventional-filing
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Requests to file documents under seal and documents ordered sealed shall be
+filed conventionally, and not electronically, unless specifically authorized by the Court.
+#+end_quote
+Use conventional filing for sealing requests and sealed documents unless the Court specifically authorizes electronic filing.
+
+** Attach paper sealing order and deliver sealed documents to Clerk
+:PROPERTIES:
+:RULE_ID: sealed-order-copy
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+A paper
+copy of the order sealing documents shall be attached to the documents under seal and
+delivered to the Clerk’s Office.
+#+end_quote
+Attach the paper sealing order to the sealed documents delivered to the Clerk.
+
+** Technical failure does not change filing deadline responsibility
+:PROPERTIES:
+:RULE_ID: technical-failure-deadline
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Technical failure shall not alter the filing party’s responsibility to comply with
+all applicable filing deadlines.
+#+end_quote
+A technical failure does not relieve the filer of deadline obligations.
+
+** Filer may seek relief for documented court-system failure causing untimeliness
+:PROPERTIES:
+:RULE_ID: technical-failure-relief
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Anelectronic filer whose filing is made untimely as the result of a documented,
+#+end_quote
+A documented court-system failure may support a request for relief.
+
+** Submit electronic filings as black-and-white or text-mode PDF at 300 dpi
+:PROPERTIES:
+:RULE_ID: pdf-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+All electronic filings must be submitted as portable document format (PDF)
+documents. PDF document images shall be scanned at 300 dots per inch (dpi) resolution
+using black and white or text scanning mode only.
+#+end_quote
+Use PDF; scan images at 300 dpi in black-and-white or text mode.
+
+** Do not file grayscale or color PDF images electronically
+:PROPERTIES:
+:RULE_ID: pdf-no-color
+:TOPIC: document-format
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Grayscale or color PDF document images shall not be filed electronically.
+#+end_quote
+Do not electronically file grayscale or color PDF images.
+
+** Electronic filings must follow local document-preparation requirements
+:PROPERTIES:
+:RULE_ID: local-document-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+b. Allelectronically filed documents shall be prepared in strict compliance with
+#+end_quote
+Follow the local rule and current document preparation guidelines.
+
+** Documents may not exceed 999 pages without authorization
+:PROPERTIES:
+:RULE_ID: page-count-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+ :VALUE: 999
+:UNIT: pages
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+The number of pages in a document shall not exceed 999 without prior
+authorization from the Clerk’s Office Electronic Filing System Administrator.
+#+end_quote
+Obtain prior authorization before filing a document over 999 pages.
+
+** Do not use public-access information inconsistently with privacy concerns
+:PROPERTIES:
+:RULE_ID: public-access-privacy
+:TOPIC: other
+:PROPOSED_TOPIC: public-access-privacy
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: General Order 03-04
+:END:
+#+begin_quote
+Information available on e-CalWebPACER shall not be downloaded for uses
+inconsistent with the privacy concerns of any person.
+#+end_quote
+Do not download public-access information for uses inconsistent with anyone’s privacy concerns.
+
 * Verification
