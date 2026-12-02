@@ -17,15 +17,239 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 
 * Summary
-This order governs miscellaneous order no. 3 (08/16/2021). It sets requirements and procedures for the matters described in the order.
+The Criminal Justice Act Plan describes mandatory and discretionary appointment eligibility, financial screening, timing of appointment, and duties of appointed counsel. CJA panel attorneys must meet professional and training requirements, use eVoucher, and submit compensation claims on time. Capital cases require prompt appointment of qualified counsel, including two trial attorneys with at least one learned counsel.
 
 * Rules
+** Financially eligible persons in listed categories must receive CJA representation
+:PROPERTIES:
+:RULE_ID: mandatory-cja-representation
+:TOPIC: other
+:PROPOSED_TOPIC: cja-appointment
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § IV.A.1, pp. 3-4
+:END:
+#+begin_quote
+Representation must be provided for any financially eligible person
+who:
+#+end_quote
+The Plan requires counsel for financially eligible persons in the listed felony, misdemeanor, juvenile, probation, supervised-release, material-witness, capital, and other circumstances.
+
+** Court may appoint counsel for financially eligible people in listed discretionary situations
+:PROPERTIES:
+:RULE_ID: discretionary-cja-representation
+:TOPIC: other
+:PROPOSED_TOPIC: cja-appointment
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § IV.A.2, pp. 4-5
+:END:
+#+begin_quote
+Whenever a district judge or magistrate judge determines that the
+interests of justice so require, representation may be provided for any
+financially eligible person who:
+#+end_quote
+The Court may appoint counsel for financially eligible people in the listed petty-offense, habeas, contempt, witness, investigation-target, diversion, and extradition matters.
+
+** Counsel must be provided as soon as feasible in listed circumstances
+:PROPERTIES:
+:RULE_ID: timely-cja-appointment
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § V.A, p. 7
+:END:
+#+begin_quote
+Counsel must be provided to eligible persons as soon as feasible in the
+#+end_quote
+Provide counsel as soon as feasible, beginning at the earliest listed custody, court appearance, charge notice, or other appropriate point.
+
+** Appointed counsel must advise Court of nonprivileged information indicating ability to pay
+:PROPERTIES:
+:RULE_ID: report-cja-client-ability-to-pay
+:TOPIC: other
+:PROPOSED_TOPIC: cja-appointment
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: source is not protected by privilege
+:LOCATOR: § XI, p. 17
+:END:
+#+begin_quote
+If at any time after appointment, counsel has reason to believe that a party is financially able to obtain counsel, or make partial payment for counsel, and the source of counsel’s information is not protected as a privileged communication, counsel will advise the court.
+#+end_quote
+Counsel must notify the Court if nonprivileged information indicates the client can pay all or part of representation costs.
+
+** CJA panel attorneys must provide high-quality professional representation and report discipline
+:PROPERTIES:
+:RULE_ID: cja-panel-professional-duties
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XI.A, p. 16
+:END:
+#+begin_quote
+CJA Panel members must provide high quality representation
+consistent with the best practices of the legal profession and
+commensurate with those services rendered when counsel is privately
+retained.
+#+end_quote
+Panel counsel must provide private-counsel-quality representation and promptly report licensing actions, sanctions, contempt findings, or reprimands to the Court.
+
+** CJA panel attorneys must comply with e-filing and eVoucher requirements
+:PROPERTIES:
+:RULE_ID: cja-panel-technology
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XI.C, p. 16
+:END:
+#+begin_quote
+CJA Panel attorneys must comply with the requirements of electronic
+filing and eVoucher.
+#+end_quote
+Panel attorneys must use electronic filing and eVoucher as required.
+
+** Appointed counsel may not accept other payment without Court approval
+:PROPERTIES:
+:RULE_ID: no-other-cja-payment
+:TOPIC: other
+:PROPOSED_TOPIC: cja-compensation
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: unless payment approved by Court order
+:LOCATOR: § XI, p. 17
+:END:
+#+begin_quote
+Appointed counsel may not require, request, or accept any paymentor
+#+end_quote
+Counsel may not seek or accept additional compensation for CJA representation without a Court order.
+
+** Compensation claims must be submitted on appropriate CJA form through eVoucher
+:PROPERTIES:
+:RULE_ID: cja-compensation-voucher
+:TOPIC: other
+:PROPOSED_TOPIC: cja-compensation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XII.B, p. 18
+:END:
+#+begin_quote
+Claims for compensation must be submitted on the appropriate CJA
+form through the court’s eVoucher system.
+#+end_quote
+Submit compensation requests on the CJA form through eVoucher.
+
+** Compensation claim should be filed within 45 days of final disposition
+:PROPERTIES:
+:RULE_ID: cja-compensation-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: cja-compensation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:VALUE: 45
+:UNIT: days
+:LOCATOR: § XII.B, p. 18
+:END:
+#+begin_quote
+Claims for compensation should be submitted no later than 45 days after
+final disposition of the case, unless good cause is shown.
+#+end_quote
+Submit the claim within 45 days after final disposition unless good cause supports a later filing.
+
+** Counsel must apply for necessary investigative or expert services; Court authorizes if eligibility and need shown
+:PROPERTIES:
+:RULE_ID: request-investigative-services
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XIII.A, p. 19
+:END:
+#+begin_quote
+Counsel for a person who is financially unable to obtain investigative, expert,
+or other services necessary for an adequate defense may request such services
+in an application to the court as provided in 18 U.S.C. § 3006A(e)(1),
+regardless of whether counsel is appointed under the CJA.
+#+end_quote
+Counsel requests necessary services by application; if financial inability and necessity are found, the Court authorizes them.
+
+** Qualified counsel must be appointed in capital cases at earliest opportunity
+:PROPERTIES:
+:RULE_ID: capital-counsel-prompt-appointment
+:TOPIC: other
+:PROPOSED_TOPIC: capital-case-counsel
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XIV.B, p. 20
+:END:
+#+begin_quote
+Qualified counsel must be appointed in capital cases at the earliest
+possible opportunity.
+#+end_quote
+Appoint qualified counsel at the earliest opportunity in a capital case.
+
+** Capital trial case requires two appointed attorneys, one learned counsel
+:PROPERTIES:
+:RULE_ID: capital-trial-two-counsel
+:TOPIC: other
+:PROPOSED_TOPIC: capital-case-counsel
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XIV.C.1, p. 21
+:END:
+#+begin_quote
+At the outset of every capital case, the court must appoint two
+attorneys, at least one of whom meets the qualifications for
+“learned counsel” as described below.
+#+end_quote
+At the outset of every capital case, appoint two attorneys, including at least one learned counsel.
+
+** Learned counsel must meet statutory experience and bar admission qualifications
+:PROPERTIES:
+:RULE_ID: learned-counsel-qualifications
+:TOPIC: other
+:PROPOSED_TOPIC: capital-case-counsel
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § XIV.C.2, p. 22
+:END:
+#+begin_quote
+Learned counsel must either be a member of this district’s bar or
+be eligible for admission pro hac vice based on his or her
+qualifications.
+#+end_quote
+Learned counsel must be a district bar member or eligible for pro hac vice admission and meet statutory experience standards.
 
 * Verification
