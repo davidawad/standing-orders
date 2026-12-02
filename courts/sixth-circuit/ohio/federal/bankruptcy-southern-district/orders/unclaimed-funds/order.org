@@ -17,17 +17,91 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-LBR 3011-1 Unclaimed Funds contains no practice requirements applicable to parties or counsel.
+The order updates the unclaimed-funds application process and related filing procedures. Requests must be made by application, with a signed declaration and notarization; electronic applicants file supporting documents and any vendor certification separately using designated ECF events. Payments are made to the claimant alone or jointly with a funds locator when a power of attorney authorizes it.
 
 * Rules
+** Request unclaimed funds by application
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-application
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 3011-1(b), p. 1
+:END:
+#+begin_quote
+LBR 3011-1(b) is amended to require requests for unclaimed funds to be made by application.
+#+end_quote
+Requests for unclaimed funds must be made by application. The Court urges applicants to use the district’s modified Director’s Form 1340 application.
 
+** Include signed declaration and notarization
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-declaration
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: LBR 3011-1(c), p. 1
+:END:
+#+begin_quote
+applications must include a signed declaration, under the penalty of perjury, by the applicant; and (2) applications must be notarized under applicable state law.
+#+end_quote
+Each application must include the applicant’s signed declaration under penalty of perjury and be notarized under applicable state law.
 
+** File electronic supporting documents separately using the designated event
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-supporting-docs
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: application filed electronically
+:LOCATOR: LBR 3011-1(c), p. 1
+:END:
+#+begin_quote
+The supporting documentation must be filed using the “Unclaimed Funds Supporting Documentation” filing event.
+#+end_quote
+For an electronic application, file supporting documentation separately using the “Unclaimed Funds Supporting Documentation” filing event.
+
+** File vendor information certification separately when electronic
+:PROPERTIES:
+:RULE_ID: vendor-certification-filing
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: applicant
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: AO Form 213 is filed electronically
+:LOCATOR: LBR 3011-1(d), p. 1
+:END:
+#+begin_quote
+If filed electronically, the form must be filed separately from the application, using the “Request for Taxpayer Identification Number” filing event.
+#+end_quote
+When electronically filing AO Form 213, file it separately from the application using the specified ECF event.
+
+** Payments may not be issued solely to funds locator
+:PROPERTIES:
+:RULE_ID: unclaimed-funds-payee
+:TOPIC: other
+:PROPOSED_TOPIC: unclaimed-funds-payment
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: p. 1, payment paragraph
+:END:
+#+begin_quote
+The court will not issue payment solely in the name of a funds locator.
+#+end_quote
+Payments issue only in the rightful claimant’s name or jointly to the claimant and locator when authorized by power of attorney. The Court will not issue a separate fee or commission payment to a locator.
 
 * Verification
