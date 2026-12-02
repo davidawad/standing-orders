@@ -17,14 +17,213 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is unreadable from text.txt; OCR is required before its criminal case deadlines and procedures can be extracted.
+The plan implements Speedy Trial Act deadlines in criminal cases, including charging, trial, custody, and defense-preparation periods. It provides procedures for excluding time and requiring written continuance motions. It also sets sentencing and juvenile-case timing rules and allows sanctions for counsel who willfully delay trial.
 
 * Rules
+** File indictment or information within 30 days after arrest or summons service
+:PROPERTIES:
+:RULE_ID: indictment-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: within
+:CASE_TYPES: criminal
+:LOCATOR: § 3(a), p. 2
+:END:
+#+begin_quote
+any indictment or information subsequently filed in connection with such charge shall be filed within 30 days of arrest or service.
+#+end_quote
+When a person is arrested or served with a complaint for an offense prosecuted in the District, the indictment or information must be filed within 30 days.
+
+** Trial must commence within 70 days of the triggering event
+:PROPERTIES:
+:RULE_ID: trial-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 70
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § 4(a), p. 2
+:END:
+#+begin_quote
+the trial of a defendant shall commence not later than 70 days after the last to occur of the following dates:
+#+end_quote
+Trial must start within 70 days after the latest of indictment or information filing in the District, unsealing, or the defendant’s first appearance before a District judicial officer, subject to statutory exclusions and exceptions.
+
+** In-custody and high-risk defendants must be tried within 90 days
+:PROPERTIES:
+:RULE_ID: custody-high-risk-trial
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 90
+:UNIT: days
+:CONDITION: defendant held solely for trial or designated high-risk
+:CASE_TYPES: criminal
+:LOCATOR: § 5(a), p. 4
+:END:
+#+begin_quote
+The trial of a defendant held in custody solely for the purpose of trial on a Federal charge shall commence within 90 days following the beginning of continuous custody.
+#+end_quote
+A defendant held solely for trial must be tried within 90 days of continuous custody; a high-risk defendant’s trial must start within 90 days of designation.
+
+** Preserve at least 30 days for defense preparation
+:PROPERTIES:
+:RULE_ID: defense-preparation-period
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: days
+:CONDITION: unless defendant consents in writing to an earlier trial
+:CASE_TYPES: criminal
+:LOCATOR: § 7, p. 8
+:END:
+#+begin_quote
+Unless the defendant consents in writing to the contrary, the trial shall not commence earlier than 30 days from the date on which the defendant first appears through counsel or expressly waives counsel and elects to proceed pro se.
+#+end_quote
+Unless the defendant consents in writing, trial may not begin earlier than 30 days after the defendant first appears through counsel or waives counsel and proceeds pro se.
+
+** Set trial after consultation with counsel
+:PROPERTIES:
+:RULE_ID: trial-setting
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: § 4(f)(ii), p. 3
+:END:
+#+begin_quote
+The Court shall have sole responsibility for setting cases for trial after consultation with counsel.
+#+end_quote
+The Court sets trial after consulting counsel, and will set a date certain or a short-term trial calendar at arraignment or as soon as practicable afterward.
+
+** Conduct pretrial hearings as soon as possible after arraignment
+:PROPERTIES:
+:RULE_ID: pretrial-hearing-timing
+:TOPIC: criminal-motions
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CASE_TYPES: criminal
+:LOCATOR: § 4(f)(v), p. 3
+:END:
+#+begin_quote
+All pretrial hearings shall be conducted as soon after the arraignment as possible, consistent with the priorities of other matters on the Court's criminal docket.
+#+end_quote
+The Court conducts pretrial hearings as soon as possible after arraignment, consistent with other docket priorities.
+
+** Move in writing for pre-indictment exclusion or continuance
+:PROPERTIES:
+:RULE_ID: preindictment-time-exclusion
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 6(d), pp. 6-7
+:END:
+#+begin_quote
+In the event that the United States Attorney anticipates that an indictment or information will not be filed within the time limit set forth in section 3, he or she may file a written motion with the Court for a determination of excludable time.
+#+end_quote
+The U.S. Attorney may seek a pre-indictment exclusion or continuance by written motion. The motion must state the requested period and basis, and a continuance motion must say whether the defendant is held on the complaint.
+
+** Seek Court approval for time stipulations exceeding docket entries
+:PROPERTIES:
+:RULE_ID: excludable-time-stipulation
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: § 6(c)(iii), p. 6
+:END:
+#+begin_quote
+To the extent that the amount of time stipulated exceeds the amount recorded on the docket, the stipulation shall have no effect unless approved by the Court.
+#+end_quote
+A stipulation about excluded time that exceeds the docketed amount has no effect unless the Court approves it.
+
+** Schedule sentencing no earlier than 60 days after plea or verdict
+:PROPERTIES:
+:RULE_ID: sentencing-timing
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-hearing
+:VALUE: 60
+:UNIT: days
+:CASE_TYPES: criminal
+:LOCATOR: § 8(a), p. 9
+:END:
+#+begin_quote
+Sentencing proceedings shall be scheduled no earlier than sixty (60) days following entry of a verdict of guilty or a plea of guilty or nolo contendere
+#+end_quote
+Sentencing is scheduled no earlier than 60 days after a guilty verdict or plea unless the parties and Court agree to an earlier date in the interest of justice.
+
+** Try detained juveniles within 30 days
+:PROPERTIES:
+:RULE_ID: juvenile-trial-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: days
+:CASE_TYPES: criminal
+:CONDITION: alleged delinquent held in detention pending trial
+:LOCATOR: § 9(a), p. 9
+:END:
+#+begin_quote
+An alleged delinquent who is in detention pending trial shall be brought to trial within 30 days of the date on which such detention was begun,
+#+end_quote
+A detained alleged delinquent must be brought to trial within 30 days after detention begins.
+
+** Hold juvenile disposition hearing within 20 court days after trial
+:PROPERTIES:
+:RULE_ID: juvenile-disposition-hearing
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: hearing
+:VALUE: 20
+:UNIT: court-days
+:CASE_TYPES: criminal
+:CONDITION: unless the Court orders further study
+:LOCATOR: § 9(b), p. 9
+:END:
+#+begin_quote
+If a juvenile is adjudicated delinquent, a separate dispositional hearing shall be held no later than 20 courts days after trial,
+#+end_quote
+A juvenile adjudicated delinquent receives a separate disposition hearing within 20 court days of trial unless the Court orders further study.
+
+** Counsel may face sanctions for willful or dishonest trial delay
+:PROPERTIES:
+:RULE_ID: attorney-delay-sanctions
+:TOPIC: criminal-motions
+:MODALITY: informs
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: § 10(c), p. 10
+:END:
+#+begin_quote
+files a motion solely for the purpose of delay which he or she knows is frivolous and without merit,
+#+end_quote
+The Court may punish counsel who knowingly permits an unavailable witness to go undisclosed, files a knowingly frivolous delay motion, knowingly misstates facts to obtain a continuance, or otherwise willfully delays trial without justification.
 
 * Verification

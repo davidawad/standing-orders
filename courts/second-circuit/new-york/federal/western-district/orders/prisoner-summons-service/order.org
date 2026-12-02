@@ -17,14 +17,53 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is empty, so its requirements cannot be read from text.txt.
+In prisoner civil-rights cases against New York corrections defendants, the defendant or agent must return a signed acknowledgment of mailed service within 30 days. A defendant who timely returns the acknowledgment receives 60 days from signing it to answer or move against the complaint.
 
 * Rules
+** Return acknowledgment of mailed service within 30 days
+:PROPERTIES:
+:RULE_ID: acknowledgment-of-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CASE_TYPES: civil
+:LOCATOR: first paragraph, p. 1
+:END:
+#+begin_quote
+within thirty (30) days of a defendant’s receipt of a summons and complaint by mail from the United States Marshals Service, the defendant and/or his/her agent shall forward by first class mail to the United States Marshals Service, 2 Niagara Square, Buffalo, New York 14202, a completed, dated, and signed Acknowledgment of Receipt of Service by Mail,
+#+end_quote
+Within 30 days after mailed service, the defendant or agent must mail the completed, signed acknowledgment to the U.S. Marshals Service.
 
+** Answer or move within 60 days after signing acknowledgment
+:PROPERTIES:
+:RULE_ID: answer-after-acknowledgment
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: answer motion-brief
+:VALUE: 60
+:UNIT: days
+:ANCHOR: service-of-process
+:RELATION: after
+:CASE_TYPES: civil
+:CONDITION: acknowledgment returned within 30 days of receipt
+:LOCATOR: second paragraph, p. 1
+:END:
+#+begin_quote
+sixty (60) days from the date he/she signs, dates, and completes the Acknowledgment of Receipt of Service by Mail to file and serve an answer or motion in response to the complaint,
+#+end_quote
+A defendant who returns the acknowledgment within 30 days has 60 days from signing it to answer or move in response.
+
+* Verification
 * Verification

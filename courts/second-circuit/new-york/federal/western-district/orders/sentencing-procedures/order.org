@@ -17,14 +17,119 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-astra 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-astra 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is empty, so its requirements cannot be read from text.txt.
+The guidelines set timing and procedures for sentencing submissions and PSR review. Sentencing generally occurs no earlier than 75 days after a guilty plea or verdict, and the PSR is disclosed at least 35 days before sentencing. Counsel must confer to resolve disputes and file a sentencing-factors statement 21 days before sentencing; Probation provides the PSR and unresolved disputes to the Court seven days before.
 
 * Rules
+** Schedule sentencing at least 75 days after plea or verdict
+:PROPERTIES:
+:RULE_ID: sentencing-date
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-hearing
+:VALUE: 75
+:UNIT: days
+:CONDITION: following a guilty plea or verdict unless the parties and Court agree to an earlier date
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 1, p. 1
+:END:
+#+begin_quote
+Sentencing proceedings shall be scheduled by each Court no earlier than seventy-five (75) days following entry of a guilty plea or verdict of guilty
+#+end_quote
+Sentencing should be set no earlier than 75 days after a guilty plea or verdict unless all parties and the Court agree to an earlier date in the interest of justice.
 
+** Defense counsel may attend presentence interview
+:PROPERTIES:
+:RULE_ID: counsel-at-presentence-interview
+:TOPIC: sentencing
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 2, p. 1
+:END:
+#+begin_quote
+Defense counsel is entitled to be present during any interview of the defendant by a probation officer in the course of the presentence investigation.
+#+end_quote
+Defense counsel is entitled to attend the defendant’s presentence interview with Probation.
+
+** Disclose PSR to parties 35 days before sentencing
+:PROPERTIES:
+:RULE_ID: psr-disclosure
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 35
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 3, p. 1
+:END:
+#+begin_quote
+shall be completed and disclosed to the parties at least thirty-five (35) days prior to the scheduled sentencing proceedings,
+#+end_quote
+Complete and disclose the PSR and guideline calculations at least 35 days before sentencing unless the defendant waives the minimum period. The Probation officer’s recommendation is not disclosed unless the sentencing judge orders otherwise.
+
+** Confer in good faith before written PSR objection
+:PROPERTIES:
+:RULE_ID: psr-objection-conference
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 4, p. 1
+:END:
+#+begin_quote
+No party may file a written objection to the PSR, as provided in paragraph 5, unless he or she has conferred with the United States Probation Office and his or her opponent in a good faith effort to resolve the disputed matter,
+#+end_quote
+Before filing a written PSR objection, confer with opposing counsel and Probation in good faith to resolve the dispute, except when the relevant sentencing facts are not disputed.
+
+** File sentencing-factors statement 21 days before hearing
+:PROPERTIES:
+:RULE_ID: sentencing-factors-statement
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 21
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 5, p. 2
+:END:
+#+begin_quote
+No later than twenty-one (21) days prior to the sentencing hearing, counsel for the defendant and the Government shall file a pleading entitled, “Statement of Parties With Respect to Sentencing Factors”,
+#+end_quote
+Defense and government counsel file the statement 21 days before sentencing, adopting the PSR or specifying disputes and certifying the required good-faith conference.
+
+** Probation sends PSR and unresolved disputes to Court 7 days before sentencing
+:PROPERTIES:
+:RULE_ID: psr-to-court
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:VALUE: 7
+:UNIT: days
+:ANCHOR: sentencing-hearing
+:RELATION: before
+:CASE_TYPES: criminal
+:LOCATOR: ¶ 6, p. 2
+:END:
+#+begin_quote
+The United States Probation Office shall transmit to the sentencing Court the PSR, including guideline computations, and an addendum indicating any unresolved factual disputes or objections by the parties with respect to the application of the guidelines no later than seven (7) days prior to the date set for sentencing.
+#+end_quote
+Probation transmits the PSR, calculations, and unresolved disputes or objections to the sentencing Court no later than seven days before sentencing.
+
+* Verification
 * Verification
