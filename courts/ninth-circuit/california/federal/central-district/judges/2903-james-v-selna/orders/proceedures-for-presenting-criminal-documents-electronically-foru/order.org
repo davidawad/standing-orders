@@ -17,14 +17,189 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text is empty and does not expose the document requirements.
+This order gives filing steps for requests to seal when the request itself is public, when the application is sealed, and when the entire case is sealed. It requires specified hard copies, emails, delivery deadlines, service, and proof of service, with delivery through the Santa Ana Intake Section.
 
 * Rules
+** E-file the sealing application and attach proposed order when those are not under seal
+:PROPERTIES:
+:RULE_ID: efile-sealing-request
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+The filer will electronically file the Application and attach the Proposed
+Order to the Application in the normal e-filing procedure.
+#+end_quote
+When the application and proposed order are not under seal, e-file the application with the proposed order attached.
+
+** Deliver required hard copies to Santa Ana Intake
+:PROPERTIES:
+:RULE_ID: mandatory-chambers-copies
+:TOPIC: other
+:PROPOSED_TOPIC: sealed-document-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+one conformed copy of the application, one copy of the proposed order, and one copy of the proposed under
+seal document. (These are the Court’s Mandatory Chambers Copies)
+#+end_quote
+Deliver the specified mandatory chambers copies to the Clerk’s Intake Section in Santa Ana.
+
+** Email sealing documents in specified formats
+:PROPERTIES:
+:RULE_ID: email-sealing-documents
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+The filer must email the judge’s chambers email account
+(JVS_Chambers@cacd.uscourts.gov) with the PDF of the application, PDF of the
+proposed under seal document, and Word/WordPerfect version of the proposed
+order.
+#+end_quote
+Email the PDFs and editable proposed order to chambers.
+
+** Deliver emailed and hard-copy documents by noon the next day
+:PROPERTIES:
+:RULE_ID: sealing-copy-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+ :VALUE: 1
+:UNIT: days
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Order
+:END:
+#+begin_quote
+The emailed documents and Mandatory Chambers (hard copies) are due to the
+Court by 12 noon the day after the e-filing of the Notice of Manual Filing.
+#+end_quote
+Deliver the emailed documents and hard copies by noon the day after e-filing the Notice of Manual Filing.
+
+** File proof of service within 24 hours after conformed copies are returned
+:PROPERTIES:
+:RULE_ID: sealed-document-proof-service
+:TOPIC: other
+:PROPOSED_TOPIC: sealed-document-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+ :VALUE: 24
+:UNIT: hours
+:ANCHOR: motion-filing
+:RELATION: after
+:LOCATOR: Order
+:END:
+#+begin_quote
+The filer is
+required to serve copies of the conformed under seal documents on all other
+parties, as necessary, and file a proof of service within 24 hours of the Clerk
+returning the conformed copies of the documents.
+#+end_quote
+Serve the conformed sealed documents as needed and file proof of service within 24 hours of their return.
+
+** For an under-seal application, submit hard copies including Notice of Manual Filing
+:PROPERTIES:
+:RULE_ID: sealed-application-copies
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+one copy
+of the application, one copy of the proposed order, one copy of the proposed under
+seal document, and the Notice of Manual Filing.
+#+end_quote
+When the application and proposed order are under seal, submit those copies and the Notice of Manual Filing at Intake.
+
+** For an entirely sealed action, deliver each filing and its proof of service to Intake
+:PROPERTIES:
+:RULE_ID: entire-case-sealed-delivery
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+The filer delivers a copy of each document, with the applicable proof of
+service, to be filed in the action to the Intake Window.
+#+end_quote
+For a completely sealed case, deliver each document and applicable proof of service to Intake.
+
+** No Notice of Manual Filing is required in an entirely sealed case
+:PROPERTIES:
+:RULE_ID: entire-case-no-manual-notice
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+No Notice of Manual Filing is required because you are not able to e-file in a sealed action.
+#+end_quote
+An entirely sealed action does not require a Notice of Manual Filing.
+
+** Email PDFs of documents submitted in an entirely sealed action
+:PROPERTIES:
+:RULE_ID: entire-case-email-pdfs
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+The filer must email the judge’s chambers email account
+
+(JVS_Chambers@cacd.uscourts.gov) with the PDF of the documents submitted for
+filing in the under seal action.
+#+end_quote
+Email chambers a PDF of documents being submitted for filing in the sealed action.
+
+** Do not deliver mandatory copies to the judge drop box
+:PROPERTIES:
+:RULE_ID: intake-not-dropbox
+:TOPIC: other
+:PROPOSED_TOPIC: sealed-document-filing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+ALWAYS deliver the Mandatory Chambers Copies of Under Seal Documents to the Intake Section of the Clerk’s Office in Santa Ana, DO NOT deliver Mandatory Chambers Copies of Under Seal Documents to Judge Selna’s Drop Box in the 10" Floor.
+#+end_quote
+Deliver the copies to Santa Ana Intake, not Judge Selna’s drop box.
 
 * Verification

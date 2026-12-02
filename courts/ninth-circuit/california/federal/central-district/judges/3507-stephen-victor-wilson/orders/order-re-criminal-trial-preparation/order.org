@@ -17,15 +17,505 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains no readable document content, so the order's
-requirements cannot be reliably summarized until OCR is run.
+This order sets criminal trial preparation deadlines and courtroom procedures for counsel. It governs exhibit and deposition preparation, joint jury instructions, courtroom conduct, and witness availability; noncompliance may result in sanctions.
 
 * Rules
+** Counsel must comply with trial preparation order
+:PROPERTIES:
+:RULE_ID: trial-order-compliance
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+trial before this Court shall comply with this Order.
+#+end_quote
+Trial counsel must comply with the order.
+
+** Arrive by 8:30 a.m. on the first trial day
+:PROPERTIES:
+:RULE_ID: arrive-first-day
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+Arrive at the Courtroom not later than 8:30 a.m. on
+#+end_quote
+Arrive in the courtroom by 8:30 a.m. on the first day.
+
+** Government must provide three witness-list copies
+:PROPERTIES:
+:RULE_ID: government-witness-list-copies
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+THREE copies of the Government's witness list.
+#+end_quote
+Provide three copies of the Government’s witness list.
+
+** Government must provide three exhibit-list copies
+:PROPERTIES:
+:RULE_ID: government-exhibit-list
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+THREE copies of the Government's exhibit list in:
+#+end_quote
+Provide three copies of the Government’s exhibit list.
+
+** Government exhibit list must follow Local Rule 9.9 format
+:PROPERTIES:
+:RULE_ID: government-exhibit-list-format
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:MODIFIES: Local Rule 9.9 (Civil)
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+the form specified in Local Rule 9.9 (Civil).
+#+end_quote
+Use the form specified by Local Rule 9.9 (Civil).
+
+** Mark each exhibit to which there is an objection
+:PROPERTIES:
+:RULE_ID: mark-exhibit-objections
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:CONDITION: objection to a specific exhibit
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+If there is an
+objection to a specific exhibit, add after the description of each
+exhibit, the words "OBJECTED TO."
+#+end_quote
+Add “OBJECTED TO” after each exhibit description that draws an objection.
+
+** Government must deliver tagged exhibits by 8:45 a.m. on day one
+:PROPERTIES:
+:RULE_ID: government-exhibits-delivery
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+ :VALUE: 45
+:UNIT: minutes
+:ANCHOR: trial
+:RELATION: after
+:LOCATOR: Order
+:END:
+#+begin_quote
+ALL of the Government's exhibits, with official
+exhibit tags attached, bearing the same number shown on the
+exhibit list, must be delivered to the Clerk not later than 8:45
+a.m. on the first day of trial.
+#+end_quote
+Deliver all Government exhibits, properly tagged and numbered, to the Clerk by 8:45 a.m. on day one.
+
+** Defense counsel must tag defense exhibits
+:PROPERTIES:
+:RULE_ID: defense-exhibit-tags
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+however, Defendants counsel is responsible for affixing exhibit
+tags to their exhibits which they intend to use in the Defendants
+case.
+#+end_quote
+Defense counsel need not deliver exhibits to the Clerk on day one, but must tag exhibits they intend to use.
+
+** Request additional courtroom equipment by 4:30 p.m. two days before trial
+:PROPERTIES:
+:RULE_ID: equipment-request-deadline
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+ :VALUE: 2
+:UNIT: days
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Order
+:END:
+#+begin_quote
+call my Courtroom Clerk no
+later than 4:30 p.m. 2 days BEFORE trial, so that the necessary
+arrangements may be made.
+#+end_quote
+Contact the courtroom clerk by 4:30 p.m. two days before trial to arrange additional equipment.
+
+** Counsel must have a bench book of reproducible exhibits
+:PROPERTIES:
+:RULE_ID: bench-book
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+A bench book containing a copy of all exhibits
+that can, aS a practical matter be reproduced.
+#+end_quote
+Have a bench book containing copies of reproducible exhibits available.
+
+** Lodge deposition copies for impeachment or other use
+:PROPERTIES:
+:RULE_ID: lodge-depositions
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+depositions for impeachment or any purpose, arrange to lodge it on
+the first day of trial with my Courtroom Deputy Clerk, if it is in
+your control, or request opposing counsel to do the same for
+depositions in his or her control.
+#+end_quote
+Arrange to lodge deposition copies on the first day; request opposing counsel to lodge copies they control.
+
+** Submit jury instructions one week before trial
+:PROPERTIES:
+:RULE_ID: jury-instruction-deadline
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+ :VALUE: 1
+:UNIT: weeks
+:ANCHOR: trial
+:RELATION: before
+:LOCATOR: Order
+:END:
+#+begin_quote
+In a jury trial, jury instructions are to be submitted
+
+not later than one week prior to trial.
+#+end_quote
+Submit jury instructions at least one week before trial.
+
+** Submit joint jury instructions and joint special verdict form
+:PROPERTIES:
+:RULE_ID: joint-jury-instructions
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+The parties must submit joint jury instructions and a
+joint proposed verdict form (if a special verdict).
+#+end_quote
+Submit joint instructions and a joint proposed verdict form when seeking a special verdict.
+
+** Meet and confer early enough to prepare joint instructions
+:PROPERTIES:
+:RULE_ID: jury-instruction-meet-confer
+:TOPIC: meet-and-confer
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+the parties shall meet and confer sufficiently in advance of the required submission date.
+#+end_quote
+Meet and confer sufficiently before the submission deadline.
+
+** Submit joint instructions in three sets
+:PROPERTIES:
+:RULE_ID: jury-instruction-sets
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+The joint jury instructions shall be submitted in three
+
+sets as follows:
+#+end_quote
+Organize the joint instructions into the three sets specified by the order.
+
+** Instructions must be concise, clear, plain English, nonargumentative, and logical
+:PROPERTIES:
+:RULE_ID: jury-instruction-style
+:TOPIC: jury-instructions
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: jury-instructions
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+INSTRUCTIONS SHALL BE BRIEF, CLEAR, CONCISE, WRITTEN IN
+PLAIN ENGLISH, FREE OF ARGUMENT, AND SHALL BE ORGANIZED IN LOGICAL
+FASHION AS TO AID JURY COMPREHENSION.
+#+end_quote
+Draft instructions in plain English, free of argument, and in a logical sequence.
+
+** Do not call clients by first names during trial
+:PROPERTIES:
+:RULE_ID: no-first-names
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+During trial counsel shall not refer to their
+
+clients by their first names.
+#+end_quote
+Do not refer to clients by their first names.
+
+** Make closing arguments from the lectern
+:PROPERTIES:
+:RULE_ID: closing-from-lectern
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+closing arguments should be made from the lectern only.
+#+end_quote
+Make closing arguments from the lectern.
+
+** Opening statements should be organized and avoid law or argument
+:PROPERTIES:
+:RULE_ID: opening-statement-limits
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+These statements should be
+well organized. Avoid discussing the law or arguing the case in
+opening statements.
+#+end_quote
+Keep opening statements organized and do not argue the law or case.
+
+** State only the objection and legal ground unless permitted to argue further
+:PROPERTIES:
+:RULE_ID: objection-conduct
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+When objecting, state only that you are objecting and
+the legal ground of the objection, e.g., hearsay, irrelevant, etc.
+If you wish to argue an objection further, ask for permission to
+do so.
+#+end_quote
+State the objection and its legal ground; request permission before further argument.
+
+** Do not approach clerk or witness box without permission
+:PROPERTIES:
+:RULE_ID: approach-permission
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+Do not approach the clerk or the witness box
+without specific permission.
+#+end_quote
+Do not approach the clerk or witness box without specific permission.
+
+** Address remarks to the Court and use Your Honor
+:PROPERTIES:
+:RULE_ID: court-address
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+Address all remarks to the Court. Do not address
+the clerk, the reporter, or opposing counsel.
+#+end_quote
+Direct remarks to the Court, not courtroom staff or opposing counsel.
+
+** Do not offer a stipulation in a jury case without conferring; defendant must personally concur in criminal cases
+:PROPERTIES:
+:RULE_ID: stipulation-conference
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+i) Ina jury case, do not make an offer of
+stipulation unless you have conferred with opposing counsel and
+have reason to believe the stipulation will be accepted.
+#+end_quote
+Confer before offering a jury-case stipulation; a criminal factual stipulation also requires the defendant’s personal concurrence.
+
+** Criminal factual stipulations require the defendant's personal concurrence
+:PROPERTIES:
+:RULE_ID: criminal-stipulation-concurrence
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: defendant
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Instructions to Counsel, p. 5
+:END:
+#+begin_quote
+In
+criminal cases, any stipulation of fact will require the
+defendant's personal concurrence.
+#+end_quote
+A criminal factual stipulation requires the defendant's personal concurrence.
+
+** Do not leave counsel table to confer during session without permission
+:PROPERTIES:
+:RULE_ID: leave-counsel-table
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+While Court is in session, do not leave the
+counsel table to confer with investigators, Secretaries, or
+witnesses in the back of the Courtroom unless permission is
+granted in advance.
+#+end_quote
+Remain at counsel table for those conferences unless permission is granted.
+
+** Limit examination of each witness to one lawyer per party
+:PROPERTIES:
+:RULE_ID: one-lawyer-per-witness
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+When a party has more than one lawyer, only one
+may conduct the direct or cross-examination of a given witness.
+#+end_quote
+Only one lawyer for a party may examine a given witness.
+
+** Have a witness ready to resume after recess
+:PROPERTIES:
+:RULE_ID: witness-ready-after-recess
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+If a witness was on the stand at a recess or
+adjournment, have the witness back on the stand, ready to proceed
+when Court resumes.
+#+end_quote
+Have a witness who was testifying before a recess ready to resume when court returns.
+
+** Do not run out of witnesses
+:PROPERTIES:
+:RULE_ID: witness-availability
+:TOPIC: trial-procedures
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+Do not run out of witnesses. If you are out of
+witnesses and there is more than a brief delay, the Court may deem
+that you have rested.
+#+end_quote
+Keep witnesses available; a delay beyond a brief period may be treated as resting.
+
+** Be on time
+:PROPERTIES:
+:RULE_ID: counsel-punctuality
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:LOCATOR: Order
+:END:
+#+begin_quote
+Counsel are advised to be on time as the Court
+
+starts promptly.
+#+end_quote
+Arrive on time because court starts promptly.
 
 * Verification
