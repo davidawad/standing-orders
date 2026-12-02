@@ -17,14 +17,44 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text contains only docket metadata, blank page text, or unreadable OCR and does not expose the order’s operative requirements. An OCR readable copy is needed to extract its rules.
+The District Court refers Title 11 cases and related proceedings to bankruptcy judges. In a core matter where the bankruptcy judge cannot enter a final Article III-consistent judgment, the judge submits proposed findings and conclusions to the District Court unless otherwise ordered.
 
 * Rules
+** Title 11 cases and related proceedings are referred to bankruptcy judges
+:PROPERTIES:
+:RULE_ID: title-11-referral
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order
+:END:
+#+begin_quote
+this Court has referred any or all cases under Title 11 and any or all proceedings arising under Title 11 or arising in or related to a case under Title 11 to the bankruptcy judges for this district.
+#+end_quote
+The district's bankruptcy judges receive the referred matters.
+
+** Bankruptcy judge must submit proposed findings and conclusions when unable to enter a constitutional final judgment in a core matter
+:PROPERTIES:
+:RULE_ID: title-11-proposed-findings
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: core matter and final judgment by bankruptcy judge would be inconsistent with Article III, unless District Court orders otherwise
+:LOCATOR: Order
+:END:
+#+begin_quote
+the bankruptcy judge shall, unless otherwise ordered by the district court, hear the proceeding and submit proposed findings of fact and conclusions of law to the district court.
+#+end_quote
+The District Court may treat a bankruptcy court order as proposed findings and conclusions if required by Article III.
 
 * Verification

@@ -17,14 +17,153 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text contains only docket metadata, blank page text, or unreadable OCR and does not expose the order’s operative requirements. An OCR readable copy is needed to extract its rules.
+The order establishes a paper filing process for highly sensitive documents (HSDs), which are kept outside CM/ECF. It automatically seals specified national-security, tax, and electronic-surveillance documents; other filings require a motion. The order sets paper submission, service, and secure-storage steps for authorized HSDs, requests to designate an HSD, and removal of existing ECF filings.
 
 * Rules
+** Specified national-security, tax, and electronic-surveillance documents are HSDs and automatically sealed
+:PROPERTIES:
+:RULE_ID: hsd-automatic-sealing
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶ 1(a)
+:END:
+#+begin_quote
+The following types of documents are deemed highly sensitive documents (HSDs) without further court order and are automatically filed under seal:
+#+end_quote
+The listed categories include national-security and terrorism investigation documents, ex parte tax motions and orders, and electronic surveillance applications.
+
+** Other proposed HSDs require a motion explaining why heightened protection is warranted
+:PROPERTIES:
+:RULE_ID: hsd-motion-required
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 1(c)
+:END:
+#+begin_quote
+Any document not deemed an HSD in paragraph 1.a that the filing party believes should be filed as an HSD must be pursued by motion under paragraph 3.
+#+end_quote
+Documents outside the automatic categories require a motion for HSD treatment.
+
+** Authorized HSD filings must be delivered to the Clerk as two paper copies in a sealed labeled envelope
+:PROPERTIES:
+:RULE_ID: hsd-paper-submission
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2(a)–(b)
+:END:
+#+begin_quote
+The required documents, unfolded, shall be submitted to the clerk’s office in a sealed envelope marked “HIGHLY SENSITIVE DOCUMENT.”
+#+end_quote
+Submit the HSD, any required certificate of service, and any authorizing order as two paper copies; attach a redacted caption page outside the envelope.
+
+** HSD service must use the applicable federal rule, not CM/ECF service in civil cases
+:PROPERTIES:
+:RULE_ID: hsd-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 2(c)
+:END:
+#+begin_quote
+Civil cases - by any manner specified in Federal Rule of Civil Procedure 5(b)(2) except for service via the court’s electronic filing system; or
+#+end_quote
+Use Rule 5(b)(2) service in civil cases, excluding ECF service, and Rule 49(a)(4) in criminal cases.
+
+** Represented party seeking HSD designation must file a motion, withhold the proposed HSD from ECF, explain the request, and email a proposed order
+:PROPERTIES:
+:RULE_ID: represented-party-hsd-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: ¶ 3(a)(i)
+:END:
+#+begin_quote
+a party shall file a motion to seal and to treat a document as an HSD via CM/ECF under existing procedures.
+#+end_quote
+Explain why the document merits heightened protection, do not e-file the proposed HSD, and email the proposed order to chambers.
+
+** Represented party must deliver two paper copies of the proposed HSD and motion materials to the Clerk as soon as practicable
+:PROPERTIES:
+:RULE_ID: represented-party-hsd-delivery
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 3(a)(ii)
+:END:
+#+begin_quote
+As soon as practicable after the motion is filed, the filing party shall deliver to the clerk’s office the HSD sought to be filed along with a certificate of service, if required, and a copy of the filed motion and NEF
+#+end_quote
+Package the materials as required for authorized HSDs and serve the proposed HSD on other parties using the order's service procedure.
+
+** Pro se party seeking HSD designation must submit two paper copies of the motion, HSD, and any required certificate to the Clerk
+:PROPERTIES:
+:RULE_ID: pro-se-hsd-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 3(b)(i)
+:END:
+#+begin_quote
+Ifnolt represented by counsel, a party shall submit to the clerk’s office for filing a motion to seal and to treat a document as an HSD, the IISD sought lu be filed, aud a certificate of sei vice, if required, in the form of two paper copies.
+#+end_quote
+Package and serve the proposed HSD as required by the order.
+
+** Clerk must keep HSDs in a secure paper or isolated computer system
+:PROPERTIES:
+:RULE_ID: hsd-secure-storage
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: ¶¶ 2(d), 3(a)(v), 3(b)(iv)
+:END:
+#+begin_quote
+The clerk’s office will make an informational docket entry in CM/ECF indicating that the HSD was filed with the court and will maintain the HSD in a secure paper filing system or a secure standalone computer system that is not connected to any network.
+#+end_quote
+The Clerk records an informational docket entry and stores the document securely outside networked systems.
+
+** Clerk must serve highly sensitive court orders by paper mail
+:PROPERTIES:
+:RULE_ID: hsd-order-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: Service of Highly Sensitive Court Orders
+:END:
+#+begin_quote
+If the court determines that a court order contains highly sensitive information, the clerk’s office will serve paper copies of the order on the parties via mail.
+#+end_quote
+Serve covered orders on the parties by paper mail.
+
+** A party may move to remove an existing ECF document or case for HSD treatment and must explain why it qualifies
+:PROPERTIES:
+:RULE_ID: existing-ecf-hsd-removal
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: Existing Files in CM/ECF
+:END:
+#+begin_quote
+Upon motion of a party, the court may determine that a document that has been filed electronically is subject to treatment as an HSD
+#+end_quote
+The Court may direct the document or whole case to be removed from CM/ECF and held in secure non-networked storage.
 
 * Verification
