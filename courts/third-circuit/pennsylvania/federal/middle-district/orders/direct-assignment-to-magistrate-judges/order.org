@@ -17,14 +17,78 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: pamd/orders/direct-assignment-to-magistrate-judges-2024-04
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This item is text unreadable, needs OCR.
+Eligible civil actions may be directly assigned to magistrate judges, subject to exclusions. Parties must return a consent form within thirty days, but consent remains voluntary and declining has no adverse consequence. When all parties consent, the magistrate judge handles the case through trial and judgment; otherwise, the case is randomly assigned to a district judge.
 
 * Rules
+** Each party must complete and return the consent form within thirty days unless otherwise ordered
+:PROPERTIES:
+:RULE_ID: direct-assignment-consent-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:CONDITION: from date the Clerk sends the consent form; unless otherwise ordered
+:LOCATOR: Standing Order
+:END:
+#+begin_quote
+Unless otherwise ordered, each party, including the plaintiff(s), shall complete and return the Consent Form no later than 30 days from the date the Consent Form is sent.
+#+end_quote
+Return the form within thirty days after it is sent, unless the court sets another deadline.
+
+** Consent to magistrate judge jurisdiction is voluntary and may be declined without adverse consequence
+:PROPERTIES:
+:RULE_ID: direct-assignment-voluntary-consent
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Standing Order
+:END:
+#+begin_quote
+Consent to magistrate judge jurisdiction is strictly voluntary, and no adverse consequence shall result if consent is declined.
+#+end_quote
+Parties may decline consent without penalty.
+
+** All-party consent leaves the case with the magistrate judge for all purposes
+:PROPERTIES:
+:RULE_ID: direct-assignment-consented-jurisdiction
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: all parties consent
+:LOCATOR: Standing Order
+:END:
+#+begin_quote
+If all parties consent to a magistrate judge’s exercise of jurisdiction, the case shall remain assigned to a magistrate judge for all purposes, including trial and entry of final judgment pursuant to 28 U.S.C. § 636(c) and FED. R. Civ. P. 73.
+#+end_quote
+When everyone consents, the magistrate judge retains the case through trial and final judgment.
+
+** Without consent from every party, the case is randomly assigned to a district judge
+:PROPERTIES:
+:RULE_ID: direct-assignment-no-consent
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: all parties, including added parties, do not consent
+:LOCATOR: Standing Order
+:END:
+#+begin_quote
+In the instance where the parties do not consent, the case will be randomly assigned to a district judge, within the Middle District of Pennsylvania, but not necessarily in the venire in which the case was filed.
+#+end_quote
+If any party withholds consent, the case is randomly reassigned to a district judge.
 
 * Verification

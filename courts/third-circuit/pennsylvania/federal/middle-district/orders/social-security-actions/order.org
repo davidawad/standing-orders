@@ -17,14 +17,183 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: pamd/orders/social-security-actions-2022-26
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-This item is text unreadable, needs OCR.
+The order establishes service and briefing procedures for Social Security actions, including a sixty-day administrative-record deadline and thirty-day opening and response briefs. It sets brief contents and page limits, allows a short reply, and bars extensions without a court order. Failure to file a supporting brief may result in dismissal; failure to oppose may result in the claim being deemed unopposed.
 
 * Rules
+** The court serves the complaint; plaintiff need not serve summons or complaint
+:PROPERTIES:
+:RULE_ID: social-security-service
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: complaint
+:CASE_TYPES: civil
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+In Social Security actions, service will be accomplished by the Court. The plaintiff is not required to serve a summons or complaint.
+#+end_quote
+The Clerk serves the action, so the plaintiff has no summons or complaint service duty.
+
+** Commissioner must file and serve the certified administrative transcript within sixty days after service
+:PROPERTIES:
+:RULE_ID: social-security-transcript-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 60
+:UNIT: days
+:CONDITION: after service of the complaint
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The Commissioner shall serve and file a certified copy of the transcript of the administrative record, within sixty (60) days of service of the complaint.
+#+end_quote
+The Commissioner must file and serve the certified transcript within sixty days after service.
+
+** Plaintiff must file and serve the opening brief within thirty days after transcript service
+:PROPERTIES:
+:RULE_ID: social-security-plaintiff-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:CONDITION: after service of Commissioner's transcript
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Within thirty (30) days after service of the Commissioner’s transcript, the plaintiff shall serve and file a brief containing the following sections: statement of the case, statement of errors, argument and conclusion.
+#+end_quote
+The plaintiff's brief is due within thirty days after the transcript is served.
+
+** Plaintiff's brief must contain the listed sections and comply with the local rule
+:PROPERTIES:
+:RULE_ID: social-security-plaintiff-brief-content
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:CASE_TYPES: civil
+:MODIFIES: LR 83.40.4
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+the plaintiff shall serve and file a brief containing the following sections: statement of the case, statement of errors, argument and conclusion. That brief shall comply with LR 83.40.4.
+#+end_quote
+Include the statement of the case, errors, argument, and conclusion, and follow LR 83.40.4.
+
+** Plaintiff's brief may not exceed fifteen pages absent authorization
+:PROPERTIES:
+:RULE_ID: social-security-plaintiff-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: plaintiff
+:APPLIES_TO: opening-brief
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: pages
+:CONDITION: unless allowed by local rule or court order
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+Unless otherwise allowed by Local Rule or Order of Court, the brief shall not exceed fifteen (15) pages.
+#+end_quote
+The opening brief is capped at fifteen pages unless an exception applies.
+
+** Commissioner must file and serve a response brief within thirty days after plaintiff's brief
+:PROPERTIES:
+:RULE_ID: social-security-commissioner-brief-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:CONDITION: after service of plaintiff's brief
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Within thirty (30) days after service of the plaintiff's brief, the Commissioner shall serve and file a brief in response to the plaintiffs brief.
+#+end_quote
+The Commissioner must file and serve its response within thirty days after the plaintiff's brief is served.
+
+** Commissioner’s response brief may not exceed fifteen pages absent authorization
+:PROPERTIES:
+:RULE_ID: social-security-commissioner-page-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: government
+:APPLIES_TO: opposition-brief
+:CASE_TYPES: civil
+:VALUE: 15
+:UNIT: pages
+:CONDITION: unless allowed by local rule or court order
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+Unless otherwise allowed by Local Rule or Order of Court, the brief shall not exceed fifteen (15) pages.
+#+end_quote
+The Commissioner's brief is capped at fifteen pages unless an exception applies.
+
+** Plaintiff may file a reply within fourteen days after Commissioner's brief, capped at ten pages
+:PROPERTIES:
+:RULE_ID: social-security-reply
+:TOPIC: briefing-schedule
+:MODALITY: permits
+:SUBJECT: plaintiff
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:VALUE: 14
+:UNIT: days
+:CONDITION: after filing of Commissioner's brief; reply limited to ten pages absent court order
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Within fourteen (14) days after filing of the Commissioner’s brief, the plaintiff may file a reply brief.
+#+end_quote
+The plaintiff may reply within fourteen days; the reply is limited to ten pages unless the court permits otherwise.
+
+** No extension is allowed without a specific court order
+:PROPERTIES:
+:RULE_ID: social-security-no-extensions
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: ¶ 6
+:END:
+#+begin_quote
+No extensions of time will be permitted without a specific order of the Court.
+#+end_quote
+Deadlines cannot be extended without a specific court order.
+
+** Parties must follow local motion rules for motions in Social Security actions
+:PROPERTIES:
+:RULE_ID: social-security-motion-rules
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:MODIFIES: LR 7.1 through 7.8
+:LOCATOR: ¶ 8
+:END:
+#+begin_quote
+The parties shall comply with LR 7.1 through 7.8 with respect to any motions filed.
+#+end_quote
+Local Rules 7.1 through 7.8 govern motions.
 
 * Verification
