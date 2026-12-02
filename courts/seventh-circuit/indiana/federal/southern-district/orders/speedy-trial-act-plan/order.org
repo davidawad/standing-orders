@@ -17,14 +17,197 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text is blank and does not reproduce the original plan. The text is unreadable and requires OCR before its practices can be extracted.
+The plan sets time limits for indictment, trial, and sentencing in criminal cases, with additional accelerated deadlines for detained or designated high-risk defendants. It requires the government to raise anticipated pre-indictment delay by written motion, and permits counsel to stipulate to excludable time subject to court approval. It also provides minimum preparation time for the defense, procedures for juvenile proceedings, and consequences for missed statutory deadlines.
 
 * Rules
+** File indictment or information within 30 days
+:PROPERTIES:
+:RULE_ID: indictment-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: *
+:VALUE: 30
+:UNIT: days
+:CONDITION: criminal case
+:LOCATOR: § C.1, p. 2
+:MODIFIES: 18 U.S.C. § 3161(b)
+:END:
+#+begin_quote
+Any information or indictment charging an individual with the commission of an offense to be prosecuted in this district shall be filed within 30 days from the date on which such individual was arrested or served with a summons in connection with such charges.
+#+end_quote
+The government must file an information or indictment within 30 days after arrest or service of summons, subject to the plan's stated extension.
+
+** Commence trial within 70 days
+:PROPERTIES:
+:RULE_ID: trial-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 70
+:UNIT: days
+:CONDITION: not-guilty plea; measured from the later of public filing of charging instrument or defendant's first appearance
+:LOCATOR: § D.1, p. 3
+:MODIFIES: 18 U.S.C. § 3161(c)(1)
+:END:
+#+begin_quote
+In any case in which a plea of not guilty is entered, the trial of a defendant charged in an information or indictment with commission of an offense shall commence within 70 days from the filing date (and making public) of the information or indictment, or from the date the defendant has appeared before a judicial officer of the court in which such charge is pending, whichever date last occurs.
+#+end_quote
+The plan requires trial to begin within 70 days of the later specified event, subject to applicable exclusions and extensions.
+
+** Give priority to detained and high-risk criminal cases
+:PROPERTIES:
+:RULE_ID: priority-detained-high-risk
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:CONDITION: as far as practicable
+:LOCATOR: § B, p. 2
+:MODIFIES: 18 U.S.C. § 3164(a)
+:END:
+#+begin_quote
+Preference shall be given to criminal proceedings as far as practicable as required by Rule 50 of the Federal Rules of Criminal Procedure. The trial or other disposition of cases involving a detained person who is being held in detention solely because he or she is awaiting trial, and a released person who is awaiting trial and has been designated by the attorney for the Government as being of high risk, shall be accorded priority.
+#+end_quote
+The court gives priority to criminal proceedings, particularly cases involving qualifying detained or designated high-risk defendants.
+
+** Commence detained or high-risk defendant's trial within 90 days
+:PROPERTIES:
+:RULE_ID: high-risk-90-day-limit
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 90
+:UNIT: days
+:CONDITION: defendant continuously detained solely awaiting trial or released and designated high risk
+:LOCATOR: § E.1, p. 5
+:MODIFIES: 18 U.S.C. § 3164(b)
+:END:
+#+begin_quote
+shall commence not later than 90 days following the beginning of such continuous custody or designation of high risk by the attorney for the Government.
+#+end_quote
+The trial or other disposition must commence within 90 days of continuous qualifying custody or the high-risk designation.
+
+** Allow at least 30 days for defense preparation
+:PROPERTIES:
+:RULE_ID: minimum-defense-preparation
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: days
+:CONDITION: unless defendant consents in writing to a shorter period
+:LOCATOR: § F, p. 6
+:MODIFIES: 18 U.S.C. § 3161(c)(2)
+:END:
+#+begin_quote
+Unless the defendant consents in writing to the contrary, the trial shall not commence less than 30 days from the date on which the defendant first appears through counsel or expressly waives counsel and elects to proceed pro se.
+#+end_quote
+The plan protects at least 30 days of preparation after counsel appears or the defendant waives counsel, unless the defendant agrees in writing otherwise.
+
+** Seek pre-indictment exclusion or continuance by written motion
+:PROPERTIES:
+:RULE_ID: preindictment-time-motion
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: motion-brief
+:CONDITION: when indictment or information is anticipated to be late, or government seeks a § 3161(h)(7) continuance
+:LOCATOR: § G.4(a), p. 7
+:END:
+#+begin_quote
+In the event that the attorney for the Government anticipates that an indictment or information will not be filed within the time limit set forth in Section C of this Plan, the attorney for the Government shall file a written motion with the court for a determination of excludable time.
+#+end_quote
+The government must file a written motion seeking a determination of excludable time when it anticipates a late charging instrument.
+
+** State proposed exclusion period and basis
+:PROPERTIES:
+:RULE_ID: exclusion-motion-content
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: motion-brief
+:CONDITION: motion seeking excludable time or § 3161(h)(7) continuance
+:LOCATOR: § G.4(b), p. 7
+:END:
+#+begin_quote
+The motion of the attorney for the Government seeking a determination of excludable time or continuance under subparagraph (a) above shall state:
+(1) the period of time proposed for exclusion; and
+(2) the basis of the proposed exclusion.
+#+end_quote
+The government's motion must identify the proposed exclusion period and its basis.
+
+** Submit time-exclusion stipulations for court approval
+:PROPERTIES:
+:RULE_ID: exclusion-stipulations
+:TOPIC: criminal-motions
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § G.3(a), p. 7
+:END:
+#+begin_quote
+The attorney for the Government and the attorney for the defendant may at any time enter into stipulations with respect to excludable time and submit the same to the court for its review and approval.
+#+end_quote
+Counsel may stipulate to excludable time, subject to the court's review and approval.
+
+** Ordinarily sentence within 90 days of conviction
+:PROPERTIES:
+:RULE_ID: sentencing-deadline
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: sentencing-hearing
+:VALUE: 90
+:UNIT: days
+:LOCATOR: § H.1, p. 8
+:END:
+#+begin_quote
+A defendant shall ordinarily be sentenced within 90 days of conviction.
+#+end_quote
+Sentencing ordinarily occurs within 90 days after conviction.
+
+** Bring detained juvenile to trial within 30 days
+:PROPERTIES:
+:RULE_ID: juvenile-trial-deadline
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: trial
+:VALUE: 30
+:UNIT: days
+:CONDITION: alleged delinquent detained pending trial, subject to stated exceptions
+:LOCATOR: § I(a), p. 8
+:MODIFIES: 18 U.S.C. § 5036
+:END:
+#+begin_quote
+An alleged delinquent who is in detention pending trial shall be brought to trial within 30 days of the date on which such detention was begun, unless the Attorney General shows that additional delay was caused by the juvenile or his counsel, or consented to by the juvenile and his counsel, or would be in the interest of justice in the particular case.
+#+end_quote
+A detained juvenile must be brought to trial within 30 days, subject to the stated exceptions.
+
+** Seek presence of incarcerated defendant promptly
+:PROPERTIES:
+:RULE_ID: obtain-prisoner-for-trial
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: trial
+:CONDITION: government knows a person charged is serving a term of imprisonment
+:LOCATOR: § L, p. 10
+:MODIFIES: 18 U.S.C. § 3161(j)
+:END:
+#+begin_quote
+If the attorney for the Government knows that a person charged with an offense is serving a term of imprisonment in any penal institution, the attorney for the Government shall promptly seek to obtain the presence of the prisoner for trial, or cause a detainer to be filed, in accordance with the provisions of 18 U.S.C. § 31614).
+#+end_quote
+The government must promptly arrange for the prisoner's presence at trial or file a detainer.
 
 * Verification
