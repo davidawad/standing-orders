@@ -17,15 +17,101 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The source PDF is image-only, and the extracted text file contains no readable text. Its requirements need OCR before they can be quoted and extracted.
+The order sets signature requirements for documents filed electronically. Attorneys electronically sign papers filed under their credentials, while other documents generally require handwritten signatures; electronically filed proofs of claim are an exception.
 
 * Rules
+** Attorney electronically signs electronically filed papers
+:PROPERTIES:
+:RULE_ID: attorney-electronic-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § (a)
+:END:
+#+begin_quote
+A pleading, motion, brief, or notice filed electronically under an attorney’s ECF log-in and password must be electronically signed by that attorney (the “Filing User’) pursuant to subdivision (b) hereof.
+#+end_quote
+The attorney whose credentials are used to file a pleading, motion, brief, or notice must sign it electronically.
+
+** Native PDF electronic signature must use /s/ on the signature line
+:PROPERTIES:
+:RULE_ID: native-pdf-signature-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: document converted directly from word processing application to PDF
+:LOCATOR: § (b)
+:END:
+#+begin_quote
+If a document is converted directly from a word processing application to .pdf (as opposed to scanning), the name of the Filing User (under whose ECF log-in and password the document is submitted) must be preceded by “/s/” and typed on the signature line where the Filing User’s original, handwritten/wet signature would otherwise appear (example: /s/Name of Filing User).
+#+end_quote
+For a document converted directly to PDF, type the filing user's name preceded by “/s/” on the signature line.
+
+** Pro se and non-attorney represented parties use wet signatures
+:PROPERTIES:
+:RULE_ID: nonattorney-wet-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document filed by pro se or non-attorney represented party requires a signature
+:LOCATOR: § (c)(i)
+:END:
+#+begin_quote
+Each document filed by a pro se or non-attorney represented party that requires a signature must contain an original, handwritten/wet signature;
+#+end_quote
+A signed document filed by a pro se or non-attorney represented party must bear an original handwritten signature.
+
+** Affidavits require original wet signatures
+:PROPERTIES:
+:RULE_ID: affidavit-wet-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § (c)(ii)
+:END:
+#+begin_quote
+Any affidavit filed with the court must include an original, handwritten/wet signature of the appropriate party regardless of representation status;
+#+end_quote
+Every affidavit must contain the appropriate party's original handwritten signature, regardless of representation.
+
+** Other electronically filed documents require wet signature scanned to PDF
+:PROPERTIES:
+:RULE_ID: other-document-wet-signature
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: document is not filed under subdivision (a), subject to subdivision (d)
+:LOCATOR: § (c)(iii)
+:END:
+#+begin_quote
+A signature on a document other than a document filed as provided under subdivision (a) must be an original, handwritten/wet signature and must be scanned into .pdf format for electronic filing, except as set forth in subdivision (d) hereof.
+#+end_quote
+Other electronically filed documents require an original handwritten signature scanned to PDF, subject to the proof-of-claim exception.
+
+** Proofs of claim and accompanying documents may use electronic signatures
+:PROPERTIES:
+:RULE_ID: proof-of-claim-e-signature
+:TOPIC: document-format
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: electronically filed proof of claim or accompanying document
+:LOCATOR: § (d)
+:END:
+#+begin_quote
+Electronically filed Proof of Claims and accompanying documents may contain an electronic signature by any filer.
+#+end_quote
+Any filer may electronically sign an electronically filed proof of claim and accompanying documents.
 
 * Verification

@@ -17,14 +17,58 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The source PDF is scanned and the stored text extraction contains no readable text. OCR is required before its requirements can be quoted and checked.
+This order governs payment of secured debt in Chapter 13 plans filed after its entry. It generally assigns arrearage and ongoing secured-debt payments to the trustee, allows direct payment when the debtor is current, and changes disbursement if a postpetition default leads to a stay-relief motion.
 
 * Rules
+** Trustee disburses arrearage and secured debt payments when debtor is in arrears
+:PROPERTIES:
+:RULE_ID: trustee-disburses-arrearage
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CONDITION: debtor seeks to cure arrearage on secured debt
+:LOCATOR: ¶ (A)
+:END:
+#+begin_quote
+If a debtor files a Chapter 13 petition and seeks to cure an arrearage on a secured debt, including long term secured debt, payments on the arrearage and payments on the secured debt shall be made by the Chapter 13 Trustee unless the debtor files a motion with the Court that establishes good cause as to why the Chapter 13 Trustee should not be the disbursing agent.
+#+end_quote
+The trustee makes arrearage and secured-debt payments unless the debtor moves and shows good cause for another disbursing agent.
+
+** Current debtor may pay secured creditor directly
+:PROPERTIES:
+:RULE_ID: direct-payment-when-current
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CONDITION: debtor is not in arrears on secured debt payment
+:LOCATOR: ¶ (B)
+:END:
+#+begin_quote
+lf a debtor files a Chapter 13 petition and is not in arrears on a secured debt payment, then the debtor may, in the debtor's discretion, continue to act as the disbursing agent on the claim and pay the secured creditor directly.
+#+end_quote
+A debtor current on secured payments may choose to pay the creditor directly.
+
+** Postpetition default with stay-relief motion shifts payments to trustee
+:PROPERTIES:
+:RULE_ID: trustee-disburses-postpetition-cure
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: chapter-13-plan
+:CONDITION: debtor later defaults, creditor moves for stay relief, and debtor proposes to cure
+:LOCATOR: ¶ (C)
+:END:
+#+begin_quote
+if the creditor files a motion to lift the automatic stay to repossess or foreclose on the secured collateral, and if the debtor proposes to cure the default on the secured debt, the debtor shall lose the right to be the disbursing agent on the secured debt.
+#+end_quote
+If the creditor seeks stay relief after a postpetition default and the debtor proposes a cure, the debtor loses direct disbursement authority; the trustee makes the cure and ongoing payments unless the debtor shows good cause by motion.
 
 * Verification
