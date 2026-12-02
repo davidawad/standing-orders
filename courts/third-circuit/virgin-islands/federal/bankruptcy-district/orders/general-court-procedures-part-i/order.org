@@ -17,14 +17,89 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text contains no readable document content. OCR is required before its practice requirements can be identified.
+Part I sets court procedures for bankruptcy filings, privacy, sales, mediation, and other matters. It requires redaction of personal identifiers and specifies mediation timing and counsel participation.
 
 * Rules
+** Redact personal data identifiers in court filings
+:PROPERTIES:
+:RULE_ID: redact-identifiers
+:TOPIC: other
+:PROPOSED_TOPIC: personal-data-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: GCP #3, p. 3
+:END:
+#+begin_quote
+parties shall refrain from including. or shall partially redact where inclusion is necessary, the following personal data identifiers from all pleadings filed with the Court, including exhibits thereto, whether filed electronically or in paper, unless otherwise ordered by the Court.
+#+end_quote
+Redact the listed personal identifiers from all filed pleadings and exhibits unless the court orders otherwise.
+** Use only the last four digits of Social Security and financial account numbers
+:PROPERTIES:
+:RULE_ID: identifier-last-four-digits
+:TOPIC: other
+:PROPOSED_TOPIC: personal-data-redaction
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: GCP #3(A), (D), p. 3
+:END:
+#+begin_quote
+If an individual's Social Security number must be included in a pleading, only the last four digits of that number should be used.
+#+end_quote
+When inclusion is necessary, show only the last four digits of Social Security and financial account numbers.
+** Counsel attends and participates in mediation
+:PROPERTIES:
+:RULE_ID: mediation-counsel-attendance
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: bankruptcy
+:LOCATOR: GCP #8(B)(2), p. 16
+:END:
+#+begin_quote
+Unless otherwise ordered by the court, counsel to the parties shall attend and participate in the mediation conference.
+#+end_quote
+Counsel must attend and participate unless the court orders otherwise.
+** Mediation conference held within 60 days of referral
+:PROPERTIES:
+:RULE_ID: mediation-deadline
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: bankruptcy
+:LOCATOR: GCP #8(B)(1), p. 16
+:END:
+#+begin_quote
+Unless otherwise ordered by the court, the first mediation conference shall be held within sixty (60) days of the order of referral.
+#+end_quote
+The first mediation conference is due within 60 days after referral unless the court orders otherwise.
+** Party may seek to dispense with mediation on listed grounds
+:PROPERTIES:
+:RULE_ID: dispense-with-mediation
+:TOPIC: settlement-conference
+:PROPOSED_TOPIC: mediation
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: motion to dispense with mediation
+:LOCATOR: GCP #8(C), p. 17
+:END:
+#+begin_quote
+The issue to be considered has been previously mediated between the same parties;
+#+end_quote
+A party may seek dispensation where the issue was previously mediated, is only a question of law, or other good cause exists.
+
 
 * Verification
