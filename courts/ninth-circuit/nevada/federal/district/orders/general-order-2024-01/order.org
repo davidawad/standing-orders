@@ -17,15 +17,89 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains only page breaks and no readable document text.
-
+The order implements retroactive recalculation of criminal-history points under Amendment 821 for listed defendants and establishes procedures for related requests. It directs Probation to prepare and file recalculation reports, and tells the FPD how to respond to pro se requests. It also provides for recalculation during revocation proceedings and restricts counsel’s redistribution of specially disclosed case documents.
 
 * Rules
+** FPD notice and screening of pro se requests
+:PROPERTIES:
+:RULE_ID: fpd-screen-pro-se
+:TOPIC: pro-se
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Pro Se Filings, p. 3
+:END:
+#+begin_quote
+In any case in which a defendant has filed either a letter or motion for a criminal history point reduction under Amendment 821, the FPD’s office will be alerted of that filing by the Clerk of the Court. The FPD will screen that case to determine if the defendant is eligible for a criminal history point reduction.
+#+end_quote
+The Clerk alerts the FPD to a pro se letter or motion seeking a point reduction, and the FPD screens the case for eligibility.
+
+** FPD notices following eligibility screening
+:PROPERTIES:
+:RULE_ID: fpd-eligibility-notice
+:TOPIC: criminal-motions
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Pro Se Filings, p. 3
+:END:
+#+begin_quote
+if the FPD determines that the defendant is eligible for the criminal history point reduction after consulting with Probation, the FPD must file a Notice and Proposed Order with the Court explaining the basis for their eligibility. The FPD must also provide notice to the defendant.
+#+end_quote
+After consulting Probation, the FPD must file a Notice and Proposed Order explaining eligibility and notify the defendant. If the defendant is ineligible, the FPD instead files a Notice of Non-Eligibility explaining why and notifies the defendant.
+
+** Criminal-history recalculation report for listed defendants
+:PROPERTIES:
+:RULE_ID: recalculation-report
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: criminal
+:LOCATOR: Criminal History Recalculation Report, p. 2
+:END:
+#+begin_quote
+For all the defendants listed in Section A and B, the United States Probation Office (“Probation”) must prepare a Criminal History Recalculation Report.
+#+end_quote
+Probation must prepare a recalculation report for every defendant listed in Sections A and B. The report is filed in the defendant’s case through CM/ECF using the PSR filing process.
+
+** Recalculation before revocation recommendation
+:PROPERTIES:
+:RULE_ID: revocation-recalculation
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:CONDITION: defendant facing revocation who received status points
+:LOCATOR: Recalculation Pending Revocation and Other Relief, p. 4
+:END:
+#+begin_quote
+If a defendant is facing revocation and received status points, Probation must recalculate the defendant's criminal history points and criminal history category before submitting the revocation recommendation to the Court.
+#+end_quote
+When a defendant facing revocation received status points, Probation recalculates the points and category before submitting its recommendation.
+
+** No further distribution of disclosed case documents
+:PROPERTIES:
+:RULE_ID: no-redistribution
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:LOCATOR: Authorized Disclosures, p. 4
+:END:
+#+begin_quote
+No counsel may further distribute such documents unless so ordered by the Court.
+#+end_quote
+Counsel may not further distribute case documents disclosed under this order without a court order.
 
 * Verification
