@@ -17,14 +17,212 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains only docket metadata. OCR is needed before the document’s requirements can be identified.
+The order establishes procedures and a fee for seeking redaction of personal identifiers, including service and certificate-of-service requirements. A motion may cover multiple documents in one case; multi-case requests use a miscellaneous proceeding. After relief is granted, the document filer must refile the redacted documents within seven days. The order also allows a debtor to request a fee waiver when seeking redaction of another party's filing.
 
 * Rules
+** A redaction request requires a motion, proposed order, and prescribed fee
+:PROPERTIES:
+:RULE_ID: redact-motion-order-fee
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief proposed-order
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Motion to Redact Personal Identifiers in documents shall be accomplished by filing a motion, submitting a proposed order and paying the prescribed fee.
+#+end_quote
+To seek redaction of personal identifiers, file a motion and proposed order and pay the prescribed fee.
+
+** A single-case motion may cover multiple documents
+:PROPERTIES:
+:RULE_ID: redact-multiple-documents
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: documents are in a single case
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The filer may redact multiple documents in a single case within one motion.
+#+end_quote
+One motion may request redaction of multiple documents in the same case.
+
+** The prescribed fee applies in open and closed cases
+:PROPERTIES:
+:RULE_ID: redact-fee-case-status
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The fee is applicable to both open and closed cases.
+#+end_quote
+The fee applies whether the case is open or closed.
+
+** Serve the motion on specified people and file a certificate of service with it
+:PROPERTIES:
+:RULE_ID: redact-service
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+The motion shall be served on the Debtor and any individual whose personal identifiers have been exposed, the Trustee and the U.S. Trustee. A certificate of service shall be filed at the time of filing the motion.
+#+end_quote
+Serve the motion on the debtor, each affected individual, the trustee, and the U.S. Trustee, and file the certificate of service with the motion.
+
+** A motion to reopen is not required solely to seek redaction
+:PROPERTIES:
+:RULE_ID: redact-no-reopen
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+The court will not require a Motion to Reopen a case solely to address a Motion to Redact Personal Identifiers from a document.
+#+end_quote
+A party need not reopen a case solely to seek redaction of personal identifiers.
+
+** Refile the redacted document within seven days after the redaction order
+:PROPERTIES:
+:RULE_ID: redact-refiling-deadline
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: the court entered an order granting redaction relief
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+After the Order is entered granting said relief, the movant shall refile the document with the personal identifiers redacted within seven (7) days of the entry of the Order.
+#+end_quote
+After redaction is granted, the movant must file the redacted document within seven days.
+
+** A debtor may request waiver of the fee for redacting another party's document
+:PROPERTIES:
+:RULE_ID: debtor-fee-waiver-request
+:TOPIC: sealing
+:MODALITY: permits
+:SUBJECT: debtor
+:APPLIES_TO: motion-brief proposed-order
+:CONDITION: the document was filed by a party other than the debtor
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+If a Debtor desires to file a Motion to Redact Personal Identifiers from a document that was filed by a party other than the Debtor, the Debtor may file a Motion and proposed order to request that the prescribed fee be waived.
+#+end_quote
+A debtor seeking redaction of another party's filing may move for a fee waiver by submitting a motion and proposed order.
+
+** The original filer must refile the redacted document within seven days after relief is granted
+:PROPERTIES:
+:RULE_ID: third-party-redact-refiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:CONDITION: the debtor's motion to redact another party's document is granted
+:LOCATOR: ¶ 4
+:END:
+#+begin_quote
+After the Order is entered granting the Motion to Redact Personal Identifiers, the filer of the original document shall refile the document with the personal identifiers redacted within seven (7) days of the entry of the Order.
+#+end_quote
+When a debtor's redaction motion is granted, the original filer must file the redacted document within seven days.
+
+** A multi-case redaction request should use a miscellaneous proceeding and pay its fee
+:PROPERTIES:
+:RULE_ID: multi-case-redaction-proceeding
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: redaction motion is required in multiple affected cases
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+Ifa party is required to file a Motion to Redact Personal Identifiers in multiple affected cases, the party should open a Miscellaneous Proceeding and pay the prescribed fee for a Miscellaneous Proceeding to address the motion and any related responses.
+#+end_quote
+For redaction motions affecting multiple cases, open a miscellaneous proceeding and pay its prescribed fee to handle the motion and related responses.
+
+** An omnibus motion must identify each affected case and the information to redact
+:PROPERTIES:
+:RULE_ID: omnibus-redaction-content
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: motion covers multiple affected cases
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+The omnibus motion should identify the affected cases and information to be redacted in each case.
+#+end_quote
+An omnibus motion should specify each affected case and the information to redact in it.
+
+** Serve a multi-case proceeding on specified people and file a certificate with the motion
+:PROPERTIES:
+:RULE_ID: multi-case-redaction-service
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: redaction motion is brought in a miscellaneous proceeding
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+The Miscellaneous Proceeding shall be served on the Debtor and any individual whose personal identifiers have been exposed, the Trustee and the U.S. Trustee. A certificate of service shall be filed at the time of filing the motion.
+#+end_quote
+Serve the proceeding on the debtor, affected individuals, trustee, and U.S. Trustee; file the certificate of service when filing the motion.
+
+** A motion to reopen is not required solely to file the multi-case proceeding
+:PROPERTIES:
+:RULE_ID: multi-case-no-reopen
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CONDITION: proceeding is filed solely to address a motion to redact identifiers
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+The court will not require a Motion to Reopen cases for the purpose of filing a Miscellaneous Proceeding solely to address a Motion to Redact Personal Identifiers.
+#+end_quote
+Cases need not be reopened solely to file the miscellaneous proceeding for a redaction motion.
+
+** Refile documents in a granted multi-case request within seven days
+:PROPERTIES:
+:RULE_ID: multi-case-redaction-refiling
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:CONDITION: order grants the multi-case redaction relief
+:LOCATOR: ¶ 5
+:END:
+#+begin_quote
+within seven (7) days of the entry of the Order.
+#+end_quote
+After relief is granted in a multi-case proceeding, the movant must refile the redacted documents within seven days.
 
 * Verification

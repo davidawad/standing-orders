@@ -17,14 +17,263 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains only docket metadata. OCR is needed before the document’s requirements can be identified.
+The guidelines define when an attorney has a qualifying scheduling conflict, who must receive written notice, what the notice must include, and the usual priority among competing matters. Notice is expected promptly and at least seven days before conflicting settings. Judges must confer to resolve conflicts; a lower-priority matter is not automatically continued, and counsel must promptly report when the priority matter ends early.
 
 * Rules
+** A qualifying conflict requires lead counsel in at least two affected actions
+:PROPERTIES:
+:RULE_ID: conflict-lead-counsel
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § (A)(1)
+:END:
+#+begin_quote
+the attorney is lead counsel in two or more of the actions affected; and
+#+end_quote
+An attorney is not deemed to have a conflict unless the attorney is lead counsel in at least two affected actions.
+
+** Counsel must certify substitute counsel is inadequate and the conflict remains unresolved
+:PROPERTIES:
+:RULE_ID: conflict-unresolved-certification
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § (A)(2)
+:END:
+#+begin_quote
+the attorney certifies that the matters cannot be adequately handled, and the client’s interest adequately protected, by other counsel for the party in the action or by other attorneys in lead counsel’s firm; certifies compliance with this rule and has nevertheless been unable to resolve the conflicts
+#+end_quote
+To qualify, counsel must certify that other counsel cannot adequately handle the matters or protect the client, and that compliance efforts have not resolved the conflict.
+
+** Conflict notice must propose a resolution and list cases in priority order
+:PROPERTIES:
+:RULE_ID: conflict-notice-proposal
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § (A)(2)
+:END:
+#+begin_quote
+and certifies in the notice a proposed resolution by list of such cases in the order of priority specified by this rule.
+#+end_quote
+The notice must propose how to resolve the conflict by listing the cases in the rule's priority order.
+
+** Counsel must notify opposing counsel, each clerk, and each assigned judge
+:PROPERTIES:
+:RULE_ID: conflict-notice-recipients
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: when set by trial calendar, special setting, or court order to appear in two or more courts on a day certain
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+the attorney shall give prompt written notice, as specified in (A) above, of the conflict to opposing counsel, to the clerk of each court and to the judge before whom each action is set for hearing (or to an appropriate judge if there has been no designation of a presiding judge).
+#+end_quote
+For a qualifying day-certain conflict across courts, give prompt written notice to opposing counsel, each court's clerk, and each assigned judge (or an appropriate judge if none is designated).
+
+** Conflict notice must include the proposed case order and specified case details
+:PROPERTIES:
+:RULE_ID: conflict-notice-content
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+The written notice shall contain the attorney’s proposed resolution of the appearance conflicts
+#+end_quote
+The notice must state counsel's proposed resolution and list the cases in the requested order with the dates and case information referenced by the rule.
+
+** Give written conflict notice promptly and at least seven days before the settings
+:PROPERTIES:
+:RULE_ID: conflict-notice-deadline
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:LOCATOR: § (B)
+:END:
+#+begin_quote
+Attorneys confronted by such conflicts are expected to give written notice as soon as the conflict arises but in any event at least seven (7) days prior to the date of the conflicting settings.
+#+end_quote
+Give notice as soon as the conflict arises, and no later than seven days before the conflicting settings.
+
+** Criminal felony actions ordinarily take priority over civil trials and appeals
+:PROPERTIES:
+:RULE_ID: priority-felony
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: competing settings in different courts
+:LOCATOR: § (B)(1)
+:END:
+#+begin_quote
+Criminal (felony) actions shall prevail over civil actions set for trial or appellate proceedings,
+#+end_quote
+Ordinarily, a felony criminal action prevails over a civil action set for trial or appellate proceedings.
+
+** Jury trials ordinarily take priority over non-jury matters
+:PROPERTIES:
+:RULE_ID: priority-jury-trials
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: competing settings
+:LOCATOR: § (B)(2)
+:END:
+#+begin_quote
+Jury trials shall prevail over non-jury matters, including trials and administrative proceedings,
+#+end_quote
+Ordinarily, a jury trial prevails over non-jury matters, including trials and administrative proceedings.
+
+** Trials ordinarily take priority over appellate arguments, hearings, and conferences
+:PROPERTIES:
+:RULE_ID: priority-trials
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: competing settings
+:LOCATOR: § (B)(3)
+:END:
+#+begin_quote
+Trials shall prevail over appellate arguments, hearings and conferences,
+#+end_quote
+Ordinarily, a trial prevails over an appellate argument, hearing, or conference.
+
+** Appellate proceedings ordinarily take priority over trial hearings other than actual trials
+:PROPERTIES:
+:RULE_ID: priority-appellate
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: competing settings
+:LOCATOR: § (B)(4)
+:END:
+#+begin_quote
+Appellate proceedings shall prevail over all trial hearings, other than actual trials;
+#+end_quote
+Ordinarily, an appellate proceeding prevails over a trial hearing, except an actual trial.
+
+** Within each priority category, the matter set first ordinarily prevails
+:PROPERTIES:
+:RULE_ID: priority-first-set
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CONDITION: matters in the same category
+:LOCATOR: § (B)(5)
+:END:
+#+begin_quote
+Within each of the above categories only, the action which was first set shall take precedence.
+#+end_quote
+Within the same priority category, the action scheduled first ordinarily takes precedence.
+
+** Courts should consider case age, complexity, length, participants, jury status, and rescheduling difficulty
+:PROPERTIES:
+:RULE_ID: conflict-comparative-factors
+:TOPIC: hearing-scheduling
+:MODALITY: informs
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § (C)
+:END:
+#+begin_quote
+consideration should be given to the comparative age of the cases, their complexity, the estimated trial time, the number of attorneys and parties involved, whether the trial involves a jury, and the difficulty or ease of rescheduling.
+#+end_quote
+Courts should consider these case-specific factors in addition to the stated priority rules.
+
+** Judges must promptly confer, resolve the conflict, and notify counsel
+:PROPERTIES:
+:RULE_ID: judges-resolve-conflict
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § (D)
+:END:
+#+begin_quote
+The judges of the courts involved in a scheduling conflict shall promptly confer, resolve the conflict, and notify counsel of the resolution.
+#+end_quote
+The involved judges must confer promptly, decide the conflict, and tell counsel the result.
+
+** The judge presiding over the earliest-filed case must initiate communication
+:PROPERTIES:
+:RULE_ID: older-case-judge-initiates
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:LOCATOR: § (D)
+:END:
+#+begin_quote
+The judge presiding over the older case (i.e., the earliest filed case) will be responsible for initiating this communication.
+#+end_quote
+The judge presiding over the earliest-filed case initiates the judges' communication.
+
+** Resolving a conflict does not require continuing lower-priority matters
+:PROPERTIES:
+:RULE_ID: no-required-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § (E)
+:END:
+#+begin_quote
+Conflict resolution shall not require the continuance of the other matter or matters not having priority.
+#+end_quote
+Resolving a conflict does not itself require a continuance of the matter without priority.
+
+** Counsel must immediately notify affected parties if the priority matter ends early
+:PROPERTIES:
+:RULE_ID: early-disposition-notice
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: the priority matter is disposed of before its scheduled time
+:LOCATOR: § (E)
+:END:
+#+begin_quote
+the attorney shall immediately notify all affected parties, including the court
+#+end_quote
+If the priority matter ends before its scheduled time, counsel must immediately notify everyone affected, including the other court.
+
+** Counsel must proceed with remaining non-priority matters absent good cause if still set
+:PROPERTIES:
+:RULE_ID: proceed-with-remaining-matters
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CONDITION: priority matter disposed of early; remaining setting not vacated; absent good cause shown to the court
+:LOCATOR: § (E)
+:END:
+#+begin_quote
+and shall, absent good cause shown to the court, proceed with the remaining case or cases which did not have priority if the setting was not vacated.
+#+end_quote
+Unless good cause is shown, counsel must proceed with still-scheduled lower-priority matters after the priority matter ends.
 
 * Verification
