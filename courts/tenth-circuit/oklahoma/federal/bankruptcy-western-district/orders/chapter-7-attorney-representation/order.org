@@ -17,14 +17,394 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty and the stored PDF does not yield readable text through the available PDF text extractor. The order requires OCR before its substantive requirements can be identified.
+The court defines core services that counsel must provide in Chapter 7 cases, requires those services to be included in the original retention agreement, and prohibits bifurcated fee contracts. It also sets detailed attorney disclosure and written contract requirements. Installment filing-fee applications are limited to debtors unable to pay except in installments, attorneys may not accept payment before the fee is paid, and counsel may not advance the filing fee.
 
 * Rules
+** Counsel must meet personally with a prospective debtor and advise on bankruptcy relief and chapter choice
+:PROPERTIES:
+:RULE_ID: initial-attorney-meeting
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 4
+:END:
+#+begin_quote
+An initial meeting with the attorney, not just a member of the attorney’s staff, to ascertain whether filing bankruptcy is the appropriate relief
+#+end_quote
+The attorney must personally meet with the debtor, assess whether bankruptcy is appropriate and which chapter fits, and explain the consequences.
+
+** Counsel may not unbundle core services
+:PROPERTIES:
+:RULE_ID: no-unbundling-core-services
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 4
+:END:
+#+begin_quote
+Consequently, thirty days from the date of this Order, the following services will be considered core, i.e. mandatory, services that must be provided by an attorney accepting representation of a client who desires to file a chapter 7 case.
+#+end_quote
+Counsel accepting Chapter 7 representation must provide all services the order identifies as core.
+
+** Counsel must assist with debtor duties and prepare and file case documents
+:PROPERTIES:
+:RULE_ID: chapter-7-core-filings
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, pp. 4-5
+:END:
+#+begin_quote
+The attorney must assist the debtor with all of the debtor’s obligations under Section 521 unless he or she is later permitted to withdraw.
+#+end_quote
+Counsel must assist with the debtor's Section 521 obligations and prepare and file the petition, schedules, statements, and other listed commencement documents unless permitted to withdraw.
+
+** Counsel must attend the Section 341 meeting unless authorized to withdraw
+:PROPERTIES:
+:RULE_ID: attend-341-meeting
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: unless previously authorized to withdraw
+:LOCATOR: § I, p. 5
+:END:
+#+begin_quote
+The attorney must attend the Section 341 meeting of creditors unless previously authorized to withdraw.
+#+end_quote
+Counsel must attend the meeting of creditors unless the court has authorized withdrawal.
+
+** Counsel must assist with trustee and U.S. Trustee information and audit requests
+:PROPERTIES:
+:RULE_ID: trustee-requests
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 5
+:END:
+#+begin_quote
+The attorney must advise and assist the debtor with any requests for turnover of documentation or information and any audit requests from the case trustee and/or the United States Trustee.
+#+end_quote
+Counsel must advise and assist the debtor in responding to trustee document, information, and audit requests.
+
+** Counsel must advise and assist on reaffirmation agreements
+:PROPERTIES:
+:RULE_ID: reaffirmation-assistance
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 5
+:END:
+#+begin_quote
+The attorney must advise and assist the debtor regarding any reaffirmation agreements.
+#+end_quote
+Counsel must advise and assist the debtor with any reaffirmation agreement.
+
+** Counsel need not sign a reaffirmation agreement; failure to sign results in disapproval
+:PROPERTIES:
+:RULE_ID: reaffirmation-signature-effect
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 5
+:END:
+#+begin_quote
+The attorney is not required to sign a reaffirmation agreement.
+#+end_quote
+Counsel is not required to sign; if counsel does not sign, the order treats that as evidence against the agreement and directs disapproval without further notice or hearing.
+
+** Counsel must advise and assist on lien avoidance, stay relief, abandonment, and exemptions
+:PROPERTIES:
+:RULE_ID: motions-and-exemptions-assistance
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 5
+:END:
+#+begin_quote
+The attorney must advise and assist the debtor regarding any motions to avoid judicial liens, motions for relief from the automatic stay and/or abandonment, and exemption planning and objections.
+#+end_quote
+Counsel must advise and assist with these motions and exemption matters.
+
+** The original retention agreement must cover all core services
+:PROPERTIES:
+:RULE_ID: retention-agreement-core-services
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § I, p. 5
+:END:
+#+begin_quote
+The original written retention agreement with the debtor must cover all of these core services.
+#+end_quote
+The initial written engagement must include every core service identified by the order.
+
+** Bifurcated attorney contracts are prohibited in Chapter 7 cases
+:PROPERTIES:
+:RULE_ID: no-bifurcated-contracts
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § II, p. 5
+:END:
+#+begin_quote
+BIFURCATED CONTRACTS ARE NO LONGER PERMITTED.
+#+end_quote
+Counsel may not divide Chapter 7 representation into separate prepetition and postpetition contracts.
+
+** Counsel must file the compensation statement and transmit it to the U.S. Trustee within fourteen days
+:PROPERTIES:
+:RULE_ID: compensation-statement-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:CONDITION: after the order for relief, unless the court directs another time
+:LOCATOR: § III, p. 8
+:END:
+#+begin_quote
+Every attorney for a debtor, whether or not the attorney applies for compensation, shall file and transmit to the United States trustee within 14 days after the order for relief, or at another time as the court may direct, the statement required by § 329 of the Code
+#+end_quote
+Every debtor's attorney must file and send the compensation statement to the U.S. Trustee within fourteen days, unless the court sets another time.
+
+** The compensation statement must disclose full fee terms, sources, and fee sharing
+:PROPERTIES:
+:RULE_ID: compensation-disclosures
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § III, pp. 8, 11
+:END:
+#+begin_quote
+Debtors’ counsel must disclose in their Rule 2016(b) statement the nature of the full terms of their fee arrangement with the debtor;
+#+end_quote
+Disclose the complete fee arrangement in the Rule 2016(b) statement, including total promised and paid fees, balance, every payment source, and fee sharing; disclosure in other filings does not suffice.
+
+** A supplemental compensation statement is due within fourteen days after a previously undisclosed payment or agreement
+:PROPERTIES:
+:RULE_ID: supplemental-compensation-statement
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 14
+:UNIT: days
+:CONDITION: after a payment or agreement not previously disclosed
+:LOCATOR: § III, p. 8
+:END:
+#+begin_quote
+A supplemental statement shall be filed and transmitted to the United States trustee within 14 days after any payment or agreement not previously disclosed.
+#+end_quote
+File and transmit a supplemental statement within fourteen days after a new payment or agreement.
+
+** Disclose a debtor-paid filing fee in both the compensation statement and Statement of Financial Affairs
+:PROPERTIES:
+:RULE_ID: filing-fee-disclosure
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: the debtor paid the attorney the filing fee
+:LOCATOR: § III, p. 11
+:END:
+#+begin_quote
+Ifa potential debtor has paid the attorney the filing fee, this must be disclosed in the 2016 Statement as well as in the Statement of Financial Affairs J 16.
+#+end_quote
+If the debtor paid the attorney the filing fee, disclose it in both listed filings.
+
+** Chapter 7 representation agreements must be written, plain, and identify the parties
+:PROPERTIES:
+:RULE_ID: representation-contract-form
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § IV, p. 13
+:END:
+#+begin_quote
+Be in writing, contain simple language, and be free from legalese;
+#+end_quote
+The agreement must be written in simple language and avoid legalese.
+
+** The representation agreement must identify the debtor and attorney
+:PROPERTIES:
+:RULE_ID: representation-contract-parties
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § IV, p. 13
+:END:
+#+begin_quote
+Clearly identify the debtor(s) and the attorney;
+#+end_quote
+The contract must clearly identify the debtor and counsel.
+
+** Execute the written client contract within five business days after first assistance and before filing the petition
+:PROPERTIES:
+:RULE_ID: representation-contract-deadline
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 5
+:UNIT: days
+:CONDITION: business days after bankruptcy assistance first begins and before the petition is filed
+:LOCATOR: § IV, p. 12
+:END:
+#+begin_quote
+must be executed not later than five business days after bankruptcy assistance was first provided to the debtor and before the petition is filed.
+#+end_quote
+The written contract must be executed within five business days after assistance first begins and before the bankruptcy petition is filed.
+
+** The representation agreement must identify legal fees, payors, timing, filing fees, and expenses
+:PROPERTIES:
+:RULE_ID: representation-contract-fees
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § IV, p. 13
+:END:
+#+begin_quote
+Clearly identify the legal fees to be paid to the attorney, by whom, and when;
+#+end_quote
+State the attorney fees, who pays them and when, and the debtor's filing fees and expenses.
+
+** The representation agreement must be signed by debtor and attorney
+:PROPERTIES:
+:RULE_ID: representation-contract-signatures
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § IV, p. 13
+:END:
+#+begin_quote
+Be signed by both the debtor(s) and the attorney; and
+#+end_quote
+Both the debtor and the attorney must sign the representation agreement.
+
+** Fillable representation agreements must be completed consistently and mark inapplicable provisions
+:PROPERTIES:
+:RULE_ID: fillable-contract-completion
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: agreement is in a fillable format
+:LOCATOR: § IV, p. 13
+:END:
+#+begin_quote
+Ifthe agreement is in a fillable format, be completed in full and consistently throughout, with provisions not applicable to the subject representation marked through.
+#+end_quote
+Complete fillable agreements fully and consistently, and strike through provisions that do not apply.
+
+** An installment-fee application must be signed and state inability to pay except in installments
+:PROPERTIES:
+:RULE_ID: installment-fee-eligibility
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § V, p. 13
+:END:
+#+begin_quote
+an application to pay a filing fee in installments must be signed by the debtor and state: “the debtor is unable to pay the filing fee except in installments.”
+#+end_quote
+The debtor must sign the application and attest inability to pay the fee except in installments; convenience alone is not a valid basis.
+
+** No further attorney payment may be accepted until the installment filing fee is fully paid
+:PROPERTIES:
+:RULE_ID: attorney-payment-before-filing-fee
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: debtor is paying the filing fee in installments
+:LOCATOR: § V, p. 14
+:END:
+#+begin_quote
+Rule 1006(b)(3) prohibits any further payments to an attorney until the filing fee is paid in full pursuant to the order allowing the filing fee to be paid in installments.
+#+end_quote
+Counsel must wait until the court-approved installment filing fee is paid in full before accepting further payment.
+
+** Counsel may not advance a Chapter 7 debtor's filing fee
+:PROPERTIES:
+:RULE_ID: no-advance-filing-fee
+:TOPIC: other
+:PROPOSED_TOPIC: bankruptcy-attorney-representation
+:MODALITY: prohibits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: § VI, p. 15
+:END:
+#+begin_quote
+The Court prohibits debtor’s counsel from advancing the filing fee on behalf of clients
+#+end_quote
+Debtor's counsel may not pay the filing fee in advance on the client's behalf.
 
 * Verification
