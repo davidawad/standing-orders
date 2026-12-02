@@ -17,14 +17,243 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty, so the order cannot be reliably read from this copy.
+The order sets protocols for in-person oral arguments, including public seating and health restrictions. Counsel must file an appearance form within seven days, indicate remote appearance if chosen, and give notice when medical circumstances change. It also provides for post-session health reporting and public access to argument streams and recordings.
 
 * Rules
+** Counsel may appear in person or by video at out-of-San-Francisco sessions
+:PROPERTIES:
+:RULE_ID: remote-or-in-person
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol remote
+:END:
+#+begin_quote
+As with
+oral argument conducted in San Francisco, counsel will have the
+option to appear in person at these sessions, or remotely via video.
+#+end_quote
+Counsel may choose in-person or remote video appearance.
+
+** Argument courtroom is open to public and media
+:PROPERTIES:
+:RULE_ID: public-media-access
+:TOPIC: other
+:PROPOSED_TOPIC: oral-argument-procedure
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol public
+:END:
+#+begin_quote
+The courtroom where oral argument will occur will be open to the public and
+media.
+#+end_quote
+The courtroom is open to public and media.
+
+** Seating is first come, first served absent prior arrangements
+:PROPERTIES:
+:RULE_ID: seating-order
+:TOPIC: other
+:PROPOSED_TOPIC: oral-argument-access
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol seating
+:END:
+#+begin_quote
+Absent prior arrangements made through the court’s Clerk / Executive Officer,
+seating will be on a first come, first served basis.
+#+end_quote
+Arrange seating in advance through the Clerk / Executive Officer if needed.
+
+** Do not enter if any listed COVID condition applies
+:PROPERTIES:
+:RULE_ID: health-entry-restrictions
+:TOPIC: other
+:PROPOSED_TOPIC: health-entry-restriction
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol health
+:END:
+#+begin_quote
+No person shall enter the courtroom if that person (a) has tested positive for
+COVID-19 within the previous five days; (b) is ill and currently awaiting the results of a
+COVID-19 test; (c) has had a fever within the prior 24 hours; or (d) has had symptoms
+consistent with COVID-19 that have persisted over the previous five days.
+#+end_quote
+Do not enter the courtroom if any of the listed health conditions applies.
+
+** Court enforces applicable health-directive mask requirements
+:PROPERTIES:
+:RULE_ID: masking-requirements
+:TOPIC: other
+:PROPOSED_TOPIC: oral-argument-procedure
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol masking
+:END:
+#+begin_quote
+The court will enforce any masking requirements as may be imposed by
+relevant state or local health directives in effect at the time of the oral argument session.
+#+end_quote
+Comply with applicable state or local masking directives.
+
+** Appearing counsel must file the appearance form within seven days
+:PROPERTIES:
+:RULE_ID: appearance-form-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+ :VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: Protocol appearance
+:END:
+#+begin_quote
+All counsel who will appear must file a form within seven calendar days after
+the case is set for argument
+#+end_quote
+File an appearance form within seven calendar days after argument is set.
+
+** Remote counsel must select remote appearance and notify opposing counsel
+:PROPERTIES:
+:RULE_ID: remote-election-notice
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol remote
+:END:
+#+begin_quote
+Counsel who elect to appear remotely via video must so indicate on the form, and simultaneously notify opposing counsel.
+#+end_quote
+Indicate remote appearance on the form and notify opposing counsel at the same time.
+
+** Counsel with no stated preference are expected to appear in person
+:PROPERTIES:
+:RULE_ID: in-person-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol in
+:END:
+#+begin_quote
+Counsel who do not indicate a preference on the form will be
+expected to appear in person.
+#+end_quote
+A form without an appearance preference defaults to in-person appearance.
+
+** Counsel may appear in person when other counsel appear remotely
+:PROPERTIES:
+:RULE_ID: independent-in-person-option
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol independent
+:END:
+#+begin_quote
+Counsel may appear in person even if other counsel in a case elect
+to appear remotely.
+#+end_quote
+Counsel’s in-person choice does not depend on opposing counsel’s choice.
+
+** Notify opposing counsel and clerk immediately when extraordinary medical cause prevents in-person appearance
+:PROPERTIES:
+:RULE_ID: medical-change-notice
+:TOPIC: other
+:PROPOSED_TOPIC: medical-appearance-change
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol medical
+:END:
+#+begin_quote
+Any counsel who initially planned to appear in person for oral argument but
+who becomes unable to do so for extraordinary cause related to medical reasons
+(including a positive COVID-19 test in advance of oral argument) must notify opposing
+counsel and the clerk of the court immediately
+#+end_quote
+Immediately notify opposing counsel and the clerk if extraordinary medical cause prevents planned in-person attendance.
+
+** Court may deny or grant remote appearance request or take other action
+:PROPERTIES:
+:RULE_ID: remote-request-discretion
+:TOPIC: other
+:PROPOSED_TOPIC: oral-argument-management
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol remote
+:END:
+#+begin_quote
+The court retains discretion to deny the request, grant it and
+allow for remote participation, postpone oral argument if necessary, or take other action
+as may be appropriate.
+#+end_quote
+The Court decides whether to permit remote participation, postpone argument, or take other action.
+
+** Attendees must report COVID symptoms or positive test within five days after session
+:PROPERTIES:
+:RULE_ID: post-session-health-report
+:TOPIC: other
+:PROPOSED_TOPIC: health-reporting
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+ :VALUE: 5
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: after
+:LOCATOR: Protocol post
+:END:
+#+begin_quote
+upon exhibiting symptoms of, or testing positive for, COVID-19 within five days after
+the in-person session.
+#+end_quote
+Report symptoms or a positive test to the clerk’s office within five days after in-person argument.
+
+** Court provides argument livestreams and archived recordings
+:PROPERTIES:
+:RULE_ID: argument-recording-access
+:TOPIC: other
+:PROPOSED_TOPIC: oral-argument-access
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: appellate
+:LOCATOR: Protocol argument
+:END:
+#+begin_quote
+The public will continue to have access to argument via live streaming on the
+Judicial Branch website, https://supreme.courts.ca.gov. Recordings of oral arguments
+will continue to be archived for subsequent viewing.
+#+end_quote
+The public can view live streams and archived recordings.
 
 * Verification
