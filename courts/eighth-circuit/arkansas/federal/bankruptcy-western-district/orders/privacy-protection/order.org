@@ -17,14 +17,201 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES: arwb/orders/privacy-protection-original
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The available extracted text contains no readable operative order text, so the requirements cannot be reliably extracted.
+Parties must redact specified personal identifiers in filings, and filers are responsible for checking their documents. The order sets special requirements for Social Security numbers in electronic and paper case openings and prescribes the motion, service, and deadline for correcting an unredacted filing. The clerk restricts the original image when a redaction motion is filed, and noncompliance may lead to an order to show cause.
 
 * Rules
+** Redact personal data identifiers in all filed pleadings
+:PROPERTIES:
+:RULE_ID: personal-identifiers-redaction
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Parties shall not include or disclose, or shall partially redact where
+inclusion or disclosure is necessary, the following personal data identifiers from all pleadings
+filed with the Court, including exhibits thereto, whether filed electronically or in paper, unless
+otherwise ordered by the Court:
+#+end_quote
+Do not include the listed personal data identifiers unless necessary; if needed, use the specified partial redaction.
+** Limit Social Security numbers, minor names, birth dates, and account numbers
+:PROPERTIES:
+:RULE_ID: specific-identifier-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Social Security Numbers (SSN). If an individual’s Social Security Number must be
+included in a pleading, only the last four (4) digits of that number should be used.
+
+Names of Minor Children. If the involvement of a minor must be mentioned, only the
+initials of that child should be used.
+
+Dates of Birth. If an individual’s date of birth must be included in a pleading, only the
+year should be used.
+
+Financial Account Numbers. If financial account numbers are relevant, only the last
+four (4) digits of these numbers should be used.
+#+end_quote
+Use only the last four digits of SSNs and account numbers, minor initials, and birth year.
+** Use full SSN in case-opening data but redact PDF and retain verified statement
+:PROPERTIES:
+:RULE_ID: electronic-ssn-submission-and-retention
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Bankruptcy cases filed electronically as part of the case opening in CM/ECF (Case
+Management/Electronic Case Files) or as part of the automated Case UpLoad process must
+include the full social security number in the data submitted, but any PDF should contain only
+the last four (4) digits. The debtor’s attorney shall retain a signed copy of the verified Statement
+of Social Security Number for five (5) years.
+#+end_quote
+Provide the full SSN in case-opening data while limiting any PDF to its last four digits; debtor’s counsel retains the signed verified statement for five years.
+** Include signed verified Social Security statement with paper petition
+:PROPERTIES:
+:RULE_ID: paper-petition-social-security-statement
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Bankruptcy petitions, including amendments, filed in paper form must include a signed paper copy of the verified Statement About Your Social Security Numbers, Official Form 121.
+#+end_quote
+Attach the signed verified Form 121 to paper petitions and amendments.
+** Notify creditors when amending Social Security number after case opening
+:PROPERTIES:
+:RULE_ID: ssn-amendment-creditor-notice
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Debtors amending a social security number after case opening shall give creditors notice
+of the amendment in order to comply with Fed. R. Bankr. P. 1009(a).
+#+end_quote
+Give creditors notice of a post-opening Social Security number amendment.
+** File motion to redact identifying the document
+:PROPERTIES:
+:RULE_ID: redaction-motion-identification
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+The filer of the document containing personal data identifiers shall file a
+motion to redact that identifies the proposed document for redaction by docket number ot if
+applicable, by claim number. The motion to redact will be restricted at the time of filing.
+#+end_quote
+Identify the document by docket or claim number in the motion, which is restricted when filed.
+** Motion to redact is restricted when filed
+:PROPERTIES:
+:RULE_ID: redaction-motion-restricted
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+The motion to redact will be restricted at the time of filing.
+#+end_quote
+The motion to redact is restricted from public access upon filing.
+
+** File redacted version within 10 days after redaction order
+:PROPERTIES:
+:RULE_ID: redacted-document-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 10
+:UNIT: days
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+A redacted version of the restricted document(s) shall be filed as soon as practicable, but no later
+than ten (10) days from the entry of an order by the Court granting the motion to redact.
+#+end_quote
+File the redacted version as soon as practicable and no later than 10 days after the court grants the motion.
+** Clerk restricts original image when redaction motion is filed
+:PROPERTIES:
+:RULE_ID: clerk-restricts-unredacted-image
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+Upon filing of the motion to redact, the clerk’s office will restrict
+the original image containing the personal data identifiers from public view on the docket.
+#+end_quote
+The clerk removes the original unredacted image from public view when the motion is filed.
+** Serve redaction motion with certificate on specified recipients
+:PROPERTIES:
+:RULE_ID: redaction-motion-certificate-of-service
+:TOPIC: other
+:PROPOSED_TOPIC: service-and-notice
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+The filer shall include a certificate of service at the time the motion to redact is filed,
+showing service to the following recipients: the debtor, debtor’s attorney, trustee (if any), United
+States Trustee, filer of the unredacted document, and any individual whose personal identifying
+information is to be redacted.
+#+end_quote
+File a certificate showing service on each listed recipient with the motion.
+
+
+** Noncompliance may result in an order to show cause after March 1, 2020
+:PROPERTIES:
+:RULE_ID: noncompliance-show-cause
+:TOPIC: other
+:PROPOSED_TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:CONDITION: after March 1, 2020, failure to comply with the order
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+After March 1, 2020, failure to comply with this order may result in the Court entering an Order to Show Cause.
+#+end_quote
+For noncompliance after March 1, 2020, the court may issue an order to show cause.
 
 * Verification
