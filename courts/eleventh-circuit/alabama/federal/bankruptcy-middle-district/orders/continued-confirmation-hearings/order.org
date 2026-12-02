@@ -17,14 +17,79 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored extracted text contains no readable document content. OCR is needed before the order’s requirements can be extracted.
+In Chapter 13 cases, a confirmation hearing initially set less than 80 days after filing or conversion to Chapter 13 is automatically continued to a date at least 80 days after that event. The docket identifies cases subject to automatic continuance, which is announced on the record when the case is called, and confirmation issues are not heard that day. For automatically continued cases, the deadline to object to confirmation is at least seven days before the continued hearing.
 
 * Rules
+** Confirmation hearing automatically continued to at least 80 days after filing or conversion
+:PROPERTIES:
+:RULE_ID: confirmation-hearing-80-day-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: hearing
+:VALUE: 80
+:UNIT: days
+:ANCHOR: filing-of-complaint
+:RELATION: after
+:CONDITION: initial confirmation hearing is set less than 80 days after filing or conversion to Chapter 13
+:CASE_TYPES: bankruptcy
+:LOCATOR: § 1, p. 2
+:END:
+#+begin_quote
+1. Ifthe initial date set for the hearing on confirmation of a debtor’s Chapter 13 plan is less
+than eighty (80) days after the filing of the Chapter 13 case or conversion to Chapter 13
+from another chapter, such hearing shall be continued automatically to a date that is not
+earlier than eighty (80) days after such filing or conversion.
+#+end_quote
+When the initial hearing is set before this 80-day threshold, the court automatically continues it to a date at least 80 days after filing or conversion.
+
+** Docket and record must identify automatically continued cases
+:PROPERTIES:
+:RULE_ID: docket-notice-of-automatic-continuance
+:TOPIC: hearing-scheduling
+:MODALITY: requires
+:SUBJECT: court
+:APPLIES_TO: hearing
+:CASE_TYPES: bankruptcy
+:LOCATOR: § 2, p. 2
+:END:
+#+begin_quote
+The published docket for each hearing date will denote those cases in which the hearing on
+confirmation will be continued automatically pursuant to this Order, such that parties in
+interest will be on notice that although a case will be called in open court to conform with
+11 U.S.C. § 1324(b), the continuance of the confirmation hearing will be announced on the
+record and the Court will not hear and determine confirmation issues in such case on that
+day.
+#+end_quote
+The docket marks affected cases, the continuance is announced on the record, and confirmation issues are not decided on that date.
+
+** Objections due at least seven days before continued confirmation hearing
+:PROPERTIES:
+:RULE_ID: objection-deadline-before-continued-confirmation
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:VALUE: 7
+:UNIT: days
+:ANCHOR: hearing
+:RELATION: before
+:CONDITION: confirmation hearing automatically continued
+:CASE_TYPES: bankruptcy
+:LOCATOR: § 3, p. 2
+:END:
+#+begin_quote
+3. Ina case in which the confirmation hearing has been continued automatically pursuant to
+this Order, the deadline for objecting to confirmation of the plan is automatically extended
+to the date that is not less than seven (7) days prior to the continued confirmation hearing
+date.
+#+end_quote
+For an automatically continued case, the objection deadline moves to no later than seven days before the continued hearing.
 
 * Verification
