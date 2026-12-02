@@ -17,14 +17,310 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains only a cover and signatures; the order text is unreadable and needs OCR before its practice rules can be extracted.
+This model order regulates civil cases assigned to Judge Barker when signed and entered; pro se litigants are exempt. It sets requirements for sealing, proposed orders, motion bundling, filing format, class certification, discovery motions, and settlement. It also sets a notice-of-readiness deadline and explains dismissal procedures.
 
 * Rules
+** Seal motion must cite judicial-record authority and explain why full sealing is needed
+:PROPERTIES:
+:RULE_ID: seal-motion-authority
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-5.1(a), p. 2
+:END:
+#+begin_quote
+Cite authority on sealing documents in the judicial record, not just Local Rule CV-5(a)(7)’s broader definition of “confidential information” or a protective order governing discovery.
+#+end_quote
+A seal motion must cite authority for sealing judicial records; if sealing the entire document, explain why redactions are inadequate.
+
+** Proposed redactions must be justified and unredacted highlighted version emailed to chambers
+:PROPERTIES:
+:RULE_ID: seal-redaction-submission
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-5.1(a)(3), p. 2
+:END:
+#+begin_quote
+Explain why each redaction is justified.
+#+end_quote
+Explain each proposed redaction and, by the public-redacted filing deadline, email chambers the unredacted version with redactions highlighted.
+
+** Noncompliant seal motion will be denied and sealed filing struck
+:PROPERTIES:
+:RULE_ID: seal-motion-consequences
+:TOPIC: sealing
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-5.1(b), p. 2
+:END:
+#+begin_quote
+Violation of this regulation will result in denying a motion
+to seal, causing the sealed document to be struck by operation of Local Rule CV-5(a)(7)(C).
+#+end_quote
+A violation results in denial and striking under Local Rule CV-5(a)(7)(C).
+
+** Courtesy copies should be printed double-sided and larger documents spiral-bound
+:PROPERTIES:
+:RULE_ID: courtesy-copy-format
+:TOPIC: courtesy-copies
+:MODALITY: informs
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-5.2, p. 3
+:END:
+#+begin_quote
+parties are encouraged to use
+#+end_quote
+The Court encourages double-sided courtesy copies and spiral binding for larger documents.
+
+** Proposed order must state specific relief and use case style and title
+:PROPERTIES:
+:RULE_ID: proposed-order-specificity
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: proposed-order
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-7.1, p. 4
+:END:
+#+begin_quote
+Every proposed order required by Local Rule CV-7(a)
+#+end_quote
+State the specific relief, case style and number, and title “[Proposed] Order.”
+
+** Motion papers may not be filed until fully briefed or briefing deadline expires
+:PROPERTIES:
+:RULE_ID: motion-bundling-delay
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: motion-brief opposition-brief reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-7.2(a), p. 5
+:END:
+#+begin_quote
+Any motion paper (i.e., a motion, response, or reply and
+any attachment thereto) shall not be filed with the court
+until the motion is fully briefed or the deadline for full
+briefing has passed.
+#+end_quote
+Do not file motion papers before briefing is complete or the briefing deadline expires; serve them and file a certificate of service in the meantime.
+
+** Motion papers and compliance notice must be filed within one business day after briefing complete
+:PROPERTIES:
+:RULE_ID: motion-bundling-completion
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 1
+:UNIT: days
+:LOCATOR: JCB-CV-7.2(c), p. 5
+:END:
+#+begin_quote
+Within one business day after a motion is fully briefed or
+the deadline for full briefing has passed: (1) the parties
+shall file their motion papers in the normal order (motion,
+response, reply); and (2) the movant shall file, using ECF
+event code /Votice, a notice of compliance with this order
+stating that the motion is fully briefed or that the deadline
+for full briefing has passed.
+#+end_quote
+Within one business day, file the motion papers in order and the movant files the compliance notice.
+
+** Early filing contrary to bundling rule results in termination without prejudice
+:PROPERTIES:
+:RULE_ID: early-motion-filing-consequence
+:TOPIC: briefing-schedule
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-7.2(e), p. 6
+:END:
+#+begin_quote
+Early filing of a motion in contravention of this regulation
+will result in termination of the motion without prejudice.
+#+end_quote
+A motion filed early contrary to the rule is terminated without prejudice.
+
+** Served motion paper cannot be modified; served motion may be withdrawn by notice
+:PROPERTIES:
+:RULE_ID: served-motion-modification
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-7.2(g), p. 6
+:END:
+#+begin_quote
+A motion paper may not be modified once served. But a
+movant may choose to withdraw a served motion by notice
+to the court, using ECF event code Notice.
+#+end_quote
+Do not modify a served paper; withdraw a served motion by filing a notice.
+
+** Sur-reply requires leave of Court
+:PROPERTIES:
+:RULE_ID: surreply-leave
+:TOPIC: briefing-schedule
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: reply-memorandum
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-7.2(h), p. 6
+:END:
+#+begin_quote
+A party may not file a sur-reply without leave of court.
+#+end_quote
+Do not file a sur-reply without leave.
+
+** Filed documents must be page-numbered and follow required PDF and citation format
+:PROPERTIES:
+:RULE_ID: document-format
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-10, pp. 7-8
+:END:
+#+begin_quote
+Any document that is submitted for filing in the case—
+except for exhibits, attachments, and forms prepared inde-
+pendently of the case—must bear a page number on each
+page, starting with 1 on the first page (even if a cover page).
+#+end_quote
+Number pages consecutively from one, embed tables of contents and PDF bookmarks where applicable, and use the specified Bluebook citation format.
+
+** Plaintiff must file notice of readiness within five days after all non-stayed defendants respond
+:PROPERTIES:
+:RULE_ID: notice-of-readiness-deadline
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 5
+:UNIT: days
+:LOCATOR: JCB-CV-16.1, p. 9
+:END:
+#+begin_quote
+A plaintiff must file a notice that the case is ready for a scheduling conference
+#+end_quote
+File notice of readiness within five days after all defendants not under stay respond.
+
+** Class-certification motion due within 90 days after case filing
+:PROPERTIES:
+:RULE_ID: class-certification-deadline
+:TOPIC: class-and-complex
+:MODALITY: requires
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:VALUE: 90
+:UNIT: days
+:LOCATOR: JCB-CV-23, p. 10
+:END:
+#+begin_quote
+Within 90 days after the filing of a case sought to be
+#+end_quote
+Move for class certification within 90 days after filing unless the Court extends the period.
+
+** Emergency or expedited discovery motion requires hotline use and prompt motion after magistrate disposition
+:PROPERTIES:
+:RULE_ID: expedited-discovery-motion-procedure
+:TOPIC: discovery-disputes
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-37, p. 11
+:END:
+#+begin_quote
+discovery motions requesting
+#+end_quote
+Use the discovery hotline first and, if dissatisfied, promptly move addressing the magistrate judge's disposition.
+
+** Attorney must advise client about alternative dispute resolution
+:PROPERTIES:
+:RULE_ID: advise-alternative-dispute-resolution
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-41(a), p. 12
+:END:
+#+begin_quote
+An attorney for each party must advise the party
+#+end_quote
+Advise the client about mediation, arbitration, and other settlement methods.
+
+** Settlement in principle requires prompt notice and joint motion to stay deadlines
+:PROPERTIES:
+:RULE_ID: settlement-notice-and-stay
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:LOCATOR: JCB-CV-41(b), p. 12
+:END:
+#+begin_quote
+Upon the settlement in principle of a case, the parties
+#+end_quote
+Promptly file a joint notice and motion to stay deadlines after settlement in principle, affirming settlement and specifying the requested stay period.
+
+** Stay request over 30 days must show good cause
+:PROPERTIES:
+:RULE_ID: settlement-stay-over-30-days
+:TOPIC: settlement-conference
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:CASE_TYPES: civil
+:VALUE: 30
+:UNIT: days
+:CONDITION: requested stay exceeds 30 days
+:LOCATOR: JCB-CV-41(b)(2), p. 12
+:END:
+#+begin_quote
+showing
+good cause for any requested stay of more than 30 days.
+#+end_quote
+Show good cause for a requested stay longer than 30 days.
+
+** Plaintiff may voluntarily dismiss by notice or joint stipulation under Rule 41(a)(1)
+:PROPERTIES:
+:RULE_ID: voluntary-dismissal
+:TOPIC: case-management
+:MODALITY: permits
+:SUBJECT: plaintiff
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:MODIFIES: Fed. R. Civ. P. 41(a)(1)
+:LOCATOR: JCB-CV-41(c), p. 12
+:END:
+#+begin_quote
+A plaintiff may dismiss all its claims against a given
+#+end_quote
+A plaintiff may dismiss claims against a defendant or the entire suit by Rule 41(a)(1) notice or joint stipulation, without a motion.
 
 * Verification

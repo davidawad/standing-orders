@@ -17,14 +17,112 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The extracted text contains only “NONBINDING EXAMPLE” markings and a signature; OCR is needed to read the practice text.
+This model order governs a criminal case assigned to Judge Barker once signed and entered; pro se litigants are exempt. It sets sentencing-memorandum requirements, a page limit and formatting rules, a deadline to object to a Tyler trial setting, and the matters referred to a magistrate judge.
 
 * Rules
+** Defense counsel must file sentencing memorandum before hearing and any other deadline
+:PROPERTIES:
+:RULE_ID: defense-sentencing-memorandum
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: JCB-CR-32, p. 1
+:END:
+#+begin_quote
+Before the sentencing hearing and
+#+end_quote
+Defense counsel must state the defendant's sentencing position and whether the waiver form was reviewed and signed.
+
+** Prosecution must file sentencing memorandum with its position
+:PROPERTIES:
+:RULE_ID: prosecution-sentencing-memorandum
+:TOPIC: sentencing
+:MODALITY: requires
+:SUBJECT: government
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: JCB-CR-32, p. 2
+:END:
+#+begin_quote
+The prosecution must also file a sentencing memorandum
+stating its position on the appropriate sentence.
+#+end_quote
+The prosecution must file a memorandum stating its sentencing position.
+
+** Unresolved PSR objection waived if not briefed in timely sentencing memorandum
+:PROPERTIES:
+:RULE_ID: sentencing-objection-waiver
+:TOPIC: sentencing
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:LOCATOR: JCB-CR-32, p. 2
+:END:
+#+begin_quote
+Any unresolved objection to the Presentence Investigation
+#+end_quote
+Brief unresolved presentence-report objections timely or they are waived and forfeited.
+
+** Sentencing memoranda may not exceed 30 pages
+:PROPERTIES:
+:RULE_ID: sentencing-memorandum-limit
+:TOPIC: page-limit
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: sentencing-memorandum
+:CASE_TYPES: criminal
+:VALUE: 30
+:UNIT: pages
+:LOCATOR: JCB-CR-49(c), p. 3
+:END:
+#+begin_quote
+Sentencing memoranda may not exceed 30 pages.
+#+end_quote
+Limit sentencing memoranda to 30 pages.
+
+** Objection to Tyler trial setting due within 28 days
+:PROPERTIES:
+:RULE_ID: objection-to-tyler-trial-setting
+:TOPIC: trial-procedures
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: trial
+:CASE_TYPES: criminal
+:VALUE: 28
+:UNIT: days
+:LOCATOR: JCB-CR-50, p. 4
+:END:
+#+begin_quote
+Any party’s objection to holding trial in Tyler shall be
+filed, using ECF event code Objection to Trial Setting, within
+28 days from the initial entry of this order or from the party’s
+appearance in the case in this court, whichever is later.
+#+end_quote
+File a Tyler trial-location objection within 28 days of the order or appearance, whichever is later.
+
+** Specified pretrial matters referred to magistrate judge, subject to exceptions
+:PROPERTIES:
+:RULE_ID: criminal-pretrial-referral
+:TOPIC: case-management
+:MODALITY: default
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: criminal
+:CONDITION: except motions to suppress, dismiss or quash charging instrument, continue trial, sever defendants, or transfer venue
+:LOCATOR: JCB-CR-59, p. 5
+:END:
+#+begin_quote
+The court designates a magistrate judge to handle pretrial
+#+end_quote
+Pretrial matters are referred to a magistrate judge except the listed motions.
 
 * Verification
