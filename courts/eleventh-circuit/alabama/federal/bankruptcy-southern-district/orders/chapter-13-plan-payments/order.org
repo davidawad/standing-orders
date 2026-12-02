@@ -17,14 +17,93 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-29
+:EXTRACTED_BY: codex/gpt-6.2 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is blank and does not permit a reliable reading of this order.
+For Chapter 13 cases filed from January 1, 2027, the trustee applies preconfirmation payments to filing fees and adequate-protection payments in that order. After confirmation, payments follow the listed priority sequence; certain newly realized claim proceeds are applied by paying each category in full before moving to the next. On dismissal or conversion before plan completion, remaining funds are refunded after specified administrative expenses.
 
 * Rules
+** Apply preconfirmation payments to filing fees before adequate-protection payments
+:PROPERTIES:
+:RULE_ID: preconfirmation-payment-priority
+:TOPIC: other
+:PROPOSED_TOPIC: trustee-payment-sequence
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: *
+:CONDITION: before confirmation; cases filed Jan. 1, 2027 forward
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 1
+:END:
+#+begin_quote
+Prior to confirmation, the chapter 13 trustee is
+directed to pay any filing fees being paid through the plan and adequate protection payments on
+secured claims, in that priority.
+#+end_quote
+Before confirmation, pay plan filing fees before secured-claim adequate-protection payments.
+** Apply postconfirmation plan payments in listed priority order
+:PROPERTIES:
+:RULE_ID: postconfirmation-plan-payment-priority
+:TOPIC: other
+:PROPOSED_TOPIC: trustee-payment-sequence
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, pp. 1-2
+:END:
+#+begin_quote
+After confirmation, the chapter 13 trustee is directed to pay in this order of priority:
+
+1. Continuation of preconfirmation adequate protection payments to secured creditors
+pursuant to paragraph 3 of the district’s form plan, until the Section 1325 payments start as
+provided by paragraph 5 of this order.
+
+2. Debtor’s attorney’s fees being paid through the plan -- one-half payable upon
+confirmation and the remainder by a fixed monthly payment over the shorter of thirty months or
+the remaining plan term.
+#+end_quote
+After confirmation, follow the order’s seven listed priorities, beginning with continuing adequate-protection payments and attorney fees.
+** Apply unanticipated claim proceeds by paying each priority category in full
+:PROPERTIES:
+:RULE_ID: unliquidated-claim-proceeds-waterfall
+:TOPIC: other
+:PROPOSED_TOPIC: trustee-payment-sequence
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: *
+:CONDITION: proceeds from previously unliquidated claim not included in best-interest test are delivered to trustee
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+If the proceeds from a previously unliquidated claim which was not included in the § 1325(a)(4)
+“best interest of creditors test” at confirmation (for example, a tort claim, life insurance proceeds,
+inheritance, or surplus automobile insurance proceeds) are delivered to the trustee for application
+to the case, the trustee is directed to apply those funds in the priority listed above with the fixed
+payments released, that is, to pay one category in full before applying funds to the next category.
+#+end_quote
+Apply these proceeds using the listed priorities, paying one category in full before the next.
+** Refund funds after specified expenses upon dismissal or conversion
+:PROPERTIES:
+:RULE_ID: dismissal-conversion-fund-refund
+:TOPIC: other
+:PROPOSED_TOPIC: trustee-payment-sequence
+:MODALITY: requires
+:SUBJECT: trustee
+:APPLIES_TO: *
+:CONDITION: case dismissed or converted before plan payments are complete
+:CASE_TYPES: bankruptcy
+:LOCATOR: Order, p. 2
+:END:
+#+begin_quote
+the chapter 13 trustee is directed to refund to debtor(s) all funds on
+hand after payment of the following administrative expenses in this priority:
+#+end_quote
+On dismissal or conversion before completion, refund the balance to debtors after paying the trustee commission, unpaid filing fees, and then-due attorney fees.
+
 
 * Verification
