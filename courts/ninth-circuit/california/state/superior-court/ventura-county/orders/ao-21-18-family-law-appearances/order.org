@@ -17,16 +17,141 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The stored text extraction is blank or contains no readable order text. OCR is needed to identify and extract any practice requirements.
+Family-law matters generally require in-person courtroom appearances. The order permits Zoom appearances in specified first appearances, emergencies, Family Justice Center matters, DCSS cases, and mediations, subject to distance, notice, and approval conditions. Child custody recommending mediations are generally in person, and parties bringing children must arrange adult supervision.
 
 * Rules
+** In-person appearance is the default for family-law calendar matters
+:PROPERTIES:
+:RULE_ID: family-law-in-person-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: Family Law Division, Courtrooms 31-35
+:END:
+#+begin_quote
+In-person courtroom appearance is required for all matters on calendar, including Requests for Orders, Mandatory Settlement Conferences, Ex Parte Hearings, Evidentiary Hearings, and Trials, except as follows:
+#+end_quote
+Family-law calendar matters require in-person appearance unless an enumerated Zoom exception applies.
+
+** Distant parties may appear remotely at qualifying first appearances; attorneys appear in person
+:PROPERTIES:
+:RULE_ID: distant-party-first-appearance-zoom
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: first Request for Order or emergency ex parte/TRO appearance; party is out of state or at least 120 miles away
+:LOCATOR: Courtrooms 31-33, first appearance exceptions
+:END:
+#+begin_quote
+Any party who is located out of state or 120 miles or more from the courthouse may appear by Zoom. (Attorneys must appear in person.)
+#+end_quote
+For the listed first appearances, qualifying distant parties may appear by Zoom, but their attorneys must appear in person.
+
+** Request later Zoom appearance from judicial officer at first appearance
+:PROPERTIES:
+:RULE_ID: later-zoom-request-to-judicial-officer
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: request for Zoom at a subsequent appearance
+:LOCATOR: Courtrooms 31-33, first appearance exceptions
+:END:
+#+begin_quote
+Any request to appear by Zoom at a subsequent appearance shall be made to the judicial officer at the first appearance; do not contact the judicial secretary to request the exception.
+#+end_quote
+The party must ask the judicial officer at the first appearance about remote attendance at a later appearance.
+
+** Emergency illness or emergency permits Zoom with notice and call to courtroom secretary
+:PROPERTIES:
+:RULE_ID: emergency-zoom-notice
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: unexpected illness or unanticipated emergency prevents personal appearance
+:LOCATOR: Courtrooms 31-34, emergency exception
+:END:
+#+begin_quote
+Appearance by Zoom is authorized for any party or attorney who has an unexpected illness or unanticipated emergency. Notice must be given to the opposing attorney (or party, if no attorney) and a call must be made to the judicial secretary for the assigned courtroom notifying the court of the emergency precluding personal appearance.
+#+end_quote
+An emergency permits Zoom if the person notifies opposing counsel or the unrepresented party and calls the assigned courtroom's judicial secretary.
+
+** Family Justice Center DV matters and DCSS child-support cases proceed by Zoom
+:PROPERTIES:
+:RULE_ID: family-justice-center-and-dcss-zoom
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: DV restraining-order matter assisted by Family Justice Center, or child-support matter involving DCSS
+:LOCATOR: Courtroom 34, exceptions
+:END:
+#+begin_quote
+All hearings related to Domestic Violence Restraining Orders where the requesting party is assisted by the Family Justice Center will be conducted by Zoom unless otherwise ordered by the judicial officer. All child support cases involving the Department of Child Support Services (DCSS) will be conducted by Zoom.
+#+end_quote
+These covered hearings proceed by Zoom unless the judicial officer orders otherwise for the Family Justice Center matters.
+
+** Child custody recommending counseling is in person unless approved or an exception applies
+:PROPERTIES:
+:RULE_ID: custody-mediation-in-person-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: Family Court Service Mediations
+:END:
+#+begin_quote
+All “child custody recommending counseling” sessions (also referred to as “mediations”)
+#+end_quote
+Mediations are in person unless an authorized official pre-approves Zoom or the stated distance or emergency exception applies.
+
+** Distant or emergency party must notify Family Court Services before mediation
+:PROPERTIES:
+:RULE_ID: mediation-zoom-notice
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: party is out of state, at least 120 miles away, or has unexpected illness/emergency
+:LOCATOR: Family Court Service Mediations
+:END:
+#+begin_quote
+In either situation, the party is to notify Family Court Services before the mediation by calling 805+ 289-8735.
+#+end_quote
+The party must notify Family Court Services before the mediation.
+
+** Arrange adult supervision for children brought to mediation
+:PROPERTIES:
+:RULE_ID: mediation-child-supervision
+:TOPIC: other
+:PROPOSED_TOPIC: family-law-custody-visitation
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: party brings a child to court for mediation
+:LOCATOR: Family Court Service Mediations
+:END:
+#+begin_quote
+Parties who bring their child (or children) to court must arrange for an adult to watch the child (or children) during the mediation.
+#+end_quote
+A party bringing a child to court must arrange for an adult to supervise the child during mediation.
 
 
 * Verification

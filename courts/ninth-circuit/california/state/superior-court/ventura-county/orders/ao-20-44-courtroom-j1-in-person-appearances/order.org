@@ -17,16 +17,129 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-
-The stored text extraction is blank or contains no readable order text. OCR is needed to identify and extract any practice requirements.
+Probate guardianship and Family Code hearings in Courtroom J1 must be conducted by Zoom, and the requesting party must serve Zoom instructions and file proof of service before the hearing. Attendees and witnesses appear by Zoom, with contact, exhibit delivery, and recording restrictions stated in the attached instructions. Failure to file proof of notice may result in a continuance.
 
 * Rules
+** Courtroom J1 hearings are held by Zoom
+:PROPERTIES:
+:RULE_ID: j1-hearings-by-zoom
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: Probate guardianship or Family Code hearing in Courtroom J1
+:LOCATOR: Order, first paragraph
+:END:
+#+begin_quote
+all Probate guardianship and Family Code court hearings in courtroom J1 located at Juvenile Courthouse, 4353 E. Vineyard Ave., Oxnard, CA 93036, will be held using the Zoom platform.
+#+end_quote
+Covered hearings in Courtroom J1 are conducted on Zoom.
+
+** Requesting party must serve Zoom notice and instructions
+:PROPERTIES:
+:RULE_ID: j1-requesting-party-serve-zoom-instructions
+:TOPIC: other
+:PROPOSED_TOPIC: hearing-notice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: party requests a covered hearing
+:LOCATOR: Order, second paragraph
+:END:
+#+begin_quote
+The party requesting the hearing must serve all other parties with the Zoom hearing instructions (the latest version of the Zoom instructions can be found on the court’s website and is entitled “Zoom Hearing Instructions for Probate Guardianship and Family Code Cases in Courtroom J1”).
+#+end_quote
+The party requesting the hearing must serve the other parties with the current Zoom instructions.
+
+** File proof of service before the hearing
+:PROPERTIES:
+:RULE_ID: j1-file-proof-of-service
+:TOPIC: other
+:PROPOSED_TOPIC: hearing-notice
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: Order, second paragraph
+:END:
+#+begin_quote
+Proof of service of the Zoom hearing instructions must be filed with the court before the date of the hearing.
+#+end_quote
+The requesting party must file proof that the instructions were served before the hearing date.
+
+** Attendees must use Zoom; contact court if unable to use it
+:PROPERTIES:
+:RULE_ID: j1-attendance-zoom
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: person wishes to attend or watch a Courtroom J1 hearing
+:LOCATOR: Zoom Hearing Instructions, attendance paragraph
+:END:
+#+begin_quote
+All persons who wish to attend/watch court hearings in courtroom J1 must do so via Zoom. If you are unable to use Zoom you must contact the court at 805-289-8835 before the hearing.
+#+end_quote
+Attendees must use Zoom; anyone unable to do so must contact the court before the hearing and cannot attend in person.
+
+** Witnesses in contested hearings appear by Zoom; caller provides connection information
+:PROPERTIES:
+:RULE_ID: j1-witness-zoom
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: trial or contested hearing
+:LOCATOR: Zoom Hearing Instructions, contested-hearing paragraph
+:END:
+#+begin_quote
+If the hearing is a trial/contested hearing, all witnesses must appear via Zoom. The party calling the witness must provide the Zoom information to their witnesses.
+#+end_quote
+Witnesses must appear remotely, and the party calling each witness must provide the Zoom information.
+
+** Deliver exhibits as numbered PDFs two business days before hearing and share them
+:PROPERTIES:
+:RULE_ID: j1-exhibit-submission
+:TOPIC: exhibits-and-witnesses
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:CONDITION: party seeks to have documents marked as exhibits
+:VALUE: 2
+:UNIT: days
+:LOCATOR: Zoom Hearing Instructions, contested-hearing paragraph
+:END:
+#+begin_quote
+If you wish to have documents marked as exhibits you must send them as PDF files to juvfilings(@ventura.courts.ca.gov at least two business days before your hearing. You must clearly mark each exhibit within the document with a consecutive page number. You must share any documents with the opposing party/attorney before the hearing.
+#+end_quote
+Exhibit documents must be emailed as PDFs at least two business days before the hearing, consecutively page-numbered, and shared with the opposing side.
+
+** Recording the hearing is prohibited
+:PROPERTIES:
+:RULE_ID: j1-no-recording
+:TOPIC: other
+:PROPOSED_TOPIC: recording-prohibition
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: hearing
+:CASE_TYPES: civil
+:LOCATOR: Zoom Hearing Instructions, recording paragraph
+:END:
+#+begin_quote
+Any recording by video or audio of the court hearing, including screen shots, is strictly prohibited.
+#+end_quote
+No one may record the hearing by audio, video, or screenshot.
 
 
 * Verification
