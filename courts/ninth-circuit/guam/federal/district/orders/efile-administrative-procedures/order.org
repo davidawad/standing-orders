@@ -17,14 +17,197 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The source is a scanned PDF and the stored extracted text contains only page separators, so its requirements cannot be reliably read from text.txt.
+The procedures govern electronic and conventional filings in civil, criminal, and bankruptcy cases in the District of Guam. They set filing, signature, service, retention, emergency notice, document verification, and privacy requirements. They also specify how certain documents must be submitted and served.
 
 * Rules
+** Electronic filings must be completed before midnight Guam time
+:PROPERTIES:
+:RULE_ID: electronic-filing-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Time of Filing, p. 4
+:END:
+#+begin_quote
+Unless otherwise ordered by the court, filing must be completed before midnight Chamorro Standard Time (ChST) to be considered timely filed that day.
+#+end_quote
+An electronic filing is timely that day only if completed before midnight ChST, unless the court orders otherwise.
+
+** Electronic filing signature block identifies filing ECF user
+:PROPERTIES:
+:RULE_ID: electronic-signature-block
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Signatures—Filing Party, p. 4
+:END:
+#+begin_quote
+Electronically-filed documents must include the name
+#+end_quote
+An electronically filed document must include the filing user's name preceded by “/s/”.
+
+** Debtor declaration for bankruptcy filing is due within five business days
+:PROPERTIES:
+:RULE_ID: bankruptcy-declaration-deadline
+:TOPIC: briefing-schedule
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:CASE_TYPES: bankruptcy
+:VALUE: 5
+:UNIT: days
+:LOCATOR: Bankruptcy Petitions—Time to File, p. 6
+:END:
+#+begin_quote
+The Declaration re: Electronic Filing shall be filed no later than 5 business days after the date of the electronic filing of the subject document(s).
+#+end_quote
+The signed bankruptcy declaration must be filed no later than five business days after the related electronic filing.
+
+** ECF users retain original-signature documents
+:PROPERTIES:
+:RULE_ID: retain-original-signatures
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Retention Requirements, p. 6
+:END:
+#+begin_quote
+Documents that are electronically filed and require original signatures other than that of the ECF User must be maintained in paper form by the ECF User until three (3) years after all time periods for appeals expire.
+#+end_quote
+The ECF user must keep paper originals requiring another person's signature until three years after all appeal periods expire.
+
+** Emergency motion filer alerts Clerk's Office by telephone
+:PROPERTIES:
+:RULE_ID: emergency-motion-notice
+:TOPIC: ex-parte-and-emergency
+:MODALITY: requires
+:SUBJECT: movant
+:APPLIES_TO: motion-brief
+:CASE_TYPES: all
+:LOCATOR: Emergency Motions, p. 10
+:END:
+#+begin_quote
+The moving party shall contact the Clerk's Office by telephone at (671) 969-4500 to alert the court to the filing and the emergency nature of the motion.
+#+end_quote
+After electronically filing an emergency motion, the moving party must telephone the Clerk's Office to alert the court.
+
+** ECF user checks filed image within two business days
+:PROPERTIES:
+:RULE_ID: verify-filed-image
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:VALUE: 2
+:UNIT: days
+:LOCATOR: Verification of Document Image, p. 10
+:END:
+#+begin_quote
+An ECF User shall verify, by checking the link in the Electronic Notice of Filing or by reviewing the docket within 2 business days after the electronic filing, that the image of the document filed is a correct and complete copy of the document intended to be filed.
+#+end_quote
+The ECF user must check within two business days that the filed image is complete and correct.
+
+** ECF user promptly reports incorrect or incomplete image
+:PROPERTIES:
+:RULE_ID: report-filing-image-error
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Verification of Document Image, p. 10
+:END:
+#+begin_quote
+An ECF User shall immediately notify the court of the discovery of an incorrect or incomplete image of a document.
+#+end_quote
+The ECF user must notify the court immediately after discovering a filing image error.
+
+** Emergency filer scans and files return of service
+:PROPERTIES:
+:RULE_ID: file-return-of-service
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: Service of Summons, p. 11
+:END:
+#+begin_quote
+After a summons has been served, the serving registered user must promptly scan the return of service and electronically file it.
+#+end_quote
+The registered serving user must promptly scan and electronically file the return after service.
+
+** Proposed orders requiring only judicial signature are submitted as editable word-processing files
+:PROPERTIES:
+:RULE_ID: proposed-order-format
+:TOPIC: proposed-orders
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Submission of Proposed Orders—Orders Requiring Judge's Signature Only, p. 12
+:END:
+#+begin_quote
+Orders requiring only the judge's signature shall be submitted in electronic form, in a standard word processing format, which may be edited as necessary by the judge.
+#+end_quote
+Proposed orders requiring only the judge's signature must be submitted electronically in a standard editable word-processing format.
+
+** ECF user promptly seeks relief after technical failure
+:PROPERTIES:
+:RULE_ID: technical-failure-relief
+:TOPIC: case-management
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Technical Failures, p. 13
+:END:
+#+begin_quote
+An ECF User whose filing is made untimely as the result of a technical failure of the court's ECF system or the ECF User's electronic filing system may seek appropriate relief from the court, but such relief must be sought expeditiously.
+#+end_quote
+An ECF user whose filing is late because of a technical failure must seek relief expeditiously.
+
+** Parties redact personal data identifiers from filings
+:PROPERTIES:
+:RULE_ID: redact-identifiers
+:TOPIC: document-format
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Privacy Concerns, pp. 15-16
+:END:
+#+begin_quote
+parties shall refrain from including, or shall partially redact where inclusion is necessary, the following personal data identifiers from all documents and pleadings filed with the court, including exhibits thereto, whether filed electronically or by paper, unless otherwise ordered by the court, or required by statute, or a federal rule of procedure:
+#+end_quote
+Parties must omit or partially redact the listed personal data identifiers unless an exception applies.
+
+** Counsel and parties bear responsibility for redaction and sealed filing
+:PROPERTIES:
+:RULE_ID: redaction-responsibility
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: counsel
+:APPLIES_TO: *
+:CASE_TYPES: all
+:LOCATOR: Privacy Concerns, p. 17
+:END:
+#+begin_quote
+The responsibility for redacting personal data identifiers and properly filing documents to be sealed rests solely with counsel and the parties.
+#+end_quote
+Counsel and parties alone are responsible for redacting identifiers and properly filing sealed documents.
 
 * Verification
