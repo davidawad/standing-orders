@@ -17,14 +17,53 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains only docket metadata, so the document cannot be reliably summarized without OCR.
+This order protects tax information submitted in bankruptcy cases. It bars public online access, requires debtors to redact personal information, and sets out the written showing required for access to tax information.
 
 * Rules
+** Tax information is not available online
+:PROPERTIES:
+:RULE_ID: tax-info-no-online-access
+:TOPIC: sealing
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: ¶ 1
+:END:
+#+begin_quote
+No tax information filed with the bankruptcy court or otherwise provided by the debtor will be available to the public via the Internet, PACER, or CM/ECF;
+#+end_quote
+Tax information filed with or provided to the court is unavailable to the public through Internet, PACER, or CM/ECF.
+** Debtors must redact personal information from tax information
+:PROPERTIES:
+:RULE_ID: tax-info-redaction
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: debtor
+:APPLIES_TO: *
+:LOCATOR: ¶ 2
+:END:
+#+begin_quote
+Debtors providing tax information under 11 U.S.C. § 521 should redact personal information as set forth in the Judicial Conference’s Policy on Privacy and Public Access;
+#+end_quote
+Debtors should redact personal information as the Judicial Conference privacy policy directs.
+** Requests for tax information must be written and supported
+:PROPERTIES:
+:RULE_ID: tax-info-access-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: ¶ 3
+:END:
+#+begin_quote
+must make a written, request (motion) that includes a description of the movant’s status, a description of the specific tax information sought, a statement that the information cannot be obtained from other sources, and a statement showing a demonstrated need for the tax information.
+#+end_quote
+A trustee or party in interest requesting access must file a written motion describing status, the information sought, why it is unavailable elsewhere, and demonstrated need.
 
 * Verification

@@ -17,14 +17,105 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-28
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-12-02
 :VERIFIED_BY:
 :REVIEWED_BY:
 :END:
 
 * Summary
-The stored text extraction is empty or contains only docket metadata, so the document cannot be reliably summarized without OCR.
+This order requires highly sensitive documents to be handled outside the court's ordinary electronic filing system under specified motion, delivery, packaging, and service procedures. It distinguishes HSDs from other confidential material and allows motions to remove existing electronic filings from the system.
 
 * Rules
+** Represented party must move electronically to treat a document as HSD
+:PROPERTIES:
+:RULE_ID: hsd-represented-motion
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2(a)(i)
+:END:
+#+begin_quote
+A represented party shall file a motion to treat a document as an HSD and a proposed order electronically under Fed. R. Bankr. P. 9018, except that a copy of the proposed HSD shall not be filed electronically.
+#+end_quote
+Represented parties file the motion and proposed order electronically, but do not file the proposed HSD electronically.
+** HSD motion must explain the basis for heightened protection
+:PROPERTIES:
+:RULE_ID: hsd-motion-explanation
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2(a)(i)
+:END:
+#+begin_quote
+The motion shall explain why the proposed document constitutes an HSD or why it should otherwise be subject to the heightened protection for HSDs.
+#+end_quote
+Explain why the document qualifies for HSD treatment.
+** Deliver proposed HSD and service certificate to clerk
+:PROPERTIES:
+:RULE_ID: hsd-delivery-to-clerk
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2(a)(ii)
+:END:
+#+begin_quote
+As soon as practicable after the motion is filed, the filing party shall deliver to the clerk’s office the HSD sought to be filed along with a certificate of service.
+#+end_quote
+After filing the motion, deliver the proposed HSD and certificate of service to the clerk as soon as practicable.
+** Serve proposed HSD on other parties
+:PROPERTIES:
+:RULE_ID: hsd-service
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 2(a)(iii)
+:END:
+#+begin_quote
+The filing party shall serve the proposed HSD on the other parties as specified in paragraph 3.c.
+#+end_quote
+Serve the proposed HSD on the other parties under paragraph 3(c).
+** Submit authorized HSD in sealed marked envelope
+:PROPERTIES:
+:RULE_ID: hsd-envelope
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3(b)
+:END:
+#+begin_quote
+The required documents, unfolded, shall be submitted to the clerk’s office in a sealed envelope marked “HIGHLY SENSITIVE DOCUMENT.”
+#+end_quote
+Submit documents unfolded in a sealed envelope marked as highly sensitive, with the specified redacted caption page affixed.
+** Serve filed HSD under applicable bankruptcy service rule
+:PROPERTIES:
+:RULE_ID: hsd-service-final
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:LOCATOR: § 3(c)
+:END:
+#+begin_quote
+The filing party shall serve the HSD on the other parties in accordance with Fed. R. Bankr. P. 2002 or Fed. R. Bankr. P. 7004, as applicable.
+#+end_quote
+Serve the HSD under Rule 2002 or 7004, as applicable.
+** Motion to remove existing HSD must explain heightened-protection basis
+:PROPERTIES:
+:RULE_ID: hsd-removal-motion-explanation
+:TOPIC: sealing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: motion-brief
+:LOCATOR: § 5(b)
+:END:
+#+begin_quote
+A party’s motion to remove an HSD or highly sensitive case from the court’s electronic filing system shall explain why such document or case is highly sensitive or why it should otherwise be subject to the heightened protection for HSDs.
+#+end_quote
+Explain why removal and heightened protection are warranted.
 
 * Verification
