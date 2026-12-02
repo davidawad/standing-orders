@@ -58,9 +58,11 @@ case "$orig" in
     pdftotext -layout -enc UTF-8 "$orig" "$dir/text.txt"
     tool="pdftotext $(pdftotext -v 2>&1 | awk 'NR==1{print $3}')"
     pages=$(pdfinfo "$orig" | awk '/^Pages:/{print $2}')
-    # Poppler emits a form-feed even when a PDF has no text layer. Treat whitespace
-    # as empty, then render each page for Tesseract only in that case.
-    if ! grep -q '[^[:space:]]' "$dir/text.txt"; then
+    # A scan has no text layer, or only a CM/ECF filing stamp ("Case ... Document 1 Filed ... Page 1 of 2").
+    # Under 200 non-space characters a page, render each page for Tesseract, and keep the OCR text only when
+    # it reads more than twice what pdftotext did, so a short genuine text order keeps its text layer.
+    layer=$(tr -d '[:space:]' < "$dir/text.txt" | wc -c)
+    if [ "$layer" -lt $((200 * ${pages:-1})) ]; then
       if command -v tesseract >/dev/null 2>&1 && command -v pdftoppm >/dev/null 2>&1 && [ -n "$pages" ]; then
         ocr_tmp=$(mktemp -d "$dir/.ocr.XXXXXX")
         ocr_text="$ocr_tmp/text.txt"
@@ -71,7 +73,7 @@ case "$orig" in
           tesseract "$ocr_tmp/page.png" stdout -l eng 2>/dev/null >> "$ocr_text"
           page=$((page + 1))
         done
-        if grep -q '[^[:space:]]' "$ocr_text"; then
+        if [ "$(tr -d '[:space:]' < "$ocr_text" | wc -c)" -gt $((2 * layer)) ]; then
           mv "$ocr_text" "$dir/text.txt"
           tool="tesseract $(tesseract --version 2>&1 | awk 'NR==1{print $2}') via pdftoppm"
           ocr_used=1
