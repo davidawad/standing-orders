@@ -142,11 +142,11 @@ type Acc is Data:
   Acc{files: String, status: String, readme: String, work: String, judges: U32, n0: U32, n1: U32, n2: U32, n3: U32, n4: U32, n5: U32, not_surveyed: String}
 
 # extract and verify units of a court's current orders: extract when it has no rules and no NO_RULES, verify when it
-# has rules and no VERIFIED_BY.
+# has rules or NO_RULES and no VERIFIED_BY (a NO_RULES claim is a judgment, so it is cross-verified too).
 def ounit(+c: List<&2, String>, +o: List<&2, String>) -> String:
   +cur = String.eq(U.at(o, 3n), "current")
   +none = Bool.and(String.eq(U.at(o, 11n), "0"), String.is_empty(U.at(o, 14n)))
-  +ver = Bool.and(Bool.not(String.eq(U.at(o, 11n), "0")), String.is_empty(U.at(o, 12n)))
+  +ver = Bool.and(Bool.or(Bool.not(String.eq(U.at(o, 11n), "0")), Bool.not(String.is_empty(U.at(o, 14n)))), String.is_empty(U.at(o, 12n)))
   +tail = "\t" ++ U.at(c, 0n) ++ "\t" ++ U.at(c, 2n) ++ "\t" ++ U.pick(String, String.is_empty(U.at(o, 15n)), "0", U.at(o, 15n)) ++ "\n"
   U.pick(String, Bool.and(cur, none), "extract:" ++ U.at(o, 1n) ++ "\textract" ++ tail,
     U.pick(String, Bool.and(cur, ver), "verify:" ++ U.at(o, 1n) ++ "\tverify" ++ tail, ""))

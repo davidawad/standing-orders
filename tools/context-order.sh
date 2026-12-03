@@ -15,7 +15,7 @@ list=$(if [ -f "$root/order.org" ]; then echo "$root/order.org"; else find "$roo
   rules=$(awk -f tools/rules.awk "$o" | grep -c '^R' || true); nr=$(hdr "$o" | grep -E '^:NO_RULES: *[^ ]' || true); vb=$(hdr "$o" | grep -E '^:VERIFIED_BY: *[^ ]' || true)
   if [ "$kind" = extract ] && [ "$rules" -eq 0 ] && [ -z "$nr" ]; then echo "$o"; fi
   if [ "$kind" = extract ] && { [ "$rules" -gt 0 ] || [ -n "$nr" ]; } && ! tools/standing-orders check extract "$(dirname "$o")" 2>&1 | grep -q "^CHECK OK"; then echo "$o"; fi
-  if [ "$kind" = verify ] && [ "$rules" -gt 0 ] && [ -z "$vb" ]; then echo "$o"; fi
+  if [ "$kind" = verify ] && { [ "$rules" -gt 0 ] || [ -n "$nr" ]; } && [ -z "$vb" ]; then echo "$o"; fi
 done)
 echo "# Unit $kind:$id"
 echo
@@ -54,6 +54,8 @@ Check the extraction independently: re-read each order above from scratch (read
 the original document (\`original.*\`), not only \`text.txt\`. Under \`* Verification\`, write one line per rule:
 \`- <RULE_ID>: agree\` when its quote, properties and explanation are right, or \`- <RULE_ID>: disagree -- <what is
 wrong>\`. For each requirement the document states that no rule covers: \`- missing: <the passage, section, page>\`.
+For an order marked \`:NO_RULES:\`: read the whole original and write \`- no-rules: agree\` if it truly states no practice
+requirement (or is unreadable, as its reason says), else one \`- missing: ...\` line per requirement it does state.
 Then set \`:VERIFIED_BY: <harness>/<model> $today\`. Do not change \`* Rules\`, \`* Summary\` or any other header property.
 BRIEF
 fi

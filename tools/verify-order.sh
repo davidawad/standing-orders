@@ -35,7 +35,7 @@ while IFS= read -r org; do
     st=$(hdr < "$org" | awk '/^:STATUS:/{print $2}')
     [ "$st" = current ] || continue
     if [ "$kind" = extract ]; then [ "$rules" -gt 0 ] || [ -n "$nr" ] && continue; fi
-    if [ "$kind" = verify ]; then { [ "$rules" -eq 0 ] || [ -n "$vb" ]; } && continue; fi
+    if [ "$kind" = verify ]; then { { [ "$rules" -eq 0 ] && [ -z "$nr" ]; } || [ -n "$vb" ]; } && continue; fi
   fi
   checked=$((checked + 1))
   if [ -n "$before" ]; then
