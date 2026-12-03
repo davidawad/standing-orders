@@ -6,8 +6,15 @@ description: Look up a US judge's standing orders, chambers rules and practice s
 # standing-orders: a judge's standing orders, sourced
 
 The standing-orders repo holds every standing order, chambers rule and practice standard of every judge in
-formbook's 347 courts: each as the original file, its extracted text, its source URL and the page that links
-it, and the date it was last checked. There is one `judge.org` per judge.
+formbook's courts (462, including California's county superior courts): each as the original file, its
+extracted text, its source URL and the page that links it, and the date it was last checked. Most orders
+also carry their rules: one heading per requirement with a verbatim quote the gate has found in the text,
+and a `* Verification` section from an independent second reading. There is one `judge.org` per judge.
+
+This is a rough draft. A judge's state is one of: complete (every order read and independently
+verified), collected (orders stored, verification pending), no standing orders (confirmed, with the
+pages checked), or missing (we could not get them; each has an open issue). Treat anything short of
+complete as unchecked and read the source.
 
 ## Look up a judge
 
@@ -36,16 +43,27 @@ Then:
 
 ## Contribute a change
 
-The repo works in units with a brief and a gate (AGENTS.md). For a changed or new order at one court:
+The repo works in units with a brief and a gate (AGENTS.md, CONTRIBUTING.md). For a changed or new order at
+one court:
 
 ```sh
+git switch -c refresh-<court>
 tools/standing-orders context refresh:<court>        # the brief
 tools/standing-orders fetch <order folder> --url <URL> --linked-from <page> --kind <kind> --case-types <types> --title "<title>"
 tools/standing-orders verify refresh:<court>         # must print VERIFY OK
+git commit -am "refresh(<court>): <what changed>" && git push -u origin HEAD
+glab mr create --fill --target-branch master          # or open the merge request in the GitLab UI
 ```
 
-Commit on a branch and open a merge request, with the URL and what changed. A replaced order keeps its
-folder as `:STATUS: superseded`; the new folder names it in `:SUPERSEDES:`.
+A replaced order keeps its folder as `:STATUS: superseded`; the new folder names it in `:SUPERSEDES:`.
+To read an order into rules, or check another reading, take an `extract:<order>` or `verify:<order>`
+unit from `data/worklist.json` the same way (`context`, the work, `verify`, commit, merge request).
+
+A judge marked missing has an open issue (label `missing-judge`). If you can get that judge's orders,
+fetch them as above and close the issue from your merge request (`Closes #<n>`). If you only know where
+they are, comment the URL on the issue.
+
+Sources: public court pages only. Honor robots.txt; do not fake a user agent or work around a block.
 
 Needs `jq`, `curl`, poppler (`pdftotext`, `pdfinfo`), `pandoc` for HTML orders, and `bend` (Bend 2,
 https://bend-lang.com; the tool compiles its Bend modules on first use).

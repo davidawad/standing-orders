@@ -25,10 +25,10 @@ tools/standing-orders context <unit>   # your whole task: state, write-set, judg
 tools/standing-orders verify <unit>    # must print VERIFY OK <unit>; findings are SO-E<nnn> <file>: what -- fix: how
 ```
 
-The ready units are in `data/worklist.json`. Today the only unit kind is
-`survey:<court>` (and `refresh:<court>`, with the same brief and gate).
-`extract:<order>` and `verify:<order>` come after the surveys
-(docs/SYSTEM.md, "Units").
+The ready units are in `data/worklist.json`. Unit kinds: `survey:<court>` and `refresh:<court>` (same
+brief and gate), `extract:<id>` (read orders into rules) and `verify:<id>` (an independent second
+reading), where `<id>` is an order folder, a judge folder, `<court>/orders` or a court (docs/SYSTEM.md,
+"Units"). A judge we could not get has an open `missing-judge` issue.
 
 ## Rules
 

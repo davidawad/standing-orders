@@ -2,7 +2,19 @@
 
 The standing orders, chambers rules and practice standards of every judge in every court [formbook](https://github.com/davidawad/formbook) covers: for each one, where it came from (URL and the page that links it), the original file as served, and its text.
 
-Status: roster built (3,477 judges in 303 of 347 courts, one `roster.json` per court), a `judge.org` for every judge, survey tooling ready; surveys (one Codex pod per court) running. Find a judge: `tools/standing-orders judge <name>`.
+**Rough draft (2026-12-03).** 462 courts, 7,856 judges, 8,390 orders, every order stored with its source URL, the page that links it, the original file as served and its text.
+
+| Judges | Count |
+|---|---|
+| Complete: every order read into rules and independently verified | 1,379 |
+| Collected: orders stored; rules or verification still pending | 216 |
+| No standing orders (confirmed, with the pages checked) | 4,265 |
+| Missing: we could not get them; one open `missing-judge` issue each | 556 |
+| Left the court | 1,440 |
+
+Every rule carries a verbatim quote that the gate has found in the order's text. Nothing here has been reviewed by an attorney: check the source before you rely on it. Per-court numbers are in [STATUS.md](STATUS.md).
+
+Find a judge: `tools/standing-orders judge <name>`. Contribute: [CONTRIBUTING.md](CONTRIBUTING.md). Agents: [AGENTS.md](AGENTS.md), and the skill in [skills/standing-orders](skills/standing-orders/SKILL.md).
 
 ## Layout
 
@@ -20,8 +32,7 @@ courts/<formbook court path>/
 Court paths and aliases are formbook's (CourtListener court ids, `data/courts.json`). The judge list comes from CourtListener's people-db bulk export and the Federal Judicial Center's service records (`data/roster-sources.json`, `data/roster.json`); the court's own judges page is the authority, and each court's survey unit reconciles against it.
 
 ```sh
-just roster-fetch   # download inputs into .cache/roster/
-just roster         # regenerate the tree
+just roster         # rebuild every roster.json from CourtListener + FJC (needs duckdb)
 ```
 
 ## License
