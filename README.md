@@ -6,8 +6,8 @@ The standing orders, chambers rules and practice standards of every judge in eve
 
 | Judges | Count |
 |---|---|
-| Complete: every order read into rules and independently verified | 1,379 |
-| Collected: orders stored; rules or verification still pending | 216 |
+| Complete: every order read into rules and independently verified | 1,481 |
+| Collected: orders stored; rules or verification still pending | 114 |
 | No standing orders (confirmed, with the pages checked) | 4,265 |
 | Missing: we could not get them; one open `missing-judge` issue each | 556 |
 | Left the court | 1,440 |
