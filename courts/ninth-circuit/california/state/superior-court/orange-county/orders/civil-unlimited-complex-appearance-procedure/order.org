@@ -17,13 +17,100 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
-:VERIFIED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:VERIFIED_BY: codex/gpt-6.2 2026-12-02
 :REVIEWED_BY:
 :END:
 
 * Summary
+Civil unlimited and complex filings must be e-filed by approved providers, except filings by self represented litigants. The court offers remote appearances for non-evidentiary proceedings unless the court orders otherwise, while trials and evidentiary hearings are in person unless a party seeks remote proceedings by motion. Mandatory settlement conferences are in person unless all parties stipulate to remote participation and the court adopts the stipulation as an order.
 
 * Rules
+** E-file civil unlimited and complex filings unless self represented
+:PROPERTIES:
+:RULE_ID: civil-unlimited-efile
+:TOPIC: other
+:PROPOSED_TOPIC: electronic-filing
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: civil unlimited or complex case; does not apply to self-represented litigants
+:LOCATOR: § 1, p. 1
+:END:
+#+begin_quote
+All Civil Unlimited and Complex filings shall be submitted via eFiling through an approved eFiling Service Provider with the exception of filings by self-represented litigants.
+#+end_quote
+Civil unlimited and complex filings go through an approved e-filing provider unless filed by a self represented litigant.
+
+** Remote appearances are available for non-evidentiary proceedings
+:PROPERTIES:
+:RULE_ID: non-evidentiary-remote-option
+:TOPIC: remote-appearance
+:MODALITY: permits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: law and motion, case management, status conferences, ex partes, and other non-evidentiary proceedings
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+The Court will offer remote appearances for all law and motion, case management conferences, status conferences, ex partes, and other non-evidentiary proceedings in civil unlimited and civil complex cases.
+#+end_quote
+The court makes remote appearances available for the listed non-evidentiary matters.
+
+** Remote appearances use Zoom and the court check-in process unless ordered otherwise
+:PROPERTIES:
+:RULE_ID: remote-appearance-zoom-default
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: Civil Unlimited and Complex proceedings
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Unless ordered otherwise by the court, remote appearances for Civil Unlimited and Complex will be conducted via Zoom through the court’s online check-in process available through the court’s website.
+#+end_quote
+Unless the court orders otherwise, participants use Zoom through the court's online check-in process.
+
+** Trials and evidentiary hearings are in person; a party may seek remote proceedings by motion
+:PROPERTIES:
+:RULE_ID: evidentiary-hearing-in-person
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:CONDITION: trials and evidentiary hearings
+:LOCATOR: § 3, p. 1
+:END:
+#+begin_quote
+Trials and evidentiary hearings will be conducted in person. A party may file a motion for a remote evidentiary hearing or trial. A party may file an opposition to a court’s order or a party’s motion for a remote evidentiary hearing or trial.
+#+end_quote
+Trials and evidentiary hearings are in person unless the court grants remote proceedings after a motion and any opposition.
+
+** Mandatory settlement conferences are in person unless all parties stipulate and the court orders remote attendance
+:PROPERTIES:
+:RULE_ID: msc-remote-stipulation
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: settlement-conference
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Mandatory Settlement Conferences will be set for in-person appearance unless all parties stipulate to a remote mandatory settlement conference and the Court adopts this stipulation as an order of the Court.
+#+end_quote
+Remote attendance at an MSC requires agreement of every party and court adoption of the stipulation.
 
 * Verification
+- civil-unlimited-efile: agree
+- non-evidentiary-remote-option: agree
+- remote-appearance-zoom-default: agree
+- evidentiary-hearing-in-person: agree
+- msc-remote-stipulation: agree
+- missing: § 3, p. 1 — participants in remote proceedings must maintain courtroom decorum, demeanor, and attire and are directed to Administrative Order 23-06.
+- missing: § 3, p. 1 — a person experiencing technology or audibility problems during remote proceedings must alert the court by calling the courtroom.

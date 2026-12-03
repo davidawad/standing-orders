@@ -1,24 +1,46 @@
 {
   "schema": "standing-orders.sources/1",
   "court_id": "calsuperct-orange",
-  "robots": {"url": "https://www.occourts.org/robots.txt", "checked": "2026-11-30", "allows": true, "crawl_delay_s": 0},
+  "robots": {
+    "url": "https://www.occourts.org/robots.txt",
+    "checked": "2026-11-30",
+    "allows": true,
+    "crawl_delay_s": 0
+  },
   "pages": [
-    {"role": "judges", "url": "https://www.occourts.org/general-information/judicial-officers",
-     "read": {"kind": "manual", "urls": ["https://www.occourts.org/general-information/judicial-officers"]}},
-    {"role": "court-orders-index", "url": "https://www.occourts.org/divisions/civil/civil-appearance-procedure-and-information",
-     "read": {"kind": "links", "match": "/system/files/(general|civil)/.+\\.pdf$|/system/files/adminorder.+\\.pdf$"}},
-    {"role": "court-orders-index", "url": "https://www.occourts.org/divisions/civil/civil-calendar-information",
-     "read": {"kind": "links", "match": "/system/files/department-guidelines\\.pdf$"}}
-  ],
-  "ignored": [
-    {"url": "https://www.occourts.org/forms-filing/rules-court", "reason": "Local Rules of Court (divisions 2-10) belong to another project"},
-    {"url": "https://www.occourts.org/system/files/civil/administrative_appeals_appearance_procedure_and_information.pdf", "reason": "administrative appeals appearance sheet, not read in this survey"},
-    {"url": "https://www.occourts.org/system/files/general/administrative_appeals_appearance_procedure_and_information.pdf", "reason": "administrative appeals (parking/DMV) appearance sheet; not a civil practice order"},
-    {"url": "https://www.occourts.org/system/files/small_claims_online_dispute_resolution_program.pdf", "reason": "program description, not an order"},
-    {"url": "https://www.occourts.org/system/files/civil/public_remote_hearing_instructions_-_zoom_english.pdf", "reason": "public Zoom instructions (also Spanish and Vietnamese), not an order"},
-    {"url": "https://www.occourts.org/system/files/l529.pdf", "reason": "exhibit tag form"},
-    {"url": "https://www.occourts.org/n17_procedures", "reason": "Dept N17 procedures link from the civil calendar: access denied from this machine (403 in curl and BrowserOS neo)"}
+    {
+      "role": "judges",
+      "url": "https://www.occourts.org/system/files/local-rules/appellate-division-administrative-order-no-2601-use-generative-artificial-intelligence.pdf",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.occourts.org/system/files/local-rules/appellate-division-administrative-order-no-2601-use-generative-artificial-intelligence.pdf"
+        ]
+      }
+    },
+    {
+      "role": "orders-index",
+      "url": "https://www.occourts.org/divisions/appeals/appellate-appearance-procedure-and-information",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.occourts.org/system/files/general/appearance_procedure_and_information-appellate_division.pdf",
+          "https://www.occourts.org/system/files/administrativeorder21_01appellatedivisionvideoconferencingorder.pdf",
+          "https://www.occourts.org/system/files/local-rules/appellate-division-administrative-order-no-2601-use-generative-artificial-intelligence.pdf"
+        ]
+      }
+    },
+    {
+      "role": "court-orders-index",
+      "url": "https://www.occourts.org/forms-filing/rules-court",
+      "read": {
+        "kind": "manual",
+        "urls": [
+          "https://www.occourts.org/system/files/20div5.pdf"
+        ]
+      }
+    }
   ],
   "needs_browser": false,
-  "quirks": "Only court-wide civil appearance and procedure documents were surveyed (2026-11-30). The judicial-officers page lists about 150 judges and commissioners by department and panel, but individual judge orders were not surveyed (the court publishes department-level guidelines, not per-judge orders, outside complex civil), so roster.json is left empty: no judge is confirmed or marked none_published. Criminal, family, juvenile and probate calendar information was not read. robots.txt has no AI-crawler bans."
+  "quirks": "The Appeals page links the appellate appearance procedure and its Administrative Orders. The July 1, 2025 local rules page links Division 5 Appellate Division rules. The court page's named current appellate assignment found in the August 6, 2026 order is Presiding Judge Kimberly A. Knill."
 }

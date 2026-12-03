@@ -17,13 +17,128 @@
 :REVISED:
 :STATUS: current
 :SUPERSEDES:
-:EXTRACTED_BY:
-:VERIFIED_BY:
+:EXTRACTED_BY: codex/gpt-6.2-sol 2026-11-30
+:VERIFIED_BY: codex/gpt-6.2 2026-12-02
 :REVIEWED_BY:
 :END:
 
 * Summary
+Remote participants must have the case number and working camera and audio capabilities, and must behave with courtroom decorum and attire. The order bars disruptive conduct and unauthorized display of materials, and warns that violations can lead to removal, technical restrictions, contempt, sanctions, blocking, or referral for prosecution.
 
 * Rules
+** Provide the case number to check in for a remote proceeding
+:PROPERTIES:
+:RULE_ID: remote-case-number-checkin
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+All participants will be required to provide a case number for a matter that is scheduled for hearing before being permitted to check-in via the desktop or mobile virtual appearance application.
+#+end_quote
+Participants need the case number for each matter to check in through the virtual appearance application.
+
+** Have camera and audio capabilities for a remote appearance
+:PROPERTIES:
+:RULE_ID: remote-camera-audio
+:TOPIC: remote-appearance
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Participants must have camera and audio capabilities so that they can be seen and heard by the Court. Otherwise, parties should be prepared to appear in-person.
+#+end_quote
+Participants must be visible and audible remotely or be prepared to attend in person.
+
+** Conduct remote appearances with courtroom decorum and appropriate attire
+:PROPERTIES:
+:RULE_ID: remote-courtroom-decorum
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 1
+:END:
+#+begin_quote
+Participants in remote proceedings must conduct themselves as though they were present in a courtroom, with proper decorum, demeanor, and attire.
+#+end_quote
+Remote participants are expected to maintain the decorum, demeanor, and attire required in court.
+
+** Do not disrupt remote proceedings or display materials without permission
+:PROPERTIES:
+:RULE_ID: remote-disruptive-conduct
+:TOPIC: civility
+:MODALITY: prohibits
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: pp. 1-2
+:END:
+#+begin_quote
+More specifically, participants: (a) shall not speak out of turn, chew gum, eat, smoke, vape, or use a cell phone, or other electronic device not related to the proceeding (b) shall take reasonable steps to avoid distracting background imagery, noises and activity; (c) shall refrain from profanity and obscene conduct or gestures; (c) shall not display any image, document or video unless expressly permitted by the Court;
+#+end_quote
+Participants must avoid the listed disruptive behavior, distracting surroundings, profanity, obscene conduct, and unauthorized displays.
+
+** Wear nondistracting business attire for remote appearances
+:PROPERTIES:
+:RULE_ID: remote-business-attire
+:TOPIC: civility
+:MODALITY: requires
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+distracting to persons of normal sensibilities and that is in accordance with current customs for appropriate business attire.
+#+end_quote
+Participants must wear nondistracting attire consistent with business attire customs.
+
+** Checking in signifies agreement to comply with the order and related advisements
+:PROPERTIES:
+:RULE_ID: remote-checkin-agreement
+:TOPIC: remote-appearance
+:MODALITY: default
+:SUBJECT: parties
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+By checking in for a remote appearance, participants will be deemed to have agreed to abide by the standards and guidelines set forth in this Administrative Order, the Check-in (ACI) screens displayed when using desktop or mobile applications, and the Court’s Courtroom Advisement for Remote Hearings.
+#+end_quote
+Checking in counts as agreement to comply with this order and the associated check-in standards and advisement.
+
+** Violations may result in removal, muting, camera disabling, sanctions, blocking, or referral
+:PROPERTIES:
+:RULE_ID: remote-violation-consequences
+:TOPIC: remote-appearance
+:MODALITY: informs
+:SUBJECT: court
+:APPLIES_TO: *
+:CASE_TYPES: civil
+:LOCATOR: p. 2
+:END:
+#+begin_quote
+Violations of any of these standards may result in the participant’s removal from the remote hearing, muting of the participant’s audio, disabling of the participant’s camera, contempt proceedings, and/or monetary sanctions.
+#+end_quote
+The court may impose access restrictions, contempt proceedings, or monetary sanctions for violations; severe conduct may also lead to blocking or law enforcement referral.
 
 * Verification
+- remote-case-number-checkin: agree
+- remote-camera-audio: agree
+- remote-courtroom-decorum: agree
+- remote-disruptive-conduct: agree
+- remote-business-attire: agree
+- remote-checkin-agreement: agree
+- remote-violation-consequences: disagree -- the quote and explanation cover removal, muting, camera disabling, contempt, and monetary sanctions but omit the following sentence on blocking IP addresses and referral to law enforcement; add a separate rule or limit the explanation
+- missing: ¶ 2, p. 1 — participants must take reasonable steps to avoid distracting background imagery, noises, and activity (the current disruptive-conduct quote does not include this clause).
+- missing: ¶ 2, pp. 1–2 — participants must refrain from profanity and obscene conduct or gestures and may not display images, documents, or video unless expressly permitted (confirm these clauses are included in the disruptive-conduct quote).
+- missing: ¶ 2, p. 2 — severe violations may result in the participant’s IP address being blocked from future virtual hearings or referral to law enforcement for potential prosecution.
