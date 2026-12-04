@@ -6,7 +6,7 @@ order of work and where it stands.
 ## Done
 
 - **Phase 0, scaffold** (2026-11-28): repo `gitlab.com/davidawad/standing-orders`
-  (private), GPL v3, `tools/standing-orders` (Bend logic in `tools/bend/`, shell glue), registered in dotfiles
+  (public since 2026-12-03, mirrored to github.com/davidawad/standing-orders), GPL v3, `tools/standing-orders` (Bend logic in `tools/bend/`, shell glue), registered in dotfiles
   `projects/registry.json` (id `standing-orders`, beads prefix `standing-orders`).
 - **Phase 1, roster** (2026-11-28): `standing-orders roster-fetch` + `standing-orders roster` from
   CourtListener's `people-db-people`/`people-db-positions` bulk CSVs
@@ -107,8 +107,6 @@ work.
 
 ## Open decisions (defaults taken; change if wrong)
 
-- Public release of the repo (asked of cos, #19266; default: public on
-  GitLab plus a GitHub mirror, like formbook).
 - Scope: formbook's 347 courts; more courts arrive when formbook adds them.
 - Originals committed to git, like formbook's exemplar PDFs. If the tree
   passes a few GB, move originals to content-addressed storage keyed by
