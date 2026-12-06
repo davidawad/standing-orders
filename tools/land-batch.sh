@@ -5,7 +5,7 @@
 # the rest are reported. Prints one line per unit commit: LANDED, ALREADY, FAILED or CONFLICT.
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
-export GIT_AUTHOR_NAME="${GIT_AUTHOR_NAME:-David Awad}" GIT_AUTHOR_EMAIL="${GIT_AUTHOR_EMAIL:-davidawad@protonmail.com}"
+export GIT_AUTHOR_NAME="${GIT_AUTHOR_NAME:-David Awad}" GIT_AUTHOR_EMAIL="${GIT_AUTHOR_EMAIL:-me@davidaw.ad}"
 export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
 for br in "$@"; do
   git fetch -q origin "$br" 2>/dev/null || { echo "NOBRANCH $br"; continue; }

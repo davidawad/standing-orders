@@ -6,8 +6,7 @@ order of work and where it stands.
 ## Done
 
 - **Phase 0, scaffold** (2026-11-28): repo `gitlab.com/davidawad/standing-orders`
-  (public since 2026-12-03, mirrored to github.com/davidawad/standing-orders), GPL v3, `tools/standing-orders` (Bend logic in `tools/bend/`, shell glue), registered in dotfiles
-  `projects/registry.json` (id `standing-orders`, beads prefix `standing-orders`).
+  (public since 2026-12-03, mirrored to github.com/davidawad/standing-orders), GPL v3, `tools/standing-orders` (Bend logic in `tools/bend/`, shell glue).
 - **Phase 1, roster** (2026-11-28): `standing-orders roster-fetch` + `standing-orders roster` from
   CourtListener's `people-db-people`/`people-db-positions` bulk CSVs
   (2026-09-30) and FJC's `judges.csv` + `federal-judicial-service.csv`:
@@ -52,8 +51,8 @@ order of work and where it stands.
 How the work runs now:
 - **Batches.** Each Codex pod takes one batch: up to 12 units or about 300 pages, cut at court
   boundaries. It does each unit in turn (`context`, the work, `verify`, one commit per unit). Batches
-  replaced one pod per unit because every launch takes about 2 minutes behind agent-job's machine-wide
-  launch lock (dot-b31yg). At most four launches are in flight at once, so none times out at that lock.
+  replaced one pod per unit because every launch takes about 2 minutes behind the pod launcher's
+  machine-wide launch lock. At most four launches are in flight at once, so none times out at that lock.
 - **Landing.** A pod that finishes every unit lands its branch itself. A pod that ends partial leaves its
   finished units on `newbox/<job>`; `tools/land-batch.sh` (run on a pod) cherry-picks each unit commit alone
   onto master, gates it again and pushes it.

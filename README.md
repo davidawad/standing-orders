@@ -2,6 +2,8 @@
 
 The standing orders, chambers rules and practice standards of every judge in every court [formbook](https://github.com/davidawad/formbook) covers: for each one, where it came from (URL and the page that links it), the original file as served, and its text.
 
+![A judge looked up by name, then one of the judge's rules with its verbatim quote](docs/showcase/judge.png)
+
 **Rough draft (2026-12-03).** 462 courts, 7,856 judges, 8,390 orders, every order stored with its source URL, the page that links it, the original file as served and its text.
 
 | Judges | Count |
@@ -15,6 +17,16 @@ The standing orders, chambers rules and practice standards of every judge in eve
 Every rule carries a verbatim quote that the gate has found in the order's text. Nothing here has been reviewed by an attorney: check the source before you rely on it. Per-court numbers are in [STATUS.md](STATUS.md).
 
 Find a judge: `tools/standing-orders judge <name>`. Contribute: [CONTRIBUTING.md](CONTRIBUTING.md). Agents: [AGENTS.md](AGENTS.md), and the skill in [skills/standing-orders](skills/standing-orders/SKILL.md).
+
+## Install and use
+
+```sh
+git clone https://github.com/davidawad/standing-orders.git
+cd standing-orders
+tools/standing-orders judge "sabraw"          # fuzzy name, optional court alias
+```
+
+The first run installs [Bend](https://bend-lang.com) 2.0.38 or newer under `.cache/bend/` if none is on the PATH and compiles the tools. Needs `curl`, `jq` and `sha256sum`; fetching new orders also uses `pdftotext`, and `tesseract` for scanned PDFs. For a coding agent, copy `skills/standing-orders` into its skills folder.
 
 ## Layout
 
